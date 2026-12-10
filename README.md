@@ -1,7 +1,5 @@
 # Sito di Alma
 
-Contenuto pubblicato su https://raspedo5.tailaeb9b5.ts.net
-
 | Percorso | Cosa |
 |---|---|
 | `/` | homepage (`index.html`) |
@@ -9,6 +7,6 @@ Contenuto pubblicato su https://raspedo5.tailaeb9b5.ts.net
 | `/wiki/` | Codex di Alma (generato con MkDocs dal database del bot) |
 | `_pi/` | configurazione nginx per il Raspberry Pi (non pubblicata) |
 
-I file sono **generati**: non modificarli a mano, vengono rigenerati dal database `RPG_DB_v2.xlsx`.
+I file sono **generati**: non modificarli a mano, vengono rigenerati dal database
 
 Aggiornare il Pi: `cd /var/www/alma && git pull`
