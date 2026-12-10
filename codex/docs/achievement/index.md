@@ -1,6 +1,9 @@
 # Achievement
 
-Ci sono **63 achievement** in **9 categorie**, 7 per categoria. Si sbloccano da soli giocando: ognuno conta una statistica del cacciatore e si sblocca quando raggiungi la soglia. L'ultimo achievement di ogni categoria assegna anche un **[trofeo](#trofei)**.
+Ci sono **63 achievement** in **9 categorie**, 7 per categoria. Si sbloccano da soli giocando: ognuno conta una statistica del cacciatore e si sblocca quando raggiungi la soglia, con un annuncio nel canale. L'ultimo achievement di ogni categoria assegna anche un **[trofeo](#trofei)**.
+
+- Ogni achievement completato diventa un **titolo**, da scegliere con `/titolo`.
+- I progressi si vedono con `/obiettivi`, i trofei nella `/tessera_gilda`, le posizioni in `/leaderboard`.
 
 | Categoria | Cosa conta |
 |---|---|

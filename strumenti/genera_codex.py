@@ -147,6 +147,12 @@ for g in GENERATE:
         os.remove(pth)
 
 # ---------------------------------------------------------------- home
+_g = os.path.join(DOCS, "guida")
+CARD_GUIDA = ""
+if os.path.isfile(os.path.join(_g, "01-come-si-gioca.md")):
+    CARD_GUIDA += "-   :material-compass: **[Come si gioca](guida/01-come-si-gioca.md)**\n\n    ---\n    La caccia, la stamina, le fughe, i mostri evocati e il sacco abbandonato.\n\n"
+if os.path.isfile(os.path.join(_g, "02-comandi.md")):
+    CARD_GUIDA += "-   :material-slash-forward-box: **[Comandi](guida/02-comandi.md)**\n\n    ---\n    Tutti i comandi del bot e a cosa servono.\n\n"
 write("index.md", f"""# Codex di Alma
 
 Benvenuto nel Codex di Alma, la raccolta di informazioni sul bot di caccia. Qui trovi le informazioni su mostri, armi, armature, abilità, gemme, talismani, oggetti, mercato, spedizioni, villaggio, achievement e tutto il resto.
@@ -154,7 +160,7 @@ Le pagine con i dati sono generate direttamente dal database del bot, quindi son
 
 <div class="grid cards" markdown>
 
--   :material-map-marker-path: **[Spedizioni](spedizioni/index.md)**
+{CARD_GUIDA}-   :material-map-marker-path: **[Spedizioni](spedizioni/index.md)**
 
     ---
     I {len(luoghi)} luoghi da esplorare, il livello richiesto e cosa si trova.
@@ -217,7 +223,7 @@ Le pagine con i dati sono generate direttamente dal database del bot, quindi son
 </div>
 
 !!! note "In costruzione"
-    Il Codex cresce un po' alla volta. I comandi del bot arriveranno nella prossima versione.
+    Il Codex cresce un po' alla volta: se trovi un errore, usa la matita in alto a destra della pagina.
 
 ## Come leggere la rarità
 
@@ -236,8 +242,15 @@ Nel Codex non trovi percentuali esatte, ma solo quanto spesso capita qualcosa:
 BOXFREQ = lambda p: "raro" if p >= 4 else "molto raro"
 ORD = {"comune": 0, "non comune": 1, "raro": 2, "box": 3}
 s = ["# Spedizioni", "",
-     "Le spedizioni portano il cacciatore in un luogo a raccogliere materiali. Ogni luogo si sblocca a un livello "
-     "e, oltre ai materiali, può dare un **Box di gilda** (che contiene, tra l'altro, i ticket per far comparire i mostri).", "",
+     "Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu cacci. Ogni luogo si sblocca a un livello "
+     "e, oltre ai materiali, può dare un **Box di gilda** (che contiene i ticket per far comparire i mostri e, a volte, un talismano).", "",
+     "## Come funziona", "",
+     "- Il Palico si manda con `/spedizione` o dal bottone **Spedizione** della Bacheca, e sta via **20 minuti**.",
+     "- **Un viaggio alla volta**: prima di ripartire va riscattato il bottino. Puoi richiamarlo durante il viaggio, ma il viaggio va perso.",
+     "- Al ritorno il tuo nome compare nella **Cassetta delle lettere** sotto la Bacheca: **Riscatta** (lì o nel menu Spedizione) consegna il bottino.",
+     "- Ogni oggetto del luogo viene tirato **uno per uno**, quindi da un viaggio tornano più oggetti, in quantità variabili.",
+     "- Puoi dare un nome al Palico con `/rinomina`.", "",
+     "## Luoghi", "",
      table(["Luogo", "Livello minimo", "Box di gilda"],
            [(f"[{l['luogo']}](#{slug(l['luogo'])})", l["livello"], f"{l['box']} ({BOXFREQ(l['chance_box_%'])})") for l in luoghi]),
      ""]
@@ -711,7 +724,8 @@ s = ["# Talismani", "",
            [(a["rarità"], SLOT_TXT[a["rarità"]], AB_TXT[a["rarità"]], FASCIA_TXT.get(a["fasce estraibili"], a["fasce estraibili"]),
              num(VENDI_AMU.get(f"Amuleto casuale {a['rarità']}")), a["smontaggio"]) for a in amu_cas]),
      "",
-     "Si possono tenere al massimo **50 talismani**; quelli che vuoi conservare si possono **bloccare**. "
+     "Si possono tenere al massimo **50 talismani**: con 50 talismani i box che danno talismani non si aprono. "
+     "Quelli che vuoi conservare si possono **bloccare**: un talismano bloccato non si vende e non si smonta. "
      "Smontando un talismano casuale si ottengono gioielli.", "",
      "### Dai Box di gilda", "",
      "Ogni Box di gilda può contenere anche un talismano casuale. I box migliori ne danno più spesso e di rarità più alta.", "",
@@ -893,7 +907,14 @@ write("mercato/index.md", "\n".join(s))
 # ---------------------------------------------------------------- villaggio + achievement
 import csv
 EDIFICI = ["Capo", "Fabbro", "Barriere", "Miniera", "Fattoria", "Esca"]
-EFFETTI_EDIFICI = {}  # nome -> testo (dalla sessione del bot, quando arriva)
+EFFETTI_EDIFICI = {  # dal codice del bot 0.10.3
+    "Capo": "Nessun altro edificio può superare il suo livello. Dal livello 1 attiva i **raid** al villaggio; più è alto, più vita ha il mostro del raid.",
+    "Fabbro": "Ogni livello aumenta di 1 il danno che ogni difensore fa al mostro del raid.",
+    "Barriere": "Ogni livello allunga il raid di 2 minuti (la base è 20 minuti), così c'è più tempo per difendersi.",
+    "Miniera": "Ogni 50 mostri uccisi dalla Gilda distribuisce **minerali** a tutti i cacciatori: da 1 fino al livello della Miniera per giocatore.",
+    "Fattoria": "Ogni 33 mostri uccisi dalla Gilda distribuisce **piante, semi e insetti** a tutti i cacciatori: da 1 fino al livello della Fattoria per giocatore.",
+    "Esca": "Attira i danni dei raid: se un raid non viene respinto, a perdere un livello è quasi sempre l'Esca invece degli altri edifici, tanto più quanto è alta.",
+}
 req = collections.defaultdict(lambda: collections.defaultdict(list))
 for e in edifici:
     if e.get("edificio") in EDIFICI:
@@ -911,12 +932,21 @@ def ogg_link(i, nome):
 
 s = ["# Villaggio", "",
      "Il villaggio è della **gilda**: i cacciatori lo fanno crescere **donando materiali**. "
-     f"Ci sono **{len(EDIFICI)} edifici**, ognuno con **10 livelli**.", "",
+     f"Ci sono **{len(EDIFICI)} edifici**, ognuno dal livello 0 al **10**. Stato e donazioni da `/villaggio` o dal bottone **Villaggio** della Bacheca.", "",
      "## Regole", "",
      "- Ogni livello chiede **3 materiali**: due dei mostri legati all'edificio e uno di fattoria, miniera o insetti.",
      "- Un solo giocatore non può donare più di **un terzo circa** di ogni materiale: per ogni livello servono **almeno 3 cacciatori** che donano.",
      "- **Nessun edificio può superare il livello del Capo**: prima si alza il Capo, poi gli altri.",
-     "- I materiali richiesti seguono la crescita della gilda: i primi livelli chiedono materiali comuni dei primi cicli, gli ultimi materiali rari dei cicli avanzati.", ""]
+     "- Quando tutti i materiali sono stati donati, la costruzione dura **8 ore**. Si costruisce **un edificio alla volta**.",
+     "- I materiali richiesti seguono la crescita della gilda: i primi livelli chiedono materiali comuni dei primi cicli, gli ultimi materiali rari dei cicli avanzati.", "",
+     "## Raid", "",
+     "Con il Capo almeno al livello 1, ogni tanto un mostro **attacca il villaggio** (tra le 7 e le 22, ogni 5-8 ore, solo se qualcuno ha giocato da poco).", "",
+     "- Il bottone **Difendi** dà un colpo a testa per raid.",
+     "- Il danno di ogni colpo è il tuo livello diviso 50 (minimo 1) più il livello del **Fabbro**.",
+     "- Il raid dura 20 minuti più 2 minuti per ogni livello delle **Barriere**.",
+     "- Se il mostro non viene sconfitto in tempo, un edificio scende di un livello (di solito l'**Esca**), salvo una piccola possibilità che il mostro se ne vada senza fare danni.", "",
+     "## Edifici", "",
+     table(["Edificio", "Cosa fa"], [(f"[{n}](#{slug(n)})", EFFETTI_EDIFICI[n]) for n in EDIFICI]), ""]
 for nome in EDIFICI:
     s += [f"## {nome}", ""]
     if nome in EFFETTI_EDIFICI:
@@ -945,8 +975,10 @@ for a in ach:
         ordine.append(a["category"])
 s = ["# Achievement", "",
      f"Ci sono **{len(ach)} achievement** in **{len(ordine)} categorie**, 7 per categoria. "
-     "Si sbloccano da soli giocando: ognuno conta una statistica del cacciatore e si sblocca quando raggiungi la soglia. "
+     "Si sbloccano da soli giocando: ognuno conta una statistica del cacciatore e si sblocca quando raggiungi la soglia, con un annuncio nel canale. "
      f"L'ultimo achievement di ogni categoria assegna anche un **[trofeo](#trofei)**.", "",
+     "- Ogni achievement completato diventa un **titolo**, da scegliere con `/titolo`.",
+     "- I progressi si vedono con `/obiettivi`, i trofei nella `/tessera_gilda`, le posizioni in `/leaderboard`.", "",
      table(["Categoria", "Cosa conta"], [(f"[{c}](#{slug(c)})", CAT_ACH.get(c, "")) for c in ordine]), ""]
 for c in ordine:
     s += [f"## {c}", ""]

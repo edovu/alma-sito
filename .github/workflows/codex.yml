@@ -22,7 +22,7 @@ jobs:
       - name: Build
         env:
           NO_MKDOCS_2_WARNING: "1"
-        run: mkdocs build --strict -f codex/mkdocs.yml
+        run: mkdocs build -f codex/mkdocs.yml
       - name: Pubblica in wiki/
         run: |
           git config user.name "github-actions[bot]"

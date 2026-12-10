@@ -1,15 +1,38 @@
 # Villaggio
 
-Il villaggio è della **gilda**: i cacciatori lo fanno crescere **donando materiali**. Ci sono **6 edifici**, ognuno con **10 livelli**.
+Il villaggio è della **gilda**: i cacciatori lo fanno crescere **donando materiali**. Ci sono **6 edifici**, ognuno dal livello 0 al **10**. Stato e donazioni da `/villaggio` o dal bottone **Villaggio** della Bacheca.
 
 ## Regole
 
 - Ogni livello chiede **3 materiali**: due dei mostri legati all'edificio e uno di fattoria, miniera o insetti.
 - Un solo giocatore non può donare più di **un terzo circa** di ogni materiale: per ogni livello servono **almeno 3 cacciatori** che donano.
 - **Nessun edificio può superare il livello del Capo**: prima si alza il Capo, poi gli altri.
+- Quando tutti i materiali sono stati donati, la costruzione dura **8 ore**. Si costruisce **un edificio alla volta**.
 - I materiali richiesti seguono la crescita della gilda: i primi livelli chiedono materiali comuni dei primi cicli, gli ultimi materiali rari dei cicli avanzati.
 
+## Raid
+
+Con il Capo almeno al livello 1, ogni tanto un mostro **attacca il villaggio** (tra le 7 e le 22, ogni 5-8 ore, solo se qualcuno ha giocato da poco).
+
+- Il bottone **Difendi** dà un colpo a testa per raid.
+- Il danno di ogni colpo è il tuo livello diviso 50 (minimo 1) più il livello del **Fabbro**.
+- Il raid dura 20 minuti più 2 minuti per ogni livello delle **Barriere**.
+- Se il mostro non viene sconfitto in tempo, un edificio scende di un livello (di solito l'**Esca**), salvo una piccola possibilità che il mostro se ne vada senza fare danni.
+
+## Edifici
+
+| Edificio | Cosa fa |
+|---|---|
+| [Capo](#capo) | Nessun altro edificio può superare il suo livello. Dal livello 1 attiva i **raid** al villaggio; più è alto, più vita ha il mostro del raid. |
+| [Fabbro](#fabbro) | Ogni livello aumenta di 1 il danno che ogni difensore fa al mostro del raid. |
+| [Barriere](#barriere) | Ogni livello allunga il raid di 2 minuti (la base è 20 minuti), così c'è più tempo per difendersi. |
+| [Miniera](#miniera) | Ogni 50 mostri uccisi dalla Gilda distribuisce **minerali** a tutti i cacciatori: da 1 fino al livello della Miniera per giocatore. |
+| [Fattoria](#fattoria) | Ogni 33 mostri uccisi dalla Gilda distribuisce **piante, semi e insetti** a tutti i cacciatori: da 1 fino al livello della Fattoria per giocatore. |
+| [Esca](#esca) | Attira i danni dei raid: se un raid non viene respinto, a perdere un livello è quasi sempre l'Esca invece degli altri edifici, tanto più quanto è alta. |
+
 ## Capo
+
+Nessun altro edificio può superare il suo livello. Dal livello 1 attiva i **raid** al villaggio; più è alto, più vita ha il mostro del raid.
 
 | Livello | Materiali da donare (totale della gilda) | Ciclo indicativo |
 |---|---|---|
@@ -26,6 +49,8 @@ Il villaggio è della **gilda**: i cacciatori lo fanno crescere **donando materi
 
 ## Fabbro
 
+Ogni livello aumenta di 1 il danno che ogni difensore fa al mostro del raid.
+
 | Livello | Materiali da donare (totale della gilda) | Ciclo indicativo |
 |---|---|---|
 | 1 | [Hermitaur: Corazza](../mostri/008-hermitaur.md) ×72<br>[Bullfango: Pelle](../mostri/002-bullfango.md) ×60<br>[Cristallo terra](../oggetti/risorse.md) ×40 | 1 |
@@ -40,6 +65,8 @@ Il villaggio è della **gilda**: i cacciatori lo fanno crescere **donando materi
 | 10 | [Lao-Shan Lung: Gemma](../mostri/095-lao-shan-lung.md) ×2.100<br>[Fatalis cremisi: Corno](../mostri/099-fatalis-cremisi.md) ×2.330<br>[Cristallo dell'aurora](../oggetti/risorse.md) ×310 | 17 |
 
 ## Barriere
+
+Ogni livello allunga il raid di 2 minuti (la base è 20 minuti), così c'è più tempo per difendersi.
 
 | Livello | Materiali da donare (totale della gilda) | Ciclo indicativo |
 |---|---|---|
@@ -56,6 +83,8 @@ Il villaggio è della **gilda**: i cacciatori lo fanno crescere **donando materi
 
 ## Miniera
 
+Ogni 50 mostri uccisi dalla Gilda distribuisce **minerali** a tutti i cacciatori: da 1 fino al livello della Miniera per giocatore.
+
 | Livello | Materiali da donare (totale della gilda) | Ciclo indicativo |
 |---|---|---|
 | 1 | [Blango: Pelliccia](../mostri/005-blango.md) ×72<br>[Ceanataur: Corazza](../mostri/013-ceanataur.md) ×60<br>[Cristallo terra](../oggetti/risorse.md) ×40 | 1 |
@@ -71,6 +100,8 @@ Il villaggio è della **gilda**: i cacciatori lo fanno crescere **donando materi
 
 ## Fattoria
 
+Ogni 33 mostri uccisi dalla Gilda distribuisce **piante, semi e insetti** a tutti i cacciatori: da 1 fino al livello della Fattoria per giocatore.
+
 | Livello | Materiali da donare (totale della gilda) | Ciclo indicativo |
 |---|---|---|
 | 1 | [Bullfango: Pelle](../mostri/002-bullfango.md) ×72<br>[Vespoid: Ala](../mostri/007-vespoid.md) ×60<br>[Pianta da linfa](../oggetti/risorse.md) ×40 | 1 |
@@ -85,6 +116,8 @@ Il villaggio è della **gilda**: i cacciatori lo fanno crescere **donando materi
 | 10 | [Shagaru Magala: Gemma](../mostri/092-shagaru-magala.md) ×2.100<br>[Fatalis cremisi: Corno](../mostri/099-fatalis-cremisi.md) ×2.330<br>[Fiore eterno](../oggetti/risorse.md) ×310 | 17 |
 
 ## Esca
+
+Attira i danni dei raid: se un raid non viene respinto, a perdere un livello è quasi sempre l'Esca invece degli altri edifici, tanto più quanto è alta.
 
 | Livello | Materiali da donare (totale della gilda) | Ciclo indicativo |
 |---|---|---|

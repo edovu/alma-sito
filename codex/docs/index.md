@@ -5,6 +5,16 @@ Le pagine con i dati sono generate direttamente dal database del bot, quindi son
 
 <div class="grid cards" markdown>
 
+-   :material-compass: **[Come si gioca](guida/01-come-si-gioca.md)**
+
+    ---
+    La caccia, la stamina, le fughe, i mostri evocati e il sacco abbandonato.
+
+-   :material-slash-forward-box: **[Comandi](guida/02-comandi.md)**
+
+    ---
+    Tutti i comandi del bot e a cosa servono.
+
 -   :material-map-marker-path: **[Spedizioni](spedizioni/index.md)**
 
     ---
@@ -68,7 +78,7 @@ Le pagine con i dati sono generate direttamente dal database del bot, quindi son
 </div>
 
 !!! note "In costruzione"
-    Il Codex cresce un po' alla volta. I comandi del bot arriveranno nella prossima versione.
+    Il Codex cresce un po' alla volta: se trovi un errore, usa la matita in alto a destra della pagina.
 
 ## Come leggere la rarità
 

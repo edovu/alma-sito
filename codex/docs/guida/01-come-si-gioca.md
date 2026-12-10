@@ -1,0 +1,92 @@
+# Come si gioca
+
+Alma è un bot di caccia per Discord: la **Gilda** caccia insieme i mostri che compaiono nel canale della caccia, uno alla volta.
+Ogni cacciatore sale di livello, crea armi e armature, manda il suo Palico in spedizione e aiuta a far crescere il villaggio.
+
+## La Bacheca della Gilda
+
+Nel canale della caccia c'è un messaggio fisso, la **Bacheca della Gilda**, con i bottoni **Fabbro**, **Profilo**, **Market**,
+**Spedizione**, **Manichino** e **Villaggio**: aprono gli stessi menu dei [comandi](02-comandi.md).
+
+Sotto la bacheca c'è la **Cassetta delle lettere**: elenca chi ha il Palico tornato dalla spedizione. Il bottone **Riscatta** consegna il bottino.
+
+Tutti i menu funzionano allo stesso modo: scegli da una tendina, si apre la scheda dell'oggetto con i bottoni d'azione e l'esito compare nella scheda.
+In basso ci sono sempre **Indietro**, **Avanti**, **Annulla** e **Chiudi**.
+Le risposte del bot sono visibili **solo a te** e si cancellano dopo 5 minuti.
+
+## La caccia
+
+- I mostri compaiono **uno alla volta**, in ordine dal [mostro](../mostri/index.md) 1 al 100. Dopo il 100 parte il **ciclo** successivo, con mostri più forti, fino al ciclo 20 (che poi si ripete).
+- Sotto al mostro ci sono quattro bottoni:
+    - **Attacca**: un clic è un attacco.
+    - **Oggetti**: usa i [consumabili](../oggetti/consumabili.md) comprati al Market.
+    - **Segnala**: tagga il ruolo della caccia, una volta per mostro.
+    - **Ricerca**: si attiva quando il mostro muore, **solo per chi non l'ha attaccato**. Dà esperienza, zenny e qualche materiale, una volta per mostro.
+
+### Stamina e vita
+
+- Ogni attacco costa **1 stamina**, più 1 al primo attacco dopo aver cambiato arma. La stamina massima va da **3 al livello 1** a **20 al livello 500** (più l'abilità [Stamina su](../abilita/stamina-su.md)).
+- La vita è **100 + 20 per livello** (più [Vita su](../abilita/vita-su.md)).
+- Dopo ogni tuo attacco il mostro **contrattacca**: il danno è il suo attacco meno la tua difesa (la somma dei pezzi d'armatura). A 0 vita sei fuori fino al prossimo mostro.
+- Vita e stamina tornano piene a ogni nuovo mostro.
+
+### Tempo e fuga
+
+- Il mostro resta **20 minuti**, poi scappa: il messaggio mostra il conto alla rovescia. KO e stati possono allungare il tempo.
+- Se scappa, la caccia **torna indietro di qualche mostro**: da 5 a 15 posizioni fino al mostro 50, da 15 a 25 oltre. Sotto il mostro 1 si torna al ciclo precedente.
+- **Mostro stanco:** dopo qualche fuga di fila il mostro non scappa più e resta finché non viene ucciso. Le fughe consentite sono 2 dalle 8 alle 22, 1 dalle 22 alle 2, nessuna dalle 2 alle 8. Alle 8 del mattino il suo timer riparte.
+
+### Uccisione
+
+Quando il mostro muore, chi l'ha colpito riceve:
+
+- **esperienza**, in base al danno fatto;
+- **zenny**;
+- uno dei **materiali** del mostro (comune, non comune o raro: quale esce dipende dal [ciclo](../mostri/index.md#rarita-dei-materiali-per-ciclo)).
+
+A volte esce anche il **ticket** di quel mostro o un **ticket sfida**. Dopo circa 45 secondi compare il mostro successivo.
+
+### Le armi
+
+Ci sono [15 classi d'arma](../armi/index.md), ognuna con la sua combo di attacchi sullo stesso mostro. Per esempio:
+
+| Arma | Come funziona |
+|---|---|
+| Spadone | cariche |
+| Doppie lame | catene di colpi e sanguinamento |
+| Martello | manda il mostro KO |
+| Corno da caccia | 2 note e poi un recital, che dà un buff a tutta la squadra (attacco, critico o difesa secondo le note); il colpo del recital è il più forte |
+| Lancia | perfora la difesa e riduce i colpi del mostro |
+| Arco | più forte quando il mostro ha poca vita, a volte schiva il contrattacco |
+| Balestra pesante | più forte più dura la caccia |
+
+Per provare un'arma senza rischi c'è il **Manichino** (`/dummy`).
+
+### Consumabili
+
+I [consumabili](../oggetti/consumabili.md) si usano dal bottone **Oggetti**, solo **dopo aver attaccato** quel mostro e se sei ancora in piedi. Valgono solo per quel mostro.
+I buff dello stesso tipo non si sommano (conta il più forte); riusarne uno ne rinnova la durata.
+
+## Il mostro evocato
+
+Con un **ticket mostro** (`/evoca`) fai comparire quel mostro **accanto alla caccia normale**: chiunque può attaccarlo con le solite regole.
+
+- Scappa dopo **15 minuti** e dà **solo materiali, triplicati** (niente esperienza né zenny).
+- Non sposta mai la caccia della Gilda.
+- Il ciclo si sceglie da 1 fino al record della Gilda per quel mostro: un mostro mai raggiunto non si può evocare.
+- Un mostro evocato alla volta; ogni giocatore può evocare **una volta ogni 6 ore**.
+
+I ticket mostro si ottengono uccidendo i mostri della caccia o aprendo i [Box di gilda](../oggetti/gioielli-box-ticket.md#box-di-gilda).
+
+## Il sacco abbandonato
+
+Ogni tanto (mai da mezzanotte alle 9) compare un **sacco** con il disegno di un mostro. Il bottone **Sbircia!** si può usare una volta a testa, finché restano oggetti:
+dà zenny e oggetti (materiali, piante, minerali). Il sacco sparisce quando è vuoto o dopo qualche minuto.
+
+## Le spedizioni
+
+Il tuo **Palico** può andare in [spedizione](../spedizioni/index.md) per raccogliere materiali mentre cacci: vedi la pagina delle spedizioni per come funziona.
+
+## Il villaggio
+
+Il [villaggio](../villaggio/index.md) è di tutta la Gilda: si fa crescere donando materiali e va difeso dai raid.

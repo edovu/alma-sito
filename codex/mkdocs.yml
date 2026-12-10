@@ -47,6 +47,9 @@ extra_css:
   - stile.css
 nav:
   - Home: index.md
+  - Guida:
+      - "Come si gioca": guida/01-come-si-gioca.md
+      - "Comandi": guida/02-comandi.md
   - Spedizioni: spedizioni/index.md
   - Mostri:
       - mostri/index.md

@@ -23,7 +23,7 @@ Si trovano nei **Box di gilda**. Hanno **abilità e slot estratti a caso** in ba
 | Epico | 2 | 2 abilità: una da 2 punti e una da 1 | tutte le fasce | 4.500 | 2 Gioiello lucedisol |
 | Leggendario | 3 | 2 abilità: una da 2 o 3 punti e una da 1 o 2 | tutte le fasce | 12.000 | 2 Gioiello lapislazuli |
 
-Si possono tenere al massimo **50 talismani**; quelli che vuoi conservare si possono **bloccare**. Smontando un talismano casuale si ottengono gioielli.
+Si possono tenere al massimo **50 talismani**: con 50 talismani i box che danno talismani non si aprono. Quelli che vuoi conservare si possono **bloccare**: un talismano bloccato non si vende e non si smonta. Smontando un talismano casuale si ottengono gioielli.
 
 ### Dai Box di gilda
 

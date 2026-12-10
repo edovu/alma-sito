@@ -1,0 +1,66 @@
+# Comandi
+
+Tutti i comandi sono **comandi slash** (scrivi `/` in Discord e scegli dalla lista) e si usano **nel server**, nel canale della caccia, non in messaggio privato.
+Le risposte sono visibili **solo a te** e si cancellano dopo 5 minuti. Molti menu si aprono anche dai bottoni della **Bacheca della Gilda**.
+
+Gli argomenti tra `[parentesi quadre]` sono facoltativi.
+
+## Profilo ed equipaggiamento
+
+| Comando | A cosa serve |
+|---|---|
+| `/profilo [utente]` | Il tuo profilo (o quello di un altro cacciatore): livello, esperienza, zenny, statistiche, equipaggiamento con le gemme e abilità attive. Dal bottone **Gestisci equipaggiamento** cambi cosa indossi. |
+| `/equip [Armatura o Arma]` | Equipaggia o togli arma, pezzi d'armatura, talismano e gemme, con le differenze rispetto a quello che indossi. Se togli un pezzo, le sue gemme tornano nell'inventario. |
+| `/amuleto` | Apre l'equipaggiamento direttamente sul talismano. |
+| `/incastona tipo` | Incastona una gemma nel talismano (`Charm`) o in un pezzo d'armatura (`Armatura`). Nell'arma si incastona dal menu `/equip` → Gemme. |
+| `/rimuovi_gemma tipo` | Toglie le gemme dal talismano, dall'armatura o da tutto (`Tutte`); tornano nell'inventario. |
+| `/set` | Salva e richiama fino a **10 set** di equipaggiamento (arma, armatura, talismano e gemme). |
+
+## Fabbro e inventario
+
+| Comando | A cosa serve |
+|---|---|
+| `/fabbro [tipo]` | Crea [armi](../armi/index.md), [armature](../armature/index.md), [gemme](../gemme/index.md) e [talismani](../talismani/index.md) con materiali e zenny. La scheda mostra statistiche, requisiti (✅/❌) e quante copie possiedi; **Crea** è attivo solo se hai tutto. Appena creato l'oggetto compare **Equipaggia** o **Incastona**. |
+| `/migliora [tipo]` | Potenzia un oggetto che possiedi alla versione successiva (le armi possono avere più rami). Costa materiali e zenny; le gemme incastonate restano. |
+| `/inventario [cerca]` | I tuoi materiali, con ricerca per nome del materiale o del mostro. |
+| `/cassa` | Le armi e le armature che possiedi. |
+| `/gemme` | Le gemme nell'inventario (quelle non incastonate). |
+| `/apri box` | Apre un [Box di gilda](../oggetti/gioielli-box-ticket.md#box-di-gilda). Se hai già 50 talismani, i box che danno talismani non si aprono. |
+
+## Caccia
+
+| Comando | A cosa serve |
+|---|---|
+| `/evoca ticket [ciclo]` | Usa un ticket mostro per evocare quel mostro accanto alla caccia normale (vedi [Come si gioca](01-come-si-gioca.md#il-mostro-evocato)). |
+| `/avvisa azione [mostro]` | Ricevi un ping quando compare il mostro che scegli. Azioni: `Aggiungi`, `Rimuovi`, `Lista`. |
+| `/dummy` | Il **Manichino**: allenamento con lo stesso calcolo dei danni della caccia, ma senza esperienza, zenny, materiali né statistiche. Puoi impostare difesa, vita, minuti alla fuga e stati (Paralisi, Sonno, Fiala Fatica, Olio Resistenza, KO, Buff del Corno). Mostra ultimo colpo, numero di colpi, danno totale e medio. |
+| `/record` | Il mostro più avanti (ciclo e numero) mai raggiunto dalla Gilda. |
+
+## Spedizioni
+
+| Comando | A cosa serve |
+|---|---|
+| `/spedizione azione [luogo]` | Manda il Palico in [spedizione](../spedizioni/index.md) (`Invia`), guarda a che punto è (`Stato`) o richiamalo (`Richiama`). |
+| `/rinomina nome` | Dà un nome al Palico: da 1 a 32 caratteri, senza simboli speciali (come @, *, _, ~, < e >) e senza parole vietate. Si può fare anche dal bottone **Rinomina** nel menu Spedizione. |
+
+## Villaggio
+
+| Comando | A cosa serve |
+|---|---|
+| `/villaggio` | Lo stato degli edifici e del raid in corso, e la donazione dei materiali agli edifici (vedi [Villaggio](../villaggio/index.md)). |
+
+## Obiettivi e classifiche
+
+| Comando | A cosa serve |
+|---|---|
+| `/obiettivi` | Gli [achievement](../achievement/index.md) raggiunti e i progressi. |
+| `/titolo` | Scegli il titolo attivo tra quelli degli achievement completati. |
+| `/tessera_gilda [utente]` | La tessera della gilda con i trofei. |
+| `/leaderboard [tipo]` | Le classifiche: Livello (predefinita), Interazioni Attacco, Interazioni Ricerca, Critici, Zenny, Bottini Raccolti, Spedizioni Completate, Contributi Villaggio, oppure **Il Mio Riepilogo** con le tue posizioni. |
+
+## Market
+
+Il Market si apre **solo dal bottone della Bacheca**. Vedi la pagina del [Mercato](../mercato/index.md).
+
+- **Compra:** i consumabili, con un prezzo che dipende dal tuo livello, un livello minimo e un limite giornaliero per giocatore (il giorno cambia a mezzanotte).
+- **Vendi:** materiali, gemme non incastonate e talismani non indossati e non bloccati.
