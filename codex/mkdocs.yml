@@ -52,6 +52,9 @@ nav:
   - Guida:
       - "Come si gioca": guida/01-come-si-gioca.md
       - "Comandi": guida/02-comandi.md
+  - Profilo:
+      - profilo/index.md
+      - Tabella dei livelli: profilo/livelli.md
   - Spedizioni: spedizioni/index.md
   - Mostri:
       - mostri/index.md

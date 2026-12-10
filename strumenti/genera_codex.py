@@ -159,7 +159,7 @@ CLASSE = {1: (1.5, 3.0, "cariche 1,5 / 1,7 / 2,2; supercarica 3,0 senza critico"
 
 # ---------------------------------------------------------------- pulizia
 GENERATE = ["index.md", "stile.css", "spedizioni", "mostri", "armi", "armature", "abilita", "gemme", "talismani",
-            "oggetti", "mercato", "villaggio", "achievement"]
+            "oggetti", "mercato", "villaggio", "achievement", "profilo"]
 os.makedirs(os.path.join(DOCS, "guida"), exist_ok=True)
 for g in GENERATE:
     pth = os.path.join(DOCS, g)
@@ -182,7 +182,12 @@ Le pagine con i dati sono generate direttamente dal database del bot, quindi son
 
 <div class="grid cards" markdown>
 
-{CARD_GUIDA}-   :material-map-marker-path: **[Spedizioni](spedizioni/index.md)**
+{CARD_GUIDA}-   :material-account-circle: **[Profilo del cacciatore](profilo/index.md)**
+
+    ---
+    Livello, esperienza, vita, stamina, attacco e difesa: cosa mostra il profilo e come crescono.
+
+-   :material-map-marker-path: **[Spedizioni](spedizioni/index.md)**
 
     ---
     I {len(luoghi)} luoghi da esplorare, il livello richiesto e cosa si trova.
@@ -1026,6 +1031,58 @@ s += ["## Trofei", "",
             [(f":material-trophy: {t['name']}", t["description"], t["category"]) for t in sorted(tro, key=lambda t: int(t["sort_order"]))])]
 write("achievement/index.md", "\n".join(s))
 
+# ---------------------------------------------------------------- profilo del cacciatore
+LIV = sheet("bilancio_player")
+MAXLV = max(r["livello"] for r in LIV)
+def riga_liv(r):
+    return (r["livello"], num(r["xp_totale"]), num(r["attacco"]), num(r["vita"]), r["stamina"])
+TAPPE = [1, 2, 3, 5, 10, 20, 30, 40, 50, 75, 100, 150, 200, 250, 300, 350, 400, 450, 500]
+TESTA_LIV = ["Livello", "PE totali", "Attacco base", "Vita", "Stamina"]
+s = [f"""# Profilo del cacciatore
+
+Il profilo si apre con `/profilo` (o con il bottone **Profilo** della Bacheca della Gilda); con `/profilo utente` vedi quello di un altro cacciatore.
+Dal profilo, il bottone **Gestisci equipaggiamento** apre il menu per cambiare arma, armatura, talismano e gemme.
+
+## Cosa mostra
+
+| Sezione | Contenuto |
+|---|---|
+| Titolo | il titolo scelto con `/titolo` (si sbloccano con gli [achievement](../achievement/index.md)) |
+| :material-medal: Cacciatore | livello e posizione in classifica, punti esperienza (PE) attuali e quelli per il livello successivo, zenny, nome del Palico |
+| :material-sword-cross: Combattimento | attacco del livello, affinità, moltiplicatore del critico, vita, stamina e difesa |
+| :material-chart-bar: Statistiche | mostri uccisi, ciclo più alto raggiunto, attacchi, critici, ricerche, sacchi saccheggiati, spedizioni, materiali donati al villaggio |
+| Equipaggiamento | arma, armatura e talismano indossati, con le gemme incastonate |
+| :material-star-four-points: Abilità attive | tutte le [abilità](../abilita/index.md) con il loro livello, sommando armatura, gemme, talismano e arma |
+
+## Le statistiche del cacciatore
+
+| Statistica | Da cosa dipende |
+|---|---|
+| **Attacco** | dal livello (vedi la [tabella dei livelli](livelli.md)); in caccia si moltiplica per l'[arma](../armi/index.md) e per le abilità d'attacco |
+| **Affinità** | probabilità di colpo critico: affinità dell'arma più abilità come {ab_link(3)} |
+| **Critico** | quanto vale un colpo critico: ×1,2 con le armi base, di più con le armi che hanno un critico migliore e con {ab_link(2)}; con affinità negativa i colpi \"critici\" diventano più deboli |
+| **Vita** | 100 + 20 × livello, aumentata da {ab_link(46)} |
+| **Stamina** | il numero di attacchi per ogni mostro: 3 al livello 1, poi sale fino a 20 al livello {MAXLV}; aumentata da {ab_link(62)} (sempre almeno +1) |
+| **Difesa** | la somma della difesa dei pezzi di [armatura](../armature/index.md), aumentata da {ab_link(47)}; si sottrae all'attacco del mostro quando contrattacca |
+
+Ogni attacco costa 1 stamina, qualunque sia l'arma; il primo attacco con un'arma diversa dalla precedente costa 1 stamina in più.
+{ab_link(48)} può non consumarla, {ab_link(80)} può restituirne 1 e {ab_link(81)} la consuma tutta in un solo colpo.
+
+## Esperienza e livelli
+
+- **In caccia**, ogni attacco dà esperienza in proporzione alla vita tolta al mostro: chi fa più danni ne prende di più.
+- **Quando il mostro muore**, tutti quelli che l'hanno colpito ricevono l'esperienza dell'uccisione (la stessa per tutti).
+- Il bottone **Ricerca**, al posto dell'attacco, dà un'esperienza fissa più quella dell'uccisione.
+- {ab_link(54)} aumenta l'esperienza guadagnata.
+- Il livello massimo è {MAXLV}.
+
+Alcune tappe (tutti i livelli nella [tabella dei livelli](livelli.md)):
+
+""", table(TESTA_LIV, [riga_liv(r) for r in LIV if r["livello"] in TAPPE])]
+write("profilo/index.md", "\n".join(s))
+write("profilo/livelli.md", "# Tabella dei livelli\n\nEsperienza totale necessaria, attacco base, vita e stamina a ogni livello (senza abilità).\n\n"
+      + table(TESTA_LIV, [riga_liv(r) for r in LIV]))
+
 # --- guida: pagine scritte a mano, aggiunte al menu in ordine di nome file
 guida = sorted(f for f in os.listdir(os.path.join(DOCS, "guida")) if f.endswith(".md"))
 def titolo(f):
@@ -1088,7 +1145,10 @@ extra_css:
   - stile.css
 nav:
   - Home: index.md
-{nav_guida}  - Spedizioni: spedizioni/index.md
+{nav_guida}  - Profilo:
+      - profilo/index.md
+      - Tabella dei livelli: profilo/livelli.md
+  - Spedizioni: spedizioni/index.md
   - Mostri:
       - mostri/index.md
 {nav_mostri}

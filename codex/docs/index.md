@@ -15,6 +15,11 @@ Le pagine con i dati sono generate direttamente dal database del bot, quindi son
     ---
     Tutti i comandi del bot e a cosa servono.
 
+-   :material-account-circle: **[Profilo del cacciatore](profilo/index.md)**
+
+    ---
+    Livello, esperienza, vita, stamina, attacco e difesa: cosa mostra il profilo e come crescono.
+
 -   :material-map-marker-path: **[Spedizioni](spedizioni/index.md)**
 
     ---
