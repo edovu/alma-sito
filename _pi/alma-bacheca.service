@@ -1,0 +1,21 @@
+# Bacheca della Forgia (build condivise). Installazione: vedi README del repository.
+[Unit]
+Description=Alma - bacheca della Forgia
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /var/www/alma/_pi/bacheca.py
+Environment=ALMA_BACHECA_DB=/var/lib/alma-bacheca/bacheca.db
+DynamicUser=yes
+StateDirectory=alma-bacheca
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+MemoryMax=100M
+
+[Install]
+WantedBy=multi-user.target

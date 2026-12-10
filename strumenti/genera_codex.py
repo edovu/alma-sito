@@ -1082,6 +1082,8 @@ markdown_extensions:
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
+extra:
+  homepage: /
 extra_css:
   - stile.css
 nav:
@@ -1111,6 +1113,8 @@ nav:
   - Mercato: mercato/index.md
   - Villaggio: villaggio/index.md
   - Achievement: achievement/index.md
+  - "Forgia ↗": /forgia/
+  - "Homepage ↗": /
 """
 with open(os.path.join(OUT, "mkdocs.yml"), "w", encoding="utf-8") as f:
     f.write(yml)

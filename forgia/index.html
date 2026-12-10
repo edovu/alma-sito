@@ -179,6 +179,32 @@ dialog[open]{animation:dlg .2s ease-out}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#2f2418;border:1px solid var(--gold);padding:10px 16px;border-radius:8px;display:none;z-index:50}
 textarea.json{width:100%;min-height:120px;margin-top:10px;background:#120d08;color:var(--sand);border:1px solid var(--line);border-radius:6px;font:13px ui-monospace,monospace;padding:8px;display:none}
 .rcx select.rc{display:inline-block;width:auto;margin:4px 6px 0 0;padding:4px 8px;font-size:13px}
+a.btn{text-decoration:none;color:inherit}
+.home{color:var(--muted);text-decoration:none;font:600 14px Barlow Condensed,sans-serif;letter-spacing:.04em;display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.home:hover{color:var(--gold2)}
+.setname{flex-wrap:wrap}
+textarea.txt{width:100%;resize:vertical;font:14px/1.4 ui-monospace,monospace}
+textarea.code{min-height:96px;word-break:break-all}
+.dlg-b .err{color:#ff8a6b;font-size:14px;margin:8px 0 0;min-height:1em}
+.dlg-b .ok{color:var(--teal);font-size:14px;margin:8px 0 0}
+#bacheca{margin-top:22px}
+#bacheca[hidden],.grid[hidden]{display:none}
+.bgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:900px){.bgrid{grid-template-columns:minmax(0,1fr)}}
+.bbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.bbar select,.bform select{background:var(--bg2);border:1px solid var(--line2);border-radius:6px;padding:8px 10px;min-height:44px;color:var(--ink);font:inherit}
+.bcard{padding:14px 16px;border-bottom:1px solid var(--line)}
+.bcard:last-child{border-bottom:0}
+.bcard h3{margin:0;font:700 17px Cinzel,serif;color:var(--gold2);word-break:break-word}
+.bmeta{font-size:13px;color:var(--dim);margin:2px 0 8px}
+.bmeta b{color:var(--sand);font-weight:600}
+.bsum{font-size:14px;color:var(--muted);margin:0 0 8px}
+.bnote{white-space:pre-wrap;word-break:break-word;font-size:14px;background:#120d08;border:1px solid var(--line);border-radius:6px;padding:8px 10px;margin:0 0 10px}
+.bact{display:flex;gap:8px;flex-wrap:wrap}
+.bact .btn{min-height:38px;padding:0 12px;font-size:14px}
+.bform{padding:16px;display:flex;flex-direction:column;gap:12px}
+.bform label{display:flex;flex-direction:column;gap:6px;font:600 14px Barlow Condensed,sans-serif;color:var(--muted);letter-spacing:.04em}
+.bempty{padding:16px;color:var(--dim)}
 </style>
 </head>
 <body>
@@ -227,15 +253,45 @@ textarea.json{width:100%;min-height:120px;margin-top:10px;background:#120d08;col
       <div class="sub">Simulatore di set per il bot Discord</div>
     </div>
     <div class="setname">
+      <a class="home" href="/" title="Torna alla homepage">&#8592; Homepage</a>
       <input id="setName" class="txt" value="Il mio set" aria-label="Nome del gearset">
       <button class="btn pri" id="importBtn" type="button" hidden style="display:none"><svg class="ic"><use href="#i-import"></use></svg>Importa cacciatore</button>
-      <button class="btn" id="copyBtn"><svg class="ic"><use href="#i-copy"></use></svg>Copia set</button>
+      <button class="btn" id="expBtn" type="button"><svg class="ic"><use href="#i-copy"></use></svg>Esporta build</button>
+      <button class="btn" id="impBuildBtn" type="button"><svg class="ic"><use href="#i-import"></use></svg>Importa build</button>
+      <a class="btn pri" id="bachecaBtn" href="#bacheca"><svg class="ic"><use href="#i-hit"></use></svg>Bacheca</a>
     </div>
   </div>
 </header>
 
 <main class="wrap">
-  <textarea class="json" id="jsonOut" readonly="" aria-label="Gearset in JSON"></textarea>
+  <section id="bacheca" hidden aria-labelledby="bh">
+    <div class="bgrid">
+      <div class="card">
+        <h2 id="bh"><svg class="ic"><use href="#i-hit"></use></svg>Bacheca della Forgia<small id="bCount"></small></h2>
+        <div class="bbar">
+          <label for="bFiltro" style="color:var(--muted);font:600 14px Barlow Condensed,sans-serif">Arma</label>
+          <select id="bFiltro"></select>
+          <button class="btn" id="bAggiorna" type="button">Aggiorna</button>
+          <a class="btn" href="#" style="margin-left:auto">&#8592; Torna alla Forgia</a>
+        </div>
+        <div id="bLista"><p class="bempty">Caricamento…</p></div>
+      </div>
+      <form class="card" id="bForm" autocomplete="off">
+        <h2><svg class="ic"><use href="#i-import"></use></svg>Pubblica una build</h2>
+        <div class="bform">
+          <label>Nome utente<input class="txt" id="bUtente" maxlength="32" required placeholder="come ti chiamano su Discord"></label>
+          <label>Nome della build<input class="txt" id="bNome" maxlength="60" required placeholder="es. Critico con lo Spadone"></label>
+          <label>Codice della Forgia<textarea class="txt code" id="bCodice" maxlength="2000" required placeholder="FG1.…"></textarea></label>
+          <p class="err" id="bCodiceMsg" style="margin:-4px 0 0;font-size:13px"></p>
+          <label>Arma necessaria<select id="bArma"></select></label>
+          <label>Note<textarea class="txt" id="bNote" maxlength="1000" rows="4" style="font-family:inherit" placeholder="come si usa, contro quali mostri, cosa manca…"></textarea></label>
+          <p class="err" id="bErr"></p>
+          <button class="btn pri" type="submit" id="bInvia">Pubblica</button>
+          <p class="note" style="margin:0">Il codice si ottiene con <b>Esporta build</b>. Puoi eliminare solo le build pubblicate da questo browser.</p>
+        </div>
+      </form>
+    </div>
+  </section>
   <div class="grid">
     <section class="card" aria-labelledby="eqh">
       <h2 id="eqh"><svg class="ic"><use href="#i-chest"></use></svg>Equipaggiamento<small id="eqCount">7/7 pezzi · 9/9 gemme</small></h2>
@@ -345,6 +401,27 @@ textarea.json{width:100%;min-height:120px;margin-top:10px;background:#120d08;col
       <p class="hint">Funzione non ancora collegata al bot: questa è solo una modale d'esempio.</p>
     </div>
     <div class="dlg-f"><button class="btn" value="cancel">Annulla</button><button class="btn pri" value="ok" id="impOk">Importa</button></div>
+  </form>
+</dialog>
+<dialog id="expDlg" aria-labelledby="expT">
+  <form method="dialog" class="dlg">
+    <div class="dlg-h"><svg class="ic"><use href="#i-copy"></use></svg><h2 id="expT">Esporta build</h2><button class="x" value="cancel" aria-label="Chiudi"><svg class="ic"><use href="#i-x"></use></svg></button></div>
+    <div class="dlg-b">
+      <p>Questo codice contiene livello, equipaggiamento, gemme e talismano. Salvalo dove vuoi e rimettilo nella Forgia con <b>Importa build</b>.</p>
+      <textarea class="txt code" id="expCode" readonly aria-label="Codice della build"></textarea>
+    </div>
+    <div class="dlg-f"><button class="btn" type="button" id="expPub">Pubblica in bacheca</button><button class="btn pri" type="button" id="expCopy">Copia codice</button></div>
+  </form>
+</dialog>
+<dialog id="impBuildDlg" aria-labelledby="impBT">
+  <form method="dialog" class="dlg">
+    <div class="dlg-h"><svg class="ic"><use href="#i-import"></use></svg><h2 id="impBT">Importa build</h2><button class="x" value="cancel" aria-label="Chiudi"><svg class="ic"><use href="#i-x"></use></svg></button></div>
+    <div class="dlg-b">
+      <p>Incolla un codice generato dalla Forgia. Sostituisce la build attuale.</p>
+      <textarea class="txt code" id="impCode" aria-label="Codice da importare" placeholder="FG1.…"></textarea>
+      <p class="err" id="impErr"></p>
+    </div>
+    <div class="dlg-f"><button class="btn" value="cancel">Annulla</button><button class="btn pri" type="button" id="impCodeOk">Importa</button></div>
   </form>
 </dialog>
 <div class="toast" id="toast"></div>
@@ -676,14 +753,124 @@ $('lvDown').onclick=()=>setLv(state.lv-1);
 $('importBtn').onclick=()=>{const d=$('importDlg');if(d.showModal)d.showModal();else d.setAttribute('open','');$('impId').focus()};
 $('importDlg').addEventListener('close',e=>{if(e.target.returnValue==='ok')toast('Importazione non ancora disponibile')});
 const toast=m=>{const el=$('toast');el.textContent=m;el.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>el.style.display='none',2200)};
-$('copyBtn').onclick=async()=>{
-  const t=totals();
-  const pezzo=k=>{const it=find(k,state[k]);const o={id:state[k],gemme:(state.gems[k]||[]).filter(Boolean)};if(it&&it.random)Object.assign(o,{slot:it.slots,abilita:it.skills});return o};
-  const out=JSON.stringify({nome:$('setName').value,livello:state.lv,arma:pezzo('weapon'),testa:pezzo('head'),busto:pezzo('chest'),braccia:pezzo('arms'),vita:pezzo('waist'),gambe:pezzo('legs'),talismano:pezzo('charm'),attacco:t.atk,critico:t.crit},null,2);
-  const ta=$('jsonOut');ta.value=out;
-  try{await navigator.clipboard.writeText(out);toast('Set copiato negli appunti')}
-  catch(e){ta.style.display='block';ta.select();toast('Copia non disponibile: seleziona il testo qui sopra')}
+/* ===== codice della build: 'FG1.' + JSON in base64url ===== */
+const PK=['weapon','head','chest','arms','waist','legs','charm'];
+const b64e=t=>btoa(unescape(encodeURIComponent(t))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const b64d=t=>{t=t.replace(/-/g,'+').replace(/_/g,'/');while(t.length%4)t+='=';return decodeURIComponent(escape(atob(t)))};
+function codiceBuild(){
+  const r={},ch=find('charm',state.charm);
+  if(ch&&ch.random&&state.rc[ch.random])r[ch.random]=state.rc[ch.random];
+  return 'FG1.'+b64e(JSON.stringify({v:1,n:$('setName').value.slice(0,60),l:state.lv,p:PK.map(k=>state[k]||null),g:PK.map(k=>(state.gems[k]||[]).filter(Boolean)),r:r}));
+}
+/* legge un codice: restituisce {d} oppure {err} (controlla che ogni pezzo e gemma esista) */
+function leggiCodice(c){
+  c=(c||'').replace(/\s+/g,'');
+  if(!c)return {err:'Incolla un codice.'};
+  if(c.indexOf('FG1.')!==0)return {err:'Non è un codice della Forgia (deve iniziare con FG1.).'};
+  let d;try{d=JSON.parse(b64d(c.slice(4)))}catch(e){return {err:'Codice incompleto o danneggiato.'}}
+  if(!d||d.v!==1||!Array.isArray(d.p)||!Array.isArray(d.g)||d.p.length!==PK.length)return {err:'Codice non valido.'};
+  for(let i=0;i<PK.length;i++){
+    if(d.p[i]&&!find(PK[i],d.p[i]))return {err:'Il codice contiene un pezzo che non esiste più ('+d.p[i]+').'};
+    for(const g of (d.g[i]||[]))if(!find('gem',g))return {err:'Il codice contiene una gemma che non esiste più ('+g+').'};
+  }
+  if(!d.p.some(Boolean))return {err:'La build è vuota.'};
+  return {d:d,codice:c};
+}
+function applicaCodice(d){
+  PK.forEach((k,i)=>{state[k]=d.p[i]||null;state.gems[k]=(d.g[i]||[]).slice(0,3)});
+  state.lv=Math.max(1,Math.min(CONFIG.maxLv||99,Math.round(+d.l)||1));
+  if(d.r&&typeof d.r==='object')for(const k in d.r)if(RC[k])state.rc[k]=d.r[k];
+  if(d.n)$('setName').value=d.n;
+  render();
+}
+const nomeDi=(k,id)=>{const it=id&&find(k,id);return it?it.name:''};
+function riassunto(d){
+  const a=nomeDi('weapon',d.p[0]),arm=d.p.slice(1,6).filter(Boolean).length,ch=nomeDi('charm',d.p[6]),gem=d.g.reduce((n,x)=>n+(x||[]).length,0);
+  return (a||'Nessuna arma')+' · '+arm+'/5 armature'+(ch?' · '+ch:'')+' · '+gem+' gemm'+(gem===1?'a':'e')+' · livello '+d.l;
+}
+const apriDlg=d=>{if(d.showModal)d.showModal();else d.setAttribute('open','')};
+const copia=async(t,ok)=>{try{await navigator.clipboard.writeText(t);toast(ok)}catch(e){toast('Copia non disponibile: seleziona il codice e copialo a mano')}};
+$('expBtn').onclick=()=>{$('expCode').value=codiceBuild();apriDlg($('expDlg'));$('expCode').select()};
+$('expCopy').onclick=()=>copia($('expCode').value,'Codice copiato negli appunti');
+$('expPub').onclick=()=>{$('expDlg').close();$('bCodice').value=$('expCode').value;$('bNome').value=$('bNome').value||$('setName').value;location.hash='#bacheca';controllaCodice(true)};
+$('impBuildBtn').onclick=()=>{$('impErr').textContent='';$('impCode').value='';apriDlg($('impBuildDlg'));$('impCode').focus()};
+$('impCodeOk').onclick=()=>{const r=leggiCodice($('impCode').value);if(r.err){$('impErr').textContent=r.err;return}
+  applicaCodice(r.d);$('impBuildDlg').close();toast('Build importata')};
+
+/* ===== bacheca ===== */
+const API='/forgia/api/build';
+const esc=t=>String(t==null?'':t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CLASSI=[];(DATA.weapon||[]).forEach(w=>{if(w.group&&CLASSI.indexOf(w.group)<0)CLASSI.push(w.group)});
+const classeDi=id=>{const w=id&&find('weapon',id);return w?w.group:''};
+const TOK='forgia-bacheca-token';
+const tokens=()=>{try{return JSON.parse(localStorage.getItem(TOK)||'{}')}catch(e){return {}}};
+$('bFiltro').innerHTML='<option value="">Tutte le armi</option><option value="-">Nessuna arma necessaria</option>'+CLASSI.map(c=>`<option>${esc(c)}</option>`).join('');
+$('bArma').innerHTML='<option value="">Nessuna arma necessaria</option>'+CLASSI.map(c=>`<option>${esc(c)}</option>`).join('');
+let BUILD=[];
+function mostraBacheca(){
+  const mie=tokens();
+  $('bCount').textContent=BUILD.length?BUILD.length+' build':'';
+  $('bLista').innerHTML=BUILD.length?BUILD.map(b=>{
+    const r=leggiCodice(b.codice),data=new Date(b.creato*1000).toLocaleDateString('it-IT');
+    return `<article class="bcard"><h3>${esc(b.nome)}</h3>
+      <div class="bmeta">di <b>${esc(b.utente)}</b> · ${data} · ${b.arma?'arma: <b>'+esc(b.arma)+'</b>':'nessuna arma necessaria'}</div>
+      <p class="bsum">${r.err?'<span class="warn">'+esc(r.err)+'</span>':esc(riassunto(r.d))}</p>
+      ${b.note?`<p class="bnote">${esc(b.note)}</p>`:''}
+      <div class="bact">${r.err?'':`<button class="btn pri" type="button" data-apri="${b.id}">Apri nella Forgia</button>`}
+        <button class="btn" type="button" data-copia="${b.id}">Copia codice</button>
+        ${mie[b.id]?`<button class="btn" type="button" data-elimina="${b.id}">Elimina</button>`:''}</div></article>`;
+  }).join(''):'<p class="bempty">Nessuna build pubblicata'+($('bFiltro').value?' per questo filtro':'')+'.</p>';
+}
+function caricaBacheca(){
+  $('bLista').innerHTML='<p class="bempty">Caricamento…</p>';
+  fetch(API+'?arma='+encodeURIComponent($('bFiltro').value)).then(r=>r.json()).then(j=>{BUILD=j.build||[];mostraBacheca()})
+    .catch(()=>{$('bLista').innerHTML='<p class="bempty">La bacheca non è raggiungibile in questo momento.</p>'});
+}
+$('bFiltro').onchange=caricaBacheca;$('bAggiorna').onclick=caricaBacheca;
+$('bLista').onclick=e=>{
+  const t=e.target.closest('button');if(!t)return;
+  const id=+(t.dataset.apri||t.dataset.copia||t.dataset.elimina),b=BUILD.find(x=>x.id===id);if(!b)return;
+  if(t.dataset.apri){applicaCodice(leggiCodice(b.codice).d);$('setName').value=b.nome;location.hash='';toast('Build caricata nella Forgia')}
+  else if(t.dataset.copia)copia(b.codice,'Codice copiato negli appunti');
+  else if(confirm('Eliminare la build "'+b.nome+'"?')){
+    fetch(API+'/'+id,{method:'DELETE',headers:{'X-Token':tokens()[id]}}).then(r=>r.json().then(j=>{
+      if(!r.ok)throw new Error(j.errore||'Errore');const m=tokens();delete m[id];localStorage.setItem(TOK,JSON.stringify(m));toast('Build eliminata');caricaBacheca()}))
+      .catch(err=>toast(err.message||'Eliminazione non riuscita'));
+  }
 };
+function controllaCodice(impostaArma){
+  const v=$('bCodice').value.trim(),m=$('bCodiceMsg');
+  if(!v){m.textContent='';return null}
+  const r=leggiCodice(v);
+  if(r.err){m.className='err';m.textContent=r.err;return null}
+  m.className='ok';m.textContent=riassunto(r.d);
+  if(impostaArma)$('bArma').value=classeDi(r.d.p[0]);
+  return r;
+}
+$('bCodice').oninput=()=>controllaCodice(true);
+$('bForm').onsubmit=e=>{
+  e.preventDefault();$('bErr').textContent='';
+  const r=controllaCodice(false);if(!r){$('bErr').textContent='Serve un codice valido della Forgia.';return}
+  const dati={utente:$('bUtente').value.trim(),nome:$('bNome').value.trim(),codice:r.codice,arma:$('bArma').value,note:$('bNote').value.trim()};
+  if(!dati.utente||!dati.nome){$('bErr').textContent='Nome utente e nome della build sono obbligatori.';return}
+  try{localStorage.setItem('forgia-bacheca-utente',dati.utente)}catch(e){}
+  $('bInvia').disabled=true;
+  fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(dati)})
+    .then(res=>res.json().then(j=>{
+      if(!res.ok)throw new Error(j.errore||'Pubblicazione non riuscita');
+      const m=tokens();m[j.id]=j.token;try{localStorage.setItem(TOK,JSON.stringify(m))}catch(e){}
+      $('bNome').value='';$('bCodice').value='';$('bNote').value='';$('bCodiceMsg').textContent='';
+      toast('Build pubblicata');$('bFiltro').value='';caricaBacheca()}))
+    .catch(err=>{$('bErr').textContent=err.message==='Failed to fetch'?'La bacheca non è raggiungibile.':err.message})
+    .then(()=>{$('bInvia').disabled=false});
+};
+try{$('bUtente').value=localStorage.getItem('forgia-bacheca-utente')||''}catch(e){}
+function vista(){
+  const b=location.hash==='#bacheca';
+  $('bacheca').hidden=!b;document.querySelector('.grid').hidden=b;$('foot').hidden=b;
+  if(b){if(!$('bCodice').value)$('bCodice').value=codiceBuild(),controllaCodice(true);caricaBacheca();window.scrollTo(0,0)}
+}
+window.addEventListener('hashchange',vista);vista();
 render();
 }
 </script>
