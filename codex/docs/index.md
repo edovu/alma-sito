@@ -80,16 +80,4 @@ Le pagine con i dati sono generate direttamente dal database del bot, quindi son
 !!! note "In costruzione"
     Il Codex cresce un po' alla volta: se trovi un errore, usa la matita in alto a destra della pagina.
 
-## Come leggere la rarità
-
-Nel Codex non trovi percentuali esatte, ma solo quanto spesso capita qualcosa:
-
-| Parola | Significato |
-|---|---|
-| comune / molto frequente | lo trovi quasi sempre |
-| non comune / frequente | capita spesso |
-| occasionale | ogni tanto |
-| raro | poche volte |
-| molto raro | da fortunati |
-
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

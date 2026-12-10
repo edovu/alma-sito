@@ -19,9 +19,9 @@ Si trovano nei **Box di gilda**. Hanno **abilità e slot estratti a caso** in ba
 | Rarità | Slot | Abilità | Abilità possibili | Vendita | Smontaggio |
 |---|---|---|---|---|---|
 | Comune | 1 | 1 abilità da 1 punto | solo fascia base | 830 | 1 Gioiello suiko |
-| Raro | 1 o 2 | 1 abilità da 1 o 2 punti (più spesso 1) | fascia base e media | 1.800 | 2 Gioiello akito |
+| Raro | 1 (50%) o 2 (50%) | 1 abilità da 1 punto (70%) o 2 punti (30%) | fascia base e media | 1.800 | 2 Gioiello akito |
 | Epico | 2 | 2 abilità: una da 2 punti e una da 1 | tutte le fasce | 4.500 | 2 Gioiello lucedisol |
-| Leggendario | 3 | 2 abilità: una da 2 o 3 punti e una da 1 o 2 | tutte le fasce | 12.000 | 2 Gioiello lapislazuli |
+| Leggendario | 3 | 2 abilità: una da 2 punti (60%) o 3 (40%), e una da 1 punto (60%) o 2 (40%) | tutte le fasce | 12.000 | 2 Gioiello lapislazuli |
 
 Si possono tenere al massimo **50 talismani**: con 50 talismani i box che danno talismani non si aprono. Quelli che vuoi conservare si possono **bloccare**: un talismano bloccato non si vende e non si smonta. Smontando un talismano casuale si ottengono gioielli.
 
@@ -31,18 +31,18 @@ Ogni Box di gilda può contenere anche un talismano casuale. I box migliori ne d
 
 | Box | Contiene un talismano | Comune | Raro | Epico | Leggendario |
 |---|---|---|---|---|---|
-| Box di gilda bronzo | molto raro | molto frequente | occasionale | raro | — |
-| Box di gilda argento | raro | frequente | occasionale | occasionale | — |
-| Box di gilda oro | raro | frequente | frequente | occasionale | molto raro |
-| Box di gilda platino | raro | occasionale | frequente | occasionale | raro |
-| Box di gilda diamante | occasionale | occasionale | frequente | occasionale | occasionale |
-| Box di gilda leggendario | occasionale | raro | frequente | frequente | occasionale |
+| Box di gilda bronzo | 2% | 70% | 25% | 5% | 0% |
+| Box di gilda argento | 4% | 55% | 35% | 10% | 0% |
+| Box di gilda oro | 6% | 40% | 40% | 18% | 2% |
+| Box di gilda platino | 8% | 25% | 45% | 25% | 5% |
+| Box di gilda diamante | 10% | 10% | 45% | 35% | 10% |
+| Box di gilda leggendario | 25% | 5% | 40% | 40% | 15% |
 
-*Le colonne delle rarità dicono, quando esce un talismano, quanto spesso è di quella rarità.*
+*Le colonne delle rarità dicono, quando esce un talismano, con che probabilità è di quella rarità.*
 
 ### Abilità che possono uscire
 
-Solo le abilità che hanno una gemma di fascia base, media o alta. Le abilità di fascia base escono più spesso, quelle di fascia alta più di rado. Essenze e abilità combinate non escono mai sui talismani.
+Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità ha un peso in base alla fascia della sua gemma: **base 3, media 2, alta 1** (un'abilità di fascia base esce tre volte più spesso di una di fascia alta). Essenze e abilità combinate non escono mai sui talismani.
 
 | Abilità | Fascia | Livello max |
 |---|---|---|

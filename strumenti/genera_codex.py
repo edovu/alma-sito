@@ -40,6 +40,26 @@ def molt(v):
     return "×" + t.replace(".", ",")
 
 
+def pct(p):
+    """numero -> '12%' / '0,5%'"""
+    if p is None or p == "":
+        return "—"
+    p = float(p)
+    t = f"{p:.1f}".rstrip("0").rstrip(".") if p < 10 and p != int(p) else f"{round(p)}"
+    return t.replace(".", ",") + "%"
+
+
+def piu_pct(v):
+    """moltiplicatore -> variazione percentuale: 1.012 -> +1,2%, 2.669 -> +167%, 1 -> —"""
+    d = (v - 1) * 100
+    if abs(d) < 0.05:
+        return "—"
+    t = f"{d:+.1f}" if abs(d) < 10 else f"{d:+.0f}"
+    if t.endswith(".0"):
+        t = t[:-2]
+    return t.replace(".", ",") + "%"
+
+
 def frequenza(p):
     """percentuale -> parola (la wiki non mostra percentuali)"""
     if not p:
@@ -82,6 +102,8 @@ ticket_sfida = sheet("ticket_sfida_drop")
 oggetti = sheet("oggetti_nuovi")
 armi = sheet("armi")
 rami = sheet("armi_rami")
+for _r in rami:
+    _r["caratteristica"] = _r["caratteristica"].replace("molt. critico", "danno critico")
 classi = {r["id"]: r["tipo"] for r in sheet("tipoArma") if r["id"] and r["id"] <= 15}
 set_arm = sheet("armature_set")
 pezzi = sheet("armature_pezzi")
@@ -224,18 +246,6 @@ Le pagine con i dati sono generate direttamente dal database del bot, quindi son
 
 !!! note "In costruzione"
     Il Codex cresce un po' alla volta: se trovi un errore, usa la matita in alto a destra della pagina.
-
-## Come leggere la rarità
-
-Nel Codex non trovi percentuali esatte, ma solo quanto spesso capita qualcosa:
-
-| Parola | Significato |
-|---|---|
-| comune / molto frequente | lo trovi quasi sempre |
-| non comune / frequente | capita spesso |
-| occasionale | ogni tanto |
-| raro | poche volte |
-| molto raro | da fortunati |
 """)
 
 # ---------------------------------------------------------------- spedizioni
@@ -248,38 +258,41 @@ s = ["# Spedizioni", "",
      "- Il Palico si manda con `/spedizione` o dal bottone **Spedizione** della Bacheca, e sta via **20 minuti**.",
      "- **Un viaggio alla volta**: prima di ripartire va riscattato il bottino. Puoi richiamarlo durante il viaggio, ma il viaggio va perso.",
      "- Al ritorno il tuo nome compare nella **Cassetta delle lettere** sotto la Bacheca: **Riscatta** (lì o nel menu Spedizione) consegna il bottino.",
-     "- Ogni oggetto del luogo viene tirato **uno per uno**, quindi da un viaggio tornano più oggetti, in quantità variabili.",
+     "- Ogni oggetto del luogo viene tirato **uno per uno** con la sua probabilità, quindi da un viaggio tornano più oggetti, in quantità variabili.",
      "- Puoi dare un nome al Palico con `/rinomina`.", "",
      "## Luoghi", "",
      table(["Luogo", "Livello minimo", "Box di gilda"],
-           [(f"[{l['luogo']}](#{slug(l['luogo'])})", l["livello"], f"{l['box']} ({BOXFREQ(l['chance_box_%'])})") for l in luoghi]),
+           [(f"[{l['luogo']}](#{slug(l['luogo'])})", l["livello"], f"{l['box']} ({pct(l['chance_box_%'])})") for l in luoghi]),
      ""]
 for l in luoghi:
     s += [f"## {l['luogo']}", "", f"**Livello minimo:** {l['livello']}", ""]
     righe = []
     for d in sorted([d for d in sped_drop if d["id_luogo"] == l["id"]], key=lambda d: ORD[d["rarità"]]):
-        rar = BOXFREQ(d["chance_%"]) if d["rarità"] == "box" else d["rarità"]
         q = f"{d['qta_min']}" if d["qta_min"] == d["qta_max"] else f"{d['qta_min']}–{d['qta_max']}"
-        righe.append((d["oggetto"], rar, q))
-    s += [table(["Oggetto", "Rarità", "Quantità"], righe), ""]
+        righe.append((d["oggetto"], d["rarità"], pct(d["chance_%"]), q))
+    s += [table(["Oggetto", "Rarità", "Probabilità", "Quantità"], righe), ""]
 write("spedizioni/index.md", "\n".join(s))
 
 # ---------------------------------------------------------------- mostri
+_ts = [o for o in oggetti if o["nome"] == "Ticket sfida I"]
+_m = re.match(r"([\d,.]+)%", (_ts[0]["fonte"] if _ts else "") or "")
+TS_PCT = (_m.group(1) + "%") if _m else "—"
 s = ["# Mostri", "",
      f"Il gioco ha **{len(MOSTRI)} mostri**, in ordine di grado (dal più facile al più difficile). "
      f"Una volta battuti tutti si passa al **ciclo** successivo: gli stessi mostri tornano più forti, "
      f"danno più esperienza e lasciano materiali più rari. I cicli sono **20**.", "",
      "## Rarità dei materiali per ciclo", "",
-     "Ogni mostro lascia tre materiali: uno comune, uno non comune e uno raro. Più il ciclo è alto, più è facile ottenere quelli rari.", "",
+     "Ogni mostro lascia tre materiali: uno comune, uno non comune e uno raro. A ogni uccisione ne ricevi uno: "
+     "la tabella dice con che probabilità esce ciascuno, ciclo per ciclo.", "",
      table(["Ciclo", "Comune", "Non comune", "Raro"],
-           [(r["ciclo"], frequenza(r["comune_%"]), frequenza(r["non_comune_%"]), frequenza(r["raro_%"])) for r in drop_ciclo]),
+           [(r["ciclo"], pct(r["comune_%"]), pct(r["non_comune_%"]), pct(r["raro_%"])) for r in drop_ciclo]),
      "",
      "## Ticket sfida", "",
-     "Battendo i mostri si possono ottenere ticket sfida. Dai cicli più alti escono anche i ticket di livello superiore.", ""]
+     f"Ogni mostro sconfitto può dare un ticket sfida (probabilità **{TS_PCT}**). Quale ticket esce dipende dal ciclo:", ""]
 grp = collections.OrderedDict()
 for r in ticket_sfida:
     k = f"{r['ciclo_da']}–{r['ciclo_a']}" if r["ciclo_a"] else f"{r['ciclo_da']} e oltre"
-    grp.setdefault(k, []).append(f"{r['ticket']} ({frequenza(r['quota_%'])})")
+    grp.setdefault(k, []).append(f"{r['ticket']} ({pct(r['quota_%'])})")
 s += [table(["Cicli", "Ticket possibili"], [(k, ", ".join(v)) for k, v in grp.items()]), "",
       "## Elenco dei mostri", "",
       table(["Grado", "Mostro", "Livello consigliato (ciclo 1)", "Materiali"],
@@ -316,33 +329,54 @@ for g, n in sorted(MOSTRI.items()):
     write(f"mostri/{MSLUG[g]}.md", "\n".join(p))
 
 # ---------------------------------------------------------------- armi
+DESC_CLASSE = {
+    1: "Colpi lenti e potenti: si carica e il colpo caricato fa molti più danni.",
+    2: "Combo di tre colpi sempre più forti; i colpi critici fanno più danni che con le altre armi.",
+    3: "Catene di colpi multipli che fanno sanguinare il mostro.",
+    4: "Combo di colpi sempre più forti che mandano il mostro KO.",
+    5: "Due note e poi un recital: il recital è il colpo più forte e dà un buff a tutta la squadra (attacco, critico o difesa secondo le note).",
+    6: "Perfora la difesa del mostro e ne riduce i colpi.",
+    7: "Più colpi metti a segno, più il contatore della spada sale e più fai danni.",
+    8: "Danno costante e alto a ogni colpo.",
+    9: "Carica le fiale e poi le scarica in un colpo potentissimo.",
+    10: "Combo: il terzo colpo è molto forte e i colpi successivi restano potenziati.",
+    11: "Oltre ai colpi normali spara colpi che ignorano la difesa del mostro.",
+    12: "Più stati ha il mostro (veleno, paralisi, sonno...), più fa danni.",
+    13: "Più dura la caccia, più diventa forte.",
+    14: "Più il mostro ha poca vita, più fa danni; a volte schiva il contrattacco.",
+    15: "Danno costante a ogni colpo.",
+}
+
+
+def ramo_base(v):
+    """'Iniziale III' -> 'Iniziale'"""
+    if not v:
+        return "—"
+    return re.sub(r"\s+[IVX]+$", "", str(v))
+
 s = ["# Armi", "",
      f"Ci sono **{len(classi)} classi d'arma**. Ogni classe ha **{len(rami)} rami** di potenziamento, e ogni ramo ha **6 versioni** (da I a VI).", "",
      "## Come si calcola il danno", "",
-     "In breve, il colpo del cacciatore vale:", "",
-     "**attacco del cacciatore × attacco dell'arma × moltiplicatore della classe**", "",
-     "- **Attacco del cacciatore:** cresce con il livello e con le abilità (Attacco su, Attacco forte...).",
-     "- **Attacco dell'arma:** il moltiplicatore scritto su ogni arma (×1 per la prima, fino a oltre ×5 per le ultime).",
-     "- **Moltiplicatore della classe:** dipende da come si usa l'arma (cariche, combo, stack...).", "",
-     "Dal risultato si toglie la **difesa del mostro**. Se il colpo è **critico** si moltiplica per il moltiplicatore critico "
-     "(×1,2 di base, più le abilità e il valore *critico* dell'arma). La probabilità di critico è l'**affinità** dell'arma più quella delle abilità.", "",
+     "Il danno di un colpo dipende dal tuo **attacco** (che cresce con il livello e con le abilità), dall'**attacco dell'arma** "
+     "e da come la usi: ogni classe ha la sua combo. Dal danno si toglie la **difesa del mostro**.", "",
+     "Un colpo può essere **critico**: la probabilità è l'**affinità** dell'arma più quella delle abilità, "
+     "e il danno critico cresce con il valore *critico* dell'arma e con le abilità.", "",
      "!!! tip \"Prova i numeri\"", "    Nella [Forgia di Gemma](/forgia/) scegli arma, armatura e livello e vedi il danno esatto.", "",
      "## Le classi", "",
-     table(["Classe", "Moltiplicatore", "Come funziona"],
-           [(f"[{classi[c]}]({CSLUG[c]}.md)",
-             molt(CLASSE[c][0]) if CLASSE[c][0] == CLASSE[c][1] else f"{molt(CLASSE[c][0])} → {molt(CLASSE[c][1])}",
-             CLASSE[c][2] or "fisso") for c in sorted(classi)]),
+     table(["Classe", "Come funziona"], [(f"[{classi[c]}]({CSLUG[c]}.md)", DESC_CLASSE[c]) for c in sorted(classi)]),
      "",
      "## I rami", "",
      "Tutte le classi hanno gli stessi rami. Si parte dal ramo Iniziale e, arrivati a una certa versione, si può passare a un ramo nuovo.", "",
-     table(["Ramo", "Nome nell'arma", "Caratteristica", "Si sblocca da", "Mostri"],
-           [(r["ramo"], r["nome nell'arma"], r["caratteristica"], r["parte da"] or "—", r["mostri"]) for r in rami]),
+     table(["Ramo", "Nome nell'arma", "Caratteristica", "Status", "Si sblocca da", "Mostri"],
+           [(r["ramo"], r["nome nell'arma"], r["caratteristica"],
+             " / ".join(x + "%" for x in str(r["status % I-VI"]).split("/")) if r["status % I-VI"] else "—",
+             ramo_base(r["parte da"]), r["mostri"]) for r in rami]),
      "",
      "## Le voci di un'arma", "",
      "| Voce | Significato |", "|---|---|",
-     "| Attacco | moltiplicatore dell'attacco del cacciatore |",
+     "| Attacco | quanto l'arma aumenta il tuo attacco (la prima arma non lo aumenta) |",
      "| Affinità | probabilità di critico in più (può essere negativa) |",
-     "| Critico | moltiplicatore che si aggiunge al danno critico |",
+     "| Critico | danno in più dei colpi critici |",
      "| Slot | quante gemme si possono incastonare |",
      "| Status | probabilità di paralizzare o addormentare il mostro (solo ramo Status, che avvelena sempre al primo colpo) |",
      "| Deriva da | l'arma da potenziare per ottenerla |"]
@@ -350,15 +384,14 @@ write("armi/index.md", "\n".join(s))
 
 for c in sorted(classi):
     p = ["---", "hide:", "  - toc", "---", "", f"# {classi[c]}", "",
-         f"**Moltiplicatore di classe:** " + (molt(CLASSE[c][0]) if CLASSE[c][0] == CLASSE[c][1] else f"{molt(CLASSE[c][0])} → {molt(CLASSE[c][1])}")
-         + (f" ({CLASSE[c][2]})" if CLASSE[c][2] else ""), ""]
+         f"**Come funziona:** {DESC_CLASSE[c]}", ""]
     mie = [a for a in armi if a["classe"] == c]
     for r in rami:
         lista = sorted([a for a in mie if a["ramo"] == r["ramo"]], key=lambda a: a["versione"])
         if not lista:
             continue
         p += [f"## {r['ramo']}", "", f"*{r['caratteristica'][0].upper()}{r['caratteristica'][1:]}.*" +
-              (f" Si sblocca da: {r['parte da']}." if r["parte da"] else ""), ""]
+              (f" Si sblocca dal ramo {ramo_base(r['parte da'])}." if r["parte da"] else ""), ""]
         righe = []
         for a in lista:
             mats = []
@@ -367,8 +400,8 @@ for c in sorted(classi):
                     mats.append(f"{a[f'mat{k}']} ×{num(a[f'qta{k}'])}")
             da = ARMI_ID.get(a["upgrades_from"])
             stat = f"{num(a['status_%'])}%" if a["status_%"] else "—"
-            righe.append((a["nome"], molt(a["attack"]), f"{a['affinity']:+d}%" if a["affinity"] else "0%",
-                          molt(a["crit"]), a["slot"] or "—", stat, "<br>".join(mats), num(a["prezzo"]),
+            righe.append((a["nome"], piu_pct(a["attack"]), f"{a['affinity']:+d}%" if a["affinity"] else "—",
+                          piu_pct(a["crit"]), a["slot"] or "—", stat, "<br>".join(mats), num(a["prezzo"]),
                           da["nome"] if da else "—"))
         p += [table(["Arma", "Attacco", "Affinità", "Critico", "Slot", "Status", "Materiali", "Zenny", "Deriva da"], righe), ""]
     write(f"armi/{CSLUG[c]}.md", "\n".join(p))
@@ -696,11 +729,11 @@ write("gemme/index.md", "\n".join(s))
 # --- talismani
 BOX = ["bronzo", "argento", "oro", "platino", "diamante", "leggendario"]
 CHANCE_AMU = [2, 4, 6, 8, 10, 25]  # probabilità che un box contenga un amuleto (solo per le parole)
-SLOT_TXT = {"Comune": "1", "Raro": "1 o 2", "Epico": "2", "Leggendario": "3"}
+SLOT_TXT = {"Comune": "1", "Raro": "1 (50%) o 2 (50%)", "Epico": "2", "Leggendario": "3"}
 AB_TXT = {"Comune": "1 abilità da 1 punto",
-          "Raro": "1 abilità da 1 o 2 punti (più spesso 1)",
+          "Raro": "1 abilità da 1 punto (70%) o 2 punti (30%)",
           "Epico": "2 abilità: una da 2 punti e una da 1",
-          "Leggendario": "2 abilità: una da 2 o 3 punti e una da 1 o 2"}
+          "Leggendario": "2 abilità: una da 2 punti (60%) o 3 (40%), e una da 1 punto (60%) o 2 (40%)"}
 FASCIA_TXT = {"base": "solo fascia base", "base, medio": "fascia base e media", "tutte": "tutte le fasce"}
 pool = sorted({g["id_abilita"] for g in gemme if g["fascia"] in ("base", "medio", "alto")}, key=lambda i: AB[i]["nome"])
 fascia_ab = {}
@@ -730,14 +763,14 @@ s = ["# Talismani", "",
      "### Dai Box di gilda", "",
      "Ogni Box di gilda può contenere anche un talismano casuale. I box migliori ne danno più spesso e di rarità più alta.", "",
      table(["Box", "Contiene un talismano"] + [a["rarità"] for a in amu_cas],
-           [(f"Box di gilda {b}", frequenza(CHANCE_AMU[i]),
-             *[frequenza(float(str(a["% per box bronzo/argento/oro/platino/diamante/leggendario"]).split("/")[i])) for a in amu_cas])
+           [(f"Box di gilda {b}", pct(CHANCE_AMU[i]),
+             *[pct(float(str(a["% per box bronzo/argento/oro/platino/diamante/leggendario"]).split("/")[i])) for a in amu_cas])
             for i, b in enumerate(BOX)]),
      "",
-     "*Le colonne delle rarità dicono, quando esce un talismano, quanto spesso è di quella rarità.*", "",
+     "*Le colonne delle rarità dicono, quando esce un talismano, con che probabilità è di quella rarità.*", "",
      "### Abilità che possono uscire", "",
      "Solo le abilità che hanno una gemma di fascia base, media o alta. "
-     "Le abilità di fascia base escono più spesso, quelle di fascia alta più di rado. "
+     "Ogni abilità ha un peso in base alla fascia della sua gemma: **base 3, media 2, alta 1** (un'abilità di fascia base esce tre volte più spesso di una di fascia alta). "
      "Essenze e abilità combinate non escono mai sui talismani.", "",
      table(["Abilità", "Fascia", "Livello max"],
            [(f"[{AB[i]['nome']}](../abilita/{ABSLUG[i]}.md)", {"base": "base", "medio": "media", "alto": "alta"}[fascia_ab[i]], AB[i]["max"]) for i in pool])]
@@ -867,7 +900,7 @@ for g in sorted(TICKET):
     gruppi.setdefault(TICKET[g][1], []).append(f"[{MOSTRI[g]}](../mostri/{MSLUG[g]}.md)")
 s += [table(["Box", "Ticket dei mostri"], [(b, ", ".join(v)) for b, v in gruppi.items()]), "",
       "## Ticket sfida", "",
-      "I ticket sfida si ottengono, di rado, sconfiggendo i mostri. Servono a **sbloccare i potenziamenti delle armi**. "
+      f"Ogni mostro sconfitto può dare un ticket sfida (probabilità **{TS_PCT}**). Servono a **sbloccare i potenziamenti delle armi**. "
       "I ticket di livello più alto escono solo dai cicli più avanzati (vedi [Mostri](../mostri/index.md#ticket-sfida)).", "",
       table(["Ticket", "Da quale ciclo"], [(o["nome"], re.search(r"dai cicli ([^·]+)", o["fonte"]).group(1).strip()) for o in tsf])]
 write("oggetti/gioielli-box-ticket.md", "\n".join(s))

@@ -4,37 +4,37 @@ Il gioco ha **100 mostri**, in ordine di grado (dal più facile al più difficil
 
 ## Rarità dei materiali per ciclo
 
-Ogni mostro lascia tre materiali: uno comune, uno non comune e uno raro. Più il ciclo è alto, più è facile ottenere quelli rari.
+Ogni mostro lascia tre materiali: uno comune, uno non comune e uno raro. A ogni uccisione ne ricevi uno: la tabella dice con che probabilità esce ciascuno, ciclo per ciclo.
 
 | Ciclo | Comune | Non comune | Raro |
 |---|---|---|---|
-| 1 | molto frequente | — | — |
-| 2 | molto frequente | raro | — |
-| 3 | molto frequente | occasionale | — |
-| 4 | frequente | frequente | — |
-| 5 | frequente | frequente | — |
-| 6 | occasionale | molto frequente | raro |
-| 7 | raro | molto frequente | occasionale |
-| 8 | raro | molto frequente | occasionale |
-| 9 | molto raro | frequente | occasionale |
-| 10 | molto raro | frequente | frequente |
-| 11 | molto raro | frequente | frequente |
-| 12 | molto raro | frequente | frequente |
-| 13 | molto raro | occasionale | frequente |
-| 14 | molto raro | occasionale | molto frequente |
-| 15+ | molto raro | occasionale | molto frequente |
+| 1 | 100% | 0% | 0% |
+| 2 | 95% | 5% | 0% |
+| 3 | 85% | 15% | 0% |
+| 4 | 55% | 45% | 0% |
+| 5 | 40% | 60% | 0% |
+| 6 | 20% | 75% | 5% |
+| 7 | 8% | 77% | 15% |
+| 8 | 5% | 70% | 25% |
+| 9 | 3% | 62% | 35% |
+| 10 | 2% | 55% | 43% |
+| 11 | 1% | 48% | 51% |
+| 12 | 1% | 42% | 57% |
+| 13 | 1% | 35% | 64% |
+| 14 | 1% | 29% | 70% |
+| 15+ | 1% | 24% | 75% |
 
 ## Ticket sfida
 
-Battendo i mostri si possono ottenere ticket sfida. Dai cicli più alti escono anche i ticket di livello superiore.
+Ogni mostro sconfitto può dare un ticket sfida (probabilità **1%**). Quale ticket esce dipende dal ciclo:
 
 | Cicli | Ticket possibili |
 |---|---|
-| 1–2 | Ticket sfida I (molto frequente) |
-| 3–5 | Ticket sfida I (frequente), Ticket sfida II (occasionale) |
-| 6–9 | Ticket sfida I (frequente), Ticket sfida II (occasionale), Ticket sfida III (occasionale) |
-| 10–14 | Ticket sfida I (frequente), Ticket sfida II (occasionale), Ticket sfida III (occasionale), Ticket sfida IV (raro) |
-| 15 e oltre | Ticket sfida I (frequente), Ticket sfida II (occasionale), Ticket sfida III (occasionale), Ticket sfida IV (raro), Ticket sfida V (molto raro) |
+| 1–2 | Ticket sfida I (100%) |
+| 3–5 | Ticket sfida I (67%), Ticket sfida II (33%) |
+| 6–9 | Ticket sfida I (57%), Ticket sfida II (29%), Ticket sfida III (14%) |
+| 10–14 | Ticket sfida I (53%), Ticket sfida II (27%), Ticket sfida III (13%), Ticket sfida IV (6,7%) |
+| 15 e oltre | Ticket sfida I (52%), Ticket sfida II (26%), Ticket sfida III (13%), Ticket sfida IV (6,5%), Ticket sfida V (3,2%) |
 
 ## Elenco dei mostri
 
