@@ -7,56 +7,56 @@ hide:
 
 **Rango:** A · **Tipo:** mostro grande · **Mostro:** [Monoblos bianco](../mostri/079-monoblos-bianco.md) (grado 79)
 
-**Abilità con tutti i pezzi al T5:** [Attacco forte](../abilita/attacco-forte.md) 2, [Attacco perforante](../abilita/attacco-perforante.md) 2, [Indebolito](../abilita/indebolito.md) 2, [Bonus critico](../abilita/bonus-critico.md) 2, [Instancabile](../abilita/instancabile.md) 2, [Opportunista](../abilita/opportunista.md) 1
+**Abilità con tutti i pezzi al T5:** [Attacco forte](../abilita/attacco-forte.md) 3, [Attacco perforante](../abilita/attacco-perforante.md) 3, [Punto debole](../abilita/punto-debole.md) 3, [Indebolito](../abilita/indebolito.md) 2, [Ripresa](../abilita/ripresa.md) 1, [Stamina su](../abilita/stamina-su.md) 1, [Colpo doppio](../abilita/colpo-doppio.md) 1, [Carica su](../abilita/carica-su.md) 1
 
 ## Elmo Monoblos bianco
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 83 | 1 | [Attacco forte](../abilita/attacco-forte.md) 1 | Monoblos bianco: Guscio ×10 | 4.400 |
-| T2 | 237 | 2 | [Attacco forte](../abilita/attacco-forte.md) 1 | Monoblos bianco: Guscio ×18<br>Monoblos bianco: Corno ×4 | 24.060 |
-| T3 | 348 | 2 | [Attacco forte](../abilita/attacco-forte.md) 2 | Monoblos bianco: Guscio ×25<br>Monoblos bianco: Corno ×10<br>Minerale di carbalite ×8 | 67.330 |
-| T4 | 428 | 2 | [Attacco forte](../abilita/attacco-forte.md) 2 | Monoblos bianco: Guscio ×35<br>Monoblos bianco: Corno ×18<br>Monoblos bianco: Gemma ×3<br>Minerale di carbalite ×12 | 107.820 |
-| T5 | 541 | 3 | [Attacco forte](../abilita/attacco-forte.md) 2 | Monoblos bianco: Guscio ×50<br>Monoblos bianco: Corno ×30<br>Monoblos bianco: Gemma ×6<br>Minerale di carbalite ×20 | 227.060 |
+| T2 | 237 | 2 | [Attacco forte](../abilita/attacco-forte.md) 2 | Monoblos bianco: Guscio ×18<br>Monoblos bianco: Corno ×4 | 24.060 |
+| T3 | 348 | 2 | [Attacco forte](../abilita/attacco-forte.md) 3 | Monoblos bianco: Guscio ×25<br>Monoblos bianco: Corno ×10<br>Minerale di carbalite ×8 | 67.330 |
+| T4 | 428 | 2 | [Attacco forte](../abilita/attacco-forte.md) 3 | Monoblos bianco: Guscio ×35<br>Monoblos bianco: Corno ×18<br>Monoblos bianco: Gemma ×3<br>Minerale di carbalite ×12 | 107.820 |
+| T5 | 541 | 3 | [Attacco forte](../abilita/attacco-forte.md) 3<br>[Ripresa](../abilita/ripresa.md) 1 | Monoblos bianco: Guscio ×50<br>Monoblos bianco: Corno ×30<br>Monoblos bianco: Gemma ×6<br>Minerale di carbalite ×20 | 227.060 |
 
 ## Cotta Monoblos bianco
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 83 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Monoblos bianco: Guscio ×10 | 4.400 |
+| T1 | 83 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Monoblos bianco: Guscio ×10 | 4.400 |
 | T2 | 237 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Monoblos bianco: Guscio ×18<br>Monoblos bianco: Corno ×4 | 24.060 |
-| T3 | 348 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Monoblos bianco: Guscio ×25<br>Monoblos bianco: Corno ×10<br>Minerale di carbalite ×8 | 67.330 |
-| T4 | 428 | 3 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Monoblos bianco: Guscio ×35<br>Monoblos bianco: Corno ×18<br>Monoblos bianco: Gemma ×3<br>Minerale di carbalite ×12 | 107.820 |
-| T5 | 541 | 3 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | Monoblos bianco: Guscio ×50<br>Monoblos bianco: Corno ×30<br>Monoblos bianco: Gemma ×6<br>Minerale di carbalite ×20 | 227.060 |
+| T3 | 348 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | Monoblos bianco: Guscio ×25<br>Monoblos bianco: Corno ×10<br>Minerale di carbalite ×8 | 67.330 |
+| T4 | 428 | 3 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | Monoblos bianco: Guscio ×35<br>Monoblos bianco: Corno ×18<br>Monoblos bianco: Gemma ×3<br>Minerale di carbalite ×12 | 107.820 |
+| T5 | 541 | 3 | [Attacco perforante](../abilita/attacco-perforante.md) 3<br>[Stamina su](../abilita/stamina-su.md) 1 | Monoblos bianco: Guscio ×50<br>Monoblos bianco: Corno ×30<br>Monoblos bianco: Gemma ×6<br>Minerale di carbalite ×20 | 227.060 |
 
 ## Bracciali Monoblos bianco
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 83 | 1 | [Indebolito](../abilita/indebolito.md) 1 | Monoblos bianco: Guscio ×10 | 4.400 |
-| T2 | 237 | 1 | [Indebolito](../abilita/indebolito.md) 1 | Monoblos bianco: Guscio ×18<br>Monoblos bianco: Corno ×4 | 24.060 |
+| T2 | 237 | 1 | [Indebolito](../abilita/indebolito.md) 2 | Monoblos bianco: Guscio ×18<br>Monoblos bianco: Corno ×4 | 24.060 |
 | T3 | 348 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Monoblos bianco: Guscio ×25<br>Monoblos bianco: Corno ×10<br>Minerale di carbalite ×8 | 67.330 |
-| T4 | 428 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Monoblos bianco: Guscio ×35<br>Monoblos bianco: Corno ×18<br>Monoblos bianco: Gemma ×3<br>Minerale di carbalite ×12 | 107.820 |
-| T5 | 541 | 3 | [Indebolito](../abilita/indebolito.md) 2 | Monoblos bianco: Guscio ×50<br>Monoblos bianco: Corno ×30<br>Monoblos bianco: Gemma ×6<br>Minerale di carbalite ×20 | 227.060 |
+| T4 | 428 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Monoblos bianco: Guscio ×35<br>Monoblos bianco: Corno ×18<br>Monoblos bianco: Gemma ×3<br>Minerale di carbalite ×12 | 107.820 |
+| T5 | 541 | 3 | [Indebolito](../abilita/indebolito.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Monoblos bianco: Guscio ×50<br>Monoblos bianco: Corno ×30<br>Monoblos bianco: Gemma ×6<br>Minerale di carbalite ×20 | 227.060 |
 
 ## Spira Monoblos bianco
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 83 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Monoblos bianco: Guscio ×10 | 4.400 |
-| T2 | 237 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Monoblos bianco: Guscio ×18<br>Monoblos bianco: Corno ×4 | 24.060 |
-| T3 | 348 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Monoblos bianco: Guscio ×25<br>Monoblos bianco: Corno ×10<br>Minerale di carbalite ×8 | 67.330 |
-| T4 | 428 | 2 | [Bonus critico](../abilita/bonus-critico.md) 1 | Monoblos bianco: Guscio ×35<br>Monoblos bianco: Corno ×18<br>Monoblos bianco: Gemma ×3<br>Minerale di carbalite ×12 | 107.820 |
-| T5 | 541 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Monoblos bianco: Guscio ×50<br>Monoblos bianco: Corno ×30<br>Monoblos bianco: Gemma ×6<br>Minerale di carbalite ×20 | 227.060 |
+| T1 | 83 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Monoblos bianco: Guscio ×10 | 4.400 |
+| T2 | 237 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Monoblos bianco: Guscio ×18<br>Monoblos bianco: Corno ×4 | 24.060 |
+| T3 | 348 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Monoblos bianco: Guscio ×25<br>Monoblos bianco: Corno ×10<br>Minerale di carbalite ×8 | 67.330 |
+| T4 | 428 | 2 | [Punto debole](../abilita/punto-debole.md) 3 | Monoblos bianco: Guscio ×35<br>Monoblos bianco: Corno ×18<br>Monoblos bianco: Gemma ×3<br>Minerale di carbalite ×12 | 107.820 |
+| T5 | 541 | 2 | [Punto debole](../abilita/punto-debole.md) 3 | Monoblos bianco: Guscio ×50<br>Monoblos bianco: Corno ×30<br>Monoblos bianco: Gemma ×6<br>Minerale di carbalite ×20 | 227.060 |
 
 ## Schinieri Monoblos bianco
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 83 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Monoblos bianco: Guscio ×10 | 4.400 |
-| T2 | 237 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Monoblos bianco: Guscio ×18<br>Monoblos bianco: Corno ×4 | 24.060 |
-| T3 | 348 | 2 | [Instancabile](../abilita/instancabile.md) 1 | Monoblos bianco: Guscio ×25<br>Monoblos bianco: Corno ×10<br>Minerale di carbalite ×8 | 67.330 |
-| T4 | 428 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Monoblos bianco: Guscio ×35<br>Monoblos bianco: Corno ×18<br>Monoblos bianco: Gemma ×3<br>Minerale di carbalite ×12 | 107.820 |
-| T5 | 541 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Monoblos bianco: Guscio ×50<br>Monoblos bianco: Corno ×30<br>Monoblos bianco: Gemma ×6<br>Minerale di carbalite ×20 | 227.060 |
+| T1 | 83 | 1 | [Carica su](../abilita/carica-su.md) 1 | Monoblos bianco: Guscio ×10 | 4.400 |
+| T2 | 237 | 1 | [Carica su](../abilita/carica-su.md) 1 | Monoblos bianco: Guscio ×18<br>Monoblos bianco: Corno ×4 | 24.060 |
+| T3 | 348 | 2 | [Carica su](../abilita/carica-su.md) 1 | Monoblos bianco: Guscio ×25<br>Monoblos bianco: Corno ×10<br>Minerale di carbalite ×8 | 67.330 |
+| T4 | 428 | 2 | [Carica su](../abilita/carica-su.md) 1 | Monoblos bianco: Guscio ×35<br>Monoblos bianco: Corno ×18<br>Monoblos bianco: Gemma ×3<br>Minerale di carbalite ×12 | 107.820 |
+| T5 | 541 | 2 | [Carica su](../abilita/carica-su.md) 1 | Monoblos bianco: Guscio ×50<br>Monoblos bianco: Corno ×30<br>Monoblos bianco: Gemma ×6<br>Minerale di carbalite ×20 | 227.060 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

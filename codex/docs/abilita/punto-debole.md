@@ -16,16 +16,25 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Guanti (1 → 2) |
-| [Set Nargacuga](../armature/set-nargacuga.md) | B | Cinta (1 → 2) |
-| [Set Agnaktor](../armature/set-agnaktor.md) | B | Cinta (1 → 2) |
-| [Set Teostra](../armature/set-teostra.md) | B | Stivali (1 → 2) |
-| [Set Barioth](../armature/set-barioth.md) | B | Torso (1) |
-| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Cinta (1 → 2) |
-| [Set Valstrax](../armature/set-valstrax.md) | A | Cinta (1 → 2) |
-| [Set Akantor](../armature/set-akantor.md) | A | Cinta (1 → 2) |
-| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Elmo (1 → 2) |
-| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Torso (1) |
+| [Set Insetto Tuono](../armature/set-insetto-tuono.md) | D | Stivali (1 → 2) |
+| [Set Velocidrome](../armature/set-velocidrome.md) | D | Stivali (1 → 2) |
+| [Set Iodrome](../armature/set-iodrome.md) | D | Cinta (1 → 2) |
+| [Set Seltas](../armature/set-seltas.md) | C | Stivali (1 → 2) |
+| [Set Qurupeco](../armature/set-qurupeco.md) | C | Guanti (1) |
+| [Set Blangonga](../armature/set-blangonga.md) | C | Cinta (1 → 2) |
+| [Set Nerscylla](../armature/set-nerscylla.md) | C | Cinta (1 → 3) |
+| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Guanti (1 → 3) |
+| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Torso (1) |
+| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Stivali (1 → 3) |
+| [Set Diablos](../armature/set-diablos.md) | B | Cinta (1 → 3) |
+| [Set Najarala](../armature/set-najarala.md) | B | Guanti (1) |
+| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Stivali (1 → 3) |
+| [Set Seregios](../armature/set-seregios.md) | A | Stivali (1 → 3) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Cinta (1 → 3) |
+| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Cinta (1 → 3) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Torso (1 → 2) |
+| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Elmo (2 → 3) |
+| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Elmo (1) |
 
 ### Gemme
 

@@ -16,11 +16,11 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Gammoth](../armature/set-gammoth.md) | B | Guanti (1 → 2) |
-| [Set Gravios](../armature/set-gravios.md) | B | Guanti (1 → 2) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Guanti (1 → 2) |
-| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Guanti (1 → 2) |
-| [Set Ukanlos](../armature/set-ukanlos.md) | S | Guanti (1 → 2) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Guanti (1 → 3) |
+| [Set Gravios](../armature/set-gravios.md) | B | Guanti (1 → 3) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Guanti (1 → 3) |
+| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Guanti (1 → 3) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Guanti (1 → 3) |
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Torso (2 → 3) |
 | [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Torso (2 → 3) |
 

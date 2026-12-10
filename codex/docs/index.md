@@ -38,12 +38,12 @@ Le pagine con i dati sono generate direttamente dal database del bot, quindi son
 -   :material-star-four-points: **[Abilità](abilita/index.md)**
 
     ---
-    Le 78 abilità: cosa fanno a ogni livello e dove trovarle.
+    Le 80 abilità: cosa fanno a ogni livello e dove trovarle.
 
 -   :material-diamond-stone: **[Gemme](gemme/index.md)**
 
     ---
-    Le 106 gemme per fascia, con livello richiesto, materiali e prezzi.
+    Le 110 gemme per fascia, con livello richiesto, materiali e prezzi.
 
 -   :material-necklace: **[Talismani](talismani/index.md)**
 

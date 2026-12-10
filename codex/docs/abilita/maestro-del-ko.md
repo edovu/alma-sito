@@ -13,6 +13,8 @@ Martello: contatore ko −2 in più a ogni colpo; Corno: i colpi possono mandare
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Barroth](../armature/set-barroth.md) | C | Elmo (1) |
+| [Set Qurupeco](../armature/set-qurupeco.md) | C | Stivali (1) |
+| [Set Gobul](../armature/set-gobul.md) | C | Torso (1) |
 | [Set Uragaan](../armature/set-uragaan.md) | A | Torso (1) |
 
 ### Gemme

@@ -7,7 +7,7 @@ hide:
 
 **Rango:** D · **Tipo:** mostro grande · **Mostro:** [Velocidrome](../mostri/017-velocidrome.md) (grado 17)
 
-**Abilità con tutti i pezzi al T5:** [Occhio critico](../abilita/occhio-critico.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Difesa su](../abilita/difesa-su.md) 2, [Scherma](../abilita/scherma.md) 2, [Indebolito](../abilita/indebolito.md) 1
+**Abilità con tutti i pezzi al T5:** [Attacco su](../abilita/attacco-su.md) 3, [Occhio critico](../abilita/occhio-critico.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Incessante](../abilita/incessante.md) 2, [Punto debole](../abilita/punto-debole.md) 2
 
 ## Elmo Velocidrome
 
@@ -27,36 +27,36 @@ hide:
 | T2 | 195 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Velocidrome: Pelle ×18<br>Velocidrome: Scaglia ×4<br>Velociprey: Scaglia ×10 | 17.150 |
 | T3 | 318 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Velocidrome: Pelle ×25<br>Velocidrome: Scaglia ×10<br>Velociprey: Scaglia ×15<br>Minerale di ferro ×8 | 55.850 |
 | T4 | 406 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Velocidrome: Pelle ×35<br>Velocidrome: Scaglia ×18<br>Velocidrome: Gemma ×3<br>Velociprey: Scaglia ×25<br>Minerale di ferro ×12 | 94.750 |
-| T5 | 532 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Velocidrome: Pelle ×50<br>Velocidrome: Scaglia ×30<br>Velocidrome: Gemma ×6<br>Velociprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.090 |
+| T5 | 532 | 2 | [Attacco su](../abilita/attacco-su.md) 3 | Velocidrome: Pelle ×50<br>Velocidrome: Scaglia ×30<br>Velocidrome: Gemma ×6<br>Velociprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.090 |
 
 ## Bracciali Velocidrome
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 24 | — | [Difesa su](../abilita/difesa-su.md) 1 | Velocidrome: Pelle ×10<br>Velociprey: Scaglia ×6 | 580 |
-| T2 | 195 | — | [Difesa su](../abilita/difesa-su.md) 1 | Velocidrome: Pelle ×18<br>Velocidrome: Scaglia ×4<br>Velociprey: Scaglia ×10 | 17.150 |
-| T3 | 318 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Velocidrome: Pelle ×25<br>Velocidrome: Scaglia ×10<br>Velociprey: Scaglia ×15<br>Minerale di ferro ×8 | 55.850 |
-| T4 | 406 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Velocidrome: Pelle ×35<br>Velocidrome: Scaglia ×18<br>Velocidrome: Gemma ×3<br>Velociprey: Scaglia ×25<br>Minerale di ferro ×12 | 94.750 |
-| T5 | 532 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Velocidrome: Pelle ×50<br>Velocidrome: Scaglia ×30<br>Velocidrome: Gemma ×6<br>Velociprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.090 |
+| T1 | 24 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Velocidrome: Pelle ×10<br>Velociprey: Scaglia ×6 | 580 |
+| T2 | 195 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Velocidrome: Pelle ×18<br>Velocidrome: Scaglia ×4<br>Velociprey: Scaglia ×10 | 17.150 |
+| T3 | 318 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Velocidrome: Pelle ×25<br>Velocidrome: Scaglia ×10<br>Velociprey: Scaglia ×15<br>Minerale di ferro ×8 | 55.850 |
+| T4 | 406 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Velocidrome: Pelle ×35<br>Velocidrome: Scaglia ×18<br>Velocidrome: Gemma ×3<br>Velociprey: Scaglia ×25<br>Minerale di ferro ×12 | 94.750 |
+| T5 | 532 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Velocidrome: Pelle ×50<br>Velocidrome: Scaglia ×30<br>Velocidrome: Gemma ×6<br>Velociprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.090 |
 
 ## Spira Velocidrome
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 24 | — | [Indebolito](../abilita/indebolito.md) 1 | Velocidrome: Pelle ×10<br>Velociprey: Scaglia ×6 | 580 |
-| T2 | 195 | — | [Indebolito](../abilita/indebolito.md) 1 | Velocidrome: Pelle ×18<br>Velocidrome: Scaglia ×4<br>Velociprey: Scaglia ×10 | 17.150 |
-| T3 | 318 | — | [Indebolito](../abilita/indebolito.md) 1 | Velocidrome: Pelle ×25<br>Velocidrome: Scaglia ×10<br>Velociprey: Scaglia ×15<br>Minerale di ferro ×8 | 55.850 |
-| T4 | 406 | 1 | [Indebolito](../abilita/indebolito.md) 1 | Velocidrome: Pelle ×35<br>Velocidrome: Scaglia ×18<br>Velocidrome: Gemma ×3<br>Velociprey: Scaglia ×25<br>Minerale di ferro ×12 | 94.750 |
-| T5 | 532 | 1 | [Indebolito](../abilita/indebolito.md) 1 | Velocidrome: Pelle ×50<br>Velocidrome: Scaglia ×30<br>Velocidrome: Gemma ×6<br>Velociprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.090 |
+| T1 | 24 | — | [Incessante](../abilita/incessante.md) 1 | Velocidrome: Pelle ×10<br>Velociprey: Scaglia ×6 | 580 |
+| T2 | 195 | — | [Incessante](../abilita/incessante.md) 1 | Velocidrome: Pelle ×18<br>Velocidrome: Scaglia ×4<br>Velociprey: Scaglia ×10 | 17.150 |
+| T3 | 318 | — | [Incessante](../abilita/incessante.md) 1 | Velocidrome: Pelle ×25<br>Velocidrome: Scaglia ×10<br>Velociprey: Scaglia ×15<br>Minerale di ferro ×8 | 55.850 |
+| T4 | 406 | 1 | [Incessante](../abilita/incessante.md) 1 | Velocidrome: Pelle ×35<br>Velocidrome: Scaglia ×18<br>Velocidrome: Gemma ×3<br>Velociprey: Scaglia ×25<br>Minerale di ferro ×12 | 94.750 |
+| T5 | 532 | 1 | [Incessante](../abilita/incessante.md) 2 | Velocidrome: Pelle ×50<br>Velocidrome: Scaglia ×30<br>Velocidrome: Gemma ×6<br>Velociprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.090 |
 
 ## Schinieri Velocidrome
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 24 | — | [Scherma](../abilita/scherma.md) 1 | Velocidrome: Pelle ×10<br>Velociprey: Scaglia ×6 | 580 |
-| T2 | 195 | — | [Scherma](../abilita/scherma.md) 1 | Velocidrome: Pelle ×18<br>Velocidrome: Scaglia ×4<br>Velociprey: Scaglia ×10 | 17.150 |
-| T3 | 318 | 1 | [Scherma](../abilita/scherma.md) 1 | Velocidrome: Pelle ×25<br>Velocidrome: Scaglia ×10<br>Velociprey: Scaglia ×15<br>Minerale di ferro ×8 | 55.850 |
-| T4 | 406 | 1 | [Scherma](../abilita/scherma.md) 1 | Velocidrome: Pelle ×35<br>Velocidrome: Scaglia ×18<br>Velocidrome: Gemma ×3<br>Velociprey: Scaglia ×25<br>Minerale di ferro ×12 | 94.750 |
-| T5 | 532 | 1 | [Scherma](../abilita/scherma.md) 2 | Velocidrome: Pelle ×50<br>Velocidrome: Scaglia ×30<br>Velocidrome: Gemma ×6<br>Velociprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.090 |
+| T1 | 24 | — | [Punto debole](../abilita/punto-debole.md) 1 | Velocidrome: Pelle ×10<br>Velociprey: Scaglia ×6 | 580 |
+| T2 | 195 | — | [Punto debole](../abilita/punto-debole.md) 1 | Velocidrome: Pelle ×18<br>Velocidrome: Scaglia ×4<br>Velociprey: Scaglia ×10 | 17.150 |
+| T3 | 318 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Velocidrome: Pelle ×25<br>Velocidrome: Scaglia ×10<br>Velociprey: Scaglia ×15<br>Minerale di ferro ×8 | 55.850 |
+| T4 | 406 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Velocidrome: Pelle ×35<br>Velocidrome: Scaglia ×18<br>Velocidrome: Gemma ×3<br>Velociprey: Scaglia ×25<br>Minerale di ferro ×12 | 94.750 |
+| T5 | 532 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Velocidrome: Pelle ×50<br>Velocidrome: Scaglia ×30<br>Velocidrome: Gemma ×6<br>Velociprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.090 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

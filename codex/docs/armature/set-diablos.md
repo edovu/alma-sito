@@ -16,47 +16,47 @@ hide:
 
     [Dettagli dell'abilità](../abilita/essenza-del-diablos.md)
 
-**Abilità con tutti i pezzi al T5:** [Attacco su](../abilita/attacco-su.md) 2, [Concentrazione](../abilita/concentrazione.md) 2, [Vita su](../abilita/vita-su.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Carica su](../abilita/carica-su.md) 1, [Difesa su](../abilita/difesa-su.md) 1
+**Abilità con tutti i pezzi al T5:** [Attacco su](../abilita/attacco-su.md) 3, [Punto debole](../abilita/punto-debole.md) 3, [Lupo solitario](../abilita/lupo-solitario.md) 3, [Concentrazione](../abilita/concentrazione.md) 2, [Carica su](../abilita/carica-su.md) 1, [Medicina](../abilita/medicina.md) 1, [Instancabile](../abilita/instancabile.md) 1
 
 ## Elmo Diablos
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 66 | 1 | [Carica su](../abilita/carica-su.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×10 | 3.120 |
-| T2 | 226 | 1 | [Carica su](../abilita/carica-su.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×18<br>Diablos: Coda ×4 | 21.990 |
-| T3 | 340 | 2 | [Carica su](../abilita/carica-su.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×25<br>Diablos: Coda ×10<br>Minerale di dragonite ×8 | 63.940 |
-| T4 | 421 | 2 | [Carica su](../abilita/carica-su.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×35<br>Diablos: Coda ×18<br>Diablos: Gemma ×3<br>Minerale di dragonite ×12 | 103.980 |
-| T5 | 538 | 2 | [Carica su](../abilita/carica-su.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×50<br>Diablos: Coda ×30<br>Diablos: Gemma ×6<br>Minerale di dragonite ×20 | 222.390 |
+| T2 | 226 | 1 | [Carica su](../abilita/carica-su.md) 1<br>[Medicina](../abilita/medicina.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×18<br>Diablos: Coda ×4 | 21.990 |
+| T3 | 340 | 2 | [Carica su](../abilita/carica-su.md) 1<br>[Medicina](../abilita/medicina.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×25<br>Diablos: Coda ×10<br>Minerale di dragonite ×8 | 63.940 |
+| T4 | 421 | 2 | [Carica su](../abilita/carica-su.md) 1<br>[Medicina](../abilita/medicina.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×35<br>Diablos: Coda ×18<br>Diablos: Gemma ×3<br>Minerale di dragonite ×12 | 103.980 |
+| T5 | 538 | 2 | [Carica su](../abilita/carica-su.md) 1<br>[Medicina](../abilita/medicina.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×50<br>Diablos: Coda ×30<br>Diablos: Gemma ×6<br>Minerale di dragonite ×20 | 222.390 |
 
 ## Cotta Diablos
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 66 | 1 | [Attacco su](../abilita/attacco-su.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×10 | 3.120 |
+| T1 | 66 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×10 | 3.120 |
 | T2 | 226 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×18<br>Diablos: Coda ×4 | 21.990 |
 | T3 | 340 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×25<br>Diablos: Coda ×10<br>Minerale di dragonite ×8 | 63.940 |
-| T4 | 421 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×35<br>Diablos: Coda ×18<br>Diablos: Gemma ×3<br>Minerale di dragonite ×12 | 103.980 |
-| T5 | 538 | 3 | [Attacco su](../abilita/attacco-su.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×50<br>Diablos: Coda ×30<br>Diablos: Gemma ×6<br>Minerale di dragonite ×20 | 222.390 |
+| T4 | 421 | 2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×35<br>Diablos: Coda ×18<br>Diablos: Gemma ×3<br>Minerale di dragonite ×12 | 103.980 |
+| T5 | 538 | 3 | [Attacco su](../abilita/attacco-su.md) 3<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×50<br>Diablos: Coda ×30<br>Diablos: Gemma ×6<br>Minerale di dragonite ×20 | 222.390 |
 
 ## Bracciali Diablos
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 66 | 1 | [Concentrazione](../abilita/concentrazione.md) 1 | Diablos: Guscio ×10 | 3.120 |
-| T2 | 226 | 1 | [Concentrazione](../abilita/concentrazione.md) 1 | Diablos: Guscio ×18<br>Diablos: Coda ×4 | 21.990 |
+| T2 | 226 | 1 | [Concentrazione](../abilita/concentrazione.md) 2 | Diablos: Guscio ×18<br>Diablos: Coda ×4 | 21.990 |
 | T3 | 340 | 1 | [Concentrazione](../abilita/concentrazione.md) 2 | Diablos: Guscio ×25<br>Diablos: Coda ×10<br>Minerale di dragonite ×8 | 63.940 |
-| T4 | 421 | 2 | [Concentrazione](../abilita/concentrazione.md) 2 | Diablos: Guscio ×35<br>Diablos: Coda ×18<br>Diablos: Gemma ×3<br>Minerale di dragonite ×12 | 103.980 |
-| T5 | 538 | 2 | [Concentrazione](../abilita/concentrazione.md) 2 | Diablos: Guscio ×50<br>Diablos: Coda ×30<br>Diablos: Gemma ×6<br>Minerale di dragonite ×20 | 222.390 |
+| T4 | 421 | 2 | [Concentrazione](../abilita/concentrazione.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Diablos: Guscio ×35<br>Diablos: Coda ×18<br>Diablos: Gemma ×3<br>Minerale di dragonite ×12 | 103.980 |
+| T5 | 538 | 2 | [Concentrazione](../abilita/concentrazione.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Diablos: Guscio ×50<br>Diablos: Coda ×30<br>Diablos: Gemma ×6<br>Minerale di dragonite ×20 | 222.390 |
 
 ## Spira Diablos
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 66 | — | [Vita su](../abilita/vita-su.md) 1 | Diablos: Guscio ×10 | 3.120 |
-| T2 | 226 | 1 | [Vita su](../abilita/vita-su.md) 1 | Diablos: Guscio ×18<br>Diablos: Coda ×4 | 21.990 |
-| T3 | 340 | 1 | [Vita su](../abilita/vita-su.md) 1 | Diablos: Guscio ×25<br>Diablos: Coda ×10<br>Minerale di dragonite ×8 | 63.940 |
-| T4 | 421 | 1 | [Vita su](../abilita/vita-su.md) 1 | Diablos: Guscio ×35<br>Diablos: Coda ×18<br>Diablos: Gemma ×3<br>Minerale di dragonite ×12 | 103.980 |
-| T5 | 538 | 2 | [Vita su](../abilita/vita-su.md) 2 | Diablos: Guscio ×50<br>Diablos: Coda ×30<br>Diablos: Gemma ×6<br>Minerale di dragonite ×20 | 222.390 |
+| T1 | 66 | — | [Punto debole](../abilita/punto-debole.md) 1 | Diablos: Guscio ×10 | 3.120 |
+| T2 | 226 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Diablos: Guscio ×18<br>Diablos: Coda ×4 | 21.990 |
+| T3 | 340 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Diablos: Guscio ×25<br>Diablos: Coda ×10<br>Minerale di dragonite ×8 | 63.940 |
+| T4 | 421 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Diablos: Guscio ×35<br>Diablos: Coda ×18<br>Diablos: Gemma ×3<br>Minerale di dragonite ×12 | 103.980 |
+| T5 | 538 | 2 | [Punto debole](../abilita/punto-debole.md) 3 | Diablos: Guscio ×50<br>Diablos: Coda ×30<br>Diablos: Gemma ×6<br>Minerale di dragonite ×20 | 222.390 |
 
 ## Schinieri Diablos
 
@@ -64,8 +64,8 @@ hide:
 |---|---|---|---|---|---|
 | T1 | 66 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Diablos: Guscio ×10 | 3.120 |
 | T2 | 226 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Diablos: Guscio ×18<br>Diablos: Coda ×4 | 21.990 |
-| T3 | 340 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Diablos: Guscio ×25<br>Diablos: Coda ×10<br>Minerale di dragonite ×8 | 63.940 |
+| T3 | 340 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Diablos: Guscio ×25<br>Diablos: Coda ×10<br>Minerale di dragonite ×8 | 63.940 |
 | T4 | 421 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Diablos: Guscio ×35<br>Diablos: Coda ×18<br>Diablos: Gemma ×3<br>Minerale di dragonite ×12 | 103.980 |
-| T5 | 538 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Diablos: Guscio ×50<br>Diablos: Coda ×30<br>Diablos: Gemma ×6<br>Minerale di dragonite ×20 | 222.390 |
+| T5 | 538 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 3 | Diablos: Guscio ×50<br>Diablos: Coda ×30<br>Diablos: Gemma ×6<br>Minerale di dragonite ×20 | 222.390 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

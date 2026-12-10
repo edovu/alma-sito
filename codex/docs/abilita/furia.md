@@ -16,11 +16,11 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Zinogre](../armature/set-zinogre.md) | B | Guanti (1 → 2) |
-| [Set Rajang](../armature/set-rajang.md) | A | Elmo (1 → 2) |
-| [Set Deviljho](../armature/set-deviljho.md) | A | Guanti (1 → 2) |
-| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Elmo (1 → 2) |
-| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Guanti (1 → 2) |
+| [Set Zinogre](../armature/set-zinogre.md) | B | Guanti (1 → 3) |
+| [Set Rajang](../armature/set-rajang.md) | A | Elmo (1 → 3) |
+| [Set Deviljho](../armature/set-deviljho.md) | A | Guanti (1 → 3) |
+| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Elmo (2 → 3) |
+| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Guanti (1 → 3) |
 
 ### Gemme
 

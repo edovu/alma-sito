@@ -18,18 +18,19 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Cephadrome](../armature/set-cephadrome.md) | C | Torso (1 → 2) |
-| [Set Seltas](../armature/set-seltas.md) | C | Torso (1 → 2) |
-| [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Elmo (1 → 2) |
-| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Cinta (1 → 2) |
-| [Set Monoblos](../armature/set-monoblos.md) | C | Elmo (1 → 2) |
-| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Torso (1 → 2) |
-| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Elmo (1 → 2) |
-| [Set Agnaktor](../armature/set-agnaktor.md) | B | Torso (1 → 2) |
-| [Set Glavenus](../armature/set-glavenus.md) | B | Torso (1 → 2) |
-| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Torso (1 → 2) |
-| [Set Akantor](../armature/set-akantor.md) | A | Elmo (1 → 2) |
-| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Torso (1) |
+| [Set Cephadrome](../armature/set-cephadrome.md) | C | Torso (1 → 3) |
+| [Set Seltas](../armature/set-seltas.md) | C | Torso (1 → 3) |
+| [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Elmo (1 → 3) |
+| [Set Monoblos](../armature/set-monoblos.md) | C | Elmo (1 → 3) |
+| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Torso (1 → 3) |
+| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Elmo (1 → 3) |
+| [Set Agnaktor](../armature/set-agnaktor.md) | B | Torso (2 → 3) |
+| [Set Glavenus](../armature/set-glavenus.md) | B | Torso (2 → 3) |
+| [Set Gore Magala](../armature/set-gore-magala.md) | A | Cinta (1 → 3) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Torso (2 → 3) |
+| [Set Akantor](../armature/set-akantor.md) | A | Elmo (1 → 3) |
+| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Stivali (1 → 3) |
+| [Set Nakarkos](../armature/set-nakarkos.md) | S | Stivali (1 → 3) |
 
 ### Gemme
 

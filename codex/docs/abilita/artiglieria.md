@@ -16,12 +16,12 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Torso (1 → 2) |
-| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Torso (1 → 2) |
-| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Torso (1 → 2) |
-| [Set Gravios](../armature/set-gravios.md) | B | Elmo (1 → 2) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Torso (1 → 2) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Elmo (1 → 2) |
+| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Torso (1 → 3) |
+| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Torso (1 → 3) |
+| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Torso (2 → 3) |
+| [Set Gravios](../armature/set-gravios.md) | B | Elmo (1 → 3) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Torso (2 → 3) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Elmo (2 → 3) |
 
 ### Gemme
 

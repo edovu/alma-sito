@@ -7,17 +7,17 @@ hide:
 
 **Rango:** C · **Tipo:** mostro grande · **Mostro:** [Tetsucabra](../mostri/032-tetsucabra.md) (grado 32)
 
-**Abilità con tutti i pezzi al T5:** [Difesa su](../abilita/difesa-su.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Concentrazione](../abilita/concentrazione.md) 2, [Scherma](../abilita/scherma.md) 2, [Bonus critico](../abilita/bonus-critico.md) 1, [Carica su](../abilita/carica-su.md) 1
+**Abilità con tutti i pezzi al T5:** [Difesa su](../abilita/difesa-su.md) 3, [Attacco su](../abilita/attacco-su.md) 3, [Lupo solitario](../abilita/lupo-solitario.md) 3, [Concentrazione](../abilita/concentrazione.md) 2, [Colpo doppio](../abilita/colpo-doppio.md) 1, [Carica su](../abilita/carica-su.md) 1
 
 ## Elmo Tetsucabra
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 38 | — | [Difesa su](../abilita/difesa-su.md) 1 | Tetsucabra: Pelle ×10 | 1.320 |
-| T2 | 206 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Tetsucabra: Pelle ×18<br>Tetsucabra: Zanna ×4 | 18.760 |
+| T2 | 206 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Tetsucabra: Pelle ×18<br>Tetsucabra: Zanna ×4 | 18.760 |
 | T3 | 325 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Tetsucabra: Pelle ×25<br>Tetsucabra: Zanna ×10<br>Minerale di machalite ×8 | 58.580 |
-| T4 | 411 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Tetsucabra: Pelle ×35<br>Tetsucabra: Zanna ×18<br>Tetsucabra: Gemma ×3<br>Minerale di machalite ×12 | 97.870 |
-| T5 | 534 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Tetsucabra: Pelle ×50<br>Tetsucabra: Zanna ×30<br>Tetsucabra: Gemma ×6<br>Minerale di machalite ×20 | 214.930 |
+| T4 | 411 | 2 | [Difesa su](../abilita/difesa-su.md) 3 | Tetsucabra: Pelle ×35<br>Tetsucabra: Zanna ×18<br>Tetsucabra: Gemma ×3<br>Minerale di machalite ×12 | 97.870 |
+| T5 | 534 | 2 | [Difesa su](../abilita/difesa-su.md) 3 | Tetsucabra: Pelle ×50<br>Tetsucabra: Zanna ×30<br>Tetsucabra: Gemma ×6<br>Minerale di machalite ×20 | 214.930 |
 
 ## Cotta Tetsucabra
 
@@ -26,8 +26,8 @@ hide:
 | T1 | 38 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Tetsucabra: Pelle ×10 | 1.320 |
 | T2 | 206 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Tetsucabra: Pelle ×18<br>Tetsucabra: Zanna ×4 | 18.760 |
 | T3 | 325 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Tetsucabra: Pelle ×25<br>Tetsucabra: Zanna ×10<br>Minerale di machalite ×8 | 58.580 |
-| T4 | 411 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Tetsucabra: Pelle ×35<br>Tetsucabra: Zanna ×18<br>Tetsucabra: Gemma ×3<br>Minerale di machalite ×12 | 97.870 |
-| T5 | 534 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Tetsucabra: Pelle ×50<br>Tetsucabra: Zanna ×30<br>Tetsucabra: Gemma ×6<br>Minerale di machalite ×20 | 214.930 |
+| T4 | 411 | 2 | [Attacco su](../abilita/attacco-su.md) 3 | Tetsucabra: Pelle ×35<br>Tetsucabra: Zanna ×18<br>Tetsucabra: Gemma ×3<br>Minerale di machalite ×12 | 97.870 |
+| T5 | 534 | 2 | [Attacco su](../abilita/attacco-su.md) 3 | Tetsucabra: Pelle ×50<br>Tetsucabra: Zanna ×30<br>Tetsucabra: Gemma ×6<br>Minerale di machalite ×20 | 214.930 |
 
 ## Bracciali Tetsucabra
 
@@ -35,11 +35,21 @@ hide:
 |---|---|---|---|---|---|
 | T1 | 38 | — | [Concentrazione](../abilita/concentrazione.md) 1 | Tetsucabra: Pelle ×10 | 1.320 |
 | T2 | 206 | 1 | [Concentrazione](../abilita/concentrazione.md) 1 | Tetsucabra: Pelle ×18<br>Tetsucabra: Zanna ×4 | 18.760 |
-| T3 | 325 | 1 | [Concentrazione](../abilita/concentrazione.md) 1 | Tetsucabra: Pelle ×25<br>Tetsucabra: Zanna ×10<br>Minerale di machalite ×8 | 58.580 |
+| T3 | 325 | 1 | [Concentrazione](../abilita/concentrazione.md) 2 | Tetsucabra: Pelle ×25<br>Tetsucabra: Zanna ×10<br>Minerale di machalite ×8 | 58.580 |
 | T4 | 411 | 1 | [Concentrazione](../abilita/concentrazione.md) 2 | Tetsucabra: Pelle ×35<br>Tetsucabra: Zanna ×18<br>Tetsucabra: Gemma ×3<br>Minerale di machalite ×12 | 97.870 |
-| T5 | 534 | 2 | [Concentrazione](../abilita/concentrazione.md) 2 | Tetsucabra: Pelle ×50<br>Tetsucabra: Zanna ×30<br>Tetsucabra: Gemma ×6<br>Minerale di machalite ×20 | 214.930 |
+| T5 | 534 | 2 | [Concentrazione](../abilita/concentrazione.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Tetsucabra: Pelle ×50<br>Tetsucabra: Zanna ×30<br>Tetsucabra: Gemma ×6<br>Minerale di machalite ×20 | 214.930 |
 
 ## Spira Tetsucabra
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 38 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Tetsucabra: Pelle ×10 | 1.320 |
+| T2 | 206 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Tetsucabra: Pelle ×18<br>Tetsucabra: Zanna ×4 | 18.760 |
+| T3 | 325 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Tetsucabra: Pelle ×25<br>Tetsucabra: Zanna ×10<br>Minerale di machalite ×8 | 58.580 |
+| T4 | 411 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Tetsucabra: Pelle ×35<br>Tetsucabra: Zanna ×18<br>Tetsucabra: Gemma ×3<br>Minerale di machalite ×12 | 97.870 |
+| T5 | 534 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 3 | Tetsucabra: Pelle ×50<br>Tetsucabra: Zanna ×30<br>Tetsucabra: Gemma ×6<br>Minerale di machalite ×20 | 214.930 |
+
+## Schinieri Tetsucabra
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
@@ -47,16 +57,6 @@ hide:
 | T2 | 206 | — | [Carica su](../abilita/carica-su.md) 1 | Tetsucabra: Pelle ×18<br>Tetsucabra: Zanna ×4 | 18.760 |
 | T3 | 325 | 1 | [Carica su](../abilita/carica-su.md) 1 | Tetsucabra: Pelle ×25<br>Tetsucabra: Zanna ×10<br>Minerale di machalite ×8 | 58.580 |
 | T4 | 411 | 1 | [Carica su](../abilita/carica-su.md) 1 | Tetsucabra: Pelle ×35<br>Tetsucabra: Zanna ×18<br>Tetsucabra: Gemma ×3<br>Minerale di machalite ×12 | 97.870 |
-| T5 | 534 | 1 | [Carica su](../abilita/carica-su.md) 1 | Tetsucabra: Pelle ×50<br>Tetsucabra: Zanna ×30<br>Tetsucabra: Gemma ×6<br>Minerale di machalite ×20 | 214.930 |
-
-## Schinieri Tetsucabra
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 38 | — | [Scherma](../abilita/scherma.md) 1 | Tetsucabra: Pelle ×10 | 1.320 |
-| T2 | 206 | — | [Scherma](../abilita/scherma.md) 1 | Tetsucabra: Pelle ×18<br>Tetsucabra: Zanna ×4 | 18.760 |
-| T3 | 325 | 1 | [Scherma](../abilita/scherma.md) 1 | Tetsucabra: Pelle ×25<br>Tetsucabra: Zanna ×10<br>Minerale di machalite ×8 | 58.580 |
-| T4 | 411 | 1 | [Scherma](../abilita/scherma.md) 1 | Tetsucabra: Pelle ×35<br>Tetsucabra: Zanna ×18<br>Tetsucabra: Gemma ×3<br>Minerale di machalite ×12 | 97.870 |
-| T5 | 534 | 2 | [Scherma](../abilita/scherma.md) 2 | Tetsucabra: Pelle ×50<br>Tetsucabra: Zanna ×30<br>Tetsucabra: Gemma ×6<br>Minerale di machalite ×20 | 214.930 |
+| T5 | 534 | 2 | [Carica su](../abilita/carica-su.md) 1 | Tetsucabra: Pelle ×50<br>Tetsucabra: Zanna ×30<br>Tetsucabra: Gemma ×6<br>Minerale di machalite ×20 | 214.930 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

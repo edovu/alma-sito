@@ -16,10 +16,10 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Chameleos](../armature/set-chameleos.md) | B | Guanti (1 → 2) |
-| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Elmo (1 → 2) |
-| [Set Lunastra](../armature/set-lunastra.md) | A | Elmo (1 → 2) |
-| [Set Alatreon](../armature/set-alatreon.md) | S | Guanti (1 → 2) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Guanti (1 → 3) |
+| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Elmo (1 → 3) |
+| [Set Lunastra](../armature/set-lunastra.md) | A | Elmo (1 → 3) |
+| [Set Alatreon](../armature/set-alatreon.md) | S | Guanti (1 → 3) |
 
 ### Gemme
 

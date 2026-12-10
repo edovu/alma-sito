@@ -12,11 +12,17 @@ Moltiplicatori dei roll +0.2 (Spadone) / +0.15 (Martello).
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Barroth](../armature/set-barroth.md) | C | Cinta (1) |
-| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Cinta (1) |
+| [Set Barroth](../armature/set-barroth.md) | C | Stivali (1) |
+| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Stivali (1) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Guanti (1) |
 | [Set Diablos](../armature/set-diablos.md) | B | Elmo (1) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Stivali (1) |
+| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Guanti (1) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Stivali (1) |
 | [Set Uragaan](../armature/set-uragaan.md) | A | Stivali (1) |
+| [Set Akantor](../armature/set-akantor.md) | A | Stivali (1) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Stivali (1) |
+| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Stivali (1) |
 
 ### Gemme
 

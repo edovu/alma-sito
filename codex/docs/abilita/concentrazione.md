@@ -17,6 +17,7 @@
 |---|---|---|
 | [Set Barroth](../armature/set-barroth.md) | C | Guanti (1 → 2) |
 | [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Guanti (1 → 2) |
+| [Set Monoblos](../armature/set-monoblos.md) | C | Torso (1) |
 | [Set Diablos](../armature/set-diablos.md) | B | Guanti (1 → 2) |
 | [Set Uragaan](../armature/set-uragaan.md) | A | Elmo (1 → 2) |
 

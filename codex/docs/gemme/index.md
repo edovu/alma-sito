@@ -1,6 +1,6 @@
 # Gemme
 
-Ci sono **106 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli **slot** di armi, pezzi di armatura e talismani.
+Ci sono **110 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli **slot** di armi, pezzi di armatura e talismani.
 
 ## Come funzionano
 
@@ -17,9 +17,9 @@ Ci sono **106 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli 
 
 | Fascia | Gemme | Quando |
 |---|---|---|
-| [Fascia base](#fascia-base) | 35 | le gemme più semplici: la I dal livello 60, la II dal livello 300 |
+| [Fascia base](#fascia-base) | 37 | le gemme più semplici: la I dal livello 60, la II dal livello 300 |
 | [Fascia media](#fascia-media) | 17 | la I dal livello 120, la II dal livello 300 |
-| [Fascia alta](#fascia-alta) | 15 | le abilità più forti: la I dal livello 200, la II dal livello 350 |
+| [Fascia alta](#fascia-alta) | 17 | le abilità più forti: la I dal livello 200, la II dal livello 350 |
 | [Gemme delle abilità combinate](#gemme-delle-abilita-combinate) | 19 | la I dal livello 100, la II dal livello 200; danno livelli di più abilità insieme |
 | [Gemme essenza](#gemme-essenza) | 20 | dal livello 300; contano come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati (almeno 2) |
 
@@ -60,6 +60,8 @@ Ci sono **106 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli 
 | Gemma Recupero I | [Recupero](../abilita/recupero.md) | 1 | 60 | Gioiello suiko ×3<br>Ludroth Reale: Scaglia ×15 | 20.200 | 910 |
 | Gemma Recupero II | [Recupero](../abilita/recupero.md) | 2 | 300 | Gemma Recupero I ×1<br>Gioiello scorrisangue ×5<br>Mizutsune: Scaglia ×20<br>Mizutsune: Gemma ×5 | 833.600 | 6.000 |
 | Gemma Ricerca dello status I | [Ricerca dello status](../abilita/ricerca-dello-status.md) | 1 | 60 | Gioiello suiko ×3<br>Khezu: Fluido ×15 | 20.200 | 910 |
+| Gemma Ripresa I | [Ripresa](../abilita/ripresa.md) | 1 | 60 | Gioiello suiko ×3<br>Nerscylla: Carapace ×15 | 20.200 | 910 |
+| Gemma Ripresa II | [Ripresa](../abilita/ripresa.md) | 2 | 300 | Gemma Ripresa I ×1<br>Gioiello scorrisangue ×5<br>Lagiacrus: Artiglio ×20<br>Lagiacrus: Gemma ×5 | 833.600 | 6.000 |
 | Gemma Status up I | [Status up](../abilita/status-up.md) | 1 | 60 | Gioiello suiko ×3<br>Gypceros: Pelle ×15 | 20.200 | 910 |
 | Gemma Status up II | [Status up](../abilita/status-up.md) | 2 | 300 | Gemma Status up I ×1<br>Gioiello scorrisangue ×5<br>Brachydios: Melma ×20<br>Brachydios: Gemma ×5 | 833.600 | 6.000 |
 | Gemma Vita su I | [Vita su](../abilita/vita-su.md) | 1 | 60 | Gioiello suiko ×3<br>Bulldrome: Zanna ×15 | 20.200 | 910 |
@@ -110,6 +112,8 @@ Ci sono **106 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli 
 | Gemma Punto debole II | [Punto debole](../abilita/punto-debole.md) | 2 | 350 | Gemma Punto debole I ×1<br>Gioiello lapislazuli ×5<br>Ukanlos: Zanna ×25<br>Ukanlos: Gemma ×8 | 1.188.500 | 7.400 |
 | Gemma Stamina su I | [Stamina su](../abilita/stamina-su.md) | 1 | 200 | Gioiello lucedisol ×3<br>Plesioth: Scaglia ×30<br>Plesioth: Pinna ×10 | 128.500 | 2.300 |
 | Gemma Stamina su II | [Stamina su](../abilita/stamina-su.md) | 2 | 350 | Gemma Stamina su I ×1<br>Gioiello lapislazuli ×5<br>Kushala Daora ruggine: Piastra ×25<br>Kushala Daora ruggine: Gemma ×8 | 1.188.500 | 7.400 |
+| Gemma Tutto per tutto I | [Tutto per tutto](../abilita/tutto-per-tutto.md) | 1 | 200 | Gioiello lucedisol ×3<br>Teostra: Scaglia ×30<br>Teostra: Criniera ×10 | 128.500 | 2.300 |
+| Gemma Tutto per tutto II | [Tutto per tutto](../abilita/tutto-per-tutto.md) | 2 | 350 | Gemma Tutto per tutto I ×1<br>Gioiello lapislazuli ×5<br>Amatsu: Pleura ×25<br>Amatsu: Gemma ×8 | 1.188.500 | 7.400 |
 
 ## Gemme delle abilità combinate
 

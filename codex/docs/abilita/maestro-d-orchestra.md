@@ -13,6 +13,7 @@ Il corno attiva la melodia potenziata (boost) invece di quella normale.
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Qurupeco](../armature/set-qurupeco.md) | C | Elmo (1) |
+| [Set Gobul](../armature/set-gobul.md) | C | Stivali (1) |
 
 ### Gemme
 

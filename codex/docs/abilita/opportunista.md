@@ -18,14 +18,21 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Blangonga](../armature/set-blangonga.md) | C | Guanti (1 → 2) |
-| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Elmo (1 → 2) |
-| [Set Mizutsune](../armature/set-mizutsune.md) | B | Stivali (1 → 2) |
-| [Set Zinogre](../armature/set-zinogre.md) | B | Elmo (1 → 2) |
-| [Set Gore Magala](../armature/set-gore-magala.md) | A | Torso (1 → 2) |
-| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Elmo (1 → 2) |
-| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Torso (1) |
-| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Stivali (1 → 2) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Stivali (1 → 2) |
+| [Set Blangonga](../armature/set-blangonga.md) | C | Guanti (1 → 3) |
+| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Elmo (1 → 3) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Stivali (1 → 2) |
+| [Set Agnaktor](../armature/set-agnaktor.md) | B | Stivali (1 → 3) |
+| [Set Teostra](../armature/set-teostra.md) | B | Cinta (1 → 3) |
+| [Set Mizutsune](../armature/set-mizutsune.md) | B | Cinta (1 → 2) |
+| [Set Zinogre](../armature/set-zinogre.md) | B | Elmo (1 → 3) |
+| [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Stivali (1 → 3) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Cinta (1 → 3) |
+| [Set Gore Magala](../armature/set-gore-magala.md) | A | Torso (2 → 3) |
+| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Elmo (1 → 3) |
+| [Set Akantor](../armature/set-akantor.md) | A | Torso (1) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Cinta (1 → 3) |
+| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Cinta (1 → 3) |
 
 ### Gemme
 

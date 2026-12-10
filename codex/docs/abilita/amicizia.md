@@ -16,8 +16,8 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Torso (1 → 2) |
-| [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Torso (1 → 2) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Torso (1 → 3) |
+| [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Torso (2 → 3) |
 
 ### Gemme
 

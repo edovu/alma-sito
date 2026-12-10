@@ -8,11 +8,11 @@ I gioielli servono soprattutto per creare **gemme** e **talismani**. Si ottengon
 |---|---|---|---|---|
 | Spazzatura | 1 | Spedizione: [Foresta e Colline](../spedizioni/index.md#foresta-e-colline) | — | 37 |
 | Stoffa sinistra | 150 | Spedizione: [Torre antica](../spedizioni/index.md#torre-antica), [Santuario celeste](../spedizioni/index.md#santuario-celeste) | — | 260 |
-| Gioiello suiko | 60 | Spedizione: [Giungla](../spedizioni/index.md#giungla) | gemme (20), talismani (1) | 370 |
+| Gioiello suiko | 60 | Spedizione: [Giungla](../spedizioni/index.md#giungla) | gemme (21), talismani (1) | 370 |
 | Gioiello akito | 120 | Spedizione: [Vulcano](../spedizioni/index.md#vulcano) | gemme (20) | 870 |
-| Gioiello lucedisol | 150 | Spedizione: [Torre antica](../spedizioni/index.md#torre-antica) | gemme (17), talismani (1) | 2.000 |
-| Gioiello scorrisangue | 180 | Spedizione: [Crepaccio del drago](../spedizioni/index.md#crepaccio-del-drago), [Foresta antica](../spedizioni/index.md#foresta-antica) | gemme (22) | 3.700 |
-| Gioiello lapislazuli | 180 | Spedizione: [Crepaccio del drago](../spedizioni/index.md#crepaccio-del-drago), [Caverna di cristallo](../spedizioni/index.md#caverna-di-cristallo), [Santuario celeste](../spedizioni/index.md#santuario-celeste) | gemme (27), talismani (1) | 5.200 |
+| Gioiello lucedisol | 150 | Spedizione: [Torre antica](../spedizioni/index.md#torre-antica) | gemme (18), talismani (1) | 2.000 |
+| Gioiello scorrisangue | 180 | Spedizione: [Crepaccio del drago](../spedizioni/index.md#crepaccio-del-drago), [Foresta antica](../spedizioni/index.md#foresta-antica) | gemme (23) | 3.700 |
+| Gioiello lapislazuli | 180 | Spedizione: [Crepaccio del drago](../spedizioni/index.md#crepaccio-del-drago), [Caverna di cristallo](../spedizioni/index.md#caverna-di-cristallo), [Santuario celeste](../spedizioni/index.md#santuario-celeste) | gemme (28), talismani (1) | 5.200 |
 
 ## Box di gilda
 

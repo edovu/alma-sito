@@ -19,28 +19,24 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Pezzi Ioprey](../armature/pezzi-ioprey.md) | D | Guanti (1 → 3) |
-| [Set Hornetaur](../armature/set-hornetaur.md) | D | Stivali (1 → 2) |
-| [Set Bulldrome](../armature/set-bulldrome.md) | D | Cinta (1) |
-| [Set Barroth](../armature/set-barroth.md) | C | Stivali (1 → 2) |
-| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Torso (1) |
-| [Set Gypceros](../armature/set-gypceros.md) | C | Guanti (1 → 2) |
-| [Set Congalala](../armature/set-congalala.md) | C | Guanti (1 → 2) |
-| [Set Khezu](../armature/set-khezu.md) | C | Guanti (1 → 2) |
+| [Set Bulldrome](../armature/set-bulldrome.md) | D | Cinta (1 → 2) |
+| [Set Iodrome](../armature/set-iodrome.md) | D | Stivali (1 → 2) |
+| [Set Gypceros](../armature/set-gypceros.md) | C | Guanti (1 → 3) |
+| [Set Congalala](../armature/set-congalala.md) | C | Guanti (1 → 3) |
+| [Set Khezu](../armature/set-khezu.md) | C | Guanti (1 → 3) |
 | [Set Avidità](../armature/set-avidita.md) | C | Elmo (1 → 2) |
-| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Torso (1 → 2) |
-| [Set Plesioth](../armature/set-plesioth.md) | C | Elmo (1 → 2) |
-| [Set Basarios](../armature/set-basarios.md) | C | Cinta (1 → 2) |
-| [Set Lavasioth](../armature/set-lavasioth.md) | C | Stivali (1 → 2) |
+| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Torso (1 → 3) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Elmo (1 → 3) |
 | [Set Saggezza](../armature/set-saggezza.md) | C | Elmo (1 → 2) |
-| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Guanti (1 → 2) |
-| [Set Gammoth](../armature/set-gammoth.md) | B | Stivali (1 → 2) |
-| [Set Mizutsune](../armature/set-mizutsune.md) | B | Elmo (1 → 2) |
-| [Set Gravios](../armature/set-gravios.md) | B | Cinta (1 → 2) |
-| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Elmo (1 → 2) |
-| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Guanti (1 → 2) |
-| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Guanti (1 → 2) |
-| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Torso (1) |
-| [Set Deviljho](../armature/set-deviljho.md) | A | Torso (1 → 2) |
+| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Guanti (1 → 3) |
+| [Set Mizutsune](../armature/set-mizutsune.md) | B | Elmo (1 → 3) |
+| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Elmo (1 → 3) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Guanti (1 → 3) |
+| [Set Brachydios](../armature/set-brachydios.md) | A | Guanti (1) |
+| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Guanti (1 → 3) |
+| [Set Deviljho](../armature/set-deviljho.md) | A | Torso (2 → 3) |
+| [Set Nakarkos](../armature/set-nakarkos.md) | S | Guanti (1 → 2) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Guanti (1) |
 
 ### Gemme
 

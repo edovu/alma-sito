@@ -16,11 +16,12 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Elmo (1 → 2) |
-| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Torso (1 → 2) |
-| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Elmo (1 → 2) |
-| [Set Akantor](../armature/set-akantor.md) | A | Torso (1 → 2) |
-| [Set Ukanlos](../armature/set-ukanlos.md) | S | Elmo (1 → 2) |
+| [Set Monoblos](../armature/set-monoblos.md) | C | Stivali (1 → 3) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Elmo (1 → 3) |
+| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Torso (2 → 3) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Elmo (1 → 3) |
+| [Set Akantor](../armature/set-akantor.md) | A | Torso (2 → 3) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Elmo (2 → 3) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Torso (2 → 3) |
 
 ### Gemme

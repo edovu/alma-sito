@@ -1,6 +1,6 @@
 # Abilità
 
-Ci sono **78 abilità**. Si ottengono con i pezzi di armatura, le gemme e i talismani: i punti si sommano fino al livello massimo di ogni abilità.
+Ci sono **80 abilità**. Si ottengono con i pezzi di armatura, le gemme e i talismani: i punti si sommano fino al livello massimo di ogni abilità.
 
 | Termine | Significato |
 |---|---|
@@ -20,6 +20,7 @@ Ci sono **78 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 | [Attacco su](attacco-su.md) | 5 | tutte | armature, gemme, combinate |
 | [Colpo disarmato](colpo-disarmato.md) | 3 | disarmato | armature, gemme, combinate |
 | [Scherma](scherma.md) | 3 | tutte | armature, gemme |
+| [Tutto per tutto](tutto-per-tutto.md) | 3 | tutte | armature, gemme |
 
 ## Critico
 
@@ -61,6 +62,7 @@ Ci sono **78 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 | [Guardia](guardia.md) | 3 | tutte | armature, gemme |
 | [Instancabile](instancabile.md) | 5 | tutte | armature, gemme |
 | [Recupero](recupero.md) | 3 | tutte | armature, gemme |
+| [Ripresa](ripresa.md) | 3 | tutte | armature, gemme |
 | [Stamina su](stamina-su.md) | 2 | tutte | armature, gemme |
 | [Tenacia](tenacia.md) | 1 | tutte | armature |
 | [Vita su](vita-su.md) | 3 | tutte | armature, gemme, combinate |

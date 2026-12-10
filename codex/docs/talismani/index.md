@@ -80,9 +80,11 @@ Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità
 | [Punto debole](../abilita/punto-debole.md) | alta | 3 |
 | [Recupero](../abilita/recupero.md) | base | 3 |
 | [Ricerca dello status](../abilita/ricerca-dello-status.md) | base | 1 |
+| [Ripresa](../abilita/ripresa.md) | base | 3 |
 | [Scherma](../abilita/scherma.md) | media | 3 |
 | [Stamina su](../abilita/stamina-su.md) | alta | 2 |
 | [Status up](../abilita/status-up.md) | base | 3 |
+| [Tutto per tutto](../abilita/tutto-per-tutto.md) | alta | 3 |
 | [Vita su](../abilita/vita-su.md) | base | 3 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

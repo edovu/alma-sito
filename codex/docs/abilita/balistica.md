@@ -17,8 +17,10 @@
 |---|---|---|
 | [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Cinta (1 → 2) |
 | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Elmo (1 → 2) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Torso (1) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Stivali (1 → 2) |
+| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Cinta (1 → 2) |
+| [Set Gravios](../armature/set-gravios.md) | B | Cinta (1 → 2) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Cinta (1 → 2) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Cinta (1 → 2) |
 
 ### Gemme
 

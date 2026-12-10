@@ -18,18 +18,22 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Giadrome](../armature/set-giadrome.md) | D | Cinta (1) |
-| [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Torso (1 → 2) |
-| [Set Seltas](../armature/set-seltas.md) | C | Elmo (1 → 2) |
-| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Stivali (1 → 2) |
-| [Set Astalos](../armature/set-astalos.md) | B | Torso (1 → 2) |
-| [Set Zinogre](../armature/set-zinogre.md) | B | Torso (1 → 2) |
-| [Set Seregios](../armature/set-seregios.md) | A | Guanti (1 → 2) |
-| [Set Valstrax](../armature/set-valstrax.md) | A | Elmo (1) |
-| [Set Amatsu](../armature/set-amatsu.md) | A | Cinta (1 → 2) |
-| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Cinta (1 → 2) |
-| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Stivali (1 → 2) |
-| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Cinta (1 → 2) |
+| [Set Velocidrome](../armature/set-velocidrome.md) | D | Cinta (1 → 2) |
+| [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Torso (1 → 3) |
+| [Set Seltas](../armature/set-seltas.md) | C | Elmo (1 → 3) |
+| [Set Rathalos](../armature/set-rathalos.md) | C | Stivali (1 → 2) |
+| [Set Kirin](../armature/set-kirin.md) | C | Stivali (1 → 3) |
+| [Set Nargacuga](../armature/set-nargacuga.md) | B | Stivali (1 → 3) |
+| [Set Astalos](../armature/set-astalos.md) | B | Torso (2 → 3) |
+| [Set Barioth](../armature/set-barioth.md) | B | Cinta (1 → 3) |
+| [Set Zinogre](../armature/set-zinogre.md) | B | Torso (2 → 3) |
+| [Set Seregios](../armature/set-seregios.md) | A | Guanti (1 → 3) |
+| [Set Valstrax](../armature/set-valstrax.md) | A | Torso (1 → 2) |
+| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Stivali (1 → 3) |
+| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Torso (1) |
+| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Cinta (1 → 3) |
+| [Set Fatalis](../armature/set-fatalis.md) | S | Stivali (1 → 3) |
+| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Stivali (1 → 3) |
 
 ### Gemme
 

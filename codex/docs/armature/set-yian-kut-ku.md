@@ -7,17 +7,17 @@ hide:
 
 **Rango:** C · **Tipo:** mostro grande · **Mostro:** [Yian Kut-Ku](../mostri/022-yian-kut-ku.md) (grado 22)
 
-**Abilità con tutti i pezzi al T5:** [Occhio critico](../abilita/occhio-critico.md) 2, [Artiglieria](../abilita/artiglieria.md) 2, [Instancabile](../abilita/instancabile.md) 2, [Balistica](../abilita/balistica.md) 2, [Difesa su](../abilita/difesa-su.md) 2
+**Abilità con tutti i pezzi al T5:** [Occhio critico](../abilita/occhio-critico.md) 3, [Artiglieria](../abilita/artiglieria.md) 3, [Instancabile](../abilita/instancabile.md) 3, [Balistica](../abilita/balistica.md) 2, [Cartucciera](../abilita/cartucciera.md) 2
 
 ## Elmo Yian Kut-Ku
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 29 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Yian Kut-Ku: Scaglia ×10 | 810 |
-| T2 | 199 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Yian Kut-Ku: Scaglia ×18<br>Yian Kut-Ku: Becco ×4 | 17.680 |
+| T2 | 199 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Yian Kut-Ku: Scaglia ×18<br>Yian Kut-Ku: Becco ×4 | 17.680 |
 | T3 | 320 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Yian Kut-Ku: Scaglia ×25<br>Yian Kut-Ku: Becco ×10<br>Minerale di machalite ×8 | 56.750 |
 | T4 | 408 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Yian Kut-Ku: Scaglia ×35<br>Yian Kut-Ku: Becco ×18<br>Yian Kut-Ku: Gemma ×3<br>Minerale di machalite ×12 | 95.790 |
-| T5 | 532 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Yian Kut-Ku: Scaglia ×50<br>Yian Kut-Ku: Becco ×30<br>Yian Kut-Ku: Gemma ×6<br>Minerale di machalite ×20 | 212.370 |
+| T5 | 532 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3 | Yian Kut-Ku: Scaglia ×50<br>Yian Kut-Ku: Becco ×30<br>Yian Kut-Ku: Gemma ×6<br>Minerale di machalite ×20 | 212.370 |
 
 ## Cotta Yian Kut-Ku
 
@@ -26,8 +26,8 @@ hide:
 | T1 | 29 | 1 | [Artiglieria](../abilita/artiglieria.md) 1 | Yian Kut-Ku: Scaglia ×10 | 810 |
 | T2 | 199 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | Yian Kut-Ku: Scaglia ×18<br>Yian Kut-Ku: Becco ×4 | 17.680 |
 | T3 | 320 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | Yian Kut-Ku: Scaglia ×25<br>Yian Kut-Ku: Becco ×10<br>Minerale di machalite ×8 | 56.750 |
-| T4 | 408 | 2 | [Artiglieria](../abilita/artiglieria.md) 2 | Yian Kut-Ku: Scaglia ×35<br>Yian Kut-Ku: Becco ×18<br>Yian Kut-Ku: Gemma ×3<br>Minerale di machalite ×12 | 95.790 |
-| T5 | 532 | 2 | [Artiglieria](../abilita/artiglieria.md) 2 | Yian Kut-Ku: Scaglia ×50<br>Yian Kut-Ku: Becco ×30<br>Yian Kut-Ku: Gemma ×6<br>Minerale di machalite ×20 | 212.370 |
+| T4 | 408 | 2 | [Artiglieria](../abilita/artiglieria.md) 3 | Yian Kut-Ku: Scaglia ×35<br>Yian Kut-Ku: Becco ×18<br>Yian Kut-Ku: Gemma ×3<br>Minerale di machalite ×12 | 95.790 |
+| T5 | 532 | 2 | [Artiglieria](../abilita/artiglieria.md) 3 | Yian Kut-Ku: Scaglia ×50<br>Yian Kut-Ku: Becco ×30<br>Yian Kut-Ku: Gemma ×6<br>Minerale di machalite ×20 | 212.370 |
 
 ## Bracciali Yian Kut-Ku
 
@@ -35,9 +35,9 @@ hide:
 |---|---|---|---|---|---|
 | T1 | 29 | — | [Instancabile](../abilita/instancabile.md) 1 | Yian Kut-Ku: Scaglia ×10 | 810 |
 | T2 | 199 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Yian Kut-Ku: Scaglia ×18<br>Yian Kut-Ku: Becco ×4 | 17.680 |
-| T3 | 320 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Yian Kut-Ku: Scaglia ×25<br>Yian Kut-Ku: Becco ×10<br>Minerale di machalite ×8 | 56.750 |
+| T3 | 320 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Yian Kut-Ku: Scaglia ×25<br>Yian Kut-Ku: Becco ×10<br>Minerale di machalite ×8 | 56.750 |
 | T4 | 408 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Yian Kut-Ku: Scaglia ×35<br>Yian Kut-Ku: Becco ×18<br>Yian Kut-Ku: Gemma ×3<br>Minerale di machalite ×12 | 95.790 |
-| T5 | 532 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Yian Kut-Ku: Scaglia ×50<br>Yian Kut-Ku: Becco ×30<br>Yian Kut-Ku: Gemma ×6<br>Minerale di machalite ×20 | 212.370 |
+| T5 | 532 | 2 | [Instancabile](../abilita/instancabile.md) 3 | Yian Kut-Ku: Scaglia ×50<br>Yian Kut-Ku: Becco ×30<br>Yian Kut-Ku: Gemma ×6<br>Minerale di machalite ×20 | 212.370 |
 
 ## Spira Yian Kut-Ku
 
@@ -46,17 +46,17 @@ hide:
 | T1 | 29 | — | [Balistica](../abilita/balistica.md) 1 | Yian Kut-Ku: Scaglia ×10 | 810 |
 | T2 | 199 | — | [Balistica](../abilita/balistica.md) 1 | Yian Kut-Ku: Scaglia ×18<br>Yian Kut-Ku: Becco ×4 | 17.680 |
 | T3 | 320 | 1 | [Balistica](../abilita/balistica.md) 1 | Yian Kut-Ku: Scaglia ×25<br>Yian Kut-Ku: Becco ×10<br>Minerale di machalite ×8 | 56.750 |
-| T4 | 408 | 1 | [Balistica](../abilita/balistica.md) 1 | Yian Kut-Ku: Scaglia ×35<br>Yian Kut-Ku: Becco ×18<br>Yian Kut-Ku: Gemma ×3<br>Minerale di machalite ×12 | 95.790 |
+| T4 | 408 | 1 | [Balistica](../abilita/balistica.md) 2 | Yian Kut-Ku: Scaglia ×35<br>Yian Kut-Ku: Becco ×18<br>Yian Kut-Ku: Gemma ×3<br>Minerale di machalite ×12 | 95.790 |
 | T5 | 532 | 1 | [Balistica](../abilita/balistica.md) 2 | Yian Kut-Ku: Scaglia ×50<br>Yian Kut-Ku: Becco ×30<br>Yian Kut-Ku: Gemma ×6<br>Minerale di machalite ×20 | 212.370 |
 
 ## Schinieri Yian Kut-Ku
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 29 | — | [Difesa su](../abilita/difesa-su.md) 1 | Yian Kut-Ku: Scaglia ×10 | 810 |
-| T2 | 199 | — | [Difesa su](../abilita/difesa-su.md) 1 | Yian Kut-Ku: Scaglia ×18<br>Yian Kut-Ku: Becco ×4 | 17.680 |
-| T3 | 320 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Yian Kut-Ku: Scaglia ×25<br>Yian Kut-Ku: Becco ×10<br>Minerale di machalite ×8 | 56.750 |
-| T4 | 408 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Yian Kut-Ku: Scaglia ×35<br>Yian Kut-Ku: Becco ×18<br>Yian Kut-Ku: Gemma ×3<br>Minerale di machalite ×12 | 95.790 |
-| T5 | 532 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Yian Kut-Ku: Scaglia ×50<br>Yian Kut-Ku: Becco ×30<br>Yian Kut-Ku: Gemma ×6<br>Minerale di machalite ×20 | 212.370 |
+| T1 | 29 | — | [Cartucciera](../abilita/cartucciera.md) 1 | Yian Kut-Ku: Scaglia ×10 | 810 |
+| T2 | 199 | — | [Cartucciera](../abilita/cartucciera.md) 1 | Yian Kut-Ku: Scaglia ×18<br>Yian Kut-Ku: Becco ×4 | 17.680 |
+| T3 | 320 | 1 | [Cartucciera](../abilita/cartucciera.md) 2 | Yian Kut-Ku: Scaglia ×25<br>Yian Kut-Ku: Becco ×10<br>Minerale di machalite ×8 | 56.750 |
+| T4 | 408 | 1 | [Cartucciera](../abilita/cartucciera.md) 2 | Yian Kut-Ku: Scaglia ×35<br>Yian Kut-Ku: Becco ×18<br>Yian Kut-Ku: Gemma ×3<br>Minerale di machalite ×12 | 95.790 |
+| T5 | 532 | 2 | [Cartucciera](../abilita/cartucciera.md) 2 | Yian Kut-Ku: Scaglia ×50<br>Yian Kut-Ku: Becco ×30<br>Yian Kut-Ku: Gemma ×6<br>Minerale di machalite ×20 | 212.370 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

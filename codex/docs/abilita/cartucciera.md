@@ -15,8 +15,12 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Stivali (1 → 2) |
 | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Guanti (1 → 2) |
+| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Stivali (1 → 2) |
+| [Set Gravios](../armature/set-gravios.md) | B | Stivali (1 → 2) |
 | [Set Gravios nero](../armature/set-gravios-nero.md) | A | Stivali (1 → 2) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Stivali (1 → 2) |
 
 ### Gemme
 

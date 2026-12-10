@@ -17,13 +17,13 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Pezzi Conga](../armature/pezzi-conga.md) | D | Guanti (1 → 3) |
-| [Set Congalala](../armature/set-congalala.md) | C | Torso (1 → 2) |
-| [Set Blangonga](../armature/set-blangonga.md) | C | Torso (1 → 2) |
-| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Torso (1 → 2) |
-| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Torso (1 → 2) |
-| [Set Rajang](../armature/set-rajang.md) | A | Guanti (1 → 2) |
-| [Set Brachydios](../armature/set-brachydios.md) | A | Elmo (1 → 2) |
-| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Guanti (1 → 2) |
+| [Set Congalala](../armature/set-congalala.md) | C | Torso (1 → 3) |
+| [Set Blangonga](../armature/set-blangonga.md) | C | Torso (1 → 3) |
+| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Torso (2 → 3) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Torso (2 → 3) |
+| [Set Rajang](../armature/set-rajang.md) | A | Guanti (1 → 3) |
+| [Set Brachydios](../armature/set-brachydios.md) | A | Elmo (1 → 3) |
+| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Guanti (1 → 3) |
 
 ### Gemme
 

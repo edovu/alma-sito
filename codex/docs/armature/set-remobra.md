@@ -7,7 +7,7 @@ hide:
 
 **Rango:** D · **Tipo:** iniziale · **Mostro:** [Remobra](../mostri/010-remobra.md) (grado 10)
 
-**Abilità con tutti i pezzi al T5:** [Lupo solitario](../abilita/lupo-solitario.md) 2, [Status up](../abilita/status-up.md) 2, [Scherma](../abilita/scherma.md) 2, [Vita su](../abilita/vita-su.md) 2, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1
+**Abilità con tutti i pezzi al T5:** [Lupo solitario](../abilita/lupo-solitario.md) 3, [Status up](../abilita/status-up.md) 3, [Medicina](../abilita/medicina.md) 2, [Pazienza](../abilita/pazienza.md) 1, [Guardia](../abilita/guardia.md) 1, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1
 
 ## Elmo Remobra
 
@@ -17,7 +17,7 @@ hide:
 | T2 | 190 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Remobra: Pelle ×18<br>Remobra: Zanna ×4<br>Erba ×10<br>Pietra ×10 | 16.400 |
 | T3 | 314 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Remobra: Pelle ×25<br>Remobra: Zanna ×10<br>Erba ×15<br>Pietra ×15 | 54.590 |
 | T4 | 403 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Remobra: Pelle ×35<br>Remobra: Zanna ×18<br>Remobra: Sacca velenosa ×3<br>Erba ×20<br>Pietra ×20 | 93.300 |
-| T5 | 530 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Remobra: Pelle ×50<br>Remobra: Zanna ×30<br>Remobra: Sacca velenosa ×6<br>Erba ×30<br>Pietra ×30 | 209.310 |
+| T5 | 530 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 3 | Remobra: Pelle ×50<br>Remobra: Zanna ×30<br>Remobra: Sacca velenosa ×6<br>Erba ×30<br>Pietra ×30 | 209.310 |
 
 ## Cotta Remobra
 
@@ -27,9 +27,29 @@ hide:
 | T2 | 190 | 1 | [Status up](../abilita/status-up.md) 2 | Remobra: Pelle ×18<br>Remobra: Zanna ×4<br>Erba ×10<br>Pietra ×10 | 16.400 |
 | T3 | 314 | 1 | [Status up](../abilita/status-up.md) 2 | Remobra: Pelle ×25<br>Remobra: Zanna ×10<br>Erba ×15<br>Pietra ×15 | 54.590 |
 | T4 | 403 | 2 | [Status up](../abilita/status-up.md) 2 | Remobra: Pelle ×35<br>Remobra: Zanna ×18<br>Remobra: Sacca velenosa ×3<br>Erba ×20<br>Pietra ×20 | 93.300 |
-| T5 | 530 | 2 | [Status up](../abilita/status-up.md) 2 | Remobra: Pelle ×50<br>Remobra: Zanna ×30<br>Remobra: Sacca velenosa ×6<br>Erba ×30<br>Pietra ×30 | 209.310 |
+| T5 | 530 | 2 | [Status up](../abilita/status-up.md) 3 | Remobra: Pelle ×50<br>Remobra: Zanna ×30<br>Remobra: Sacca velenosa ×6<br>Erba ×30<br>Pietra ×30 | 209.310 |
 
 ## Bracciali Remobra
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 16 | — | [Pazienza](../abilita/pazienza.md) 1 | Remobra: Pelle ×10<br>Erba ×6<br>Pietra ×6 | 300 |
+| T2 | 190 | — | [Pazienza](../abilita/pazienza.md) 1 | Remobra: Pelle ×18<br>Remobra: Zanna ×4<br>Erba ×10<br>Pietra ×10 | 16.400 |
+| T3 | 314 | 1 | [Pazienza](../abilita/pazienza.md) 1<br>[Guardia](../abilita/guardia.md) 1 | Remobra: Pelle ×25<br>Remobra: Zanna ×10<br>Erba ×15<br>Pietra ×15 | 54.590 |
+| T4 | 403 | 1 | [Pazienza](../abilita/pazienza.md) 1<br>[Guardia](../abilita/guardia.md) 1 | Remobra: Pelle ×35<br>Remobra: Zanna ×18<br>Remobra: Sacca velenosa ×3<br>Erba ×20<br>Pietra ×20 | 93.300 |
+| T5 | 530 | 2 | [Pazienza](../abilita/pazienza.md) 1<br>[Guardia](../abilita/guardia.md) 1 | Remobra: Pelle ×50<br>Remobra: Zanna ×30<br>Remobra: Sacca velenosa ×6<br>Erba ×30<br>Pietra ×30 | 209.310 |
+
+## Spira Remobra
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 16 | — | [Medicina](../abilita/medicina.md) 1 | Remobra: Pelle ×10<br>Erba ×6<br>Pietra ×6 | 300 |
+| T2 | 190 | — | [Medicina](../abilita/medicina.md) 1 | Remobra: Pelle ×18<br>Remobra: Zanna ×4<br>Erba ×10<br>Pietra ×10 | 16.400 |
+| T3 | 314 | — | [Medicina](../abilita/medicina.md) 1 | Remobra: Pelle ×25<br>Remobra: Zanna ×10<br>Erba ×15<br>Pietra ×15 | 54.590 |
+| T4 | 403 | 1 | [Medicina](../abilita/medicina.md) 2 | Remobra: Pelle ×35<br>Remobra: Zanna ×18<br>Remobra: Sacca velenosa ×3<br>Erba ×20<br>Pietra ×20 | 93.300 |
+| T5 | 530 | 1 | [Medicina](../abilita/medicina.md) 2 | Remobra: Pelle ×50<br>Remobra: Zanna ×30<br>Remobra: Sacca velenosa ×6<br>Erba ×30<br>Pietra ×30 | 209.310 |
+
+## Schinieri Remobra
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
@@ -37,26 +57,6 @@ hide:
 | T2 | 190 | — | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Remobra: Pelle ×18<br>Remobra: Zanna ×4<br>Erba ×10<br>Pietra ×10 | 16.400 |
 | T3 | 314 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Remobra: Pelle ×25<br>Remobra: Zanna ×10<br>Erba ×15<br>Pietra ×15 | 54.590 |
 | T4 | 403 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Remobra: Pelle ×35<br>Remobra: Zanna ×18<br>Remobra: Sacca velenosa ×3<br>Erba ×20<br>Pietra ×20 | 93.300 |
-| T5 | 530 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Remobra: Pelle ×50<br>Remobra: Zanna ×30<br>Remobra: Sacca velenosa ×6<br>Erba ×30<br>Pietra ×30 | 209.310 |
-
-## Spira Remobra
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 16 | — | [Scherma](../abilita/scherma.md) 1 | Remobra: Pelle ×10<br>Erba ×6<br>Pietra ×6 | 300 |
-| T2 | 190 | — | [Scherma](../abilita/scherma.md) 1 | Remobra: Pelle ×18<br>Remobra: Zanna ×4<br>Erba ×10<br>Pietra ×10 | 16.400 |
-| T3 | 314 | — | [Scherma](../abilita/scherma.md) 1 | Remobra: Pelle ×25<br>Remobra: Zanna ×10<br>Erba ×15<br>Pietra ×15 | 54.590 |
-| T4 | 403 | 1 | [Scherma](../abilita/scherma.md) 1 | Remobra: Pelle ×35<br>Remobra: Zanna ×18<br>Remobra: Sacca velenosa ×3<br>Erba ×20<br>Pietra ×20 | 93.300 |
-| T5 | 530 | 1 | [Scherma](../abilita/scherma.md) 2 | Remobra: Pelle ×50<br>Remobra: Zanna ×30<br>Remobra: Sacca velenosa ×6<br>Erba ×30<br>Pietra ×30 | 209.310 |
-
-## Schinieri Remobra
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 16 | — | [Vita su](../abilita/vita-su.md) 1 | Remobra: Pelle ×10<br>Erba ×6<br>Pietra ×6 | 300 |
-| T2 | 190 | — | [Vita su](../abilita/vita-su.md) 1 | Remobra: Pelle ×18<br>Remobra: Zanna ×4<br>Erba ×10<br>Pietra ×10 | 16.400 |
-| T3 | 314 | 1 | [Vita su](../abilita/vita-su.md) 1 | Remobra: Pelle ×25<br>Remobra: Zanna ×10<br>Erba ×15<br>Pietra ×15 | 54.590 |
-| T4 | 403 | 1 | [Vita su](../abilita/vita-su.md) 2 | Remobra: Pelle ×35<br>Remobra: Zanna ×18<br>Remobra: Sacca velenosa ×3<br>Erba ×20<br>Pietra ×20 | 93.300 |
-| T5 | 530 | 1 | [Vita su](../abilita/vita-su.md) 2 | Remobra: Pelle ×50<br>Remobra: Zanna ×30<br>Remobra: Sacca velenosa ×6<br>Erba ×30<br>Pietra ×30 | 209.310 |
+| T5 | 530 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Remobra: Pelle ×50<br>Remobra: Zanna ×30<br>Remobra: Sacca velenosa ×6<br>Erba ×30<br>Pietra ×30 | 209.310 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

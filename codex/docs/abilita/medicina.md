@@ -17,20 +17,24 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Pezzi Vespoid](../armature/pezzi-vespoid.md) | D | Elmo (1 → 3) |
+| [Set Remobra](../armature/set-remobra.md) | D | Cinta (1 → 2) |
+| [Set Gendrome](../armature/set-gendrome.md) | D | Stivali (1 → 2) |
+| [Set Insetto Tuono](../armature/set-insetto-tuono.md) | D | Guanti (1 → 2) |
 | [Set Iodrome](../armature/set-iodrome.md) | D | Elmo (1 → 2) |
-| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Elmo (1 → 2) |
-| [Set Congalala](../armature/set-congalala.md) | C | Stivali (1 → 2) |
-| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Guanti (1 → 2) |
-| [Set Nerscylla](../armature/set-nerscylla.md) | C | Guanti (1 → 2) |
-| [Set Rathian](../armature/set-rathian.md) | C | Guanti (1 → 2) |
-| [Set Plesioth](../armature/set-plesioth.md) | C | Stivali (1 → 2) |
-| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Elmo (1 → 2) |
-| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Stivali (1 → 2) |
-| [Set Najarala](../armature/set-najarala.md) | B | Guanti (1 → 2) |
-| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Guanti (1 → 2) |
-| [Set Seregios](../armature/set-seregios.md) | A | Torso (1) |
-| [Set Deviljho](../armature/set-deviljho.md) | A | Cinta (1 → 2) |
-| [Set Lunastra](../armature/set-lunastra.md) | A | Guanti (1 → 2) |
+| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Elmo (1 → 3) |
+| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Guanti (1 → 3) |
+| [Set Nerscylla](../armature/set-nerscylla.md) | C | Guanti (1 → 3) |
+| [Set Rathian](../armature/set-rathian.md) | C | Guanti (1 → 3) |
+| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Elmo (1 → 3) |
+| [Set Diablos](../armature/set-diablos.md) | B | Elmo (1) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Cinta (1 → 3) |
+| [Set Najarala](../armature/set-najarala.md) | B | Guanti (1 → 3) |
+| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Guanti (1 → 3) |
+| [Set Brachydios](../armature/set-brachydios.md) | A | Torso (1) |
+| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Cinta (1 → 3) |
+| [Set Lunastra](../armature/set-lunastra.md) | A | Guanti (1 → 3) |
+| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Elmo (1) |
+| [Set Nakarkos](../armature/set-nakarkos.md) | S | Elmo (1 → 2) |
 
 ### Gemme
 

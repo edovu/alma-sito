@@ -16,9 +16,9 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Guanti (1 → 2) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Elmo (1 → 2) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Guanti (1 → 2) |
+| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Guanti (1 → 3) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Elmo (1 → 3) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Guanti (1 → 3) |
 
 ### Gemme
 

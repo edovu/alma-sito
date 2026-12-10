@@ -18,21 +18,24 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Remobra](../armature/set-remobra.md) | D | Elmo (1 → 2) |
+| [Set Remobra](../armature/set-remobra.md) | D | Elmo (1 → 3) |
 | [Set Hornetaur](../armature/set-hornetaur.md) | D | Guanti (1 → 2) |
 | [Pezzi Cephalos](../armature/pezzi-cephalos.md) | D | Elmo (1 → 3) |
-| [Set Bulldrome](../armature/set-bulldrome.md) | D | Stivali (1 → 2) |
-| [Set Cephadrome](../armature/set-cephadrome.md) | C | Guanti (1 → 2) |
-| [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Guanti (1 → 2) |
-| [Set Tigrex](../armature/set-tigrex.md) | C | Guanti (1 → 2) |
-| [Set Malfestio](../armature/set-malfestio.md) | C | Guanti (1 → 2) |
-| [Set Rathalos](../armature/set-rathalos.md) | C | Stivali (1 → 2) |
-| [Set Diablos](../armature/set-diablos.md) | B | Stivali (1 → 2) |
-| [Set Najarala](../armature/set-najarala.md) | B | Elmo (1 → 2) |
-| [Set Valstrax](../armature/set-valstrax.md) | A | Torso (1 → 2) |
-| [Set Brachydios](../armature/set-brachydios.md) | A | Torso (1) |
-| [Set Amatsu](../armature/set-amatsu.md) | A | Guanti (1 → 2) |
-| [Set Alatreon](../armature/set-alatreon.md) | S | Guanti (1) |
+| [Set Velocidrome](../armature/set-velocidrome.md) | D | Guanti (1 → 2) |
+| [Set Cephadrome](../armature/set-cephadrome.md) | C | Guanti (1 → 3) |
+| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Cinta (1 → 3) |
+| [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Guanti (1 → 3) |
+| [Set Malfestio](../armature/set-malfestio.md) | C | Guanti (1 → 3) |
+| [Set Agnaktor](../armature/set-agnaktor.md) | B | Cinta (1 → 2) |
+| [Set Mizutsune](../armature/set-mizutsune.md) | B | Stivali (1 → 3) |
+| [Set Diablos](../armature/set-diablos.md) | B | Stivali (1 → 3) |
+| [Set Najarala](../armature/set-najarala.md) | B | Elmo (1 → 3) |
+| [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Guanti (1) |
+| [Set Valstrax](../armature/set-valstrax.md) | A | Torso (2 → 3) |
+| [Set Brachydios](../armature/set-brachydios.md) | A | Stivali (1 → 3) |
+| [Set Deviljho](../armature/set-deviljho.md) | A | Cinta (1 → 3) |
+| [Set Amatsu](../armature/set-amatsu.md) | A | Guanti (1 → 3) |
+| [Set Fatalis](../armature/set-fatalis.md) | S | Torso (1 → 2) |
 
 ### Gemme
 

@@ -14,56 +14,56 @@ hide:
 
     [Dettagli dell'abilità](../abilita/essenza-del-seregios.md)
 
-**Abilità con tutti i pezzi al T5:** [Occhio critico](../abilita/occhio-critico.md) 2, [Status up](../abilita/status-up.md) 2, [Incessante](../abilita/incessante.md) 2, [Indebolito](../abilita/indebolito.md) 2, [Bonus critico](../abilita/bonus-critico.md) 2, [Medicina](../abilita/medicina.md) 1
+**Abilità con tutti i pezzi al T5:** [Occhio critico](../abilita/occhio-critico.md) 3, [Status up](../abilita/status-up.md) 3, [Incessante](../abilita/incessante.md) 3, [Colpo doppio](../abilita/colpo-doppio.md) 3, [Punto debole](../abilita/punto-debole.md) 3
 
 ## Elmo Seregios
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 79 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Seregios: Piuma ×10 | 4.110 |
-| T2 | 235 | 2 | [Occhio critico](../abilita/occhio-critico.md) 1 | Seregios: Piuma ×18<br>Seregios: Scaglia ×4 | 23.600 |
+| T2 | 235 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Seregios: Piuma ×18<br>Seregios: Scaglia ×4 | 23.600 |
 | T3 | 346 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Seregios: Piuma ×25<br>Seregios: Scaglia ×10<br>Minerale di carbalite ×8 | 66.580 |
-| T4 | 426 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Seregios: Piuma ×35<br>Seregios: Scaglia ×18<br>Seregios: Gemma ×3<br>Minerale di carbalite ×12 | 106.960 |
-| T5 | 540 | 3 | [Occhio critico](../abilita/occhio-critico.md) 2 | Seregios: Piuma ×50<br>Seregios: Scaglia ×30<br>Seregios: Gemma ×6<br>Minerale di carbalite ×20 | 226.020 |
+| T4 | 426 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3 | Seregios: Piuma ×35<br>Seregios: Scaglia ×18<br>Seregios: Gemma ×3<br>Minerale di carbalite ×12 | 106.960 |
+| T5 | 540 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3 | Seregios: Piuma ×50<br>Seregios: Scaglia ×30<br>Seregios: Gemma ×6<br>Minerale di carbalite ×20 | 226.020 |
 
 ## Cotta Seregios
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 79 | 1 | [Status up](../abilita/status-up.md) 1 | Seregios: Piuma ×10 | 4.110 |
+| T1 | 79 | 1 | [Status up](../abilita/status-up.md) 2 | Seregios: Piuma ×10 | 4.110 |
 | T2 | 235 | 2 | [Status up](../abilita/status-up.md) 2 | Seregios: Piuma ×18<br>Seregios: Scaglia ×4 | 23.600 |
-| T3 | 346 | 2 | [Status up](../abilita/status-up.md) 2 | Seregios: Piuma ×25<br>Seregios: Scaglia ×10<br>Minerale di carbalite ×8 | 66.580 |
-| T4 | 426 | 3 | [Status up](../abilita/status-up.md) 2 | Seregios: Piuma ×35<br>Seregios: Scaglia ×18<br>Seregios: Gemma ×3<br>Minerale di carbalite ×12 | 106.960 |
-| T5 | 540 | 3 | [Status up](../abilita/status-up.md) 2<br>[Medicina](../abilita/medicina.md) 1 | Seregios: Piuma ×50<br>Seregios: Scaglia ×30<br>Seregios: Gemma ×6<br>Minerale di carbalite ×20 | 226.020 |
+| T3 | 346 | 2 | [Status up](../abilita/status-up.md) 3 | Seregios: Piuma ×25<br>Seregios: Scaglia ×10<br>Minerale di carbalite ×8 | 66.580 |
+| T4 | 426 | 3 | [Status up](../abilita/status-up.md) 3 | Seregios: Piuma ×35<br>Seregios: Scaglia ×18<br>Seregios: Gemma ×3<br>Minerale di carbalite ×12 | 106.960 |
+| T5 | 540 | 3 | [Status up](../abilita/status-up.md) 3 | Seregios: Piuma ×50<br>Seregios: Scaglia ×30<br>Seregios: Gemma ×6<br>Minerale di carbalite ×20 | 226.020 |
 
 ## Bracciali Seregios
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 79 | 1 | [Incessante](../abilita/incessante.md) 1 | Seregios: Piuma ×10 | 4.110 |
-| T2 | 235 | 1 | [Incessante](../abilita/incessante.md) 1 | Seregios: Piuma ×18<br>Seregios: Scaglia ×4 | 23.600 |
+| T2 | 235 | 1 | [Incessante](../abilita/incessante.md) 2 | Seregios: Piuma ×18<br>Seregios: Scaglia ×4 | 23.600 |
 | T3 | 346 | 2 | [Incessante](../abilita/incessante.md) 2 | Seregios: Piuma ×25<br>Seregios: Scaglia ×10<br>Minerale di carbalite ×8 | 66.580 |
-| T4 | 426 | 2 | [Incessante](../abilita/incessante.md) 2 | Seregios: Piuma ×35<br>Seregios: Scaglia ×18<br>Seregios: Gemma ×3<br>Minerale di carbalite ×12 | 106.960 |
-| T5 | 540 | 3 | [Incessante](../abilita/incessante.md) 2 | Seregios: Piuma ×50<br>Seregios: Scaglia ×30<br>Seregios: Gemma ×6<br>Minerale di carbalite ×20 | 226.020 |
+| T4 | 426 | 2 | [Incessante](../abilita/incessante.md) 3 | Seregios: Piuma ×35<br>Seregios: Scaglia ×18<br>Seregios: Gemma ×3<br>Minerale di carbalite ×12 | 106.960 |
+| T5 | 540 | 3 | [Incessante](../abilita/incessante.md) 3 | Seregios: Piuma ×50<br>Seregios: Scaglia ×30<br>Seregios: Gemma ×6<br>Minerale di carbalite ×20 | 226.020 |
 
 ## Spira Seregios
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 79 | 1 | [Indebolito](../abilita/indebolito.md) 1 | Seregios: Piuma ×10 | 4.110 |
-| T2 | 235 | 1 | [Indebolito](../abilita/indebolito.md) 1 | Seregios: Piuma ×18<br>Seregios: Scaglia ×4 | 23.600 |
-| T3 | 346 | 1 | [Indebolito](../abilita/indebolito.md) 1 | Seregios: Piuma ×25<br>Seregios: Scaglia ×10<br>Minerale di carbalite ×8 | 66.580 |
-| T4 | 426 | 2 | [Indebolito](../abilita/indebolito.md) 1 | Seregios: Piuma ×35<br>Seregios: Scaglia ×18<br>Seregios: Gemma ×3<br>Minerale di carbalite ×12 | 106.960 |
-| T5 | 540 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Seregios: Piuma ×50<br>Seregios: Scaglia ×30<br>Seregios: Gemma ×6<br>Minerale di carbalite ×20 | 226.020 |
+| T1 | 79 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 1 | Seregios: Piuma ×10 | 4.110 |
+| T2 | 235 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 1 | Seregios: Piuma ×18<br>Seregios: Scaglia ×4 | 23.600 |
+| T3 | 346 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | Seregios: Piuma ×25<br>Seregios: Scaglia ×10<br>Minerale di carbalite ×8 | 66.580 |
+| T4 | 426 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | Seregios: Piuma ×35<br>Seregios: Scaglia ×18<br>Seregios: Gemma ×3<br>Minerale di carbalite ×12 | 106.960 |
+| T5 | 540 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 3 | Seregios: Piuma ×50<br>Seregios: Scaglia ×30<br>Seregios: Gemma ×6<br>Minerale di carbalite ×20 | 226.020 |
 
 ## Schinieri Seregios
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 79 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Seregios: Piuma ×10 | 4.110 |
-| T2 | 235 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Seregios: Piuma ×18<br>Seregios: Scaglia ×4 | 23.600 |
-| T3 | 346 | 2 | [Bonus critico](../abilita/bonus-critico.md) 1 | Seregios: Piuma ×25<br>Seregios: Scaglia ×10<br>Minerale di carbalite ×8 | 66.580 |
-| T4 | 426 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Seregios: Piuma ×35<br>Seregios: Scaglia ×18<br>Seregios: Gemma ×3<br>Minerale di carbalite ×12 | 106.960 |
-| T5 | 540 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Seregios: Piuma ×50<br>Seregios: Scaglia ×30<br>Seregios: Gemma ×6<br>Minerale di carbalite ×20 | 226.020 |
+| T1 | 79 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Seregios: Piuma ×10 | 4.110 |
+| T2 | 235 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Seregios: Piuma ×18<br>Seregios: Scaglia ×4 | 23.600 |
+| T3 | 346 | 2 | [Punto debole](../abilita/punto-debole.md) 2 | Seregios: Piuma ×25<br>Seregios: Scaglia ×10<br>Minerale di carbalite ×8 | 66.580 |
+| T4 | 426 | 2 | [Punto debole](../abilita/punto-debole.md) 2 | Seregios: Piuma ×35<br>Seregios: Scaglia ×18<br>Seregios: Gemma ×3<br>Minerale di carbalite ×12 | 106.960 |
+| T5 | 540 | 2 | [Punto debole](../abilita/punto-debole.md) 3 | Seregios: Piuma ×50<br>Seregios: Scaglia ×30<br>Seregios: Gemma ×6<br>Minerale di carbalite ×20 | 226.020 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

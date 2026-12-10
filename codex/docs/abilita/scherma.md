@@ -16,38 +16,24 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Remobra](../armature/set-remobra.md) | D | Cinta (1 → 2) |
+| [Set Giadrome](../armature/set-giadrome.md) | D | Cinta (1 → 2) |
 | [Pezzi Ceanataur](../armature/pezzi-ceanataur.md) | D | Cinta (1 → 3) |
-| [Set Gendrome](../armature/set-gendrome.md) | D | Stivali (1 → 2) |
-| [Set Velocidrome](../armature/set-velocidrome.md) | D | Stivali (1 → 2) |
-| [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Guanti (1 → 2) |
-| [Set Barroth](../armature/set-barroth.md) | C | Torso (1) |
-| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Cinta (1 → 2) |
-| [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Stivali (1 → 2) |
-| [Set Khezu](../armature/set-khezu.md) | C | Stivali (1 → 2) |
-| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Guanti (1 → 2) |
-| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Stivali (1 → 2) |
-| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Cinta (1 → 2) |
-| [Set Monoblos](../armature/set-monoblos.md) | C | Stivali (1 → 2) |
-| [Set Tigrex](../armature/set-tigrex.md) | C | Stivali (1 → 2) |
-| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Cinta (1 → 2) |
-| [Set Lavasioth](../armature/set-lavasioth.md) | C | Guanti (1 → 2) |
-| [Set Kirin](../armature/set-kirin.md) | C | Cinta (1 → 2) |
-| [Set Agnaktor](../armature/set-agnaktor.md) | B | Guanti (1 → 2) |
-| [Set Mizutsune](../armature/set-mizutsune.md) | B | Guanti (1 → 2) |
-| [Set Glavenus](../armature/set-glavenus.md) | B | Stivali (1 → 2) |
-| [Set Najarala](../armature/set-najarala.md) | B | Stivali (1 → 2) |
-| [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Elmo (1 → 2) |
-| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Cinta (1 → 2) |
-| [Set Gore Magala](../armature/set-gore-magala.md) | A | Stivali (1 → 2) |
-| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Cinta (1 → 2) |
-| [Set Uragaan](../armature/set-uragaan.md) | A | Cinta (1 → 2) |
-| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Cinta (1 → 2) |
-| [Set Alatreon](../armature/set-alatreon.md) | S | Elmo (1) |
-| [Set Nakarkos](../armature/set-nakarkos.md) | S | Cinta (1 → 2) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Torso (1) |
-| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Cinta (1 → 2) |
-| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Stivali (1 → 2) |
+| [Set Cephadrome](../armature/set-cephadrome.md) | C | Torso (1) |
+| [Set Congalala](../armature/set-congalala.md) | C | Stivali (1 → 2) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Guanti (1 → 3) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Stivali (1 → 3) |
+| [Set Basarios](../armature/set-basarios.md) | C | Cinta (1 → 2) |
+| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Cinta (1 → 2) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Guanti (1 → 3) |
+| [Set Agnaktor](../armature/set-agnaktor.md) | B | Guanti (1 → 3) |
+| [Set Mizutsune](../armature/set-mizutsune.md) | B | Guanti (1 → 3) |
+| [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Elmo (1 → 3) |
+| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Cinta (1 → 3) |
+| [Set Brachydios](../armature/set-brachydios.md) | A | Cinta (1 → 3) |
+| [Set Akantor](../armature/set-akantor.md) | A | Cinta (1 → 3) |
+| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Cinta (1 → 3) |
+| [Set Fatalis](../armature/set-fatalis.md) | S | Elmo (1) |
+| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Torso (1 → 2) |
 
 ### Gemme
 

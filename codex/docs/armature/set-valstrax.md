@@ -14,56 +14,56 @@ hide:
 
     [Dettagli dell'abilità](../abilita/essenza-del-valstrax.md)
 
-**Abilità con tutti i pezzi al T5:** [Occhio critico](../abilita/occhio-critico.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Punto debole](../abilita/punto-debole.md) 2, [Difesa su](../abilita/difesa-su.md) 2, [Incessante](../abilita/incessante.md) 1, [Indebolito](../abilita/indebolito.md) 1, [Compensazione](../abilita/compensazione.md) 1
+**Abilità con tutti i pezzi al T5:** [Occhio critico](../abilita/occhio-critico.md) 3, [Lupo solitario](../abilita/lupo-solitario.md) 3, [Bonus critico](../abilita/bonus-critico.md) 3, [Incessante](../abilita/incessante.md) 2, [Ripresa](../abilita/ripresa.md) 1, [Compensazione](../abilita/compensazione.md) 1, [Indebolito](../abilita/indebolito.md) 1, [Pazienza](../abilita/pazienza.md) 1
 
 ## Elmo Valstrax
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 82 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Valstrax: Membrana ×10 | 4.330 |
-| T2 | 237 | 2 | [Occhio critico](../abilita/occhio-critico.md) 1 | Valstrax: Membrana ×18<br>Valstrax: Scaglia ×4 | 23.940 |
-| T3 | 348 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Valstrax: Membrana ×25<br>Valstrax: Scaglia ×10<br>Minerale di carbalite ×8 | 67.140 |
-| T4 | 427 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Valstrax: Membrana ×35<br>Valstrax: Scaglia ×18<br>Valstrax: Gemma ×3<br>Minerale di carbalite ×12 | 107.610 |
-| T5 | 541 | 3 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Incessante](../abilita/incessante.md) 1 | Valstrax: Membrana ×50<br>Valstrax: Scaglia ×30<br>Valstrax: Gemma ×6<br>Minerale di carbalite ×20 | 226.800 |
+| T2 | 237 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Valstrax: Membrana ×18<br>Valstrax: Scaglia ×4 | 23.940 |
+| T3 | 348 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3 | Valstrax: Membrana ×25<br>Valstrax: Scaglia ×10<br>Minerale di carbalite ×8 | 67.140 |
+| T4 | 427 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3 | Valstrax: Membrana ×35<br>Valstrax: Scaglia ×18<br>Valstrax: Gemma ×3<br>Minerale di carbalite ×12 | 107.610 |
+| T5 | 541 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Ripresa](../abilita/ripresa.md) 1 | Valstrax: Membrana ×50<br>Valstrax: Scaglia ×30<br>Valstrax: Gemma ×6<br>Minerale di carbalite ×20 | 226.800 |
 
 ## Cotta Valstrax
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 82 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Valstrax: Membrana ×10 | 4.330 |
+| T1 | 82 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Valstrax: Membrana ×10 | 4.330 |
 | T2 | 237 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Valstrax: Membrana ×18<br>Valstrax: Scaglia ×4 | 23.940 |
-| T3 | 348 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Valstrax: Membrana ×25<br>Valstrax: Scaglia ×10<br>Minerale di carbalite ×8 | 67.140 |
-| T4 | 427 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Valstrax: Membrana ×35<br>Valstrax: Scaglia ×18<br>Valstrax: Gemma ×3<br>Minerale di carbalite ×12 | 107.610 |
-| T5 | 541 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Valstrax: Membrana ×50<br>Valstrax: Scaglia ×30<br>Valstrax: Gemma ×6<br>Minerale di carbalite ×20 | 226.800 |
+| T3 | 348 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 3 | Valstrax: Membrana ×25<br>Valstrax: Scaglia ×10<br>Minerale di carbalite ×8 | 67.140 |
+| T4 | 427 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Incessante](../abilita/incessante.md) 1 | Valstrax: Membrana ×35<br>Valstrax: Scaglia ×18<br>Valstrax: Gemma ×3<br>Minerale di carbalite ×12 | 107.610 |
+| T5 | 541 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Incessante](../abilita/incessante.md) 2 | Valstrax: Membrana ×50<br>Valstrax: Scaglia ×30<br>Valstrax: Gemma ×6<br>Minerale di carbalite ×20 | 226.800 |
 
 ## Bracciali Valstrax
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 82 | 1 | [Compensazione](../abilita/compensazione.md) 1 | Valstrax: Membrana ×10 | 4.330 |
-| T2 | 237 | 1 | [Compensazione](../abilita/compensazione.md) 1 | Valstrax: Membrana ×18<br>Valstrax: Scaglia ×4 | 23.940 |
-| T3 | 348 | 2 | [Compensazione](../abilita/compensazione.md) 1 | Valstrax: Membrana ×25<br>Valstrax: Scaglia ×10<br>Minerale di carbalite ×8 | 67.140 |
-| T4 | 427 | 2 | [Compensazione](../abilita/compensazione.md) 1 | Valstrax: Membrana ×35<br>Valstrax: Scaglia ×18<br>Valstrax: Gemma ×3<br>Minerale di carbalite ×12 | 107.610 |
-| T5 | 541 | 3 | [Compensazione](../abilita/compensazione.md) 1 | Valstrax: Membrana ×50<br>Valstrax: Scaglia ×30<br>Valstrax: Gemma ×6<br>Minerale di carbalite ×20 | 226.800 |
+| T2 | 237 | 1 | [Compensazione](../abilita/compensazione.md) 1<br>[Indebolito](../abilita/indebolito.md) 1 | Valstrax: Membrana ×18<br>Valstrax: Scaglia ×4 | 23.940 |
+| T3 | 348 | 2 | [Compensazione](../abilita/compensazione.md) 1<br>[Indebolito](../abilita/indebolito.md) 1 | Valstrax: Membrana ×25<br>Valstrax: Scaglia ×10<br>Minerale di carbalite ×8 | 67.140 |
+| T4 | 427 | 2 | [Compensazione](../abilita/compensazione.md) 1<br>[Indebolito](../abilita/indebolito.md) 1 | Valstrax: Membrana ×35<br>Valstrax: Scaglia ×18<br>Valstrax: Gemma ×3<br>Minerale di carbalite ×12 | 107.610 |
+| T5 | 541 | 3 | [Compensazione](../abilita/compensazione.md) 1<br>[Indebolito](../abilita/indebolito.md) 1 | Valstrax: Membrana ×50<br>Valstrax: Scaglia ×30<br>Valstrax: Gemma ×6<br>Minerale di carbalite ×20 | 226.800 |
 
 ## Spira Valstrax
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 82 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Valstrax: Membrana ×10 | 4.330 |
-| T2 | 237 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Valstrax: Membrana ×18<br>Valstrax: Scaglia ×4 | 23.940 |
-| T3 | 348 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Valstrax: Membrana ×25<br>Valstrax: Scaglia ×10<br>Minerale di carbalite ×8 | 67.140 |
-| T4 | 427 | 2 | [Punto debole](../abilita/punto-debole.md) 2 | Valstrax: Membrana ×35<br>Valstrax: Scaglia ×18<br>Valstrax: Gemma ×3<br>Minerale di carbalite ×12 | 107.610 |
-| T5 | 541 | 2 | [Punto debole](../abilita/punto-debole.md) 2 | Valstrax: Membrana ×50<br>Valstrax: Scaglia ×30<br>Valstrax: Gemma ×6<br>Minerale di carbalite ×20 | 226.800 |
+| T1 | 82 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Valstrax: Membrana ×10 | 4.330 |
+| T2 | 237 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Valstrax: Membrana ×18<br>Valstrax: Scaglia ×4 | 23.940 |
+| T3 | 348 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Valstrax: Membrana ×25<br>Valstrax: Scaglia ×10<br>Minerale di carbalite ×8 | 67.140 |
+| T4 | 427 | 2 | [Bonus critico](../abilita/bonus-critico.md) 3 | Valstrax: Membrana ×35<br>Valstrax: Scaglia ×18<br>Valstrax: Gemma ×3<br>Minerale di carbalite ×12 | 107.610 |
+| T5 | 541 | 2 | [Bonus critico](../abilita/bonus-critico.md) 3 | Valstrax: Membrana ×50<br>Valstrax: Scaglia ×30<br>Valstrax: Gemma ×6<br>Minerale di carbalite ×20 | 226.800 |
 
 ## Schinieri Valstrax
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 82 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Valstrax: Membrana ×10 | 4.330 |
-| T2 | 237 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Valstrax: Membrana ×18<br>Valstrax: Scaglia ×4 | 23.940 |
-| T3 | 348 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Valstrax: Membrana ×25<br>Valstrax: Scaglia ×10<br>Minerale di carbalite ×8 | 67.140 |
-| T4 | 427 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Valstrax: Membrana ×35<br>Valstrax: Scaglia ×18<br>Valstrax: Gemma ×3<br>Minerale di carbalite ×12 | 107.610 |
-| T5 | 541 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Valstrax: Membrana ×50<br>Valstrax: Scaglia ×30<br>Valstrax: Gemma ×6<br>Minerale di carbalite ×20 | 226.800 |
+| T1 | 82 | 1 | [Pazienza](../abilita/pazienza.md) 1 | Valstrax: Membrana ×10 | 4.330 |
+| T2 | 237 | 1 | [Pazienza](../abilita/pazienza.md) 1 | Valstrax: Membrana ×18<br>Valstrax: Scaglia ×4 | 23.940 |
+| T3 | 348 | 2 | [Pazienza](../abilita/pazienza.md) 1 | Valstrax: Membrana ×25<br>Valstrax: Scaglia ×10<br>Minerale di carbalite ×8 | 67.140 |
+| T4 | 427 | 2 | [Pazienza](../abilita/pazienza.md) 1 | Valstrax: Membrana ×35<br>Valstrax: Scaglia ×18<br>Valstrax: Gemma ×3<br>Minerale di carbalite ×12 | 107.610 |
+| T5 | 541 | 2 | [Pazienza](../abilita/pazienza.md) 1 | Valstrax: Membrana ×50<br>Valstrax: Scaglia ×30<br>Valstrax: Gemma ×6<br>Minerale di carbalite ×20 | 226.800 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

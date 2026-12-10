@@ -16,12 +16,26 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Gendrome](../armature/set-gendrome.md) | D | Guanti (1 → 2) |
-| [Set Insetto Tuono](../armature/set-insetto-tuono.md) | D | Guanti (1 → 2) |
-| [Set Kirin](../armature/set-kirin.md) | C | Torso (1 → 2) |
-| [Set Astalos](../armature/set-astalos.md) | B | Cinta (1 → 2) |
-| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Cinta (1 → 2) |
-| [Set Amatsu](../armature/set-amatsu.md) | A | Elmo (1 → 2) |
+| [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Stivali (1 → 2) |
+| [Set Gypceros](../armature/set-gypceros.md) | C | Cinta (1 → 2) |
+| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Stivali (1 → 2) |
+| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Guanti (1) |
+| [Set Qurupeco](../armature/set-qurupeco.md) | C | Elmo (1 → 2) |
+| [Set Monoblos](../armature/set-monoblos.md) | C | Guanti (1) |
+| [Set Tigrex](../armature/set-tigrex.md) | C | Guanti (1) |
+| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Stivali (1 → 2) |
+| [Set Rathalos](../armature/set-rathalos.md) | C | Cinta (1 → 2) |
+| [Set Kirin](../armature/set-kirin.md) | C | Torso (1 → 3) |
+| [Set Glavenus](../armature/set-glavenus.md) | B | Stivali (1 → 3) |
+| [Set Zinogre](../armature/set-zinogre.md) | B | Cinta (1 → 2) |
+| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Cinta (1 → 3) |
+| [Set Seregios](../armature/set-seregios.md) | A | Cinta (1 → 3) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Guanti (1) |
+| [Set Uragaan](../armature/set-uragaan.md) | A | Guanti (1 → 2) |
+| [Set Amatsu](../armature/set-amatsu.md) | A | Elmo (1 → 3) |
+| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Guanti (1) |
+| [Set Alatreon](../armature/set-alatreon.md) | S | Torso (1 → 2) |
+| [Set Nakarkos](../armature/set-nakarkos.md) | S | Cinta (1 → 3) |
 
 ### Gemme
 
