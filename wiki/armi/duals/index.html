@@ -541,8 +541,6 @@
           
             
               
-                
-              
               <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
@@ -612,6 +610,8 @@
   
     
     
+      
+        
       
         
       
@@ -703,6 +703,34 @@
     
   
     Comandi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guida/03-stati-e-danni/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stati e danni
   
 
     
@@ -4145,6 +4173,17 @@
       Indice
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#combo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Combo
+      
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#iniziale" class="md-nav__link">
@@ -11609,9 +11648,7 @@
             
             
               
-                
-              
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -11628,6 +11665,17 @@
       Indice
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#combo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Combo
+      
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#iniziale" class="md-nav__link">
@@ -11753,8 +11801,6 @@
               <article class="md-content__inner md-typeset">
                 
                   
-  
-
 
 
   
@@ -11771,6 +11817,45 @@
 <p>Nel bot questa classe si chiama <strong>Duals</strong>: è la stessa cosa delle <strong>Doppie lame</strong>.</p>
 </div>
 <p><strong>Come funziona:</strong> Catene di colpi multipli che fanno sanguinare il mostro.</p>
+<h2 id="combo">Combo<a class="headerlink" href="#combo" title="Permanent link">&para;</a></h2>
+<p>Ogni attacco è una <strong>catena da 1 a 5 colpi</strong>; ogni colpo tira il critico per conto suo.</p>
+<table>
+<thead>
+<tr>
+<th>Colpi nell'attacco</th>
+<th>Danno totale dell'attacco</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>×1,5</td>
+</tr>
+<tr>
+<td>2</td>
+<td>×2,0</td>
+</tr>
+<tr>
+<td>3</td>
+<td>×2,4</td>
+</tr>
+<tr>
+<td>4</td>
+<td>×2,7</td>
+</tr>
+<tr>
+<td>5</td>
+<td>×2,9</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Prossimo attacco</strong>: con almeno un critico, +2 colpi; altrimenti 30% di probabilità di +1 colpo; se no torna a 1 colpo.</li>
+<li>Ogni colpo ha il 25% di aggiungere 1 stack di <strong>sanguinamento</strong>.</li>
+<li>La difesa del mostro si toglie una volta sola da tutto l'attacco.</li>
+<li><a href="../../abilita/concentrazione/">Concentrazione</a> porta la probabilità di allungare la catena a 40%/50%.</li>
+<li>Con <a href="../../abilita/tutto-per-tutto/">Tutto per tutto</a> l'attacco è sempre di 1 colpo.</li>
+</ul>
 <h2 id="iniziale">Iniziale<a class="headerlink" href="#iniziale" title="Permanent link">&para;</a></h2>
 <p><em>Base, materiali facili (mostri piccoli).</em></p>
 <table>
@@ -12629,13 +12714,8 @@
 
 
 
-  
-  
 
 
-
-
-  
 
 
 
