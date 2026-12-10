@@ -1,0 +1,52 @@
+# Nerscylla
+
+**Grado:** 37 su 100
+  
+**Ticket mostro:** si trova nel Box di gilda argento
+
+## Materiali
+
+| Materiale | Rarità |
+|---|---|
+| Nerscylla: Carapace | comune |
+| Nerscylla: Seta | non comune |
+| Nerscylla: Gemma | raro |
+
+## Armi che usano i suoi materiali
+
+- **Ramo Status:** [Spadone](../armi/spadone.md#status), [Spada e scudo](../armi/spada-e-scudo.md#status), [Duals](../armi/duals.md#status), [Martello](../armi/martello.md#status), [Corno da caccia](../armi/corno-da-caccia.md#status), [Lancia](../armi/lancia.md#status), [Spada lunga](../armi/spada-lunga.md#status), [Falcione](../armi/falcione.md#status), [Lama caricata](../armi/lama-caricata.md#status), [Spadascia](../armi/spadascia.md#status), [Lancia-fucile](../armi/lancia-fucile.md#status), [Balestra leggera](../armi/balestra-leggera.md#status), [Balestra pesante](../armi/balestra-pesante.md#status), [Arco](../armi/arco.md#status), [Tonfa](../armi/tonfa.md#status)
+
+## Armature
+
+[Set Nerscylla](../armature/set-nerscylla.md)
+
+## Statistiche per ciclo
+
+| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+|---|---|---|---|---|---|---|
+| 1 | 681 | 28 | 495 | 1.068 | 801 | 31 |
+| 2 | 4.277 | 116 | 1.069 | 6.153 | 4.615 | 106 |
+| 3 | 12.247 | 249 | 1.510 | 12.873 | 9.655 | 169 |
+| 4 | 25.783 | 420 | 1.847 | 20.692 | 15.519 | 223 |
+| 5 | 46.334 | 629 | 2.137 | 29.379 | 22.034 | 268 |
+| 6 | 75.846 | 950 | 2.369 | 38.795 | 29.096 | 307 |
+| 7 | 124.785 | 1.451 | 2.575 | 48.849 | 36.637 | 339 |
+| 8 | 200.957 | 2.182 | 2.743 | 59.473 | 44.604 | 367 |
+| 9 | 305.134 | 3.105 | 2.880 | 70.614 | 52.961 | 390 |
+| 10 | 414.365 | 4.217 | 3.024 | 82.233 | 61.674 | 410 |
+| 11 | 575.317 | 5.511 | 3.112 | 94.294 | 70.720 | 426 |
+| 12 | 728.396 | 6.977 | 3.214 | 106.770 | 80.077 | 441 |
+| 13 | 951.219 | 8.605 | 3.268 | 119.636 | 89.727 | 453 |
+| 14 | 1.147.925 | 10.385 | 3.340 | 132.872 | 99.654 | 463 |
+| 15 | 1.435.932 | 12.306 | 3.396 | 146.459 | 109.844 | 471 |
+| 16 | 1.705.746 | 14.619 | 3.424 | 160.381 | 120.286 | 478 |
+| 17 | 2.262.602 | 19.391 | 3.467 | 174.625 | 130.968 | 485 |
+| 18 | 3.371.562 | 24.487 | 3.504 | 189.176 | 141.882 | 490 |
+| 19 | 8.180.856 | 27.716 | 3.535 | 204.023 | 153.018 | 494 |
+| 20 | 10.878.268 | 31.077 | 3.561 | 219.157 | 164.367 | 498 |
+
+---
+
+[← Ludroth Reale](036-ludroth-reale.md) · [Yian Garuga →](038-yian-garuga.md)
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

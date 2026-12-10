@@ -1,0 +1,34 @@
+# Incoraggiare
+
+**Categoria:** Arma · **Livello massimo:** 2 · **Armi:** Corno da caccia
+
+## Effetto
+
+| Livello | Effetto |
+|---|---|
+| 1 | danni ×1,1 se è attiva una melodia del corno |
+| 2 | danni ×1,3 se è attiva una melodia del corno |
+
+## Dove si trova
+
+### Pezzi di armatura
+
+| Armatura | Rango | Pezzi (punti dal T1 al T5) |
+|---|---|---|
+| [Set Qurupeco](../armature/set-qurupeco.md) | C | Torso (1 → 2) |
+| [Set Gobul](../armature/set-gobul.md) | C | Elmo (1 → 2) |
+
+### Gemme
+
+| Gemma | Punti | Livello richiesto | Materiali | Zenny |
+|---|---|---|---|---|
+| Gemma Incoraggiare I | 1 | 60 | Gioiello suiko ×3<br>Seltas: Carapace ×15 | 20.200 |
+| Gemma Incoraggiare II | 2 | 300 | Gioiello scorrisangue ×5<br>Najarala: Scaglia ×20<br>Najarala: Gemma ×5 | 833.600 |
+
+### Abilità combinate
+
+| Combinata | Livelli dati |
+|---|---|
+| [Fomentare](fomentare.md) | liv 1: +1, liv 2: +2 |
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,0 +1,1055 @@
+"""Genera il Codex di Alma (MkDocs Material) dal database RPG_DB_v2.xlsx.
+Uscita: /home/user/alma-sito/codex (sorgenti mkdocs). La build in /wiki la fa la GitHub Action del repository.
+Le pagine scritte a mano (cartella docs/guida) non vengono toccate.
+Regola: nessuna percentuale di drop, solo parole (comune, raro, ...).
+"""
+import os, re, shutil, unicodedata, collections
+import openpyxl
+
+DB = "/home/user/RPG_DB_v2.xlsx"
+OUT = "/home/user/alma-sito/codex"
+DOCS = os.path.join(OUT, "docs")
+
+wb = openpyxl.load_workbook(DB, read_only=True, data_only=True)
+
+
+def sheet(name):
+    rows = list(wb[name].iter_rows(values_only=True))
+    head = rows[0]
+    return [dict(zip(head, r)) for r in rows[1:] if any(v is not None for v in r)]
+
+
+def slug(s):
+    s = unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+def num(v, dec=0):
+    if v is None or v == "":
+        return "—"
+    if dec:
+        t = f"{v:,.{dec}f}"
+    else:
+        t = f"{round(v):,}"
+    return t.replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def molt(v):
+    """moltiplicatore: 1.012 -> ×1,012"""
+    t = f"{v:.3f}".rstrip("0").rstrip(".")
+    return "×" + t.replace(".", ",")
+
+
+def frequenza(p):
+    """percentuale -> parola (la wiki non mostra percentuali)"""
+    if not p:
+        return "—"
+    if p >= 70:
+        return "molto frequente"
+    if p >= 40:
+        return "frequente"
+    if p >= 10:
+        return "occasionale"
+    if p >= 4:
+        return "raro"
+    return "molto raro"
+
+
+def write(rel, text):
+    path = os.path.join(DOCS, rel)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    if rel.endswith(".md"):
+        text = text.rstrip() + "\n\n<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->"
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text.rstrip() + "\n")
+
+
+def table(head, rows):
+    out = ["| " + " | ".join(head) + " |", "|" + "|".join("---" for _ in head) + "|"]
+    for r in rows:
+        out.append("| " + " | ".join(str(c).replace("|", "/") for c in r) + " |")
+    return "\n".join(out)
+
+
+ROMANI = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
+
+# ---------------------------------------------------------------- dati
+luoghi = sheet("spedizioni_luoghi")
+sped_drop = sheet("spedizioni_drop")
+mostri_stat = sheet("bilancio_mostri")
+drop_ciclo = sheet("drop_mostri_ciclo")
+ticket_sfida = sheet("ticket_sfida_drop")
+oggetti = sheet("oggetti_nuovi")
+armi = sheet("armi")
+rami = sheet("armi_rami")
+classi = {r["id"]: r["tipo"] for r in sheet("tipoArma") if r["id"] and r["id"] <= 15}
+set_arm = sheet("armature_set")
+pezzi = sheet("armature_pezzi")
+tiers = sheet("armature_tier")
+abil = sheet("abilita_nuove")
+comb = sheet("abilita_combinate")
+gemme = sheet("gemme_nuove")
+SSLUG = {x["id_set"]: slug(x["nome"]) for x in set_arm}
+param = {r["voce"]: r["formula / valore"] for r in sheet("bilancio_parametri")}
+
+ogg_nome = {r["id"]: r["nome"] for r in oggetti}
+
+# mostri: grado -> nome (ciclo 1)
+MOSTRI = {r["grado"]: r["mostro"] for r in mostri_stat if r["ciclo"] == 1}
+STAT = collections.defaultdict(list)
+for r in mostri_stat:
+    STAT[r["mostro"]].append(r)
+MSLUG = {g: f"{g:03d}-{slug(n)}" for g, n in MOSTRI.items()}
+NOME2G = {n: g for g, n in MOSTRI.items()}
+
+# drop dei mostri (oggetti 1-300): "Mostro (grado g) · rarità"
+DROP = collections.defaultdict(list)
+for r in oggetti:
+    m = re.match(r"(.+) \(grado (\d+)\) · (comune|non comune|raro)$", r["fonte"] or "")
+    if m and r["id"] <= 300:
+        DROP[int(m.group(2))].append((m.group(3), r["nome"], r["id"]))
+# ticket mostro
+TICKET = {}
+for r in oggetti:
+    m = re.match(r"(Box di gilda \w+) · fa comparire il mostro \(grado (\d+)\)", r["fonte"] or "")
+    if m:
+        TICKET[int(m.group(2))] = (r["nome"], m.group(1))
+
+# materiale -> armi che lo usano
+USO_ARMI = collections.defaultdict(set)
+for a in armi:
+    for k in (1, 2, 3):
+        if a.get(f"mat{k}_id"):
+            USO_ARMI[a[f"mat{k}_id"]].add((a["classe"], a["ramo"]))
+
+ARMI_ID = {a["id"]: a for a in armi}
+CSLUG = {c: slug(n) for c, n in classi.items()}
+
+# moltiplicatori di classe (motore del bot 0.10)
+CLASSE = {1: (1.5, 3.0, "cariche 1,5 / 1,7 / 2,2; supercarica 3,0 senza critico"),
+          2: (1.3, 1.8, "1,3 / 1,6 / 1,8; +0,3 al moltiplicatore critico"),
+          3: (1.4, 2.8, "totale per n colpi 1,4 / 1,9 / 2,3 / 2,6 / 2,8"),
+          4: (1.4, 2.0, "1,4 / 1,6 / 2,0"), 5: (1.4, 1.4, ""), 6: (1.5, 2.0, "1,5 / 1,5 / 2,0"),
+          7: (1.5, 1.95, "×(1 + 0,10 per stack, max 3)"), 8: (1.65, 1.65, ""), 9: (1.3, 2.6, "scarica 2,6"),
+          10: (1.4, 2.24, "+60% al 3° colpo, +25% dal 4° al 6°"), 11: (1.4, 1.4, "più colpi che ignorano la difesa"),
+          12: (1.4, 1.4, "×(1 + 0,08 per status)"), 13: (1.15, 1.65, "+0,05 al minuto (max 10)"),
+          14: (1.15, 2.25, "da 1,15 (vita piena) a 2,25 (vita 0)"), 15: (1.45, 1.45, "")}
+
+# ---------------------------------------------------------------- pulizia
+GENERATE = ["index.md", "stile.css", "spedizioni", "mostri", "armi", "armature", "abilita", "gemme", "talismani",
+            "oggetti", "mercato", "villaggio", "achievement"]
+os.makedirs(os.path.join(DOCS, "guida"), exist_ok=True)
+for g in GENERATE:
+    pth = os.path.join(DOCS, g)
+    if os.path.isdir(pth):
+        shutil.rmtree(pth)
+    elif os.path.isfile(pth):
+        os.remove(pth)
+
+# ---------------------------------------------------------------- home
+write("index.md", f"""# Codex di Alma
+
+Benvenuto nel Codex di Alma, la raccolta di informazioni sul bot di caccia. Qui trovi le informazioni su mostri, armi, armature, abilità, gemme, talismani, oggetti, mercato, spedizioni, villaggio, achievement e tutto il resto.
+Le pagine con i dati sono generate direttamente dal database del bot, quindi sono sempre allineate alla versione in gioco.
+
+<div class="grid cards" markdown>
+
+-   :material-map-marker-path: **[Spedizioni](spedizioni/index.md)**
+
+    ---
+    I {len(luoghi)} luoghi da esplorare, il livello richiesto e cosa si trova.
+
+-   :material-paw: **[Mostri](mostri/index.md)**
+
+    ---
+    I {len(MOSTRI)} mostri, le loro statistiche ciclo per ciclo e i materiali che lasciano.
+
+-   :material-sword: **[Armi](armi/index.md)**
+
+    ---
+    Le {len(classi)} classi d'arma, i rami di potenziamento e tutte le {len(armi)} armi.
+
+-   :material-tshirt-crew: **[Armature](armature/index.md)**
+
+    ---
+    Le {len(set_arm)} armature, pezzo per pezzo e tier per tier, con abilità, slot ed essenze.
+
+-   :material-star-four-points: **[Abilità](abilita/index.md)**
+
+    ---
+    Le {len(abil)} abilità: cosa fanno a ogni livello e dove trovarle.
+
+-   :material-diamond-stone: **[Gemme](gemme/index.md)**
+
+    ---
+    Le {len(gemme)} gemme per fascia, con livello richiesto, materiali e prezzi.
+
+-   :material-necklace: **[Talismani](talismani/index.md)**
+
+    ---
+    I talismani base del Fabbro e quelli casuali dei Box di gilda.
+
+-   :material-bag-personal: **[Oggetti](oggetti/index.md)**
+
+    ---
+    Materiali, risorse, gioielli, box, ticket e consumabili: dove si trovano e a cosa servono.
+
+-   :material-storefront: **[Mercato](mercato/index.md)**
+
+    ---
+    Cosa si compra, cosa si vende e a quanto.
+
+-   :material-home-group: **[Villaggio](villaggio/index.md)**
+
+    ---
+    Gli edifici della gilda e i materiali da donare per ogni livello.
+
+-   :material-trophy: **[Achievement](achievement/index.md)**
+
+    ---
+    Tutti gli achievement e i trofei, e come sbloccarli.
+
+-   :material-shield-sword: **[Forgia di Gemma](/forgia/)**
+
+    ---
+    Il simulatore di set: scegli arma, armatura, gemme e talismano e guarda abilità e danni.
+
+</div>
+
+!!! note "In costruzione"
+    Il Codex cresce un po' alla volta. I comandi del bot arriveranno nella prossima versione.
+
+## Come leggere la rarità
+
+Nel Codex non trovi percentuali esatte, ma solo quanto spesso capita qualcosa:
+
+| Parola | Significato |
+|---|---|
+| comune / molto frequente | lo trovi quasi sempre |
+| non comune / frequente | capita spesso |
+| occasionale | ogni tanto |
+| raro | poche volte |
+| molto raro | da fortunati |
+""")
+
+# ---------------------------------------------------------------- spedizioni
+BOXFREQ = lambda p: "raro" if p >= 4 else "molto raro"
+ORD = {"comune": 0, "non comune": 1, "raro": 2, "box": 3}
+s = ["# Spedizioni", "",
+     "Le spedizioni portano il cacciatore in un luogo a raccogliere materiali. Ogni luogo si sblocca a un livello "
+     "e, oltre ai materiali, può dare un **Box di gilda** (che contiene, tra l'altro, i ticket per far comparire i mostri).", "",
+     table(["Luogo", "Livello minimo", "Box di gilda"],
+           [(f"[{l['luogo']}](#{slug(l['luogo'])})", l["livello"], f"{l['box']} ({BOXFREQ(l['chance_box_%'])})") for l in luoghi]),
+     ""]
+for l in luoghi:
+    s += [f"## {l['luogo']}", "", f"**Livello minimo:** {l['livello']}", ""]
+    righe = []
+    for d in sorted([d for d in sped_drop if d["id_luogo"] == l["id"]], key=lambda d: ORD[d["rarità"]]):
+        rar = BOXFREQ(d["chance_%"]) if d["rarità"] == "box" else d["rarità"]
+        q = f"{d['qta_min']}" if d["qta_min"] == d["qta_max"] else f"{d['qta_min']}–{d['qta_max']}"
+        righe.append((d["oggetto"], rar, q))
+    s += [table(["Oggetto", "Rarità", "Quantità"], righe), ""]
+write("spedizioni/index.md", "\n".join(s))
+
+# ---------------------------------------------------------------- mostri
+s = ["# Mostri", "",
+     f"Il gioco ha **{len(MOSTRI)} mostri**, in ordine di grado (dal più facile al più difficile). "
+     f"Una volta battuti tutti si passa al **ciclo** successivo: gli stessi mostri tornano più forti, "
+     f"danno più esperienza e lasciano materiali più rari. I cicli sono **20**.", "",
+     "## Rarità dei materiali per ciclo", "",
+     "Ogni mostro lascia tre materiali: uno comune, uno non comune e uno raro. Più il ciclo è alto, più è facile ottenere quelli rari.", "",
+     table(["Ciclo", "Comune", "Non comune", "Raro"],
+           [(r["ciclo"], frequenza(r["comune_%"]), frequenza(r["non_comune_%"]), frequenza(r["raro_%"])) for r in drop_ciclo]),
+     "",
+     "## Ticket sfida", "",
+     "Battendo i mostri si possono ottenere ticket sfida. Dai cicli più alti escono anche i ticket di livello superiore.", ""]
+grp = collections.OrderedDict()
+for r in ticket_sfida:
+    k = f"{r['ciclo_da']}–{r['ciclo_a']}" if r["ciclo_a"] else f"{r['ciclo_da']} e oltre"
+    grp.setdefault(k, []).append(f"{r['ticket']} ({frequenza(r['quota_%'])})")
+s += [table(["Cicli", "Ticket possibili"], [(k, ", ".join(v)) for k, v in grp.items()]), "",
+      "## Elenco dei mostri", "",
+      table(["Grado", "Mostro", "Livello consigliato (ciclo 1)", "Materiali"],
+            [(g, f"[{n}]({MSLUG[g]}.md)", STAT[n][0]["livello_ideale"],
+              ", ".join(x[1].split(": ", 1)[-1] for x in sorted(DROP[g], key=lambda x: ORD[x[0]])))
+             for g, n in sorted(MOSTRI.items())])]
+write("mostri/index.md", "\n".join(s))
+
+for g, n in sorted(MOSTRI.items()):
+    st = sorted(STAT[n], key=lambda r: r["ciclo"])
+    p = [f"# {n}", "", f"**Grado:** {g} su {len(MOSTRI)}"]
+    sets = [f"[{x['nome']}](../armature/{SSLUG[x['id_set']]}.md)" for x in set_arm if x["mostro"] == n]
+    if g in TICKET:
+        p.append(f"  \n**Ticket mostro:** si trova nel {TICKET[g][1]}")
+    p += ["", "## Materiali", ""]
+    p.append(table(["Materiale", "Rarità"], [(x[1], x[0]) for x in sorted(DROP[g], key=lambda x: ORD[x[0]])]))
+    # armi
+    usi = collections.defaultdict(set)
+    for _, _, oid in DROP[g]:
+        for c, ramo in USO_ARMI.get(oid, ()):
+            usi[ramo].add(c)
+    if usi:
+        p += ["", "## Armi che usano i suoi materiali", ""]
+        for ramo, cs in sorted(usi.items()):
+            p.append(f"- **Ramo {ramo}:** " + ", ".join(f"[{classi[c]}](../armi/{CSLUG[c]}.md#{slug(ramo)})" for c in sorted(cs)))
+    if sets:
+        p += ["", "## Armature", "", ", ".join(sets)]
+    p += ["", "## Statistiche per ciclo", "",
+          table(["Ciclo", "Vita", "Difesa", "Attacco", "Esperienza", "Zenny", "Livello consigliato"],
+                [(r["ciclo"], num(r["vita"]), num(r["difesa"]), num(r["attacco"]), num(r["xp"]), num(r["zenny"]), r["livello_ideale"]) for r in st])]
+    prev = f"[← {MOSTRI[g-1]}]({MSLUG[g-1]}.md)" if g > 1 else ""
+    nxt = f"[{MOSTRI[g+1]} →]({MSLUG[g+1]}.md)" if g < len(MOSTRI) else ""
+    p += ["", "---", "", f"{prev}{' · ' if prev and nxt else ''}{nxt}"]
+    write(f"mostri/{MSLUG[g]}.md", "\n".join(p))
+
+# ---------------------------------------------------------------- armi
+s = ["# Armi", "",
+     f"Ci sono **{len(classi)} classi d'arma**. Ogni classe ha **{len(rami)} rami** di potenziamento, e ogni ramo ha **6 versioni** (da I a VI).", "",
+     "## Come si calcola il danno", "",
+     "In breve, il colpo del cacciatore vale:", "",
+     "**attacco del cacciatore × attacco dell'arma × moltiplicatore della classe**", "",
+     "- **Attacco del cacciatore:** cresce con il livello e con le abilità (Attacco su, Attacco forte...).",
+     "- **Attacco dell'arma:** il moltiplicatore scritto su ogni arma (×1 per la prima, fino a oltre ×5 per le ultime).",
+     "- **Moltiplicatore della classe:** dipende da come si usa l'arma (cariche, combo, stack...).", "",
+     "Dal risultato si toglie la **difesa del mostro**. Se il colpo è **critico** si moltiplica per il moltiplicatore critico "
+     "(×1,2 di base, più le abilità e il valore *critico* dell'arma). La probabilità di critico è l'**affinità** dell'arma più quella delle abilità.", "",
+     "!!! tip \"Prova i numeri\"", "    Nella [Forgia di Gemma](/forgia/) scegli arma, armatura e livello e vedi il danno esatto.", "",
+     "## Le classi", "",
+     table(["Classe", "Moltiplicatore", "Come funziona"],
+           [(f"[{classi[c]}]({CSLUG[c]}.md)",
+             molt(CLASSE[c][0]) if CLASSE[c][0] == CLASSE[c][1] else f"{molt(CLASSE[c][0])} → {molt(CLASSE[c][1])}",
+             CLASSE[c][2] or "fisso") for c in sorted(classi)]),
+     "",
+     "## I rami", "",
+     "Tutte le classi hanno gli stessi rami. Si parte dal ramo Iniziale e, arrivati a una certa versione, si può passare a un ramo nuovo.", "",
+     table(["Ramo", "Nome nell'arma", "Caratteristica", "Si sblocca da", "Mostri"],
+           [(r["ramo"], r["nome nell'arma"], r["caratteristica"], r["parte da"] or "—", r["mostri"]) for r in rami]),
+     "",
+     "## Le voci di un'arma", "",
+     "| Voce | Significato |", "|---|---|",
+     "| Attacco | moltiplicatore dell'attacco del cacciatore |",
+     "| Affinità | probabilità di critico in più (può essere negativa) |",
+     "| Critico | moltiplicatore che si aggiunge al danno critico |",
+     "| Slot | quante gemme si possono incastonare |",
+     "| Status | probabilità di paralizzare o addormentare il mostro (solo ramo Status, che avvelena sempre al primo colpo) |",
+     "| Deriva da | l'arma da potenziare per ottenerla |"]
+write("armi/index.md", "\n".join(s))
+
+for c in sorted(classi):
+    p = ["---", "hide:", "  - toc", "---", "", f"# {classi[c]}", "",
+         f"**Moltiplicatore di classe:** " + (molt(CLASSE[c][0]) if CLASSE[c][0] == CLASSE[c][1] else f"{molt(CLASSE[c][0])} → {molt(CLASSE[c][1])}")
+         + (f" ({CLASSE[c][2]})" if CLASSE[c][2] else ""), ""]
+    mie = [a for a in armi if a["classe"] == c]
+    for r in rami:
+        lista = sorted([a for a in mie if a["ramo"] == r["ramo"]], key=lambda a: a["versione"])
+        if not lista:
+            continue
+        p += [f"## {r['ramo']}", "", f"*{r['caratteristica'][0].upper()}{r['caratteristica'][1:]}.*" +
+              (f" Si sblocca da: {r['parte da']}." if r["parte da"] else ""), ""]
+        righe = []
+        for a in lista:
+            mats = []
+            for k in (1, 2, 3):
+                if a.get(f"mat{k}"):
+                    mats.append(f"{a[f'mat{k}']} ×{num(a[f'qta{k}'])}")
+            da = ARMI_ID.get(a["upgrades_from"])
+            stat = f"{num(a['status_%'])}%" if a["status_%"] else "—"
+            righe.append((a["nome"], molt(a["attack"]), f"{a['affinity']:+d}%" if a["affinity"] else "0%",
+                          molt(a["crit"]), a["slot"] or "—", stat, "<br>".join(mats), num(a["prezzo"]),
+                          da["nome"] if da else "—"))
+        p += [table(["Arma", "Attacco", "Affinità", "Critico", "Slot", "Status", "Materiali", "Zenny", "Deriva da"], righe), ""]
+    write(f"armi/{CSLUG[c]}.md", "\n".join(p))
+
+# ---------------------------------------------------------------- armature + abilità
+TIPI = {1: "Elmo", 2: "Torso", 3: "Guanti", 4: "Cinta", 5: "Stivali"}
+RANGHI = ["D", "C", "B", "A", "S"]
+TIPOSET = {"grande": "mostro grande", "piccolo": "mostro piccolo", "entry level": "iniziale", "fattoria": "fattoria"}
+AB = {a["id"]: a for a in abil}
+ABSLUG = {a["id"]: slug(a["nome"]) for a in abil}
+ABNOME = {a["nome"]: a["id"] for a in abil}
+PEZZI_SET = collections.defaultdict(list)
+for x in pezzi:
+    PEZZI_SET[x["id_set"]].append(x)
+TIER_P = collections.defaultdict(list)
+for t in tiers:
+    TIER_P[t["id_pezzo"]].append(t)
+SET_ID = {x["id_set"]: x for x in set_arm}
+
+PULIZIA = {" (percentuale, non più fisso)": "", "; abilità normale: 1 punto = attiva": "",
+           " (malus per armature molto forti)": ""}
+
+
+def ab_link(i, rel="../abilita/"):
+    return f"[{AB[i]['nome']}]({rel}{ABSLUG[i]}.md)"
+
+
+def valore(a, v):
+    testo = a["effetto (X = valore del livello)"]
+    perc = "X%" in testo and all(x < 1 for x in vals(a))
+    if a["nome"] == "Scherma":
+        perc = True
+    if perc:
+        v = v * 100
+    t = f"{v:.3f}".rstrip("0").rstrip(".").replace(".", ",")
+    return t
+
+
+def vals(a):
+    return [a[f"lv{i}"] for i in range(1, 6) if a[f"lv{i}"] is not None]
+
+
+def effetto(a):
+    t = a["effetto (X = valore del livello)"]
+    for k, v in PULIZIA.items():
+        t = t.replace(k, v)
+    if a["nome"] == "Scherma":
+        t = t.replace("+X", "+X%")
+    return t
+
+
+def lv_testo(a, lv):
+    t = effetto(a)
+    v = vals(a)
+    if not v or lv > len(v):
+        return t
+    return t.replace("X", valore(a, v[lv - 1]))
+
+
+# fonti: armatura (set -> pezzi e punti), essenza, gemme, combinate, potenziamento
+FONTE_ARM = collections.defaultdict(lambda: collections.defaultdict(list))  # ab -> set -> [(tipo, pt per tier)]
+NEG_ARM = collections.defaultdict(lambda: collections.defaultdict(list))
+ESS_SET = collections.defaultdict(list)
+for x in set_arm:
+    for pz in PEZZI_SET[x["id_set"]]:
+        tl = sorted(TIER_P[pz["id_pezzo"]], key=lambda t: t["tier"])
+        punti = collections.defaultdict(dict)
+        neg = collections.defaultdict(dict)
+        for t in tl:
+            for k in (1, 2):
+                if t[f"id_ab{k}"]:
+                    punti[t[f"id_ab{k}"]][t["tier"]] = t[f"pt{k}"]
+            if t["id_neg"]:
+                neg[t["id_neg"]][t["tier"]] = t["pt_neg"]
+        for ab, d in punti.items():
+            FONTE_ARM[ab][x["id_set"]].append((pz["tipo"], d))
+        for ab, d in neg.items():
+            NEG_ARM[ab][x["id_set"]].append((pz["tipo"], d))
+    if x["abilità_set (essenza/anima/fattoria)"]:
+        nome = x["abilità_set (essenza/anima/fattoria)"]
+        if nome in ABNOME:
+            ESS_SET[ABNOME[nome]].append(x["id_set"])
+GEMME_AB = collections.defaultdict(list)
+for g in gemme:
+    GEMME_AB[g["id_abilita"]].append(g)
+DA_COMB = collections.defaultdict(lambda: collections.defaultdict(dict))  # ab -> combinata -> lv -> +n
+COMB_DA = collections.defaultdict(lambda: collections.defaultdict(dict))  # combinata -> lv -> ab -> +n
+for c in comb:
+    DA_COMB[c["id_abilita"]][c["id_combinata"]][c["livello"]] = c["livelli_aggiunti"]
+    COMB_DA[c["id_combinata"]][c["livello"]][c["id_abilita"]] = c["livelli_aggiunti"]
+
+
+def range_pt(d):
+    v = [d[k] for k in sorted(d)]
+    return str(v[0]) if min(v) == max(v) else f"{min(v)} → {max(v)}"
+
+
+def abilita_set(xid):
+    """abilità di un set: id -> punti massimi sommando i 5 pezzi al tier 5"""
+    tot = collections.Counter()
+    for pz in PEZZI_SET[xid]:
+        tl = sorted(TIER_P[pz["id_pezzo"]], key=lambda t: t["tier"])
+        if not tl:
+            continue
+        t = tl[-1]
+        for k in (1, 2):
+            if t[f"id_ab{k}"]:
+                tot[t[f"id_ab{k}"]] += t[f"pt{k}"]
+    return tot
+
+
+# --- armature/index.md
+s = ["# Armature", "",
+     f"Ci sono **{len(set_arm)} armature**. Ognuna ha fino a **5 pezzi**: Elmo, Torso, Guanti, Cinta e Stivali. "
+     "Ogni pezzo si potenzia in **5 tier** (da T1 a T5): a ogni tier sale la difesa, crescono i punti abilità e spesso si aprono slot per le gemme.", "",
+     "## Come funzionano le abilità", "",
+     "- Ogni pezzo dà dei **punti** in una o più abilità. I punti di tutti i pezzi, delle gemme e del talismano si **sommano**.",
+     "- Ogni abilità ha un **livello massimo**: i punti oltre il massimo non servono.",
+     "- Non serve indossare pezzi dello stesso set: puoi **mischiare** pezzi di armature diverse per avere le abilità che preferisci.",
+     "- Alcuni pezzi hanno un'abilità **negativa** (per esempio Pacifico o Maledizione): è il prezzo da pagare per pezzi molto forti.", "",
+     "## Essenze", "",
+     "Alcuni set di mostri iconici hanno un'**essenza**: un'abilità speciale che si attiva indossando più pezzi dello **stesso set**.", "",
+     "| Pezzi dello stesso set | Livello dell'essenza |", "|---|---|",
+     "| 2 | 1 |", "| 3 o 4 | 2 |", "| 5 | 3 |", "",
+     "Le **gemme essenza** (dal livello 300) contano come pezzi in più, ma solo se l'essenza è già attiva con i pezzi indossati (almeno 2). "
+     "Alcune essenze **potenziano** un'abilità normale (+1 / +1 / +2 livelli) e le permettono di superare il suo massimo.", "",
+     "## Rango", "",
+     "Il rango (da D a S) indica quanto è avanzato il mostro da cui viene l'armatura: le armature di rango più alto si costruiscono più avanti nel gioco.", "",
+     "!!! tip \"Prova i set\"", "    Nella [Forgia di Gemma](/forgia/) puoi mettere insieme pezzi, gemme e talismano e vedere subito le abilità attive.", ""]
+for rg in RANGHI:
+    gruppo = sorted([x for x in set_arm if x["rango"] == rg], key=lambda x: (x["grado_mostro"], x["id_set"]))
+    if not gruppo:
+        continue
+    s += [f"## Rango {rg}", ""]
+    righe = []
+    for x in gruppo:
+        tot = abilita_set(x["id_set"])
+        abs_ = ", ".join(f"{ab_link(i, '../abilita/')} {v}" for i, v in sorted(tot.items(), key=lambda kv: -kv[1]))
+        ess = x["abilità_set (essenza/anima/fattoria)"]
+        ess = ab_link(ABNOME[ess], "../abilita/") if ess in ABNOME else "—"
+        m = x["mostro"]
+        mm = f"[{m}](../mostri/{MSLUG[NOME2G[m]]}.md)" if m in NOME2G else (m or "—")
+        righe.append((f"[{x['nome']}]({SSLUG[x['id_set']]}.md)", mm, len(PEZZI_SET[x["id_set"]]), abs_, ess))
+    s += [table(["Armatura", "Mostro", "Pezzi", "Abilità (punti al T5, tutti i pezzi)", "Essenza"], righe), ""]
+write("armature/index.md", "\n".join(s))
+
+# --- una pagina per set
+for x in set_arm:
+    xid = x["id_set"]
+    m = x["mostro"]
+    p = ["---", "hide:", "  - toc", "---", "", f"# {x['nome']}", ""]
+    info = [f"**Rango:** {x['rango']}", f"**Tipo:** {TIPOSET.get(x['tipo'], x['tipo'])}"]
+    if m in NOME2G:
+        info.append(f"**Mostro:** [{m}](../mostri/{MSLUG[NOME2G[m]]}.md) (grado {NOME2G[m]})")
+    p.append(" · ".join(info))
+    ess = x["abilità_set (essenza/anima/fattoria)"]
+    if ess in ABNOME:
+        a = AB[ABNOME[ess]]
+        v = vals(a)
+        p += ["", f"!!! abstract \"{ess}\"", "    Si attiva indossando almeno 2 pezzi di questo set.", ""]
+        if v and a["max"] > 1 and "potenzia " not in effetto(a):
+            for i, n in zip(range(1, a["max"] + 1), ["2 pezzi", "3-4 pezzi", "5 pezzi"]):
+                p.append(f"    - **Livello {i}** ({n}): {lv_testo(a, i)}")
+        else:
+            p.append(f"    {lv_testo(a, 1)[0].upper()}{lv_testo(a, 1)[1:]}.")
+        p.append(f"\n    [Dettagli dell'abilità]({'../abilita/' + ABSLUG[a['id']]}.md)")
+    tot = abilita_set(xid)
+    if tot:
+        p += ["", "**Abilità con tutti i pezzi al T5:** " + ", ".join(f"{ab_link(i)} {v}" for i, v in sorted(tot.items(), key=lambda kv: -kv[1]))]
+    for pz in sorted(PEZZI_SET[xid], key=lambda z: z["idTipo"]):
+        tl = sorted(TIER_P[pz["id_pezzo"]], key=lambda t: t["tier"])
+        p += ["", f"## {pz['nome']}", ""]
+        righe = []
+        for t in tl:
+            ab = [f"{ab_link(t[f'id_ab{k}'])} {t[f'pt{k}']}" for k in (1, 2) if t[f"id_ab{k}"]]
+            if t["id_neg"]:
+                ab.append(f"{ab_link(t['id_neg'])} {t['pt_neg']} *(negativa)*")
+            mats = [f"{t[f'mat{k}']} ×{num(t[f'qta{k}'])}" for k in range(1, 6) if t.get(f"mat{k}")]
+            righe.append((f"T{t['tier']}", num(t["difesa"]), t["n_slot"] or "—", "<br>".join(ab) or "—",
+                          "<br>".join(mats), num(t["zenny"])))
+        p.append(table(["Tier", "Difesa", "Slot", "Abilità", "Materiali", "Zenny"], righe))
+    write(f"armature/{SSLUG[xid]}.md", "\n".join(p))
+
+# --- abilita/index.md
+CAT_ORD = ["Offensiva", "Critico", "Condizionale", "Statistica", "Status", "Arma", "Combinata", "Set", "Raccolta", "Negativa"]
+CAT_DESC = {"Offensiva": "aumentano direttamente l'attacco o il danno",
+            "Critico": "probabilità e forza dei colpi critici",
+            "Condizionale": "si attivano solo in certe situazioni",
+            "Statistica": "vita, difesa, stamina e sopravvivenza",
+            "Status": "veleno, paralisi, sonno e danni nel tempo",
+            "Arma": "funzionano solo con alcune classi d'arma",
+            "Combinata": "danno livelli di più abilità insieme",
+            "Set": "essenze e abilità che si attivano con più pezzi dello stesso set",
+            "Raccolta": "materiali ottenuti",
+            "Negativa": "abilità che peggiorano il cacciatore: si trovano su pezzi molto forti"}
+s = ["# Abilità", "",
+     f"Ci sono **{len(abil)} abilità**. Si ottengono con i pezzi di armatura, le gemme e i talismani: i punti si sommano fino al livello massimo di ogni abilità.", "",
+     "| Termine | Significato |", "|---|---|",
+     "| Lucky | si tira la probabilità due volte e si tiene il risultato migliore |",
+     "| Unlucky | si tira la probabilità due volte e si tiene il risultato peggiore |",
+     "| Combinata | abilità che dà livelli di altre abilità; si sommano a quelli che hai già, fino al massimo di ciascuna |",
+     "| Essenza | abilità di set: livello 1 con 2 pezzi, livello 2 con 3 pezzi, livello 3 con 5 pezzi |",
+     "| Potenziamento | alcune essenze danno +1 / +1 / +2 livelli a un'abilità normale, anche oltre il suo massimo (fino a max + 2) |", ""]
+for cat in CAT_ORD:
+    lista = sorted([a for a in abil if a["categoria"] == cat], key=lambda a: a["nome"])
+    if not lista:
+        continue
+    s += [f"## {cat}", "", f"*{CAT_DESC[cat][0].upper()}{CAT_DESC[cat][1:]}.*", ""]
+    righe = []
+    for a in lista:
+        fonti = []
+        if FONTE_ARM.get(a["id"]) or NEG_ARM.get(a["id"]):
+            fonti.append("armature")
+        if ESS_SET.get(a["id"]):
+            fonti.append("set")
+        if GEMME_AB.get(a["id"]):
+            fonti.append("gemme")
+        if DA_COMB.get(a["id"]):
+            fonti.append("combinate")
+        righe.append((f"[{a['nome']}]({ABSLUG[a['id']]}.md)", a["max"], a["armi"], ", ".join(fonti)))
+    s += [table(["Abilità", "Livello max", "Armi", "Dove si trova"], righe), ""]
+write("abilita/index.md", "\n".join(s))
+
+# --- una pagina per abilità
+for a in abil:
+    i = a["id"]
+    p = [f"# {a['nome']}", "",
+         f"**Categoria:** {a['categoria']} · **Livello massimo:** {a['max']}"
+         + (f" (fino a {a['max con essenza']} con {ab_link(ABNOME[a['potenziata da']], '')})" if a["potenziata da"] in ABNOME else "")
+         + f" · **Armi:** {a['armi']}", ""]
+    v = vals(a)
+    if a["categoria"] == "Combinata" and COMB_DA.get(i):
+        righe = [(lv, ", ".join(f"{ab_link(k, '')} +{n}" for k, n in d.items())) for lv, d in sorted(COMB_DA[i].items())]
+        p += ["## Effetto", "", table(["Livello", "Abilità ottenute"], righe)]
+    elif v and a["max"] >= 1 and not ("potenzia " in effetto(a)):
+        top = a["max con essenza"] or a["max"]
+        righe = []
+        for lv in range(1, min(top, len(v)) + 1):
+            righe.append((f"{lv}" + (" *(con essenza)*" if lv > a["max"] else ""), lv_testo(a, lv)))
+        p += ["## Effetto", "", table(["Livello", "Effetto"], righe)]
+    else:
+        p += ["## Effetto", "", effetto(a)[0].upper() + effetto(a)[1:] + "."]
+    if a["malus"]:
+        p += ["", f"!!! warning \"Attenzione\"", f"    {a['malus'][0].upper()}{a['malus'][1:]}."]
+    p += ["", "## Dove si trova", ""]
+    trovato = False
+    if ESS_SET.get(i):
+        trovato = True
+        p += ["**Essenza dei set:** " + ", ".join(f"[{SET_ID[x]['nome']}](../armature/{SSLUG[x]}.md)" for x in ESS_SET[i])
+              + " (2 pezzi = liv 1, 3-4 pezzi = liv 2, 5 pezzi = liv 3)", ""]
+    for titolo, fonte in (("Pezzi di armatura", FONTE_ARM), ("Pezzi di armatura (come abilità negativa)", NEG_ARM)):
+        if fonte.get(i):
+            trovato = True
+            righe = []
+            for xid, lst in sorted(fonte[i].items(), key=lambda kv: (RANGHI.index(SET_ID[kv[0]]["rango"]), SET_ID[kv[0]]["grado_mostro"])):
+                x = SET_ID[xid]
+                righe.append((f"[{x['nome']}](../armature/{SSLUG[xid]}.md)", x["rango"],
+                              ", ".join(f"{tp} ({range_pt(d)})" for tp, d in lst)))
+            p += [f"### {titolo}", "", table(["Armatura", "Rango", "Pezzi (punti dal T1 al T5)"], righe), ""]
+    if GEMME_AB.get(i):
+        trovato = True
+        righe = []
+        for g in sorted(GEMME_AB[i], key=lambda g: (g["livello richiesto"] or 0, g["punti"])):
+            mats = [f"{g[f'mat{k}']} ×{num(g[f'qta{k}'])}" for k in (1, 2, 3) if g.get(f"mat{k}")]
+            righe.append((g["nome"], g["punti"], g["livello richiesto"], "<br>".join(mats), num(g["prezzo"])))
+        p += ["### Gemme", "", table(["Gemma", "Punti", "Livello richiesto", "Materiali", "Zenny"], righe), ""]
+        if any(g["fascia"] == "essenza" for g in GEMME_AB[i]):
+            p += ["La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati.", ""]
+    if DA_COMB.get(i):
+        trovato = True
+        righe = [(ab_link(c, ""), ", ".join(f"liv {lv}: +{n}" for lv, n in sorted(d.items()))) for c, d in DA_COMB[i].items()]
+        p += ["### Abilità combinate", "", table(["Combinata", "Livelli dati"], righe), ""]
+    if not trovato:
+        p.append("Al momento non si trova su armature o gemme.")
+    write(f"abilita/{ABSLUG[i]}.md", "\n".join(p))
+
+nav_arm = "\n".join(
+    f"      - Rango {rg}:\n" + "\n".join(f"          - \"{x['nome']}\": armature/{SSLUG[x['id_set']]}.md"
+                                        for x in sorted([x for x in set_arm if x["rango"] == rg], key=lambda x: (x["grado_mostro"], x["id_set"])))
+    for rg in RANGHI if any(x["rango"] == rg for x in set_arm))
+nav_ab = "\n".join(
+    f"      - {cat}:\n" + "\n".join(f"          - \"{a['nome']}\": abilita/{ABSLUG[a['id']]}.md"
+                                    for a in sorted([a for a in abil if a["categoria"] == cat], key=lambda a: a["nome"]))
+    for cat in CAT_ORD if any(a["categoria"] == cat for a in abil))
+
+# ---------------------------------------------------------------- gemme + talismani
+amu_base = sheet("amuleti_nuovi")
+amu_cas = [r for r in sheet("amuleti_casuali") if r["rarità"] in ("Comune", "Raro", "Epico", "Leggendario")]
+mkt = list(wb["market"].iter_rows(values_only=True))
+VENDI_GEMMA = {r[1]: r[3] for r in mkt if r and r[0] == "gemma"}
+VENDI_AMU = {r[2]: r[3] for r in mkt if r and r[0] in ("amuleto base", "amuleto casuale")}
+GEMMA_ID = {g["id"]: g for g in gemme}
+FASCE = [("base", "Fascia base", "le gemme più semplici: la I dal livello 60, la II dal livello 300"),
+         ("medio", "Fascia media", "la I dal livello 120, la II dal livello 300"),
+         ("alto", "Fascia alta", "le abilità più forti: la I dal livello 200, la II dal livello 350"),
+         ("combinata", "Gemme delle abilità combinate", "la I dal livello 100, la II dal livello 200; danno livelli di più abilità insieme"),
+         ("essenza", "Gemme essenza", "dal livello 300; contano come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati (almeno 2)")]
+
+s = ["# Gemme", "",
+     f"Ci sono **{len(gemme)} gemme**. Ogni gemma dà punti in un'abilità e si incastona negli **slot** di armi, pezzi di armatura e talismani.", "",
+     "## Come funzionano", "",
+     "- Ogni pezzo ha da **0 a 3 slot**. **Qualunque gemma entra in qualunque slot.**",
+     "- I punti delle gemme si **sommano** a quelli dell'armatura e del talismano, fino al livello massimo dell'abilità.",
+     "- Il **livello richiesto** serve solo per **creare** la gemma al Fabbro: una volta creata, la puoi usare a qualunque livello.",
+     "- La gemma **II** si crea potenziando la gemma **I** della stessa abilità.",
+     "- Le gemme si possono **vendere** al mercato, ma non mentre sono incastonate.", "",
+     "!!! tip \"Prova le gemme\"", "    Nella [Forgia di Gemma](/forgia/) puoi incastonare le gemme e vedere subito quali abilità si attivano.", "",
+     "## Fasce", "",
+     table(["Fascia", "Gemme", "Quando"], [(f"[{t}](#{slug(t)})", sum(1 for g in gemme if g["fascia"] == k), d) for k, t, d in FASCE]), ""]
+for k, t, d in FASCE:
+    lista = sorted([g for g in gemme if g["fascia"] == k], key=lambda g: (g["abilità"], g["punti"]))
+    s += [f"## {t}", "", f"*{d[0].upper()}{d[1:]}.*", ""]
+    righe = []
+    for g in lista:
+        mats = [f"{g[f'mat{j}']} ×{num(g[f'qta{j}'])}" for j in (1, 2, 3) if g.get(f"mat{j}")]
+        da = GEMMA_ID.get(g["potenzia da"])
+        if da:
+            mats.insert(0, f"{da['nome']} ×1")
+        abl = f"[{g['abilità']}](../abilita/{ABSLUG[g['id_abilita']]}.md)" if g["id_abilita"] in ABSLUG else g["abilità"]
+        righe.append((g["nome"], abl, g["punti"], g["livello richiesto"], "<br>".join(mats), num(g["prezzo"]),
+                      num(VENDI_GEMMA.get(g["id"]))))
+    s += [table(["Gemma", "Abilità", "Punti", "Livello", "Materiali", "Zenny", "Vendita"], righe), ""]
+write("gemme/index.md", "\n".join(s))
+
+# --- talismani
+BOX = ["bronzo", "argento", "oro", "platino", "diamante", "leggendario"]
+CHANCE_AMU = [2, 4, 6, 8, 10, 25]  # probabilità che un box contenga un amuleto (solo per le parole)
+SLOT_TXT = {"Comune": "1", "Raro": "1 o 2", "Epico": "2", "Leggendario": "3"}
+AB_TXT = {"Comune": "1 abilità da 1 punto",
+          "Raro": "1 abilità da 1 o 2 punti (più spesso 1)",
+          "Epico": "2 abilità: una da 2 punti e una da 1",
+          "Leggendario": "2 abilità: una da 2 o 3 punti e una da 1 o 2"}
+FASCIA_TXT = {"base": "solo fascia base", "base, medio": "fascia base e media", "tutte": "tutte le fasce"}
+pool = sorted({g["id_abilita"] for g in gemme if g["fascia"] in ("base", "medio", "alto")}, key=lambda i: AB[i]["nome"])
+fascia_ab = {}
+for g in gemme:
+    if g["fascia"] in ("base", "medio", "alto"):
+        fascia_ab[g["id_abilita"]] = g["fascia"]
+s = ["# Talismani", "",
+     "Il talismano è il settimo pezzo dell'equipaggiamento, insieme all'arma e ai 5 pezzi di armatura. Ci sono due tipi di talismano: **base** e **casuale**.", "",
+     "## Talismani base", "",
+     "Si creano al Fabbro. **Non hanno abilità proprie**: servono per i loro **slot**, dove incastonare le gemme. Ognuno si ottiene potenziando il precedente.", "",
+     table(["Talismano", "Slot", "Livello richiesto", "Materiali", "Zenny", "Vendita"],
+           [(a["nome"], a["slot"], a["livello richiesto"],
+             "<br>".join(([f"{amu_base[a['potenzia da'] - 1]['nome']} ×1"] if a["potenzia da"] else [])
+                         + [f"{a[f'mat{j}']} ×{num(a[f'qta{j}'])}" for j in (1, 2, 3) if a.get(f"mat{j}")]),
+             num(a["prezzo"]), num(VENDI_AMU.get(a["nome"]))) for a in amu_base]),
+     "",
+     "## Talismani casuali", "",
+     "Si trovano nei **Box di gilda**. Hanno **abilità e slot estratti a caso** in base alla rarità. "
+     "Le due abilità di un talismano sono sempre diverse e i punti non superano mai il massimo dell'abilità.", "",
+     table(["Rarità", "Slot", "Abilità", "Abilità possibili", "Vendita", "Smontaggio"],
+           [(a["rarità"], SLOT_TXT[a["rarità"]], AB_TXT[a["rarità"]], FASCIA_TXT.get(a["fasce estraibili"], a["fasce estraibili"]),
+             num(VENDI_AMU.get(f"Amuleto casuale {a['rarità']}")), a["smontaggio"]) for a in amu_cas]),
+     "",
+     "Si possono tenere al massimo **50 talismani**; quelli che vuoi conservare si possono **bloccare**. "
+     "Smontando un talismano casuale si ottengono gioielli.", "",
+     "### Dai Box di gilda", "",
+     "Ogni Box di gilda può contenere anche un talismano casuale. I box migliori ne danno più spesso e di rarità più alta.", "",
+     table(["Box", "Contiene un talismano"] + [a["rarità"] for a in amu_cas],
+           [(f"Box di gilda {b}", frequenza(CHANCE_AMU[i]),
+             *[frequenza(float(str(a["% per box bronzo/argento/oro/platino/diamante/leggendario"]).split("/")[i])) for a in amu_cas])
+            for i, b in enumerate(BOX)]),
+     "",
+     "*Le colonne delle rarità dicono, quando esce un talismano, quanto spesso è di quella rarità.*", "",
+     "### Abilità che possono uscire", "",
+     "Solo le abilità che hanno una gemma di fascia base, media o alta. "
+     "Le abilità di fascia base escono più spesso, quelle di fascia alta più di rado. "
+     "Essenze e abilità combinate non escono mai sui talismani.", "",
+     table(["Abilità", "Fascia", "Livello max"],
+           [(f"[{AB[i]['nome']}](../abilita/{ABSLUG[i]}.md)", {"base": "base", "medio": "media", "alto": "alta"}[fascia_ab[i]], AB[i]["max"]) for i in pool])]
+write("talismani/index.md", "\n".join(s))
+
+# ---------------------------------------------------------------- oggetti + mercato
+edifici = sheet("edifici")
+VENDI = {}
+for r in mkt:
+    if r and r[0] in ("materiale", "risorsa", "varie") and isinstance(r[1], int):
+        VENDI[r[1]] = r[3]
+NOME2ID = {o["nome"]: o["id"] for o in oggetti}
+OGG = {o["id"]: o for o in oggetti}
+USO = collections.defaultdict(collections.Counter)  # id -> {categoria: n}
+for a in armi:
+    for k in (1, 2, 3):
+        if a.get(f"mat{k}_id"):
+            USO[a[f"mat{k}_id"]]["armi"] += 1
+for t in tiers:
+    for k in range(1, 6):
+        if t.get(f"mat_id{k}"):
+            USO[t[f"mat_id{k}"]]["pezzi di armatura"] += 1
+for g in gemme:
+    for k in (1, 2, 3):
+        if g.get(f"mat{k}") in NOME2ID:
+            USO[NOME2ID[g[f"mat{k}"]]]["gemme"] += 1
+for a in amu_base:
+    for k in (1, 2, 3):
+        if a.get(f"mat{k}") in NOME2ID:
+            USO[NOME2ID[a[f"mat{k}"]]]["talismani"] += 1
+for e in edifici:
+    if e.get("idOggetto"):
+        USO[e["idOggetto"]]["edifici del villaggio"] += 1
+
+
+def uso(i):
+    u = USO.get(i)
+    if not u:
+        return "—"
+    return ", ".join(f"{k} ({n})" for k, n in sorted(u.items(), key=lambda kv: -kv[1]))
+
+
+LUOGO_LINK = {l["luogo"]: f"[{l['luogo']}](../spedizioni/index.md#{slug(l['luogo'])})" for l in luoghi}
+
+
+def fonte(o):
+    parti = []
+    for pezzo in (o["fonte"] or "").split(" · "):
+        if pezzo.startswith("Spedizione: "):
+            parti.append("Spedizione: " + ", ".join(LUOGO_LINK.get(x.strip(), x.strip()) for x in pezzo[12:].split(",")))
+        elif pezzo in ("Fattoria", "Miniera"):
+            parti.append(f"{pezzo} del villaggio")
+        elif pezzo:
+            parti.append(pezzo)
+    return "<br>".join(parti) or "—"
+
+
+def vend(i):
+    return num(VENDI[i]) if i in VENDI else "non vendibile"
+
+
+GACHA = {o["id"] for o in oggetti if "riservato al gacha" in (o["fonte"] or "")}
+CONSUMABILI = [r for r in mkt if r and isinstance(r[0], int) and 1050 <= r[0] <= 1600]
+CONS_ID = {r[0] for r in CONSUMABILI}
+CAT_RIS = [("Piante e funghi", range(1001, 1050)), ("Minerali e cristalli", range(1101, 1200)), ("Insetti", range(1201, 1300))]
+
+# --- oggetti/index.md
+s = ["# Oggetti", "",
+     "Tutto quello che finisce nella borsa del cacciatore: materiali dei mostri, risorse, gioielli, box, ticket e consumabili. "
+     "Per ogni oggetto trovi dove si ottiene, a cosa serve e quanto vale al mercato.", "",
+     "| Pagina | Cosa contiene |", "|---|---|",
+     "| [Materiali dei mostri](materiali-mostri.md) | i 300 materiali lasciati dai mostri (3 per mostro) |",
+     "| [Risorse](risorse.md) | piante, minerali e insetti: dalla Fattoria, dalla Miniera e dalle spedizioni |",
+     "| [Gioielli, box e ticket](gioielli-box-ticket.md) | gioielli, Box di gilda, ticket mostro e ticket sfida |",
+     "| [Consumabili](consumabili.md) | oggetti da usare durante la caccia, si comprano al mercato |", "",
+     "Nella colonna **Serve per** trovi in quante ricette compare l'oggetto (armi, pezzi di armatura, gemme, talismani, edifici del villaggio)."]
+write("oggetti/index.md", "\n".join(s))
+
+# --- materiali dei mostri
+s = ["# Materiali dei mostri", "",
+     "Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **raro**. "
+     "Nei cicli più alti i materiali rari escono più spesso (vedi [Mostri](../mostri/index.md#rarita-dei-materiali-per-ciclo)).", ""]
+righe = []
+for g, n in sorted(MOSTRI.items()):
+    for rar, nome, oid in sorted(DROP[g], key=lambda x: ORD[x[0]]):
+        righe.append((nome, f"[{n}](../mostri/{MSLUG[g]}.md)", rar, uso(oid), vend(oid)))
+s += [table(["Materiale", "Mostro", "Rarità", "Serve per", "Vendita"], righe)]
+write("oggetti/materiali-mostri.md", "\n".join(s))
+
+# --- risorse
+s = ["# Risorse", "",
+     "Le risorse si raccolgono nella **Fattoria** e nella **Miniera** del villaggio e durante le **spedizioni**. "
+     "La colonna *Dal livello* indica il livello da cui la risorsa diventa disponibile.", ""]
+for titolo, rng in CAT_RIS:
+    lista = [o for o in oggetti if o["id"] in rng and o["id"] not in GACHA and o["id"] not in CONS_ID]
+    s += [f"## {titolo}", "", table(["Risorsa", "Dal livello", "Dove si trova", "Serve per", "Vendita"],
+                                    [(o["nome"], o["livello"] or "—", fonte(o), uso(o["id"]), vend(o["id"])) for o in lista]), ""]
+semi = [o for o in oggetti if o["id"] in (1051, 1052)]
+s += ["## Semi", "", "I semi sono anche [consumabili](consumabili.md): si possono usare in caccia.", "",
+      table(["Seme", "Dal livello", "Dove si trova", "Vendita"], [(o["nome"], o["livello"], fonte(o), vend(o["id"])) for o in semi])]
+write("oggetti/risorse.md", "\n".join(s))
+
+# --- gioielli, box e ticket
+gio = [o for o in oggetti if 1401 <= o["id"] <= 1407]
+box = [o for o in oggetti if o["id"] in (1408, 1409, 1410, 1411, 1412, 1418)]
+tsf = [o for o in oggetti if 1413 <= o["id"] <= 1417]
+s = ["# Gioielli, box e ticket", "",
+     "## Gioielli e oggetti rari delle spedizioni", "",
+     "I gioielli servono soprattutto per creare **gemme** e **talismani**. Si ottengono anche smontando i [talismani casuali](../talismani/index.md).", "",
+     table(["Oggetto", "Dal livello", "Dove si trova", "Serve per", "Vendita"],
+           [(o["nome"], o["livello"] or "—", fonte(o), uso(o["id"]), vend(o["id"])) for o in gio]), "",
+     "## Box di gilda", "",
+     "I Box di gilda si trovano nelle [spedizioni](../spedizioni/index.md). Aprendoli si ottiene un **ticket mostro** "
+     "(il Box leggendario ne dà due) e a volte un [talismano casuale](../talismani/index.md#dai-box-di-gilda). I box non si possono vendere.", ""]
+righe = []
+for o in box:
+    m = re.search(r"contiene (2 )?ticket mostro gradi (\d+)-(\d+)", o["fonte"] or "")
+    cont = f"{'2 ticket' if m.group(1) else '1 ticket'} mostro, gradi {m.group(2)}–{m.group(3)}" if m else "—"
+    sp = (o["fonte"] or "").split("Spedizione: ")[-1]
+    righe.append((o["nome"], cont, ", ".join(LUOGO_LINK.get(x.strip(), x.strip()) for x in sp.split(","))))
+s += [table(["Box", "Contiene", "Spedizioni"], righe), "",
+      "## Ticket mostro", "",
+      "Un ticket mostro **fa comparire** il mostro indicato, così puoi cacciarlo quando vuoi per farmare i suoi materiali. "
+      "Ogni mostro ha il suo ticket; il grado del mostro decide in quale box si trova.", ""]
+gruppi = collections.OrderedDict()
+for g in sorted(TICKET):
+    gruppi.setdefault(TICKET[g][1], []).append(f"[{MOSTRI[g]}](../mostri/{MSLUG[g]}.md)")
+s += [table(["Box", "Ticket dei mostri"], [(b, ", ".join(v)) for b, v in gruppi.items()]), "",
+      "## Ticket sfida", "",
+      "I ticket sfida si ottengono, di rado, sconfiggendo i mostri. Servono a **sbloccare i potenziamenti delle armi**. "
+      "I ticket di livello più alto escono solo dai cicli più avanzati (vedi [Mostri](../mostri/index.md#ticket-sfida)).", "",
+      table(["Ticket", "Da quale ciclo"], [(o["nome"], re.search(r"dai cicli ([^·]+)", o["fonte"]).group(1).strip()) for o in tsf])]
+write("oggetti/gioielli-box-ticket.md", "\n".join(s))
+
+# --- consumabili
+LIVP = [1, 50, 100, 150, 200, 250, 300, 350, 400, 450, 500]
+s = ["# Consumabili", "",
+     "I consumabili si **comprano al mercato** e si usano durante la caccia. Gli effetti valgono solo per chi li usa e "
+     "**solo sul mostro in corso**: finiscono quando il mostro muore o scappa. I consumabili non si possono rivendere.", "",
+     table(["Oggetto", "Effetto", "Durata", "Dal livello", "Al giorno", "Note"],
+           [(r[1], r[2], r[3], r[5], f"max {r[6]}", r[7]) for r in CONSUMABILI]), "",
+     "## Prezzi", "",
+     "Il prezzo **cresce con il livello del cacciatore**. Prezzi in zenny:", "",
+     table(["Oggetto"] + [f"L{l}" for l in LIVP], [(r[1], *[num(r[8 + i]) for i in range(len(LIVP))]) for r in CONSUMABILI])]
+write("oggetti/consumabili.md", "\n".join(s))
+
+# --- mercato
+s = ["# Mercato", "",
+     "Al mercato si **comprano** i consumabili e si **vendono** materiali, risorse, gioielli, gemme e talismani.", "",
+     "## Comprare", "",
+     "Si comprano solo i [consumabili](../oggetti/consumabili.md). Il prezzo dipende dal tuo livello e ogni consumabile ha un limite di acquisti al giorno.", "",
+     table(["Oggetto", "Effetto", "Dal livello", "Al giorno", "Prezzo a L1", "Prezzo a L100", "Prezzo a L500"],
+           [(r[1], r[2], r[5], r[6], num(r[8]), num(r[10]), num(r[18])) for r in CONSUMABILI]), "",
+     "## Vendere", "",
+     "- **Si vendono:** materiali dei mostri, risorse, gioielli e oggetti rari, [gemme](../gemme/index.md) e [talismani](../talismani/index.md).",
+     "- **Non si vendono:** armi, armature, ticket mostro, ticket sfida, Box di gilda e consumabili.",
+     f"- **Prezzo massimo:** nessun oggetto si vende a più di **{num(max(list(VENDI.values()) + list(VENDI_GEMMA.values()) + list(VENDI_AMU.values())))} zenny**.",
+     "- Gemme e talismani **non si vendono mentre sono equipaggiati o incastonati**.", "",
+     "| Cosa vendi | Dove trovi i prezzi |", "|---|---|",
+     "| Materiali dei mostri | [Materiali dei mostri](../oggetti/materiali-mostri.md) |",
+     "| Piante, minerali, insetti, semi | [Risorse](../oggetti/risorse.md) |",
+     "| Gioielli, Stoffa sinistra, Spazzatura | [Gioielli, box e ticket](../oggetti/gioielli-box-ticket.md) |",
+     "| Gemme | [Gemme](../gemme/index.md) (colonna Vendita) |",
+     "| Talismani | [Talismani](../talismani/index.md) (colonna Vendita) |"]
+write("mercato/index.md", "\n".join(s))
+
+# ---------------------------------------------------------------- villaggio + achievement
+import csv
+EDIFICI = ["Capo", "Fabbro", "Barriere", "Miniera", "Fattoria", "Esca"]
+EFFETTI_EDIFICI = {}  # nome -> testo (dalla sessione del bot, quando arriva)
+req = collections.defaultdict(lambda: collections.defaultdict(list))
+for e in edifici:
+    if e.get("edificio") in EDIFICI:
+        req[e["edificio"]][e["livello_target"]].append(e)
+
+
+def ogg_link(i, nome):
+    """materiale -> pagina dove si trova"""
+    if i <= 300:
+        for g, lst in DROP.items():
+            if any(x[2] == i for x in lst):
+                return f"[{nome}](../mostri/{MSLUG[g]}.md)"
+    return f"[{nome}](../oggetti/risorse.md)"
+
+
+s = ["# Villaggio", "",
+     "Il villaggio è della **gilda**: i cacciatori lo fanno crescere **donando materiali**. "
+     f"Ci sono **{len(EDIFICI)} edifici**, ognuno con **10 livelli**.", "",
+     "## Regole", "",
+     "- Ogni livello chiede **3 materiali**: due dei mostri legati all'edificio e uno di fattoria, miniera o insetti.",
+     "- Un solo giocatore non può donare più di **un terzo circa** di ogni materiale: per ogni livello servono **almeno 3 cacciatori** che donano.",
+     "- **Nessun edificio può superare il livello del Capo**: prima si alza il Capo, poi gli altri.",
+     "- I materiali richiesti seguono la crescita della gilda: i primi livelli chiedono materiali comuni dei primi cicli, gli ultimi materiali rari dei cicli avanzati.", ""]
+for nome in EDIFICI:
+    s += [f"## {nome}", ""]
+    if nome in EFFETTI_EDIFICI:
+        s += [EFFETTI_EDIFICI[nome], ""]
+    righe = []
+    for lv in sorted(req[nome]):
+        lst = req[nome][lv]
+        righe.append((lv, "<br>".join(f"{ogg_link(e['idOggetto'], e['oggetto'])} ×{num(e['quantita_totale'])}" for e in lst),
+                      lst[0]["ciclo previsto"]))
+    s += [table(["Livello", "Materiali da donare (totale della gilda)", "Ciclo indicativo"], righe), ""]
+s += ["*Il ciclo indicativo è il ciclo in cui, giocando con regolarità, la gilda ha di solito i materiali per quel livello.*"]
+write("villaggio/index.md", "\n".join(s))
+
+# --- achievement e trofei
+ach = list(csv.DictReader(open("/home/user/achievements_bot.csv", encoding="utf-8")))
+tro = list(csv.DictReader(open("/home/user/trofei_bot.csv", encoding="utf-8")))
+TRO = {t["id"]: t for t in tro}
+CAT_ACH = {"Attacco": "attacchi andati a segno sui mostri", "Critici": "colpi critici inflitti",
+           "Ricerca": "ricerche fatte sui mostri", "Bottino": "bottini raccolti",
+           "Spedizione": "spedizioni completate", "Uccisioni": "mostri alla cui uccisione hai partecipato",
+           "Livello": "livello del cacciatore", "Villaggio": "materiali donati al villaggio",
+           "Cicli": "ciclo più alto in cui hai partecipato a un'uccisione"}
+ordine = []
+for a in ach:
+    if a["category"] not in ordine:
+        ordine.append(a["category"])
+s = ["# Achievement", "",
+     f"Ci sono **{len(ach)} achievement** in **{len(ordine)} categorie**, 7 per categoria. "
+     "Si sbloccano da soli giocando: ognuno conta una statistica del cacciatore e si sblocca quando raggiungi la soglia. "
+     f"L'ultimo achievement di ogni categoria assegna anche un **[trofeo](#trofei)**.", "",
+     table(["Categoria", "Cosa conta"], [(f"[{c}](#{slug(c)})", CAT_ACH.get(c, "")) for c in ordine]), ""]
+for c in ordine:
+    s += [f"## {c}", ""]
+    righe = []
+    for a in [a for a in ach if a["category"] == c]:
+        t = TRO.get(a["trophy_id"]) if a["gives_trophy"] == "1" else None
+        righe.append((a["name"], a["description"], f":material-trophy: {t['name']}" if t else ""))
+    s += [table(["Achievement", "Come si sblocca", "Trofeo"], righe), ""]
+s += ["## Trofei", "",
+      "I trofei sono i riconoscimenti più difficili: si ottengono completando l'ultimo achievement di una categoria.", "",
+      table(["Trofeo", "Come si ottiene", "Categoria"],
+            [(f":material-trophy: {t['name']}", t["description"], t["category"]) for t in sorted(tro, key=lambda t: int(t["sort_order"]))])]
+write("achievement/index.md", "\n".join(s))
+
+# --- guida: pagine scritte a mano, aggiunte al menu in ordine di nome file
+guida = sorted(f for f in os.listdir(os.path.join(DOCS, "guida")) if f.endswith(".md"))
+def titolo(f):
+    for riga in open(os.path.join(DOCS, "guida", f), encoding="utf-8"):
+        if riga.startswith("# "):
+            return riga[2:].strip().replace('"', "'")
+    return f[:-3]
+nav_guida = ("  - Guida:\n" + "\n".join(f'      - "{titolo(f)}": guida/{f}' for f in guida) + "\n") if guida else ""
+# ---------------------------------------------------------------- mkdocs.yml + stile
+nav_mostri = "\n".join(f"      - {n}: mostri/{MSLUG[g]}.md" for g, n in sorted(MOSTRI.items()))
+nav_armi = "\n".join(f"      - {classi[c]}: armi/{CSLUG[c]}.md" for c in sorted(classi))
+yml = f"""site_name: Codex di Alma
+site_description: Codex di Alma, la wiki del bot di caccia per Discord
+docs_dir: docs
+site_dir: ../wiki
+repo_url: https://github.com/edovu/alma-sito
+repo_name: alma-sito
+edit_uri: edit/main/codex/docs/
+use_directory_urls: true
+theme:
+  name: material
+  language: it
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - content.action.edit
+  palette:
+    - scheme: slate
+      primary: brown
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Tema chiaro
+    - scheme: default
+      primary: brown
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Tema scuro
+plugins:
+  - search:
+      lang: it
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+extra_css:
+  - stile.css
+nav:
+  - Home: index.md
+{nav_guida}  - Spedizioni: spedizioni/index.md
+  - Mostri:
+      - mostri/index.md
+{nav_mostri}
+  - Armi:
+      - armi/index.md
+{nav_armi}
+  - Armature:
+      - armature/index.md
+{nav_arm}
+  - Abilità:
+      - abilita/index.md
+{nav_ab}
+  - Gemme e talismani:
+      - Gemme: gemme/index.md
+      - Talismani: talismani/index.md
+  - Oggetti:
+      - oggetti/index.md
+      - Materiali dei mostri: oggetti/materiali-mostri.md
+      - Risorse: oggetti/risorse.md
+      - Gioielli, box e ticket: oggetti/gioielli-box-ticket.md
+      - Consumabili: oggetti/consumabili.md
+  - Mercato: mercato/index.md
+  - Villaggio: villaggio/index.md
+  - Achievement: achievement/index.md
+"""
+with open(os.path.join(OUT, "mkdocs.yml"), "w", encoding="utf-8") as f:
+    f.write(yml)
+write("stile.css", """.md-typeset table:not([class]) { font-size: .72rem; }
+.md-typeset table:not([class]) td { vertical-align: top; }
+.md-grid { max-width: 1400px; }""")
+print("ok", len(MOSTRI), "mostri,", len(classi), "classi,", len(luoghi), "luoghi")

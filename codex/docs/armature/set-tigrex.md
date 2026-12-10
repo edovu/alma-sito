@@ -1,0 +1,69 @@
+---
+hide:
+  - toc
+---
+
+# Set Tigrex
+
+**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Tigrex](../mostri/043-tigrex.md) (grado 43)
+
+!!! abstract "Essenza del Tigrex"
+    Si attiva indossando almeno 2 pezzi di questo set.
+
+    Potenzia Guardia: +1 livello (2 pezzi) / +1 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2.
+
+    [Dettagli dell'abilità](../abilita/essenza-del-tigrex.md)
+
+**Abilità con tutti i pezzi al T5:** [Attacco su](../abilita/attacco-su.md) 2, [Guardia](../abilita/guardia.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Bonus critico](../abilita/bonus-critico.md) 2, [Scherma](../abilita/scherma.md) 2
+
+## Elmo Tigrex
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 49 | — | [Attacco su](../abilita/attacco-su.md) 1 | Tigrex: Scaglia ×10 | 1.950 |
+| T2 | 213 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Tigrex: Scaglia ×18<br>Tigrex: Zanna ×4 | 19.970 |
+| T3 | 331 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Tigrex: Scaglia ×25<br>Tigrex: Zanna ×10<br>Minerale di machalite ×8 | 60.600 |
+| T4 | 415 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Tigrex: Scaglia ×35<br>Tigrex: Zanna ×18<br>Tigrex: Gemma ×3<br>Minerale di machalite ×12 | 100.180 |
+| T5 | 536 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Tigrex: Scaglia ×50<br>Tigrex: Zanna ×30<br>Tigrex: Gemma ×6<br>Minerale di machalite ×20 | 217.750 |
+
+## Cotta Tigrex
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 49 | 1 | [Guardia](../abilita/guardia.md) 1 | Tigrex: Scaglia ×10 | 1.950 |
+| T2 | 213 | 1 | [Guardia](../abilita/guardia.md) 2 | Tigrex: Scaglia ×18<br>Tigrex: Zanna ×4 | 19.970 |
+| T3 | 331 | 1 | [Guardia](../abilita/guardia.md) 2 | Tigrex: Scaglia ×25<br>Tigrex: Zanna ×10<br>Minerale di machalite ×8 | 60.600 |
+| T4 | 415 | 2 | [Guardia](../abilita/guardia.md) 2 | Tigrex: Scaglia ×35<br>Tigrex: Zanna ×18<br>Tigrex: Gemma ×3<br>Minerale di machalite ×12 | 100.180 |
+| T5 | 536 | 2 | [Guardia](../abilita/guardia.md) 2 | Tigrex: Scaglia ×50<br>Tigrex: Zanna ×30<br>Tigrex: Gemma ×6<br>Minerale di machalite ×20 | 217.750 |
+
+## Bracciali Tigrex
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 49 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Tigrex: Scaglia ×10 | 1.950 |
+| T2 | 213 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Tigrex: Scaglia ×18<br>Tigrex: Zanna ×4 | 19.970 |
+| T3 | 331 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Tigrex: Scaglia ×25<br>Tigrex: Zanna ×10<br>Minerale di machalite ×8 | 60.600 |
+| T4 | 415 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Tigrex: Scaglia ×35<br>Tigrex: Zanna ×18<br>Tigrex: Gemma ×3<br>Minerale di machalite ×12 | 100.180 |
+| T5 | 536 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Tigrex: Scaglia ×50<br>Tigrex: Zanna ×30<br>Tigrex: Gemma ×6<br>Minerale di machalite ×20 | 217.750 |
+
+## Spira Tigrex
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 49 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Tigrex: Scaglia ×10 | 1.950 |
+| T2 | 213 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Tigrex: Scaglia ×18<br>Tigrex: Zanna ×4 | 19.970 |
+| T3 | 331 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Tigrex: Scaglia ×25<br>Tigrex: Zanna ×10<br>Minerale di machalite ×8 | 60.600 |
+| T4 | 415 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Tigrex: Scaglia ×35<br>Tigrex: Zanna ×18<br>Tigrex: Gemma ×3<br>Minerale di machalite ×12 | 100.180 |
+| T5 | 536 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Tigrex: Scaglia ×50<br>Tigrex: Zanna ×30<br>Tigrex: Gemma ×6<br>Minerale di machalite ×20 | 217.750 |
+
+## Schinieri Tigrex
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 49 | — | [Scherma](../abilita/scherma.md) 1 | Tigrex: Scaglia ×10 | 1.950 |
+| T2 | 213 | — | [Scherma](../abilita/scherma.md) 1 | Tigrex: Scaglia ×18<br>Tigrex: Zanna ×4 | 19.970 |
+| T3 | 331 | 1 | [Scherma](../abilita/scherma.md) 1 | Tigrex: Scaglia ×25<br>Tigrex: Zanna ×10<br>Minerale di machalite ×8 | 60.600 |
+| T4 | 415 | 1 | [Scherma](../abilita/scherma.md) 1 | Tigrex: Scaglia ×35<br>Tigrex: Zanna ×18<br>Tigrex: Gemma ×3<br>Minerale di machalite ×12 | 100.180 |
+| T5 | 536 | 2 | [Scherma](../abilita/scherma.md) 2 | Tigrex: Scaglia ×50<br>Tigrex: Zanna ×30<br>Tigrex: Gemma ×6<br>Minerale di machalite ×20 | 217.750 |
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

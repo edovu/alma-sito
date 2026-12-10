@@ -1,0 +1,52 @@
+# Amatsu
+
+**Grado:** 86 su 100
+  
+**Ticket mostro:** si trova nel Box di gilda diamante
+
+## Materiali
+
+| Materiale | Rarità |
+|---|---|
+| Amatsu: Scaglia | comune |
+| Amatsu: Pleura | non comune |
+| Amatsu: Gemma | raro |
+
+## Armi che usano i suoi materiali
+
+- **Ramo Acqua:** [Spadone](../armi/spadone.md#acqua), [Spada e scudo](../armi/spada-e-scudo.md#acqua), [Duals](../armi/duals.md#acqua), [Martello](../armi/martello.md#acqua), [Corno da caccia](../armi/corno-da-caccia.md#acqua), [Lancia](../armi/lancia.md#acqua), [Spada lunga](../armi/spada-lunga.md#acqua), [Falcione](../armi/falcione.md#acqua), [Lama caricata](../armi/lama-caricata.md#acqua), [Spadascia](../armi/spadascia.md#acqua), [Lancia-fucile](../armi/lancia-fucile.md#acqua), [Balestra leggera](../armi/balestra-leggera.md#acqua), [Balestra pesante](../armi/balestra-pesante.md#acqua), [Arco](../armi/arco.md#acqua), [Tonfa](../armi/tonfa.md#acqua)
+
+## Armature
+
+[Set Amatsu](../armature/set-amatsu.md)
+
+## Statistiche per ciclo
+
+| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+|---|---|---|---|---|---|---|
+| 1 | 1.992 | 65 | 777 | 3.291 | 2.468 | 69 |
+| 2 | 7.576 | 176 | 1.301 | 9.287 | 6.965 | 138 |
+| 3 | 18.163 | 329 | 1.685 | 16.585 | 12.439 | 197 |
+| 4 | 34.795 | 515 | 1.985 | 24.850 | 18.638 | 246 |
+| 5 | 56.566 | 768 | 2.267 | 33.908 | 25.431 | 288 |
+| 6 | 93.337 | 1.169 | 2.495 | 43.647 | 32.735 | 323 |
+| 7 | 153.292 | 1.783 | 2.680 | 53.987 | 40.490 | 353 |
+| 8 | 240.483 | 2.611 | 2.831 | 64.870 | 48.653 | 379 |
+| 9 | 356.377 | 3.627 | 2.953 | 76.250 | 57.187 | 400 |
+| 10 | 504.120 | 4.829 | 3.053 | 88.089 | 66.067 | 418 |
+| 11 | 648.142 | 6.208 | 3.164 | 100.357 | 75.268 | 434 |
+| 12 | 857.270 | 7.755 | 3.226 | 113.027 | 84.770 | 447 |
+| 13 | 1.045.582 | 9.459 | 3.305 | 126.077 | 94.557 | 458 |
+| 14 | 1.250.105 | 11.309 | 3.372 | 139.487 | 104.615 | 467 |
+| 15 | 1.551.612 | 13.298 | 3.398 | 153.240 | 114.930 | 475 |
+| 16 | 1.946.865 | 16.685 | 3.446 | 167.321 | 125.491 | 482 |
+| 17 | 2.579.695 | 22.109 | 3.486 | 181.717 | 136.288 | 487 |
+| 18 | 5.449.227 | 26.070 | 3.520 | 196.415 | 147.311 | 492 |
+| 19 | 10.174.490 | 29.340 | 3.549 | 211.404 | 158.553 | 496 |
+| 20 | 12.082.178 | 32.790 | 3.572 | 226.673 | 170.005 | 500 |
+
+---
+
+[← Deviljho](085-deviljho.md) · [Rathalos argentato →](087-rathalos-argentato.md)
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

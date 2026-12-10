@@ -1,0 +1,69 @@
+---
+hide:
+  - toc
+---
+
+# Set Rajang furioso
+
+**Rango:** S · **Tipo:** mostro grande · **Mostro:** [Rajang furioso](../mostri/093-rajang-furioso.md) (grado 93)
+
+!!! abstract "Essenza del Rajang"
+    Si attiva indossando almeno 2 pezzi di questo set.
+
+    Potenzia Adrenalina: +1 livello (2 pezzi) / +1 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2.
+
+    [Dettagli dell'abilità](../abilita/essenza-del-rajang.md)
+
+**Abilità con tutti i pezzi al T5:** [Adrenalina](../abilita/adrenalina.md) 3, [Furia](../abilita/furia.md) 2, [Colpo disarmato](../abilita/colpo-disarmato.md) 2, [Difesa su](../abilita/difesa-su.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Attacco su](../abilita/attacco-su.md) 1, [Vita su](../abilita/vita-su.md) 1
+
+## Elmo Rajang furioso
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 95 | 2 | [Furia](../abilita/furia.md) 1 | Rajang furioso: Pelliccia ×10 | 5.480 |
+| T2 | 246 | 2 | [Furia](../abilita/furia.md) 2 | Rajang furioso: Pelliccia ×18<br>Rajang furioso: Pelle ×4 | 25.700 |
+| T3 | 355 | 2 | [Furia](../abilita/furia.md) 2 | Rajang furioso: Pelliccia ×25<br>Rajang furioso: Pelle ×10<br>Minerale di meldspar ×8 | 70.000 |
+| T4 | 432 | 3 | [Furia](../abilita/furia.md) 2 | Rajang furioso: Pelliccia ×35<br>Rajang furioso: Pelle ×18<br>Rajang furioso: Gemma ×3<br>Minerale di meldspar ×12 | 110.830 |
+| T5 | 543 | 3 | [Furia](../abilita/furia.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Rajang furioso: Pelliccia ×50<br>Rajang furioso: Pelle ×30<br>Rajang furioso: Gemma ×6<br>Minerale di meldspar ×20 | 230.700 |
+
+## Cotta Rajang furioso
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 95 | 2 | [Adrenalina](../abilita/adrenalina.md) 2<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | Rajang furioso: Pelliccia ×10 | 5.480 |
+| T2 | 246 | 2 | [Adrenalina](../abilita/adrenalina.md) 2<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | Rajang furioso: Pelliccia ×18<br>Rajang furioso: Pelle ×4 | 25.700 |
+| T3 | 355 | 3 | [Adrenalina](../abilita/adrenalina.md) 2<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | Rajang furioso: Pelliccia ×25<br>Rajang furioso: Pelle ×10<br>Minerale di meldspar ×8 | 70.000 |
+| T4 | 432 | 3 | [Adrenalina](../abilita/adrenalina.md) 2<br>[Vita su](../abilita/vita-su.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | Rajang furioso: Pelliccia ×35<br>Rajang furioso: Pelle ×18<br>Rajang furioso: Gemma ×3<br>Minerale di meldspar ×12 | 110.830 |
+| T5 | 543 | 3 | [Adrenalina](../abilita/adrenalina.md) 3<br>[Vita su](../abilita/vita-su.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | Rajang furioso: Pelliccia ×50<br>Rajang furioso: Pelle ×30<br>Rajang furioso: Gemma ×6<br>Minerale di meldspar ×20 | 230.700 |
+
+## Bracciali Rajang furioso
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 95 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 1 | Rajang furioso: Pelliccia ×10 | 5.480 |
+| T2 | 246 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 1 | Rajang furioso: Pelliccia ×18<br>Rajang furioso: Pelle ×4 | 25.700 |
+| T3 | 355 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | Rajang furioso: Pelliccia ×25<br>Rajang furioso: Pelle ×10<br>Minerale di meldspar ×8 | 70.000 |
+| T4 | 432 | 3 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | Rajang furioso: Pelliccia ×35<br>Rajang furioso: Pelle ×18<br>Rajang furioso: Gemma ×3<br>Minerale di meldspar ×12 | 110.830 |
+| T5 | 543 | 3 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | Rajang furioso: Pelliccia ×50<br>Rajang furioso: Pelle ×30<br>Rajang furioso: Gemma ×6<br>Minerale di meldspar ×20 | 230.700 |
+
+## Spira Rajang furioso
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 95 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Rajang furioso: Pelliccia ×10 | 5.480 |
+| T2 | 246 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Rajang furioso: Pelliccia ×18<br>Rajang furioso: Pelle ×4 | 25.700 |
+| T3 | 355 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | Rajang furioso: Pelliccia ×25<br>Rajang furioso: Pelle ×10<br>Minerale di meldspar ×8 | 70.000 |
+| T4 | 432 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Rajang furioso: Pelliccia ×35<br>Rajang furioso: Pelle ×18<br>Rajang furioso: Gemma ×3<br>Minerale di meldspar ×12 | 110.830 |
+| T5 | 543 | 3 | [Difesa su](../abilita/difesa-su.md) 2 | Rajang furioso: Pelliccia ×50<br>Rajang furioso: Pelle ×30<br>Rajang furioso: Gemma ×6<br>Minerale di meldspar ×20 | 230.700 |
+
+## Schinieri Rajang furioso
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 95 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Rajang furioso: Pelliccia ×10 | 5.480 |
+| T2 | 246 | 2 | [Occhio critico](../abilita/occhio-critico.md) 1 | Rajang furioso: Pelliccia ×18<br>Rajang furioso: Pelle ×4 | 25.700 |
+| T3 | 355 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Rajang furioso: Pelliccia ×25<br>Rajang furioso: Pelle ×10<br>Minerale di meldspar ×8 | 70.000 |
+| T4 | 432 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Rajang furioso: Pelliccia ×35<br>Rajang furioso: Pelle ×18<br>Rajang furioso: Gemma ×3<br>Minerale di meldspar ×12 | 110.830 |
+| T5 | 543 | 3 | [Occhio critico](../abilita/occhio-critico.md) 2 | Rajang furioso: Pelliccia ×50<br>Rajang furioso: Pelle ×30<br>Rajang furioso: Gemma ×6<br>Minerale di meldspar ×20 | 230.700 |
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

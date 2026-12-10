@@ -1,0 +1,40 @@
+# Attacco forte
+
+**Categoria:** Offensiva · **Livello massimo:** 3 · **Armi:** tutte
+
+## Effetto
+
+| Livello | Effetto |
+|---|---|
+| 1 | attacco ×1,2 più un bonus fisso in base al livello del giocatore; sostituisce Attacco su |
+| 2 | attacco ×1,25 più un bonus fisso in base al livello del giocatore; sostituisce Attacco su |
+| 3 | attacco ×1,35 più un bonus fisso in base al livello del giocatore; sostituisce Attacco su |
+
+## Dove si trova
+
+### Pezzi di armatura
+
+| Armatura | Rango | Pezzi (punti dal T1 al T5) |
+|---|---|---|
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Elmo (1 → 2) |
+| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Torso (1 → 2) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Elmo (1 → 2) |
+| [Set Akantor](../armature/set-akantor.md) | A | Torso (1 → 2) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Elmo (1 → 2) |
+| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Torso (2 → 3) |
+
+### Gemme
+
+| Gemma | Punti | Livello richiesto | Materiali | Zenny |
+|---|---|---|---|---|
+| Gemma Attacco forte I | 1 | 200 | Gioiello lucedisol ×3<br>Diablos nera: Guscio ×30<br>Diablos nera: Corno ×10 | 128.500 |
+| Gemma Attacco forte II | 2 | 350 | Gioiello lapislazuli ×5<br>Lao-Shan Lung: Roccia ×25<br>Lao-Shan Lung: Gemma ×8 | 1.188.500 |
+
+### Abilità combinate
+
+| Combinata | Livelli dati |
+|---|---|
+| [Furia](furia.md) | liv 3: +1 |
+| [Re del Kickboxing](re-del-kickboxing.md) | liv 1: +2 |
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

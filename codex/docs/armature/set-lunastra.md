@@ -1,0 +1,71 @@
+---
+hide:
+  - toc
+---
+
+# Set Lunastra
+
+**Rango:** A · **Tipo:** mostro grande · **Mostro:** [Lunastra](../mostri/090-lunastra.md) (grado 90)
+
+!!! abstract "Essenza del Teostra"
+    Si attiva indossando almeno 2 pezzi di questo set.
+
+    - **Livello 1** (2 pezzi): l'attacco che esaurisce la stamina infligge ×1,5
+    - **Livello 2** (3-4 pezzi): l'attacco che esaurisce la stamina infligge ×2
+    - **Livello 3** (5 pezzi): l'attacco che esaurisce la stamina infligge ×2,5
+
+    [Dettagli dell'abilità](../abilita/essenza-del-teostra.md)
+
+**Abilità con tutti i pezzi al T5:** [Anormalità](../abilita/anormalita.md) 2, [Status up](../abilita/status-up.md) 2, [Medicina](../abilita/medicina.md) 2, [Difesa su](../abilita/difesa-su.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1
+
+## Elmo Lunastra
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 93 | 1 | [Anormalità](../abilita/anormalita.md) 1 | Lunastra: Scaglia ×10 | 5.250 |
+| T2 | 245 | 2 | [Anormalità](../abilita/anormalita.md) 1 | Lunastra: Scaglia ×18<br>Lunastra: Criniera ×4 | 25.350 |
+| T3 | 353 | 2 | [Anormalità](../abilita/anormalita.md) 2 | Lunastra: Scaglia ×25<br>Lunastra: Criniera ×10<br>Minerale di carbalite ×8 | 69.430 |
+| T4 | 431 | 2 | [Anormalità](../abilita/anormalita.md) 2 | Lunastra: Scaglia ×35<br>Lunastra: Criniera ×18<br>Lunastra: Gemma ×3<br>Minerale di carbalite ×12 | 110.180 |
+| T5 | 543 | 3 | [Anormalità](../abilita/anormalita.md) 2 | Lunastra: Scaglia ×50<br>Lunastra: Criniera ×30<br>Lunastra: Gemma ×6<br>Minerale di carbalite ×20 | 229.920 |
+
+## Cotta Lunastra
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 93 | 1 | [Status up](../abilita/status-up.md) 1 | Lunastra: Scaglia ×10 | 5.250 |
+| T2 | 245 | 2 | [Status up](../abilita/status-up.md) 2 | Lunastra: Scaglia ×18<br>Lunastra: Criniera ×4 | 25.350 |
+| T3 | 353 | 2 | [Status up](../abilita/status-up.md) 2 | Lunastra: Scaglia ×25<br>Lunastra: Criniera ×10<br>Minerale di carbalite ×8 | 69.430 |
+| T4 | 431 | 3 | [Status up](../abilita/status-up.md) 2 | Lunastra: Scaglia ×35<br>Lunastra: Criniera ×18<br>Lunastra: Gemma ×3<br>Minerale di carbalite ×12 | 110.180 |
+| T5 | 543 | 3 | [Status up](../abilita/status-up.md) 2<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Lunastra: Scaglia ×50<br>Lunastra: Criniera ×30<br>Lunastra: Gemma ×6<br>Minerale di carbalite ×20 | 229.920 |
+
+## Bracciali Lunastra
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 93 | 1 | [Medicina](../abilita/medicina.md) 1 | Lunastra: Scaglia ×10 | 5.250 |
+| T2 | 245 | 1 | [Medicina](../abilita/medicina.md) 1 | Lunastra: Scaglia ×18<br>Lunastra: Criniera ×4 | 25.350 |
+| T3 | 353 | 2 | [Medicina](../abilita/medicina.md) 2 | Lunastra: Scaglia ×25<br>Lunastra: Criniera ×10<br>Minerale di carbalite ×8 | 69.430 |
+| T4 | 431 | 2 | [Medicina](../abilita/medicina.md) 2 | Lunastra: Scaglia ×35<br>Lunastra: Criniera ×18<br>Lunastra: Gemma ×3<br>Minerale di carbalite ×12 | 110.180 |
+| T5 | 543 | 3 | [Medicina](../abilita/medicina.md) 2 | Lunastra: Scaglia ×50<br>Lunastra: Criniera ×30<br>Lunastra: Gemma ×6<br>Minerale di carbalite ×20 | 229.920 |
+
+## Spira Lunastra
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 93 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Lunastra: Scaglia ×10 | 5.250 |
+| T2 | 245 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Lunastra: Scaglia ×18<br>Lunastra: Criniera ×4 | 25.350 |
+| T3 | 353 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Lunastra: Scaglia ×25<br>Lunastra: Criniera ×10<br>Minerale di carbalite ×8 | 69.430 |
+| T4 | 431 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | Lunastra: Scaglia ×35<br>Lunastra: Criniera ×18<br>Lunastra: Gemma ×3<br>Minerale di carbalite ×12 | 110.180 |
+| T5 | 543 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Lunastra: Scaglia ×50<br>Lunastra: Criniera ×30<br>Lunastra: Gemma ×6<br>Minerale di carbalite ×20 | 229.920 |
+
+## Schinieri Lunastra
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 93 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Lunastra: Scaglia ×10 | 5.250 |
+| T2 | 245 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Lunastra: Scaglia ×18<br>Lunastra: Criniera ×4 | 25.350 |
+| T3 | 353 | 2 | [Occhio critico](../abilita/occhio-critico.md) 1 | Lunastra: Scaglia ×25<br>Lunastra: Criniera ×10<br>Minerale di carbalite ×8 | 69.430 |
+| T4 | 431 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Lunastra: Scaglia ×35<br>Lunastra: Criniera ×18<br>Lunastra: Gemma ×3<br>Minerale di carbalite ×12 | 110.180 |
+| T5 | 543 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Lunastra: Scaglia ×50<br>Lunastra: Criniera ×30<br>Lunastra: Gemma ×6<br>Minerale di carbalite ×20 | 229.920 |
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

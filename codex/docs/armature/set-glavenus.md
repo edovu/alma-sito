@@ -1,0 +1,69 @@
+---
+hide:
+  - toc
+---
+
+# Set Glavenus
+
+**Rango:** B · **Tipo:** mostro grande · **Mostro:** [Glavenus](../mostri/059-glavenus.md) (grado 59)
+
+!!! abstract "Essenza del Glavenus"
+    Si attiva indossando almeno 2 pezzi di questo set.
+
+    Potenzia Attacco perforante: +1 livello (2 pezzi) / +1 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2.
+
+    [Dettagli dell'abilità](../abilita/essenza-del-glavenus.md)
+
+**Abilità con tutti i pezzi al T5:** [Attacco su](../abilita/attacco-su.md) 2, [Attacco perforante](../abilita/attacco-perforante.md) 2, [Difesa su](../abilita/difesa-su.md) 2, [Indebolito](../abilita/indebolito.md) 2, [Scherma](../abilita/scherma.md) 2
+
+## Elmo Glavenus
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 64 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Glavenus: Scaglia ×10 | 2.980 |
+| T2 | 224 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Glavenus: Scaglia ×18<br>Glavenus: Coda ×4 | 21.760 |
+| T3 | 339 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Glavenus: Scaglia ×25<br>Glavenus: Coda ×10<br>Minerale di dragonite ×8 | 63.570 |
+| T4 | 421 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Glavenus: Scaglia ×35<br>Glavenus: Coda ×18<br>Glavenus: Gemma ×3<br>Minerale di dragonite ×12 | 103.560 |
+| T5 | 538 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Glavenus: Scaglia ×50<br>Glavenus: Coda ×30<br>Glavenus: Gemma ×6<br>Minerale di dragonite ×20 | 221.870 |
+
+## Cotta Glavenus
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 64 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Glavenus: Scaglia ×10 | 2.980 |
+| T2 | 224 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Glavenus: Scaglia ×18<br>Glavenus: Coda ×4 | 21.760 |
+| T3 | 339 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Glavenus: Scaglia ×25<br>Glavenus: Coda ×10<br>Minerale di dragonite ×8 | 63.570 |
+| T4 | 421 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Glavenus: Scaglia ×35<br>Glavenus: Coda ×18<br>Glavenus: Gemma ×3<br>Minerale di dragonite ×12 | 103.560 |
+| T5 | 538 | 3 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Glavenus: Scaglia ×50<br>Glavenus: Coda ×30<br>Glavenus: Gemma ×6<br>Minerale di dragonite ×20 | 221.870 |
+
+## Bracciali Glavenus
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 64 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Glavenus: Scaglia ×10 | 2.980 |
+| T2 | 224 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Glavenus: Scaglia ×18<br>Glavenus: Coda ×4 | 21.760 |
+| T3 | 339 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Glavenus: Scaglia ×25<br>Glavenus: Coda ×10<br>Minerale di dragonite ×8 | 63.570 |
+| T4 | 421 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Glavenus: Scaglia ×35<br>Glavenus: Coda ×18<br>Glavenus: Gemma ×3<br>Minerale di dragonite ×12 | 103.560 |
+| T5 | 538 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Glavenus: Scaglia ×50<br>Glavenus: Coda ×30<br>Glavenus: Gemma ×6<br>Minerale di dragonite ×20 | 221.870 |
+
+## Spira Glavenus
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 64 | — | [Indebolito](../abilita/indebolito.md) 1 | Glavenus: Scaglia ×10 | 2.980 |
+| T2 | 224 | 1 | [Indebolito](../abilita/indebolito.md) 1 | Glavenus: Scaglia ×18<br>Glavenus: Coda ×4 | 21.760 |
+| T3 | 339 | 1 | [Indebolito](../abilita/indebolito.md) 1 | Glavenus: Scaglia ×25<br>Glavenus: Coda ×10<br>Minerale di dragonite ×8 | 63.570 |
+| T4 | 421 | 1 | [Indebolito](../abilita/indebolito.md) 1 | Glavenus: Scaglia ×35<br>Glavenus: Coda ×18<br>Glavenus: Gemma ×3<br>Minerale di dragonite ×12 | 103.560 |
+| T5 | 538 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Glavenus: Scaglia ×50<br>Glavenus: Coda ×30<br>Glavenus: Gemma ×6<br>Minerale di dragonite ×20 | 221.870 |
+
+## Schinieri Glavenus
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 64 | — | [Scherma](../abilita/scherma.md) 1 | Glavenus: Scaglia ×10 | 2.980 |
+| T2 | 224 | 1 | [Scherma](../abilita/scherma.md) 1 | Glavenus: Scaglia ×18<br>Glavenus: Coda ×4 | 21.760 |
+| T3 | 339 | 1 | [Scherma](../abilita/scherma.md) 1 | Glavenus: Scaglia ×25<br>Glavenus: Coda ×10<br>Minerale di dragonite ×8 | 63.570 |
+| T4 | 421 | 2 | [Scherma](../abilita/scherma.md) 1 | Glavenus: Scaglia ×35<br>Glavenus: Coda ×18<br>Glavenus: Gemma ×3<br>Minerale di dragonite ×12 | 103.560 |
+| T5 | 538 | 2 | [Scherma](../abilita/scherma.md) 2 | Glavenus: Scaglia ×50<br>Glavenus: Coda ×30<br>Glavenus: Gemma ×6<br>Minerale di dragonite ×20 | 221.870 |
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

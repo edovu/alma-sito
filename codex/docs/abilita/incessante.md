@@ -1,0 +1,41 @@
+# Incessante
+
+**Categoria:** Condizionale · **Livello massimo:** 3 (fino a 5 con [Essenza dello Zinogre](essenza-dello-zinogre.md)) · **Armi:** tutte
+
+## Effetto
+
+| Livello | Effetto |
+|---|---|
+| 1 | ogni colpo accumulato (max 15, si azzera ogni 5 attacchi): danni +0,02 e critico +1/2/4 |
+| 2 | ogni colpo accumulato (max 15, si azzera ogni 5 attacchi): danni +0,03 e critico +1/2/4 |
+| 3 | ogni colpo accumulato (max 15, si azzera ogni 5 attacchi): danni +0,05 e critico +1/2/4 |
+| 4 *(con essenza)* | ogni colpo accumulato (max 15, si azzera ogni 5 attacchi): danni +0,07 e critico +1/2/4 |
+| 5 *(con essenza)* | ogni colpo accumulato (max 15, si azzera ogni 5 attacchi): danni +0,1 e critico +1/2/4 |
+
+## Dove si trova
+
+### Pezzi di armatura
+
+| Armatura | Rango | Pezzi (punti dal T1 al T5) |
+|---|---|---|
+| [Set Giadrome](../armature/set-giadrome.md) | D | Cinta (1) |
+| [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Torso (1 → 2) |
+| [Set Seltas](../armature/set-seltas.md) | C | Elmo (1 → 2) |
+| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Stivali (1 → 2) |
+| [Set Astalos](../armature/set-astalos.md) | B | Torso (1 → 2) |
+| [Set Zinogre](../armature/set-zinogre.md) | B | Torso (1 → 2) |
+| [Set Seregios](../armature/set-seregios.md) | A | Guanti (1 → 2) |
+| [Set Valstrax](../armature/set-valstrax.md) | A | Elmo (1) |
+| [Set Amatsu](../armature/set-amatsu.md) | A | Cinta (1 → 2) |
+| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Cinta (1 → 2) |
+| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Stivali (1 → 2) |
+| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Cinta (1 → 2) |
+
+### Gemme
+
+| Gemma | Punti | Livello richiesto | Materiali | Zenny |
+|---|---|---|---|---|
+| Gemma Incessante I | 1 | 120 | Gioiello akito ×3<br>Astalos: Scaglia ×25 | 55.900 |
+| Gemma Incessante II | 2 | 300 | Gioiello scorrisangue ×5<br>Zinogre: Pelo ×20<br>Zinogre: Gemma ×5 | 833.600 |
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

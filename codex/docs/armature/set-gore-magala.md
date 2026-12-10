@@ -1,0 +1,71 @@
+---
+hide:
+  - toc
+---
+
+# Set Gore Magala
+
+**Rango:** A · **Tipo:** mostro grande · **Mostro:** [Gore Magala](../mostri/074-gore-magala.md) (grado 74)
+
+!!! abstract "Essenza del Gore Magala"
+    Si attiva indossando almeno 2 pezzi di questo set.
+
+    - **Livello 1** (2 pezzi): dopo un contrattacco che ti toglie più del 15% della vita, il tuo attacco successivo fa +10% danni
+    - **Livello 2** (3-4 pezzi): dopo un contrattacco che ti toglie più del 15% della vita, il tuo attacco successivo fa +20% danni
+    - **Livello 3** (5 pezzi): dopo un contrattacco che ti toglie più del 15% della vita, il tuo attacco successivo fa +35% danni
+
+    [Dettagli dell'abilità](../abilita/essenza-del-gore-magala.md)
+
+**Abilità con tutti i pezzi al T5:** [Oscurità](../abilita/oscurita.md) 2, [Opportunista](../abilita/opportunista.md) 2, [Indebolito](../abilita/indebolito.md) 2, [Difesa su](../abilita/difesa-su.md) 2, [Scherma](../abilita/scherma.md) 2, [Vita su](../abilita/vita-su.md) 1
+
+## Elmo Gore Magala
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 78 | 1 | [Oscurità](../abilita/oscurita.md) 1 | Gore Magala: Scaglia ×10 | 4.040 |
+| T2 | 234 | 2 | [Oscurità](../abilita/oscurita.md) 1 | Gore Magala: Scaglia ×18<br>Gore Magala: Corno ×4 | 23.480 |
+| T3 | 346 | 2 | [Oscurità](../abilita/oscurita.md) 2 | Gore Magala: Scaglia ×25<br>Gore Magala: Corno ×10<br>Minerale di carbalite ×8 | 66.390 |
+| T4 | 426 | 2 | [Oscurità](../abilita/oscurita.md) 2 | Gore Magala: Scaglia ×35<br>Gore Magala: Corno ×18<br>Gore Magala: Gemma ×3<br>Minerale di carbalite ×12 | 106.750 |
+| T5 | 540 | 3 | [Oscurità](../abilita/oscurita.md) 2 | Gore Magala: Scaglia ×50<br>Gore Magala: Corno ×30<br>Gore Magala: Gemma ×6<br>Minerale di carbalite ×20 | 225.760 |
+
+## Cotta Gore Magala
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 78 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Gore Magala: Scaglia ×10 | 4.040 |
+| T2 | 234 | 2 | [Opportunista](../abilita/opportunista.md) 2 | Gore Magala: Scaglia ×18<br>Gore Magala: Corno ×4 | 23.480 |
+| T3 | 346 | 2 | [Opportunista](../abilita/opportunista.md) 2 | Gore Magala: Scaglia ×25<br>Gore Magala: Corno ×10<br>Minerale di carbalite ×8 | 66.390 |
+| T4 | 426 | 3 | [Opportunista](../abilita/opportunista.md) 2 | Gore Magala: Scaglia ×35<br>Gore Magala: Corno ×18<br>Gore Magala: Gemma ×3<br>Minerale di carbalite ×12 | 106.750 |
+| T5 | 540 | 3 | [Opportunista](../abilita/opportunista.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gore Magala: Scaglia ×50<br>Gore Magala: Corno ×30<br>Gore Magala: Gemma ×6<br>Minerale di carbalite ×20 | 225.760 |
+
+## Bracciali Gore Magala
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 78 | 1 | [Indebolito](../abilita/indebolito.md) 1 | Gore Magala: Scaglia ×10 | 4.040 |
+| T2 | 234 | 1 | [Indebolito](../abilita/indebolito.md) 1 | Gore Magala: Scaglia ×18<br>Gore Magala: Corno ×4 | 23.480 |
+| T3 | 346 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Gore Magala: Scaglia ×25<br>Gore Magala: Corno ×10<br>Minerale di carbalite ×8 | 66.390 |
+| T4 | 426 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Gore Magala: Scaglia ×35<br>Gore Magala: Corno ×18<br>Gore Magala: Gemma ×3<br>Minerale di carbalite ×12 | 106.750 |
+| T5 | 540 | 3 | [Indebolito](../abilita/indebolito.md) 2 | Gore Magala: Scaglia ×50<br>Gore Magala: Corno ×30<br>Gore Magala: Gemma ×6<br>Minerale di carbalite ×20 | 225.760 |
+
+## Spira Gore Magala
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 78 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Gore Magala: Scaglia ×10 | 4.040 |
+| T2 | 234 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Gore Magala: Scaglia ×18<br>Gore Magala: Corno ×4 | 23.480 |
+| T3 | 346 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Gore Magala: Scaglia ×25<br>Gore Magala: Corno ×10<br>Minerale di carbalite ×8 | 66.390 |
+| T4 | 426 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | Gore Magala: Scaglia ×35<br>Gore Magala: Corno ×18<br>Gore Magala: Gemma ×3<br>Minerale di carbalite ×12 | 106.750 |
+| T5 | 540 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Gore Magala: Scaglia ×50<br>Gore Magala: Corno ×30<br>Gore Magala: Gemma ×6<br>Minerale di carbalite ×20 | 225.760 |
+
+## Schinieri Gore Magala
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 78 | 1 | [Scherma](../abilita/scherma.md) 1 | Gore Magala: Scaglia ×10 | 4.040 |
+| T2 | 234 | 1 | [Scherma](../abilita/scherma.md) 1 | Gore Magala: Scaglia ×18<br>Gore Magala: Corno ×4 | 23.480 |
+| T3 | 346 | 2 | [Scherma](../abilita/scherma.md) 1 | Gore Magala: Scaglia ×25<br>Gore Magala: Corno ×10<br>Minerale di carbalite ×8 | 66.390 |
+| T4 | 426 | 2 | [Scherma](../abilita/scherma.md) 2 | Gore Magala: Scaglia ×35<br>Gore Magala: Corno ×18<br>Gore Magala: Gemma ×3<br>Minerale di carbalite ×12 | 106.750 |
+| T5 | 540 | 2 | [Scherma](../abilita/scherma.md) 2 | Gore Magala: Scaglia ×50<br>Gore Magala: Corno ×30<br>Gore Magala: Gemma ×6<br>Minerale di carbalite ×20 | 225.760 |
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

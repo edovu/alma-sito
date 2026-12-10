@@ -1,0 +1,52 @@
+# Kirin
+
+**Grado:** 50 su 100
+  
+**Ticket mostro:** si trova nel Box di gilda oro
+
+## Materiali
+
+| Materiale | Rarità |
+|---|---|
+| Kirin: Criniera | comune |
+| Kirin: Pelliccia | non comune |
+| Kirin: Gemma | raro |
+
+## Armi che usano i suoi materiali
+
+- **Ramo Tuono:** [Spadone](../armi/spadone.md#tuono), [Spada e scudo](../armi/spada-e-scudo.md#tuono), [Duals](../armi/duals.md#tuono), [Martello](../armi/martello.md#tuono), [Corno da caccia](../armi/corno-da-caccia.md#tuono), [Lancia](../armi/lancia.md#tuono), [Spada lunga](../armi/spada-lunga.md#tuono), [Falcione](../armi/falcione.md#tuono), [Lama caricata](../armi/lama-caricata.md#tuono), [Spadascia](../armi/spadascia.md#tuono), [Lancia-fucile](../armi/lancia-fucile.md#tuono), [Balestra leggera](../armi/balestra-leggera.md#tuono), [Balestra pesante](../armi/balestra-pesante.md#tuono), [Arco](../armi/arco.md#tuono), [Tonfa](../armi/tonfa.md#tuono)
+
+## Armature
+
+[Set Kirin](../armature/set-kirin.md)
+
+## Statistiche per ciclo
+
+| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+|---|---|---|---|---|---|---|
+| 1 | 894 | 36 | 546 | 1.593 | 1.195 | 42 |
+| 2 | 4.827 | 131 | 1.154 | 6.951 | 5.213 | 115 |
+| 3 | 13.240 | 269 | 1.575 | 13.834 | 10.375 | 177 |
+| 4 | 27.292 | 444 | 1.899 | 21.776 | 16.332 | 229 |
+| 5 | 48.819 | 662 | 2.156 | 30.564 | 22.923 | 274 |
+| 6 | 80.127 | 1.004 | 2.403 | 40.068 | 30.051 | 311 |
+| 7 | 131.829 | 1.533 | 2.604 | 50.199 | 37.649 | 343 |
+| 8 | 211.036 | 2.291 | 2.767 | 60.893 | 45.670 | 370 |
+| 9 | 318.299 | 3.239 | 2.900 | 72.098 | 54.074 | 393 |
+| 10 | 456.764 | 4.375 | 3.035 | 83.776 | 62.832 | 412 |
+| 11 | 594.221 | 5.692 | 3.126 | 95.893 | 71.920 | 428 |
+| 12 | 793.653 | 7.180 | 3.220 | 108.421 | 81.316 | 442 |
+| 13 | 975.868 | 8.828 | 3.278 | 121.336 | 91.002 | 454 |
+| 14 | 1.174.671 | 10.627 | 3.349 | 134.619 | 100.964 | 464 |
+| 15 | 1.466.256 | 12.566 | 3.396 | 148.250 | 111.188 | 472 |
+| 16 | 1.761.601 | 15.097 | 3.430 | 162.215 | 121.661 | 479 |
+| 17 | 2.347.742 | 20.121 | 3.472 | 176.499 | 132.374 | 485 |
+| 18 | 3.818.773 | 24.936 | 3.508 | 191.089 | 143.317 | 490 |
+| 19 | 8.825.091 | 28.143 | 3.539 | 205.975 | 154.481 | 495 |
+| 20 | 11.035.871 | 31.527 | 3.565 | 221.144 | 165.858 | 498 |
+
+---
+
+[← Rathalos](049-rathalos.md) · [Gypceros porpora →](051-gypceros-porpora.md)
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

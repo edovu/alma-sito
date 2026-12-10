@@ -1,0 +1,52 @@
+# Fatalis cremisi
+
+**Grado:** 99 su 100
+  
+**Ticket mostro:** si trova nel Box di gilda diamante
+
+## Materiali
+
+| Materiale | Rarità |
+|---|---|
+| Fatalis cremisi: Scaglia | comune |
+| Fatalis cremisi: Corno | non comune |
+| Fatalis cremisi: Gemma | raro |
+
+## Armi che usano i suoi materiali
+
+- **Ramo Finale:** [Spadone](../armi/spadone.md#finale), [Spada e scudo](../armi/spada-e-scudo.md#finale), [Duals](../armi/duals.md#finale), [Martello](../armi/martello.md#finale), [Corno da caccia](../armi/corno-da-caccia.md#finale), [Lancia](../armi/lancia.md#finale), [Spada lunga](../armi/spada-lunga.md#finale), [Falcione](../armi/falcione.md#finale), [Lama caricata](../armi/lama-caricata.md#finale), [Spadascia](../armi/spadascia.md#finale), [Lancia-fucile](../armi/lancia-fucile.md#finale), [Balestra leggera](../armi/balestra-leggera.md#finale), [Balestra pesante](../armi/balestra-pesante.md#finale), [Arco](../armi/arco.md#finale), [Tonfa](../armi/tonfa.md#finale)
+
+## Armature
+
+[Set Fatalis cremisi](../armature/set-fatalis-cremisi.md)
+
+## Statistiche per ciclo
+
+| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+|---|---|---|---|---|---|---|
+| 1 | 2.357 | 77 | 877 | 3.975 | 2.982 | 79 |
+| 2 | 8.334 | 194 | 1.375 | 10.172 | 7.629 | 146 |
+| 3 | 19.403 | 351 | 1.742 | 17.609 | 13.207 | 204 |
+| 4 | 36.586 | 542 | 2.031 | 25.986 | 19.489 | 252 |
+| 5 | 59.701 | 810 | 2.305 | 35.138 | 26.353 | 293 |
+| 6 | 106.220 | 1.235 | 2.495 | 44.958 | 33.719 | 327 |
+| 7 | 173.174 | 1.880 | 2.680 | 55.372 | 41.529 | 357 |
+| 8 | 251.671 | 2.732 | 2.853 | 66.322 | 49.742 | 382 |
+| 9 | 370.710 | 3.773 | 2.972 | 77.764 | 58.323 | 403 |
+| 10 | 521.815 | 4.998 | 3.068 | 89.660 | 67.245 | 420 |
+| 11 | 668.173 | 6.400 | 3.177 | 101.982 | 76.486 | 435 |
+| 12 | 880.797 | 7.968 | 3.237 | 114.702 | 86.027 | 448 |
+| 13 | 1.071.275 | 9.691 | 3.314 | 127.800 | 95.850 | 459 |
+| 14 | 1.277.834 | 11.560 | 3.380 | 141.256 | 105.942 | 468 |
+| 15 | 1.582.930 | 13.566 | 3.405 | 155.052 | 116.289 | 476 |
+| 16 | 2.022.847 | 17.336 | 3.451 | 169.175 | 126.881 | 482 |
+| 17 | 2.658.546 | 22.784 | 3.491 | 183.611 | 137.708 | 488 |
+| 18 | 6.134.399 | 26.485 | 3.524 | 198.347 | 148.760 | 493 |
+| 19 | 10.423.290 | 29.778 | 3.552 | 213.373 | 160.030 | 497 |
+| 20 | 12.252.480 | 33.252 | 3.572 | 228.678 | 171.509 | 500 |
+
+---
+
+[← Fatalis](098-fatalis.md) · [Fatalis bianco →](100-fatalis-bianco.md)
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,0 +1,381 @@
+site_name: Codex di Alma
+site_description: Codex di Alma, la wiki del bot di caccia per Discord
+docs_dir: docs
+site_dir: ../wiki
+repo_url: https://github.com/edovu/alma-sito
+repo_name: alma-sito
+edit_uri: edit/main/codex/docs/
+use_directory_urls: true
+theme:
+  name: material
+  language: it
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - content.action.edit
+  palette:
+    - scheme: slate
+      primary: brown
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Tema chiaro
+    - scheme: default
+      primary: brown
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Tema scuro
+plugins:
+  - search:
+      lang: it
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+extra_css:
+  - stile.css
+nav:
+  - Home: index.md
+  - Spedizioni: spedizioni/index.md
+  - Mostri:
+      - mostri/index.md
+      - Giaprey: mostri/001-giaprey.md
+      - Bullfango: mostri/002-bullfango.md
+      - Conga: mostri/003-conga.md
+      - Genprey: mostri/004-genprey.md
+      - Blango: mostri/005-blango.md
+      - Velociprey: mostri/006-velociprey.md
+      - Vespoid: mostri/007-vespoid.md
+      - Hermitaur: mostri/008-hermitaur.md
+      - Giadrome: mostri/009-giadrome.md
+      - Remobra: mostri/010-remobra.md
+      - Ioprey: mostri/011-ioprey.md
+      - Hornetaur: mostri/012-hornetaur.md
+      - Ceanataur: mostri/013-ceanataur.md
+      - Cephalos: mostri/014-cephalos.md
+      - Gendrome: mostri/015-gendrome.md
+      - Grande Insetto Tuono: mostri/016-grande-insetto-tuono.md
+      - Velocidrome: mostri/017-velocidrome.md
+      - Bulldrome: mostri/018-bulldrome.md
+      - Re Shakalaka: mostri/019-re-shakalaka.md
+      - Iodrome: mostri/020-iodrome.md
+      - Cephadrome: mostri/021-cephadrome.md
+      - Yian Kut-Ku: mostri/022-yian-kut-ku.md
+      - Barroth: mostri/023-barroth.md
+      - Regina Vespoid: mostri/024-regina-vespoid.md
+      - Gypceros: mostri/025-gypceros.md
+      - Congalala: mostri/026-congalala.md
+      - Seltas: mostri/027-seltas.md
+      - Daimyo Hermitaur: mostri/028-daimyo-hermitaur.md
+      - Khezu: mostri/029-khezu.md
+      - Hypnocatrice: mostri/030-hypnocatrice.md
+      - Shogun Ceanataur: mostri/031-shogun-ceanataur.md
+      - Tetsucabra: mostri/032-tetsucabra.md
+      - Kushala Daora: mostri/033-kushala-daora.md
+      - Qurupeco: mostri/034-qurupeco.md
+      - Blangonga: mostri/035-blangonga.md
+      - Ludroth Reale: mostri/036-ludroth-reale.md
+      - Nerscylla: mostri/037-nerscylla.md
+      - Yian Garuga: mostri/038-yian-garuga.md
+      - Rathian: mostri/039-rathian.md
+      - Plesioth: mostri/040-plesioth.md
+      - Monoblos: mostri/041-monoblos.md
+      - Gobul: mostri/042-gobul.md
+      - Tigrex: mostri/043-tigrex.md
+      - Yian Kut-Ku blu: mostri/044-yian-kut-ku-blu.md
+      - Basarios: mostri/045-basarios.md
+      - Seltas Regina: mostri/046-seltas-regina.md
+      - Malfestio: mostri/047-malfestio.md
+      - Lavasioth: mostri/048-lavasioth.md
+      - Rathalos: mostri/049-rathalos.md
+      - Kirin: mostri/050-kirin.md
+      - Gypceros porpora: mostri/051-gypceros-porpora.md
+      - Daimyo Hermitaur prugna: mostri/052-daimyo-hermitaur-prugna.md
+      - Nargacuga: mostri/053-nargacuga.md
+      - Agnaktor: mostri/054-agnaktor.md
+      - Teostra: mostri/055-teostra.md
+      - Gammoth: mostri/056-gammoth.md
+      - Astalos: mostri/057-astalos.md
+      - Mizutsune: mostri/058-mizutsune.md
+      - Glavenus: mostri/059-glavenus.md
+      - Barioth: mostri/060-barioth.md
+      - Diablos: mostri/061-diablos.md
+      - Lagiacrus: mostri/062-lagiacrus.md
+      - Zinogre: mostri/063-zinogre.md
+      - Gravios: mostri/064-gravios.md
+      - Chameleos: mostri/065-chameleos.md
+      - Khezu rosso: mostri/066-khezu-rosso.md
+      - Najarala: mostri/067-najarala.md
+      - Rathian rosa: mostri/068-rathian-rosa.md
+      - Rathalos azzurro: mostri/069-rathalos-azzurro.md
+      - Shogun Ceanataur terra: mostri/070-shogun-ceanataur-terra.md
+      - Congalala smeraldo: mostri/071-congalala-smeraldo.md
+      - Plesioth verde: mostri/072-plesioth-verde.md
+      - Blangonga rame: mostri/073-blangonga-rame.md
+      - Gore Magala: mostri/074-gore-magala.md
+      - Seregios: mostri/075-seregios.md
+      - Diablos nera: mostri/076-diablos-nera.md
+      - Rajang: mostri/077-rajang.md
+      - Valstrax: mostri/078-valstrax.md
+      - Monoblos bianco: mostri/079-monoblos-bianco.md
+      - Uragaan: mostri/080-uragaan.md
+      - Gravios nero: mostri/081-gravios-nero.md
+      - Brachydios: mostri/082-brachydios.md
+      - Yama Tsukami: mostri/083-yama-tsukami.md
+      - Rathian dorata: mostri/084-rathian-dorata.md
+      - Deviljho: mostri/085-deviljho.md
+      - Amatsu: mostri/086-amatsu.md
+      - Rathalos argentato: mostri/087-rathalos-argentato.md
+      - Kushala Daora ruggine: mostri/088-kushala-daora-ruggine.md
+      - Akantor: mostri/089-akantor.md
+      - Lunastra: mostri/090-lunastra.md
+      - Ukanlos: mostri/091-ukanlos.md
+      - Shagaru Magala: mostri/092-shagaru-magala.md
+      - Rajang furioso: mostri/093-rajang-furioso.md
+      - Alatreon: mostri/094-alatreon.md
+      - Lao-Shan Lung: mostri/095-lao-shan-lung.md
+      - Nakarkos: mostri/096-nakarkos.md
+      - Shen Gaoren: mostri/097-shen-gaoren.md
+      - Fatalis: mostri/098-fatalis.md
+      - Fatalis cremisi: mostri/099-fatalis-cremisi.md
+      - Fatalis bianco: mostri/100-fatalis-bianco.md
+  - Armi:
+      - armi/index.md
+      - Spadone: armi/spadone.md
+      - Spada e scudo: armi/spada-e-scudo.md
+      - Duals: armi/duals.md
+      - Martello: armi/martello.md
+      - Corno da caccia: armi/corno-da-caccia.md
+      - Lancia: armi/lancia.md
+      - Spada lunga: armi/spada-lunga.md
+      - Falcione: armi/falcione.md
+      - Lama caricata: armi/lama-caricata.md
+      - Spadascia: armi/spadascia.md
+      - Lancia-fucile: armi/lancia-fucile.md
+      - Balestra leggera: armi/balestra-leggera.md
+      - Balestra pesante: armi/balestra-pesante.md
+      - Arco: armi/arco.md
+      - Tonfa: armi/tonfa.md
+  - Armature:
+      - armature/index.md
+      - Rango D:
+          - "Pezzi Giaprey": armature/pezzi-giaprey.md
+          - "Pezzi Bullfango": armature/pezzi-bullfango.md
+          - "Pezzi Conga": armature/pezzi-conga.md
+          - "Pezzi Genprey": armature/pezzi-genprey.md
+          - "Pezzi Blango": armature/pezzi-blango.md
+          - "Pezzi Velociprey": armature/pezzi-velociprey.md
+          - "Pezzi Vespoid": armature/pezzi-vespoid.md
+          - "Pezzi Hermitaur": armature/pezzi-hermitaur.md
+          - "Set Giadrome": armature/set-giadrome.md
+          - "Set Remobra": armature/set-remobra.md
+          - "Set Fortuna": armature/set-fortuna.md
+          - "Pezzi Ioprey": armature/pezzi-ioprey.md
+          - "Set Hornetaur": armature/set-hornetaur.md
+          - "Pezzi Ceanataur": armature/pezzi-ceanataur.md
+          - "Pezzi Cephalos": armature/pezzi-cephalos.md
+          - "Set Gendrome": armature/set-gendrome.md
+          - "Set Insetto Tuono": armature/set-insetto-tuono.md
+          - "Set Velocidrome": armature/set-velocidrome.md
+          - "Set Bulldrome": armature/set-bulldrome.md
+          - "Set Re Shakalaka": armature/set-re-shakalaka.md
+          - "Set Iodrome": armature/set-iodrome.md
+      - Rango C:
+          - "Set Cephadrome": armature/set-cephadrome.md
+          - "Set Yian Kut-Ku": armature/set-yian-kut-ku.md
+          - "Set Barroth": armature/set-barroth.md
+          - "Set Regina Vespoid": armature/set-regina-vespoid.md
+          - "Set Gypceros": armature/set-gypceros.md
+          - "Set Congalala": armature/set-congalala.md
+          - "Set Seltas": armature/set-seltas.md
+          - "Set Daimyo Hermitaur": armature/set-daimyo-hermitaur.md
+          - "Set Khezu": armature/set-khezu.md
+          - "Set Hypnocatrice": armature/set-hypnocatrice.md
+          - "Set Avidità": armature/set-avidita.md
+          - "Set Shogun Ceanataur": armature/set-shogun-ceanataur.md
+          - "Set Tetsucabra": armature/set-tetsucabra.md
+          - "Set Kushala Daora": armature/set-kushala-daora.md
+          - "Set Qurupeco": armature/set-qurupeco.md
+          - "Set Blangonga": armature/set-blangonga.md
+          - "Set Ludroth Reale": armature/set-ludroth-reale.md
+          - "Set Nerscylla": armature/set-nerscylla.md
+          - "Set Yian Garuga": armature/set-yian-garuga.md
+          - "Set Rathian": armature/set-rathian.md
+          - "Set Plesioth": armature/set-plesioth.md
+          - "Set Monoblos": armature/set-monoblos.md
+          - "Set Gobul": armature/set-gobul.md
+          - "Set Tigrex": armature/set-tigrex.md
+          - "Set Yian Kut-Ku blu": armature/set-yian-kut-ku-blu.md
+          - "Set Basarios": armature/set-basarios.md
+          - "Set Seltas Regina": armature/set-seltas-regina.md
+          - "Set Malfestio": armature/set-malfestio.md
+          - "Set Lavasioth": armature/set-lavasioth.md
+          - "Set Rathalos": armature/set-rathalos.md
+          - "Set Kirin": armature/set-kirin.md
+          - "Set Saggezza": armature/set-saggezza.md
+      - Rango B:
+          - "Set Gypceros porpora": armature/set-gypceros-porpora.md
+          - "Set Daimyo Hermitaur prugna": armature/set-daimyo-hermitaur-prugna.md
+          - "Set Nargacuga": armature/set-nargacuga.md
+          - "Set Agnaktor": armature/set-agnaktor.md
+          - "Set Teostra": armature/set-teostra.md
+          - "Set Gammoth": armature/set-gammoth.md
+          - "Set Astalos": armature/set-astalos.md
+          - "Set Mizutsune": armature/set-mizutsune.md
+          - "Set Glavenus": armature/set-glavenus.md
+          - "Set Barioth": armature/set-barioth.md
+          - "Set Diablos": armature/set-diablos.md
+          - "Set Lagiacrus": armature/set-lagiacrus.md
+          - "Set Zinogre": armature/set-zinogre.md
+          - "Set Gravios": armature/set-gravios.md
+          - "Set Chameleos": armature/set-chameleos.md
+          - "Set Khezu rosso": armature/set-khezu-rosso.md
+          - "Set Najarala": armature/set-najarala.md
+          - "Set Rathian rosa": armature/set-rathian-rosa.md
+          - "Set Rathalos azzurro": armature/set-rathalos-azzurro.md
+          - "Set Shogun Ceanataur terra": armature/set-shogun-ceanataur-terra.md
+      - Rango A:
+          - "Set Congalala smeraldo": armature/set-congalala-smeraldo.md
+          - "Set Plesioth verde": armature/set-plesioth-verde.md
+          - "Set Blangonga rame": armature/set-blangonga-rame.md
+          - "Set Gore Magala": armature/set-gore-magala.md
+          - "Set Seregios": armature/set-seregios.md
+          - "Set Diablos nera": armature/set-diablos-nera.md
+          - "Set Rajang": armature/set-rajang.md
+          - "Set Valstrax": armature/set-valstrax.md
+          - "Set Monoblos bianco": armature/set-monoblos-bianco.md
+          - "Set Uragaan": armature/set-uragaan.md
+          - "Set Gravios nero": armature/set-gravios-nero.md
+          - "Set Brachydios": armature/set-brachydios.md
+          - "Set Yama Tsukami": armature/set-yama-tsukami.md
+          - "Set Rathian dorata": armature/set-rathian-dorata.md
+          - "Set Deviljho": armature/set-deviljho.md
+          - "Set Amatsu": armature/set-amatsu.md
+          - "Set Rathalos argentato": armature/set-rathalos-argentato.md
+          - "Set Kushala Daora ruggine": armature/set-kushala-daora-ruggine.md
+          - "Set Akantor": armature/set-akantor.md
+          - "Set Lunastra": armature/set-lunastra.md
+      - Rango S:
+          - "Set Ukanlos": armature/set-ukanlos.md
+          - "Set Shagaru Magala": armature/set-shagaru-magala.md
+          - "Set Rajang furioso": armature/set-rajang-furioso.md
+          - "Set Alatreon": armature/set-alatreon.md
+          - "Set Lao-Shan Lung": armature/set-lao-shan-lung.md
+          - "Set Nakarkos": armature/set-nakarkos.md
+          - "Set Shen Gaoren": armature/set-shen-gaoren.md
+          - "Set Fatalis": armature/set-fatalis.md
+          - "Set Fatalis cremisi": armature/set-fatalis-cremisi.md
+          - "Set Fatalis bianco": armature/set-fatalis-bianco.md
+  - Abilità:
+      - abilita/index.md
+      - Offensiva:
+          - "Attacco forte": abilita/attacco-forte.md
+          - "Attacco su": abilita/attacco-su.md
+          - "Colpo disarmato": abilita/colpo-disarmato.md
+          - "Scherma": abilita/scherma.md
+      - Critico:
+          - "Bonus critico": abilita/bonus-critico.md
+          - "Colpo fortunato": abilita/colpo-fortunato.md
+          - "Conversione critica": abilita/conversione-critica.md
+          - "Occhio critico": abilita/occhio-critico.md
+          - "Punto debole": abilita/punto-debole.md
+      - Condizionale:
+          - "Adrenalina": abilita/adrenalina.md
+          - "Compensazione": abilita/compensazione.md
+          - "Giocoliere": abilita/giocoliere.md
+          - "Incessante": abilita/incessante.md
+          - "Indebolito": abilita/indebolito.md
+          - "Lupo solitario": abilita/lupo-solitario.md
+          - "Opportunista": abilita/opportunista.md
+          - "Pazienza": abilita/pazienza.md
+          - "Peso piuma": abilita/peso-piuma.md
+      - Statistica:
+          - "Colpo doppio": abilita/colpo-doppio.md
+          - "Difesa su": abilita/difesa-su.md
+          - "Evasione": abilita/evasione.md
+          - "Guardia": abilita/guardia.md
+          - "Instancabile": abilita/instancabile.md
+          - "Recupero": abilita/recupero.md
+          - "Stamina su": abilita/stamina-su.md
+          - "Tenacia": abilita/tenacia.md
+          - "Vita su": abilita/vita-su.md
+      - Status:
+          - "Medicina": abilita/medicina.md
+          - "Ricerca dello status": abilita/ricerca-dello-status.md
+          - "Status up": abilita/status-up.md
+      - Arma:
+          - "Amicizia": abilita/amicizia.md
+          - "Artiglieria": abilita/artiglieria.md
+          - "Attacco perforante": abilita/attacco-perforante.md
+          - "Balistica": abilita/balistica.md
+          - "Carica su": abilita/carica-su.md
+          - "Cartucciera": abilita/cartucciera.md
+          - "Concentrazione": abilita/concentrazione.md
+          - "Incoraggiare": abilita/incoraggiare.md
+          - "Maestro d'orchestra": abilita/maestro-d-orchestra.md
+          - "Maestro del Ko": abilita/maestro-del-ko.md
+      - Combinata:
+          - "Allenato": abilita/allenato.md
+          - "Anormalità": abilita/anormalita.md
+          - "Fomentare": abilita/fomentare.md
+          - "Fortezza": abilita/fortezza.md
+          - "Furia": abilita/furia.md
+          - "Kickboxer": abilita/kickboxer.md
+          - "Lampo": abilita/lampo.md
+          - "Oscurità": abilita/oscurita.md
+          - "Re del Kickboxing": abilita/re-del-kickboxing.md
+          - "Sovraccarico": abilita/sovraccarico.md
+      - Set:
+          - "Anima Blu": abilita/anima-blu.md
+          - "Anima Rossa": abilita/anima-rossa.md
+          - "Avidità": abilita/avidita.md
+          - "Essenza del Deviljho": abilita/essenza-del-deviljho.md
+          - "Essenza del Diablos": abilita/essenza-del-diablos.md
+          - "Essenza del Fatalis": abilita/essenza-del-fatalis.md
+          - "Essenza del Garuga": abilita/essenza-del-garuga.md
+          - "Essenza del Glavenus": abilita/essenza-del-glavenus.md
+          - "Essenza del Gore Magala": abilita/essenza-del-gore-magala.md
+          - "Essenza del Kirin": abilita/essenza-del-kirin.md
+          - "Essenza del Kushala Daora": abilita/essenza-del-kushala-daora.md
+          - "Essenza del Lagiacrus": abilita/essenza-del-lagiacrus.md
+          - "Essenza del Mizutsune": abilita/essenza-del-mizutsune.md
+          - "Essenza del Nargacuga": abilita/essenza-del-nargacuga.md
+          - "Essenza del Qurupeco": abilita/essenza-del-qurupeco.md
+          - "Essenza del Rajang": abilita/essenza-del-rajang.md
+          - "Essenza del Rathalos": abilita/essenza-del-rathalos.md
+          - "Essenza del Seregios": abilita/essenza-del-seregios.md
+          - "Essenza del Teostra": abilita/essenza-del-teostra.md
+          - "Essenza del Tigrex": abilita/essenza-del-tigrex.md
+          - "Essenza del Valstrax": abilita/essenza-del-valstrax.md
+          - "Essenza dell'Alatreon": abilita/essenza-dell-alatreon.md
+          - "Essenza dello Zinogre": abilita/essenza-dello-zinogre.md
+          - "Fortuna": abilita/fortuna.md
+          - "Saggezza": abilita/saggezza.md
+      - Raccolta:
+          - "Benedizione": abilita/benedizione.md
+      - Negativa:
+          - "Maledizione": abilita/maledizione.md
+          - "Pacifico": abilita/pacifico.md
+  - Gemme e talismani:
+      - Gemme: gemme/index.md
+      - Talismani: talismani/index.md
+  - Oggetti:
+      - oggetti/index.md
+      - Materiali dei mostri: oggetti/materiali-mostri.md
+      - Risorse: oggetti/risorse.md
+      - Gioielli, box e ticket: oggetti/gioielli-box-ticket.md
+      - Consumabili: oggetti/consumabili.md
+  - Mercato: mercato/index.md
+  - Villaggio: villaggio/index.md
+  - Achievement: achievement/index.md

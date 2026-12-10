@@ -1,0 +1,69 @@
+---
+hide:
+  - toc
+---
+
+# Set Zinogre
+
+**Rango:** B · **Tipo:** mostro grande · **Mostro:** [Zinogre](../mostri/063-zinogre.md) (grado 63)
+
+!!! abstract "Essenza dello Zinogre"
+    Si attiva indossando almeno 2 pezzi di questo set.
+
+    Potenzia Incessante: +1 livello (2 pezzi) / +1 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2.
+
+    [Dettagli dell'abilità](../abilita/essenza-dello-zinogre.md)
+
+**Abilità con tutti i pezzi al T5:** [Opportunista](../abilita/opportunista.md) 2, [Incessante](../abilita/incessante.md) 2, [Furia](../abilita/furia.md) 2, [Stamina su](../abilita/stamina-su.md) 2, [Instancabile](../abilita/instancabile.md) 2
+
+## Elmo Zinogre
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 68 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Zinogre: Artiglio ×10 | 3.250 |
+| T2 | 227 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Zinogre: Artiglio ×18<br>Zinogre: Pelo ×4 | 22.220 |
+| T3 | 341 | 2 | [Opportunista](../abilita/opportunista.md) 2 | Zinogre: Artiglio ×25<br>Zinogre: Pelo ×10<br>Minerale di dragonite ×8 | 64.320 |
+| T4 | 422 | 2 | [Opportunista](../abilita/opportunista.md) 2 | Zinogre: Artiglio ×35<br>Zinogre: Pelo ×18<br>Zinogre: Gemma ×3<br>Minerale di dragonite ×12 | 104.410 |
+| T5 | 539 | 2 | [Opportunista](../abilita/opportunista.md) 2 | Zinogre: Artiglio ×50<br>Zinogre: Pelo ×30<br>Zinogre: Gemma ×6<br>Minerale di dragonite ×20 | 222.910 |
+
+## Cotta Zinogre
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 68 | 1 | [Incessante](../abilita/incessante.md) 1 | Zinogre: Artiglio ×10 | 3.250 |
+| T2 | 227 | 1 | [Incessante](../abilita/incessante.md) 2 | Zinogre: Artiglio ×18<br>Zinogre: Pelo ×4 | 22.220 |
+| T3 | 341 | 2 | [Incessante](../abilita/incessante.md) 2 | Zinogre: Artiglio ×25<br>Zinogre: Pelo ×10<br>Minerale di dragonite ×8 | 64.320 |
+| T4 | 422 | 2 | [Incessante](../abilita/incessante.md) 2 | Zinogre: Artiglio ×35<br>Zinogre: Pelo ×18<br>Zinogre: Gemma ×3<br>Minerale di dragonite ×12 | 104.410 |
+| T5 | 539 | 3 | [Incessante](../abilita/incessante.md) 2 | Zinogre: Artiglio ×50<br>Zinogre: Pelo ×30<br>Zinogre: Gemma ×6<br>Minerale di dragonite ×20 | 222.910 |
+
+## Bracciali Zinogre
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 68 | 1 | [Furia](../abilita/furia.md) 1 | Zinogre: Artiglio ×10 | 3.250 |
+| T2 | 227 | 1 | [Furia](../abilita/furia.md) 1 | Zinogre: Artiglio ×18<br>Zinogre: Pelo ×4 | 22.220 |
+| T3 | 341 | 1 | [Furia](../abilita/furia.md) 1 | Zinogre: Artiglio ×25<br>Zinogre: Pelo ×10<br>Minerale di dragonite ×8 | 64.320 |
+| T4 | 422 | 2 | [Furia](../abilita/furia.md) 2 | Zinogre: Artiglio ×35<br>Zinogre: Pelo ×18<br>Zinogre: Gemma ×3<br>Minerale di dragonite ×12 | 104.410 |
+| T5 | 539 | 2 | [Furia](../abilita/furia.md) 2 | Zinogre: Artiglio ×50<br>Zinogre: Pelo ×30<br>Zinogre: Gemma ×6<br>Minerale di dragonite ×20 | 222.910 |
+
+## Spira Zinogre
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 68 | — | [Stamina su](../abilita/stamina-su.md) 1 | Zinogre: Artiglio ×10 | 3.250 |
+| T2 | 227 | 1 | [Stamina su](../abilita/stamina-su.md) 1 | Zinogre: Artiglio ×18<br>Zinogre: Pelo ×4 | 22.220 |
+| T3 | 341 | 1 | [Stamina su](../abilita/stamina-su.md) 1 | Zinogre: Artiglio ×25<br>Zinogre: Pelo ×10<br>Minerale di dragonite ×8 | 64.320 |
+| T4 | 422 | 1 | [Stamina su](../abilita/stamina-su.md) 1 | Zinogre: Artiglio ×35<br>Zinogre: Pelo ×18<br>Zinogre: Gemma ×3<br>Minerale di dragonite ×12 | 104.410 |
+| T5 | 539 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | Zinogre: Artiglio ×50<br>Zinogre: Pelo ×30<br>Zinogre: Gemma ×6<br>Minerale di dragonite ×20 | 222.910 |
+
+## Schinieri Zinogre
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 68 | — | [Instancabile](../abilita/instancabile.md) 1 | Zinogre: Artiglio ×10 | 3.250 |
+| T2 | 227 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Zinogre: Artiglio ×18<br>Zinogre: Pelo ×4 | 22.220 |
+| T3 | 341 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Zinogre: Artiglio ×25<br>Zinogre: Pelo ×10<br>Minerale di dragonite ×8 | 64.320 |
+| T4 | 422 | 2 | [Instancabile](../abilita/instancabile.md) 1 | Zinogre: Artiglio ×35<br>Zinogre: Pelo ×18<br>Zinogre: Gemma ×3<br>Minerale di dragonite ×12 | 104.410 |
+| T5 | 539 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Zinogre: Artiglio ×50<br>Zinogre: Pelo ×30<br>Zinogre: Gemma ×6<br>Minerale di dragonite ×20 | 222.910 |
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

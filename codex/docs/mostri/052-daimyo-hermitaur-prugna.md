@@ -1,0 +1,48 @@
+# Daimyo Hermitaur prugna
+
+**Grado:** 52 su 100
+  
+**Ticket mostro:** si trova nel Box di gilda oro
+
+## Materiali
+
+| Materiale | Rarità |
+|---|---|
+| Daimyo Hermitaur prugna: Guscio | comune |
+| Daimyo Hermitaur prugna: Corazza | non comune |
+| Daimyo Hermitaur prugna: Gemma | raro |
+
+## Armature
+
+[Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md)
+
+## Statistiche per ciclo
+
+| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+|---|---|---|---|---|---|---|
+| 1 | 928 | 38 | 564 | 1.678 | 1.259 | 43 |
+| 2 | 4.915 | 133 | 1.167 | 7.076 | 5.307 | 116 |
+| 3 | 15.070 | 273 | 1.580 | 13.983 | 10.487 | 178 |
+| 4 | 27.527 | 448 | 1.906 | 21.944 | 16.458 | 230 |
+| 5 | 49.216 | 668 | 2.163 | 30.747 | 23.061 | 274 |
+| 6 | 80.807 | 1.012 | 2.409 | 40.265 | 30.198 | 312 |
+| 7 | 132.946 | 1.546 | 2.608 | 50.408 | 37.806 | 344 |
+| 8 | 212.613 | 2.308 | 2.771 | 61.112 | 45.834 | 370 |
+| 9 | 320.351 | 3.260 | 2.903 | 72.328 | 54.246 | 393 |
+| 10 | 459.331 | 4.400 | 3.035 | 84.014 | 63.011 | 412 |
+| 11 | 597.157 | 5.720 | 3.128 | 96.139 | 72.105 | 429 |
+| 12 | 797.128 | 7.211 | 3.220 | 108.675 | 81.506 | 442 |
+| 13 | 979.686 | 8.863 | 3.280 | 121.598 | 91.199 | 454 |
+| 14 | 1.178.809 | 10.664 | 3.350 | 134.888 | 101.166 | 464 |
+| 15 | 1.470.945 | 12.606 | 3.396 | 148.526 | 111.395 | 472 |
+| 16 | 1.770.761 | 15.176 | 3.431 | 162.498 | 121.873 | 479 |
+| 17 | 2.360.862 | 20.233 | 3.473 | 176.788 | 132.591 | 485 |
+| 18 | 3.894.829 | 24.998 | 3.509 | 191.384 | 143.538 | 491 |
+| 19 | 8.918.820 | 28.209 | 3.539 | 206.275 | 154.707 | 495 |
+| 20 | 11.060.215 | 31.596 | 3.565 | 221.451 | 166.088 | 498 |
+
+---
+
+[← Gypceros porpora](051-gypceros-porpora.md) · [Nargacuga →](053-nargacuga.md)
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

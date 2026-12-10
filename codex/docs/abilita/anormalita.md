@@ -1,0 +1,31 @@
+# Anormalità
+
+**Categoria:** Combinata · **Livello massimo:** 3 · **Armi:** tutte
+
+## Effetto
+
+| Livello | Abilità ottenute |
+|---|---|
+| 1 | [Status up](status-up.md) +2, [Medicina](medicina.md) +1 |
+| 2 | [Status up](status-up.md) +3, [Medicina](medicina.md) +2 |
+| 3 | [Status up](status-up.md) +3, [Ricerca dello status](ricerca-dello-status.md) +1, [Medicina](medicina.md) +3 |
+
+## Dove si trova
+
+### Pezzi di armatura
+
+| Armatura | Rango | Pezzi (punti dal T1 al T5) |
+|---|---|---|
+| [Set Chameleos](../armature/set-chameleos.md) | B | Guanti (1 → 2) |
+| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Elmo (1 → 2) |
+| [Set Lunastra](../armature/set-lunastra.md) | A | Elmo (1 → 2) |
+| [Set Alatreon](../armature/set-alatreon.md) | S | Guanti (1 → 2) |
+
+### Gemme
+
+| Gemma | Punti | Livello richiesto | Materiali | Zenny |
+|---|---|---|---|---|
+| Gemma Anormalità I | 1 | 100 | Gioiello akito ×3<br>Chameleos: Pelle ×25 | 42.600 |
+| Gemma Anormalità II | 2 | 200 | Gioiello lucedisol ×5<br>Lunastra: Criniera ×20<br>Lunastra: Gemma ×5 | 385.500 |
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

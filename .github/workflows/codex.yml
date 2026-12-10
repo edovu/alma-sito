@@ -1,0 +1,34 @@
+# Ricostruisce il Codex (cartella wiki/) ogni volta che cambiano i sorgenti in codex/.
+name: Codex
+on:
+  push:
+    branches: [main]
+    paths: ["codex/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: codex
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install mkdocs-material==9.8.2
+      - name: Build
+        env:
+          NO_MKDOCS_2_WARNING: "1"
+        run: mkdocs build --strict -f codex/mkdocs.yml
+      - name: Pubblica in wiki/
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A wiki
+          if git diff --cached --quiet; then echo "Nessuna modifica"; exit 0; fi
+          git commit -m "Codex: build automatica"
+          git pull --rebase origin main
+          git push origin HEAD:main

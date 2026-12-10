@@ -1,0 +1,35 @@
+# Adrenalina
+
+**Categoria:** Condizionale · **Livello massimo:** 3 (fino a 5 con [Essenza del Rajang](essenza-del-rajang.md)) · **Armi:** tutte
+
+## Effetto
+
+| Livello | Effetto |
+|---|---|
+| 1 | sotto il 50% della propria vita: danni +5% |
+| 2 | sotto il 50% della propria vita: danni +10% |
+| 3 | sotto il 50% della propria vita: danni +15% |
+| 4 *(con essenza)* | sotto il 50% della propria vita: danni +25% |
+| 5 *(con essenza)* | sotto il 50% della propria vita: danni +35% |
+
+## Dove si trova
+
+### Pezzi di armatura
+
+| Armatura | Rango | Pezzi (punti dal T1 al T5) |
+|---|---|---|
+| [Set Gammoth](../armature/set-gammoth.md) | B | Cinta (1 → 2) |
+| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Guanti (1 → 2) |
+| [Set Rajang](../armature/set-rajang.md) | A | Torso (1 → 2) |
+| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Stivali (1 → 2) |
+| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Torso (2 → 3) |
+| [Set Fatalis](../armature/set-fatalis.md) | S | Stivali (1 → 2) |
+
+### Gemme
+
+| Gemma | Punti | Livello richiesto | Materiali | Zenny |
+|---|---|---|---|---|
+| Gemma Adrenalina I | 1 | 120 | Gioiello akito ×3<br>Khezu rosso: Fluido ×25 | 55.900 |
+| Gemma Adrenalina II | 2 | 300 | Gioiello scorrisangue ×5<br>Rajang furioso: Pelle ×20<br>Rajang furioso: Gemma ×5 | 833.600 |
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

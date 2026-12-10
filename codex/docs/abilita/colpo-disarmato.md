@@ -1,0 +1,42 @@
+# Colpo disarmato
+
+**Categoria:** Offensiva · **Livello massimo:** 3 · **Armi:** disarmato
+
+## Effetto
+
+| Livello | Effetto |
+|---|---|
+| 1 | da disarmato, danno arma ×1,25 |
+| 2 | da disarmato, danno arma ×1,45 |
+| 3 | da disarmato, danno arma ×1,85 |
+
+## Dove si trova
+
+### Pezzi di armatura
+
+| Armatura | Rango | Pezzi (punti dal T1 al T5) |
+|---|---|---|
+| [Pezzi Conga](../armature/pezzi-conga.md) | D | Guanti (1 → 3) |
+| [Set Congalala](../armature/set-congalala.md) | C | Torso (1 → 2) |
+| [Set Blangonga](../armature/set-blangonga.md) | C | Torso (1 → 2) |
+| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Torso (1 → 2) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Torso (1 → 2) |
+| [Set Rajang](../armature/set-rajang.md) | A | Guanti (1 → 2) |
+| [Set Brachydios](../armature/set-brachydios.md) | A | Elmo (1 → 2) |
+| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Guanti (1 → 2) |
+
+### Gemme
+
+| Gemma | Punti | Livello richiesto | Materiali | Zenny |
+|---|---|---|---|---|
+| Gemma Colpo disarmato I | 1 | 60 | Gioiello suiko ×3<br>Congalala: Artiglio ×15 | 20.200 |
+| Gemma Colpo disarmato II | 2 | 300 | Gioiello scorrisangue ×5<br>Rajang: Pelliccia ×20<br>Rajang: Gemma ×5 | 833.600 |
+
+### Abilità combinate
+
+| Combinata | Livelli dati |
+|---|---|
+| [Kickboxer](kickboxer.md) | liv 1: +2, liv 2: +3 |
+| [Re del Kickboxing](re-del-kickboxing.md) | liv 1: +3 |
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

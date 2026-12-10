@@ -1,0 +1,30 @@
+# Maestro del Ko
+
+**Categoria:** Arma · **Livello massimo:** 1 · **Armi:** Martello, Corno da caccia
+
+## Effetto
+
+Martello: contatore ko −2 in più a ogni colpo; Corno: i colpi possono mandare KO.
+
+## Dove si trova
+
+### Pezzi di armatura
+
+| Armatura | Rango | Pezzi (punti dal T1 al T5) |
+|---|---|---|
+| [Set Barroth](../armature/set-barroth.md) | C | Elmo (1) |
+| [Set Uragaan](../armature/set-uragaan.md) | A | Torso (1) |
+
+### Gemme
+
+| Gemma | Punti | Livello richiesto | Materiali | Zenny |
+|---|---|---|---|---|
+| Gemma Maestro del Ko I | 1 | 60 | Gioiello suiko ×3<br>Gendrome: Pelle ×15 | 20.200 |
+
+### Abilità combinate
+
+| Combinata | Livelli dati |
+|---|---|
+| [Fomentare](fomentare.md) | liv 2: +1 |
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

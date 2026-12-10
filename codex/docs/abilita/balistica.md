@@ -1,0 +1,36 @@
+# Balistica
+
+**Categoria:** Arma · **Livello massimo:** 2 · **Armi:** Balestra pesante, Arco
+
+## Effetto
+
+| Livello | Effetto |
+|---|---|
+| 1 | Balestra pesante: soglia colpo preciso −1/−3 minuti; Arco: soglia +5%·1 degli hp |
+| 2 | Balestra pesante: soglia colpo preciso −1/−3 minuti; Arco: soglia +5%·2 degli hp |
+
+## Dove si trova
+
+### Pezzi di armatura
+
+| Armatura | Rango | Pezzi (punti dal T1 al T5) |
+|---|---|---|
+| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Cinta (1 → 2) |
+| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Elmo (1 → 2) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Torso (1) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Stivali (1 → 2) |
+
+### Gemme
+
+| Gemma | Punti | Livello richiesto | Materiali | Zenny |
+|---|---|---|---|---|
+| Gemma Balistica I | 1 | 60 | Gioiello suiko ×3<br>Shogun Ceanataur: Guscio ×15 | 20.200 |
+| Gemma Balistica II | 2 | 300 | Gioiello scorrisangue ×5<br>Plesioth verde: Squama ×20<br>Plesioth verde: Gemma ×5 | 833.600 |
+
+### Abilità combinate
+
+| Combinata | Livelli dati |
+|---|---|
+| [Sovraccarico](sovraccarico.md) | liv 1: +1, liv 2: +2, liv 3: +2 |
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,0 +1,71 @@
+---
+hide:
+  - toc
+---
+
+# Set Saggezza
+
+**Rango:** C · **Tipo:** fattoria
+
+!!! abstract "Saggezza"
+    Si attiva indossando almeno 2 pezzi di questo set.
+
+    - **Livello 1** (2 pezzi): xp +10%
+    - **Livello 2** (3-4 pezzi): xp +20%
+    - **Livello 3** (5 pezzi): xp +35%
+
+    [Dettagli dell'abilità](../abilita/saggezza.md)
+
+**Abilità con tutti i pezzi al T5:** [Recupero](../abilita/recupero.md) 2, [Vita su](../abilita/vita-su.md) 2, [Difesa su](../abilita/difesa-su.md) 1, [Instancabile](../abilita/instancabile.md) 1, [Evasione](../abilita/evasione.md) 1
+
+## Elmo Saggezza
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 56 | — | [Recupero](../abilita/recupero.md) 1 | Grancorno ×12<br>Fiore mirastelle ×12 | 2.390 |
+| T2 | 218 | 1 | [Recupero](../abilita/recupero.md) 1 | Trassaco prismatico ×18<br>Insetto drago ×18 | 20.750 |
+| T3 | 334 | 1 | [Recupero](../abilita/recupero.md) 1 | Fungo dorato ×25<br>Erba lunare ×25 | 61.890 |
+| T4 | 418 | 1 | [Recupero](../abilita/recupero.md) 2 | Radice antica ×35<br>Loto celeste ×35<br>Seme armatura ×10 | 101.650 |
+| T5 | 537 | 2 | [Recupero](../abilita/recupero.md) 2 | Fiore eterno ×50<br>Fiore del drago ×50<br>Seme armatura ×15 | 219.550 |
+
+## Cotta Saggezza
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 56 | — | [Vita su](../abilita/vita-su.md) 1 | Grancorno ×12<br>Fiore mirastelle ×12 | 2.390 |
+| T2 | 218 | 1 | [Vita su](../abilita/vita-su.md) 1 | Trassaco prismatico ×18<br>Insetto drago ×18 | 20.750 |
+| T3 | 334 | 1 | [Vita su](../abilita/vita-su.md) 1 | Fungo dorato ×25<br>Erba lunare ×25 | 61.890 |
+| T4 | 418 | 2 | [Vita su](../abilita/vita-su.md) 2 | Radice antica ×35<br>Loto celeste ×35<br>Seme armatura ×10 | 101.650 |
+| T5 | 537 | 2 | [Vita su](../abilita/vita-su.md) 2 | Fiore eterno ×50<br>Fiore del drago ×50<br>Seme armatura ×15 | 219.550 |
+
+## Bracciali Saggezza
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 56 | — | [Difesa su](../abilita/difesa-su.md) 1 | Grancorno ×12<br>Fiore mirastelle ×12 | 2.390 |
+| T2 | 218 | — | [Difesa su](../abilita/difesa-su.md) 1 | Trassaco prismatico ×18<br>Insetto drago ×18 | 20.750 |
+| T3 | 334 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Fungo dorato ×25<br>Erba lunare ×25 | 61.890 |
+| T4 | 418 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Radice antica ×35<br>Loto celeste ×35<br>Seme armatura ×10 | 101.650 |
+| T5 | 537 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | Fiore eterno ×50<br>Fiore del drago ×50<br>Seme armatura ×15 | 219.550 |
+
+## Spira Saggezza
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 56 | — | [Instancabile](../abilita/instancabile.md) 1 | Grancorno ×12<br>Fiore mirastelle ×12 | 2.390 |
+| T2 | 218 | — | [Instancabile](../abilita/instancabile.md) 1 | Trassaco prismatico ×18<br>Insetto drago ×18 | 20.750 |
+| T3 | 334 | — | [Instancabile](../abilita/instancabile.md) 1 | Fungo dorato ×25<br>Erba lunare ×25 | 61.890 |
+| T4 | 418 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Radice antica ×35<br>Loto celeste ×35<br>Seme armatura ×10 | 101.650 |
+| T5 | 537 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Fiore eterno ×50<br>Fiore del drago ×50<br>Seme armatura ×15 | 219.550 |
+
+## Schinieri Saggezza
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 56 | — | [Evasione](../abilita/evasione.md) 1 | Grancorno ×12<br>Fiore mirastelle ×12 | 2.390 |
+| T2 | 218 | — | [Evasione](../abilita/evasione.md) 1 | Trassaco prismatico ×18<br>Insetto drago ×18 | 20.750 |
+| T3 | 334 | 1 | [Evasione](../abilita/evasione.md) 1 | Fungo dorato ×25<br>Erba lunare ×25 | 61.890 |
+| T4 | 418 | 1 | [Evasione](../abilita/evasione.md) 1 | Radice antica ×35<br>Loto celeste ×35<br>Seme armatura ×10 | 101.650 |
+| T5 | 537 | 1 | [Evasione](../abilita/evasione.md) 1 | Fiore eterno ×50<br>Fiore del drago ×50<br>Seme armatura ×15 | 219.550 |
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

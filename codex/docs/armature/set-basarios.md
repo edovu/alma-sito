@@ -1,0 +1,62 @@
+---
+hide:
+  - toc
+---
+
+# Set Basarios
+
+**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Basarios](../mostri/045-basarios.md) (grado 45)
+
+**Abilità con tutti i pezzi al T5:** [Guardia](../abilita/guardia.md) 2, [Difesa su](../abilita/difesa-su.md) 2, [Recupero](../abilita/recupero.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Vita su](../abilita/vita-su.md) 1, [Tenacia](../abilita/tenacia.md) 1
+
+## Elmo Basarios
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 51 | — | [Guardia](../abilita/guardia.md) 1 | Basarios: Guscio ×10 | 2.080 |
+| T2 | 215 | 1 | [Guardia](../abilita/guardia.md) 1 | Basarios: Guscio ×18<br>Basarios: Carapace ×4 | 20.190 |
+| T3 | 332 | 1 | [Guardia](../abilita/guardia.md) 2 | Basarios: Guscio ×25<br>Basarios: Carapace ×10<br>Minerale di machalite ×8 | 60.970 |
+| T4 | 416 | 2 | [Guardia](../abilita/guardia.md) 2 | Basarios: Guscio ×35<br>Basarios: Carapace ×18<br>Basarios: Gemma ×3<br>Minerale di machalite ×12 | 100.600 |
+| T5 | 536 | 2 | [Guardia](../abilita/guardia.md) 2 | Basarios: Guscio ×50<br>Basarios: Carapace ×30<br>Basarios: Gemma ×6<br>Minerale di machalite ×20 | 218.260 |
+
+## Cotta Basarios
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 51 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Basarios: Guscio ×10 | 2.080 |
+| T2 | 215 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Basarios: Guscio ×18<br>Basarios: Carapace ×4 | 20.190 |
+| T3 | 332 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Basarios: Guscio ×25<br>Basarios: Carapace ×10<br>Minerale di machalite ×8 | 60.970 |
+| T4 | 416 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Basarios: Guscio ×35<br>Basarios: Carapace ×18<br>Basarios: Gemma ×3<br>Minerale di machalite ×12 | 100.600 |
+| T5 | 536 | 2 | [Difesa su](../abilita/difesa-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Basarios: Guscio ×50<br>Basarios: Carapace ×30<br>Basarios: Gemma ×6<br>Minerale di machalite ×20 | 218.260 |
+
+## Bracciali Basarios
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 51 | — | [Tenacia](../abilita/tenacia.md) 1 | Basarios: Guscio ×10 | 2.080 |
+| T2 | 215 | 1 | [Tenacia](../abilita/tenacia.md) 1 | Basarios: Guscio ×18<br>Basarios: Carapace ×4 | 20.190 |
+| T3 | 332 | 1 | [Tenacia](../abilita/tenacia.md) 1 | Basarios: Guscio ×25<br>Basarios: Carapace ×10<br>Minerale di machalite ×8 | 60.970 |
+| T4 | 416 | 1 | [Tenacia](../abilita/tenacia.md) 1 | Basarios: Guscio ×35<br>Basarios: Carapace ×18<br>Basarios: Gemma ×3<br>Minerale di machalite ×12 | 100.600 |
+| T5 | 536 | 2 | [Tenacia](../abilita/tenacia.md) 1 | Basarios: Guscio ×50<br>Basarios: Carapace ×30<br>Basarios: Gemma ×6<br>Minerale di machalite ×20 | 218.260 |
+
+## Spira Basarios
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 51 | — | [Recupero](../abilita/recupero.md) 1 | Basarios: Guscio ×10 | 2.080 |
+| T2 | 215 | — | [Recupero](../abilita/recupero.md) 1 | Basarios: Guscio ×18<br>Basarios: Carapace ×4 | 20.190 |
+| T3 | 332 | 1 | [Recupero](../abilita/recupero.md) 1 | Basarios: Guscio ×25<br>Basarios: Carapace ×10<br>Minerale di machalite ×8 | 60.970 |
+| T4 | 416 | 1 | [Recupero](../abilita/recupero.md) 1 | Basarios: Guscio ×35<br>Basarios: Carapace ×18<br>Basarios: Gemma ×3<br>Minerale di machalite ×12 | 100.600 |
+| T5 | 536 | 1 | [Recupero](../abilita/recupero.md) 2 | Basarios: Guscio ×50<br>Basarios: Carapace ×30<br>Basarios: Gemma ×6<br>Minerale di machalite ×20 | 218.260 |
+
+## Schinieri Basarios
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 51 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Basarios: Guscio ×10 | 2.080 |
+| T2 | 215 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Basarios: Guscio ×18<br>Basarios: Carapace ×4 | 20.190 |
+| T3 | 332 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Basarios: Guscio ×25<br>Basarios: Carapace ×10<br>Minerale di machalite ×8 | 60.970 |
+| T4 | 416 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Basarios: Guscio ×35<br>Basarios: Carapace ×18<br>Basarios: Gemma ×3<br>Minerale di machalite ×12 | 100.600 |
+| T5 | 536 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Basarios: Guscio ×50<br>Basarios: Carapace ×30<br>Basarios: Gemma ×6<br>Minerale di machalite ×20 | 218.260 |
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,0 +1,52 @@
+# Tigrex
+
+**Grado:** 43 su 100
+  
+**Ticket mostro:** si trova nel Box di gilda oro
+
+## Materiali
+
+| Materiale | Rarità |
+|---|---|
+| Tigrex: Scaglia | comune |
+| Tigrex: Zanna | non comune |
+| Tigrex: Gemma | raro |
+
+## Armi che usano i suoi materiali
+
+- **Ramo Brutale:** [Spadone](../armi/spadone.md#brutale), [Spada e scudo](../armi/spada-e-scudo.md#brutale), [Duals](../armi/duals.md#brutale), [Martello](../armi/martello.md#brutale), [Corno da caccia](../armi/corno-da-caccia.md#brutale), [Lancia](../armi/lancia.md#brutale), [Spada lunga](../armi/spada-lunga.md#brutale), [Falcione](../armi/falcione.md#brutale), [Lama caricata](../armi/lama-caricata.md#brutale), [Spadascia](../armi/spadascia.md#brutale), [Lancia-fucile](../armi/lancia-fucile.md#brutale), [Balestra leggera](../armi/balestra-leggera.md#brutale), [Balestra pesante](../armi/balestra-pesante.md#brutale), [Arco](../armi/arco.md#brutale), [Tonfa](../armi/tonfa.md#brutale)
+
+## Armature
+
+[Set Tigrex](../armature/set-tigrex.md)
+
+## Statistiche per ciclo
+
+| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+|---|---|---|---|---|---|---|
+| 1 | 777 | 32 | 495 | 1.303 | 977 | 36 |
+| 2 | 4.527 | 123 | 1.109 | 6.518 | 4.889 | 110 |
+| 3 | 12.701 | 259 | 1.541 | 13.314 | 9.986 | 173 |
+| 4 | 26.476 | 431 | 1.871 | 21.191 | 15.893 | 226 |
+| 5 | 47.462 | 644 | 2.137 | 29.924 | 22.443 | 271 |
+| 6 | 77.791 | 974 | 2.385 | 39.381 | 29.536 | 309 |
+| 7 | 127.990 | 1.489 | 2.589 | 49.471 | 37.103 | 341 |
+| 8 | 205.572 | 2.232 | 2.754 | 60.127 | 45.095 | 368 |
+| 9 | 311.171 | 3.167 | 2.889 | 71.298 | 53.474 | 391 |
+| 10 | 421.495 | 4.290 | 3.032 | 82.944 | 62.208 | 411 |
+| 11 | 584.004 | 5.594 | 3.118 | 95.031 | 71.273 | 427 |
+| 12 | 738.129 | 7.070 | 3.219 | 107.531 | 80.648 | 441 |
+| 13 | 962.561 | 8.708 | 3.273 | 120.420 | 90.315 | 453 |
+| 14 | 1.160.236 | 10.496 | 3.344 | 133.677 | 100.258 | 463 |
+| 15 | 1.449.894 | 12.426 | 3.396 | 147.285 | 110.464 | 472 |
+| 16 | 1.730.716 | 14.833 | 3.426 | 161.227 | 120.920 | 479 |
+| 17 | 2.301.837 | 19.727 | 3.469 | 175.489 | 131.617 | 485 |
+| 18 | 3.567.452 | 24.704 | 3.506 | 190.058 | 142.544 | 490 |
+| 19 | 8.485.021 | 27.913 | 3.537 | 204.923 | 153.693 | 494 |
+| 20 | 10.950.872 | 31.284 | 3.563 | 220.073 | 165.055 | 498 |
+
+---
+
+[← Gobul](042-gobul.md) · [Yian Kut-Ku blu →](044-yian-kut-ku-blu.md)
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

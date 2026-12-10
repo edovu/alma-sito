@@ -1,0 +1,88 @@
+# Talismani
+
+Il talismano è il settimo pezzo dell'equipaggiamento, insieme all'arma e ai 5 pezzi di armatura. Ci sono due tipi di talismano: **base** e **casuale**.
+
+## Talismani base
+
+Si creano al Fabbro. **Non hanno abilità proprie**: servono per i loro **slot**, dove incastonare le gemme. Ognuno si ottiene potenziando il precedente.
+
+| Talismano | Slot | Livello richiesto | Materiali | Zenny | Vendita |
+|---|---|---|---|---|---|
+| Amuleto del cacciatore | 1 | 60 | Gioiello suiko ×5<br>Yian Kut-Ku: Scaglia ×20<br>Minerale di ferro ×20 | 20.200 | 910 |
+| Amuleto del veterano | 2 | 200 | Amuleto del cacciatore ×1<br>Gioiello lucedisol ×10<br>Rathalos: Corazza ×20<br>Minerale di carbalite ×20 | 385.500 | 4.100 |
+| Amuleto della leggenda | 3 | 350 | Amuleto del veterano ×1<br>Gioiello lapislazuli ×15<br>Fatalis: Gemma ×10<br>Minerale di allfire ×30 | 3.961.600 | 13.000 |
+
+## Talismani casuali
+
+Si trovano nei **Box di gilda**. Hanno **abilità e slot estratti a caso** in base alla rarità. Le due abilità di un talismano sono sempre diverse e i punti non superano mai il massimo dell'abilità.
+
+| Rarità | Slot | Abilità | Abilità possibili | Vendita | Smontaggio |
+|---|---|---|---|---|---|
+| Comune | 1 | 1 abilità da 1 punto | solo fascia base | 830 | 1 Gioiello suiko |
+| Raro | 1 o 2 | 1 abilità da 1 o 2 punti (più spesso 1) | fascia base e media | 1.800 | 2 Gioiello akito |
+| Epico | 2 | 2 abilità: una da 2 punti e una da 1 | tutte le fasce | 4.500 | 2 Gioiello lucedisol |
+| Leggendario | 3 | 2 abilità: una da 2 o 3 punti e una da 1 o 2 | tutte le fasce | 12.000 | 2 Gioiello lapislazuli |
+
+Si possono tenere al massimo **50 talismani**; quelli che vuoi conservare si possono **bloccare**. Smontando un talismano casuale si ottengono gioielli.
+
+### Dai Box di gilda
+
+Ogni Box di gilda può contenere anche un talismano casuale. I box migliori ne danno più spesso e di rarità più alta.
+
+| Box | Contiene un talismano | Comune | Raro | Epico | Leggendario |
+|---|---|---|---|---|---|
+| Box di gilda bronzo | molto raro | molto frequente | occasionale | raro | — |
+| Box di gilda argento | raro | frequente | occasionale | occasionale | — |
+| Box di gilda oro | raro | frequente | frequente | occasionale | molto raro |
+| Box di gilda platino | raro | occasionale | frequente | occasionale | raro |
+| Box di gilda diamante | occasionale | occasionale | frequente | occasionale | occasionale |
+| Box di gilda leggendario | occasionale | raro | frequente | frequente | occasionale |
+
+*Le colonne delle rarità dicono, quando esce un talismano, quanto spesso è di quella rarità.*
+
+### Abilità che possono uscire
+
+Solo le abilità che hanno una gemma di fascia base, media o alta. Le abilità di fascia base escono più spesso, quelle di fascia alta più di rado. Essenze e abilità combinate non escono mai sui talismani.
+
+| Abilità | Fascia | Livello max |
+|---|---|---|
+| [Adrenalina](../abilita/adrenalina.md) | media | 3 |
+| [Amicizia](../abilita/amicizia.md) | base | 3 |
+| [Artiglieria](../abilita/artiglieria.md) | base | 3 |
+| [Attacco forte](../abilita/attacco-forte.md) | alta | 3 |
+| [Attacco perforante](../abilita/attacco-perforante.md) | media | 3 |
+| [Attacco su](../abilita/attacco-su.md) | alta | 5 |
+| [Balistica](../abilita/balistica.md) | base | 2 |
+| [Bonus critico](../abilita/bonus-critico.md) | alta | 3 |
+| [Carica su](../abilita/carica-su.md) | media | 1 |
+| [Cartucciera](../abilita/cartucciera.md) | base | 2 |
+| [Colpo disarmato](../abilita/colpo-disarmato.md) | base | 3 |
+| [Colpo doppio](../abilita/colpo-doppio.md) | alta | 3 |
+| [Colpo fortunato](../abilita/colpo-fortunato.md) | alta | 1 |
+| [Concentrazione](../abilita/concentrazione.md) | media | 2 |
+| [Conversione critica](../abilita/conversione-critica.md) | media | 1 |
+| [Difesa su](../abilita/difesa-su.md) | base | 5 |
+| [Evasione](../abilita/evasione.md) | base | 3 |
+| [Giocoliere](../abilita/giocoliere.md) | media | 1 |
+| [Guardia](../abilita/guardia.md) | base | 3 |
+| [Incessante](../abilita/incessante.md) | media | 3 |
+| [Incoraggiare](../abilita/incoraggiare.md) | base | 2 |
+| [Indebolito](../abilita/indebolito.md) | media | 2 |
+| [Instancabile](../abilita/instancabile.md) | base | 5 |
+| [Lupo solitario](../abilita/lupo-solitario.md) | base | 3 |
+| [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) | base | 1 |
+| [Maestro del Ko](../abilita/maestro-del-ko.md) | base | 1 |
+| [Medicina](../abilita/medicina.md) | base | 3 |
+| [Occhio critico](../abilita/occhio-critico.md) | alta | 5 |
+| [Opportunista](../abilita/opportunista.md) | media | 5 |
+| [Pazienza](../abilita/pazienza.md) | base | 1 |
+| [Peso piuma](../abilita/peso-piuma.md) | base | 1 |
+| [Punto debole](../abilita/punto-debole.md) | alta | 3 |
+| [Recupero](../abilita/recupero.md) | base | 3 |
+| [Ricerca dello status](../abilita/ricerca-dello-status.md) | base | 1 |
+| [Scherma](../abilita/scherma.md) | media | 3 |
+| [Stamina su](../abilita/stamina-su.md) | alta | 2 |
+| [Status up](../abilita/status-up.md) | base | 3 |
+| [Vita su](../abilita/vita-su.md) | base | 3 |
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

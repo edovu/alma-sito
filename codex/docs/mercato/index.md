@@ -1,0 +1,35 @@
+# Mercato
+
+Al mercato si **comprano** i consumabili e si **vendono** materiali, risorse, gioielli, gemme e talismani.
+
+## Comprare
+
+Si comprano solo i [consumabili](../oggetti/consumabili.md). Il prezzo dipende dal tuo livello e ogni consumabile ha un limite di acquisti al giorno.
+
+| Oggetto | Effetto | Dal livello | Al giorno | Prezzo a L1 | Prezzo a L100 | Prezzo a L500 |
+|---|---|---|---|---|---|---|
+| Seme potenza | attacco +5% | 1 | 5 | 810 | 11.000 | 73.000 |
+| Pillola demoniaca | attacco +10% | 100 | 5 | 1.300 | 19.000 | 120.000 |
+| Seme armatura | difesa +10% | 10 | 5 | 810 | 11.000 | 73.000 |
+| Pillola armatura | difesa +20% | 100 | 3 | 1.300 | 19.000 | 120.000 |
+| Cote | affinità +10 | 30 | 3 | 930 | 13.000 | 84.000 |
+| Mega cote | affinità +20 | 200 | 3 | 1.500 | 21.000 | 130.000 |
+| Pozione | recupera 30% della vita max | 1 | 5 | 930 | 13.000 | 84.000 |
+| Bomba botte | danno pari allo 0,5% della vita max del mostro (ignora difesa) | 50 | 5 | 1.100 | 16.000 | 100.000 |
+
+## Vendere
+
+- **Si vendono:** materiali dei mostri, risorse, gioielli e oggetti rari, [gemme](../gemme/index.md) e [talismani](../talismani/index.md).
+- **Non si vendono:** armi, armature, ticket mostro, ticket sfida, Box di gilda e consumabili.
+- **Prezzo massimo:** nessun oggetto si vende a più di **13.000 zenny**.
+- Gemme e talismani **non si vendono mentre sono equipaggiati o incastonati**.
+
+| Cosa vendi | Dove trovi i prezzi |
+|---|---|
+| Materiali dei mostri | [Materiali dei mostri](../oggetti/materiali-mostri.md) |
+| Piante, minerali, insetti, semi | [Risorse](../oggetti/risorse.md) |
+| Gioielli, Stoffa sinistra, Spazzatura | [Gioielli, box e ticket](../oggetti/gioielli-box-ticket.md) |
+| Gemme | [Gemme](../gemme/index.md) (colonna Vendita) |
+| Talismani | [Talismani](../talismani/index.md) (colonna Vendita) |
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

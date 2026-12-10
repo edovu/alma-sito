@@ -1,0 +1,62 @@
+---
+hide:
+  - toc
+---
+
+# Set Shen Gaoren
+
+**Rango:** S · **Tipo:** mostro grande · **Mostro:** [Shen Gaoren](../mostri/097-shen-gaoren.md) (grado 97)
+
+**Abilità con tutti i pezzi al T5:** [Fortezza](../abilita/fortezza.md) 3, [Artiglieria](../abilita/artiglieria.md) 2, [Sovraccarico](../abilita/sovraccarico.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Balistica](../abilita/balistica.md) 2, [Vita su](../abilita/vita-su.md) 1, [Scherma](../abilita/scherma.md) 1
+
+## Elmo Shen Gaoren
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 99 | 2 | [Artiglieria](../abilita/artiglieria.md) 1 | Shen Gaoren: Guscio ×10 | 5.800 |
+| T2 | 249 | 2 | [Artiglieria](../abilita/artiglieria.md) 2 | Shen Gaoren: Guscio ×18<br>Shen Gaoren: Corazza ×4 | 26.180 |
+| T3 | 357 | 2 | [Artiglieria](../abilita/artiglieria.md) 2 | Shen Gaoren: Guscio ×25<br>Shen Gaoren: Corazza ×10<br>Minerale di meldspar ×8 | 70.770 |
+| T4 | 434 | 3 | [Artiglieria](../abilita/artiglieria.md) 2 | Shen Gaoren: Guscio ×35<br>Shen Gaoren: Corazza ×18<br>Shen Gaoren: Gemma ×3<br>Minerale di meldspar ×12 | 111.700 |
+| T5 | 544 | 3 | [Artiglieria](../abilita/artiglieria.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Shen Gaoren: Guscio ×50<br>Shen Gaoren: Corazza ×30<br>Shen Gaoren: Gemma ×6<br>Minerale di meldspar ×20 | 231.750 |
+
+## Cotta Shen Gaoren
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 99 | 2 | [Fortezza](../abilita/fortezza.md) 2 | Shen Gaoren: Guscio ×10 | 5.800 |
+| T2 | 249 | 2 | [Fortezza](../abilita/fortezza.md) 2 | Shen Gaoren: Guscio ×18<br>Shen Gaoren: Corazza ×4 | 26.180 |
+| T3 | 357 | 3 | [Fortezza](../abilita/fortezza.md) 2 | Shen Gaoren: Guscio ×25<br>Shen Gaoren: Corazza ×10<br>Minerale di meldspar ×8 | 70.770 |
+| T4 | 434 | 3 | [Fortezza](../abilita/fortezza.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Shen Gaoren: Guscio ×35<br>Shen Gaoren: Corazza ×18<br>Shen Gaoren: Gemma ×3<br>Minerale di meldspar ×12 | 111.700 |
+| T5 | 544 | 3 | [Fortezza](../abilita/fortezza.md) 3<br>[Scherma](../abilita/scherma.md) 1 | Shen Gaoren: Guscio ×50<br>Shen Gaoren: Corazza ×30<br>Shen Gaoren: Gemma ×6<br>Minerale di meldspar ×20 | 231.750 |
+
+## Bracciali Shen Gaoren
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 99 | 1 | [Sovraccarico](../abilita/sovraccarico.md) 1 | Shen Gaoren: Guscio ×10 | 5.800 |
+| T2 | 249 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1 | Shen Gaoren: Guscio ×18<br>Shen Gaoren: Corazza ×4 | 26.180 |
+| T3 | 357 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 2 | Shen Gaoren: Guscio ×25<br>Shen Gaoren: Corazza ×10<br>Minerale di meldspar ×8 | 70.770 |
+| T4 | 434 | 3 | [Sovraccarico](../abilita/sovraccarico.md) 2 | Shen Gaoren: Guscio ×35<br>Shen Gaoren: Corazza ×18<br>Shen Gaoren: Gemma ×3<br>Minerale di meldspar ×12 | 111.700 |
+| T5 | 544 | 3 | [Sovraccarico](../abilita/sovraccarico.md) 2 | Shen Gaoren: Guscio ×50<br>Shen Gaoren: Corazza ×30<br>Shen Gaoren: Gemma ×6<br>Minerale di meldspar ×20 | 231.750 |
+
+## Spira Shen Gaoren
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 99 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Shen Gaoren: Guscio ×10 | 5.800 |
+| T2 | 249 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Shen Gaoren: Guscio ×18<br>Shen Gaoren: Corazza ×4 | 26.180 |
+| T3 | 357 | 2 | [Occhio critico](../abilita/occhio-critico.md) 1 | Shen Gaoren: Guscio ×25<br>Shen Gaoren: Corazza ×10<br>Minerale di meldspar ×8 | 70.770 |
+| T4 | 434 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Shen Gaoren: Guscio ×35<br>Shen Gaoren: Corazza ×18<br>Shen Gaoren: Gemma ×3<br>Minerale di meldspar ×12 | 111.700 |
+| T5 | 544 | 3 | [Occhio critico](../abilita/occhio-critico.md) 2 | Shen Gaoren: Guscio ×50<br>Shen Gaoren: Corazza ×30<br>Shen Gaoren: Gemma ×6<br>Minerale di meldspar ×20 | 231.750 |
+
+## Schinieri Shen Gaoren
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 99 | 1 | [Balistica](../abilita/balistica.md) 1 | Shen Gaoren: Guscio ×10 | 5.800 |
+| T2 | 249 | 2 | [Balistica](../abilita/balistica.md) 1 | Shen Gaoren: Guscio ×18<br>Shen Gaoren: Corazza ×4 | 26.180 |
+| T3 | 357 | 2 | [Balistica](../abilita/balistica.md) 2 | Shen Gaoren: Guscio ×25<br>Shen Gaoren: Corazza ×10<br>Minerale di meldspar ×8 | 70.770 |
+| T4 | 434 | 2 | [Balistica](../abilita/balistica.md) 2 | Shen Gaoren: Guscio ×35<br>Shen Gaoren: Corazza ×18<br>Shen Gaoren: Gemma ×3<br>Minerale di meldspar ×12 | 111.700 |
+| T5 | 544 | 3 | [Balistica](../abilita/balistica.md) 2 | Shen Gaoren: Guscio ×50<br>Shen Gaoren: Corazza ×30<br>Shen Gaoren: Gemma ×6<br>Minerale di meldspar ×20 | 231.750 |
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->
