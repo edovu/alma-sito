@@ -14,7 +14,7 @@
 
 ## Armi che usano i suoi materiali
 
-- **Ramo Finale:** [Spadone](../armi/spadone.md#finale), [Spada e scudo](../armi/spada-e-scudo.md#finale), [Duals](../armi/duals.md#finale), [Martello](../armi/martello.md#finale), [Corno da caccia](../armi/corno-da-caccia.md#finale), [Lancia](../armi/lancia.md#finale), [Spada lunga](../armi/spada-lunga.md#finale), [Falcione](../armi/falcione.md#finale), [Lama caricata](../armi/lama-caricata.md#finale), [Spadascia](../armi/spadascia.md#finale), [Lancia-fucile](../armi/lancia-fucile.md#finale), [Balestra leggera](../armi/balestra-leggera.md#finale), [Balestra pesante](../armi/balestra-pesante.md#finale), [Arco](../armi/arco.md#finale), [Tonfa](../armi/tonfa.md#finale)
+- **Ramo Finale:** [Spadone](../armi/spadone.md#finale), [Spada e scudo](../armi/spada-e-scudo.md#finale), [Duals (Doppie lame)](../armi/duals.md#finale), [Martello](../armi/martello.md#finale), [Corno da caccia](../armi/corno-da-caccia.md#finale), [Lancia](../armi/lancia.md#finale), [Spada lunga](../armi/spada-lunga.md#finale), [Falcione](../armi/falcione.md#finale), [Lama caricata](../armi/lama-caricata.md#finale), [Spadascia](../armi/spadascia.md#finale), [Lancia-fucile](../armi/lancia-fucile.md#finale), [Balestra leggera](../armi/balestra-leggera.md#finale), [Balestra pesante](../armi/balestra-pesante.md#finale), [Arco](../armi/arco.md#finale), [Tonfa](../armi/tonfa.md#finale)
 
 ## Armature
 

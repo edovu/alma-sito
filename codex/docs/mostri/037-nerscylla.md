@@ -14,7 +14,7 @@
 
 ## Armi che usano i suoi materiali
 
-- **Ramo Status:** [Spadone](../armi/spadone.md#status), [Spada e scudo](../armi/spada-e-scudo.md#status), [Duals](../armi/duals.md#status), [Martello](../armi/martello.md#status), [Corno da caccia](../armi/corno-da-caccia.md#status), [Lancia](../armi/lancia.md#status), [Spada lunga](../armi/spada-lunga.md#status), [Falcione](../armi/falcione.md#status), [Lama caricata](../armi/lama-caricata.md#status), [Spadascia](../armi/spadascia.md#status), [Lancia-fucile](../armi/lancia-fucile.md#status), [Balestra leggera](../armi/balestra-leggera.md#status), [Balestra pesante](../armi/balestra-pesante.md#status), [Arco](../armi/arco.md#status), [Tonfa](../armi/tonfa.md#status)
+- **Ramo Status:** [Spadone](../armi/spadone.md#status), [Spada e scudo](../armi/spada-e-scudo.md#status), [Duals (Doppie lame)](../armi/duals.md#status), [Martello](../armi/martello.md#status), [Corno da caccia](../armi/corno-da-caccia.md#status), [Lancia](../armi/lancia.md#status), [Spada lunga](../armi/spada-lunga.md#status), [Falcione](../armi/falcione.md#status), [Lama caricata](../armi/lama-caricata.md#status), [Spadascia](../armi/spadascia.md#status), [Lancia-fucile](../armi/lancia-fucile.md#status), [Balestra leggera](../armi/balestra-leggera.md#status), [Balestra pesante](../armi/balestra-pesante.md#status), [Arco](../armi/arco.md#status), [Tonfa](../armi/tonfa.md#status)
 
 ## Armature
 

@@ -14,7 +14,7 @@
 
 ## Armi che usano i suoi materiali
 
-- **Ramo Drago:** [Spadone](../armi/spadone.md#drago), [Spada e scudo](../armi/spada-e-scudo.md#drago), [Duals](../armi/duals.md#drago), [Martello](../armi/martello.md#drago), [Corno da caccia](../armi/corno-da-caccia.md#drago), [Lancia](../armi/lancia.md#drago), [Spada lunga](../armi/spada-lunga.md#drago), [Falcione](../armi/falcione.md#drago), [Lama caricata](../armi/lama-caricata.md#drago), [Spadascia](../armi/spadascia.md#drago), [Lancia-fucile](../armi/lancia-fucile.md#drago), [Balestra leggera](../armi/balestra-leggera.md#drago), [Balestra pesante](../armi/balestra-pesante.md#drago), [Arco](../armi/arco.md#drago), [Tonfa](../armi/tonfa.md#drago)
+- **Ramo Drago:** [Spadone](../armi/spadone.md#drago), [Spada e scudo](../armi/spada-e-scudo.md#drago), [Duals (Doppie lame)](../armi/duals.md#drago), [Martello](../armi/martello.md#drago), [Corno da caccia](../armi/corno-da-caccia.md#drago), [Lancia](../armi/lancia.md#drago), [Spada lunga](../armi/spada-lunga.md#drago), [Falcione](../armi/falcione.md#drago), [Lama caricata](../armi/lama-caricata.md#drago), [Spadascia](../armi/spadascia.md#drago), [Lancia-fucile](../armi/lancia-fucile.md#drago), [Balestra leggera](../armi/balestra-leggera.md#drago), [Balestra pesante](../armi/balestra-pesante.md#drago), [Arco](../armi/arco.md#drago), [Tonfa](../armi/tonfa.md#drago)
 
 ## Armature
 

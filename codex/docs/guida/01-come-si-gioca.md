@@ -53,7 +53,7 @@ Ci sono [15 classi d'arma](../armi/index.md), ognuna con la sua combo di attacch
 | Arma | Come funziona |
 |---|---|
 | Spadone | cariche |
-| Doppie lame | catene di colpi e sanguinamento |
+| Doppie lame (nel bot: Duals) | catene di colpi e sanguinamento |
 | Martello | manda il mostro KO |
 | Corno da caccia | 2 note e poi un recital, che dà un buff a tutta la squadra (attacco, critico o difesa secondo le note); il colpo del recital è il più forte |
 | Lancia | perfora la difesa e riduce i colpi del mostro |

@@ -146,6 +146,11 @@ for a in armi:
 
 ARMI_ID = {a["id"]: a for a in armi}
 CSLUG = {c: slug(n) for c, n in classi.items()}
+# nomi alternativi delle classi (nel bot resta il nome del database)
+ALIAS_CLASSE = {"Duals": "Doppie lame"}
+for _c, _n in list(classi.items()):
+    if _n in ALIAS_CLASSE:
+        classi[_c] = f"{_n} ({ALIAS_CLASSE[_n]})"
 
 # moltiplicatori di classe (motore del bot 0.10)
 CLASSE = {1: (1.5, 3.0, "cariche 1,5 / 1,7 / 2,2; supercarica 3,0 senza critico"),
@@ -388,7 +393,7 @@ s = ["# Armi", "",
 write("armi/index.md", "\n".join(s))
 
 for c in sorted(classi):
-    p = ["---", "hide:", "  - toc", "---", "", f"# {classi[c]}", "",
+    p = ["---", "hide:", "  - toc", "---", "", f"# {classi[c]}", "", *([f'!!! note ""\n    Nel bot questa classe si chiama **{classi[c].split(" (")[0]}**: è la stessa cosa delle **{ALIAS_CLASSE[classi[c].split(" (")[0]]}**.', ""] if classi[c].split(" (")[0] in ALIAS_CLASSE else []),
          f"**Come funziona:** {DESC_CLASSE[c]}", ""]
     mie = [a for a in armi if a["classe"] == c]
     for r in rami:

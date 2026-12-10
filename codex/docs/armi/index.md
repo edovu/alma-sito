@@ -17,7 +17,7 @@ Un colpo può essere **critico**: la probabilità è l'**affinità** dell'arma p
 |---|---|
 | [Spadone](spadone.md) | Colpi lenti e potenti: si carica e il colpo caricato fa molti più danni. |
 | [Spada e scudo](spada-e-scudo.md) | Combo di tre colpi sempre più forti; i colpi critici fanno più danni che con le altre armi. |
-| [Duals](duals.md) | Catene di colpi multipli che fanno sanguinare il mostro. |
+| [Duals (Doppie lame)](duals.md) | Catene di colpi multipli che fanno sanguinare il mostro. |
 | [Martello](martello.md) | Combo di colpi sempre più forti che mandano il mostro KO. |
 | [Corno da caccia](corno-da-caccia.md) | Due note e poi un recital: il recital è il colpo più forte e dà un buff a tutta la squadra (attacco, critico o difesa secondo le note). |
 | [Lancia](lancia.md) | Perfora la difesa del mostro e ne riduce i colpi. |

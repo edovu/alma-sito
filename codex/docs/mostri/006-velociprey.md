@@ -14,7 +14,7 @@
 
 ## Armi che usano i suoi materiali
 
-- **Ramo Iniziale:** [Spadone](../armi/spadone.md#iniziale), [Spada e scudo](../armi/spada-e-scudo.md#iniziale), [Duals](../armi/duals.md#iniziale), [Martello](../armi/martello.md#iniziale), [Corno da caccia](../armi/corno-da-caccia.md#iniziale), [Lancia](../armi/lancia.md#iniziale), [Spada lunga](../armi/spada-lunga.md#iniziale), [Falcione](../armi/falcione.md#iniziale), [Lama caricata](../armi/lama-caricata.md#iniziale), [Spadascia](../armi/spadascia.md#iniziale), [Lancia-fucile](../armi/lancia-fucile.md#iniziale), [Balestra leggera](../armi/balestra-leggera.md#iniziale), [Balestra pesante](../armi/balestra-pesante.md#iniziale), [Arco](../armi/arco.md#iniziale), [Tonfa](../armi/tonfa.md#iniziale)
+- **Ramo Iniziale:** [Spadone](../armi/spadone.md#iniziale), [Spada e scudo](../armi/spada-e-scudo.md#iniziale), [Duals (Doppie lame)](../armi/duals.md#iniziale), [Martello](../armi/martello.md#iniziale), [Corno da caccia](../armi/corno-da-caccia.md#iniziale), [Lancia](../armi/lancia.md#iniziale), [Spada lunga](../armi/spada-lunga.md#iniziale), [Falcione](../armi/falcione.md#iniziale), [Lama caricata](../armi/lama-caricata.md#iniziale), [Spadascia](../armi/spadascia.md#iniziale), [Lancia-fucile](../armi/lancia-fucile.md#iniziale), [Balestra leggera](../armi/balestra-leggera.md#iniziale), [Balestra pesante](../armi/balestra-pesante.md#iniziale), [Arco](../armi/arco.md#iniziale), [Tonfa](../armi/tonfa.md#iniziale)
 
 ## Armature
 

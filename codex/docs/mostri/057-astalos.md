@@ -14,7 +14,7 @@
 
 ## Armi che usano i suoi materiali
 
-- **Ramo Tuono:** [Spadone](../armi/spadone.md#tuono), [Spada e scudo](../armi/spada-e-scudo.md#tuono), [Duals](../armi/duals.md#tuono), [Martello](../armi/martello.md#tuono), [Corno da caccia](../armi/corno-da-caccia.md#tuono), [Lancia](../armi/lancia.md#tuono), [Spada lunga](../armi/spada-lunga.md#tuono), [Falcione](../armi/falcione.md#tuono), [Lama caricata](../armi/lama-caricata.md#tuono), [Spadascia](../armi/spadascia.md#tuono), [Lancia-fucile](../armi/lancia-fucile.md#tuono), [Balestra leggera](../armi/balestra-leggera.md#tuono), [Balestra pesante](../armi/balestra-pesante.md#tuono), [Arco](../armi/arco.md#tuono), [Tonfa](../armi/tonfa.md#tuono)
+- **Ramo Tuono:** [Spadone](../armi/spadone.md#tuono), [Spada e scudo](../armi/spada-e-scudo.md#tuono), [Duals (Doppie lame)](../armi/duals.md#tuono), [Martello](../armi/martello.md#tuono), [Corno da caccia](../armi/corno-da-caccia.md#tuono), [Lancia](../armi/lancia.md#tuono), [Spada lunga](../armi/spada-lunga.md#tuono), [Falcione](../armi/falcione.md#tuono), [Lama caricata](../armi/lama-caricata.md#tuono), [Spadascia](../armi/spadascia.md#tuono), [Lancia-fucile](../armi/lancia-fucile.md#tuono), [Balestra leggera](../armi/balestra-leggera.md#tuono), [Balestra pesante](../armi/balestra-pesante.md#tuono), [Arco](../armi/arco.md#tuono), [Tonfa](../armi/tonfa.md#tuono)
 
 ## Armature
 

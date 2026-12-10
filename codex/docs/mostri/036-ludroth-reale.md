@@ -14,7 +14,7 @@
 
 ## Armi che usano i suoi materiali
 
-- **Ramo Acqua:** [Spadone](../armi/spadone.md#acqua), [Spada e scudo](../armi/spada-e-scudo.md#acqua), [Duals](../armi/duals.md#acqua), [Martello](../armi/martello.md#acqua), [Corno da caccia](../armi/corno-da-caccia.md#acqua), [Lancia](../armi/lancia.md#acqua), [Spada lunga](../armi/spada-lunga.md#acqua), [Falcione](../armi/falcione.md#acqua), [Lama caricata](../armi/lama-caricata.md#acqua), [Spadascia](../armi/spadascia.md#acqua), [Lancia-fucile](../armi/lancia-fucile.md#acqua), [Balestra leggera](../armi/balestra-leggera.md#acqua), [Balestra pesante](../armi/balestra-pesante.md#acqua), [Arco](../armi/arco.md#acqua), [Tonfa](../armi/tonfa.md#acqua)
+- **Ramo Acqua:** [Spadone](../armi/spadone.md#acqua), [Spada e scudo](../armi/spada-e-scudo.md#acqua), [Duals (Doppie lame)](../armi/duals.md#acqua), [Martello](../armi/martello.md#acqua), [Corno da caccia](../armi/corno-da-caccia.md#acqua), [Lancia](../armi/lancia.md#acqua), [Spada lunga](../armi/spada-lunga.md#acqua), [Falcione](../armi/falcione.md#acqua), [Lama caricata](../armi/lama-caricata.md#acqua), [Spadascia](../armi/spadascia.md#acqua), [Lancia-fucile](../armi/lancia-fucile.md#acqua), [Balestra leggera](../armi/balestra-leggera.md#acqua), [Balestra pesante](../armi/balestra-pesante.md#acqua), [Arco](../armi/arco.md#acqua), [Tonfa](../armi/tonfa.md#acqua)
 
 ## Armature
 

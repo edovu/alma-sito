@@ -3,7 +3,10 @@ hide:
   - toc
 ---
 
-# Duals
+# Duals (Doppie lame)
+
+!!! note ""
+    Nel bot questa classe si chiama **Duals**: è la stessa cosa delle **Doppie lame**.
 
 **Come funziona:** Catene di colpi multipli che fanno sanguinare il mostro.
 

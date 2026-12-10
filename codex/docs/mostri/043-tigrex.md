@@ -14,7 +14,7 @@
 
 ## Armi che usano i suoi materiali
 
-- **Ramo Brutale:** [Spadone](../armi/spadone.md#brutale), [Spada e scudo](../armi/spada-e-scudo.md#brutale), [Duals](../armi/duals.md#brutale), [Martello](../armi/martello.md#brutale), [Corno da caccia](../armi/corno-da-caccia.md#brutale), [Lancia](../armi/lancia.md#brutale), [Spada lunga](../armi/spada-lunga.md#brutale), [Falcione](../armi/falcione.md#brutale), [Lama caricata](../armi/lama-caricata.md#brutale), [Spadascia](../armi/spadascia.md#brutale), [Lancia-fucile](../armi/lancia-fucile.md#brutale), [Balestra leggera](../armi/balestra-leggera.md#brutale), [Balestra pesante](../armi/balestra-pesante.md#brutale), [Arco](../armi/arco.md#brutale), [Tonfa](../armi/tonfa.md#brutale)
+- **Ramo Brutale:** [Spadone](../armi/spadone.md#brutale), [Spada e scudo](../armi/spada-e-scudo.md#brutale), [Duals (Doppie lame)](../armi/duals.md#brutale), [Martello](../armi/martello.md#brutale), [Corno da caccia](../armi/corno-da-caccia.md#brutale), [Lancia](../armi/lancia.md#brutale), [Spada lunga](../armi/spada-lunga.md#brutale), [Falcione](../armi/falcione.md#brutale), [Lama caricata](../armi/lama-caricata.md#brutale), [Spadascia](../armi/spadascia.md#brutale), [Lancia-fucile](../armi/lancia-fucile.md#brutale), [Balestra leggera](../armi/balestra-leggera.md#brutale), [Balestra pesante](../armi/balestra-pesante.md#brutale), [Arco](../armi/arco.md#brutale), [Tonfa](../armi/tonfa.md#brutale)
 
 ## Armature
 
