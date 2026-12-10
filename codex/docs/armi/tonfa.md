@@ -1,11 +1,18 @@
----
-hide:
-  - toc
----
-
 # Tonfa
 
 **Come funziona:** Danno costante a ogni colpo.
+
+## Combo
+
+Giro di **5 colpi**, ognuno ×1,45, con il **ryuki**.
+
+| Colpo | Effetto |
+|---|---|
+| 1 | applica il **ryuki** sul mostro: difesa −10% fino alla fine del mostro |
+| 2, 3, 4 | normali |
+| 5 | **esplosione del ryuki**: +100% (il ryuki resta) |
+
+- Solo i **critici** fanno sanguinare il mostro (+1 stack).
 
 ## Iniziale
 

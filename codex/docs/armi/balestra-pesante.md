@@ -1,11 +1,16 @@
----
-hide:
-  - toc
----
-
 # Balestra pesante
 
 **Come funziona:** Più dura la caccia, più diventa forte.
+
+## Combo
+
+**Ignora la difesa del mostro** e diventa più forte più dura la caccia.
+
+- Danno ×1,15, più +0,05 per ogni minuto da quando il mostro è comparso, fino a 10 minuti (×1,65).
+- 10% di probabilità di un **colpo potenziato** che fa danno doppio.
+- **Critico**: addormenta il mostro (se non lo è già).
+- [Balistica](../abilita/balistica.md) conta 1,5/3 minuti in più; [Artiglieria](../abilita/artiglieria.md) e [Cartucciera](../abilita/cartucciera.md) aumentano il danno.
+- Con [Tutto per tutto](../abilita/tutto-per-tutto.md) niente colpo potenziato.
 
 ## Iniziale
 

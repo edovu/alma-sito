@@ -1,11 +1,20 @@
----
-hide:
-  - toc
----
-
 # Spadascia
 
 **Come funziona:** Combo: il terzo colpo è molto forte e i colpi successivi restano potenziati.
+
+## Combo
+
+Giro di **6 colpi**, ognuno ×1,4: indebolisce il mostro, poi si trasforma in spada.
+
+| Colpo | Effetto |
+|---|---|
+| 1 | **fiala fatica**: la difesa del mostro scende (−7%) fino alla fine del mostro |
+| 2 | carica la spada |
+| 3 – trasformazione | +60% |
+| 4, 5, 6 | +25% |
+
+- **Critico**: paralizza il mostro (se non lo è già).
+- [Carica su](../abilita/carica-su.md) +20% alla trasformazione.
 
 ## Iniziale
 

@@ -1,11 +1,23 @@
----
-hide:
-  - toc
----
-
 # Spadone
 
 **Come funziona:** Colpi lenti e potenti: si carica e il colpo caricato fa molti più danni.
+
+## Combo
+
+Lo Spadone carica i colpi: **carica 1 → 2 → 3**, poi si ricomincia.
+
+| Colpo | Danno |
+|---|---|
+| Carica 1 | ×1,5 |
+| Carica 2 | ×1,7 |
+| Carica 3 | ×2,2 |
+| Supercarica | ×3,0 (non può essere critico) |
+
+- **Critico sulla carica 1**: il prossimo colpo è subito una carica 3.
+- **Critico sulla carica 2**: +10% di danno e il prossimo colpo è una carica 3.
+- **Critico sulla carica 3**: il prossimo colpo è una **supercarica**, poi si torna alla carica 1.
+- Contro un mostro addormentato fa ×2,3 invece di ×2.
+- [Carica su](../abilita/carica-su.md) aggiunge +0,2 a ogni carica; [Concentrazione](../abilita/concentrazione.md) dà +10/+20 di affinità sulle cariche 1-3.
 
 ## Iniziale
 

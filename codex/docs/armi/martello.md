@@ -1,11 +1,20 @@
----
-hide:
-  - toc
----
-
 # Martello
 
 **Come funziona:** Combo di colpi sempre più forti che mandano il mostro KO.
+
+## Combo
+
+Giro di **3 colpi** che mandano il mostro **KO**.
+
+| Colpo | Danno | KO |
+|---|---|---|
+| 1 | ×1,4 | 15% di probabilità; se va a segno, +1 minuto prima della fuga |
+| 2 | ×1,6 | 15% di probabilità; se va a segno, +1 minuto prima della fuga |
+| 3 | ×2,0 | sempre |
+
+- **Critico**: onda d'urto, +30% di danno.
+- Il KO fa più male al colpo successivo (vedi [stati](../guida/03-stati-e-danni.md)).
+- [Maestro del Ko](../abilita/maestro-del-ko.md) +15% di probabilità di KO, [Concentrazione](../abilita/concentrazione.md) +10%/+20%, [Carica su](../abilita/carica-su.md) +0,15 a ogni colpo.
 
 ## Iniziale
 

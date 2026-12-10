@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Falcione
 
 **Come funziona:** Danno costante e alto a ogni colpo.
+
+## Combo
+
+Il Falcione raccoglie **estratti**: ogni colpo vale **×1,65**.
+
+- A ogni attacco, 33% di probabilità di un estratto a caso, che dura 5 attacchi:
+
+| Estratto | Effetto |
+|---|---|
+| rosso | attacco +10% |
+| giallo | difesa +10% contro i contrattacchi |
+| bianco | affinità +10 |
+
+- **Tutti e tre insieme**: diventano +15% ciascuno e durano 10 attacchi; in più, a ogni attacco, 25% di probabilità di un **estratto verde** che cura il 10% della vita.
+- **Critico**: avvelena il mostro (se non lo è già).
 
 ## Iniziale
 

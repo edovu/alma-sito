@@ -1,11 +1,13 @@
----
-hide:
-  - toc
----
-
 # Balestra leggera
 
 **Come funziona:** Più stati ha il mostro (veleno, paralisi, sonno...), più fa danni.
+
+## Combo
+
+Ogni colpo vale **×1,4**, più **+8% per ogni stato** attivo sul mostro.
+
+- A ogni attacco, 50% di probabilità di un **proiettile speciale** a caso tra paralisi, sonno, fatica, sanguinamento e veleno (uno non ancora attivo; il sanguinamento si accumula).
+- [Cartucciera](../abilita/cartucciera.md) +10%/+20% di probabilità del proiettile.
 
 ## Iniziale
 

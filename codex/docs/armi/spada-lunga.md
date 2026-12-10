@@ -1,11 +1,19 @@
----
-hide:
-  - toc
----
-
 # Spada lunga
 
 **Come funziona:** Più colpi metti a segno, più il contatore della spada sale e più fai danni.
+
+## Combo
+
+Ogni colpo vale **×1,5**; lo **spirito** cresce durante la caccia e il terzo colpo sfrutta la squadra.
+
+| Colpo del giro | Effetto |
+|---|---|
+| 1 | normale |
+| 2 | spirito +10% di attacco, fino a +30% (resta fino alla fine del mostro) |
+| 3 – fendente dello spirito | +12% per ogni altro cacciatore che ha già colpito il mostro |
+
+- Contro un mostro paralizzato o KO: +10%; il colpo sul mostro KO vale ×1,15 invece di ×1,10.
+- [Amicizia](../abilita/amicizia.md) conta come alleati in più sul fendente.
 
 ## Iniziale
 

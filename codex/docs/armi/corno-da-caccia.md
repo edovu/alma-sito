@@ -1,11 +1,27 @@
----
-hide:
-  - toc
----
-
 # Corno da caccia
 
 **Come funziona:** Due note e poi un recital: il recital è il colpo più forte e dà un buff a tutta la squadra (attacco, critico o difesa secondo le note).
+
+## Combo
+
+**Due note e poi un recital**, che dà un bonus a tutta la squadra.
+
+| Colpo | Danno | Effetto |
+|---|---|---|
+| 1 | ×1,4 | nota a caso: rossa, blu o bianca |
+| 2 | ×1,4 | seconda nota a caso |
+| 3 – recital | ×2,2 | bonus per tutta la squadra fino alla fine del mostro |
+
+| Note | Bonus di squadra |
+|---|---|
+| almeno una rossa | attacco +10% |
+| almeno una blu | affinità +10 |
+| rossa e blu | entrambi |
+| due bianche | difesa +10% |
+
+- L'ordine delle note non conta; per ogni tipo di bonus vale il più alto, non si sommano.
+- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) raddoppia i bonus (+20%); con [Maestro del Ko](../abilita/maestro-del-ko.md) il recital manda il mostro KO.
+- [Incoraggiare](../abilita/incoraggiare.md) aumenta il danno del Corno quando un bonus è attivo.
 
 ## Iniziale
 

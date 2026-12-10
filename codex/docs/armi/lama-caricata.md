@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Lama caricata
 
 **Come funziona:** Carica le fiale e poi le scarica in un colpo potentissimo.
+
+## Combo
+
+Giro di **6 colpi**: carica la lama, carica le fiale, scarica.
+
+| Colpo | Danno | Effetto |
+|---|---|---|
+| 1 | ×1,3 | **lama carica**: +5% a tutti i colpi fino alla fine del giro |
+| 2 | ×1,3 | fiale |
+| 3 – scarica | ×2,6 | |
+| 4 | ×1,3 | **scudo carico** (se la lama è carica): difesa +10% |
+| 5 | ×1,3 | fiale |
+| 6 – scarica finale | ×2,6 | con lama e scudo carichi: **scarica suprema**, +15% |
+
+- Dopo il colpo 6 lama e scudo si scaricano e il giro ricomincia.
+- [Carica su](../abilita/carica-su.md) +0,25 alle scariche; [Cartucciera](../abilita/cartucciera.md) +0,25/+0,5 alle scariche.
 
 ## Iniziale
 

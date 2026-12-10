@@ -1,14 +1,27 @@
----
-hide:
-  - toc
----
-
 # Duals (Doppie lame)
 
 !!! note ""
     Nel bot questa classe si chiama **Duals**: è la stessa cosa delle **Doppie lame**.
 
 **Come funziona:** Catene di colpi multipli che fanno sanguinare il mostro.
+
+## Combo
+
+Ogni attacco è una **catena da 1 a 5 colpi**; ogni colpo tira il critico per conto suo.
+
+| Colpi nell'attacco | Danno totale dell'attacco |
+|---|---|
+| 1 | ×1,5 |
+| 2 | ×2,0 |
+| 3 | ×2,4 |
+| 4 | ×2,7 |
+| 5 | ×2,9 |
+
+- **Prossimo attacco**: con almeno un critico, +2 colpi; altrimenti 30% di probabilità di +1 colpo; se no torna a 1 colpo.
+- Ogni colpo ha il 25% di aggiungere 1 stack di **sanguinamento**.
+- La difesa del mostro si toglie una volta sola da tutto l'attacco.
+- [Concentrazione](../abilita/concentrazione.md) porta la probabilità di allungare la catena a 40%/50%.
+- Con [Tutto per tutto](../abilita/tutto-per-tutto.md) l'attacco è sempre di 1 colpo.
 
 ## Iniziale
 
