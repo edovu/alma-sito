@@ -1,3 +1,20 @@
-.md-typeset table:not([class]) { font-size: .72rem; }
+/* tabelle */
+.md-typeset table:not([class]) { font-size: .78rem; }
 .md-typeset table:not([class]) td { vertical-align: top; }
+.md-typeset table:not([class]) tbody tr:nth-child(even) { background: var(--md-default-fg-color--lightest); }
 .md-grid { max-width: 1400px; }
+/* riquadro informativo (infobox) */
+.md-typeset .infobox { float: right; clear: right; width: 17rem; margin: 0 0 1em 1.5em; padding: .4em .8em .2em;
+  border: 1px solid var(--md-default-fg-color--lighter); border-radius: .3rem; background: var(--md-code-bg-color); font-size: .75rem; }
+.md-typeset .infobox-titolo { margin: .2em 0 .4em; text-align: center; font-weight: 700; font-size: .85rem; color: var(--md-accent-fg-color); }
+.md-typeset .infobox table:not([class]) { display: table; width: 100%; margin: 0 0 .4em; font-size: .72rem; box-shadow: none; border: 0; }
+.md-typeset .infobox thead { display: none; }
+.md-typeset .infobox .md-typeset__scrollwrap, .md-typeset .infobox .md-typeset__table { margin: 0; padding: 0; display: block; }
+.md-typeset .infobox table:not([class]) td { padding: .25em .5em; line-height: 1.4; border-top: 1px solid var(--md-default-fg-color--lightest); }
+.md-typeset .infobox table:not([class]) td:first-child { font-weight: 600; white-space: nowrap; width: 1%; }
+.md-typeset .infobox tbody tr:nth-child(even) { background: none; }
+@media screen and (max-width: 44.9375em) { .md-typeset .infobox { float: none; width: auto; margin: 0 0 1em; } }
+.md-typeset h2 { clear: right; }
+/* schede della home */
+.md-typeset .grid.cards > ul > li { transition: border-color .2s, box-shadow .2s; }
+.md-typeset .grid.cards > ul > li:hover { border-color: var(--md-accent-fg-color); }
