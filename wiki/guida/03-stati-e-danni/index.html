@@ -14,7 +14,7 @@
         <link rel="prev" href="../02-comandi/">
       
       
-        <link rel="next" href="../../profilo/">
+        <link rel="next" href="../04-novita/">
       
       
         
@@ -619,6 +619,8 @@
       
         
       
+        
+      
     
     
     
@@ -810,6 +812,28 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#parti-del-mostro" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parti del mostro
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#palla-pittura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Palla pittura
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#il-contrattacco" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -824,6 +848,34 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-novita/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Novità
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -11601,6 +11653,28 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#parti-del-mostro" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parti del mostro
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#palla-pittura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Palla pittura
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#il-contrattacco" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -11638,7 +11712,7 @@
 
 <h1 id="stati-e-danni">Stati e danni<a class="headerlink" href="#stati-e-danni" title="Permanent link">&para;</a></h1>
 <p>Come si calcola un colpo, cosa fanno gli stati del mostro e come funziona il contrattacco.
-I valori sono quelli del bot alla versione 0.10.3.</p>
+I valori sono quelli del bot alla versione 0.10.4.</p>
 <h2 id="come-si-calcola-un-colpo">Come si calcola un colpo<a class="headerlink" href="#come-si-calcola-un-colpo" title="Permanent link">&para;</a></h2>
 <p>Ogni attacco passa da questi passaggi, in quest'ordine:</p>
 <ol>
@@ -11718,6 +11792,33 @@ Uno stato già attivo non si riapplica (il sanguinamento invece si accumula).</p
 <li><a href="../../abilita/status-up/">Status up</a> moltiplica veleno, sanguinamento, sonno e KO.</li>
 <li><strong>Armi con Status</strong>: il primo colpo di ogni cacciatore avvelena sempre il mostro; poi la percentuale di Status di quell'arma è la probabilità, a ogni attacco, di paralizzare o addormentare.</li>
 </ul>
+<p>Nel messaggio della caccia, accanto al danno, c'è anche quanto ne hanno fatto veleno e sanguinamento (es. "5.000 danni (critico, di cui 1.200 veleno e 40 sanguinamento)"). Con <a href="../../abilita/tutto-per-tutto/">Tutto per tutto</a> veleno e sanguinamento si applicano una volta sola, non moltiplicati per la stamina.</p>
+<h2 id="parti-del-mostro">Parti del mostro<a class="headerlink" href="#parti-del-mostro" title="Permanent link">&para;</a></h2>
+<p>Ogni attacco ha il <strong>10%</strong> di rompere una parte del mostro. Ogni parte si rompe <strong>una volta sola per mostro</strong> e il premio va a tutti quelli che l'hanno colpito.</p>
+<table>
+<thead>
+<tr>
+<th>Parte</th>
+<th>Armi</th>
+<th>Premio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Parte recisa</strong></td>
+<td>armi da taglio: Spadone, Spada e scudo, Doppie lame, Lancia, Spada lunga, Lama caricata, Spadascia, Lancia-fucile, Tonfa</td>
+<td>allo scalco <strong>2 materiali in più</strong> a testa (anche sui mostri evocati)</td>
+</tr>
+<tr>
+<td><strong>Testa rotta</strong></td>
+<td>armi contundenti: Martello, Corno da caccia, Tonfa</td>
+<td>esperienza e zenny dell'uccisione <strong>+5%</strong> per tutti</td>
+</tr>
+</tbody>
+</table>
+<p>Il Tonfa può fare entrambe le cose. Nel messaggio della caccia compare "parte recisa" o "testa rotta".</p>
+<h2 id="palla-pittura">Palla pittura<a class="headerlink" href="#palla-pittura" title="Permanent link">&para;</a></h2>
+<p>Si compra al <a href="../../mercato/">Mercato</a> (massimo 3 al giorno) e si lancia con 🎒 <strong>Oggetti</strong> sul mostro della caccia, dopo averlo attaccato. Il mostro resta marchiato (ne basta una per tutta la squadra): se <strong>scappa</strong>, la prossima volta che compare parte con il <strong>10% di vita in meno</strong>. Non funziona sui mostri evocati.</p>
 <h2 id="il-contrattacco">Il contrattacco<a class="headerlink" href="#il-contrattacco" title="Permanent link">&para;</a></h2>
 <p>Dopo ogni tuo attacco il mostro contrattacca (se non è morto):</p>
 <ul>
