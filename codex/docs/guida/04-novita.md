@@ -2,7 +2,11 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
-## Versione 0.10.5
+## Versione 0.10.4
+
+### Bacheca
+
+- Nuovo bottone 🎟️ **Evoca**: mostra i tuoi ticket mostro (con fino a che ciclo puoi evocare ognuno), scegli il ticket e premi **Evoca** per evocarlo al ciclo più alto, oppure **Scegli ciclo** per un ciclo più basso. Dice anche quanto manca alla prossima evocazione e se c'è già un mostro evocato in campo. Il comando /evoca resta
 
 ### Villaggio
 
@@ -26,19 +30,9 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 ### Armi
 
-- Lancia: il 1° colpo ignora l'80% della difesa del mostro, il 2° e il 3° il 30% (nella 0.10.4 era il 70%; prima ancora il 40%)
-
-## Versione 0.10.4
-
-### Bacheca
-
-- Nuovo bottone 🎟️ **Evoca**: mostra i tuoi ticket mostro (con fino a che ciclo puoi evocare ognuno), scegli il ticket e premi **Evoca** per evocarlo al ciclo più alto, oppure **Scegli ciclo** per un ciclo più basso. Dice anche quanto manca alla prossima evocazione e se c'è già un mostro evocato in campo. Il comando /evoca resta
-
-### Armi
-
 - Arco: il danno a soglia sale fino a x2,5 quando il mostro è quasi morto (prima x2,25); a vita piena resta x1,15
 - Balestra pesante: +4% di danno per ogni minuto di caccia (prima +5%), fino a 10 minuti: al massimo x1,55 invece di x1,65
-- Lancia: il 1° colpo buca l'80% della difesa del mostro (prima il 100%), il 2° e il 3° il 70% (prima il 40%)
+- Lancia: il 1° colpo ignora l'80% della difesa del mostro (prima il 100%), il 2° e il 3° il 30% (prima il 40%)
 - Martello: il 3° colpo fa x2,4 (prima x2,0)
 - Falcione insetto: ogni colpo ottiene un estratto (prima il 33%); il colore resta casuale (1 su 3 per ognuno)
 - Corno da caccia: due note rosse danno attacco +15% alla squadra, due note blu critico +15% (prima +10%). Le altre coppie restano a +10%. Con Maestro d'orchestra i valori raddoppiano

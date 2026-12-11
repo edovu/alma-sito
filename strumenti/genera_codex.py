@@ -1116,7 +1116,7 @@ write("mercato/index.md", "\n".join(s))
 # ---------------------------------------------------------------- villaggio + achievement
 import csv
 EDIFICI = ["Capo", "Fabbro", "Barriere", "Miniera", "Fattoria", "Esca"]
-EFFETTI_EDIFICI = {  # dal codice del bot 0.10.5
+EFFETTI_EDIFICI = {  # dal codice del bot 0.10.4
     "Capo": "Nessun altro edificio può superare il suo livello. Dal livello 1 attiva i **raid** al villaggio; più è alto, più vita ha il mostro del raid.",
     "Fabbro": "Ogni livello aumenta di 1 il danno che ogni difensore fa al mostro del raid.",
     "Barriere": "Ogni livello allunga il raid di 2 minuti (la base è 1 ora), così c'è più tempo per difendersi.",
