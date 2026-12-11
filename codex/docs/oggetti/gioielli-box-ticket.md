@@ -6,7 +6,7 @@ I gioielli servono soprattutto per creare **gemme** e **talismani**. Si ottengon
 
 | Oggetto | Dal livello | Dove si trova | Serve per | Vendita |
 |---|---|---|---|---|
-| Spazzatura | 1 | Spedizione: [Foresta e Colline](../spedizioni/index.md#foresta-e-colline) | — | 37 |
+| Spazzatura | 1 | Spedizione: [Foresta e Colline](../spedizioni/index.md#foresta-e-colline) | edifici del villaggio (10) | 37 |
 | Stoffa sinistra | 150 | Spedizione: [Torre antica](../spedizioni/index.md#torre-antica), [Santuario celeste](../spedizioni/index.md#santuario-celeste) | — | 260 |
 | Gioiello suiko | 60 | Spedizione: [Giungla](../spedizioni/index.md#giungla) | gemme (21), talismani (1) | 370 |
 | Gioiello akito | 120 | Spedizione: [Vulcano](../spedizioni/index.md#vulcano) | gemme (20) | 870 |

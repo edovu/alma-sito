@@ -2,6 +2,32 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.10.5
+
+### Villaggio
+
+- Costi di costruzione ridotti: -10% di materiali al livello 1, sempre di più fino a -50% al livello 10
+- Un edificio completamente finanziato è pronto in **2 ore** (prima 8)
+- Un edificio costruito non torna mai al livello 0: un raid perso può farlo scendere al massimo fino al livello 1
+
+### Esca
+
+- L'Esca non ha più livelli: si costruiscono **esche**, fino a 10 pronte
+- Ogni esca costa poco e sempre uguale: 10 Seme potenza, 3 Spazzatura, 5 Giaprey: Pelle
+- Si costruisce subito, senza attesa, senza limite del 34% (basta un giocatore), anche durante il potenziamento di un altro edificio e qualunque sia il livello del Capo
+- Se un raid non viene sconfitto in tempo e c'è un'esca pronta, il mostro si avventa sull'esca: l'attacco è parato al 100% e l'esca viene distrutta. La successiva parerà il raid seguente
+
+### Raid
+
+- I raid possono partire dalle 7:00 alle 23:00 (prima fino alle 22:00)
+- Se la pausa fra un raid e l'altro finisce di notte, il raid parte la mattina subito dopo il primo mostro ucciso
+- Durata: **1 ora** (prima 20 minuti), più 2 minuti per livello delle Barriere
+- Un raid perso ha il 15% di probabilità di andarsene senza fare danni (prima il 10%)
+
+### Armi
+
+- Lancia: il 1° colpo ignora l'80% della difesa del mostro, il 2° e il 3° il 30% (nella 0.10.4 era il 70%; prima ancora il 40%)
+
 ## Versione 0.10.4
 
 ### Bacheca

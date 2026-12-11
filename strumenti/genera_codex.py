@@ -471,8 +471,8 @@ COMBO = {
 | Colpo | Danno | Difesa del mostro |
 |---|---|---|
 | 1 | ×1,5 | conta al 20% |
-| 2 | ×1,5 | conta al 30% |
-| 3 – carica potenziata | ×2,0 | conta al 30% |
+| 2 | ×1,5 | conta al 70% |
+| 3 – carica potenziata | ×2,0 | conta al 70% |
 
 - **Sorpresa**: se è il primo attacco di tutta la squadra sul mostro, +30%.
 - Finché usi la Lancia, i contrattacchi del mostro fanno il 7% di danni in meno.
@@ -1116,13 +1116,13 @@ write("mercato/index.md", "\n".join(s))
 # ---------------------------------------------------------------- villaggio + achievement
 import csv
 EDIFICI = ["Capo", "Fabbro", "Barriere", "Miniera", "Fattoria", "Esca"]
-EFFETTI_EDIFICI = {  # dal codice del bot 0.10.3
+EFFETTI_EDIFICI = {  # dal codice del bot 0.10.5
     "Capo": "Nessun altro edificio può superare il suo livello. Dal livello 1 attiva i **raid** al villaggio; più è alto, più vita ha il mostro del raid.",
     "Fabbro": "Ogni livello aumenta di 1 il danno che ogni difensore fa al mostro del raid.",
-    "Barriere": "Ogni livello allunga il raid di 2 minuti (la base è 20 minuti), così c'è più tempo per difendersi.",
+    "Barriere": "Ogni livello allunga il raid di 2 minuti (la base è 1 ora), così c'è più tempo per difendersi.",
     "Miniera": "Ogni 50 mostri uccisi dalla Gilda distribuisce **minerali** a tutti i cacciatori: da 1 fino al livello della Miniera per giocatore.",
     "Fattoria": "Ogni 33 mostri uccisi dalla Gilda distribuisce **piante, semi e insetti** a tutti i cacciatori: da 1 fino al livello della Fattoria per giocatore.",
-    "Esca": "Attira i danni dei raid: se un raid non viene respinto, a perdere un livello è quasi sempre l'Esca invece degli altri edifici, tanto più quanto è alta.",
+    "Esca": "Non ha livelli: si costruiscono **esche**, fino a **10 pronte**. Se un raid non viene respinto, il mostro si avventa su un'esca: l'attacco è parato del tutto e l'esca viene distrutta.",
 }
 req = collections.defaultdict(lambda: collections.defaultdict(list))
 for e in edifici:
@@ -1136,30 +1136,45 @@ def ogg_link(i, nome):
         for g, lst in DROP.items():
             if any(x[2] == i for x in lst):
                 return f"[{nome}](../mostri/{MSLUG[g]}.md)"
+    if 1400 <= i < 1500:
+        return f"[{nome}](../oggetti/gioielli-box-ticket.md)"
+    if 1500 <= i < 1600:
+        return f"[{nome}](../oggetti/consumabili.md)"
     return f"[{nome}](../oggetti/risorse.md)"
 
 
 s = ["# Villaggio", "",
      "Il villaggio è della **gilda**: i cacciatori lo fanno crescere **donando materiali**. "
-     f"Ci sono **{len(EDIFICI)} edifici**, ognuno dal livello 0 al **10**. Stato e donazioni da `/villaggio` o dal bottone **Villaggio** della Bacheca.", "",
+     f"Ci sono **{len(EDIFICI)} edifici**, ognuno dal livello 0 al **10** (l'Esca invece conta le esche pronte, fino a 10). Stato e donazioni da `/villaggio` o dal bottone **Villaggio** della Bacheca.", "",
      "## Regole", "",
      "- Ogni livello chiede **3 materiali**: due dei mostri legati all'edificio e uno di fattoria, miniera o insetti.",
      "- Un solo giocatore non può donare più di **un terzo circa** di ogni materiale: per ogni livello servono **almeno 3 cacciatori** che donano.",
      "- **Nessun edificio può superare il livello del Capo**: prima si alza il Capo, poi gli altri.",
-     "- Quando tutti i materiali sono stati donati, la costruzione dura **8 ore**. Si costruisce **un edificio alla volta**.",
+     "- Quando tutti i materiali sono stati donati, l'edificio è pronto dopo **2 ore**. Si costruisce **un edificio alla volta**.",
+     "- Un edificio costruito **non torna mai al livello 0**: un raid perso lo può far scendere al massimo fino al livello 1.",
+     "- L'**Esca** fa eccezione: costo fisso e basso, pronta subito, senza limite per giocatore (basta uno), anche mentre un altro edificio è in costruzione e qualunque sia il livello del Capo.",
      "- I materiali richiesti seguono la crescita della gilda: i primi livelli chiedono materiali comuni dei primi cicli, gli ultimi materiali rari dei cicli avanzati.", "",
      "## Raid", "",
-     "Con il Capo almeno al livello 1, ogni tanto un mostro **attacca il villaggio** (tra le 7 e le 22, ogni 5-8 ore, solo se qualcuno ha giocato da poco).", "",
+     "Con il Capo almeno al livello 1, ogni tanto un mostro **attacca il villaggio**: tra le **7 e le 23**, da 5 a 8 ore dopo la fine del raid precedente, "
+     "e solo se qualcuno ha attaccato o fatto una ricerca negli ultimi 15 minuti. Se la pausa finisce di notte, il raid parte la mattina, subito dopo il primo mostro ucciso.", "",
      "- Il bottone **Difendi** dà un colpo a testa per raid.",
      "- Il danno di ogni colpo è il tuo livello diviso 50 (minimo 1) più il livello del **Fabbro**.",
-     "- Il raid dura 20 minuti più 2 minuti per ogni livello delle **Barriere**.",
-     "- Se il mostro non viene sconfitto in tempo, un edificio scende di un livello (di solito l'**Esca**), salvo una piccola possibilità che il mostro se ne vada senza fare danni.", "",
+     "- La vita del mostro dipende dal livello del **Capo**: " + ", ".join(f"{v} al {i}" for i, v in enumerate([3, 6, 10, 15, 20, 25, 30, 40, 55, 70], 1)) + ".",
+     "- Il raid dura **1 ora** più 2 minuti per ogni livello delle **Barriere**.",
+     "- Se il mostro non viene sconfitto in tempo:",
+     "    1. **15%** di probabilità che se ne vada senza fare danni;",
+     "    2. altrimenti, se c'è un'**esca** pronta, para l'attacco e viene distrutta;",
+     "    3. altrimenti un edificio a caso tra quelli di livello 2 o più perde un livello (se sono tutti al livello 1, nessun danno).", "",
      "## Edifici", "",
      table(["Edificio", "Cosa fa"], [(f"[{n}](#{slug(n)})", EFFETTI_EDIFICI[n]) for n in EDIFICI]), ""]
 for nome in EDIFICI:
     s += [f"## {nome}", ""]
     if nome in EFFETTI_EDIFICI:
         s += [EFFETTI_EDIFICI[nome], ""]
+    if nome == "Esca":
+        lst = req[nome][min(req[nome])]
+        s += ["Ogni esca costa sempre: " + ", ".join(f"{ogg_link(e['idOggetto'], e['oggetto'])} ×{num(e['quantita_totale'])}" for e in lst) + ".", ""]
+        continue
     righe = []
     for lv in sorted(req[nome]):
         lst = req[nome][lv]

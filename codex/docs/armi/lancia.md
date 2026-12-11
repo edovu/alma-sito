@@ -9,8 +9,8 @@ Giro di **3 colpi** che passano la difesa del mostro.
 | Colpo | Danno | Difesa del mostro |
 |---|---|---|
 | 1 | ×1,5 | conta al 20% |
-| 2 | ×1,5 | conta al 30% |
-| 3 – carica potenziata | ×2,0 | conta al 30% |
+| 2 | ×1,5 | conta al 70% |
+| 3 – carica potenziata | ×2,0 | conta al 70% |
 
 - **Sorpresa**: se è il primo attacco di tutta la squadra sul mostro, +30%.
 - Finché usi la Lancia, i contrattacchi del mostro fanno il 7% di danni in meno.

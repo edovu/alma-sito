@@ -52,10 +52,10 @@ Le risorse si raccolgono nella **Fattoria** e nella **Miniera** del villaggio e 
 |---|---|---|---|---|
 | Insettamaro | 1 | Fattoria del villaggio<br>Spedizione: [Foresta e Colline](../spedizioni/index.md#foresta-e-colline), [Palude](../spedizioni/index.md#palude) | pezzi di armatura (30) | 23 |
 | Larva serpente | 10 | Fattoria del villaggio<br>Spedizione: [Palude](../spedizioni/index.md#palude), [Giungla](../spedizioni/index.md#giungla) | pezzi di armatura (5) | 68 |
-| Insetto ercole | 35 | Fattoria del villaggio<br>Spedizione: [Deserto](../spedizioni/index.md#deserto), [Giungla](../spedizioni/index.md#giungla) | armi (30), pezzi di armatura (5), edifici del villaggio (1) | 160 |
-| Mosca corno | 90 | Fattoria del villaggio<br>Spedizione: [Picchi innevati](../spedizioni/index.md#picchi-innevati) | armi (15), pezzi di armatura (10), edifici del villaggio (1) | 310 |
+| Insetto ercole | 35 | Fattoria del villaggio<br>Spedizione: [Deserto](../spedizioni/index.md#deserto), [Giungla](../spedizioni/index.md#giungla) | armi (30), pezzi di armatura (5) | 160 |
+| Mosca corno | 90 | Fattoria del villaggio<br>Spedizione: [Picchi innevati](../spedizioni/index.md#picchi-innevati) | armi (15), pezzi di armatura (10) | 310 |
 | Scarabeo farfalla | 150 | Fattoria del villaggio<br>Spedizione: [Torre antica](../spedizioni/index.md#torre-antica) | armi (15), pezzi di armatura (5) | 470 |
-| Insetto drago | 180 | Fattoria del villaggio<br>Spedizione: [Crepaccio del drago](../spedizioni/index.md#crepaccio-del-drago), [Foresta antica](../spedizioni/index.md#foresta-antica) | armi (30), pezzi di armatura (10), edifici del villaggio (8) | 540 |
+| Insetto drago | 180 | Fattoria del villaggio<br>Spedizione: [Crepaccio del drago](../spedizioni/index.md#crepaccio-del-drago), [Foresta antica](../spedizioni/index.md#foresta-antica) | armi (30), pezzi di armatura (10) | 540 |
 
 ## Semi
 
