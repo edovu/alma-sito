@@ -25,7 +25,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 | `/inventario [cerca]` | I tuoi materiali, con ricerca per nome del materiale o del mostro. |
 | `/cassa` | Le armi e le armature che possiedi. |
 | `/gemme` | Le gemme nell'inventario (quelle non incastonate). |
-| `/apri box` | Apre un [Box di gilda](../oggetti/gioielli-box-ticket.md#box-di-gilda). Se hai già 50 talismani, i box che danno talismani non si aprono. |
+| `/apri box` | Apre un [Box di gilda](../oggetti/gioielli-box-ticket.md#box-di-gilda) (anche dal bottone 🎁 **Apri box** nel pannello Evoca della Bacheca). Se hai già 50 talismani, i box che danno talismani non si aprono. |
 
 ## Caccia
 

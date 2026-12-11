@@ -16,7 +16,7 @@ Le risposte del bot sono visibili **solo a te** e si cancellano dopo 5 minuti.
 
 ## La caccia
 
-- I mostri compaiono **uno alla volta**, in ordine dal [mostro](../mostri/index.md) 1 al 100. Dopo il 100 parte il **ciclo** successivo, con mostri più forti, fino al ciclo 20 (che poi si ripete).
+- I mostri compaiono **uno alla volta**, in ordine dal [mostro](../mostri/index.md) 1 al 100. Dopo il 100 parte il **ciclo** successivo, con mostri più forti, fino al ciclo 20 (che poi si ripete). Il messaggio della caccia ha come titolo il nome del mostro e sotto, in corsivo, *Ciclo X · Mostro N*.
 - Sotto al mostro ci sono quattro bottoni:
     - **Attacca**: un clic è un attacco.
     - **Oggetti**: usa i [consumabili](../oggetti/consumabili.md) comprati al Market.
@@ -42,7 +42,7 @@ Quando il mostro muore, chi l'ha colpito riceve:
 
 - **esperienza**, in base al danno fatto;
 - **zenny**;
-- uno dei **materiali** del mostro (comune, non comune o raro: quale esce dipende dal [ciclo](../mostri/index.md#rarita-dei-materiali-per-ciclo)).
+- i **materiali** del mostro: comune, non comune e raro si tirano ognuno a parte, e nei cicli alti possono uscire più volte (vedi le [probabilità per ciclo](../mostri/index.md#rarita-dei-materiali-per-ciclo)).
 
 A volte esce anche il **ticket** di quel mostro (5%) o un **ticket sfida** (1% ogni 4 gradi del mostro, fino al 25%). Se qualcuno ha rotto una [parte del mostro](03-stati-e-danni.md#parti-del-mostro), ci sono materiali o esperienza e zenny in più. Dopo circa 45 secondi compare il mostro successivo.
 
@@ -74,9 +74,9 @@ Con un **ticket mostro** (`/evoca` o il bottone 🎟️ **Evoca** della Bacheca:
 - Scappa dopo **15 minuti** e dà **solo materiali, triplicati** (niente esperienza né zenny).
 - Non sposta mai la caccia della Gilda.
 - Il ciclo si sceglie da 1 fino al record della Gilda per quel mostro: un mostro mai raggiunto non si può evocare.
-- Un mostro evocato alla volta; ogni giocatore può evocare **una volta ogni 6 ore**.
+- Un mostro evocato alla volta; ogni giocatore può evocare **una volta ogni 2 ore**.
 
-I ticket mostro si ottengono uccidendo i mostri della caccia o aprendo i [Box di gilda](../oggetti/gioielli-box-ticket.md#box-di-gilda).
+I ticket mostro si ottengono uccidendo i mostri della caccia o aprendo i [Box di gilda](../oggetti/gioielli-box-ticket.md#box-di-gilda): nello stesso pannello **Evoca** c'è il bottone 🎁 **Apri box** (col numero di box che hai), dove scegli il box, vedi cosa contiene e la probabilità di un talismano, e lo apri.
 
 ## Il sacco abbandonato
 

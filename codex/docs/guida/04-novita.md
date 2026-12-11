@@ -2,11 +2,47 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.10.5
+
+### Bacheca
+
+- Nel pannello **Evoca** c'è anche il bottone 🎁 **Apri box**: scegli il Box di gilda, vedi cosa contiene (ticket dei mostri e probabilità di un talismano) e lo apri. Il comando /apri resta
+
+### Materiali dei mostri
+
+- Allo scalco ognuno dei 3 materiali del mostro si tira a parte, ciascuno con la sua probabilità e la sua quantità (prima ne usciva uno a scelta, e i materiali si "rubavano" la probabilità a vicenda)
+- **Materiale 1**: 100% al ciclo 1, poi +20% a ogni ciclo
+- **Materiale 2**: 15% al ciclo 2, 35% al 3, 55% al 4, 80% al 5, 100% al 6, poi +20% a ogni ciclo
+- **Materiale 3**: 5% dal ciclo 5, poi +10% e +5% alternati fino al 100% (ciclo 18), poi +20% a ogni ciclo
+- Oltre il 100% il materiale esce più volte: con 120% esce sicuro una volta e ha il 20% di uscire una seconda volta, ogni volta con la sua quantità
+- La quantità di ogni uscita resta quella di prima: 1-3 pezzi (di più con il livello e con la fortuna), ognuno vale quanto il ciclo
+- **Benedizione**: se un materiale non esce, ritenta il tiro una seconda volta
+- Le probabilità si fermano al 300% (al massimo 3 uscite per materiale)
+
+### Armi
+
+- **Gradi V e VI** dei rami Fulmine, Veleno, Marea, Fiamma, Gelo e Drago: attacco +8% al V e +15% al VI, ora richiedono il materiale raro (terza colonna) del mostro
+- **Gradi I-IV** degli stessi rami: non richiedono più il materiale raro, al massimo quello non comune
+- **Brutale VI**: attacco +10%, richiede 25 materiali rari del mostro
+- I rami Osso e Ferro non richiedono mai materiali rari
+
+### Spedizioni
+
+- **Bonus del livello**: ogni 50 livelli del giocatore ogni oggetto trovato è +2 (livello 150: +6). Conta il livello quando si ritira la spedizione, i box di gilda sono esclusi
+
+### Evocazione
+
+- Ogni giocatore può evocare un mostro ogni 2 ore (prima ogni 6). Vale subito anche per chi sta già aspettando
+
 ## Versione 0.10.4
 
 ### Bacheca
 
 - Nuovo bottone 🎟️ **Evoca**: mostra i tuoi ticket mostro (con fino a che ciclo puoi evocare ognuno), scegli il ticket e premi **Evoca** per evocarlo al ciclo più alto, oppure **Scegli ciclo** per un ciclo più basso. Dice anche quanto manca alla prossima evocazione e se c'è già un mostro evocato in campo. Il comando /evoca resta
+
+### Caccia
+
+- Il messaggio del mostro ha come titolo solo il nome del mostro; sotto, più piccolo, ciclo e numero (es. *Ciclo 1 · Mostro 18*)
 
 ### Villaggio
 

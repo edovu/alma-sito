@@ -66,7 +66,7 @@ Giro di **3 colpi** che mandano il mostro **KO**.
 | Martello Brutale III | +51% | -20% | — | — | — | Tigrex: Scaglia ×24<br>Minerale di meldspar ×15 | 57.891 | Martello Brutale II |
 | Martello Brutale IV | +63% | -20% | — | — | — | Nargacuga: Pelle ×40<br>Nargacuga: Zanna ×80<br>Minerale di fucium ×23 | 83.543 | Martello Brutale III |
 | Martello Brutale V | +75% | -20% | — | — | — | Diablos nera: Corno ×60<br>Diablos nera: Guscio ×120<br>Minerale di eltalite ×34 | 111.442 | Martello Brutale IV |
-| Martello Brutale VI | +88% | -20% | — | — | — | Monoblos bianco: Corno ×84<br>Monoblos bianco: Guscio ×168<br>Ticket sfida III ×1 | 141.294 | Martello Brutale V |
+| Martello Brutale VI | +107% | -20% | — | — | — | Monoblos bianco: Gemma ×25<br>Monoblos bianco: Corno ×84<br>Ticket sfida III ×1 | 141.294 | Martello Brutale V |
 
 ## Tuono
 
@@ -77,9 +77,9 @@ Giro di **3 colpi** che mandano il mostro **KO**.
 | Martello Fulmine I | +12% | +15% | +20% | — | — | Grande Insetto Tuono: Ala ×8<br>Minerale di dragonite ×5 | 30.722 | Martello Osso VI |
 | Martello Fulmine II | +31% | +15% | +20% | — | — | Kirin: Pelliccia ×24<br>Kirin: Criniera ×48<br>Minerale di fucium ×13 | 83.543 | Martello Fulmine I |
 | Martello Fulmine III | +54% | +15% | +20% | — | — | Astalos: Membrana ×48<br>Astalos: Scaglia ×96<br>Minerale di firestone ×26 | 147.479 | Martello Fulmine II |
-| Martello Fulmine IV | +81% | +15% | +20% | — | — | Zinogre: Gemma ×80<br>Zinogre: Pelo ×160<br>Minerale di ultimas ×42 | 219.737 | Martello Fulmine III |
-| Martello Fulmine V | +112% | +15% | +20% | — | — | Khezu rosso: Gemma ×132<br>Khezu rosso: Pelle ×264<br>Minerale di ultimas ×62 | 298.827 | Martello Fulmine IV |
-| Martello Fulmine VI | +150% | +15% | +20% | — | — | Rajang furioso: Gemma ×182<br>Rajang furioso: Pelle ×364<br>Ticket sfida IV ×1 | 383.798 | Martello Fulmine V |
+| Martello Fulmine IV | +81% | +15% | +20% | — | — | Zinogre: Pelo ×80<br>Zinogre: Artiglio ×160<br>Minerale di ultimas ×42 | 219.737 | Martello Fulmine III |
+| Martello Fulmine V | +130% | +15% | +20% | — | — | Khezu rosso: Gemma ×132<br>Khezu rosso: Pelle ×264<br>Minerale di ultimas ×62 | 298.827 | Martello Fulmine IV |
+| Martello Fulmine VI | +187% | +15% | +20% | — | — | Rajang furioso: Gemma ×182<br>Rajang furioso: Pelle ×364<br>Ticket sfida IV ×1 | 383.798 | Martello Fulmine V |
 
 ## Status
 
@@ -90,9 +90,9 @@ Giro di **3 colpi** che mandano il mostro **KO**.
 | Martello Status I | +8,1% | — | — | — | 10% | Iodrome: Pelle ×8<br>Minerale di dragonite ×5 | 26.657 | Martello Ferro II |
 | Martello Status II | +27% | — | — | — | 12% | Gypceros: Cresta ×24<br>Gypceros: Pelle ×48<br>Minerale di fucium ×11 | 78.221 | Martello Status I |
 | Martello Status III | +49% | — | — | — | 14% | Nerscylla: Seta ×48<br>Nerscylla: Carapace ×96<br>Minerale di firestone ×26 | 141.294 | Martello Status II |
-| Martello Status IV | +75% | — | — | — | 16% | Malfestio: Gemma ×80<br>Malfestio: Piuma ×160<br>Minerale di ultimas ×42 | 212.868 | Martello Status III |
-| Martello Status V | +105% | — | — | — | 18% | Chameleos: Gemma ×120<br>Chameleos: Coda ×240<br>Minerale di ultimas ×62 | 291.383 | Martello Status IV |
-| Martello Status VI | +141% | — | — | — | 20% | Najarala: Gemma ×182<br>Najarala: Scaglia ×364<br>Ticket sfida IV ×1 | 375.850 | Martello Status V |
+| Martello Status IV | +75% | — | — | — | 16% | Malfestio: Piuma ×80<br>Malfestio: Becco ×160<br>Minerale di ultimas ×42 | 212.868 | Martello Status III |
+| Martello Status V | +122% | — | — | — | 18% | Chameleos: Gemma ×120<br>Chameleos: Coda ×240<br>Minerale di ultimas ×62 | 291.383 | Martello Status IV |
+| Martello Status VI | +177% | — | — | — | 20% | Najarala: Gemma ×182<br>Najarala: Scaglia ×364<br>Ticket sfida IV ×1 | 375.850 | Martello Status V |
 
 ## Acqua
 
@@ -103,9 +103,9 @@ Giro di **3 colpi** che mandano il mostro **KO**.
 | Martello Marea I | +20% | +5% | +40% | — | — | Daimyo Hermitaur: Guscio ×12<br>Minerale di dragonite ×5 | 41.501 | Martello Ferro III |
 | Martello Marea II | +42% | +5% | +40% | — | — | Ludroth Reale: Criniera ×30<br>Ludroth Reale: Scaglia ×60<br>Minerale di eltalite ×13 | 100.034 | Martello Marea I |
 | Martello Marea III | +67% | +5% | +40% | — | — | Gobul: Esca ×56<br>Gobul: Pelle ×112<br>Minerale di allfire ×29 | 169.654 | Martello Marea II |
-| Martello Marea IV | +98% | +5% | +40% | — | — | Mizutsune: Gemma ×90<br>Mizutsune: Scaglia ×180<br>Minerale di ultimas ×47 | 247.764 | Martello Marea III |
-| Martello Marea V | +134% | +5% | +40% | — | — | Plesioth verde: Gemma ×132<br>Plesioth verde: Squama ×264<br>Cristallo dell'aurora ×68 | 332.920 | Martello Marea IV |
-| Martello Marea VI | +177% | +5% | +40% | — | — | Amatsu: Gemma ×196<br>Amatsu: Pleura ×392<br>Ticket sfida IV ×1 | 424.175 | Martello Marea V |
+| Martello Marea IV | +98% | +5% | +40% | — | — | Mizutsune: Scaglia ×90<br>Mizutsune: Pinna ×180<br>Minerale di ultimas ×47 | 247.764 | Martello Marea III |
+| Martello Marea V | +153% | +5% | +40% | — | — | Plesioth verde: Gemma ×132<br>Plesioth verde: Squama ×264<br>Cristallo dell'aurora ×68 | 332.920 | Martello Marea IV |
+| Martello Marea VI | +218% | +5% | +40% | — | — | Amatsu: Gemma ×196<br>Amatsu: Pleura ×392<br>Ticket sfida IV ×1 | 424.175 | Martello Marea V |
 
 ## Fuoco
 
@@ -115,10 +115,10 @@ Giro di **3 colpi** che mandano il mostro **KO**.
 |---|---|---|---|---|---|---|---|---|
 | Martello Fiamma I | +37% | — | — | — | — | Yian Kut-Ku: Scaglia ×12<br>Minerale di meldspar ×5 | 53.066 | Martello Brutale II |
 | Martello Fiamma II | +62% | — | — | — | — | Lavasioth: Corazza ×30<br>Lavasioth: Scaglia ×60<br>Minerale di eltalite ×16 | 114.344 | Martello Fiamma I |
-| Martello Fiamma III | +91% | — | — | — | — | Agnaktor: Gemma ×64<br>Agnaktor: Corazza ×128<br>Minerale di allfire ×29 | 185.973 | Martello Fiamma II |
-| Martello Fiamma IV | +126% | — | — | — | — | Uragaan: Gemma ×100<br>Uragaan: Mento ×200<br>Minerale di ultimas ×47 | 265.715 | Martello Fiamma III |
-| Martello Fiamma V | +167% | — | — | — | — | Rathalos argentato: Gemma ×144<br>Rathalos argentato: Corazza ×288<br>Cristallo dell'aurora ×74 | 352.266 | Martello Fiamma IV |
-| Martello Fiamma VI | +216% | — | — | — | — | Lunastra: Gemma ×196<br>Lunastra: Criniera ×392<br>Ticket sfida V ×1 | 444.751 | Martello Fiamma V |
+| Martello Fiamma III | +91% | — | — | — | — | Agnaktor: Corazza ×64<br>Agnaktor: Scaglia ×128<br>Minerale di allfire ×29 | 185.973 | Martello Fiamma II |
+| Martello Fiamma IV | +126% | — | — | — | — | Uragaan: Mento ×100<br>Uragaan: Scaglia ×200<br>Minerale di ultimas ×47 | 265.715 | Martello Fiamma III |
+| Martello Fiamma V | +188% | — | — | — | — | Rathalos argentato: Gemma ×144<br>Rathalos argentato: Corazza ×288<br>Cristallo dell'aurora ×74 | 352.266 | Martello Fiamma IV |
+| Martello Fiamma VI | +263% | — | — | — | — | Lunastra: Gemma ×196<br>Lunastra: Criniera ×392<br>Ticket sfida V ×1 | 444.751 | Martello Fiamma V |
 
 ## Ghiaccio
 
@@ -128,10 +128,10 @@ Giro di **3 colpi** che mandano il mostro **KO**.
 |---|---|---|---|---|---|---|---|---|
 | Martello Gelo I | +38% | +30% | — | — | — | Blango: Zanna ×16<br>Blango: Pelliccia ×32<br>Minerale di fucium ×7 | 78.221 | Martello Ferro VI |
 | Martello Gelo II | +61% | +30% | — | — | — | Kushala Daora: Membrana ×36<br>Kushala Daora: Scaglia ×72<br>Minerale di firestone ×19 | 141.294 | Martello Gelo I |
-| Martello Gelo III | +90% | +30% | — | — | — | Gammoth: Gemma ×64<br>Gammoth: Zanna ×128<br>Minerale di ultimas ×33 | 212.868 | Martello Gelo II |
-| Martello Gelo IV | +122% | +30% | — | — | — | Barioth: Gemma ×110<br>Barioth: Zanna ×220<br>Minerale di ultimas ×51 | 291.383 | Martello Gelo III |
-| Martello Gelo V | +161% | +30% | — | — | — | Kushala Daora ruggine: Gemma ×144<br>Kushala Daora ruggine: Piastra ×288<br>Cristallo dell'aurora ×74 | 375.850 | Martello Gelo IV |
-| Martello Gelo VI | +206% | +30% | — | — | — | Ukanlos: Gemma ×210<br>Ukanlos: Zanna ×420<br>Ticket sfida V ×1 | 465.576 | Martello Gelo V |
+| Martello Gelo III | +90% | +30% | — | — | — | Gammoth: Zanna ×64<br>Gammoth: Pelliccia ×128<br>Minerale di ultimas ×33 | 212.868 | Martello Gelo II |
+| Martello Gelo IV | +122% | +30% | — | — | — | Barioth: Zanna ×110<br>Barioth: Pelliccia ×220<br>Minerale di ultimas ×51 | 291.383 | Martello Gelo III |
+| Martello Gelo V | +182% | +30% | — | — | — | Kushala Daora ruggine: Gemma ×144<br>Kushala Daora ruggine: Piastra ×288<br>Cristallo dell'aurora ×74 | 375.850 | Martello Gelo IV |
+| Martello Gelo VI | +252% | +30% | — | — | — | Ukanlos: Gemma ×210<br>Ukanlos: Zanna ×420<br>Ticket sfida V ×1 | 465.576 | Martello Gelo V |
 
 ## Drago
 
@@ -140,11 +140,11 @@ Giro di **3 colpi** che mandano il mostro **KO**.
 | Arma | Attacco | Affinità | Critico | Slot | Status | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|
 | Martello Drago I | +42% | -15% | — | 1 | — | Gore Magala: Corno ×24<br>Gore Magala: Scaglia ×48<br>Minerale di firestone ×10 | 135.179 | Martello Brutale IV |
-| Martello Drago II | +65% | -15% | — | 1 | — | Valstrax: Gemma ×48<br>Valstrax: Scaglia ×96<br>Minerale di allfire ×24 | 200.986 | Martello Drago I |
-| Martello Drago III | +92% | -15% | — | 2 | — | Deviljho: Gemma ×80<br>Deviljho: Zanna ×160<br>Minerale di ultimas ×40 | 272.986 | Martello Drago II |
-| Martello Drago IV | +122% | -15% | — | 2 | — | Alatreon: Gemma ×120<br>Alatreon: Placca ×240<br>Cristallo dell'aurora ×61 | 350.319 | Martello Drago III |
-| Martello Drago V | +158% | -15% | — | 3 | — | Lao-Shan Lung: Gemma ×168<br>Lao-Shan Lung: Roccia ×336<br>Cristallo dell'aurora ×85 | 432.375 | Martello Drago IV |
-| Martello Drago VI | +200% | -15% | — | 3 | — | Shen Gaoren: Gemma ×224<br>Shen Gaoren: Corazza ×448<br>Ticket sfida V ×1 | 518.697 | Martello Drago V |
+| Martello Drago II | +65% | -15% | — | 1 | — | Valstrax: Scaglia ×48<br>Valstrax: Membrana ×96<br>Minerale di allfire ×24 | 200.986 | Martello Drago I |
+| Martello Drago III | +92% | -15% | — | 2 | — | Deviljho: Zanna ×80<br>Deviljho: Scaglia ×160<br>Minerale di ultimas ×40 | 272.986 | Martello Drago II |
+| Martello Drago IV | +122% | -15% | — | 2 | — | Alatreon: Placca ×120<br>Alatreon: Scaglia ×240<br>Cristallo dell'aurora ×61 | 350.319 | Martello Drago III |
+| Martello Drago V | +179% | -15% | — | 3 | — | Lao-Shan Lung: Gemma ×168<br>Lao-Shan Lung: Roccia ×336<br>Cristallo dell'aurora ×85 | 432.375 | Martello Drago IV |
+| Martello Drago VI | +245% | -15% | — | 3 | — | Shen Gaoren: Gemma ×224<br>Shen Gaoren: Corazza ×448<br>Ticket sfida V ×1 | 518.697 | Martello Drago V |
 
 ## Finale
 

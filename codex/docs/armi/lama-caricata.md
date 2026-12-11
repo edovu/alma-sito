@@ -68,7 +68,7 @@ Giro di **6 colpi**: carica la lama, carica le fiale, scarica.
 | Lama caricata Brutale III | +51% | -20% | — | — | — | Tigrex: Scaglia ×24<br>Minerale di meldspar ×15 | 57.891 | Lama caricata Brutale II |
 | Lama caricata Brutale IV | +63% | -20% | — | — | — | Nargacuga: Pelle ×40<br>Nargacuga: Zanna ×80<br>Minerale di fucium ×23 | 83.543 | Lama caricata Brutale III |
 | Lama caricata Brutale V | +75% | -20% | — | — | — | Diablos nera: Corno ×60<br>Diablos nera: Guscio ×120<br>Minerale di eltalite ×34 | 111.442 | Lama caricata Brutale IV |
-| Lama caricata Brutale VI | +88% | -20% | — | — | — | Monoblos bianco: Corno ×84<br>Monoblos bianco: Guscio ×168<br>Ticket sfida III ×1 | 141.294 | Lama caricata Brutale V |
+| Lama caricata Brutale VI | +107% | -20% | — | — | — | Monoblos bianco: Gemma ×25<br>Monoblos bianco: Corno ×84<br>Ticket sfida III ×1 | 141.294 | Lama caricata Brutale V |
 
 ## Tuono
 
@@ -79,9 +79,9 @@ Giro di **6 colpi**: carica la lama, carica le fiale, scarica.
 | Lama caricata Fulmine I | +12% | +15% | +20% | — | — | Grande Insetto Tuono: Ala ×8<br>Minerale di dragonite ×5 | 30.722 | Lama caricata Osso VI |
 | Lama caricata Fulmine II | +31% | +15% | +20% | — | — | Kirin: Pelliccia ×24<br>Kirin: Criniera ×48<br>Minerale di fucium ×13 | 83.543 | Lama caricata Fulmine I |
 | Lama caricata Fulmine III | +54% | +15% | +20% | — | — | Astalos: Membrana ×48<br>Astalos: Scaglia ×96<br>Minerale di firestone ×26 | 147.479 | Lama caricata Fulmine II |
-| Lama caricata Fulmine IV | +81% | +15% | +20% | — | — | Zinogre: Gemma ×80<br>Zinogre: Pelo ×160<br>Minerale di ultimas ×42 | 219.737 | Lama caricata Fulmine III |
-| Lama caricata Fulmine V | +112% | +15% | +20% | — | — | Khezu rosso: Gemma ×132<br>Khezu rosso: Pelle ×264<br>Minerale di ultimas ×62 | 298.827 | Lama caricata Fulmine IV |
-| Lama caricata Fulmine VI | +150% | +15% | +20% | — | — | Rajang furioso: Gemma ×182<br>Rajang furioso: Pelle ×364<br>Ticket sfida IV ×1 | 383.798 | Lama caricata Fulmine V |
+| Lama caricata Fulmine IV | +81% | +15% | +20% | — | — | Zinogre: Pelo ×80<br>Zinogre: Artiglio ×160<br>Minerale di ultimas ×42 | 219.737 | Lama caricata Fulmine III |
+| Lama caricata Fulmine V | +130% | +15% | +20% | — | — | Khezu rosso: Gemma ×132<br>Khezu rosso: Pelle ×264<br>Minerale di ultimas ×62 | 298.827 | Lama caricata Fulmine IV |
+| Lama caricata Fulmine VI | +187% | +15% | +20% | — | — | Rajang furioso: Gemma ×182<br>Rajang furioso: Pelle ×364<br>Ticket sfida IV ×1 | 383.798 | Lama caricata Fulmine V |
 
 ## Status
 
@@ -92,9 +92,9 @@ Giro di **6 colpi**: carica la lama, carica le fiale, scarica.
 | Lama caricata Status I | +8,1% | — | — | — | 10% | Iodrome: Pelle ×8<br>Minerale di dragonite ×5 | 26.657 | Lama caricata Ferro II |
 | Lama caricata Status II | +27% | — | — | — | 12% | Gypceros: Cresta ×24<br>Gypceros: Pelle ×48<br>Minerale di fucium ×11 | 78.221 | Lama caricata Status I |
 | Lama caricata Status III | +49% | — | — | — | 14% | Nerscylla: Seta ×48<br>Nerscylla: Carapace ×96<br>Minerale di firestone ×26 | 141.294 | Lama caricata Status II |
-| Lama caricata Status IV | +75% | — | — | — | 16% | Malfestio: Gemma ×80<br>Malfestio: Piuma ×160<br>Minerale di ultimas ×42 | 212.868 | Lama caricata Status III |
-| Lama caricata Status V | +105% | — | — | — | 18% | Chameleos: Gemma ×120<br>Chameleos: Coda ×240<br>Minerale di ultimas ×62 | 291.383 | Lama caricata Status IV |
-| Lama caricata Status VI | +141% | — | — | — | 20% | Najarala: Gemma ×182<br>Najarala: Scaglia ×364<br>Ticket sfida IV ×1 | 375.850 | Lama caricata Status V |
+| Lama caricata Status IV | +75% | — | — | — | 16% | Malfestio: Piuma ×80<br>Malfestio: Becco ×160<br>Minerale di ultimas ×42 | 212.868 | Lama caricata Status III |
+| Lama caricata Status V | +122% | — | — | — | 18% | Chameleos: Gemma ×120<br>Chameleos: Coda ×240<br>Minerale di ultimas ×62 | 291.383 | Lama caricata Status IV |
+| Lama caricata Status VI | +177% | — | — | — | 20% | Najarala: Gemma ×182<br>Najarala: Scaglia ×364<br>Ticket sfida IV ×1 | 375.850 | Lama caricata Status V |
 
 ## Acqua
 
@@ -105,9 +105,9 @@ Giro di **6 colpi**: carica la lama, carica le fiale, scarica.
 | Lama caricata Marea I | +20% | +5% | +40% | — | — | Daimyo Hermitaur: Guscio ×12<br>Minerale di dragonite ×5 | 41.501 | Lama caricata Ferro III |
 | Lama caricata Marea II | +42% | +5% | +40% | — | — | Ludroth Reale: Criniera ×30<br>Ludroth Reale: Scaglia ×60<br>Minerale di eltalite ×13 | 100.034 | Lama caricata Marea I |
 | Lama caricata Marea III | +67% | +5% | +40% | — | — | Gobul: Esca ×56<br>Gobul: Pelle ×112<br>Minerale di allfire ×29 | 169.654 | Lama caricata Marea II |
-| Lama caricata Marea IV | +98% | +5% | +40% | — | — | Mizutsune: Gemma ×90<br>Mizutsune: Scaglia ×180<br>Minerale di ultimas ×47 | 247.764 | Lama caricata Marea III |
-| Lama caricata Marea V | +134% | +5% | +40% | — | — | Plesioth verde: Gemma ×132<br>Plesioth verde: Squama ×264<br>Cristallo dell'aurora ×68 | 332.920 | Lama caricata Marea IV |
-| Lama caricata Marea VI | +177% | +5% | +40% | — | — | Amatsu: Gemma ×196<br>Amatsu: Pleura ×392<br>Ticket sfida IV ×1 | 424.175 | Lama caricata Marea V |
+| Lama caricata Marea IV | +98% | +5% | +40% | — | — | Mizutsune: Scaglia ×90<br>Mizutsune: Pinna ×180<br>Minerale di ultimas ×47 | 247.764 | Lama caricata Marea III |
+| Lama caricata Marea V | +153% | +5% | +40% | — | — | Plesioth verde: Gemma ×132<br>Plesioth verde: Squama ×264<br>Cristallo dell'aurora ×68 | 332.920 | Lama caricata Marea IV |
+| Lama caricata Marea VI | +218% | +5% | +40% | — | — | Amatsu: Gemma ×196<br>Amatsu: Pleura ×392<br>Ticket sfida IV ×1 | 424.175 | Lama caricata Marea V |
 
 ## Fuoco
 
@@ -117,10 +117,10 @@ Giro di **6 colpi**: carica la lama, carica le fiale, scarica.
 |---|---|---|---|---|---|---|---|---|
 | Lama caricata Fiamma I | +37% | — | — | — | — | Yian Kut-Ku: Scaglia ×12<br>Minerale di meldspar ×5 | 53.066 | Lama caricata Brutale II |
 | Lama caricata Fiamma II | +62% | — | — | — | — | Lavasioth: Corazza ×30<br>Lavasioth: Scaglia ×60<br>Minerale di eltalite ×16 | 114.344 | Lama caricata Fiamma I |
-| Lama caricata Fiamma III | +91% | — | — | — | — | Agnaktor: Gemma ×64<br>Agnaktor: Corazza ×128<br>Minerale di allfire ×29 | 185.973 | Lama caricata Fiamma II |
-| Lama caricata Fiamma IV | +126% | — | — | — | — | Uragaan: Gemma ×100<br>Uragaan: Mento ×200<br>Minerale di ultimas ×47 | 265.715 | Lama caricata Fiamma III |
-| Lama caricata Fiamma V | +167% | — | — | — | — | Rathalos argentato: Gemma ×144<br>Rathalos argentato: Corazza ×288<br>Cristallo dell'aurora ×74 | 352.266 | Lama caricata Fiamma IV |
-| Lama caricata Fiamma VI | +216% | — | — | — | — | Lunastra: Gemma ×196<br>Lunastra: Criniera ×392<br>Ticket sfida V ×1 | 444.751 | Lama caricata Fiamma V |
+| Lama caricata Fiamma III | +91% | — | — | — | — | Agnaktor: Corazza ×64<br>Agnaktor: Scaglia ×128<br>Minerale di allfire ×29 | 185.973 | Lama caricata Fiamma II |
+| Lama caricata Fiamma IV | +126% | — | — | — | — | Uragaan: Mento ×100<br>Uragaan: Scaglia ×200<br>Minerale di ultimas ×47 | 265.715 | Lama caricata Fiamma III |
+| Lama caricata Fiamma V | +188% | — | — | — | — | Rathalos argentato: Gemma ×144<br>Rathalos argentato: Corazza ×288<br>Cristallo dell'aurora ×74 | 352.266 | Lama caricata Fiamma IV |
+| Lama caricata Fiamma VI | +263% | — | — | — | — | Lunastra: Gemma ×196<br>Lunastra: Criniera ×392<br>Ticket sfida V ×1 | 444.751 | Lama caricata Fiamma V |
 
 ## Ghiaccio
 
@@ -130,10 +130,10 @@ Giro di **6 colpi**: carica la lama, carica le fiale, scarica.
 |---|---|---|---|---|---|---|---|---|
 | Lama caricata Gelo I | +38% | +30% | — | — | — | Blango: Zanna ×16<br>Blango: Pelliccia ×32<br>Minerale di fucium ×7 | 78.221 | Lama caricata Ferro VI |
 | Lama caricata Gelo II | +61% | +30% | — | — | — | Kushala Daora: Membrana ×36<br>Kushala Daora: Scaglia ×72<br>Minerale di firestone ×19 | 141.294 | Lama caricata Gelo I |
-| Lama caricata Gelo III | +90% | +30% | — | — | — | Gammoth: Gemma ×64<br>Gammoth: Zanna ×128<br>Minerale di ultimas ×33 | 212.868 | Lama caricata Gelo II |
-| Lama caricata Gelo IV | +122% | +30% | — | — | — | Barioth: Gemma ×110<br>Barioth: Zanna ×220<br>Minerale di ultimas ×51 | 291.383 | Lama caricata Gelo III |
-| Lama caricata Gelo V | +161% | +30% | — | — | — | Kushala Daora ruggine: Gemma ×144<br>Kushala Daora ruggine: Piastra ×288<br>Cristallo dell'aurora ×74 | 375.850 | Lama caricata Gelo IV |
-| Lama caricata Gelo VI | +206% | +30% | — | — | — | Ukanlos: Gemma ×210<br>Ukanlos: Zanna ×420<br>Ticket sfida V ×1 | 465.576 | Lama caricata Gelo V |
+| Lama caricata Gelo III | +90% | +30% | — | — | — | Gammoth: Zanna ×64<br>Gammoth: Pelliccia ×128<br>Minerale di ultimas ×33 | 212.868 | Lama caricata Gelo II |
+| Lama caricata Gelo IV | +122% | +30% | — | — | — | Barioth: Zanna ×110<br>Barioth: Pelliccia ×220<br>Minerale di ultimas ×51 | 291.383 | Lama caricata Gelo III |
+| Lama caricata Gelo V | +182% | +30% | — | — | — | Kushala Daora ruggine: Gemma ×144<br>Kushala Daora ruggine: Piastra ×288<br>Cristallo dell'aurora ×74 | 375.850 | Lama caricata Gelo IV |
+| Lama caricata Gelo VI | +252% | +30% | — | — | — | Ukanlos: Gemma ×210<br>Ukanlos: Zanna ×420<br>Ticket sfida V ×1 | 465.576 | Lama caricata Gelo V |
 
 ## Drago
 
@@ -142,11 +142,11 @@ Giro di **6 colpi**: carica la lama, carica le fiale, scarica.
 | Arma | Attacco | Affinità | Critico | Slot | Status | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|
 | Lama caricata Drago I | +42% | -15% | — | 1 | — | Gore Magala: Corno ×24<br>Gore Magala: Scaglia ×48<br>Minerale di firestone ×10 | 135.179 | Lama caricata Brutale IV |
-| Lama caricata Drago II | +65% | -15% | — | 1 | — | Valstrax: Gemma ×48<br>Valstrax: Scaglia ×96<br>Minerale di allfire ×24 | 200.986 | Lama caricata Drago I |
-| Lama caricata Drago III | +92% | -15% | — | 2 | — | Deviljho: Gemma ×80<br>Deviljho: Zanna ×160<br>Minerale di ultimas ×40 | 272.986 | Lama caricata Drago II |
-| Lama caricata Drago IV | +122% | -15% | — | 2 | — | Alatreon: Gemma ×120<br>Alatreon: Placca ×240<br>Cristallo dell'aurora ×61 | 350.319 | Lama caricata Drago III |
-| Lama caricata Drago V | +158% | -15% | — | 3 | — | Lao-Shan Lung: Gemma ×168<br>Lao-Shan Lung: Roccia ×336<br>Cristallo dell'aurora ×85 | 432.375 | Lama caricata Drago IV |
-| Lama caricata Drago VI | +200% | -15% | — | 3 | — | Shen Gaoren: Gemma ×224<br>Shen Gaoren: Corazza ×448<br>Ticket sfida V ×1 | 518.697 | Lama caricata Drago V |
+| Lama caricata Drago II | +65% | -15% | — | 1 | — | Valstrax: Scaglia ×48<br>Valstrax: Membrana ×96<br>Minerale di allfire ×24 | 200.986 | Lama caricata Drago I |
+| Lama caricata Drago III | +92% | -15% | — | 2 | — | Deviljho: Zanna ×80<br>Deviljho: Scaglia ×160<br>Minerale di ultimas ×40 | 272.986 | Lama caricata Drago II |
+| Lama caricata Drago IV | +122% | -15% | — | 2 | — | Alatreon: Placca ×120<br>Alatreon: Scaglia ×240<br>Cristallo dell'aurora ×61 | 350.319 | Lama caricata Drago III |
+| Lama caricata Drago V | +179% | -15% | — | 3 | — | Lao-Shan Lung: Gemma ×168<br>Lao-Shan Lung: Roccia ×336<br>Cristallo dell'aurora ×85 | 432.375 | Lama caricata Drago IV |
+| Lama caricata Drago VI | +245% | -15% | — | 3 | — | Shen Gaoren: Gemma ×224<br>Shen Gaoren: Corazza ×448<br>Ticket sfida V ×1 | 518.697 | Lama caricata Drago V |
 
 ## Finale
 

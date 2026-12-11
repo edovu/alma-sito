@@ -1,6 +1,6 @@
 # Materiali dei mostri
 
-Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **raro**. Nei cicli più alti i materiali rari escono più spesso (vedi [Mostri](../mostri/index.md#rarita-dei-materiali-per-ciclo)).
+Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **raro**. Allo scalco ognuno si tira a parte; nei cicli più alti escono più spesso e anche più volte (vedi [Mostri](../mostri/index.md#rarita-dei-materiali-per-ciclo)).
 
 | Materiale | Mostro | Rarità | Serve per | Vendita |
 |---|---|---|---|---|
@@ -142,9 +142,9 @@ Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **rar
 | Seltas Regina: Carapace | [Seltas Regina](../mostri/046-seltas-regina.md) | comune | pezzi di armatura (25), gemme (1) | 120 |
 | Seltas Regina: Mandibola | [Seltas Regina](../mostri/046-seltas-regina.md) | non comune | pezzi di armatura (20) | 210 |
 | Seltas Regina: Gemma | [Seltas Regina](../mostri/046-seltas-regina.md) | raro | pezzi di armatura (10) | 390 |
-| Malfestio: Becco | [Malfestio](../mostri/047-malfestio.md) | comune | pezzi di armatura (25), gemme (1) | 120 |
+| Malfestio: Becco | [Malfestio](../mostri/047-malfestio.md) | comune | pezzi di armatura (25), armi (15), gemme (1) | 120 |
 | Malfestio: Piuma | [Malfestio](../mostri/047-malfestio.md) | non comune | pezzi di armatura (20), armi (15) | 210 |
-| Malfestio: Gemma | [Malfestio](../mostri/047-malfestio.md) | raro | armi (15), pezzi di armatura (10) | 390 |
+| Malfestio: Gemma | [Malfestio](../mostri/047-malfestio.md) | raro | pezzi di armatura (10) | 390 |
 | Lavasioth: Scaglia | [Lavasioth](../mostri/048-lavasioth.md) | comune | pezzi di armatura (25), armi (15), edifici del villaggio (1) | 120 |
 | Lavasioth: Corazza | [Lavasioth](../mostri/048-lavasioth.md) | non comune | pezzi di armatura (20), armi (15), gemme (1), edifici del villaggio (1) | 220 |
 | Lavasioth: Gemma | [Lavasioth](../mostri/048-lavasioth.md) | raro | pezzi di armatura (10), gemme (1) | 390 |
@@ -163,36 +163,36 @@ Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **rar
 | Nargacuga: Zanna | [Nargacuga](../mostri/053-nargacuga.md) | comune | pezzi di armatura (25), armi (15), edifici del villaggio (1) | 130 |
 | Nargacuga: Pelle | [Nargacuga](../mostri/053-nargacuga.md) | non comune | pezzi di armatura (20), armi (15), gemme (2) | 230 |
 | Nargacuga: Gemma | [Nargacuga](../mostri/053-nargacuga.md) | raro | pezzi di armatura (10), gemme (2) | 420 |
-| Agnaktor: Scaglia | [Agnaktor](../mostri/054-agnaktor.md) | comune | pezzi di armatura (25) | 130 |
+| Agnaktor: Scaglia | [Agnaktor](../mostri/054-agnaktor.md) | comune | pezzi di armatura (25), armi (15) | 130 |
 | Agnaktor: Corazza | [Agnaktor](../mostri/054-agnaktor.md) | non comune | pezzi di armatura (20), armi (15), gemme (1), edifici del villaggio (1) | 230 |
-| Agnaktor: Gemma | [Agnaktor](../mostri/054-agnaktor.md) | raro | armi (15), pezzi di armatura (10), gemme (1) | 420 |
+| Agnaktor: Gemma | [Agnaktor](../mostri/054-agnaktor.md) | raro | pezzi di armatura (10), gemme (1) | 420 |
 | Teostra: Scaglia | [Teostra](../mostri/055-teostra.md) | comune | pezzi di armatura (25), gemme (2) | 140 |
 | Teostra: Criniera | [Teostra](../mostri/055-teostra.md) | non comune | pezzi di armatura (20), gemme (3), edifici del villaggio (1) | 240 |
 | Teostra: Gemma | [Teostra](../mostri/055-teostra.md) | raro | pezzi di armatura (10), gemme (1) | 440 |
-| Gammoth: Pelliccia | [Gammoth](../mostri/056-gammoth.md) | comune | pezzi di armatura (25), gemme (1) | 140 |
+| Gammoth: Pelliccia | [Gammoth](../mostri/056-gammoth.md) | comune | pezzi di armatura (25), armi (15), gemme (1) | 140 |
 | Gammoth: Zanna | [Gammoth](../mostri/056-gammoth.md) | non comune | pezzi di armatura (20), armi (15), gemme (1), edifici del villaggio (1) | 240 |
-| Gammoth: Gemma | [Gammoth](../mostri/056-gammoth.md) | raro | armi (15), pezzi di armatura (10), gemme (1) | 440 |
+| Gammoth: Gemma | [Gammoth](../mostri/056-gammoth.md) | raro | pezzi di armatura (10), gemme (1) | 440 |
 | Astalos: Scaglia | [Astalos](../mostri/057-astalos.md) | comune | pezzi di armatura (25), armi (15), gemme (2) | 140 |
 | Astalos: Membrana | [Astalos](../mostri/057-astalos.md) | non comune | pezzi di armatura (20), armi (15) | 240 |
 | Astalos: Gemma | [Astalos](../mostri/057-astalos.md) | raro | pezzi di armatura (10) | 440 |
-| Mizutsune: Pinna | [Mizutsune](../mostri/058-mizutsune.md) | comune | pezzi di armatura (25) | 140 |
+| Mizutsune: Pinna | [Mizutsune](../mostri/058-mizutsune.md) | comune | pezzi di armatura (25), armi (15) | 140 |
 | Mizutsune: Scaglia | [Mizutsune](../mostri/058-mizutsune.md) | non comune | pezzi di armatura (20), armi (15), gemme (2) | 240 |
-| Mizutsune: Gemma | [Mizutsune](../mostri/058-mizutsune.md) | raro | armi (15), pezzi di armatura (10), gemme (2) | 450 |
+| Mizutsune: Gemma | [Mizutsune](../mostri/058-mizutsune.md) | raro | pezzi di armatura (10), gemme (2) | 450 |
 | Glavenus: Scaglia | [Glavenus](../mostri/059-glavenus.md) | comune | pezzi di armatura (25), gemme (1) | 140 |
 | Glavenus: Coda | [Glavenus](../mostri/059-glavenus.md) | non comune | pezzi di armatura (20), gemme (2) | 250 |
 | Glavenus: Gemma | [Glavenus](../mostri/059-glavenus.md) | raro | pezzi di armatura (10), gemme (1), edifici del villaggio (1) | 450 |
-| Barioth: Pelliccia | [Barioth](../mostri/060-barioth.md) | comune | pezzi di armatura (25) | 140 |
+| Barioth: Pelliccia | [Barioth](../mostri/060-barioth.md) | comune | pezzi di armatura (25), armi (15) | 140 |
 | Barioth: Zanna | [Barioth](../mostri/060-barioth.md) | non comune | pezzi di armatura (20), armi (15), gemme (1) | 250 |
-| Barioth: Gemma | [Barioth](../mostri/060-barioth.md) | raro | armi (15), pezzi di armatura (10), gemme (1) | 450 |
+| Barioth: Gemma | [Barioth](../mostri/060-barioth.md) | raro | pezzi di armatura (10), gemme (1) | 450 |
 | Diablos: Guscio | [Diablos](../mostri/061-diablos.md) | comune | pezzi di armatura (25), gemme (1) | 150 |
 | Diablos: Coda | [Diablos](../mostri/061-diablos.md) | non comune | pezzi di armatura (20), gemme (1) | 250 |
 | Diablos: Gemma | [Diablos](../mostri/061-diablos.md) | raro | pezzi di armatura (10), gemme (1), edifici del villaggio (1) | 470 |
 | Lagiacrus: Scaglia | [Lagiacrus](../mostri/062-lagiacrus.md) | comune | pezzi di armatura (25), gemme (1) | 150 |
 | Lagiacrus: Artiglio | [Lagiacrus](../mostri/062-lagiacrus.md) | non comune | pezzi di armatura (20), gemme (2) | 260 |
 | Lagiacrus: Gemma | [Lagiacrus](../mostri/062-lagiacrus.md) | raro | pezzi di armatura (10), gemme (2) | 470 |
-| Zinogre: Artiglio | [Zinogre](../mostri/063-zinogre.md) | comune | pezzi di armatura (25), gemme (1) | 150 |
+| Zinogre: Artiglio | [Zinogre](../mostri/063-zinogre.md) | comune | pezzi di armatura (25), armi (15), gemme (1) | 150 |
 | Zinogre: Pelo | [Zinogre](../mostri/063-zinogre.md) | non comune | pezzi di armatura (20), armi (15), gemme (2) | 260 |
-| Zinogre: Gemma | [Zinogre](../mostri/063-zinogre.md) | raro | armi (15), pezzi di armatura (10), gemme (2) | 470 |
+| Zinogre: Gemma | [Zinogre](../mostri/063-zinogre.md) | raro | pezzi di armatura (10), gemme (2) | 470 |
 | Gravios: Guscio | [Gravios](../mostri/064-gravios.md) | comune | pezzi di armatura (25), edifici del villaggio (2) | 150 |
 | Gravios: Carapace | [Gravios](../mostri/064-gravios.md) | non comune | pezzi di armatura (20), edifici del villaggio (2), gemme (1) | 260 |
 | Gravios: Gemma | [Gravios](../mostri/064-gravios.md) | raro | pezzi di armatura (10), gemme (1), edifici del villaggio (1) | 480 |
@@ -235,15 +235,15 @@ Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **rar
 | Rajang: Artiglio | [Rajang](../mostri/077-rajang.md) | comune | pezzi di armatura (25) | 170 |
 | Rajang: Pelliccia | [Rajang](../mostri/077-rajang.md) | non comune | pezzi di armatura (20), gemme (2) | 300 |
 | Rajang: Gemma | [Rajang](../mostri/077-rajang.md) | raro | pezzi di armatura (10), gemme (2) | 540 |
-| Valstrax: Membrana | [Valstrax](../mostri/078-valstrax.md) | comune | pezzi di armatura (25) | 170 |
+| Valstrax: Membrana | [Valstrax](../mostri/078-valstrax.md) | comune | pezzi di armatura (25), armi (15) | 170 |
 | Valstrax: Scaglia | [Valstrax](../mostri/078-valstrax.md) | non comune | pezzi di armatura (20), armi (15), gemme (2) | 300 |
-| Valstrax: Gemma | [Valstrax](../mostri/078-valstrax.md) | raro | armi (15), pezzi di armatura (10), gemme (2) | 550 |
-| Monoblos bianco: Guscio | [Monoblos bianco](../mostri/079-monoblos-bianco.md) | comune | pezzi di armatura (25), armi (15) | 170 |
+| Valstrax: Gemma | [Valstrax](../mostri/078-valstrax.md) | raro | pezzi di armatura (10), gemme (2) | 550 |
+| Monoblos bianco: Guscio | [Monoblos bianco](../mostri/079-monoblos-bianco.md) | comune | pezzi di armatura (25) | 170 |
 | Monoblos bianco: Corno | [Monoblos bianco](../mostri/079-monoblos-bianco.md) | non comune | pezzi di armatura (20), armi (15), gemme (1) | 300 |
-| Monoblos bianco: Gemma | [Monoblos bianco](../mostri/079-monoblos-bianco.md) | raro | pezzi di armatura (10), gemme (1) | 550 |
-| Uragaan: Scaglia | [Uragaan](../mostri/080-uragaan.md) | comune | pezzi di armatura (25), edifici del villaggio (1) | 170 |
+| Monoblos bianco: Gemma | [Monoblos bianco](../mostri/079-monoblos-bianco.md) | raro | armi (15), pezzi di armatura (10), gemme (1) | 550 |
+| Uragaan: Scaglia | [Uragaan](../mostri/080-uragaan.md) | comune | pezzi di armatura (25), armi (15), edifici del villaggio (1) | 170 |
 | Uragaan: Mento | [Uragaan](../mostri/080-uragaan.md) | non comune | pezzi di armatura (20), armi (15), gemme (2), edifici del villaggio (1) | 300 |
-| Uragaan: Gemma | [Uragaan](../mostri/080-uragaan.md) | raro | armi (15), pezzi di armatura (10), gemme (2), edifici del villaggio (2) | 550 |
+| Uragaan: Gemma | [Uragaan](../mostri/080-uragaan.md) | raro | pezzi di armatura (10), gemme (2), edifici del villaggio (2) | 550 |
 | Gravios nero: Guscio | [Gravios nero](../mostri/081-gravios-nero.md) | comune | pezzi di armatura (25) | 180 |
 | Gravios nero: Midollo | [Gravios nero](../mostri/081-gravios-nero.md) | non comune | pezzi di armatura (20), edifici del villaggio (2) | 300 |
 | Gravios nero: Gemma | [Gravios nero](../mostri/081-gravios-nero.md) | raro | pezzi di armatura (10), edifici del villaggio (2) | 560 |
@@ -256,9 +256,9 @@ Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **rar
 | Rathian dorata: Scaglia | [Rathian dorata](../mostri/084-rathian-dorata.md) | comune | pezzi di armatura (25) | 180 |
 | Rathian dorata: Ala | [Rathian dorata](../mostri/084-rathian-dorata.md) | non comune | pezzi di armatura (20), edifici del villaggio (2), gemme (1) | 310 |
 | Rathian dorata: Gemma | [Rathian dorata](../mostri/084-rathian-dorata.md) | raro | pezzi di armatura (10), gemme (1), edifici del villaggio (1) | 570 |
-| Deviljho: Scaglia | [Deviljho](../mostri/085-deviljho.md) | comune | pezzi di armatura (25) | 180 |
+| Deviljho: Scaglia | [Deviljho](../mostri/085-deviljho.md) | comune | pezzi di armatura (25), armi (15) | 180 |
 | Deviljho: Zanna | [Deviljho](../mostri/085-deviljho.md) | non comune | pezzi di armatura (20), armi (15), gemme (3) | 320 |
-| Deviljho: Gemma | [Deviljho](../mostri/085-deviljho.md) | raro | armi (15), pezzi di armatura (10), gemme (3), edifici del villaggio (1) | 570 |
+| Deviljho: Gemma | [Deviljho](../mostri/085-deviljho.md) | raro | pezzi di armatura (10), gemme (3), edifici del villaggio (1) | 570 |
 | Amatsu: Scaglia | [Amatsu](../mostri/086-amatsu.md) | comune | pezzi di armatura (25) | 180 |
 | Amatsu: Pleura | [Amatsu](../mostri/086-amatsu.md) | non comune | pezzi di armatura (20), armi (15), gemme (1), edifici del villaggio (1) | 320 |
 | Amatsu: Gemma | [Amatsu](../mostri/086-amatsu.md) | raro | armi (15), pezzi di armatura (10), gemme (1), edifici del villaggio (1) | 580 |
@@ -283,9 +283,9 @@ Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **rar
 | Rajang furioso: Pelliccia | [Rajang furioso](../mostri/093-rajang-furioso.md) | comune | pezzi di armatura (25) | 190 |
 | Rajang furioso: Pelle | [Rajang furioso](../mostri/093-rajang-furioso.md) | non comune | pezzi di armatura (20), armi (15), gemme (1) | 340 |
 | Rajang furioso: Gemma | [Rajang furioso](../mostri/093-rajang-furioso.md) | raro | armi (15), pezzi di armatura (10), gemme (1) | 610 |
-| Alatreon: Scaglia | [Alatreon](../mostri/094-alatreon.md) | comune | pezzi di armatura (25) | 200 |
+| Alatreon: Scaglia | [Alatreon](../mostri/094-alatreon.md) | comune | pezzi di armatura (25), armi (15) | 200 |
 | Alatreon: Placca | [Alatreon](../mostri/094-alatreon.md) | non comune | pezzi di armatura (20), armi (15), gemme (2) | 340 |
-| Alatreon: Gemma | [Alatreon](../mostri/094-alatreon.md) | raro | armi (15), pezzi di armatura (10), gemme (2), edifici del villaggio (1) | 620 |
+| Alatreon: Gemma | [Alatreon](../mostri/094-alatreon.md) | raro | pezzi di armatura (10), gemme (2), edifici del villaggio (1) | 620 |
 | Lao-Shan Lung: Guscio | [Lao-Shan Lung](../mostri/095-lao-shan-lung.md) | comune | pezzi di armatura (25) | 200 |
 | Lao-Shan Lung: Roccia | [Lao-Shan Lung](../mostri/095-lao-shan-lung.md) | non comune | pezzi di armatura (20), armi (15), edifici del villaggio (3), gemme (1) | 340 |
 | Lao-Shan Lung: Gemma | [Lao-Shan Lung](../mostri/095-lao-shan-lung.md) | raro | armi (15), pezzi di armatura (10), gemme (1), edifici del villaggio (1) | 620 |

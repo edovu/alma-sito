@@ -244,6 +244,7 @@ s = ["# Spedizioni", "",
      "- **Un viaggio alla volta**: prima di ripartire va riscattato il bottino. Puoi richiamarlo durante il viaggio, ma il viaggio va perso.",
      "- Al ritorno il tuo nome compare nella **Cassetta delle lettere** sotto la Bacheca: **Riscatta** (lì o nel menu Spedizione) consegna il bottino.",
      "- Ogni oggetto del luogo viene tirato **uno per uno** con la sua probabilità, quindi da un viaggio tornano più oggetti, in quantità variabili.",
+     "- **Bonus del livello:** ogni 50 livelli del cacciatore, ogni oggetto trovato è **+2** (livello 150: +6). Conta il livello al momento del ritiro; i Box di gilda non hanno bonus. La scheda del luogo mostra le quantità con il bonus.",
      "- Puoi dare un nome al Palico con `/rinomina`.", "",
      "## Luoghi", "",
      table(["Luogo", "Livello minimo", "Box di gilda"],
@@ -259,16 +260,43 @@ for l in luoghi:
 write("spedizioni/index.md", "\n".join(s))
 
 # ---------------------------------------------------------------- mostri
+def prob_materiali(ciclo):
+    """dal bot 0.10.5 (alma/balance.py material_chances): % di comune, non comune, raro; oltre 100 = più uscite, max 300"""
+    m1 = 100 + 20 * (ciclo - 1)
+    m2 = {2: 15, 3: 35, 4: 55, 5: 80}.get(ciclo, 0) if ciclo < 6 else 100 + 20 * (ciclo - 6)
+    m3, passo = (5, 0) if ciclo >= 5 else (0, 0)
+    for _ in range(6, ciclo + 1):
+        if m3 >= 100:
+            m3 += 20
+        else:
+            m3 = min(100, m3 + (10 if passo % 2 == 0 else 5))
+            passo += 1
+    return tuple(min(x, 300) for x in (m1, m2, m3))
+
+
+def pct_mat(x):
+    if x == 0:
+        return "—"
+    if x <= 100:
+        return f"{x}%"
+    return f"{x}% ({x // 100} {'sicuri' if x >= 200 else 'sicuro'}" + (f" + {x % 100}%" if x % 100 else "") + ")"
+
+
 TS_PCT = "1% ogni 4 gradi del mostro: 1% dai mostri 1-4, 2% dai mostri 5-8… fino al 25% dal mostro 97"
 s = ["# Mostri", "",
      f"Il gioco ha **{len(MOSTRI)} mostri**, in ordine di grado (dal più facile al più difficile). "
      f"Una volta battuti tutti si passa al **ciclo** successivo: gli stessi mostri tornano più forti, "
      f"danno più esperienza e lasciano materiali più rari. I cicli sono **20**.", "",
      "## Rarità dei materiali per ciclo", "",
-     "Ogni mostro lascia tre materiali: uno comune, uno non comune e uno raro. A ogni uccisione ne ricevi uno: "
-     "la tabella dice con che probabilità esce ciascuno, ciclo per ciclo.", "",
+     "Ogni mostro ha tre materiali: uno comune, uno non comune e uno raro. Quando il mostro muore, per chi l'ha colpito "
+     "**ogni materiale si tira a parte**, con la probabilità della tabella.", "",
+     "- **Oltre il 100%** il materiale esce più volte: ogni 100% è un'uscita sicura e il resto è la probabilità di un'uscita in più "
+     "(120% = 1 sicura + 20% di una seconda). Il massimo è **300%**, cioè 3 uscite.",
+     "- **Quantità di ogni uscita:** 1-3 pezzi (+1 ogni 100 livelli, di più con [Fortuna](../abilita/fortuna.md)), e ogni pezzo vale quanto il ciclo.",
+     "- [Benedizione](../abilita/benedizione.md): se un materiale non esce, il tiro si ritenta una volta.",
+     "- Il sacco abbandonato e la [parte recisa](../guida/03-stati-e-danni.md#parti-del-mostro) danno invece un solo materiale, scelto come prima della 0.10.5.", "",
      table(["Ciclo", "Comune", "Non comune", "Raro"],
-           [(r["ciclo"], pct(r["comune_%"]), pct(r["non_comune_%"]), pct(r["raro_%"])) for r in drop_ciclo]),
+           [(c, *(pct_mat(x) for x in prob_materiali(c))) for c in range(1, 21)]),
      "",
      "## Ticket sfida", "",
      f"Ogni mostro della caccia sconfitto può dare un ticket sfida a chi l'ha colpito ({TS_PCT}). Quale ticket esce dipende dal ciclo:", ""]
@@ -1031,7 +1059,7 @@ write("oggetti/index.md", "\n".join(s))
 # --- materiali dei mostri
 s = ["# Materiali dei mostri", "",
      "Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **raro**. "
-     "Nei cicli più alti i materiali rari escono più spesso (vedi [Mostri](../mostri/index.md#rarita-dei-materiali-per-ciclo)).", ""]
+     "Allo scalco ognuno si tira a parte; nei cicli più alti escono più spesso e anche più volte (vedi [Mostri](../mostri/index.md#rarita-dei-materiali-per-ciclo)).", ""]
 righe = []
 for g, n in sorted(MOSTRI.items()):
     for rar, nome, oid in sorted(DROP[g], key=lambda x: ORD[x[0]]):

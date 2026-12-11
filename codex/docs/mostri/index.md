@@ -4,25 +4,35 @@ Il gioco ha **100 mostri**, in ordine di grado (dal più facile al più difficil
 
 ## Rarità dei materiali per ciclo
 
-Ogni mostro lascia tre materiali: uno comune, uno non comune e uno raro. A ogni uccisione ne ricevi uno: la tabella dice con che probabilità esce ciascuno, ciclo per ciclo.
+Ogni mostro ha tre materiali: uno comune, uno non comune e uno raro. Quando il mostro muore, per chi l'ha colpito **ogni materiale si tira a parte**, con la probabilità della tabella.
+
+- **Oltre il 100%** il materiale esce più volte: ogni 100% è un'uscita sicura e il resto è la probabilità di un'uscita in più (120% = 1 sicura + 20% di una seconda). Il massimo è **300%**, cioè 3 uscite.
+- **Quantità di ogni uscita:** 1-3 pezzi (+1 ogni 100 livelli, di più con [Fortuna](../abilita/fortuna.md)), e ogni pezzo vale quanto il ciclo.
+- [Benedizione](../abilita/benedizione.md): se un materiale non esce, il tiro si ritenta una volta.
+- Il sacco abbandonato e la [parte recisa](../guida/03-stati-e-danni.md#parti-del-mostro) danno invece un solo materiale, scelto come prima della 0.10.5.
 
 | Ciclo | Comune | Non comune | Raro |
 |---|---|---|---|
-| 1 | 100% | 0% | 0% |
-| 2 | 95% | 5% | 0% |
-| 3 | 85% | 15% | 0% |
-| 4 | 55% | 45% | 0% |
-| 5 | 40% | 60% | 0% |
-| 6 | 20% | 75% | 5% |
-| 7 | 8% | 77% | 15% |
-| 8 | 5% | 70% | 25% |
-| 9 | 3% | 62% | 35% |
-| 10 | 2% | 55% | 43% |
-| 11 | 1% | 48% | 51% |
-| 12 | 1% | 42% | 57% |
-| 13 | 1% | 35% | 64% |
-| 14 | 1% | 29% | 70% |
-| 15+ | 1% | 24% | 75% |
+| 1 | 100% | — | — |
+| 2 | 120% (1 sicuro + 20%) | 15% | — |
+| 3 | 140% (1 sicuro + 40%) | 35% | — |
+| 4 | 160% (1 sicuro + 60%) | 55% | — |
+| 5 | 180% (1 sicuro + 80%) | 80% | 5% |
+| 6 | 200% (2 sicuri) | 100% | 15% |
+| 7 | 220% (2 sicuri + 20%) | 120% (1 sicuro + 20%) | 20% |
+| 8 | 240% (2 sicuri + 40%) | 140% (1 sicuro + 40%) | 30% |
+| 9 | 260% (2 sicuri + 60%) | 160% (1 sicuro + 60%) | 35% |
+| 10 | 280% (2 sicuri + 80%) | 180% (1 sicuro + 80%) | 45% |
+| 11 | 300% (3 sicuri) | 200% (2 sicuri) | 50% |
+| 12 | 300% (3 sicuri) | 220% (2 sicuri + 20%) | 60% |
+| 13 | 300% (3 sicuri) | 240% (2 sicuri + 40%) | 65% |
+| 14 | 300% (3 sicuri) | 260% (2 sicuri + 60%) | 75% |
+| 15 | 300% (3 sicuri) | 280% (2 sicuri + 80%) | 80% |
+| 16 | 300% (3 sicuri) | 300% (3 sicuri) | 90% |
+| 17 | 300% (3 sicuri) | 300% (3 sicuri) | 95% |
+| 18 | 300% (3 sicuri) | 300% (3 sicuri) | 100% |
+| 19 | 300% (3 sicuri) | 300% (3 sicuri) | 120% (1 sicuro + 20%) |
+| 20 | 300% (3 sicuri) | 300% (3 sicuri) | 140% (1 sicuro + 40%) |
 
 ## Ticket sfida
 

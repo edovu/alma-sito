@@ -8,6 +8,7 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 - **Un viaggio alla volta**: prima di ripartire va riscattato il bottino. Puoi richiamarlo durante il viaggio, ma il viaggio va perso.
 - Al ritorno il tuo nome compare nella **Cassetta delle lettere** sotto la Bacheca: **Riscatta** (lì o nel menu Spedizione) consegna il bottino.
 - Ogni oggetto del luogo viene tirato **uno per uno** con la sua probabilità, quindi da un viaggio tornano più oggetti, in quantità variabili.
+- **Bonus del livello:** ogni 50 livelli del cacciatore, ogni oggetto trovato è **+2** (livello 150: +6). Conta il livello al momento del ritiro; i Box di gilda non hanno bonus. La scheda del luogo mostra le quantità con il bonus.
 - Puoi dare un nome al Palico con `/rinomina`.
 
 ## Luoghi
