@@ -39,11 +39,13 @@ Le note delle ultime versioni del bot, dalla più recente.
 - **Armi da taglio** (Spadone, Spada e scudo, Doppie lame, Lancia, Spada lunga, Lama caricata, Spadascia, Lancia-fucile, Tonfa): ogni attacco ha il 10% di recidere una parte del mostro. Allo scalco tutti quelli che l'hanno colpito ricevono 2 materiali in più, estratti con le normali regole del bottino
 - **Armi contundenti** (Martello, Corno da caccia, Tonfa): ogni attacco ha il 10% di rompere la testa del mostro: esperienza e zenny dell'uccisione +5% per tutti
 - Ogni parte si rompe una volta sola per mostro; il Tonfa può fare entrambe le cose. Si vede nel messaggio della caccia ("parte recisa", "testa rotta")
+- Se un mostro con una parte recisa scappa, la parte resta alla Gilda: chi l'ha colpito riceve comunque i 2 materiali in più
 
 ### Palla pittura
 
 - Nuovo oggetto al Market (massimo 3 al giorno). Prezzo in base al ciclo della caccia: 5.000 x (4 x ciclo - 1) zenny (ciclo 1: 15.000, ciclo 2: 35.000, ciclo 5: 95.000)
 - Si lancia con 🎒 Oggetti sul mostro della caccia dopo averlo attaccato: il mostro viene marchiato (ne basta una per tutta la squadra). Se scappa, la prossima volta che compare quel mostro parte con il 10% di vita in meno
+- Se il mostro marchiato scappa con una parte recisa o la testa rotta, quando ricompare le ha ancora: niente materiali extra una seconda volta, ma con la testa rotta l'uccisione dà comunque +5% di esperienza e zenny
 - Non funziona sui mostri evocati
 
 ### Spedizioni

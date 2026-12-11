@@ -53,14 +53,14 @@ Ogni attacco ha il **10%** di rompere una parte del mostro. Ogni parte si rompe 
 
 | Parte | Armi | Premio |
 |---|---|---|
-| **Parte recisa** | armi da taglio: Spadone, Spada e scudo, Doppie lame, Lancia, Spada lunga, Lama caricata, Spadascia, Lancia-fucile, Tonfa | allo scalco **2 materiali in più** a testa (anche sui mostri evocati) |
+| **Parte recisa** | armi da taglio: Spadone, Spada e scudo, Doppie lame, Lancia, Spada lunga, Lama caricata, Spadascia, Lancia-fucile, Tonfa | **2 materiali in più** a testa, allo scalco oppure anche se il mostro scappa ("La parte recisa resta alla Gilda"); valgono le regole normali del bottino, sui mostri evocati ×3 |
 | **Testa rotta** | armi contundenti: Martello, Corno da caccia, Tonfa | esperienza e zenny dell'uccisione **+5%** per tutti |
 
-Il Tonfa può fare entrambe le cose. Nel messaggio della caccia compare "parte recisa" o "testa rotta".
+Il Tonfa può fare entrambe le cose. Una parte già rotta non si può rompere di nuovo. Nel messaggio della caccia compare "parte recisa" o "testa rotta".
 
 ## Palla pittura
 
-Si compra al [Mercato](../mercato/index.md) (massimo 3 al giorno) e si lancia con 🎒 **Oggetti** sul mostro della caccia, dopo averlo attaccato. Il mostro resta marchiato (ne basta una per tutta la squadra): se **scappa**, la prossima volta che compare parte con il **10% di vita in meno**. Non funziona sui mostri evocati.
+Si compra al [Mercato](../mercato/index.md) (massimo 3 al giorno) e si lancia con 🎒 **Oggetti** sul mostro della caccia, dopo averlo attaccato. Il mostro resta marchiato (ne basta una per tutta la squadra): se **scappa**, la prossima volta che compare parte con il **10% di vita in meno** e con le **stesse parti rotte** (lo dice il registro della caccia). La testa rotta dà comunque +5% di esperienza e zenny all'uccisione; la parte recisa invece non dà più materiali, perché li ha già dati alla prima fuga. Non funziona sui mostri evocati.
 
 ## Il contrattacco
 

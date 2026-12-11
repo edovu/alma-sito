@@ -474,9 +474,10 @@ COMBO = {
 | 2 | ×1,5 | conta al 70% |
 | 3 – carica potenziata | ×2,0 | conta al 70% |
 
-- **Sorpresa**: se è il primo attacco di tutta la squadra sul mostro, +30%.
+- **Sorpresa**: il primo colpo in assoluto che il mostro riceve fa +30% di danno (non cambia la difesa).
+- La difesa del mostro non scende mai sotto zero: con [Attacco perforante](../abilita/attacco-perforante.md) al livello 3 o più il 1° colpo può ignorarla del tutto.
 - Finché usi la Lancia, i contrattacchi del mostro fanno il 7% di danni in meno.
-- [Attacco perforante](../abilita/attacco-perforante.md) abbassa ancora la difesa del mostro.""",
+""",
  7: """Ogni colpo vale **×1,5**; lo **spirito** cresce durante la caccia e il terzo colpo sfrutta la squadra.
 
 | Colpo del giro | Effetto |
