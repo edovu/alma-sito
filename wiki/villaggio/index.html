@@ -11794,22 +11794,30 @@
 
 
 <h1 id="villaggio">Villaggio<a class="headerlink" href="#villaggio" title="Permanent link">&para;</a></h1>
-<p>Il villaggio è della <strong>gilda</strong>: i cacciatori lo fanno crescere <strong>donando materiali</strong>. Ci sono <strong>6 edifici</strong>, ognuno dal livello 0 al <strong>10</strong>. Stato e donazioni da <code>/villaggio</code> o dal bottone <strong>Villaggio</strong> della Bacheca.</p>
+<p>Il villaggio è della <strong>gilda</strong>: i cacciatori lo fanno crescere <strong>donando materiali</strong>. Ci sono <strong>6 edifici</strong>, ognuno dal livello 0 al <strong>10</strong> (l'Esca invece conta le esche pronte, fino a 10). Stato e donazioni da <code>/villaggio</code> o dal bottone <strong>Villaggio</strong> della Bacheca.</p>
 <h2 id="regole">Regole<a class="headerlink" href="#regole" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Ogni livello chiede <strong>3 materiali</strong>: due dei mostri legati all'edificio e uno di fattoria, miniera o insetti.</li>
 <li>Un solo giocatore non può donare più di <strong>un terzo circa</strong> di ogni materiale: per ogni livello servono <strong>almeno 3 cacciatori</strong> che donano.</li>
 <li><strong>Nessun edificio può superare il livello del Capo</strong>: prima si alza il Capo, poi gli altri.</li>
-<li>Quando tutti i materiali sono stati donati, la costruzione dura <strong>8 ore</strong>. Si costruisce <strong>un edificio alla volta</strong>.</li>
+<li>Quando tutti i materiali sono stati donati, l'edificio è pronto dopo <strong>2 ore</strong>. Si costruisce <strong>un edificio alla volta</strong>.</li>
+<li>Un edificio costruito <strong>non torna mai al livello 0</strong>: un raid perso lo può far scendere al massimo fino al livello 1.</li>
+<li>L'<strong>Esca</strong> fa eccezione: costo fisso e basso, pronta subito, senza limite per giocatore (basta uno), anche mentre un altro edificio è in costruzione e qualunque sia il livello del Capo.</li>
 <li>I materiali richiesti seguono la crescita della gilda: i primi livelli chiedono materiali comuni dei primi cicli, gli ultimi materiali rari dei cicli avanzati.</li>
 </ul>
 <h2 id="raid">Raid<a class="headerlink" href="#raid" title="Permanent link">&para;</a></h2>
-<p>Con il Capo almeno al livello 1, ogni tanto un mostro <strong>attacca il villaggio</strong> (tra le 7 e le 22, ogni 5-8 ore, solo se qualcuno ha giocato da poco).</p>
+<p>Con il Capo almeno al livello 1, ogni tanto un mostro <strong>attacca il villaggio</strong>: tra le <strong>7 e le 23</strong>, da 5 a 8 ore dopo la fine del raid precedente, e solo se qualcuno ha attaccato o fatto una ricerca negli ultimi 15 minuti. Se la pausa finisce di notte, il raid parte la mattina, subito dopo il primo mostro ucciso.</p>
 <ul>
 <li>Il bottone <strong>Difendi</strong> dà un colpo a testa per raid.</li>
 <li>Il danno di ogni colpo è il tuo livello diviso 50 (minimo 1) più il livello del <strong>Fabbro</strong>.</li>
-<li>Il raid dura 20 minuti più 2 minuti per ogni livello delle <strong>Barriere</strong>.</li>
-<li>Se il mostro non viene sconfitto in tempo, un edificio scende di un livello (di solito l'<strong>Esca</strong>), salvo una piccola possibilità che il mostro se ne vada senza fare danni.</li>
+<li>La vita del mostro dipende dal livello del <strong>Capo</strong>: 3 al 1, 6 al 2, 10 al 3, 15 al 4, 20 al 5, 25 al 6, 30 al 7, 40 al 8, 55 al 9, 70 al 10.</li>
+<li>Il raid dura <strong>1 ora</strong> più 2 minuti per ogni livello delle <strong>Barriere</strong>.</li>
+<li>Se il mostro non viene sconfitto in tempo:<ol>
+<li><strong>15%</strong> di probabilità che se ne vada senza fare danni;</li>
+<li>altrimenti, se c'è un'<strong>esca</strong> pronta, para l'attacco e viene distrutta;</li>
+<li>altrimenti un edificio a caso tra quelli di livello 2 o più perde un livello (se sono tutti al livello 1, nessun danno).</li>
+</ol>
+</li>
 </ul>
 <h2 id="edifici">Edifici<a class="headerlink" href="#edifici" title="Permanent link">&para;</a></h2>
 <table>
@@ -11830,7 +11838,7 @@
 </tr>
 <tr>
 <td><a href="#barriere">Barriere</a></td>
-<td>Ogni livello allunga il raid di 2 minuti (la base è 20 minuti), così c'è più tempo per difendersi.</td>
+<td>Ogni livello allunga il raid di 2 minuti (la base è 1 ora), così c'è più tempo per difendersi.</td>
 </tr>
 <tr>
 <td><a href="#miniera">Miniera</a></td>
@@ -11842,7 +11850,7 @@
 </tr>
 <tr>
 <td><a href="#esca">Esca</a></td>
-<td>Attira i danni dei raid: se un raid non viene respinto, a perdere un livello è quasi sempre l'Esca invece degli altri edifici, tanto più quanto è alta.</td>
+<td>Non ha livelli: si costruiscono <strong>esche</strong>, fino a <strong>10 pronte</strong>. Se un raid non viene respinto, il mostro si avventa su un'esca: l'attacco è parato del tutto e l'esca viene distrutta.</td>
 </tr>
 </tbody>
 </table>
@@ -11859,52 +11867,52 @@
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="../mostri/001-giaprey/">Giaprey: Scaglia</a> ×72<br><a href="../mostri/016-grande-insetto-tuono/">Grande Insetto Tuono: Ala</a> ×60<br><a href="../oggetti/risorse/">Pianta da linfa</a> ×40</td>
+<td><a href="../mostri/001-giaprey/">Giaprey: Scaglia</a> ×65<br><a href="../mostri/016-grande-insetto-tuono/">Grande Insetto Tuono: Ala</a> ×54<br><a href="../oggetti/risorse/">Pianta da linfa</a> ×36</td>
 <td>1</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="../mostri/012-hornetaur/">Hornetaur: Carapace</a> ×190<br><a href="../mostri/013-ceanataur/">Ceanataur: Corazza</a> ×160<br><a href="../oggetti/risorse/">Dosbiscus</a> ×70</td>
+<td><a href="../mostri/012-hornetaur/">Hornetaur: Carapace</a> ×163<br><a href="../mostri/013-ceanataur/">Ceanataur: Corazza</a> ×137<br><a href="../oggetti/risorse/">Dosbiscus</a> ×60</td>
 <td>2</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="../mostri/017-velocidrome/">Velocidrome: Scaglia</a> ×410<br><a href="../mostri/022-yian-kut-ku/">Yian Kut-Ku: Scaglia</a> ×430<br><a href="../oggetti/risorse/">Erba lunare</a> ×100</td>
+<td><a href="../mostri/017-velocidrome/">Velocidrome: Scaglia</a> ×333<br><a href="../mostri/022-yian-kut-ku/">Yian Kut-Ku: Scaglia</a> ×349<br><a href="../oggetti/risorse/">Erba lunare</a> ×81</td>
 <td>4</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="../mostri/039-rathian/">Rathian: Punta</a> ×570<br><a href="../mostri/049-rathalos/">Rathalos: Scaglia</a> ×590<br><a href="../oggetti/risorse/">Fungo dorato</a> ×130</td>
+<td><a href="../mostri/039-rathian/">Rathian: Punta</a> ×437<br><a href="../mostri/049-rathalos/">Rathalos: Scaglia</a> ×452<br><a href="../oggetti/risorse/">Fungo dorato</a> ×100</td>
 <td>5</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="../mostri/043-tigrex/">Tigrex: Zanna</a> ×910<br><a href="../mostri/053-nargacuga/">Nargacuga: Zanna</a> ×950<br><a href="../oggetti/risorse/">Fiore del drago</a> ×160</td>
+<td><a href="../mostri/043-tigrex/">Tigrex: Zanna</a> ×657<br><a href="../mostri/053-nargacuga/">Nargacuga: Zanna</a> ×686<br><a href="../oggetti/risorse/">Fiore del drago</a> ×116</td>
 <td>7</td>
 </tr>
 <tr>
 <td>6</td>
-<td><a href="../mostri/049-rathalos/">Rathalos: Gemma</a> ×960<br><a href="../mostri/055-teostra/">Teostra: Criniera</a> ×1.070<br><a href="../oggetti/risorse/">Radice antica</a> ×190</td>
+<td><a href="../mostri/049-rathalos/">Rathalos: Gemma</a> ×651<br><a href="../mostri/055-teostra/">Teostra: Criniera</a> ×725<br><a href="../oggetti/risorse/">Radice antica</a> ×129</td>
 <td>9</td>
 </tr>
 <tr>
 <td>7</td>
-<td><a href="../mostri/061-diablos/">Diablos: Gemma</a> ×1.240<br><a href="../mostri/069-rathalos-azzurro/">Rathalos azzurro: Corazza</a> ×1.380<br><a href="../oggetti/risorse/">Loto celeste</a> ×220</td>
+<td><a href="../mostri/061-diablos/">Diablos: Gemma</a> ×785<br><a href="../mostri/069-rathalos-azzurro/">Rathalos azzurro: Corazza</a> ×874<br><a href="../oggetti/risorse/">Loto celeste</a> ×139</td>
 <td>11</td>
 </tr>
 <tr>
 <td>8</td>
-<td><a href="../mostri/085-deviljho/">Deviljho: Gemma</a> ×1.530<br><a href="../mostri/087-rathalos-argentato/">Rathalos argentato: Corazza</a> ×1.700<br><a href="../oggetti/risorse/">Loto celeste</a> ×250</td>
+<td><a href="../mostri/085-deviljho/">Deviljho: Gemma</a> ×901<br><a href="../mostri/087-rathalos-argentato/">Rathalos argentato: Corazza</a> ×1.001<br><a href="../oggetti/risorse/">Loto celeste</a> ×147</td>
 <td>13</td>
 </tr>
 <tr>
 <td>9</td>
-<td><a href="../mostri/094-alatreon/">Alatreon: Gemma</a> ×1.820<br><a href="../mostri/089-akantor/">Akantor: Mascella</a> ×2.020<br><a href="../oggetti/risorse/">Loto celeste</a> ×280</td>
+<td><a href="../mostri/094-alatreon/">Alatreon: Gemma</a> ×991<br><a href="../mostri/089-akantor/">Akantor: Mascella</a> ×1.100<br><a href="../oggetti/risorse/">Loto celeste</a> ×152</td>
 <td>15</td>
 </tr>
 <tr>
 <td>10</td>
-<td><a href="../mostri/098-fatalis/">Fatalis: Gemma</a> ×2.100<br><a href="../mostri/100-fatalis-bianco/">Fatalis bianco: Mantello</a> ×2.330<br><a href="../oggetti/risorse/">Fiore eterno</a> ×310</td>
+<td><a href="../mostri/098-fatalis/">Fatalis: Gemma</a> ×1.050<br><a href="../mostri/100-fatalis-bianco/">Fatalis bianco: Mantello</a> ×1.165<br><a href="../oggetti/risorse/">Fiore eterno</a> ×155</td>
 <td>17</td>
 </tr>
 </tbody>
@@ -11922,58 +11930,58 @@
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="../mostri/008-hermitaur/">Hermitaur: Corazza</a> ×72<br><a href="../mostri/002-bullfango/">Bullfango: Pelle</a> ×60<br><a href="../oggetti/risorse/">Cristallo terra</a> ×40</td>
+<td><a href="../mostri/008-hermitaur/">Hermitaur: Corazza</a> ×65<br><a href="../mostri/002-bullfango/">Bullfango: Pelle</a> ×54<br><a href="../oggetti/risorse/">Cristallo terra</a> ×36</td>
 <td>1</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="../mostri/022-yian-kut-ku/">Yian Kut-Ku: Scaglia</a> ×190<br><a href="../mostri/023-barroth/">Barroth: Guscio</a> ×160<br><a href="../oggetti/risorse/">Minerale di machalite</a> ×70</td>
+<td><a href="../mostri/022-yian-kut-ku/">Yian Kut-Ku: Scaglia</a> ×163<br><a href="../mostri/023-barroth/">Barroth: Guscio</a> ×137<br><a href="../oggetti/risorse/">Minerale di machalite</a> ×60</td>
 <td>2</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="../mostri/028-daimyo-hermitaur/">Daimyo Hermitaur: Chela</a> ×410<br><a href="../mostri/032-tetsucabra/">Tetsucabra: Pelle</a> ×430<br><a href="../oggetti/risorse/">Minerale di meldspar</a> ×100</td>
+<td><a href="../mostri/028-daimyo-hermitaur/">Daimyo Hermitaur: Chela</a> ×333<br><a href="../mostri/032-tetsucabra/">Tetsucabra: Pelle</a> ×349<br><a href="../oggetti/risorse/">Minerale di meldspar</a> ×81</td>
 <td>4</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="../mostri/045-basarios/">Basarios: Carapace</a> ×570<br><a href="../mostri/048-lavasioth/">Lavasioth: Scaglia</a> ×590<br><a href="../oggetti/risorse/">Minerale di eltalite</a> ×130</td>
+<td><a href="../mostri/045-basarios/">Basarios: Carapace</a> ×437<br><a href="../mostri/048-lavasioth/">Lavasioth: Scaglia</a> ×452<br><a href="../oggetti/risorse/">Minerale di eltalite</a> ×100</td>
 <td>5</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="../mostri/054-agnaktor/">Agnaktor: Corazza</a> ×910<br><a href="../mostri/064-gravios/">Gravios: Guscio</a> ×950<br><a href="../oggetti/risorse/">Minerale di firestone</a> ×160</td>
+<td><a href="../mostri/054-agnaktor/">Agnaktor: Corazza</a> ×657<br><a href="../mostri/064-gravios/">Gravios: Guscio</a> ×686<br><a href="../oggetti/risorse/">Minerale di firestone</a> ×116</td>
 <td>7</td>
 </tr>
 <tr>
 <td>6</td>
-<td><a href="../mostri/059-glavenus/">Glavenus: Gemma</a> ×960<br><a href="../mostri/082-brachydios/">Brachydios: Melma</a> ×1.070<br><a href="../oggetti/risorse/">Minerale di ultimas</a> ×190</td>
+<td><a href="../mostri/059-glavenus/">Glavenus: Gemma</a> ×651<br><a href="../mostri/082-brachydios/">Brachydios: Melma</a> ×725<br><a href="../oggetti/risorse/">Minerale di ultimas</a> ×129</td>
 <td>9</td>
 </tr>
 <tr>
 <td>7</td>
-<td><a href="../mostri/064-gravios/">Gravios: Gemma</a> ×1.240<br><a href="../mostri/081-gravios-nero/">Gravios nero: Midollo</a> ×1.380<br><a href="../oggetti/risorse/">Minerale di ultimas</a> ×220</td>
+<td><a href="../mostri/064-gravios/">Gravios: Gemma</a> ×785<br><a href="../mostri/081-gravios-nero/">Gravios nero: Midollo</a> ×874<br><a href="../oggetti/risorse/">Minerale di ultimas</a> ×139</td>
 <td>11</td>
 </tr>
 <tr>
 <td>8</td>
-<td><a href="../mostri/082-brachydios/">Brachydios: Gemma</a> ×1.530<br><a href="../mostri/089-akantor/">Akantor: Mascella</a> ×1.700<br><a href="../oggetti/risorse/">Cristallo dell'aurora</a> ×250</td>
+<td><a href="../mostri/082-brachydios/">Brachydios: Gemma</a> ×901<br><a href="../mostri/089-akantor/">Akantor: Mascella</a> ×1.001<br><a href="../oggetti/risorse/">Cristallo dell'aurora</a> ×147</td>
 <td>13</td>
 </tr>
 <tr>
 <td>9</td>
-<td><a href="../mostri/089-akantor/">Akantor: Gemma</a> ×1.820<br><a href="../mostri/095-lao-shan-lung/">Lao-Shan Lung: Roccia</a> ×2.020<br><a href="../oggetti/risorse/">Cristallo dell'aurora</a> ×280</td>
+<td><a href="../mostri/089-akantor/">Akantor: Gemma</a> ×991<br><a href="../mostri/095-lao-shan-lung/">Lao-Shan Lung: Roccia</a> ×1.100<br><a href="../oggetti/risorse/">Cristallo dell'aurora</a> ×152</td>
 <td>15</td>
 </tr>
 <tr>
 <td>10</td>
-<td><a href="../mostri/095-lao-shan-lung/">Lao-Shan Lung: Gemma</a> ×2.100<br><a href="../mostri/099-fatalis-cremisi/">Fatalis cremisi: Corno</a> ×2.330<br><a href="../oggetti/risorse/">Cristallo dell'aurora</a> ×310</td>
+<td><a href="../mostri/095-lao-shan-lung/">Lao-Shan Lung: Gemma</a> ×1.050<br><a href="../mostri/099-fatalis-cremisi/">Fatalis cremisi: Corno</a> ×1.165<br><a href="../oggetti/risorse/">Cristallo dell'aurora</a> ×155</td>
 <td>17</td>
 </tr>
 </tbody>
 </table>
 <h2 id="barriere">Barriere<a class="headerlink" href="#barriere" title="Permanent link">&para;</a></h2>
-<p>Ogni livello allunga il raid di 2 minuti (la base è 20 minuti), così c'è più tempo per difendersi.</p>
+<p>Ogni livello allunga il raid di 2 minuti (la base è 1 ora), così c'è più tempo per difendersi.</p>
 <table>
 <thead>
 <tr>
@@ -11985,52 +11993,52 @@
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="../mostri/004-genprey/">Genprey: Scaglia</a> ×72<br><a href="../mostri/010-remobra/">Remobra: Pelle</a> ×60<br><a href="../oggetti/risorse/">Cristallo terra</a> ×40</td>
+<td><a href="../mostri/004-genprey/">Genprey: Scaglia</a> ×65<br><a href="../mostri/010-remobra/">Remobra: Pelle</a> ×54<br><a href="../oggetti/risorse/">Cristallo terra</a> ×36</td>
 <td>1</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="../mostri/013-ceanataur/">Ceanataur: Corazza</a> ×190<br><a href="../mostri/023-barroth/">Barroth: Guscio</a> ×160<br><a href="../oggetti/risorse/">Minerale di machalite</a> ×70</td>
+<td><a href="../mostri/013-ceanataur/">Ceanataur: Corazza</a> ×163<br><a href="../mostri/023-barroth/">Barroth: Guscio</a> ×137<br><a href="../oggetti/risorse/">Minerale di machalite</a> ×60</td>
 <td>2</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="../mostri/031-shogun-ceanataur/">Shogun Ceanataur: Lama</a> ×410<br><a href="../mostri/028-daimyo-hermitaur/">Daimyo Hermitaur: Guscio</a> ×430<br><a href="../oggetti/risorse/">Minerale di meldspar</a> ×100</td>
+<td><a href="../mostri/031-shogun-ceanataur/">Shogun Ceanataur: Lama</a> ×333<br><a href="../mostri/028-daimyo-hermitaur/">Daimyo Hermitaur: Guscio</a> ×349<br><a href="../oggetti/risorse/">Minerale di meldspar</a> ×81</td>
 <td>4</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="../mostri/052-daimyo-hermitaur-prugna/">Daimyo Hermitaur prugna: Corazza</a> ×570<br><a href="../mostri/045-basarios/">Basarios: Guscio</a> ×590<br><a href="../oggetti/risorse/">Minerale di eltalite</a> ×130</td>
+<td><a href="../mostri/052-daimyo-hermitaur-prugna/">Daimyo Hermitaur prugna: Corazza</a> ×437<br><a href="../mostri/045-basarios/">Basarios: Guscio</a> ×452<br><a href="../oggetti/risorse/">Minerale di eltalite</a> ×100</td>
 <td>5</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="../mostri/056-gammoth/">Gammoth: Zanna</a> ×910<br><a href="../mostri/070-shogun-ceanataur-terra/">Shogun Ceanataur terra: Guscio</a> ×950<br><a href="../oggetti/risorse/">Minerale di firestone</a> ×160</td>
+<td><a href="../mostri/056-gammoth/">Gammoth: Zanna</a> ×657<br><a href="../mostri/070-shogun-ceanataur-terra/">Shogun Ceanataur terra: Guscio</a> ×686<br><a href="../oggetti/risorse/">Minerale di firestone</a> ×116</td>
 <td>7</td>
 </tr>
 <tr>
 <td>6</td>
-<td><a href="../mostri/070-shogun-ceanataur-terra/">Shogun Ceanataur terra: Gemma</a> ×960<br><a href="../mostri/080-uragaan/">Uragaan: Mento</a> ×1.070<br><a href="../oggetti/risorse/">Minerale di ultimas</a> ×190</td>
+<td><a href="../mostri/070-shogun-ceanataur-terra/">Shogun Ceanataur terra: Gemma</a> ×651<br><a href="../mostri/080-uragaan/">Uragaan: Mento</a> ×725<br><a href="../oggetti/risorse/">Minerale di ultimas</a> ×129</td>
 <td>9</td>
 </tr>
 <tr>
 <td>7</td>
-<td><a href="../mostri/080-uragaan/">Uragaan: Gemma</a> ×1.240<br><a href="../mostri/064-gravios/">Gravios: Carapace</a> ×1.380<br><a href="../oggetti/risorse/">Minerale di ultimas</a> ×220</td>
+<td><a href="../mostri/080-uragaan/">Uragaan: Gemma</a> ×785<br><a href="../mostri/064-gravios/">Gravios: Carapace</a> ×874<br><a href="../oggetti/risorse/">Minerale di ultimas</a> ×139</td>
 <td>11</td>
 </tr>
 <tr>
 <td>8</td>
-<td><a href="../mostri/081-gravios-nero/">Gravios nero: Gemma</a> ×1.530<br><a href="../mostri/091-ukanlos/">Ukanlos: Zanna</a> ×1.700<br><a href="../oggetti/risorse/">Cristallo dell'aurora</a> ×250</td>
+<td><a href="../mostri/081-gravios-nero/">Gravios nero: Gemma</a> ×901<br><a href="../mostri/091-ukanlos/">Ukanlos: Zanna</a> ×1.001<br><a href="../oggetti/risorse/">Cristallo dell'aurora</a> ×147</td>
 <td>13</td>
 </tr>
 <tr>
 <td>9</td>
-<td><a href="../mostri/091-ukanlos/">Ukanlos: Gemma</a> ×1.820<br><a href="../mostri/097-shen-gaoren/">Shen Gaoren: Corazza</a> ×2.020<br><a href="../oggetti/risorse/">Cristallo dell'aurora</a> ×280</td>
+<td><a href="../mostri/091-ukanlos/">Ukanlos: Gemma</a> ×991<br><a href="../mostri/097-shen-gaoren/">Shen Gaoren: Corazza</a> ×1.100<br><a href="../oggetti/risorse/">Cristallo dell'aurora</a> ×152</td>
 <td>15</td>
 </tr>
 <tr>
 <td>10</td>
-<td><a href="../mostri/097-shen-gaoren/">Shen Gaoren: Gemma</a> ×2.100<br><a href="../mostri/095-lao-shan-lung/">Lao-Shan Lung: Roccia</a> ×2.330<br><a href="../oggetti/risorse/">Cristallo dell'aurora</a> ×310</td>
+<td><a href="../mostri/097-shen-gaoren/">Shen Gaoren: Gemma</a> ×1.050<br><a href="../mostri/095-lao-shan-lung/">Lao-Shan Lung: Roccia</a> ×1.165<br><a href="../oggetti/risorse/">Cristallo dell'aurora</a> ×155</td>
 <td>17</td>
 </tr>
 </tbody>
@@ -12048,52 +12056,52 @@
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="../mostri/005-blango/">Blango: Pelliccia</a> ×72<br><a href="../mostri/013-ceanataur/">Ceanataur: Corazza</a> ×60<br><a href="../oggetti/risorse/">Cristallo terra</a> ×40</td>
+<td><a href="../mostri/005-blango/">Blango: Pelliccia</a> ×65<br><a href="../mostri/013-ceanataur/">Ceanataur: Corazza</a> ×54<br><a href="../oggetti/risorse/">Cristallo terra</a> ×36</td>
 <td>1</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="../mostri/008-hermitaur/">Hermitaur: Corazza</a> ×190<br><a href="../mostri/023-barroth/">Barroth: Guscio</a> ×160<br><a href="../oggetti/risorse/">Minerale di machalite</a> ×70</td>
+<td><a href="../mostri/008-hermitaur/">Hermitaur: Corazza</a> ×163<br><a href="../mostri/023-barroth/">Barroth: Guscio</a> ×137<br><a href="../oggetti/risorse/">Minerale di machalite</a> ×60</td>
 <td>2</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="../mostri/045-basarios/">Basarios: Carapace</a> ×410<br><a href="../mostri/028-daimyo-hermitaur/">Daimyo Hermitaur: Guscio</a> ×430<br><a href="../oggetti/risorse/">Minerale di meldspar</a> ×100</td>
+<td><a href="../mostri/045-basarios/">Basarios: Carapace</a> ×333<br><a href="../mostri/028-daimyo-hermitaur/">Daimyo Hermitaur: Guscio</a> ×349<br><a href="../oggetti/risorse/">Minerale di meldspar</a> ×81</td>
 <td>4</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="../mostri/048-lavasioth/">Lavasioth: Corazza</a> ×570<br><a href="../mostri/064-gravios/">Gravios: Guscio</a> ×590<br><a href="../oggetti/risorse/">Minerale di eltalite</a> ×130</td>
+<td><a href="../mostri/048-lavasioth/">Lavasioth: Corazza</a> ×437<br><a href="../mostri/064-gravios/">Gravios: Guscio</a> ×452<br><a href="../oggetti/risorse/">Minerale di eltalite</a> ×100</td>
 <td>5</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="../mostri/064-gravios/">Gravios: Carapace</a> ×910<br><a href="../mostri/080-uragaan/">Uragaan: Scaglia</a> ×950<br><a href="../oggetti/risorse/">Minerale di firestone</a> ×160</td>
+<td><a href="../mostri/064-gravios/">Gravios: Carapace</a> ×657<br><a href="../mostri/080-uragaan/">Uragaan: Scaglia</a> ×686<br><a href="../oggetti/risorse/">Minerale di firestone</a> ×116</td>
 <td>7</td>
 </tr>
 <tr>
 <td>6</td>
-<td><a href="../mostri/080-uragaan/">Uragaan: Gemma</a> ×960<br><a href="../mostri/081-gravios-nero/">Gravios nero: Midollo</a> ×1.070<br><a href="../oggetti/risorse/">Minerale di ultimas</a> ×190</td>
+<td><a href="../mostri/080-uragaan/">Uragaan: Gemma</a> ×651<br><a href="../mostri/081-gravios-nero/">Gravios nero: Midollo</a> ×725<br><a href="../oggetti/risorse/">Minerale di ultimas</a> ×129</td>
 <td>9</td>
 </tr>
 <tr>
 <td>7</td>
-<td><a href="../mostri/081-gravios-nero/">Gravios nero: Gemma</a> ×1.240<br><a href="../mostri/082-brachydios/">Brachydios: Melma</a> ×1.380<br><a href="../oggetti/risorse/">Minerale di ultimas</a> ×220</td>
+<td><a href="../mostri/081-gravios-nero/">Gravios nero: Gemma</a> ×785<br><a href="../mostri/082-brachydios/">Brachydios: Melma</a> ×874<br><a href="../oggetti/risorse/">Minerale di ultimas</a> ×139</td>
 <td>11</td>
 </tr>
 <tr>
 <td>8</td>
-<td><a href="../mostri/082-brachydios/">Brachydios: Gemma</a> ×1.530<br><a href="../mostri/089-akantor/">Akantor: Mascella</a> ×1.700<br><a href="../oggetti/risorse/">Cristallo dell'aurora</a> ×250</td>
+<td><a href="../mostri/082-brachydios/">Brachydios: Gemma</a> ×901<br><a href="../mostri/089-akantor/">Akantor: Mascella</a> ×1.001<br><a href="../oggetti/risorse/">Cristallo dell'aurora</a> ×147</td>
 <td>13</td>
 </tr>
 <tr>
 <td>9</td>
-<td><a href="../mostri/089-akantor/">Akantor: Gemma</a> ×1.820<br><a href="../mostri/091-ukanlos/">Ukanlos: Zanna</a> ×2.020<br><a href="../oggetti/risorse/">Cristallo dell'aurora</a> ×280</td>
+<td><a href="../mostri/089-akantor/">Akantor: Gemma</a> ×991<br><a href="../mostri/091-ukanlos/">Ukanlos: Zanna</a> ×1.100<br><a href="../oggetti/risorse/">Cristallo dell'aurora</a> ×152</td>
 <td>15</td>
 </tr>
 <tr>
 <td>10</td>
-<td><a href="../mostri/091-ukanlos/">Ukanlos: Gemma</a> ×2.100<br><a href="../mostri/095-lao-shan-lung/">Lao-Shan Lung: Roccia</a> ×2.330<br><a href="../oggetti/risorse/">Cristallo dell'aurora</a> ×310</td>
+<td><a href="../mostri/091-ukanlos/">Ukanlos: Gemma</a> ×1.050<br><a href="../mostri/095-lao-shan-lung/">Lao-Shan Lung: Roccia</a> ×1.165<br><a href="../oggetti/risorse/">Cristallo dell'aurora</a> ×155</td>
 <td>17</td>
 </tr>
 </tbody>
@@ -12111,119 +12119,59 @@
 <tbody>
 <tr>
 <td>1</td>
-<td><a href="../mostri/002-bullfango/">Bullfango: Pelle</a> ×72<br><a href="../mostri/007-vespoid/">Vespoid: Ala</a> ×60<br><a href="../oggetti/risorse/">Pianta da linfa</a> ×40</td>
+<td><a href="../mostri/002-bullfango/">Bullfango: Pelle</a> ×65<br><a href="../mostri/007-vespoid/">Vespoid: Ala</a> ×54<br><a href="../oggetti/risorse/">Pianta da linfa</a> ×36</td>
 <td>1</td>
 </tr>
 <tr>
 <td>2</td>
-<td><a href="../mostri/018-bulldrome/">Bulldrome: Zanna</a> ×190<br><a href="../mostri/026-congalala/">Congalala: Artiglio</a> ×160<br><a href="../oggetti/risorse/">Dosbiscus</a> ×70</td>
+<td><a href="../mostri/018-bulldrome/">Bulldrome: Zanna</a> ×163<br><a href="../mostri/026-congalala/">Congalala: Artiglio</a> ×137<br><a href="../oggetti/risorse/">Dosbiscus</a> ×60</td>
 <td>2</td>
 </tr>
 <tr>
 <td>3</td>
-<td><a href="../mostri/026-congalala/">Congalala: Pelliccia</a> ×410<br><a href="../mostri/034-qurupeco/">Qurupeco: Piuma</a> ×430<br><a href="../oggetti/risorse/">Erba lunare</a> ×100</td>
+<td><a href="../mostri/026-congalala/">Congalala: Pelliccia</a> ×333<br><a href="../mostri/034-qurupeco/">Qurupeco: Piuma</a> ×349<br><a href="../oggetti/risorse/">Erba lunare</a> ×81</td>
 <td>4</td>
 </tr>
 <tr>
 <td>4</td>
-<td><a href="../mostri/034-qurupeco/">Qurupeco: Sacca</a> ×570<br><a href="../mostri/051-gypceros-porpora/">Gypceros porpora: Pelle</a> ×590<br><a href="../oggetti/risorse/">Fungo dorato</a> ×130</td>
+<td><a href="../mostri/034-qurupeco/">Qurupeco: Sacca</a> ×437<br><a href="../mostri/051-gypceros-porpora/">Gypceros porpora: Pelle</a> ×452<br><a href="../oggetti/risorse/">Fungo dorato</a> ×100</td>
 <td>5</td>
 </tr>
 <tr>
 <td>5</td>
-<td><a href="../mostri/051-gypceros-porpora/">Gypceros porpora: Cresta</a> ×910<br><a href="../mostri/071-congalala-smeraldo/">Congalala smeraldo: Pelliccia</a> ×950<br><a href="../oggetti/risorse/">Fiore del drago</a> ×160</td>
+<td><a href="../mostri/051-gypceros-porpora/">Gypceros porpora: Cresta</a> ×657<br><a href="../mostri/071-congalala-smeraldo/">Congalala smeraldo: Pelliccia</a> ×686<br><a href="../oggetti/risorse/">Fiore del drago</a> ×116</td>
 <td>7</td>
 </tr>
 <tr>
 <td>6</td>
-<td><a href="../mostri/071-congalala-smeraldo/">Congalala smeraldo: Gemma</a> ×960<br><a href="../mostri/084-rathian-dorata/">Rathian dorata: Ala</a> ×1.070<br><a href="../oggetti/risorse/">Radice antica</a> ×190</td>
+<td><a href="../mostri/071-congalala-smeraldo/">Congalala smeraldo: Gemma</a> ×651<br><a href="../mostri/084-rathian-dorata/">Rathian dorata: Ala</a> ×725<br><a href="../oggetti/risorse/">Radice antica</a> ×129</td>
 <td>9</td>
 </tr>
 <tr>
 <td>7</td>
-<td><a href="../mostri/066-khezu-rosso/">Khezu rosso: Gemma</a> ×1.240<br><a href="../mostri/084-rathian-dorata/">Rathian dorata: Ala</a> ×1.380<br><a href="../oggetti/risorse/">Loto celeste</a> ×220</td>
+<td><a href="../mostri/066-khezu-rosso/">Khezu rosso: Gemma</a> ×785<br><a href="../mostri/084-rathian-dorata/">Rathian dorata: Ala</a> ×874<br><a href="../oggetti/risorse/">Loto celeste</a> ×139</td>
 <td>11</td>
 </tr>
 <tr>
 <td>8</td>
-<td><a href="../mostri/084-rathian-dorata/">Rathian dorata: Gemma</a> ×1.530<br><a href="../mostri/086-amatsu/">Amatsu: Pleura</a> ×1.700<br><a href="../oggetti/risorse/">Loto celeste</a> ×250</td>
+<td><a href="../mostri/084-rathian-dorata/">Rathian dorata: Gemma</a> ×901<br><a href="../mostri/086-amatsu/">Amatsu: Pleura</a> ×1.001<br><a href="../oggetti/risorse/">Loto celeste</a> ×147</td>
 <td>13</td>
 </tr>
 <tr>
 <td>9</td>
-<td><a href="../mostri/086-amatsu/">Amatsu: Gemma</a> ×1.820<br><a href="../mostri/092-shagaru-magala/">Shagaru Magala: Mantello</a> ×2.020<br><a href="../oggetti/risorse/">Loto celeste</a> ×280</td>
+<td><a href="../mostri/086-amatsu/">Amatsu: Gemma</a> ×991<br><a href="../mostri/092-shagaru-magala/">Shagaru Magala: Mantello</a> ×1.100<br><a href="../oggetti/risorse/">Loto celeste</a> ×152</td>
 <td>15</td>
 </tr>
 <tr>
 <td>10</td>
-<td><a href="../mostri/092-shagaru-magala/">Shagaru Magala: Gemma</a> ×2.100<br><a href="../mostri/099-fatalis-cremisi/">Fatalis cremisi: Corno</a> ×2.330<br><a href="../oggetti/risorse/">Fiore eterno</a> ×310</td>
+<td><a href="../mostri/092-shagaru-magala/">Shagaru Magala: Gemma</a> ×1.050<br><a href="../mostri/099-fatalis-cremisi/">Fatalis cremisi: Corno</a> ×1.165<br><a href="../oggetti/risorse/">Fiore eterno</a> ×155</td>
 <td>17</td>
 </tr>
 </tbody>
 </table>
 <h2 id="esca">Esca<a class="headerlink" href="#esca" title="Permanent link">&para;</a></h2>
-<p>Attira i danni dei raid: se un raid non viene respinto, a perdere un livello è quasi sempre l'Esca invece degli altri edifici, tanto più quanto è alta.</p>
-<table>
-<thead>
-<tr>
-<th>Livello</th>
-<th>Materiali da donare (totale della gilda)</th>
-<th>Ciclo indicativo</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1</td>
-<td><a href="../mostri/019-re-shakalaka/">Re Shakalaka: Piuma</a> ×72<br><a href="../mostri/025-gypceros/">Gypceros: Pelle</a> ×60<br><a href="../oggetti/risorse/">Insetto ercole</a> ×40</td>
-<td>1</td>
-</tr>
-<tr>
-<td>2</td>
-<td><a href="../mostri/024-regina-vespoid/">Regina Vespoid: Carapace</a> ×190<br><a href="../mostri/030-hypnocatrice/">Hypnocatrice: Becco</a> ×160<br><a href="../oggetti/risorse/">Mosca corno</a> ×70</td>
-<td>2</td>
-</tr>
-<tr>
-<td>3</td>
-<td><a href="../mostri/037-nerscylla/">Nerscylla: Seta</a> ×410<br><a href="../mostri/047-malfestio/">Malfestio: Becco</a> ×430<br><a href="../oggetti/risorse/">Insetto drago</a> ×100</td>
-<td>4</td>
-</tr>
-<tr>
-<td>4</td>
-<td><a href="../mostri/047-malfestio/">Malfestio: Piuma</a> ×570<br><a href="../mostri/065-chameleos/">Chameleos: Pelle</a> ×590<br><a href="../oggetti/risorse/">Insetto drago</a> ×130</td>
-<td>5</td>
-</tr>
-<tr>
-<td>5</td>
-<td><a href="../mostri/065-chameleos/">Chameleos: Coda</a> ×910<br><a href="../mostri/067-najarala/">Najarala: Pelle</a> ×950<br><a href="../oggetti/risorse/">Insetto drago</a> ×160</td>
-<td>7</td>
-</tr>
-<tr>
-<td>6</td>
-<td><a href="../mostri/067-najarala/">Najarala: Gemma</a> ×960<br><a href="../mostri/074-gore-magala/">Gore Magala: Corno</a> ×1.070<br><a href="../oggetti/risorse/">Insetto drago</a> ×190</td>
-<td>9</td>
-</tr>
-<tr>
-<td>7</td>
-<td><a href="../mostri/074-gore-magala/">Gore Magala: Gemma</a> ×1.240<br><a href="../mostri/078-valstrax/">Valstrax: Scaglia</a> ×1.380<br><a href="../oggetti/risorse/">Insetto drago</a> ×220</td>
-<td>11</td>
-</tr>
-<tr>
-<td>8</td>
-<td><a href="../mostri/078-valstrax/">Valstrax: Gemma</a> ×1.530<br><a href="../mostri/083-yama-tsukami/">Yama Tsukami: Radice</a> ×1.700<br><a href="../oggetti/risorse/">Insetto drago</a> ×250</td>
-<td>13</td>
-</tr>
-<tr>
-<td>9</td>
-<td><a href="../mostri/083-yama-tsukami/">Yama Tsukami: Gemma</a> ×1.820<br><a href="../mostri/093-rajang-furioso/">Rajang furioso: Pelle</a> ×2.020<br><a href="../oggetti/risorse/">Insetto drago</a> ×280</td>
-<td>15</td>
-</tr>
-<tr>
-<td>10</td>
-<td><a href="../mostri/093-rajang-furioso/">Rajang furioso: Gemma</a> ×2.100<br><a href="../mostri/096-nakarkos/">Nakarkos: Nucleo</a> ×2.330<br><a href="../oggetti/risorse/">Insetto drago</a> ×310</td>
-<td>17</td>
-</tr>
-</tbody>
-</table>
+<p>Non ha livelli: si costruiscono <strong>esche</strong>, fino a <strong>10 pronte</strong>. Se un raid non viene respinto, il mostro si avventa su un'esca: l'attacco è parato del tutto e l'esca viene distrutta.</p>
+<p>Ogni esca costa sempre: <a href="../oggetti/risorse/">Seme potenza</a> ×10, <a href="../oggetti/gioielli-box-ticket/">Spazzatura</a> ×3, <a href="../mostri/001-giaprey/">Giaprey: Pelle</a> ×5.</p>
 <p><em>Il ciclo indicativo è il ciclo in cui, giocando con regolarità, la gilda ha di solito i materiali per quel livello.</em></p>
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->
 
