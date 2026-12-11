@@ -155,12 +155,12 @@ for _c, _n in list(classi.items()):
 # moltiplicatori di classe (motore del bot 0.10)
 CLASSE = {1: (1.5, 3.0, "cariche 1,5 / 1,7 / 2,2; supercarica 3,0 senza critico"),
           2: (1.3, 1.8, "1,3 / 1,6 / 1,8; +0,3 al moltiplicatore critico"),
-          3: (1.4, 2.8, "totale per n colpi 1,4 / 1,9 / 2,3 / 2,6 / 2,8"),
-          4: (1.4, 2.0, "1,4 / 1,6 / 2,0"), 5: (1.4, 1.4, ""), 6: (1.5, 2.0, "1,5 / 1,5 / 2,0"),
+          3: (1.5, 2.9, "totale per n colpi 1,5 / 2,0 / 2,4 / 2,7 / 2,9"),
+          4: (1.4, 2.4, "1,4 / 1,6 / 2,4"), 5: (1.4, 2.2, "note 1,4; recital 2,2"), 6: (1.5, 2.0, "1,5 / 1,5 / 2,0"),
           7: (1.5, 1.95, "×(1 + 0,10 per stack, max 3)"), 8: (1.65, 1.65, ""), 9: (1.3, 2.6, "scarica 2,6"),
           10: (1.4, 2.24, "+60% al 3° colpo, +25% dal 4° al 6°"), 11: (1.4, 1.4, "più colpi che ignorano la difesa"),
-          12: (1.4, 1.4, "×(1 + 0,08 per status)"), 13: (1.15, 1.65, "+0,05 al minuto (max 10)"),
-          14: (1.15, 2.25, "da 1,15 (vita piena) a 2,25 (vita 0)"), 15: (1.45, 1.45, "")}
+          12: (1.4, 1.4, "×(1 + 0,08 per status)"), 13: (1.15, 1.55, "+0,04 al minuto (max 10)"),
+          14: (1.15, 2.5, "da 1,15 (vita piena) a 2,5 (vita 0)"), 15: (1.45, 1.45, "")}
 
 # ---------------------------------------------------------------- pulizia
 GENERATE = ["index.md", "stile.css", "spedizioni", "mostri", "armi", "armature", "abilita", "gemme", "talismani",
@@ -284,9 +284,7 @@ for l in luoghi:
 write("spedizioni/index.md", "\n".join(s))
 
 # ---------------------------------------------------------------- mostri
-_ts = [o for o in oggetti if o["nome"] == "Ticket sfida I"]
-_m = re.match(r"([\d,.]+)%", (_ts[0]["fonte"] if _ts else "") or "")
-TS_PCT = (_m.group(1) + "%") if _m else "—"
+TS_PCT = "1% ogni 4 gradi del mostro: 1% dai mostri 1-4, 2% dai mostri 5-8… fino al 25% dal mostro 97"
 s = ["# Mostri", "",
      f"Il gioco ha **{len(MOSTRI)} mostri**, in ordine di grado (dal più facile al più difficile). "
      f"Una volta battuti tutti si passa al **ciclo** successivo: gli stessi mostri tornano più forti, "
@@ -298,7 +296,7 @@ s = ["# Mostri", "",
            [(r["ciclo"], pct(r["comune_%"]), pct(r["non_comune_%"]), pct(r["raro_%"])) for r in drop_ciclo]),
      "",
      "## Ticket sfida", "",
-     f"Ogni mostro sconfitto può dare un ticket sfida (probabilità **{TS_PCT}**). Quale ticket esce dipende dal ciclo:", ""]
+     f"Ogni mostro della caccia sconfitto può dare un ticket sfida a chi l'ha colpito ({TS_PCT}). Quale ticket esce dipende dal ciclo:", ""]
 grp = collections.OrderedDict()
 for r in ticket_sfida:
     k = f"{r['ciclo_da']}–{r['ciclo_a']}" if r["ciclo_a"] else f"{r['ciclo_da']} e oltre"
@@ -442,7 +440,7 @@ COMBO = {
 |---|---|---|
 | 1 | ×1,4 | 15% di probabilità; se va a segno, +1 minuto prima della fuga |
 | 2 | ×1,6 | 15% di probabilità; se va a segno, +1 minuto prima della fuga |
-| 3 | ×2,0 | sempre |
+| 3 | ×2,4 | sempre |
 
 - **Critico**: onda d'urto, +30% di danno.
 - Il KO fa più male al colpo successivo (vedi [stati](../guida/03-stati-e-danni.md)).
@@ -457,21 +455,24 @@ COMBO = {
 
 | Note | Bonus di squadra |
 |---|---|
-| almeno una rossa | attacco +10% |
-| almeno una blu | affinità +10 |
-| rossa e blu | entrambi |
+| due rosse | attacco +15% |
+| due blu | affinità +15 |
+| rossa e bianca | attacco +10% |
+| blu e bianca | affinità +10 |
+| rossa e blu | attacco +10% e affinità +10 |
 | due bianche | difesa +10% |
 
-- L'ordine delle note non conta; per ogni tipo di bonus vale il più alto, non si sommano.
-- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) raddoppia i bonus (+20%); con [Maestro del Ko](../abilita/maestro-del-ko.md) il recital manda il mostro KO.
+- L'ordine delle note non conta.
+- I bonus **non si sommano**: per ogni tipo (attacco, affinità, difesa) resta il più forte fino alla fine del mostro; tipi diversi convivono.
+- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) raddoppia i bonus (+20%, o +30% con due note uguali); con [Maestro del Ko](../abilita/maestro-del-ko.md) il recital manda il mostro KO.
 - [Incoraggiare](../abilita/incoraggiare.md) aumenta il danno del Corno quando un bonus è attivo.""",
  6: """Giro di **3 colpi** che passano la difesa del mostro.
 
 | Colpo | Danno | Difesa del mostro |
 |---|---|---|
-| 1 | ×1,5 | ignorata |
-| 2 | ×1,5 | conta al 60% |
-| 3 – carica potenziata | ×2,0 | conta al 60% |
+| 1 | ×1,5 | conta al 20% |
+| 2 | ×1,5 | conta al 30% |
+| 3 – carica potenziata | ×2,0 | conta al 30% |
 
 - **Sorpresa**: se è il primo attacco di tutta la squadra sul mostro, +30%.
 - Finché usi la Lancia, i contrattacchi del mostro fanno il 7% di danni in meno.
@@ -488,7 +489,7 @@ COMBO = {
 - [Amicizia](../abilita/amicizia.md) conta come alleati in più sul fendente.""",
  8: """Il Falcione raccoglie **estratti**: ogni colpo vale **×1,65**.
 
-- A ogni attacco, 33% di probabilità di un estratto a caso, che dura 5 attacchi:
+- A ogni attacco ottieni un estratto, di colore a caso (1 su 3 per ognuno), che dura 5 attacchi:
 
 | Estratto | Effetto |
 |---|---|
@@ -534,14 +535,14 @@ COMBO = {
 - [Cartucciera](../abilita/cartucciera.md) +10%/+20% di probabilità del proiettile.""",
  13: """**Ignora la difesa del mostro** e diventa più forte più dura la caccia.
 
-- Danno ×1,15, più +0,05 per ogni minuto da quando il mostro è comparso, fino a 10 minuti (×1,65).
+- Danno ×1,15, più +0,04 per ogni minuto da quando il mostro è comparso, fino a 10 minuti (×1,55).
 - 10% di probabilità di un **colpo potenziato** che fa danno doppio.
 - **Critico**: addormenta il mostro (se non lo è già).
 - [Balistica](../abilita/balistica.md) conta 1,5/3 minuti in più; [Artiglieria](../abilita/artiglieria.md) e [Cartucciera](../abilita/cartucciera.md) aumentano il danno.
 - Con [Tutto per tutto](../abilita/tutto-per-tutto.md) niente colpo potenziato.""",
  14: """Più **forte quando il mostro ha poca vita**, e schiva i contrattacchi.
 
-- Danno da ×1,15 (mostro a vita piena) a ×2,25 (mostro senza vita), in proporzione alla vita che gli manca.
+- Danno da ×1,15 (mostro a vita piena) a ×2,5 (mostro quasi morto), in proporzione alla vita che gli manca.
 - Finché usi l'Arco, 30% di probabilità di **schivare** il contrattacco.
 - [Balistica](../abilita/balistica.md) alza il massimo; [Cartucciera](../abilita/cartucciera.md) +10%/+20% di danno.""",
  15: """Giro di **5 colpi**, ognuno ×1,45, con il **ryuki**.
@@ -1073,7 +1074,7 @@ for g in sorted(TICKET):
     gruppi.setdefault(TICKET[g][1], []).append(f"[{MOSTRI[g]}](../mostri/{MSLUG[g]}.md)")
 s += [table(["Box", "Ticket dei mostri"], [(b, ", ".join(v)) for b, v in gruppi.items()]), "",
       "## Ticket sfida", "",
-      f"Ogni mostro sconfitto può dare un ticket sfida (probabilità **{TS_PCT}**). Servono a **sbloccare i potenziamenti delle armi**. "
+      f"Ogni mostro della caccia sconfitto può dare un ticket sfida a chi l'ha colpito ({TS_PCT}). Servono a **sbloccare i potenziamenti delle armi**. "
       "I ticket di livello più alto escono solo dai cicli più avanzati (vedi [Mostri](../mostri/index.md#ticket-sfida)).", "",
       table(["Ticket", "Da quale ciclo"], [(o["nome"], re.search(r"dai cicli ([^·]+)", o["fonte"]).group(1).strip()) for o in tsf])]
 write("oggetti/gioielli-box-ticket.md", "\n".join(s))
@@ -1087,7 +1088,9 @@ s = ["# Consumabili", "",
            [(r[1], r[2], r[3], r[5], f"max {r[6]}", r[7]) for r in CONSUMABILI]), "",
      "## Prezzi", "",
      "Il prezzo **cresce con il livello del cacciatore**. Prezzi in zenny:", "",
-     table(["Oggetto"] + [f"L{l}" for l in LIVP], [(r[1], *[num(r[8 + i]) for i in range(len(LIVP))]) for r in CONSUMABILI])]
+     table(["Oggetto"] + [f"L{l}" for l in LIVP], [(r[1], *[num(r[8 + i]) for i in range(len(LIVP))]) for r in CONSUMABILI if r[8] is not None]), "",
+     *[f"La **{r[1]}** ha un prezzo diverso: dipende dal **ciclo della caccia**, non dal livello: "
+       "5.000 × (4 × ciclo − 1) zenny (ciclo 1: 15.000, ciclo 2: 35.000, ciclo 5: 95.000)." for r in CONSUMABILI if r[8] is None]]
 write("oggetti/consumabili.md", "\n".join(s))
 
 # --- mercato
@@ -1096,7 +1099,7 @@ s = ["# Mercato", "",
      "## Comprare", "",
      "Si comprano solo i [consumabili](../oggetti/consumabili.md). Il prezzo dipende dal tuo livello e ogni consumabile ha un limite di acquisti al giorno.", "",
      table(["Oggetto", "Effetto", "Dal livello", "Al giorno", "Prezzo a L1", "Prezzo a L100", "Prezzo a L500"],
-           [(r[1], r[2], r[5], r[6], num(r[8]), num(r[10]), num(r[18])) for r in CONSUMABILI]), "",
+           [(r[1], r[2], r[5], r[6], *((num(r[8]), num(r[10]), num(r[18])) if r[8] is not None else ("in base al ciclo", "", ""))) for r in CONSUMABILI]), "",
      "## Vendere", "",
      "- **Si vendono:** materiali dei mostri, risorse, gioielli e oggetti rari, [gemme](../gemme/index.md) e [talismani](../talismani/index.md).",
      "- **Non si vendono:** armi, armature, ticket mostro, ticket sfida, Box di gilda e consumabili.",

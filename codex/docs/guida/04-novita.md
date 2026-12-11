@@ -1,0 +1,80 @@
+# Novità
+
+Le note delle ultime versioni del bot, dalla più recente.
+
+## Versione 0.10.4
+
+### Bacheca
+
+- Nuovo bottone 🎟️ **Evoca**: mostra i tuoi ticket mostro (con fino a che ciclo puoi evocare ognuno), scegli il ticket e premi **Evoca** per evocarlo al ciclo più alto, oppure **Scegli ciclo** per un ciclo più basso. Dice anche quanto manca alla prossima evocazione e se c'è già un mostro evocato in campo. Il comando /evoca resta
+
+### Armi
+
+- Arco: il danno a soglia sale fino a x2,5 quando il mostro è quasi morto (prima x2,25); a vita piena resta x1,15
+- Balestra pesante: +4% di danno per ogni minuto di caccia (prima +5%), fino a 10 minuti: al massimo x1,55 invece di x1,65
+- Lancia: il 1° colpo buca l'80% della difesa del mostro (prima il 100%), il 2° e il 3° il 70% (prima il 40%)
+- Martello: il 3° colpo fa x2,4 (prima x2,0)
+- Falcione insetto: ogni colpo ottiene un estratto (prima il 33%); il colore resta casuale (1 su 3 per ognuno)
+- Corno da caccia: due note rosse danno attacco +15% alla squadra, due note blu critico +15% (prima +10%). Le altre coppie restano a +10%. Con Maestro d'orchestra i valori raddoppiano
+
+### Parti del mostro
+
+- Armi da taglio (Spadone, Spada e scudo, Doppie lame, Lancia, Spada lunga, Lama caricata, Spadascia, Lancia-fucile, Tonfa): ogni attacco ha il 10% di recidere una parte del mostro. Allo scalco tutti quelli che l'hanno colpito ricevono 2 materiali in più, estratti con le normali regole del bottino
+- Armi contundenti (Martello, Corno da caccia, Tonfa): ogni attacco ha il 10% di rompere la testa del mostro: esperienza e zenny dell'uccisione +5% per tutti
+- Ogni parte si rompe una volta sola per mostro; il Tonfa può fare entrambe le cose. Si vede nel messaggio della caccia ("parte recisa", "testa rotta")
+
+### Nuovo oggetto: Palla pittura
+
+- Al Market (massimo 3 al giorno). Prezzo in base al ciclo della caccia: 5.000 x (4 x ciclo - 1) zenny (ciclo 1: 15.000, ciclo 2: 35.000, ciclo 5: 95.000)
+- Si lancia con 🎒 Oggetti sul mostro della caccia dopo averlo attaccato: il mostro viene marchiato (ne basta una per tutta la squadra). Se scappa, la prossima volta che compare quel mostro parte con il 10% di vita in meno
+- Non funziona sui mostri evocati
+
+### Spedizioni
+
+- I Palico trovano più spesso gli oggetti non comuni: 40% invece del 35%
+
+### Ticket
+
+- Ticket sfida: la probabilità di trovarne uno quando un mostro della caccia viene ucciso ora sale con il grado del mostro: 1% ogni 4 mostri (mostri 1-4: 1%, mostro 49: 13%, dal mostro 97: 25%). Prima era sempre 1%
+- Ticket mostro: resta il 5% di trovare il ticket del mostro ucciso, per chi l'ha colpito
+
+### Correzioni
+
+- Ricerca: quando si sale di livello il messaggio "è salito al livello" usciva con gli asterischi visibili. Ora è un messaggio a parte, come dopo un attacco
+- Profilo: l'attacco mostrava numeri come 22.549999999999997, ora è arrotondato (23)
+
+## Versione 0.10.3
+
+### Bilanciamento
+
+- Corno da caccia: il colpo del recital (il terzo, quello che dà il buff alla squadra) ora fa molto più danno: x2,2 invece di x1,4. Le due note restano uguali. In media il Corno ora fa danni in linea con le altre armi, in più il buff per tutta la squadra
+
+### Nuove abilità
+
+- Tutto per tutto (3 livelli): l'attacco consuma tutta la stamina rimasta in un solo colpo, che fa danno x stamina consumata (x0,9 / x1 / x1,1 per stamina). Valgono tutte le abilità ma conta solo il primo colpo dell'arma (niente catene delle Doppie lame, spari della Lancia-fucile o colpo doppio della Balestra pesante), niente Colpo doppio e Instancabile. Si somma all'Essenza del Teostra, che si attiva sempre
+- Ripresa (3 livelli): a ogni attacco 3% / 5% / 10% di recuperare 1 stamina (mai oltre il massimo, e mai oltre 20)
+
+### Armature e gemme
+
+- Abilità delle armature ribilanciate: più punti per pezzo (l'abilità principale arriva a 3 punti), set completi più forti a ogni tier, abilità distribuite in modo più vario. Difesa, slot, materiali e prezzi non cambiano. I pezzi che possiedi già prendono subito le abilità nuove
+- Ripresa e Tutto per tutto compaiono su alcune armature (Tutto per tutto anche sulla Cotta Teostra)
+- Nuove gemme al Fabbro: Gemma Ripresa I e II (livello 60 e 300), Gemma Tutto per tutto I e II (livello 200 e 350). Si possono vendere al Market e possono uscire sugli amuleti casuali
+
+### Balestra leggera
+
+- Probabilità di applicare uno stato a ogni colpo: dal 30% al 50% (in media 3 stati ogni 6 attacchi invece di 1-2). Visto che fa più danno per ogni stato sul mostro, anche il suo danno sale un po'
+
+### Messaggio della caccia
+
+- Le mosse speciali delle armi ora compaiono nel messaggio della caccia accanto al danno, visibili a tutti: note e recital del Corno, estratti del Falcione, proiettili della Balestra leggera (con lo stato applicato), cariche dello Spadone, colpi delle Doppie lame, spari ed esplosivo della Lancia-fucile, scariche della Lama caricata, trasformazione della Spadascia, esplosione del ryuki dei Tonfa, colpo potenziato della Balestra pesante, spirito della Spada lunga, oli di Spada e scudo e Tutto per tutto
+- Veleno e sanguinamento: il danno che fanno a ogni attacco era già compreso nel danno del colpo, ma non si vedeva. Ora è scritto accanto al danno, nel messaggio della caccia (es. "5.000 danni (critico, di cui 1.200 veleno e 40 sanguinamento)"), nella risposta privata all'attacco e nel Manichino. Il numero è quello vero, dopo i moltiplicatori dell'attacco
+- Tutto per tutto: veleno e sanguinamento si applicano una volta sola, non vengono moltiplicati per la stamina consumata (solo il colpo lo è)
+
+### Spedizioni
+
+- Dopo aver riscattato il bottino del Palico c'è il tasto 🔁 **Rimanda a &lt;luogo&gt;**: lo rimanda subito nello stesso posto, senza ripassare dalla scelta del luogo. Compare sotto il bottino riscattato dalla cassetta delle lettere (per 10 minuti) e nel menu Spedizione finché il Palico è a casa
+
+### Per lo staff
+
+- /stop ferma solo i nuovi mostri: la caccia in corso continua con i suoi bottoni finché il mostro viene sconfitto o scappa (un mostro "stanco" riprende il tempo normale della caccia e può scappare). Poi si può usare /spegni. /start fa ripartire gli spawn; anche un riavvio li fa ripartire
+- Dati di gioco nella cartella catalogo/ del repository (un file CSV per tabella): a ogni avvio il bot aggiorna armi, armature, gemme, mostri, Market, ecc. da quei file, con un backup prima. I dati dei giocatori non vengono mai toccati; se il catalogo nuovo toglie qualcosa che un giocatore possiede o usa ancora, il bot non cambia niente e lo scrive nel canale di log

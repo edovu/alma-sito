@@ -6,9 +6,9 @@ Ogni cacciatore sale di livello, crea armi e armature, manda il suo Palico in sp
 ## La Bacheca della Gilda
 
 Nel canale della caccia c'è un messaggio fisso, la **Bacheca della Gilda**, con i bottoni **Fabbro**, **Profilo**, **Market**,
-**Spedizione**, **Manichino** e **Villaggio**: aprono gli stessi menu dei [comandi](02-comandi.md).
+**Spedizione**, **Manichino**, **Villaggio** ed **Evoca**: aprono gli stessi menu dei [comandi](02-comandi.md).
 
-Sotto la bacheca c'è la **Cassetta delle lettere**: elenca chi ha il Palico tornato dalla spedizione. Il bottone **Riscatta** consegna il bottino.
+Sotto la bacheca c'è la **Cassetta delle lettere**: elenca chi ha il Palico tornato dalla spedizione. Il bottone **Riscatta** consegna il bottino; dopo, il tasto 🔁 **Rimanda a &lt;luogo&gt;** rimanda subito il Palico nello stesso posto.
 
 Tutti i menu funzionano allo stesso modo: scegli da una tendina, si apre la scheda dell'oggetto con i bottoni d'azione e l'esito compare nella scheda.
 In basso ci sono sempre **Indietro**, **Avanti**, **Annulla** e **Chiudi**.
@@ -44,7 +44,7 @@ Quando il mostro muore, chi l'ha colpito riceve:
 - **zenny**;
 - uno dei **materiali** del mostro (comune, non comune o raro: quale esce dipende dal [ciclo](../mostri/index.md#rarita-dei-materiali-per-ciclo)).
 
-A volte esce anche il **ticket** di quel mostro o un **ticket sfida**. Dopo circa 45 secondi compare il mostro successivo.
+A volte esce anche il **ticket** di quel mostro (5%) o un **ticket sfida** (1% ogni 4 gradi del mostro, fino al 25%). Se qualcuno ha rotto una [parte del mostro](03-stati-e-danni.md#parti-del-mostro), ci sono materiali o esperienza e zenny in più. Dopo circa 45 secondi compare il mostro successivo.
 
 ### Le armi
 
@@ -69,7 +69,7 @@ I buff dello stesso tipo non si sommano (conta il più forte); riusarne uno ne r
 
 ## Il mostro evocato
 
-Con un **ticket mostro** (`/evoca`) fai comparire quel mostro **accanto alla caccia normale**: chiunque può attaccarlo con le solite regole.
+Con un **ticket mostro** (`/evoca` o il bottone 🎟️ **Evoca** della Bacheca: scegli il ticket e premi **Evoca** per il ciclo più alto, o **Scegli ciclo**) fai comparire quel mostro **accanto alla caccia normale**: chiunque può attaccarlo con le solite regole.
 
 - Scappa dopo **15 minuti** e dà **solo materiali, triplicati** (niente esperienza né zenny).
 - Non sposta mai la caccia della Gilda.

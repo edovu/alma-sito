@@ -35,8 +35,8 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Erba | comune | 70% | 1–3 |
 | Pietra | comune | 70% | 1–3 |
 | Insettamaro | comune | 70% | 1–3 |
-| Minerale di ferro | non comune | 35% | 1–2 |
-| Seme potenza | non comune | 35% | 1–2 |
+| Minerale di ferro | non comune | 40% | 1–2 |
+| Seme potenza | non comune | 40% | 1–2 |
 | Spazzatura | raro | 8% | 1 |
 | Box di gilda bronzo | box | 5% | 1 |
 
@@ -49,8 +49,8 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Erba | comune | 70% | 1–3 |
 | Insettamaro | comune | 70% | 1–3 |
 | Pianta da linfa | comune | 70% | 1–3 |
-| Larva serpente | non comune | 35% | 1–2 |
-| Seme armatura | non comune | 35% | 1–2 |
+| Larva serpente | non comune | 40% | 1–2 |
+| Seme armatura | non comune | 40% | 1–2 |
 | Cristallo di luce | raro | 8% | 1 |
 | Box di gilda bronzo | box | 5% | 1 |
 
@@ -63,8 +63,8 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Pietra | comune | 70% | 1–3 |
 | Minerale di ferro | comune | 70% | 1–3 |
 | Cristallo terra | comune | 70% | 1–3 |
-| Novacristallo | non comune | 35% | 1–2 |
-| Insetto ercole | non comune | 35% | 1–2 |
+| Novacristallo | non comune | 40% | 1–2 |
+| Insetto ercole | non comune | 40% | 1–2 |
 | Cristallo di luce | raro | 8% | 1 |
 | Box di gilda argento | box | 5% | 1 |
 
@@ -77,9 +77,9 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Pianta da linfa | comune | 70% | 1–3 |
 | Dosbiscus | comune | 70% | 1–3 |
 | Larva serpente | comune | 70% | 1–3 |
-| Granzucca | non comune | 35% | 1–2 |
-| Insetto ercole | non comune | 35% | 1–2 |
-| Seme potenza | non comune | 35% | 1–2 |
+| Granzucca | non comune | 40% | 1–2 |
+| Insetto ercole | non comune | 40% | 1–2 |
+| Seme potenza | non comune | 40% | 1–2 |
 | Gioiello suiko | raro | 8% | 1 |
 | Box di gilda argento | box | 5% | 1 |
 
@@ -92,8 +92,8 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Cristallo terra | comune | 70% | 1–3 |
 | Minerale di machalite | comune | 70% | 1–3 |
 | Mosca corno | comune | 70% | 1–3 |
-| Cristallo puro | non comune | 35% | 1–2 |
-| Seme armatura | non comune | 35% | 1–2 |
+| Cristallo puro | non comune | 40% | 1–2 |
+| Seme armatura | non comune | 40% | 1–2 |
 | Scaglia nera | raro | 8% | 1 |
 | Box di gilda oro | box | 4% | 1 |
 
@@ -106,8 +106,8 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Minerale di machalite | comune | 70% | 1–3 |
 | Cella di fuoco | comune | 70% | 1–3 |
 | Minerale di dragonite | comune | 70% | 1–3 |
-| Scaglia nera | non comune | 35% | 1–2 |
-| Cristallo puro | non comune | 35% | 1–2 |
+| Scaglia nera | non comune | 40% | 1–2 |
+| Cristallo puro | non comune | 40% | 1–2 |
 | Gioiello akito | raro | 8% | 1 |
 | Box di gilda oro | box | 4% | 1 |
 
@@ -120,8 +120,8 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Minerale di dragonite | comune | 70% | 1–3 |
 | Novacristallo | comune | 70% | 1–3 |
 | Grancorno | comune | 70% | 1–3 |
-| Fiore mirastelle | non comune | 35% | 1–2 |
-| Scarabeo farfalla | non comune | 35% | 1–2 |
+| Fiore mirastelle | non comune | 40% | 1–2 |
+| Scarabeo farfalla | non comune | 40% | 1–2 |
 | Stoffa sinistra | raro | 8% | 1 |
 | Gioiello lucedisol | raro | 8% | 1 |
 | Box di gilda platino | box | 3% | 1 |
@@ -135,8 +135,8 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Minerale di carbalite | comune | 70% | 1–3 |
 | Cristallo puro | comune | 70% | 1–3 |
 | Minerale di dragonite | comune | 70% | 1–3 |
-| Trassaco prismatico | non comune | 35% | 1–2 |
-| Insetto drago | non comune | 35% | 1–2 |
+| Trassaco prismatico | non comune | 40% | 1–2 |
+| Insetto drago | non comune | 40% | 1–2 |
 | Gioiello scorrisangue | raro | 8% | 1 |
 | Gioiello lapislazuli | raro | 8% | 1 |
 | Box di gilda diamante | box | 2% | 1 |
@@ -150,8 +150,8 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Erba lunare | comune | 70% | 1–3 |
 | Minerale di meldspar | comune | 70% | 1–3 |
 | Trassaco prismatico | comune | 70% | 1–3 |
-| Insetto drago | non comune | 35% | 1–2 |
-| Minerale di carbalite | non comune | 35% | 1–2 |
+| Insetto drago | non comune | 40% | 1–2 |
+| Minerale di carbalite | non comune | 40% | 1–2 |
 | Gioiello scorrisangue | raro | 8% | 1 |
 | Box di gilda leggendario | box | 2% | 1 |
 
@@ -164,8 +164,8 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Minerale di meldspar | comune | 70% | 1–3 |
 | Minerale di fucium | comune | 70% | 1–3 |
 | Cristallo puro | comune | 70% | 1–3 |
-| Fungo dorato | non comune | 35% | 1–2 |
-| Erba lunare | non comune | 35% | 1–2 |
+| Fungo dorato | non comune | 40% | 1–2 |
+| Erba lunare | non comune | 40% | 1–2 |
 | Gioiello lapislazuli | raro | 8% | 1 |
 | Box di gilda leggendario | box | 2% | 1 |
 
@@ -178,8 +178,8 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Minerale di fucium | comune | 70% | 1–3 |
 | Minerale di eltalite | comune | 70% | 1–3 |
 | Fungo dorato | comune | 70% | 1–3 |
-| Foglia di cristallo | non comune | 35% | 1–2 |
-| Minerale di carbalite | non comune | 35% | 1–2 |
+| Foglia di cristallo | non comune | 40% | 1–2 |
+| Minerale di carbalite | non comune | 40% | 1–2 |
 | Gioiello lapislazuli | raro | 8% | 1 |
 | Stoffa sinistra | raro | 8% | 1 |
 | Box di gilda leggendario | box | 2% | 1 |

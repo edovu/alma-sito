@@ -6,7 +6,7 @@
 
 Il Falcione raccoglie **estratti**: ogni colpo vale **×1,65**.
 
-- A ogni attacco, 33% di probabilità di un estratto a caso, che dura 5 attacchi:
+- A ogni attacco ottieni un estratto, di colore a caso (1 su 3 per ognuno), che dura 5 attacchi:
 
 | Estratto | Effetto |
 |---|---|

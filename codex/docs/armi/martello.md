@@ -10,7 +10,7 @@ Giro di **3 colpi** che mandano il mostro **KO**.
 |---|---|---|
 | 1 | ×1,4 | 15% di probabilità; se va a segno, +1 minuto prima della fuga |
 | 2 | ×1,6 | 15% di probabilità; se va a segno, +1 minuto prima della fuga |
-| 3 | ×2,0 | sempre |
+| 3 | ×2,4 | sempre |
 
 - **Critico**: onda d'urto, +30% di danno.
 - Il KO fa più male al colpo successivo (vedi [stati](../guida/03-stati-e-danni.md)).

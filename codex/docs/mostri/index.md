@@ -26,7 +26,7 @@ Ogni mostro lascia tre materiali: uno comune, uno non comune e uno raro. A ogni 
 
 ## Ticket sfida
 
-Ogni mostro sconfitto può dare un ticket sfida (probabilità **1%**). Quale ticket esce dipende dal ciclo:
+Ogni mostro della caccia sconfitto può dare un ticket sfida a chi l'ha colpito (1% ogni 4 gradi del mostro: 1% dai mostri 1-4, 2% dai mostri 5-8… fino al 25% dal mostro 97). Quale ticket esce dipende dal ciclo:
 
 | Cicli | Ticket possibili |
 |---|---|

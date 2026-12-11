@@ -41,7 +41,7 @@ Un ticket mostro **fa comparire** il mostro indicato, così puoi cacciarlo quand
 
 ## Ticket sfida
 
-Ogni mostro sconfitto può dare un ticket sfida (probabilità **1%**). Servono a **sbloccare i potenziamenti delle armi**. I ticket di livello più alto escono solo dai cicli più avanzati (vedi [Mostri](../mostri/index.md#ticket-sfida)).
+Ogni mostro della caccia sconfitto può dare un ticket sfida a chi l'ha colpito (1% ogni 4 gradi del mostro: 1% dai mostri 1-4, 2% dai mostri 5-8… fino al 25% dal mostro 97). Servono a **sbloccare i potenziamenti delle armi**. I ticket di livello più alto escono solo dai cicli più avanzati (vedi [Mostri](../mostri/index.md#ticket-sfida)).
 
 | Ticket | Da quale ciclo |
 |---|---|

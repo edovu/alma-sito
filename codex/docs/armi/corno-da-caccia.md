@@ -14,13 +14,16 @@
 
 | Note | Bonus di squadra |
 |---|---|
-| almeno una rossa | attacco +10% |
-| almeno una blu | affinità +10 |
-| rossa e blu | entrambi |
+| due rosse | attacco +15% |
+| due blu | affinità +15 |
+| rossa e bianca | attacco +10% |
+| blu e bianca | affinità +10 |
+| rossa e blu | attacco +10% e affinità +10 |
 | due bianche | difesa +10% |
 
-- L'ordine delle note non conta; per ogni tipo di bonus vale il più alto, non si sommano.
-- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) raddoppia i bonus (+20%); con [Maestro del Ko](../abilita/maestro-del-ko.md) il recital manda il mostro KO.
+- L'ordine delle note non conta.
+- I bonus **non si sommano**: per ogni tipo (attacco, affinità, difesa) resta il più forte fino alla fine del mostro; tipi diversi convivono.
+- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) raddoppia i bonus (+20%, o +30% con due note uguali); con [Maestro del Ko](../abilita/maestro-del-ko.md) il recital manda il mostro KO.
 - [Incoraggiare](../abilita/incoraggiare.md) aumenta il danno del Corno quando un bonus è attivo.
 
 ## Iniziale

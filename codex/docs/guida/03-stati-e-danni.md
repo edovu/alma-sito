@@ -1,7 +1,7 @@
 # Stati e danni
 
 Come si calcola un colpo, cosa fanno gli stati del mostro e come funziona il contrattacco.
-I valori sono quelli del bot alla versione 0.10.3.
+I valori sono quelli del bot alla versione 0.10.4.
 
 ## Come si calcola un colpo
 
@@ -44,6 +44,23 @@ Uno stato già attivo non si riapplica (il sanguinamento invece si accumula).
 - Il danno di veleno e sanguinamento è diviso per la stamina di chi attacca: così chi ha più attacchi non ne fa di più in totale.
 - [Status up](../abilita/status-up.md) moltiplica veleno, sanguinamento, sonno e KO.
 - **Armi con Status**: il primo colpo di ogni cacciatore avvelena sempre il mostro; poi la percentuale di Status di quell'arma è la probabilità, a ogni attacco, di paralizzare o addormentare.
+
+Nel messaggio della caccia, accanto al danno, c'è anche quanto ne hanno fatto veleno e sanguinamento (es. "5.000 danni (critico, di cui 1.200 veleno e 40 sanguinamento)"). Con [Tutto per tutto](../abilita/tutto-per-tutto.md) veleno e sanguinamento si applicano una volta sola, non moltiplicati per la stamina.
+
+## Parti del mostro
+
+Ogni attacco ha il **10%** di rompere una parte del mostro. Ogni parte si rompe **una volta sola per mostro** e il premio va a tutti quelli che l'hanno colpito.
+
+| Parte | Armi | Premio |
+|---|---|---|
+| **Parte recisa** | armi da taglio: Spadone, Spada e scudo, Doppie lame, Lancia, Spada lunga, Lama caricata, Spadascia, Lancia-fucile, Tonfa | allo scalco **2 materiali in più** a testa (anche sui mostri evocati) |
+| **Testa rotta** | armi contundenti: Martello, Corno da caccia, Tonfa | esperienza e zenny dell'uccisione **+5%** per tutti |
+
+Il Tonfa può fare entrambe le cose. Nel messaggio della caccia compare "parte recisa" o "testa rotta".
+
+## Palla pittura
+
+Si compra al [Mercato](../mercato/index.md) (massimo 3 al giorno) e si lancia con 🎒 **Oggetti** sul mostro della caccia, dopo averlo attaccato. Il mostro resta marchiato (ne basta una per tutta la squadra): se **scappa**, la prossima volta che compare parte con il **10% di vita in meno**. Non funziona sui mostri evocati.
 
 ## Il contrattacco
 

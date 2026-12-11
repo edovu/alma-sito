@@ -12,6 +12,7 @@ Si comprano solo i [consumabili](../oggetti/consumabili.md). Il prezzo dipende d
 | Pillola demoniaca | attacco +10% | 100 | 5 | 1.300 | 19.000 | 120.000 |
 | Seme armatura | difesa +10% | 10 | 5 | 810 | 11.000 | 73.000 |
 | Pillola armatura | difesa +20% | 100 | 3 | 1.300 | 19.000 | 120.000 |
+| Palla pittura | marchia il mostro: se scappa, la prossima volta che compare parte con il 10% di vita in meno | 1 | 3 | in base al ciclo |  |  |
 | Cote | affinità +10 | 30 | 3 | 930 | 13.000 | 84.000 |
 | Mega cote | affinità +20 | 200 | 3 | 1.500 | 21.000 | 130.000 |
 | Pozione | recupera 30% della vita max | 1 | 5 | 930 | 13.000 | 84.000 |

@@ -6,7 +6,7 @@
 
 Più **forte quando il mostro ha poca vita**, e schiva i contrattacchi.
 
-- Danno da ×1,15 (mostro a vita piena) a ×2,25 (mostro senza vita), in proporzione alla vita che gli manca.
+- Danno da ×1,15 (mostro a vita piena) a ×2,5 (mostro quasi morto), in proporzione alla vita che gli manca.
 - Finché usi l'Arco, 30% di probabilità di **schivare** il contrattacco.
 - [Balistica](../abilita/balistica.md) alza il massimo; [Cartucciera](../abilita/cartucciera.md) +10%/+20% di danno.
 
