@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Akantor
 
-**Rango:** A · **Tipo:** mostro grande · **Mostro:** [Akantor](../mostri/089-akantor.md) (grado 89)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Akantor</p>
+
+| | |
+|---|---|
+| Rango | A |
+| Tipo | mostro grande |
+| Mostro | [Akantor](../mostri/089-akantor.md) (grado 89) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.710 |
+| Slot al T5 | 13 |
+
+</div>
+
+**Set Akantor** è un'armatura di **rango A**, fatta con i materiali del [Akantor](../mostri/089-akantor.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Attacco perforante](../abilita/attacco-perforante.md) 3, [Attacco forte](../abilita/attacco-forte.md) 3, [Scherma](../abilita/scherma.md) 3, [Oscurità](../abilita/oscurita.md) 2, [Indebolito](../abilita/indebolito.md) 1, [Opportunista](../abilita/opportunista.md) 1, [Ripresa](../abilita/ripresa.md) 1, [Carica su](../abilita/carica-su.md) 1
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 353 | 2 | [Carica su](../abilita/carica-su.md) 1 | Akantor: Scaglia ×25<br>Akantor: Mascella ×10<br>Minerale di carbalite ×8 | 69.240 |
 | T4 | 431 | 2 | [Carica su](../abilita/carica-su.md) 1 | Akantor: Scaglia ×35<br>Akantor: Mascella ×18<br>Akantor: Gemma ×3<br>Minerale di carbalite ×12 | 109.970 |
 | T5 | 542 | 2 | [Carica su](../abilita/carica-su.md) 1 | Akantor: Scaglia ×50<br>Akantor: Mascella ×30<br>Akantor: Gemma ×6<br>Minerale di carbalite ×20 | 229.660 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

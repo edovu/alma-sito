@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Mizutsune
 
-**Rango:** B · **Tipo:** mostro grande · **Mostro:** [Mizutsune](../mostri/058-mizutsune.md) (grado 58)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Mizutsune</p>
+
+| | |
+|---|---|
+| Rango | B |
+| Tipo | mostro grande |
+| Mostro | [Mizutsune](../mostri/058-mizutsune.md) (grado 58) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.690 |
+| Slot al T5 | 11 |
+| Essenza | [Essenza del Mizutsune](../abilita/essenza-del-mizutsune.md) |
+
+</div>
+
+**Set Mizutsune** è un'armatura di **rango B**, fatta con i materiali del [Mizutsune](../mostri/058-mizutsune.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Mizutsune"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -67,5 +78,10 @@ hide:
 | T3 | 338 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Mizutsune: Pinna ×25<br>Mizutsune: Scaglia ×10<br>Minerale di dragonite ×8 | 63.380 |
 | T4 | 420 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Mizutsune: Pinna ×35<br>Mizutsune: Scaglia ×18<br>Mizutsune: Gemma ×3<br>Minerale di dragonite ×12 | 103.350 |
 | T5 | 538 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 3 | Mizutsune: Pinna ×50<br>Mizutsune: Scaglia ×30<br>Mizutsune: Gemma ×6<br>Minerale di dragonite ×20 | 221.620 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

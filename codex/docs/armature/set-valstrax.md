@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Valstrax
 
-**Rango:** A · **Tipo:** mostro grande · **Mostro:** [Valstrax](../mostri/078-valstrax.md) (grado 78)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Valstrax</p>
+
+| | |
+|---|---|
+| Rango | A |
+| Tipo | mostro grande |
+| Mostro | [Valstrax](../mostri/078-valstrax.md) (grado 78) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.705 |
+| Slot al T5 | 13 |
+| Essenza | [Essenza del Valstrax](../abilita/essenza-del-valstrax.md) |
+
+</div>
+
+**Set Valstrax** è un'armatura di **rango A**, fatta con i materiali del [Valstrax](../mostri/078-valstrax.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Valstrax"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -65,5 +76,10 @@ hide:
 | T3 | 348 | 2 | [Pazienza](../abilita/pazienza.md) 1 | Valstrax: Membrana ×25<br>Valstrax: Scaglia ×10<br>Minerale di carbalite ×8 | 67.140 |
 | T4 | 427 | 2 | [Pazienza](../abilita/pazienza.md) 1 | Valstrax: Membrana ×35<br>Valstrax: Scaglia ×18<br>Valstrax: Gemma ×3<br>Minerale di carbalite ×12 | 107.610 |
 | T5 | 541 | 2 | [Pazienza](../abilita/pazienza.md) 1 | Valstrax: Membrana ×50<br>Valstrax: Scaglia ×30<br>Valstrax: Gemma ×6<br>Minerale di carbalite ×20 | 226.800 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

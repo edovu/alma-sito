@@ -1,8 +1,21 @@
 # Akantor
 
-**Grado:** 89 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda diamante
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Akantor</p>
+
+| | |
+|---|---|
+| Grado | 89 su 100 |
+| Livello consigliato | 72 (ciclo 1) |
+| Vita al ciclo 1 | 2.074 |
+| Materiali | Scaglia<br>Mascella<br>Gemma |
+| Ticket mostro | Box di gilda diamante |
+| Armatura | [Set Akantor](../armature/set-akantor.md) |
+
+</div>
+
+Il **Akantor** è il mostro di **grado 89** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 72; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 5.604.432 | 26.166 | 3.521 | 196.860 | 147.645 | 492 |
 | 19 | 10.245.678 | 29.441 | 3.549 | 211.858 | 158.893 | 496 |
 | 20 | 12.121.373 | 32.896 | 3.572 | 227.136 | 170.352 | 500 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

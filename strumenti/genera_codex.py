@@ -84,6 +84,14 @@ def write(rel, text):
         f.write(text.rstrip() + "\n")
 
 
+def infobox(titolo, righe):
+    """riquadro informativo a destra, come nelle voci di Wikipedia"""
+    out = ['<div class="infobox" markdown>', "", f'<p class="infobox-titolo">{titolo}</p>', "",
+           "| | |", "|---|---|"]
+    out += [f"| {k} | {str(v).replace('|', '/')} |" for k, v in righe if v not in (None, "", "—")]
+    return "\n".join(out + ["", "</div>", ""])
+
+
 def table(head, rows):
     out = ["| " + " | ".join(head) + " |", "|" + "|".join("---" for _ in head) + "|"]
     for r in rows:
@@ -164,7 +172,7 @@ CLASSE = {1: (1.5, 3.0, "cariche 1,5 / 1,7 / 2,2; supercarica 3,0 senza critico"
 
 # ---------------------------------------------------------------- pulizia
 GENERATE = ["index.md", "stile.css", "spedizioni", "mostri", "armi", "armature", "abilita", "gemme", "talismani",
-            "oggetti", "mercato", "villaggio", "achievement", "profilo"]
+            "oggetti", "mercato", "villaggio", "achievement", "profilo", "glossario", "equipaggiamento", "guida/index.md"]
 os.makedirs(os.path.join(DOCS, "guida"), exist_ok=True)
 for g in GENERATE:
     pth = os.path.join(DOCS, g)
@@ -175,88 +183,55 @@ for g in GENERATE:
 
 # ---------------------------------------------------------------- home
 _g = os.path.join(DOCS, "guida")
-CARD_GUIDA = ""
-if os.path.isfile(os.path.join(_g, "01-come-si-gioca.md")):
-    CARD_GUIDA += "-   :material-compass: **[Come si gioca](guida/01-come-si-gioca.md)**\n\n    ---\n    La caccia, la stamina, le fughe, i mostri evocati e il sacco abbandonato.\n\n"
-if os.path.isfile(os.path.join(_g, "02-comandi.md")):
-    CARD_GUIDA += "-   :material-slash-forward-box: **[Comandi](guida/02-comandi.md)**\n\n    ---\n    Tutti i comandi del bot e a cosa servono.\n\n"
-write("index.md", f"""# Codex di Alma
+_nov = os.path.join(_g, "04-novita.md")
+VERSIONE = ""
+if os.path.isfile(_nov):
+    _mv = re.search(r"^## Versione (.+)$", open(_nov, encoding="utf-8").read(), re.M)
+    VERSIONE = _mv.group(1).strip() if _mv else ""
 
-Benvenuto nel Codex di Alma, la raccolta di informazioni sul bot di caccia. Qui trovi le informazioni su mostri, armi, armature, abilità, gemme, talismani, oggetti, mercato, spedizioni, villaggio, achievement e tutto il resto.
-Le pagine con i dati sono generate direttamente dal database del bot, quindi sono sempre allineate alla versione in gioco.
 
-<div class="grid cards" markdown>
+def card(icona, titolo, link, testo):
+    return f"-   :material-{icona}: **[{titolo}]({link})**\n\n    ---\n    {testo}\n"
 
-{CARD_GUIDA}-   :material-account-circle: **[Profilo del cacciatore](profilo/index.md)**
 
-    ---
-    Livello, esperienza, vita, stamina, attacco e difesa: cosa mostra il profilo e come crescono.
-
--   :material-map-marker-path: **[Spedizioni](spedizioni/index.md)**
-
-    ---
-    I {len(luoghi)} luoghi da esplorare, il livello richiesto e cosa si trova.
-
--   :material-paw: **[Mostri](mostri/index.md)**
-
-    ---
-    I {len(MOSTRI)} mostri, le loro statistiche ciclo per ciclo e i materiali che lasciano.
-
--   :material-sword: **[Armi](armi/index.md)**
-
-    ---
-    Le {len(classi)} classi d'arma, i rami di potenziamento e tutte le {len(armi)} armi.
-
--   :material-tshirt-crew: **[Armature](armature/index.md)**
-
-    ---
-    Le {len(set_arm)} armature, pezzo per pezzo e tier per tier, con abilità, slot ed essenze.
-
--   :material-star-four-points: **[Abilità](abilita/index.md)**
-
-    ---
-    Le {len(abil)} abilità: cosa fanno a ogni livello e dove trovarle.
-
--   :material-diamond-stone: **[Gemme](gemme/index.md)**
-
-    ---
-    Le {len(gemme)} gemme per fascia, con livello richiesto, materiali e prezzi.
-
--   :material-necklace: **[Talismani](talismani/index.md)**
-
-    ---
-    I talismani base del Fabbro e quelli casuali dei Box di gilda.
-
--   :material-bag-personal: **[Oggetti](oggetti/index.md)**
-
-    ---
-    Materiali, risorse, gioielli, box, ticket e consumabili: dove si trovano e a cosa servono.
-
--   :material-storefront: **[Mercato](mercato/index.md)**
-
-    ---
-    Cosa si compra, cosa si vende e a quanto.
-
--   :material-home-group: **[Villaggio](villaggio/index.md)**
-
-    ---
-    Gli edifici della gilda e i materiali da donare per ogni livello.
-
--   :material-trophy: **[Achievement](achievement/index.md)**
-
-    ---
-    Tutti gli achievement e i trofei, e come sbloccarli.
-
--   :material-shield-sword: **[Forgia di Gemma](/forgia/)**
-
-    ---
-    Il simulatore di set: scegli arma, armatura, gemme e talismano e guarda abilità e danni.
-
-</div>
-
-!!! note "In costruzione"
-    Il Codex cresce un po' alla volta: se trovi un errore, usa la matita in alto a destra della pagina.
-""")
+write("index.md", "\n".join([
+    "---", "hide:", "  - navigation", "  - toc", "---", "",
+    "# Codex di Alma", "",
+    "Il **Codex** è il manuale di **Alma**, il bot di caccia della Gilda su Discord: come si gioca, cosa fanno armi e abilità, "
+    "dove trovare i materiali. I dati (mostri, armi, armature, prezzi…) vengono direttamente dal database del bot." + (f" Aggiornato alla **versione {VERSIONE}**." if VERSIONE else ""), "",
+    '!!! tip "Nuovo cacciatore? Inizia da qui"',
+    "    1. Leggi **[Come si gioca](guida/01-come-si-gioca.md)**: la caccia, la stamina e le ricompense in cinque minuti.",
+    "    2. Tieni a portata di mano i **[Comandi](guida/02-comandi.md)**, il **[Glossario](glossario/index.md)** e le **[Domande frequenti](guida/05-domande-frequenti.md)**.",
+    "    3. Scegli un'**[arma](armi/index.md)** e prova i set nella **[Forgia di Gemma](/forgia/)**.", "",
+    "## Manuale del cacciatore", "",
+    '<div class="grid cards" markdown>', "",
+    card("compass", "Come si gioca", "guida/01-come-si-gioca.md", "La caccia, la stamina, le fughe, i mostri evocati e il sacco abbandonato."),
+    card("slash-forward-box", "Comandi", "guida/02-comandi.md", "Tutti i comandi del bot e a cosa servono."),
+    card("account-circle", "Profilo e livelli", "profilo/index.md", "Livello, esperienza, vita, stamina, attacco e difesa."),
+    card("sword-cross", "Stati e danni", "guida/03-stati-e-danni.md", "Come si calcola un colpo, gli stati del mostro e il contrattacco."),
+    card("map-marker-path", "Spedizioni", "spedizioni/index.md", f"Il Palico e i {len(luoghi)} luoghi da esplorare."),
+    card("home-group", "Villaggio", "villaggio/index.md", "Gli edifici della Gilda, le esche e i raid."),
+    card("storefront", "Mercato", "mercato/index.md", "Cosa si compra, cosa si vende e a quanto."),
+    card("trophy", "Achievement", "achievement/index.md", "Obiettivi, titoli e trofei."),
+    "</div>", "",
+    "## Enciclopedia", "",
+    '<div class="grid cards" markdown>', "",
+    card("paw", "Mostri", "mostri/index.md", f"I {len(MOSTRI)} mostri, ciclo per ciclo, e i materiali che lasciano."),
+    card("sword", "Armi", "armi/index.md", f"Le {len(classi)} classi, le loro combo e tutte le {len(armi)} armi."),
+    card("tshirt-crew", "Armature", "armature/index.md", f"Le {len(set_arm)} armature, pezzo per pezzo e tier per tier."),
+    card("star-four-points", "Abilità", "abilita/index.md", f"Le {len(abil)} abilità e dove trovarle."),
+    card("diamond-stone", "Gemme", "gemme/index.md", f"Le {len(gemme)} gemme da incastonare."),
+    card("necklace", "Talismani", "talismani/index.md", "Talismani del Fabbro e dei Box di gilda."),
+    card("bag-personal", "Oggetti", "oggetti/index.md", "Materiali, risorse, gioielli, ticket e consumabili."),
+    card("book-alphabet", "Glossario", "glossario/index.md", "I termini del gioco spiegati in breve."),
+    "</div>", "",
+    "## Strumenti", "",
+    '<div class="grid cards" markdown>', "",
+    card("shield-sword", "Forgia di Gemma", "/forgia/", "Il simulatore di set: arma, armatura, gemme e talismano, con abilità e danni."),
+    card("bulletin-board", "Bacheca delle build", "/forgia/#bacheca", "Le build condivise dagli altri cacciatori."),
+    card("newspaper-variant", "Novità", "guida/04-novita.md", "Cosa è cambiato nelle ultime versioni del bot."),
+    "</div>",
+]))
 
 # ---------------------------------------------------------------- spedizioni
 BOXFREQ = lambda p: "raro" if p >= 4 else "molto raro"
@@ -311,10 +286,17 @@ write("mostri/index.md", "\n".join(s))
 
 for g, n in sorted(MOSTRI.items()):
     st = sorted(STAT[n], key=lambda r: r["ciclo"])
-    p = [f"# {n}", "", f"**Grado:** {g} su {len(MOSTRI)}"]
     sets = [f"[{x['nome']}](../armature/{SSLUG[x['id_set']]}.md)" for x in set_arm if x["mostro"] == n]
-    if g in TICKET:
-        p.append(f"  \n**Ticket mostro:** si trova nel {TICKET[g][1]}")
+    mats = sorted(DROP[g], key=lambda x: ORD[x[0]])
+    p = [f"# {n}", "",
+         infobox(n, [("Grado", f"{g} su {len(MOSTRI)}"),
+                     ("Livello consigliato", f"{st[0]['livello_ideale']} (ciclo 1)"),
+                     ("Vita al ciclo 1", num(st[0]["vita"])),
+                     ("Materiali", "<br>".join(x[1].split(": ", 1)[-1] for x in mats)),
+                     ("Ticket mostro", TICKET[g][1] if g in TICKET else ""),
+                     ("Armatura", "<br>".join(sets))]),
+         f"Il **{n}** è il mostro di **grado {g}** su {len(MOSTRI)} della caccia. Al primo ciclo è adatto a cacciatori "
+         f"intorno al livello {st[0]['livello_ideale']}; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo))."]
     p += ["", "## Materiali", ""]
     p.append(table(["Materiale", "Rarità"], [(x[1], x[0]) for x in sorted(DROP[g], key=lambda x: ORD[x[0]])]))
     # armi
@@ -333,7 +315,9 @@ for g, n in sorted(MOSTRI.items()):
                 [(r["ciclo"], num(r["vita"]), num(r["difesa"]), num(r["attacco"]), num(r["xp"]), num(r["zenny"]), r["livello_ideale"]) for r in st])]
     prev = f"[← {MOSTRI[g-1]}]({MSLUG[g-1]}.md)" if g > 1 else ""
     nxt = f"[{MOSTRI[g+1]} →]({MSLUG[g+1]}.md)" if g < len(MOSTRI) else ""
-    p += ["", "---", "", f"{prev}{' · ' if prev and nxt else ''}{nxt}"]
+    p += ["", "## Vedi anche", "", "- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)",
+          "- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono",
+          "", "---", "", f"{prev}{' · ' if prev and nxt else ''}{nxt}"]
     write(f"mostri/{MSLUG[g]}.md", "\n".join(p))
 
 # ---------------------------------------------------------------- armi
@@ -558,8 +542,15 @@ COMBO = {
 }
 
 for c in sorted(classi):
-    p = [f"# {classi[c]}", "", *([f'!!! note ""\n    Nel bot questa classe si chiama **{classi[c].split(" (")[0]}**: è la stessa cosa delle **{ALIAS_CLASSE[classi[c].split(" (")[0]]}**.', ""] if classi[c].split(" (")[0] in ALIAS_CLASSE else []),
-         f"**Come funziona:** {DESC_CLASSE[c]}", "", "## Combo", "", COMBO[c].strip(), ""]
+    _tipo = {**{k: "da taglio" for k in (1, 2, 3, 6, 7, 9, 10, 11)}, 4: "contundente", 5: "contundente", 15: "da taglio e contundente",
+             12: "a distanza", 13: "a distanza", 14: "a distanza"}.get(c, "")
+    _mie = [a for a in armi if a["classe"] == c]
+    p = [f"# {classi[c]}", "",
+         infobox(classi[c], [("Tipo", _tipo), ("Armi", len(_mie)),
+                             ("Rami", ", ".join(sorted({a["ramo"] for a in _mie}, key=lambda r: [x["ramo"] for x in rami].index(r) if r in [x["ramo"] for x in rami] else 99))),
+                             ("Combo", "[vedi sotto](#combo)")]),
+         *([f'!!! note ""\n    Nel bot questa classe si chiama **{classi[c].split(" (")[0]}**: è la stessa cosa delle **{ALIAS_CLASSE[classi[c].split(" (")[0]]}**.', ""] if classi[c].split(" (")[0] in ALIAS_CLASSE else []),
+         f"**{classi[c]}** è una delle {len(classi)} classi d'arma. {DESC_CLASSE[c]}", "", "## Combo", "", COMBO[c].strip(), ""]
     mie = [a for a in armi if a["classe"] == c]
     for r in rami:
         lista = sorted([a for a in mie if a["ramo"] == r["ramo"]], key=lambda a: a["versione"])
@@ -727,12 +718,19 @@ write("armature/index.md", "\n".join(s))
 for x in set_arm:
     xid = x["id_set"]
     m = x["mostro"]
-    p = ["---", "hide:", "  - toc", "---", "", f"# {x['nome']}", ""]
-    info = [f"**Rango:** {x['rango']}", f"**Tipo:** {TIPOSET.get(x['tipo'], x['tipo'])}"]
-    if m in NOME2G:
-        info.append(f"**Mostro:** [{m}](../mostri/{MSLUG[NOME2G[m]]}.md) (grado {NOME2G[m]})")
-    p.append(" · ".join(info))
     ess = x["abilità_set (essenza/anima/fattoria)"]
+    _pz = sorted(PEZZI_SET[xid], key=lambda z: z["idTipo"])
+    _t5 = [max(TIER_P[z["id_pezzo"]], key=lambda t: t["tier"]) for z in _pz if TIER_P[z["id_pezzo"]]]
+    p = [f"# {x['nome']}", "",
+         infobox(x["nome"], [("Rango", x["rango"]), ("Tipo", TIPOSET.get(x["tipo"], x["tipo"])),
+                             ("Mostro", f"[{m}](../mostri/{MSLUG[NOME2G[m]]}.md) (grado {NOME2G[m]})" if m in NOME2G else ""),
+                             ("Pezzi", len(_pz)),
+                             ("Difesa al T5", num(sum(t["difesa"] or 0 for t in _t5)) if _t5 else ""),
+                             ("Slot al T5", sum(t["n_slot"] or 0 for t in _t5) if _t5 else ""),
+                             ("Essenza", ab_link(ABNOME[ess]) if ess in ABNOME else "")]),
+         f"**{x['nome']}** è un'armatura di **rango {x['rango']}**"
+         + (f", fatta con i materiali del [{m}](../mostri/{MSLUG[NOME2G[m]]}.md)" if m in NOME2G else "")
+         + ". Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità."]
     if ess in ABNOME:
         a = AB[ABNOME[ess]]
         v = vals(a)
@@ -758,6 +756,7 @@ for x in set_arm:
             righe.append((f"T{t['tier']}", num(t["difesa"]), t["n_slot"] or "—", "<br>".join(ab) or "—",
                           "<br>".join(mats), num(t["zenny"])))
         p.append(table(["Tier", "Difesa", "Slot", "Abilità", "Materiali", "Zenny"], righe))
+    p += ["", "## Vedi anche", "", "- [Elenco delle armature](index.md)", "- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano"]
     write(f"armature/{SSLUG[xid]}.md", "\n".join(p))
 
 # --- abilita/index.md
@@ -803,10 +802,12 @@ write("abilita/index.md", "\n".join(s))
 # --- una pagina per abilità
 for a in abil:
     i = a["id"]
+    _fonti = [t for t, ok in (("armature", FONTE_ARM.get(i) or ESS_SET.get(i)), ("gemme", GEMME_AB.get(i)), ("abilità combinate", DA_COMB.get(i))) if ok]
     p = [f"# {a['nome']}", "",
-         f"**Categoria:** {a['categoria']} · **Livello massimo:** {a['max']}"
-         + (f" (fino a {a['max con essenza']} con {ab_link(ABNOME[a['potenziata da']], '')})" if a["potenziata da"] in ABNOME else "")
-         + f" · **Armi:** {a['armi']}", ""]
+         infobox(a["nome"], [("Categoria", f"[{a['categoria']}](index.md#{slug(a['categoria'])})"),
+                             ("Livello massimo", f"{a['max']}" + (f" (fino a {a['max con essenza']} con {ab_link(ABNOME[a['potenziata da']], '')})" if a["potenziata da"] in ABNOME else "")),
+                             ("Armi", a["armi"]), ("Si trova su", ", ".join(_fonti))]),
+         f"**{a['nome']}** è un'abilità della categoria *{a['categoria']}*" + (f" ({CAT_DESC[a['categoria']]})" if a["categoria"] in CAT_DESC else "") + ".", ""]
     v = vals(a)
     if a["categoria"] == "Combinata" and COMB_DA.get(i):
         righe = [(lv, ", ".join(f"{ab_link(k, '')} +{n}" for k, n in d.items())) for lv, d in sorted(COMB_DA[i].items())]
@@ -851,6 +852,9 @@ for a in abil:
         p += ["### Abilità combinate", "", table(["Combinata", "Livelli dati"], righe), ""]
     if not trovato:
         p.append("Al momento non si trova su armature o gemme.")
+    p += ["", "## Vedi anche", "", f"- [Tutte le abilità {a['categoria'].lower()}](index.md#{slug(a['categoria'])})",
+          "- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)",
+          "- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi"]
     write(f"abilita/{ABSLUG[i]}.md", "\n".join(p))
 
 nav_arm = "\n".join(
@@ -1271,35 +1275,136 @@ write("profilo/livelli.md", "# Tabella dei livelli\n\nEsperienza totale necessar
       + table(TESTA_LIV, [riga_liv(r) for r in LIV]))
 
 # --- guida: pagine scritte a mano, aggiunte al menu in ordine di nome file
-guida = sorted(f for f in os.listdir(os.path.join(DOCS, "guida")) if f.endswith(".md"))
+guida = sorted(f for f in os.listdir(os.path.join(DOCS, "guida")) if f.endswith(".md") and f != "index.md")
 def titolo(f):
     for riga in open(os.path.join(DOCS, "guida", f), encoding="utf-8"):
         if riga.startswith("# "):
             return riga[2:].strip().replace('"', "'")
     return f[:-3]
 nav_guida = ("  - Guida:\n" + "\n".join(f'      - "{titolo(f)}": guida/{f}' for f in guida) + "\n") if guida else ""
+# ---------------------------------------------------------------- pagine di sezione
+def riga_guida(f, testo):
+    return f"| [{titolo(f)}]({f}) | {testo} |" if f in guida else None
+
+
+write("guida/index.md", "\n".join(x for x in [
+    "# Guida", "",
+    "Il manuale del cacciatore: le regole del gioco, dalla prima caccia alla gestione della Gilda. "
+    "Se sei nuovo, leggi le pagine nell'ordine.", "",
+    "| Pagina | Di cosa parla |", "|---|---|",
+    riga_guida("01-come-si-gioca.md", "la Bacheca, la caccia, stamina e vita, fughe, ricompense, mostri evocati"),
+    riga_guida("02-comandi.md", "tutti i comandi del bot"),
+    "| [Profilo](../profilo/index.md) | livello, esperienza, statistiche e la tabella dei livelli |",
+    riga_guida("03-stati-e-danni.md", "il calcolo dei danni, gli stati del mostro, le parti rotte, il contrattacco"),
+    "| [Spedizioni](../spedizioni/index.md) | il Palico, i luoghi e cosa si trova |",
+    "| [Villaggio](../villaggio/index.md) | gli edifici della Gilda, le esche e i raid |",
+    "| [Mercato](../mercato/index.md) | cosa si compra e cosa si vende |",
+    "| [Achievement](../achievement/index.md) | obiettivi, titoli e trofei |",
+    *[riga_guida(f, "") for f in guida if f not in ("01-come-si-gioca.md", "02-comandi.md", "03-stati-e-danni.md", "04-novita.md", "05-domande-frequenti.md")],
+    riga_guida("05-domande-frequenti.md", "risposte brevi ai dubbi più comuni"),
+    "| [Glossario](../glossario/index.md) | i termini del gioco |",
+    riga_guida("04-novita.md", "cosa è cambiato nelle ultime versioni"),
+] if x is not None))
+
+write("equipaggiamento/index.md", "\n".join([
+    "# Equipaggiamento", "",
+    "Tutto quello che il cacciatore indossa: un'**arma**, cinque **pezzi di armatura** e un **talismano**. "
+    "Pezzi e talismani hanno **slot** dove incastonare le **gemme**; armature, gemme e talismani danno punti nelle **abilità**.", "",
+    "| Pagina | Cosa trovi |", "|---|---|",
+    f"| [Armi](../armi/index.md) | le {len(classi)} classi, le combo e tutte le {len(armi)} armi con i rami di potenziamento |",
+    f"| [Armature](../armature/index.md) | le {len(set_arm)} armature, pezzo per pezzo e tier per tier |",
+    f"| [Abilità](../abilita/index.md) | le {len(abil)} abilità, cosa fanno e dove trovarle |",
+    f"| [Gemme](../gemme/index.md) | le {len(gemme)} gemme, con materiali e livello richiesto |",
+    "| [Talismani](../talismani/index.md) | talismani del Fabbro e dei Box di gilda |", "",
+    '!!! tip "Prova prima di costruire"',
+    "    Nella [Forgia di Gemma](/forgia/) puoi combinare arma, pezzi, gemme e talismano e vedere abilità e danni prima di spendere materiali.",
+]))
+
+# ---------------------------------------------------------------- glossario + tooltip
+GLOSSARIO = {  # termine: (definizione, link dalla cartella docs)
+    "Affinità": ("probabilità in % che un colpo sia critico; può essere negativa (vedi Critico)", "guida/03-stati-e-danni.md#come-si-calcola-un-colpo"),
+    "Box di gilda": ("scatola che contiene talismani, ticket mostro o altri premi; si apre con `/apri box`", "oggetti/gioielli-box-ticket.md#box-di-gilda"),
+    "Caccia": ("il mostro di turno nel canale: tutti lo attaccano insieme finché muore o scappa", "guida/01-come-si-gioca.md"),
+    "Ciclo": ("dopo il mostro 100 la caccia passa al ciclo successivo e riparte dal mostro 1, più forte e con bottino migliore (fino al ciclo 20)", "mostri/index.md"),
+    "Combo": ("la sequenza di colpi propria di ogni classe d'arma, con moltiplicatori ed effetti", "armi/index.md"),
+    "Contrattacco": ("il danno che il mostro ti fa dopo ogni tuo attacco", "guida/03-stati-e-danni.md#il-contrattacco"),
+    "Critico": ("colpo che fa più danni del normale; la probabilità è l'affinità", "guida/03-stati-e-danni.md#come-si-calcola-un-colpo"),
+    "Esca": ("protezione del villaggio: para un raid perso e viene distrutta", "villaggio/index.md#esca"),
+    "Essenza": ("abilità di set: si attiva indossando 2, 3 o 5 pezzi dello stesso set", "abilita/index.md#set"),
+    "Gemma": ("pietra che dà punti abilità; si incastona negli slot", "gemme/index.md"),
+    "Grado": ("la posizione del mostro nella sequenza della caccia, da 1 a 100", "mostri/index.md"),
+    "Manichino": ("allenamento (`/dummy`) con lo stesso calcolo dei danni della caccia, senza ricompense", "guida/02-comandi.md"),
+    "Palico": ("il tuo compagno felino: va in spedizione a raccogliere materiali", "spedizioni/index.md"),
+    "Raid": ("attacco di un mostro al villaggio: va respinto con il bottone Difendi", "villaggio/index.md#raid"),
+    "Ramo": ("linea di potenziamento delle armi (Iniziale, Fattoria, Status…)", "armi/index.md"),
+    "Rango": ("la fascia di un'armatura, da D (la più bassa) a S", "armature/index.md"),
+    "Ricerca": ("bottone che si attiva quando il mostro muore, solo per chi non l'ha attaccato: dà esperienza, zenny e qualche materiale", "guida/01-come-si-gioca.md"),
+    "Slot": ("spazio per una gemma su armi, pezzi di armatura e talismani (da 0 a 3)", "gemme/index.md"),
+    "Stamina": ("quanti attacchi puoi fare su un mostro (1 per attacco, da 3 a 20 col livello); torna piena a ogni nuovo mostro", "profilo/index.md"),
+    "Stato": ("effetto sul mostro: veleno, sanguinamento, paralisi, sonno, KO…", "guida/03-stati-e-danni.md#gli-stati-del-mostro"),
+    "Talismano": ("accessorio con slot per le gemme; si crea dal Fabbro o si trova nei Box di gilda", "talismani/index.md"),
+    "Ticket mostro": ("serve per evocare quel mostro accanto alla caccia", "guida/01-come-si-gioca.md#il-mostro-evocato"),
+    "Ticket sfida": ("serve per sbloccare i potenziamenti delle armi", "oggetti/gioielli-box-ticket.md#ticket-sfida"),
+    "Tier": ("livello di potenziamento di un pezzo di armatura, da T1 a T5", "armature/index.md"),
+    "Zenny": ("la moneta del gioco", "mercato/index.md"),
+}
+for r in sheet("glossario"):
+    t, d = r["termine"], r["significato"]
+    if t and t not in GLOSSARIO and t not in ("Set", "Scalino"):
+        GLOSSARIO[t] = (re.sub(r" \([^)]*foglio[^)]*\)", "", d).replace(" (celle viola nei livelli)", ""), "abilita/index.md")
+s = ["# Glossario", "", "I termini del gioco in ordine alfabetico: clicca un termine per la pagina che lo spiega. Nelle altre pagine, passando il mouse sulle parole sottolineate a puntini compare la definizione breve.", ""]
+s.append(table(["Termine", "Significato"],
+               [(f"[**{t}**](../{GLOSSARIO[t][1]})", GLOSSARIO[t][0][0].upper() + GLOSSARIO[t][0][1:] + ".") for t in sorted(GLOSSARIO, key=slug)]))
+write("glossario/index.md", "\n".join(s))
+os.makedirs(os.path.join(OUT, "includes"), exist_ok=True)
+TOOLTIP = ["Affinità", "Ciclo", "Stamina", "Essenza", "Lucky", "Unlucky"]
+with open(os.path.join(OUT, "includes", "abbreviazioni.md"), "w", encoding="utf-8") as f:
+    f.write("\n".join(f"*[{t}]: {re.sub(r'[`*]', '', GLOSSARIO[t][0])}" for t in TOOLTIP if t in GLOSSARIO) + "\n")
+
 # ---------------------------------------------------------------- mkdocs.yml + stile
-nav_mostri = "\n".join(f"      - {n}: mostri/{MSLUG[g]}.md" for g, n in sorted(MOSTRI.items()))
-nav_armi = "\n".join(f"      - {classi[c]}: armi/{CSLUG[c]}.md" for c in sorted(classi))
+nav_mostri = "\n".join(
+    f"      - Gradi {a}–{min(a + 19, len(MOSTRI))}:\n" + "\n".join(f"          - \"{MOSTRI[g]}\": mostri/{MSLUG[g]}.md" for g in range(a, min(a + 20, len(MOSTRI) + 1)))
+    for a in range(1, len(MOSTRI) + 1, 20))
+_ord = {"01-come-si-gioca.md": 1, "02-comandi.md": 2, "03-stati-e-danni.md": 4, "04-novita.md": 99}
+_altre = [f for f in guida if f not in _ord]
+nav_guida = "\n".join(
+    ["  - Guida:", "      - guida/index.md",
+     *[f'      - "{titolo(f)}": guida/{f}' for f in ("01-come-si-gioca.md", "02-comandi.md") if f in guida],
+     "      - Profilo:", "          - profilo/index.md", "          - Tabella dei livelli: profilo/livelli.md",
+     *[f'      - "{titolo(f)}": guida/{f}' for f in ("03-stati-e-danni.md",) if f in guida],
+     "      - Spedizioni: spedizioni/index.md", "      - Villaggio: villaggio/index.md", "      - Mercato: mercato/index.md",
+     "      - Achievement: achievement/index.md",
+     *[f'      - "{titolo(f)}": guida/{f}' for f in _altre],
+     "      - Glossario: glossario/index.md",
+     *[f'      - "{titolo(f)}": guida/{f}' for f in ("04-novita.md",) if f in guida]]) + "\n"
+nav_armi = "\n".join(f"          - \"{classi[c]}\": armi/{CSLUG[c]}.md" for c in sorted(classi))
+nav_arm = nav_arm.replace("\n      ", "\n          ").replace("      - Rango", "          - Rango", 1)
+nav_ab = nav_ab.replace("\n      ", "\n          ")
+nav_ab = "          " + nav_ab.lstrip()
 yml = f"""site_name: Codex di Alma
 site_description: Codex di Alma, la wiki del bot di caccia per Discord
 docs_dir: docs
 site_dir: ../wiki
-repo_url: https://github.com/edovu/alma-sito
-repo_name: alma-sito
-edit_uri: edit/main/codex/docs/
 use_directory_urls: true
 theme:
   name: material
   language: it
   features:
     - navigation.tabs
+    - navigation.tabs.sticky
     - navigation.top
     - navigation.indexes
+    - navigation.tracking
+    - navigation.footer
+    - navigation.path
+    - toc.follow
     - search.suggest
     - search.highlight
+    - search.share
     - content.tabs.link
-    - content.action.edit
+    - content.tooltips
+  icon:
+    logo: material/book-open-page-variant
   palette:
     - scheme: slate
       primary: brown
@@ -1317,9 +1422,18 @@ plugins:
   - search:
       lang: it
 markdown_extensions:
+  - abbr
   - admonition
+  - pymdownx.details
+  - pymdownx.snippets:
+      base_path:
+        - codex/includes
+        - includes
+      auto_append:
+        - abbreviazioni.md
   - attr_list
   - md_in_html
+  - def_list
   - tables
   - toc:
       permalink: true
@@ -1332,23 +1446,20 @@ extra_css:
   - stile.css
 nav:
   - Home: index.md
-{nav_guida}  - Profilo:
-      - profilo/index.md
-      - Tabella dei livelli: profilo/livelli.md
-  - Spedizioni: spedizioni/index.md
-  - Mostri:
+{nav_guida}  - Mostri:
       - mostri/index.md
 {nav_mostri}
-  - Armi:
-      - armi/index.md
+  - Equipaggiamento:
+      - equipaggiamento/index.md
+      - Armi:
+          - armi/index.md
 {nav_armi}
-  - Armature:
-      - armature/index.md
+      - Armature:
+          - armature/index.md
 {nav_arm}
-  - Abilità:
-      - abilita/index.md
+      - Abilità:
+          - abilita/index.md
 {nav_ab}
-  - Gemme e talismani:
       - Gemme: gemme/index.md
       - Talismani: talismani/index.md
   - Oggetti:
@@ -1357,15 +1468,31 @@ nav:
       - Risorse: oggetti/risorse.md
       - Gioielli, box e ticket: oggetti/gioielli-box-ticket.md
       - Consumabili: oggetti/consumabili.md
-  - Mercato: mercato/index.md
-  - Villaggio: villaggio/index.md
-  - Achievement: achievement/index.md
   - "Forgia ↗": /forgia/
   - "Homepage ↗": /
 """
 with open(os.path.join(OUT, "mkdocs.yml"), "w", encoding="utf-8") as f:
     f.write(yml)
-write("stile.css", """.md-typeset table:not([class]) { font-size: .72rem; }
+write("stile.css", """/* tabelle */
+.md-typeset table:not([class]) { font-size: .78rem; }
 .md-typeset table:not([class]) td { vertical-align: top; }
-.md-grid { max-width: 1400px; }""")
+.md-typeset table:not([class]) tbody tr:nth-child(even) { background: var(--md-default-fg-color--lightest); }
+.md-grid { max-width: 1400px; }
+/* riquadro informativo (infobox) */
+.md-typeset .infobox { float: right; clear: right; width: 17rem; margin: 0 0 1em 1.5em; padding: .4em .8em .2em;
+  border: 1px solid var(--md-default-fg-color--lighter); border-radius: .3rem; background: var(--md-code-bg-color); font-size: .75rem; }
+.md-typeset .infobox-titolo { margin: .2em 0 .4em; text-align: center; font-weight: 700; font-size: .85rem; color: var(--md-accent-fg-color); }
+.md-typeset .infobox table:not([class]) { display: table; width: 100%; margin: 0 0 .4em; font-size: .72rem; box-shadow: none; border: 0; }
+.md-typeset .infobox thead { display: none; }
+.md-typeset .infobox .md-typeset__scrollwrap, .md-typeset .infobox .md-typeset__table { margin: 0; padding: 0; display: block; }
+.md-typeset .infobox table:not([class]) td { padding: .25em .5em; line-height: 1.4; border-top: 1px solid var(--md-default-fg-color--lightest); }
+.md-typeset .infobox table:not([class]) td:first-child { font-weight: 600; white-space: nowrap; width: 1%; }
+.md-typeset .infobox tbody tr:nth-child(even) { background: none; }
+@media screen and (max-width: 44.9375em) { .md-typeset .infobox { float: none; width: auto; margin: 0 0 1em; } }
+.md-typeset h2 { clear: right; }
+/* schede della home */
+.md-typeset .grid.cards > ul > li { transition: border-color .2s, box-shadow .2s; }
+.md-typeset .grid.cards > ul > li:hover { border-color: var(--md-accent-fg-color); }
+""")
+
 print("ok", len(MOSTRI), "mostri,", len(classi), "classi,", len(luoghi), "luoghi")

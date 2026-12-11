@@ -1,8 +1,21 @@
 # Nargacuga
 
-**Grado:** 53 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda oro
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Nargacuga</p>
+
+| | |
+|---|---|
+| Grado | 53 su 100 |
+| Livello consigliato | 44 (ciclo 1) |
+| Vita al ciclo 1 | 946 |
+| Materiali | Zanna<br>Pelle<br>Gemma |
+| Ticket mostro | Box di gilda oro |
+| Armatura | [Set Nargacuga](../armature/set-nargacuga.md) |
+
+</div>
+
+Il **Nargacuga** è il mostro di **grado 53** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 44; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 3.933.621 | 25.029 | 3.509 | 191.532 | 143.649 | 491 |
 | 19 | 8.965.055 | 28.242 | 3.540 | 206.426 | 154.819 | 495 |
 | 20 | 11.072.397 | 31.631 | 3.565 | 221.604 | 166.203 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

@@ -1,8 +1,21 @@
 # Grande Insetto Tuono
 
-**Grado:** 16 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda bronzo
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Grande Insetto Tuono</p>
+
+| | |
+|---|---|
+| Grado | 16 su 100 |
+| Livello consigliato | 14 (ciclo 1) |
+| Vita al ciclo 1 | 289 |
+| Materiali | Ala<br>Fluido<br>Nucleo tonante |
+| Ticket mostro | Box di gilda bronzo |
+| Armatura | [Set Insetto Tuono](../armature/set-insetto-tuono.md) |
+
+</div>
+
+Il **Grande Insetto Tuono** è il mostro di **grado 16** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 14; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 2.854.562 | 23.606 | 3.497 | 186.095 | 139.571 | 489 |
 | 19 | 7.059.052 | 27.033 | 3.529 | 200.881 | 150.661 | 493 |
 | 20 | 10.625.980 | 30.356 | 3.556 | 215.955 | 161.967 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Avidità
 
-**Rango:** C · **Tipo:** fattoria
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Avidità</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | fattoria |
+| Pezzi | 5 |
+| Difesa al T5 | 2.670 |
+| Slot al T5 | 8 |
+| Essenza | [Avidità](../abilita/avidita.md) |
+
+</div>
+
+**Set Avidità** è un'armatura di **rango C**. Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Avidità"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -67,5 +77,10 @@ hide:
 | T3 | 324 | 1 | [Guardia](../abilita/guardia.md) 1 | Trassaco prismatico ×25<br>Insetto drago ×25 | 58.210 |
 | T4 | 411 | 1 | [Guardia](../abilita/guardia.md) 1 | Erba lunare ×35<br>Fungo dorato ×35<br>Seme armatura ×10 | 97.460 |
 | T5 | 534 | 1 | [Guardia](../abilita/guardia.md) 1 | Foglia di cristallo ×50<br>Fiore del drago ×50<br>Seme armatura ×15 | 214.410 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Amatsu
 
-**Rango:** A · **Tipo:** mostro grande · **Mostro:** [Amatsu](../mostri/086-amatsu.md) (grado 86)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Amatsu</p>
+
+| | |
+|---|---|
+| Rango | A |
+| Tipo | mostro grande |
+| Mostro | [Amatsu](../mostri/086-amatsu.md) (grado 86) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.710 |
+| Slot al T5 | 13 |
+
+</div>
+
+**Set Amatsu** è un'armatura di **rango A**, fatta con i materiali del [Amatsu](../mostri/086-amatsu.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Colpo doppio](../abilita/colpo-doppio.md) 3, [Lupo solitario](../abilita/lupo-solitario.md) 3, [Guardia](../abilita/guardia.md) 2, [Ripresa](../abilita/ripresa.md) 2, [Stamina su](../abilita/stamina-su.md) 2, [Conversione critica](../abilita/conversione-critica.md) 1, [Adrenalina](../abilita/adrenalina.md) 1, [Pazienza](../abilita/pazienza.md) 1
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 351 | 2 | [Pazienza](../abilita/pazienza.md) 1 | Amatsu: Scaglia ×25<br>Amatsu: Pleura ×10<br>Minerale di carbalite ×8 | 68.660 |
 | T4 | 430 | 2 | [Pazienza](../abilita/pazienza.md) 1 | Amatsu: Scaglia ×35<br>Amatsu: Pleura ×18<br>Amatsu: Gemma ×3<br>Minerale di carbalite ×12 | 109.320 |
 | T5 | 542 | 2 | [Pazienza](../abilita/pazienza.md) 1 | Amatsu: Scaglia ×50<br>Amatsu: Pleura ×30<br>Amatsu: Gemma ×6<br>Minerale di carbalite ×20 | 228.880 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

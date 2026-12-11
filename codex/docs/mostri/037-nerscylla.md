@@ -1,8 +1,21 @@
 # Nerscylla
 
-**Grado:** 37 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda argento
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Nerscylla</p>
+
+| | |
+|---|---|
+| Grado | 37 su 100 |
+| Livello consigliato | 31 (ciclo 1) |
+| Vita al ciclo 1 | 681 |
+| Materiali | Carapace<br>Seta<br>Gemma |
+| Ticket mostro | Box di gilda argento |
+| Armatura | [Set Nerscylla](../armature/set-nerscylla.md) |
+
+</div>
+
+Il **Nerscylla** è il mostro di **grado 37** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 31; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 3.371.562 | 24.487 | 3.504 | 189.176 | 141.882 | 490 |
 | 19 | 8.180.856 | 27.716 | 3.535 | 204.023 | 153.018 | 494 |
 | 20 | 10.878.268 | 31.077 | 3.561 | 219.157 | 164.367 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

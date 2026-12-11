@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Basarios
 
-**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Basarios](../mostri/045-basarios.md) (grado 45)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Basarios</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | mostro grande |
+| Mostro | [Basarios](../mostri/045-basarios.md) (grado 45) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.680 |
+| Slot al T5 | 9 |
+
+</div>
+
+**Set Basarios** è un'armatura di **rango C**, fatta con i materiali del [Basarios](../mostri/045-basarios.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Guardia](../abilita/guardia.md) 3, [Difesa su](../abilita/difesa-su.md) 3, [Adrenalina](../abilita/adrenalina.md) 3, [Scherma](../abilita/scherma.md) 2, [Tenacia](../abilita/tenacia.md) 1, [Ripresa](../abilita/ripresa.md) 1
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 332 | 1 | [Adrenalina](../abilita/adrenalina.md) 2 | Basarios: Guscio ×25<br>Basarios: Carapace ×10<br>Minerale di machalite ×8 | 60.970 |
 | T4 | 416 | 1 | [Adrenalina](../abilita/adrenalina.md) 2 | Basarios: Guscio ×35<br>Basarios: Carapace ×18<br>Basarios: Gemma ×3<br>Minerale di machalite ×12 | 100.600 |
 | T5 | 536 | 2 | [Adrenalina](../abilita/adrenalina.md) 3 | Basarios: Guscio ×50<br>Basarios: Carapace ×30<br>Basarios: Gemma ×6<br>Minerale di machalite ×20 | 218.260 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

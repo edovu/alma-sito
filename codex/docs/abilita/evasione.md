@@ -1,6 +1,19 @@
 # Evasione
 
-**Categoria:** Statistica · **Livello massimo:** 3 · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Evasione</p>
+
+| | |
+|---|---|
+| Categoria | [Statistica](index.md#statistica) |
+| Livello massimo | 3 |
+| Armi | tutte |
+| Si trova su | armature, gemme |
+
+</div>
+
+**Evasione** è un'abilità della categoria *Statistica* (vita, difesa, stamina e sopravvivenza).
 
 ## Effetto
 
@@ -41,5 +54,12 @@
 |---|---|---|---|---|
 | Gemma Evasione I | 1 | 60 | Gioiello suiko ×3<br>Yian Kut-Ku: Scaglia ×15 | 20.200 |
 | Gemma Evasione II | 2 | 300 | Gioiello scorrisangue ×5<br>Nargacuga: Pelle ×20<br>Nargacuga: Gemma ×5 | 833.600 |
+
+
+## Vedi anche
+
+- [Tutte le abilità statistica](index.md#statistica)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

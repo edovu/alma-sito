@@ -1,8 +1,21 @@
 # Valstrax
 
-**Grado:** 78 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda platino
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Valstrax</p>
+
+| | |
+|---|---|
+| Grado | 78 su 100 |
+| Livello consigliato | 63 (ciclo 1) |
+| Vita al ciclo 1 | 1.781 |
+| Materiali | Membrana<br>Scaglia<br>Gemma |
+| Ticket mostro | Box di gilda platino |
+| Armatura | [Set Valstrax](../armature/set-valstrax.md) |
+
+</div>
+
+Il **Valstrax** è il mostro di **grado 78** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 63; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 5.046.554 | 25.816 | 3.517 | 195.228 | 146.421 | 492 |
 | 19 | 9.948.380 | 29.072 | 3.546 | 210.194 | 157.646 | 496 |
 | 20 | 11.379.065 | 32.507 | 3.571 | 225.442 | 169.081 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

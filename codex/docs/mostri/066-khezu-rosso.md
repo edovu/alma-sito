@@ -1,8 +1,21 @@
 # Khezu rosso
 
-**Grado:** 66 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda platino
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Khezu rosso</p>
+
+| | |
+|---|---|
+| Grado | 66 su 100 |
+| Livello consigliato | 54 (ciclo 1) |
+| Vita al ciclo 1 | 1.185 |
+| Materiali | Fluido<br>Pelle<br>Gemma |
+| Ticket mostro | Box di gilda platino |
+| Armatura | [Set Khezu rosso](../armature/set-khezu-rosso.md) |
+
+</div>
+
+Il **Khezu rosso** è il mostro di **grado 66** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 54; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 4.480.738 | 25.437 | 3.513 | 193.452 | 145.089 | 491 |
 | 19 | 9.522.201 | 28.672 | 3.543 | 208.383 | 156.287 | 495 |
 | 20 | 11.231.353 | 32.085 | 3.568 | 223.597 | 167.698 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

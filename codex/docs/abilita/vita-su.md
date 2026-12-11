@@ -1,6 +1,19 @@
 # Vita su
 
-**Categoria:** Statistica · **Livello massimo:** 3 · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Vita su</p>
+
+| | |
+|---|---|
+| Categoria | [Statistica](index.md#statistica) |
+| Livello massimo | 3 |
+| Armi | tutte |
+| Si trova su | armature, gemme, abilità combinate |
+
+</div>
+
+**Vita su** è un'abilità della categoria *Statistica* (vita, difesa, stamina e sopravvivenza).
 
 ## Effetto
 
@@ -49,5 +62,12 @@
 | Combinata | Livelli dati |
 |---|---|
 | [Fortezza](fortezza.md) | liv 1: +2, liv 2: +3, liv 3: +3 |
+
+
+## Vedi anche
+
+- [Tutte le abilità statistica](index.md#statistica)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

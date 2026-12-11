@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Iodrome
 
-**Rango:** D · **Tipo:** mostro grande · **Mostro:** [Iodrome](../mostri/020-iodrome.md) (grado 20)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Iodrome</p>
+
+| | |
+|---|---|
+| Rango | D |
+| Tipo | mostro grande |
+| Mostro | [Iodrome](../mostri/020-iodrome.md) (grado 20) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.660 |
+| Slot al T5 | 8 |
+
+</div>
+
+**Set Iodrome** è un'armatura di **rango D**, fatta con i materiali del [Iodrome](../mostri/020-iodrome.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Status up](../abilita/status-up.md) 3, [Medicina](../abilita/medicina.md) 2, [Indebolito](../abilita/indebolito.md) 2, [Punto debole](../abilita/punto-debole.md) 2, [Recupero](../abilita/recupero.md) 2
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 319 | 1 | [Recupero](../abilita/recupero.md) 1 | Iodrome: Pelle ×25<br>Iodrome: Scaglia ×10<br>Ioprey: Scaglia ×15<br>Minerale di ferro ×8 | 56.390 |
 | T4 | 407 | 1 | [Recupero](../abilita/recupero.md) 2 | Iodrome: Pelle ×35<br>Iodrome: Scaglia ×18<br>Iodrome: Gemma ×3<br>Ioprey: Scaglia ×25<br>Minerale di ferro ×12 | 95.370 |
 | T5 | 532 | 1 | [Recupero](../abilita/recupero.md) 2 | Iodrome: Pelle ×50<br>Iodrome: Scaglia ×30<br>Iodrome: Gemma ×6<br>Ioprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.860 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

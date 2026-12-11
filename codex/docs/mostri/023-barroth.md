@@ -1,8 +1,21 @@
 # Barroth
 
-**Grado:** 23 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda argento
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Barroth</p>
+
+| | |
+|---|---|
+| Grado | 23 su 100 |
+| Livello consigliato | 20 (ciclo 1) |
+| Vita al ciclo 1 | 358 |
+| Materiali | Guscio<br>Pelle<br>Gemma |
+| Ticket mostro | Box di gilda argento |
+| Armatura | [Set Barroth](../armature/set-barroth.md) |
+
+</div>
+
+Il **Barroth** è il mostro di **grado 23** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 20; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 2.995.355 | 23.919 | 3.499 | 187.121 | 140.340 | 489 |
 | 19 | 7.439.431 | 27.260 | 3.531 | 201.927 | 151.445 | 494 |
 | 20 | 10.709.762 | 30.595 | 3.558 | 217.021 | 162.766 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

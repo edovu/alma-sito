@@ -1,6 +1,19 @@
 # Spada e scudo
 
-**Come funziona:** Combo di tre colpi sempre più forti; i colpi critici fanno più danni che con le altre armi.
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Spada e scudo</p>
+
+| | |
+|---|---|
+| Tipo | da taglio |
+| Armi | 60 |
+| Rami | Iniziale, Fattoria, Brutale, Tuono, Status, Acqua, Fuoco, Ghiaccio, Drago, Finale |
+| Combo | [vedi sotto](#combo) |
+
+</div>
+
+**Spada e scudo** è una delle 15 classi d'arma. Combo di tre colpi sempre più forti; i colpi critici fanno più danni che con le altre armi.
 
 ## Combo
 

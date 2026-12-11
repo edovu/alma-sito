@@ -1,8 +1,21 @@
 # Gypceros
 
-**Grado:** 25 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda argento
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Gypceros</p>
+
+| | |
+|---|---|
+| Grado | 25 su 100 |
+| Livello consigliato | 21 (ciclo 1) |
+| Vita al ciclo 1 | 379 |
+| Materiali | Pelle<br>Cresta<br>Gemma |
+| Ticket mostro | Box di gilda argento |
+| Armatura | [Set Gypceros](../armature/set-gypceros.md) |
+
+</div>
+
+Il **Gypceros** è il mostro di **grado 25** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 21; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 3.041.616 | 24.005 | 3.500 | 187.414 | 140.560 | 489 |
 | 19 | 7.547.299 | 27.325 | 3.532 | 202.226 | 151.670 | 494 |
 | 20 | 10.733.757 | 30.664 | 3.559 | 217.326 | 162.994 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

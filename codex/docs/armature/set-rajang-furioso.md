@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Rajang furioso
 
-**Rango:** S · **Tipo:** mostro grande · **Mostro:** [Rajang furioso](../mostri/093-rajang-furioso.md) (grado 93)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Rajang furioso</p>
+
+| | |
+|---|---|
+| Rango | S |
+| Tipo | mostro grande |
+| Mostro | [Rajang furioso](../mostri/093-rajang-furioso.md) (grado 93) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.715 |
+| Slot al T5 | 15 |
+| Essenza | [Essenza del Rajang](../abilita/essenza-del-rajang.md) |
+
+</div>
+
+**Set Rajang furioso** è un'armatura di **rango S**, fatta con i materiali del [Rajang furioso](../mostri/093-rajang-furioso.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Rajang"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -65,5 +76,10 @@ hide:
 | T3 | 355 | 2 | [Tenacia](../abilita/tenacia.md) 1 | Rajang furioso: Pelliccia ×25<br>Rajang furioso: Pelle ×10<br>Minerale di meldspar ×8 | 70.000 |
 | T4 | 432 | 2 | [Tenacia](../abilita/tenacia.md) 1 | Rajang furioso: Pelliccia ×35<br>Rajang furioso: Pelle ×18<br>Rajang furioso: Gemma ×3<br>Minerale di meldspar ×12 | 110.830 |
 | T5 | 543 | 3 | [Tenacia](../abilita/tenacia.md) 1 | Rajang furioso: Pelliccia ×50<br>Rajang furioso: Pelle ×30<br>Rajang furioso: Gemma ×6<br>Minerale di meldspar ×20 | 230.700 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

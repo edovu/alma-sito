@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Diablos nera
 
-**Rango:** A · **Tipo:** mostro grande · **Mostro:** [Diablos nera](../mostri/076-diablos-nera.md) (grado 76)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Diablos nera</p>
+
+| | |
+|---|---|
+| Rango | A |
+| Tipo | mostro grande |
+| Mostro | [Diablos nera](../mostri/076-diablos-nera.md) (grado 76) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.705 |
+| Slot al T5 | 13 |
+| Essenza | [Essenza del Diablos](../abilita/essenza-del-diablos.md) |
+
+</div>
+
+**Set Diablos nera** è un'armatura di **rango A**, fatta con i materiali del [Diablos nera](../mostri/076-diablos-nera.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Diablos"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -67,5 +78,10 @@ hide:
 | T3 | 347 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | Diablos nera: Guscio ×25<br>Diablos nera: Corno ×10<br>Minerale di carbalite ×8 | 66.760 |
 | T4 | 427 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 3 | Diablos nera: Guscio ×35<br>Diablos nera: Corno ×18<br>Diablos nera: Gemma ×3<br>Minerale di carbalite ×12 | 107.180 |
 | T5 | 541 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 3 | Diablos nera: Guscio ×50<br>Diablos nera: Corno ×30<br>Diablos nera: Gemma ×6<br>Minerale di carbalite ×20 | 226.280 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,8 +1,21 @@
 # Gammoth
 
-**Grado:** 56 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda oro
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Gammoth</p>
+
+| | |
+|---|---|
+| Grado | 56 su 100 |
+| Livello consigliato | 46 (ciclo 1) |
+| Vita al ciclo 1 | 999 |
+| Materiali | Pelliccia<br>Zanna<br>Gemma |
+| Ticket mostro | Box di gilda oro |
+| Armatura | [Set Gammoth](../armature/set-gammoth.md) |
+
+</div>
+
+Il **Gammoth** è il mostro di **grado 56** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 46; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 4.052.966 | 25.123 | 3.510 | 191.974 | 143.981 | 491 |
 | 19 | 9.101.102 | 28.341 | 3.540 | 206.877 | 155.158 | 495 |
 | 20 | 11.108.981 | 31.736 | 3.566 | 222.063 | 166.548 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

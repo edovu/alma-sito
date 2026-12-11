@@ -1,8 +1,21 @@
 # Astalos
 
-**Grado:** 57 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda oro
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Astalos</p>
+
+| | |
+|---|---|
+| Grado | 57 su 100 |
+| Livello consigliato | 47 (ciclo 1) |
+| Vita al ciclo 1 | 1.017 |
+| Materiali | Scaglia<br>Membrana<br>Gemma |
+| Ticket mostro | Box di gilda oro |
+| Armatura | [Set Astalos](../armature/set-astalos.md) |
+
+</div>
+
+Il **Astalos** è il mostro di **grado 57** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 47; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 4.093.714 | 25.154 | 3.511 | 192.122 | 144.091 | 491 |
 | 19 | 9.145.526 | 28.374 | 3.541 | 207.027 | 155.271 | 495 |
 | 20 | 11.121.189 | 31.771 | 3.566 | 222.217 | 166.663 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

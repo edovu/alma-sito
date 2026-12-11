@@ -1,6 +1,19 @@
 # Essenza dell'Alatreon
 
-**Categoria:** Set · **Livello massimo:** 3 · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Essenza dell'Alatreon</p>
+
+| | |
+|---|---|
+| Categoria | [Set](index.md#set) |
+| Livello massimo | 3 |
+| Armi | tutte |
+| Si trova su | armature, gemme |
+
+</div>
+
+**Essenza dell'Alatreon** è un'abilità della categoria *Set* (essenze e abilità che si attivano con più pezzi dello stesso set).
 
 ## Effetto
 
@@ -17,5 +30,12 @@ Potenzia Giocoliere: +1 livello (2 pezzi) / +1 (3 pezzi) / +2 (5 pezzi); i livel
 | Gemma Essenza dell'Alatreon | 1 | 300 | Gioiello lapislazuli ×5<br>Alatreon: Placca ×25<br>Alatreon: Gemma ×8 | 833.600 |
 
 La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati.
+
+
+## Vedi anche
+
+- [Tutte le abilità set](index.md#set)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

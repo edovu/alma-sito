@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Gore Magala
 
-**Rango:** A · **Tipo:** mostro grande · **Mostro:** [Gore Magala](../mostri/074-gore-magala.md) (grado 74)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Gore Magala</p>
+
+| | |
+|---|---|
+| Rango | A |
+| Tipo | mostro grande |
+| Mostro | [Gore Magala](../mostri/074-gore-magala.md) (grado 74) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.700 |
+| Slot al T5 | 13 |
+| Essenza | [Essenza del Gore Magala](../abilita/essenza-del-gore-magala.md) |
+
+</div>
+
+**Set Gore Magala** è un'armatura di **rango A**, fatta con i materiali del [Gore Magala](../mostri/074-gore-magala.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Gore Magala"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -67,5 +78,10 @@ hide:
 | T3 | 346 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | Gore Magala: Scaglia ×25<br>Gore Magala: Corno ×10<br>Minerale di carbalite ×8 | 66.390 |
 | T4 | 426 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | Gore Magala: Scaglia ×35<br>Gore Magala: Corno ×18<br>Gore Magala: Gemma ×3<br>Minerale di carbalite ×12 | 106.750 |
 | T5 | 540 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 3 | Gore Magala: Scaglia ×50<br>Gore Magala: Corno ×30<br>Gore Magala: Gemma ×6<br>Minerale di carbalite ×20 | 225.760 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

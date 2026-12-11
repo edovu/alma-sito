@@ -1,8 +1,21 @@
 # Plesioth
 
-**Grado:** 40 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda argento
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Plesioth</p>
+
+| | |
+|---|---|
+| Grado | 40 su 100 |
+| Livello consigliato | 34 (ciclo 1) |
+| Vita al ciclo 1 | 728 |
+| Materiali | Scaglia<br>Pinna<br>Gemma |
+| Ticket mostro | Box di gilda argento |
+| Armatura | [Set Plesioth](../armature/set-plesioth.md) |
+
+</div>
+
+Il **Plesioth** è il mostro di **grado 40** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 34; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 3.467.116 | 24.598 | 3.505 | 189.617 | 142.213 | 490 |
 | 19 | 8.334.234 | 27.814 | 3.536 | 204.473 | 153.355 | 494 |
 | 20 | 10.914.541 | 31.180 | 3.562 | 219.615 | 164.711 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

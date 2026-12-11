@@ -1,8 +1,21 @@
 # Diablos
 
-**Grado:** 61 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda platino
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Diablos</p>
+
+| | |
+|---|---|
+| Grado | 61 su 100 |
+| Livello consigliato | 50 (ciclo 1) |
+| Vita al ciclo 1 | 1.091 |
+| Materiali | Guscio<br>Coda<br>Gemma |
+| Ticket mostro | Box di gilda platino |
+| Armatura | [Set Diablos](../armature/set-diablos.md) |
+
+</div>
+
+Il **Diablos** è il mostro di **grado 61** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 50; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 4.261.338 | 25.280 | 3.512 | 192.713 | 144.534 | 491 |
 | 19 | 9.318.278 | 28.506 | 3.542 | 207.630 | 155.722 | 495 |
 | 20 | 11.170.085 | 31.910 | 3.567 | 222.830 | 167.123 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

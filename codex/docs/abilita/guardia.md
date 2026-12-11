@@ -1,6 +1,19 @@
 # Guardia
 
-**Categoria:** Statistica · **Livello massimo:** 3 (fino a 5 con [Essenza del Tigrex](essenza-del-tigrex.md)) · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Guardia</p>
+
+| | |
+|---|---|
+| Categoria | [Statistica](index.md#statistica) |
+| Livello massimo | 3 (fino a 5 con [Essenza del Tigrex](essenza-del-tigrex.md)) |
+| Armi | tutte |
+| Si trova su | armature, gemme |
+
+</div>
+
+**Guardia** è un'abilità della categoria *Statistica* (vita, difesa, stamina e sopravvivenza).
 
 ## Effetto
 
@@ -50,5 +63,12 @@
 |---|---|---|---|---|
 | Gemma Guardia I | 1 | 60 | Gioiello suiko ×3<br>Daimyo Hermitaur: Guscio ×15 | 20.200 |
 | Gemma Guardia II | 2 | 300 | Gioiello scorrisangue ×5<br>Uragaan: Mento ×20<br>Uragaan: Gemma ×5 | 833.600 |
+
+
+## Vedi anche
+
+- [Tutte le abilità statistica](index.md#statistica)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

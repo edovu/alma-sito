@@ -1,8 +1,21 @@
 # Chameleos
 
-**Grado:** 65 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda platino
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Chameleos</p>
+
+| | |
+|---|---|
+| Grado | 65 su 100 |
+| Livello consigliato | 53 (ciclo 1) |
+| Vita al ciclo 1 | 1.166 |
+| Materiali | Pelle<br>Coda<br>Gemma |
+| Ticket mostro | Box di gilda platino |
+| Armatura | [Set Chameleos](../armature/set-chameleos.md) |
+
+</div>
+
+Il **Chameleos** è il mostro di **grado 65** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 53; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 4.436.021 | 25.406 | 3.513 | 193.304 | 144.978 | 491 |
 | 19 | 9.482.550 | 28.639 | 3.543 | 208.232 | 156.174 | 495 |
 | 20 | 11.219.086 | 32.050 | 3.568 | 223.444 | 167.583 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

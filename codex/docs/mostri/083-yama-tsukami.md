@@ -1,8 +1,21 @@
 # Yama Tsukami
 
-**Grado:** 83 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda diamante
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Yama Tsukami</p>
+
+| | |
+|---|---|
+| Grado | 83 su 100 |
+| Livello consigliato | 67 (ciclo 1) |
+| Vita al ciclo 1 | 1.912 |
+| Materiali | Tentacolo<br>Radice<br>Gemma |
+| Ticket mostro | Box di gilda diamante |
+| Armatura | [Set Yama Tsukami](../armature/set-yama-tsukami.md) |
+
+</div>
+
+Il **Yama Tsukami** è il mostro di **grado 83** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 67; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 5.296.187 | 25.975 | 3.519 | 195.970 | 146.977 | 492 |
 | 19 | 10.095.685 | 29.240 | 3.548 | 210.950 | 158.212 | 496 |
 | 20 | 11.440.893 | 32.684 | 3.572 | 226.211 | 169.658 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

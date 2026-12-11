@@ -1,8 +1,21 @@
 # Blangonga rame
 
-**Grado:** 73 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda platino
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Blangonga rame</p>
+
+| | |
+|---|---|
+| Grado | 73 su 100 |
+| Livello consigliato | 60 (ciclo 1) |
+| Vita al ciclo 1 | 1.653 |
+| Materiali | Pelliccia<br>Pelle<br>Gemma |
+| Ticket mostro | Box di gilda platino |
+| Armatura | [Set Blangonga rame](../armature/set-blangonga-rame.md) |
+
+</div>
+
+Il **Blangonga rame** è il mostro di **grado 73** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 60; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 4.804.611 | 25.658 | 3.516 | 194.487 | 145.866 | 491 |
 | 19 | 9.782.527 | 28.905 | 3.545 | 209.439 | 157.079 | 496 |
 | 20 | 11.317.403 | 32.331 | 3.570 | 224.673 | 168.504 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

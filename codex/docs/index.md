@@ -1,7 +1,19 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Codex di Alma
 
-Benvenuto nel Codex di Alma, la raccolta di informazioni sul bot di caccia. Qui trovi le informazioni su mostri, armi, armature, abilità, gemme, talismani, oggetti, mercato, spedizioni, villaggio, achievement e tutto il resto.
-Le pagine con i dati sono generate direttamente dal database del bot, quindi sono sempre allineate alla versione in gioco.
+Il **Codex** è il manuale di **Alma**, il bot di caccia della Gilda su Discord: come si gioca, cosa fanno armi e abilità, dove trovare i materiali. I dati (mostri, armi, armature, prezzi…) vengono direttamente dal database del bot. Aggiornato alla **versione 0.10.4**.
+
+!!! tip "Nuovo cacciatore? Inizia da qui"
+    1. Leggi **[Come si gioca](guida/01-come-si-gioca.md)**: la caccia, la stamina e le ricompense in cinque minuti.
+    2. Tieni a portata di mano i **[Comandi](guida/02-comandi.md)**, il **[Glossario](glossario/index.md)** e le **[Domande frequenti](guida/05-domande-frequenti.md)**.
+    3. Scegli un'**[arma](armi/index.md)** e prova i set nella **[Forgia di Gemma](/forgia/)**.
+
+## Manuale del cacciatore
 
 <div class="grid cards" markdown>
 
@@ -15,74 +27,103 @@ Le pagine con i dati sono generate direttamente dal database del bot, quindi son
     ---
     Tutti i comandi del bot e a cosa servono.
 
--   :material-account-circle: **[Profilo del cacciatore](profilo/index.md)**
+-   :material-account-circle: **[Profilo e livelli](profilo/index.md)**
 
     ---
-    Livello, esperienza, vita, stamina, attacco e difesa: cosa mostra il profilo e come crescono.
+    Livello, esperienza, vita, stamina, attacco e difesa.
+
+-   :material-sword-cross: **[Stati e danni](guida/03-stati-e-danni.md)**
+
+    ---
+    Come si calcola un colpo, gli stati del mostro e il contrattacco.
 
 -   :material-map-marker-path: **[Spedizioni](spedizioni/index.md)**
 
     ---
-    I 11 luoghi da esplorare, il livello richiesto e cosa si trova.
+    Il Palico e i 11 luoghi da esplorare.
 
--   :material-paw: **[Mostri](mostri/index.md)**
-
-    ---
-    I 100 mostri, le loro statistiche ciclo per ciclo e i materiali che lasciano.
-
--   :material-sword: **[Armi](armi/index.md)**
+-   :material-home-group: **[Villaggio](villaggio/index.md)**
 
     ---
-    Le 15 classi d'arma, i rami di potenziamento e tutte le 900 armi.
-
--   :material-tshirt-crew: **[Armature](armature/index.md)**
-
-    ---
-    Le 103 armature, pezzo per pezzo e tier per tier, con abilità, slot ed essenze.
-
--   :material-star-four-points: **[Abilità](abilita/index.md)**
-
-    ---
-    Le 80 abilità: cosa fanno a ogni livello e dove trovarle.
-
--   :material-diamond-stone: **[Gemme](gemme/index.md)**
-
-    ---
-    Le 110 gemme per fascia, con livello richiesto, materiali e prezzi.
-
--   :material-necklace: **[Talismani](talismani/index.md)**
-
-    ---
-    I talismani base del Fabbro e quelli casuali dei Box di gilda.
-
--   :material-bag-personal: **[Oggetti](oggetti/index.md)**
-
-    ---
-    Materiali, risorse, gioielli, box, ticket e consumabili: dove si trovano e a cosa servono.
+    Gli edifici della Gilda, le esche e i raid.
 
 -   :material-storefront: **[Mercato](mercato/index.md)**
 
     ---
     Cosa si compra, cosa si vende e a quanto.
 
--   :material-home-group: **[Villaggio](villaggio/index.md)**
-
-    ---
-    Gli edifici della gilda e i materiali da donare per ogni livello.
-
 -   :material-trophy: **[Achievement](achievement/index.md)**
 
     ---
-    Tutti gli achievement e i trofei, e come sbloccarli.
+    Obiettivi, titoli e trofei.
+
+</div>
+
+## Enciclopedia
+
+<div class="grid cards" markdown>
+
+-   :material-paw: **[Mostri](mostri/index.md)**
+
+    ---
+    I 100 mostri, ciclo per ciclo, e i materiali che lasciano.
+
+-   :material-sword: **[Armi](armi/index.md)**
+
+    ---
+    Le 15 classi, le loro combo e tutte le 900 armi.
+
+-   :material-tshirt-crew: **[Armature](armature/index.md)**
+
+    ---
+    Le 103 armature, pezzo per pezzo e tier per tier.
+
+-   :material-star-four-points: **[Abilità](abilita/index.md)**
+
+    ---
+    Le 80 abilità e dove trovarle.
+
+-   :material-diamond-stone: **[Gemme](gemme/index.md)**
+
+    ---
+    Le 110 gemme da incastonare.
+
+-   :material-necklace: **[Talismani](talismani/index.md)**
+
+    ---
+    Talismani del Fabbro e dei Box di gilda.
+
+-   :material-bag-personal: **[Oggetti](oggetti/index.md)**
+
+    ---
+    Materiali, risorse, gioielli, ticket e consumabili.
+
+-   :material-book-alphabet: **[Glossario](glossario/index.md)**
+
+    ---
+    I termini del gioco spiegati in breve.
+
+</div>
+
+## Strumenti
+
+<div class="grid cards" markdown>
 
 -   :material-shield-sword: **[Forgia di Gemma](/forgia/)**
 
     ---
-    Il simulatore di set: scegli arma, armatura, gemme e talismano e guarda abilità e danni.
+    Il simulatore di set: arma, armatura, gemme e talismano, con abilità e danni.
+
+-   :material-bulletin-board: **[Bacheca delle build](/forgia/#bacheca)**
+
+    ---
+    Le build condivise dagli altri cacciatori.
+
+-   :material-newspaper-variant: **[Novità](guida/04-novita.md)**
+
+    ---
+    Cosa è cambiato nelle ultime versioni del bot.
 
 </div>
-
-!!! note "In costruzione"
-    Il Codex cresce un po' alla volta: se trovi un errore, usa la matita in alto a destra della pagina.
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

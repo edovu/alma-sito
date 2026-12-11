@@ -1,8 +1,21 @@
 # Nakarkos
 
-**Grado:** 96 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda diamante
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Nakarkos</p>
+
+| | |
+|---|---|
+| Grado | 96 su 100 |
+| Livello consigliato | 77 (ciclo 1) |
+| Vita al ciclo 1 | 2.271 |
+| Materiali | Osso<br>Nucleo<br>Gemma |
+| Ticket mostro | Box di gilda diamante |
+| Armatura | [Set Nakarkos](../armature/set-nakarkos.md) |
+
+</div>
+
+Il **Nakarkos** è il mostro di **grado 96** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 77; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 5.973.681 | 26.389 | 3.523 | 197.901 | 148.426 | 493 |
 | 19 | 10.380.123 | 29.677 | 3.551 | 212.918 | 159.689 | 497 |
 | 20 | 12.213.074 | 33.145 | 3.572 | 228.215 | 171.161 | 500 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

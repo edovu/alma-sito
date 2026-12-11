@@ -1,8 +1,21 @@
 # Tetsucabra
 
-**Grado:** 32 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda argento
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Tetsucabra</p>
+
+| | |
+|---|---|
+| Grado | 32 su 100 |
+| Livello consigliato | 27 (ciclo 1) |
+| Vita al ciclo 1 | 454 |
+| Materiali | Pelle<br>Zanna<br>Gemma |
+| Ticket mostro | Box di gilda argento |
+| Armatura | [Set Tetsucabra](../armature/set-tetsucabra.md) |
+
+</div>
+
+Il **Tetsucabra** è il mostro di **grado 32** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 27; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 3.223.553 | 24.293 | 3.502 | 188.441 | 141.331 | 490 |
 | 19 | 7.920.271 | 27.553 | 3.534 | 203.274 | 152.456 | 494 |
 | 20 | 10.817.943 | 30.904 | 3.560 | 218.393 | 163.795 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

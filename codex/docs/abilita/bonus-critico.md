@@ -1,6 +1,19 @@
 # Bonus critico
 
-**Categoria:** Critico · **Livello massimo:** 3 · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Bonus critico</p>
+
+| | |
+|---|---|
+| Categoria | [Critico](index.md#critico) |
+| Livello massimo | 3 |
+| Armi | tutte |
+| Si trova su | armature, gemme, abilità combinate |
+
+</div>
+
+**Bonus critico** è un'abilità della categoria *Critico* (probabilità e forza dei colpi critici).
 
 ## Effetto
 
@@ -49,5 +62,12 @@
 |---|---|
 | [Lampo](lampo.md) | liv 1: +2, liv 2: +3 |
 | [Furia](furia.md) | liv 2: +1, liv 3: +2 |
+
+
+## Vedi anche
+
+- [Tutte le abilità critico](index.md#critico)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

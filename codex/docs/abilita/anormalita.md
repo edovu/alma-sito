@@ -1,6 +1,19 @@
 # Anormalità
 
-**Categoria:** Combinata · **Livello massimo:** 3 · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Anormalità</p>
+
+| | |
+|---|---|
+| Categoria | [Combinata](index.md#combinata) |
+| Livello massimo | 3 |
+| Armi | tutte |
+| Si trova su | armature, gemme |
+
+</div>
+
+**Anormalità** è un'abilità della categoria *Combinata* (danno livelli di più abilità insieme).
 
 ## Effetto
 
@@ -27,5 +40,12 @@
 |---|---|---|---|---|
 | Gemma Anormalità I | 1 | 100 | Gioiello akito ×3<br>Chameleos: Pelle ×25 | 42.600 |
 | Gemma Anormalità II | 2 | 200 | Gioiello lucedisol ×5<br>Lunastra: Criniera ×20<br>Lunastra: Gemma ×5 | 385.500 |
+
+
+## Vedi anche
+
+- [Tutte le abilità combinata](index.md#combinata)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

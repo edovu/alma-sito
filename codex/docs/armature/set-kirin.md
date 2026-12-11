@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Kirin
 
-**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Kirin](../mostri/050-kirin.md) (grado 50)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Kirin</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | mostro grande |
+| Mostro | [Kirin](../mostri/050-kirin.md) (grado 50) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.685 |
+| Slot al T5 | 9 |
+| Essenza | [Essenza del Kirin](../abilita/essenza-del-kirin.md) |
+
+</div>
+
+**Set Kirin** è un'armatura di **rango C**, fatta con i materiali del [Kirin](../mostri/050-kirin.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Kirin"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -65,5 +76,10 @@ hide:
 | T3 | 334 | 1 | [Incessante](../abilita/incessante.md) 2 | Kirin: Criniera ×25<br>Kirin: Pelliccia ×10<br>Minerale di machalite ×8 | 61.890 |
 | T4 | 418 | 1 | [Incessante](../abilita/incessante.md) 2 | Kirin: Criniera ×35<br>Kirin: Pelliccia ×18<br>Kirin: Gemma ×3<br>Minerale di machalite ×12 | 101.650 |
 | T5 | 537 | 2 | [Incessante](../abilita/incessante.md) 3 | Kirin: Criniera ×50<br>Kirin: Pelliccia ×30<br>Kirin: Gemma ×6<br>Minerale di machalite ×20 | 219.550 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

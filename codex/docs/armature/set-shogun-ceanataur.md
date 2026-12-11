@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Shogun Ceanataur
 
-**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Shogun Ceanataur](../mostri/031-shogun-ceanataur.md) (grado 31)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Shogun Ceanataur</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | mostro grande |
+| Mostro | [Shogun Ceanataur](../mostri/031-shogun-ceanataur.md) (grado 31) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.670 |
+| Slot al T5 | 9 |
+
+</div>
+
+**Set Shogun Ceanataur** è un'armatura di **rango C**, fatta con i materiali del [Shogun Ceanataur](../mostri/031-shogun-ceanataur.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Occhio critico](../abilita/occhio-critico.md) 3, [Amicizia](../abilita/amicizia.md) 3, [Scherma](../abilita/scherma.md) 3, [Indebolito](../abilita/indebolito.md) 2, [Opportunista](../abilita/opportunista.md) 2
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 325 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Shogun Ceanataur: Guscio ×25<br>Shogun Ceanataur: Lama ×10<br>Ceanataur: Corazza ×15<br>Minerale di machalite ×8 | 58.390 |
 | T4 | 411 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Shogun Ceanataur: Guscio ×35<br>Shogun Ceanataur: Lama ×18<br>Shogun Ceanataur: Gemma ×3<br>Ceanataur: Corazza ×25<br>Minerale di machalite ×12 | 97.660 |
 | T5 | 534 | 2 | [Opportunista](../abilita/opportunista.md) 2 | Shogun Ceanataur: Guscio ×50<br>Shogun Ceanataur: Lama ×30<br>Shogun Ceanataur: Gemma ×6<br>Ceanataur: Corazza ×40<br>Minerale di machalite ×20 | 214.670 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

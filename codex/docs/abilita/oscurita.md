@@ -1,6 +1,19 @@
 # Oscurità
 
-**Categoria:** Combinata · **Livello massimo:** 2 · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Oscurità</p>
+
+| | |
+|---|---|
+| Categoria | [Combinata](index.md#combinata) |
+| Livello massimo | 2 |
+| Armi | tutte |
+| Si trova su | armature, gemme |
+
+</div>
+
+**Oscurità** è un'abilità della categoria *Combinata* (danno livelli di più abilità insieme).
 
 ## Effetto
 
@@ -26,5 +39,12 @@
 |---|---|---|---|---|
 | Gemma Oscurità I | 1 | 100 | Gioiello akito ×3<br>Gore Magala: Scaglia ×25 | 42.600 |
 | Gemma Oscurità II | 2 | 200 | Gioiello lucedisol ×5<br>Shagaru Magala: Mantello ×20<br>Shagaru Magala: Gemma ×5 | 385.500 |
+
+
+## Vedi anche
+
+- [Tutte le abilità combinata](index.md#combinata)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

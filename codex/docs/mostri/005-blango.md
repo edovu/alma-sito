@@ -1,8 +1,21 @@
 # Blango
 
-**Grado:** 5 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda bronzo
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Blango</p>
+
+| | |
+|---|---|
+| Grado | 5 su 100 |
+| Livello consigliato | 4 (ciclo 1) |
+| Vita al ciclo 1 | 176 |
+| Materiali | Pelliccia<br>Zanna<br>Artiglio gelido |
+| Ticket mostro | Box di gilda bronzo |
+| Armatura | [Pezzi Blango](../armature/pezzi-blango.md) |
+
+</div>
+
+Il **Blango** è il mostro di **grado 5** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 4; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 2.703.386 | 23.084 | 3.493 | 184.487 | 138.365 | 488 |
 | 19 | 6.458.973 | 26.678 | 3.526 | 199.241 | 149.430 | 493 |
 | 20 | 10.494.954 | 29.982 | 3.553 | 214.284 | 160.713 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

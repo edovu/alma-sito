@@ -1,8 +1,21 @@
 # Ioprey
 
-**Grado:** 11 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda bronzo
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Ioprey</p>
+
+| | |
+|---|---|
+| Grado | 11 su 100 |
+| Livello consigliato | 10 (ciclo 1) |
+| Vita al ciclo 1 | 242 |
+| Materiali | Scaglia<br>Pelle<br>Sacca velenosa |
+| Ticket mostro | Box di gilda bronzo |
+| Armatura | [Pezzi Ioprey](../armature/pezzi-ioprey.md) |
+
+</div>
+
+Il **Ioprey** è il mostro di **grado 11** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 10; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 2.774.923 | 23.373 | 3.495 | 185.364 | 139.023 | 489 |
 | 19 | 6.786.055 | 26.871 | 3.527 | 200.135 | 150.101 | 493 |
 | 20 | 10.566.327 | 30.185 | 3.555 | 215.195 | 161.396 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

@@ -1,8 +1,21 @@
 # Remobra
 
-**Grado:** 10 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda bronzo
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Remobra</p>
+
+| | |
+|---|---|
+| Grado | 10 su 100 |
+| Livello consigliato | 9 (ciclo 1) |
+| Vita al ciclo 1 | 233 |
+| Materiali | Pelle<br>Zanna<br>Sacca velenosa |
+| Ticket mostro | Box di gilda bronzo |
+| Armatura | [Set Remobra](../armature/set-remobra.md) |
+
+</div>
+
+Il **Remobra** è il mostro di **grado 10** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 9; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 2.761.156 | 23.326 | 3.495 | 185.217 | 138.913 | 489 |
 | 19 | 6.731.454 | 26.839 | 3.527 | 199.986 | 149.989 | 493 |
 | 20 | 10.554.416 | 30.151 | 3.555 | 215.043 | 161.282 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

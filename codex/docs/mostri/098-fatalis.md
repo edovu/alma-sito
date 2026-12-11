@@ -1,8 +1,21 @@
 # Fatalis
 
-**Grado:** 98 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda diamante
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Fatalis</p>
+
+| | |
+|---|---|
+| Grado | 98 su 100 |
+| Livello consigliato | 78 (ciclo 1) |
+| Vita al ciclo 1 | 2.328 |
+| Materiali | Scaglia<br>Occhio<br>Gemma |
+| Ticket mostro | Box di gilda diamante |
+| Armatura | [Set Fatalis](../armature/set-fatalis.md) |
+
+</div>
+
+Il **Fatalis** è il mostro di **grado 98** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 78; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 6.080.688 | 26.453 | 3.524 | 198.198 | 148.649 | 493 |
 | 19 | 10.409.906 | 29.744 | 3.552 | 213.221 | 159.916 | 497 |
 | 20 | 12.239.338 | 33.217 | 3.572 | 228.524 | 171.393 | 500 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

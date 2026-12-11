@@ -1,6 +1,19 @@
 # Medicina
 
-**Categoria:** Status · **Livello massimo:** 3 · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Medicina</p>
+
+| | |
+|---|---|
+| Categoria | [Status](index.md#status) |
+| Livello massimo | 3 |
+| Armi | tutte |
+| Si trova su | armature, gemme, abilità combinate |
+
+</div>
+
+**Medicina** è un'abilità della categoria *Status* (veleno, paralisi, sonno e danni nel tempo).
 
 ## Effetto
 
@@ -48,5 +61,12 @@
 | Combinata | Livelli dati |
 |---|---|
 | [Anormalità](anormalita.md) | liv 1: +1, liv 2: +2, liv 3: +3 |
+
+
+## Vedi anche
+
+- [Tutte le abilità status](index.md#status)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

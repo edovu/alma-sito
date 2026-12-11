@@ -1,6 +1,19 @@
 # Balestra leggera
 
-**Come funziona:** Più stati ha il mostro (veleno, paralisi, sonno...), più fa danni.
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Balestra leggera</p>
+
+| | |
+|---|---|
+| Tipo | a distanza |
+| Armi | 60 |
+| Rami | Iniziale, Fattoria, Brutale, Tuono, Status, Acqua, Fuoco, Ghiaccio, Drago, Finale |
+| Combo | [vedi sotto](#combo) |
+
+</div>
+
+**Balestra leggera** è una delle 15 classi d'arma. Più stati ha il mostro (veleno, paralisi, sonno...), più fa danni.
 
 ## Combo
 

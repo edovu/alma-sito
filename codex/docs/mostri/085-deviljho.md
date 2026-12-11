@@ -1,8 +1,21 @@
 # Deviljho
 
-**Grado:** 85 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda diamante
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Deviljho</p>
+
+| | |
+|---|---|
+| Grado | 85 su 100 |
+| Livello consigliato | 69 (ciclo 1) |
+| Vita al ciclo 1 | 1.965 |
+| Materiali | Scaglia<br>Zanna<br>Gemma |
+| Ticket mostro | Box di gilda diamante |
+| Armatura | [Set Deviljho](../armature/set-deviljho.md) |
+
+</div>
+
+Il **Deviljho** è il mostro di **grado 85** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 69; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 5.397.962 | 26.038 | 3.520 | 196.266 | 147.200 | 492 |
 | 19 | 10.149.051 | 29.307 | 3.548 | 211.252 | 158.439 | 496 |
 | 20 | 12.069.126 | 32.755 | 3.572 | 226.519 | 169.889 | 500 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

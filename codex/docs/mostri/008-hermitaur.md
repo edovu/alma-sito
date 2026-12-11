@@ -1,8 +1,21 @@
 # Hermitaur
 
-**Grado:** 8 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda bronzo
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Hermitaur</p>
+
+| | |
+|---|---|
+| Grado | 8 su 100 |
+| Livello consigliato | 7 (ciclo 1) |
+| Vita al ciclo 1 | 210 |
+| Materiali | Corazza<br>Artiglio<br>Chela |
+| Ticket mostro | Box di gilda bronzo |
+| Armatura | [Pezzi Hermitaur](../armature/pezzi-hermitaur.md) |
+
+</div>
+
+Il **Hermitaur** è il mostro di **grado 8** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 7; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 2.735.822 | 23.230 | 3.494 | 184.925 | 138.694 | 488 |
 | 19 | 6.622.328 | 26.775 | 3.527 | 199.688 | 149.766 | 493 |
 | 20 | 10.530.612 | 30.083 | 3.554 | 214.739 | 161.054 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

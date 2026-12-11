@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Rathalos argentato
 
-**Rango:** A · **Tipo:** mostro grande · **Mostro:** [Rathalos argentato](../mostri/087-rathalos-argentato.md) (grado 87)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Rathalos argentato</p>
+
+| | |
+|---|---|
+| Rango | A |
+| Tipo | mostro grande |
+| Mostro | [Rathalos argentato](../mostri/087-rathalos-argentato.md) (grado 87) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.710 |
+| Slot al T5 | 13 |
+| Essenza | [Essenza del Rathalos](../abilita/essenza-del-rathalos.md) |
+
+</div>
+
+**Set Rathalos argentato** è un'armatura di **rango A**, fatta con i materiali del [Rathalos argentato](../mostri/087-rathalos-argentato.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Rathalos"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -67,5 +78,10 @@ hide:
 | T3 | 352 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Rathalos argentato: Scaglia ×25<br>Rathalos argentato: Corazza ×10<br>Minerale di carbalite ×8 | 68.850 |
 | T4 | 430 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Rathalos argentato: Scaglia ×35<br>Rathalos argentato: Corazza ×18<br>Rathalos argentato: Gemma ×3<br>Minerale di carbalite ×12 | 109.540 |
 | T5 | 542 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Rathalos argentato: Scaglia ×50<br>Rathalos argentato: Corazza ×30<br>Rathalos argentato: Gemma ×6<br>Minerale di carbalite ×20 | 229.140 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

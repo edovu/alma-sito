@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Qurupeco
 
-**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Qurupeco](../mostri/034-qurupeco.md) (grado 34)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Qurupeco</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | mostro grande |
+| Mostro | [Qurupeco](../mostri/034-qurupeco.md) (grado 34) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.670 |
+| Slot al T5 | 9 |
+| Essenza | [Essenza del Qurupeco](../abilita/essenza-del-qurupeco.md) |
+
+</div>
+
+**Set Qurupeco** è un'armatura di **rango C**, fatta con i materiali del [Qurupeco](../mostri/034-qurupeco.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Qurupeco"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -66,5 +77,10 @@ hide:
 | T3 | 326 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1 | Qurupeco: Piuma ×25<br>Qurupeco: Sacca ×10<br>Minerale di machalite ×8 | 58.940 |
 | T4 | 412 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1 | Qurupeco: Piuma ×35<br>Qurupeco: Sacca ×18<br>Qurupeco: Gemma ×3<br>Minerale di machalite ×12 | 98.290 |
 | T5 | 534 | 2 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1 | Qurupeco: Piuma ×50<br>Qurupeco: Sacca ×30<br>Qurupeco: Gemma ×6<br>Minerale di machalite ×20 | 215.440 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

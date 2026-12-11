@@ -1,6 +1,19 @@
 # Punto debole
 
-**Categoria:** Critico · **Livello massimo:** 3 · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Punto debole</p>
+
+| | |
+|---|---|
+| Categoria | [Critico](index.md#critico) |
+| Livello massimo | 3 |
+| Armi | tutte |
+| Si trova su | armature, gemme |
+
+</div>
+
+**Punto debole** è un'abilità della categoria *Critico* (probabilità e forza dei colpi critici).
 
 ## Effetto
 
@@ -42,5 +55,12 @@
 |---|---|---|---|---|
 | Gemma Punto debole I | 1 | 200 | Gioiello lucedisol ×3<br>Glavenus: Scaglia ×30<br>Glavenus: Coda ×10 | 128.500 |
 | Gemma Punto debole II | 2 | 350 | Gioiello lapislazuli ×5<br>Ukanlos: Zanna ×25<br>Ukanlos: Gemma ×8 | 1.188.500 |
+
+
+## Vedi anche
+
+- [Tutte le abilità critico](index.md#critico)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,8 +1,21 @@
 # Ceanataur
 
-**Grado:** 13 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda bronzo
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Ceanataur</p>
+
+| | |
+|---|---|
+| Grado | 13 su 100 |
+| Livello consigliato | 11 (ciclo 1) |
+| Vita al ciclo 1 | 261 |
+| Materiali | Corazza<br>Zampa<br>Artiglio |
+| Ticket mostro | Box di gilda bronzo |
+| Armatura | [Pezzi Ceanataur](../armature/pezzi-ceanataur.md) |
+
+</div>
+
+Il **Ceanataur** è il mostro di **grado 13** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 11; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 2.804.632 | 23.467 | 3.496 | 185.656 | 139.242 | 489 |
 | 19 | 6.895.285 | 26.936 | 3.528 | 200.434 | 150.325 | 493 |
 | 20 | 10.590.169 | 30.254 | 3.556 | 215.499 | 161.624 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

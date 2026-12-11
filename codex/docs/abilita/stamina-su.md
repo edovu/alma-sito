@@ -1,6 +1,19 @@
 # Stamina su
 
-**Categoria:** Statistica · **Livello massimo:** 2 (fino a 4 con [Essenza del Lagiacrus](essenza-del-lagiacrus.md)) · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Stamina su</p>
+
+| | |
+|---|---|
+| Categoria | [Statistica](index.md#statistica) |
+| Livello massimo | 2 (fino a 4 con [Essenza del Lagiacrus](essenza-del-lagiacrus.md)) |
+| Armi | tutte |
+| Si trova su | armature, gemme |
+
+</div>
+
+**Stamina su** è un'abilità della categoria *Statistica* (vita, difesa, stamina e sopravvivenza).
 
 ## Effetto
 
@@ -51,5 +64,12 @@
 |---|---|---|---|---|
 | Gemma Stamina su I | 1 | 200 | Gioiello lucedisol ×3<br>Plesioth: Scaglia ×30<br>Plesioth: Pinna ×10 | 128.500 |
 | Gemma Stamina su II | 2 | 350 | Gioiello lapislazuli ×5<br>Kushala Daora ruggine: Piastra ×25<br>Kushala Daora ruggine: Gemma ×8 | 1.188.500 |
+
+
+## Vedi anche
+
+- [Tutte le abilità statistica](index.md#statistica)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Zinogre
 
-**Rango:** B · **Tipo:** mostro grande · **Mostro:** [Zinogre](../mostri/063-zinogre.md) (grado 63)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Zinogre</p>
+
+| | |
+|---|---|
+| Rango | B |
+| Tipo | mostro grande |
+| Mostro | [Zinogre](../mostri/063-zinogre.md) (grado 63) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.695 |
+| Slot al T5 | 11 |
+| Essenza | [Essenza dello Zinogre](../abilita/essenza-dello-zinogre.md) |
+
+</div>
+
+**Set Zinogre** è un'armatura di **rango B**, fatta con i materiali del [Zinogre](../mostri/063-zinogre.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza dello Zinogre"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -65,5 +76,10 @@ hide:
 | T3 | 341 | 1 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | Zinogre: Artiglio ×25<br>Zinogre: Pelo ×10<br>Minerale di dragonite ×8 | 64.320 |
 | T4 | 422 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | Zinogre: Artiglio ×35<br>Zinogre: Pelo ×18<br>Zinogre: Gemma ×3<br>Minerale di dragonite ×12 | 104.410 |
 | T5 | 539 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 3 | Zinogre: Artiglio ×50<br>Zinogre: Pelo ×30<br>Zinogre: Gemma ×6<br>Minerale di dragonite ×20 | 222.910 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

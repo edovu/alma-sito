@@ -1,8 +1,21 @@
 # Lagiacrus
 
-**Grado:** 62 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda platino
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Lagiacrus</p>
+
+| | |
+|---|---|
+| Grado | 62 su 100 |
+| Livello consigliato | 51 (ciclo 1) |
+| Vita al ciclo 1 | 1.109 |
+| Materiali | Scaglia<br>Artiglio<br>Gemma |
+| Ticket mostro | Box di gilda platino |
+| Armatura | [Set Lagiacrus](../armature/set-lagiacrus.md) |
+
+</div>
+
+Il **Lagiacrus** è il mostro di **grado 62** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 51; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 4.304.366 | 25.311 | 3.512 | 192.860 | 144.645 | 491 |
 | 19 | 9.360.172 | 28.539 | 3.542 | 207.780 | 155.835 | 495 |
 | 20 | 11.182.325 | 31.945 | 3.567 | 222.983 | 167.238 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

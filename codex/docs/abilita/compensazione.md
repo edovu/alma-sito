@@ -1,6 +1,19 @@
 # Compensazione
 
-**Categoria:** Condizionale · **Livello massimo:** 1 · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Compensazione</p>
+
+| | |
+|---|---|
+| Categoria | [Condizionale](index.md#condizionale) |
+| Livello massimo | 1 |
+| Armi | tutte |
+| Si trova su | armature |
+
+</div>
+
+**Compensazione** è un'abilità della categoria *Condizionale* (si attivano solo in certe situazioni).
 
 ## Effetto
 
@@ -13,5 +26,12 @@ Danno finale × un valore casuale tra 0.5 e 2.0.
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Valstrax](../armature/set-valstrax.md) | A | Guanti (1) |
+
+
+## Vedi anche
+
+- [Tutte le abilità condizionale](index.md#condizionale)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

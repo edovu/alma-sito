@@ -1,6 +1,19 @@
 # Tenacia
 
-**Categoria:** Statistica · **Livello massimo:** 1 · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Tenacia</p>
+
+| | |
+|---|---|
+| Categoria | [Statistica](index.md#statistica) |
+| Livello massimo | 1 |
+| Armi | tutte |
+| Si trova su | armature |
+
+</div>
+
+**Tenacia** è un'abilità della categoria *Statistica* (vita, difesa, stamina e sopravvivenza).
 
 ## Effetto
 
@@ -19,5 +32,12 @@ Una volta per caccia, un colpo letale lascia a 1 di vita.
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Stivali (1) |
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Guanti (1) |
 | [Set Fatalis](../armature/set-fatalis.md) | S | Guanti (1) |
+
+
+## Vedi anche
+
+- [Tutte le abilità statistica](index.md#statistica)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

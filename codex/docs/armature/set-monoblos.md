@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Monoblos
 
-**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Monoblos](../mostri/041-monoblos.md) (grado 41)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Monoblos</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | mostro grande |
+| Mostro | [Monoblos](../mostri/041-monoblos.md) (grado 41) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.675 |
+| Slot al T5 | 9 |
+
+</div>
+
+**Set Monoblos** è un'armatura di **rango C**, fatta con i materiali del [Monoblos](../mostri/041-monoblos.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Attacco perforante](../abilita/attacco-perforante.md) 3, [Attacco forte](../abilita/attacco-forte.md) 3, [Allenato](../abilita/allenato.md) 2, [Indebolito](../abilita/indebolito.md) 2, [Concentrazione](../abilita/concentrazione.md) 1, [Carica su](../abilita/carica-su.md) 1, [Colpo doppio](../abilita/colpo-doppio.md) 1
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 330 | 1 | [Attacco forte](../abilita/attacco-forte.md) 2 | Monoblos: Guscio ×25<br>Monoblos: Corno ×10<br>Minerale di machalite ×8 | 60.230 |
 | T4 | 414 | 1 | [Attacco forte](../abilita/attacco-forte.md) 2 | Monoblos: Guscio ×35<br>Monoblos: Corno ×18<br>Monoblos: Gemma ×3<br>Minerale di machalite ×12 | 99.760 |
 | T5 | 535 | 2 | [Attacco forte](../abilita/attacco-forte.md) 3 | Monoblos: Guscio ×50<br>Monoblos: Corno ×30<br>Monoblos: Gemma ×6<br>Minerale di machalite ×20 | 217.240 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

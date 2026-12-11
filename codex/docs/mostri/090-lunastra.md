@@ -1,8 +1,21 @@
 # Lunastra
 
-**Grado:** 90 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda diamante
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Lunastra</p>
+
+| | |
+|---|---|
+| Grado | 90 su 100 |
+| Livello consigliato | 72 (ciclo 1) |
+| Vita al ciclo 1 | 2.102 |
+| Materiali | Scaglia<br>Criniera<br>Gemma |
+| Ticket mostro | Box di gilda diamante |
+| Armatura | [Set Lunastra](../armature/set-lunastra.md) |
+
+</div>
+
+Il **Lunastra** è il mostro di **grado 90** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 72; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 5.656.608 | 26.198 | 3.521 | 197.009 | 147.757 | 492 |
 | 19 | 10.267.652 | 29.475 | 3.550 | 212.009 | 159.007 | 496 |
 | 20 | 12.134.452 | 32.932 | 3.572 | 227.290 | 170.467 | 500 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

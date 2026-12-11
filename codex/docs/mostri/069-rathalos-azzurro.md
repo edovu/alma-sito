@@ -1,8 +1,21 @@
 # Rathalos azzurro
 
-**Grado:** 69 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda platino
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Rathalos azzurro</p>
+
+| | |
+|---|---|
+| Grado | 69 su 100 |
+| Livello consigliato | 56 (ciclo 1) |
+| Vita al ciclo 1 | 1.243 |
+| Materiali | Scaglia<br>Corazza<br>Gemma |
+| Ticket mostro | Box di gilda platino |
+| Armatura | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) |
+
+</div>
+
+Il **Rathalos azzurro** è il mostro di **grado 69** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 56; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 4.617.277 | 25.532 | 3.514 | 193.895 | 145.422 | 491 |
 | 19 | 9.637.562 | 28.772 | 3.544 | 208.835 | 156.627 | 495 |
 | 20 | 11.268.192 | 32.191 | 3.569 | 224.058 | 168.044 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

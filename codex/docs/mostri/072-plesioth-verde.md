@@ -1,8 +1,21 @@
 # Plesioth verde
 
-**Grado:** 72 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda platino
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Plesioth verde</p>
+
+| | |
+|---|---|
+| Grado | 72 su 100 |
+| Livello consigliato | 59 (ciclo 1) |
+| Vita al ciclo 1 | 1.303 |
+| Materiali | Scaglia<br>Squama<br>Gemma |
+| Ticket mostro | Box di gilda platino |
+| Armatura | [Set Plesioth verde](../armature/set-plesioth-verde.md) |
+
+</div>
+
+Il **Plesioth verde** è il mostro di **grado 72** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 59; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 4.757.235 | 25.626 | 3.515 | 194.339 | 145.754 | 491 |
 | 19 | 9.747.271 | 28.872 | 3.545 | 209.288 | 156.966 | 496 |
 | 20 | 11.305.091 | 32.296 | 3.570 | 224.519 | 168.389 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

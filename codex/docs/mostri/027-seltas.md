@@ -1,8 +1,21 @@
 # Seltas
 
-**Grado:** 27 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda argento
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Seltas</p>
+
+| | |
+|---|---|
+| Grado | 27 su 100 |
+| Livello consigliato | 23 (ciclo 1) |
+| Vita al ciclo 1 | 400 |
+| Materiali | Carapace<br>Mandibola<br>Gemma |
+| Ticket mostro | Box di gilda argento |
+| Armatura | [Set Seltas](../armature/set-seltas.md) |
+
+</div>
+
+Il **Seltas** è il mostro di **grado 27** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 23; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 3.090.466 | 24.089 | 3.501 | 187.707 | 140.780 | 489 |
 | 19 | 7.654.657 | 27.390 | 3.532 | 202.526 | 151.894 | 494 |
 | 20 | 10.757.778 | 30.732 | 3.559 | 217.631 | 163.223 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

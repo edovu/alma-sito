@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Rajang
 
-**Rango:** A · **Tipo:** mostro grande · **Mostro:** [Rajang](../mostri/077-rajang.md) (grado 77)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Rajang</p>
+
+| | |
+|---|---|
+| Rango | A |
+| Tipo | mostro grande |
+| Mostro | [Rajang](../mostri/077-rajang.md) (grado 77) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.705 |
+| Slot al T5 | 13 |
+| Essenza | [Essenza del Rajang](../abilita/essenza-del-rajang.md) |
+
+</div>
+
+**Set Rajang** è un'armatura di **rango A**, fatta con i materiali del [Rajang](../mostri/077-rajang.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Rajang"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -65,5 +76,10 @@ hide:
 | T3 | 347 | 2 | [Tenacia](../abilita/tenacia.md) 1 | Rajang: Artiglio ×25<br>Rajang: Pelliccia ×10<br>Minerale di carbalite ×8 | 66.950 |
 | T4 | 427 | 2 | [Tenacia](../abilita/tenacia.md) 1 | Rajang: Artiglio ×35<br>Rajang: Pelliccia ×18<br>Rajang: Gemma ×3<br>Minerale di carbalite ×12 | 107.390 |
 | T5 | 541 | 2 | [Tenacia](../abilita/tenacia.md) 1 | Rajang: Artiglio ×50<br>Rajang: Pelliccia ×30<br>Rajang: Gemma ×6<br>Minerale di carbalite ×20 | 226.540 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

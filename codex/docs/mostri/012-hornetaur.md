@@ -1,8 +1,21 @@
 # Hornetaur
 
-**Grado:** 12 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda bronzo
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Hornetaur</p>
+
+| | |
+|---|---|
+| Grado | 12 su 100 |
+| Livello consigliato | 10 (ciclo 1) |
+| Vita al ciclo 1 | 251 |
+| Materiali | Carapace<br>Ala<br>Aculeo |
+| Ticket mostro | Box di gilda bronzo |
+| Armatura | [Set Hornetaur](../armature/set-hornetaur.md) |
+
+</div>
+
+Il **Hornetaur** è il mostro di **grado 12** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 10; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 2.789.416 | 23.420 | 3.495 | 185.510 | 139.132 | 489 |
 | 19 | 6.840.668 | 26.904 | 3.528 | 200.284 | 150.213 | 493 |
 | 20 | 10.578.245 | 30.219 | 3.555 | 215.347 | 161.510 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

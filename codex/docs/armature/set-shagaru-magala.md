@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Shagaru Magala
 
-**Rango:** S · **Tipo:** mostro grande · **Mostro:** [Shagaru Magala](../mostri/092-shagaru-magala.md) (grado 92)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Shagaru Magala</p>
+
+| | |
+|---|---|
+| Rango | S |
+| Tipo | mostro grande |
+| Mostro | [Shagaru Magala](../mostri/092-shagaru-magala.md) (grado 92) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.715 |
+| Slot al T5 | 15 |
+| Essenza | [Essenza del Gore Magala](../abilita/essenza-del-gore-magala.md) |
+
+</div>
+
+**Set Shagaru Magala** è un'armatura di **rango S**, fatta con i materiali del [Shagaru Magala](../mostri/092-shagaru-magala.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Gore Magala"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -67,5 +78,10 @@ hide:
 | T3 | 354 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Shagaru Magala: Scaglia ×25<br>Shagaru Magala: Mantello ×10<br>Minerale di meldspar ×8 | 69.810 |
 | T4 | 432 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | Shagaru Magala: Scaglia ×35<br>Shagaru Magala: Mantello ×18<br>Shagaru Magala: Gemma ×3<br>Minerale di meldspar ×12 | 110.620 |
 | T5 | 543 | 3 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | Shagaru Magala: Scaglia ×50<br>Shagaru Magala: Mantello ×30<br>Shagaru Magala: Gemma ×6<br>Minerale di meldspar ×20 | 230.440 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,8 +1,21 @@
 # Blangonga
 
-**Grado:** 35 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda argento
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Blangonga</p>
+
+| | |
+|---|---|
+| Grado | 35 su 100 |
+| Livello consigliato | 30 (ciclo 1) |
+| Vita al ciclo 1 | 488 |
+| Materiali | Artiglio<br>Pelliccia<br>Gemma |
+| Ticket mostro | Box di gilda argento |
+| Armatura | [Set Blangonga](../armature/set-blangonga.md) |
+
+</div>
+
+Il **Blangonga** è il mostro di **grado 35** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 30; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 3.310.630 | 24.411 | 3.503 | 188.882 | 141.661 | 490 |
 | 19 | 8.077.311 | 27.651 | 3.534 | 203.724 | 152.793 | 494 |
 | 20 | 10.854.119 | 31.008 | 3.561 | 218.851 | 164.138 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

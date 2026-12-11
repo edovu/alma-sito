@@ -1,8 +1,21 @@
 # Congalala
 
-**Grado:** 26 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda argento
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Congalala</p>
+
+| | |
+|---|---|
+| Grado | 26 su 100 |
+| Livello consigliato | 22 (ciclo 1) |
+| Vita al ciclo 1 | 389 |
+| Materiali | Artiglio<br>Pelliccia<br>Gemma |
+| Ticket mostro | Box di gilda argento |
+| Armatura | [Set Congalala](../armature/set-congalala.md) |
+
+</div>
+
+Il **Congalala** è il mostro di **grado 26** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 22; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 3.065.721 | 24.047 | 3.500 | 187.560 | 140.670 | 489 |
 | 19 | 7.601.047 | 27.357 | 3.532 | 202.376 | 151.782 | 494 |
 | 20 | 10.745.764 | 30.698 | 3.559 | 217.478 | 163.109 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Fatalis cremisi
 
-**Rango:** S · **Tipo:** mostro grande · **Mostro:** [Fatalis cremisi](../mostri/099-fatalis-cremisi.md) (grado 99)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Fatalis cremisi</p>
+
+| | |
+|---|---|
+| Rango | S |
+| Tipo | mostro grande |
+| Mostro | [Fatalis cremisi](../mostri/099-fatalis-cremisi.md) (grado 99) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.720 |
+| Slot al T5 | 15 |
+| Essenza | [Essenza del Fatalis](../abilita/essenza-del-fatalis.md) |
+
+</div>
+
+**Set Fatalis cremisi** è un'armatura di **rango S**, fatta con i materiali del [Fatalis cremisi](../mostri/099-fatalis-cremisi.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Fatalis"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -67,5 +78,10 @@ hide:
 | T3 | 357 | 2 | [Carica su](../abilita/carica-su.md) 1 | Fatalis cremisi: Scaglia ×25<br>Fatalis cremisi: Corno ×10<br>Minerale di meldspar ×8 | 71.150 |
 | T4 | 434 | 2 | [Carica su](../abilita/carica-su.md) 1 | Fatalis cremisi: Scaglia ×35<br>Fatalis cremisi: Corno ×18<br>Fatalis cremisi: Gemma ×3<br>Minerale di meldspar ×12 | 112.130 |
 | T5 | 544 | 3 | [Carica su](../abilita/carica-su.md) 1 | Fatalis cremisi: Scaglia ×50<br>Fatalis cremisi: Corno ×30<br>Fatalis cremisi: Gemma ×6<br>Minerale di meldspar ×20 | 232.270 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Yama Tsukami
 
-**Rango:** A · **Tipo:** mostro grande · **Mostro:** [Yama Tsukami](../mostri/083-yama-tsukami.md) (grado 83)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Yama Tsukami</p>
+
+| | |
+|---|---|
+| Rango | A |
+| Tipo | mostro grande |
+| Mostro | [Yama Tsukami](../mostri/083-yama-tsukami.md) (grado 83) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.710 |
+| Slot al T5 | 13 |
+
+</div>
+
+**Set Yama Tsukami** è un'armatura di **rango A**, fatta con i materiali del [Yama Tsukami](../mostri/083-yama-tsukami.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Vita su](../abilita/vita-su.md) 3, [Instancabile](../abilita/instancabile.md) 3, [Recupero](../abilita/recupero.md) 3, [Difesa su](../abilita/difesa-su.md) 3, [Incessante](../abilita/incessante.md) 3
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 350 | 2 | [Incessante](../abilita/incessante.md) 2 | Yama Tsukami: Tentacolo ×25<br>Yama Tsukami: Radice ×10<br>Minerale di carbalite ×8 | 68.090 |
 | T4 | 429 | 2 | [Incessante](../abilita/incessante.md) 2 | Yama Tsukami: Tentacolo ×35<br>Yama Tsukami: Radice ×18<br>Yama Tsukami: Gemma ×3<br>Minerale di carbalite ×12 | 108.680 |
 | T5 | 542 | 2 | [Incessante](../abilita/incessante.md) 3 | Yama Tsukami: Tentacolo ×50<br>Yama Tsukami: Radice ×30<br>Yama Tsukami: Gemma ×6<br>Minerale di carbalite ×20 | 228.100 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

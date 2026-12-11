@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Pezzi Genprey
 
-**Rango:** D · **Tipo:** mostro piccolo · **Mostro:** [Genprey](../mostri/004-genprey.md) (grado 4)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Pezzi Genprey</p>
+
+| | |
+|---|---|
+| Rango | D |
+| Tipo | mostro piccolo |
+| Mostro | [Genprey](../mostri/004-genprey.md) (grado 4) |
+| Pezzi | 1 |
+| Difesa al T5 | 529 |
+| Slot al T5 | 1 |
+
+</div>
+
+**Pezzi Genprey** è un'armatura di **rango D**, fatta con i materiali del [Genprey](../mostri/004-genprey.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Status up](../abilita/status-up.md) 3
 
@@ -18,5 +28,10 @@ hide:
 | T3 | 311 | 1 | [Status up](../abilita/status-up.md) 2 | Genprey: Scaglia ×25<br>Genprey: Zanna ×10<br>Minerale di ferro ×8 | 53.510 |
 | T4 | 401 | 1 | [Status up](../abilita/status-up.md) 3 | Genprey: Scaglia ×35<br>Genprey: Zanna ×18<br>Genprey: Sacca paralitica ×3<br>Minerale di ferro ×12 | 92.070 |
 | T5 | 529 | 1 | [Status up](../abilita/status-up.md) 3 | Genprey: Scaglia ×50<br>Genprey: Zanna ×30<br>Genprey: Sacca paralitica ×6<br>Minerale di ferro ×20 | 207.780 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Giadrome
 
-**Rango:** D · **Tipo:** mostro grande · **Mostro:** [Giadrome](../mostri/009-giadrome.md) (grado 9)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Giadrome</p>
+
+| | |
+|---|---|
+| Rango | D |
+| Tipo | mostro grande |
+| Mostro | [Giadrome](../mostri/009-giadrome.md) (grado 9) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.650 |
+| Slot al T5 | 8 |
+
+</div>
+
+**Set Giadrome** è un'armatura di **rango D**, fatta con i materiali del [Giadrome](../mostri/009-giadrome.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Attacco su](../abilita/attacco-su.md) 3, [Occhio critico](../abilita/occhio-critico.md) 2, [Vita su](../abilita/vita-su.md) 2, [Scherma](../abilita/scherma.md) 2, [Bonus critico](../abilita/bonus-critico.md) 2
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 314 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Giadrome: Pelle ×25<br>Giadrome: Scaglia ×10<br>Giaprey: Scaglia ×15<br>Minerale di ferro ×8 | 54.410 |
 | T4 | 403 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Giadrome: Pelle ×35<br>Giadrome: Scaglia ×18<br>Giadrome: Gemma ×3<br>Giaprey: Scaglia ×25<br>Minerale di ferro ×12 | 93.100 |
 | T5 | 530 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Giadrome: Pelle ×50<br>Giadrome: Scaglia ×30<br>Giadrome: Gemma ×6<br>Giaprey: Scaglia ×40<br>Minerale di ferro ×20 | 209.050 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

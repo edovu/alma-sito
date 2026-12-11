@@ -1,8 +1,21 @@
 # Velocidrome
 
-**Grado:** 17 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda bronzo
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Velocidrome</p>
+
+| | |
+|---|---|
+| Grado | 17 su 100 |
+| Livello consigliato | 15 (ciclo 1) |
+| Vita al ciclo 1 | 298 |
+| Materiali | Pelle<br>Scaglia<br>Gemma |
+| Ticket mostro | Box di gilda bronzo |
+| Armatura | [Set Velocidrome](../armature/set-velocidrome.md) |
+
+</div>
+
+Il **Velocidrome** è il mostro di **grado 17** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 15; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 2.872.616 | 23.652 | 3.497 | 186.242 | 139.681 | 489 |
 | 19 | 7.113.581 | 27.065 | 3.529 | 201.031 | 150.773 | 493 |
 | 20 | 10.637.930 | 30.390 | 3.557 | 216.108 | 162.081 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

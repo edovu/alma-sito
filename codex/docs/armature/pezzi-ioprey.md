@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Pezzi Ioprey
 
-**Rango:** D · **Tipo:** mostro piccolo · **Mostro:** [Ioprey](../mostri/011-ioprey.md) (grado 11)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Pezzi Ioprey</p>
+
+| | |
+|---|---|
+| Rango | D |
+| Tipo | mostro piccolo |
+| Mostro | [Ioprey](../mostri/011-ioprey.md) (grado 11) |
+| Pezzi | 1 |
+| Difesa al T5 | 531 |
+| Slot al T5 | 1 |
+
+</div>
+
+**Pezzi Ioprey** è un'armatura di **rango D**, fatta con i materiali del [Ioprey](../mostri/011-ioprey.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Recupero](../abilita/recupero.md) 3
 
@@ -18,5 +28,10 @@ hide:
 | T3 | 315 | 1 | [Recupero](../abilita/recupero.md) 2 | Ioprey: Scaglia ×25<br>Ioprey: Pelle ×10<br>Minerale di ferro ×8 | 54.770 |
 | T4 | 404 | 1 | [Recupero](../abilita/recupero.md) 3 | Ioprey: Scaglia ×35<br>Ioprey: Pelle ×18<br>Ioprey: Sacca velenosa ×3<br>Minerale di ferro ×12 | 93.510 |
 | T5 | 531 | 1 | [Recupero](../abilita/recupero.md) 3 | Ioprey: Scaglia ×50<br>Ioprey: Pelle ×30<br>Ioprey: Sacca velenosa ×6<br>Minerale di ferro ×20 | 209.560 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

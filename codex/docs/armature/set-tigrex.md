@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Tigrex
 
-**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Tigrex](../mostri/043-tigrex.md) (grado 43)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Tigrex</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | mostro grande |
+| Mostro | [Tigrex](../mostri/043-tigrex.md) (grado 43) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.680 |
+| Slot al T5 | 9 |
+| Essenza | [Essenza del Tigrex](../abilita/essenza-del-tigrex.md) |
+
+</div>
+
+**Set Tigrex** è un'armatura di **rango C**, fatta con i materiali del [Tigrex](../mostri/043-tigrex.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Tigrex"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -65,5 +76,10 @@ hide:
 | T3 | 331 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Tigrex: Scaglia ×25<br>Tigrex: Zanna ×10<br>Minerale di machalite ×8 | 60.600 |
 | T4 | 415 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Tigrex: Scaglia ×35<br>Tigrex: Zanna ×18<br>Tigrex: Gemma ×3<br>Minerale di machalite ×12 | 100.180 |
 | T5 | 536 | 2 | [Bonus critico](../abilita/bonus-critico.md) 3 | Tigrex: Scaglia ×50<br>Tigrex: Zanna ×30<br>Tigrex: Gemma ×6<br>Minerale di machalite ×20 | 217.750 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

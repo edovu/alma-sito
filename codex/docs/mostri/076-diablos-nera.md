@@ -1,8 +1,21 @@
 # Diablos nera
 
-**Grado:** 76 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda platino
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Diablos nera</p>
+
+| | |
+|---|---|
+| Grado | 76 su 100 |
+| Livello consigliato | 62 (ciclo 1) |
+| Vita al ciclo 1 | 1.729 |
+| Materiali | Guscio<br>Corno<br>Gemma |
+| Ticket mostro | Box di gilda platino |
+| Armatura | [Set Diablos nera](../armature/set-diablos-nera.md) |
+
+</div>
+
+Il **Diablos nera** è il mostro di **grado 76** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 62; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 4.948.796 | 25.753 | 3.517 | 194.932 | 146.199 | 492 |
 | 19 | 9.884.174 | 29.005 | 3.546 | 209.892 | 157.419 | 496 |
 | 20 | 11.354.381 | 32.437 | 3.571 | 225.134 | 168.850 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

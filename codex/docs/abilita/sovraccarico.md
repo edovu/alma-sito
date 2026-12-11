@@ -1,6 +1,19 @@
 # Sovraccarico
 
-**Categoria:** Combinata · **Livello massimo:** 3 · **Armi:** Lancia-fucile, Balestra pesante, Arco
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Sovraccarico</p>
+
+| | |
+|---|---|
+| Categoria | [Combinata](index.md#combinata) |
+| Livello massimo | 3 |
+| Armi | Lancia-fucile, Balestra pesante, Arco |
+| Si trova su | armature, gemme |
+
+</div>
+
+**Sovraccarico** è un'abilità della categoria *Combinata* (danno livelli di più abilità insieme).
 
 ## Effetto
 
@@ -26,5 +39,12 @@
 |---|---|---|---|---|
 | Gemma Sovraccarico I | 1 | 100 | Gioiello akito ×3<br>Lagiacrus: Scaglia ×25 | 42.600 |
 | Gemma Sovraccarico II | 2 | 200 | Gioiello lucedisol ×5<br>Shen Gaoren: Corazza ×20<br>Shen Gaoren: Gemma ×5 | 385.500 |
+
+
+## Vedi anche
+
+- [Tutte le abilità combinata](index.md#combinata)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

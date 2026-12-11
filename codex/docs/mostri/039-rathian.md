@@ -1,8 +1,21 @@
 # Rathian
 
-**Grado:** 39 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda argento
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Rathian</p>
+
+| | |
+|---|---|
+| Grado | 39 su 100 |
+| Livello consigliato | 33 (ciclo 1) |
+| Vita al ciclo 1 | 713 |
+| Materiali | Scaglia<br>Punta<br>Gemma |
+| Ticket mostro | Box di gilda argento |
+| Armatura | [Set Rathian](../armature/set-rathian.md) |
+
+</div>
+
+Il **Rathian** è il mostro di **grado 39** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 33; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 3.434.722 | 24.561 | 3.505 | 189.470 | 142.102 | 490 |
 | 19 | 8.283.381 | 27.781 | 3.536 | 204.323 | 153.242 | 494 |
 | 20 | 10.902.444 | 31.146 | 3.562 | 219.462 | 164.597 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

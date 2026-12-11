@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Plesioth verde
 
-**Rango:** A · **Tipo:** mostro grande · **Mostro:** [Plesioth verde](../mostri/072-plesioth-verde.md) (grado 72)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Plesioth verde</p>
+
+| | |
+|---|---|
+| Rango | A |
+| Tipo | mostro grande |
+| Mostro | [Plesioth verde](../mostri/072-plesioth-verde.md) (grado 72) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.700 |
+| Slot al T5 | 13 |
+
+</div>
+
+**Set Plesioth verde** è un'armatura di **rango A**, fatta con i materiali del [Plesioth verde](../mostri/072-plesioth-verde.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Status up](../abilita/status-up.md) 3, [Evasione](../abilita/evasione.md) 3, [Recupero](../abilita/recupero.md) 3, [Adrenalina](../abilita/adrenalina.md) 3, [Guardia](../abilita/guardia.md) 3
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 345 | 2 | [Guardia](../abilita/guardia.md) 2 | Plesioth verde: Scaglia ×25<br>Plesioth verde: Squama ×10<br>Minerale di carbalite ×8 | 66.010 |
 | T4 | 425 | 2 | [Guardia](../abilita/guardia.md) 2 | Plesioth verde: Scaglia ×35<br>Plesioth verde: Squama ×18<br>Plesioth verde: Gemma ×3<br>Minerale di carbalite ×12 | 106.320 |
 | T5 | 540 | 2 | [Guardia](../abilita/guardia.md) 3 | Plesioth verde: Scaglia ×50<br>Plesioth verde: Squama ×30<br>Plesioth verde: Gemma ×6<br>Minerale di carbalite ×20 | 225.240 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,6 +1,19 @@
 # Spadascia
 
-**Come funziona:** Combo: il terzo colpo è molto forte e i colpi successivi restano potenziati.
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Spadascia</p>
+
+| | |
+|---|---|
+| Tipo | da taglio |
+| Armi | 60 |
+| Rami | Iniziale, Fattoria, Brutale, Tuono, Status, Acqua, Fuoco, Ghiaccio, Drago, Finale |
+| Combo | [vedi sotto](#combo) |
+
+</div>
+
+**Spadascia** è una delle 15 classi d'arma. Combo: il terzo colpo è molto forte e i colpi successivi restano potenziati.
 
 ## Combo
 

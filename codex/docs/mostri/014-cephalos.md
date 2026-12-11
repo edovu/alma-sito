@@ -1,8 +1,21 @@
 # Cephalos
 
-**Grado:** 14 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda bronzo
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Cephalos</p>
+
+| | |
+|---|---|
+| Grado | 14 su 100 |
+| Livello consigliato | 12 (ciclo 1) |
+| Vita al ciclo 1 | 270 |
+| Materiali | Scaglia<br>Pinna<br>Orecchio |
+| Ticket mostro | Box di gilda bronzo |
+| Armatura | [Pezzi Cephalos](../armature/pezzi-cephalos.md) |
+
+</div>
+
+Il **Cephalos** è il mostro di **grado 14** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 12; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 2.820.565 | 23.514 | 3.496 | 185.802 | 139.352 | 489 |
 | 19 | 6.949.894 | 26.968 | 3.528 | 200.583 | 150.437 | 493 |
 | 20 | 10.602.100 | 30.288 | 3.556 | 215.651 | 161.738 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

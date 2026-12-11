@@ -1,8 +1,21 @@
 # Bullfango
 
-**Grado:** 2 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda bronzo
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Bullfango</p>
+
+| | |
+|---|---|
+| Grado | 2 su 100 |
+| Livello consigliato | 2 (ciclo 1) |
+| Vita al ciclo 1 | 131 |
+| Materiali | Pelle<br>Zanna<br>Criniera |
+| Ticket mostro | Box di gilda bronzo |
+| Armatura | [Pezzi Bullfango](../armature/pezzi-bullfango.md) |
+
+</div>
+
+Il **Bullfango** è il mostro di **grado 2** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 2; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 2.677.727 | 22.935 | 3.492 | 184.049 | 138.036 | 488 |
 | 19 | 6.296.246 | 26.582 | 3.525 | 198.794 | 149.095 | 493 |
 | 20 | 10.459.353 | 29.880 | 3.553 | 213.828 | 160.371 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

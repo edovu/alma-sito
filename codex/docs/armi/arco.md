@@ -1,6 +1,19 @@
 # Arco
 
-**Come funziona:** Più il mostro ha poca vita, più fa danni; a volte schiva il contrattacco.
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Arco</p>
+
+| | |
+|---|---|
+| Tipo | a distanza |
+| Armi | 60 |
+| Rami | Iniziale, Fattoria, Brutale, Tuono, Status, Acqua, Fuoco, Ghiaccio, Drago, Finale |
+| Combo | [vedi sotto](#combo) |
+
+</div>
+
+**Arco** è una delle 15 classi d'arma. Più il mostro ha poca vita, più fa danni; a volte schiva il contrattacco.
 
 ## Combo
 

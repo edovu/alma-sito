@@ -1,8 +1,21 @@
 # Qurupeco
 
-**Grado:** 34 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda argento
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Qurupeco</p>
+
+| | |
+|---|---|
+| Grado | 34 su 100 |
+| Livello consigliato | 29 (ciclo 1) |
+| Vita al ciclo 1 | 477 |
+| Materiali | Piuma<br>Sacca<br>Gemma |
+| Ticket mostro | Box di gilda argento |
+| Armatura | [Set Qurupeco](../armature/set-qurupeco.md) |
+
+</div>
+
+Il **Qurupeco** è il mostro di **grado 34** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 29; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 3.281.020 | 24.372 | 3.503 | 188.735 | 141.551 | 490 |
 | 19 | 8.025.183 | 27.618 | 3.534 | 203.574 | 152.680 | 494 |
 | 20 | 10.842.053 | 30.973 | 3.561 | 218.699 | 164.024 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

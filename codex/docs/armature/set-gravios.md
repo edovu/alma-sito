@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Gravios
 
-**Rango:** B · **Tipo:** mostro grande · **Mostro:** [Gravios](../mostri/064-gravios.md) (grado 64)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Gravios</p>
+
+| | |
+|---|---|
+| Rango | B |
+| Tipo | mostro grande |
+| Mostro | [Gravios](../mostri/064-gravios.md) (grado 64) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.695 |
+| Slot al T5 | 11 |
+
+</div>
+
+**Set Gravios** è un'armatura di **rango B**, fatta con i materiali del [Gravios](../mostri/064-gravios.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Artiglieria](../abilita/artiglieria.md) 3, [Difesa su](../abilita/difesa-su.md) 3, [Fortezza](../abilita/fortezza.md) 3, [Balistica](../abilita/balistica.md) 2, [Cartucciera](../abilita/cartucciera.md) 2, [Guardia](../abilita/guardia.md) 1
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 341 | 1 | [Cartucciera](../abilita/cartucciera.md) 2 | Gravios: Guscio ×25<br>Gravios: Carapace ×10<br>Minerale di dragonite ×8 | 64.500 |
 | T4 | 423 | 2 | [Cartucciera](../abilita/cartucciera.md) 2 | Gravios: Guscio ×35<br>Gravios: Carapace ×18<br>Gravios: Gemma ×3<br>Minerale di dragonite ×12 | 104.620 |
 | T5 | 539 | 2 | [Cartucciera](../abilita/cartucciera.md) 2 | Gravios: Guscio ×50<br>Gravios: Carapace ×30<br>Gravios: Gemma ×6<br>Minerale di dragonite ×20 | 223.170 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

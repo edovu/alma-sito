@@ -1,8 +1,21 @@
 # Gobul
 
-**Grado:** 42 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda oro
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Gobul</p>
+
+| | |
+|---|---|
+| Grado | 42 su 100 |
+| Livello consigliato | 35 (ciclo 1) |
+| Vita al ciclo 1 | 760 |
+| Materiali | Pelle<br>Esca<br>Gemma |
+| Ticket mostro | Box di gilda oro |
+| Armatura | [Set Gobul](../armature/set-gobul.md) |
+
+</div>
+
+Il **Gobul** è il mostro di **grado 42** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 35; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 3.533.490 | 24.669 | 3.506 | 189.911 | 142.433 | 490 |
 | 19 | 8.435.065 | 27.880 | 3.536 | 204.773 | 153.580 | 494 |
 | 20 | 10.938.755 | 31.249 | 3.563 | 219.921 | 164.940 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

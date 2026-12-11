@@ -1,8 +1,21 @@
 # Rajang furioso
 
-**Grado:** 93 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda diamante
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Rajang furioso</p>
+
+| | |
+|---|---|
+| Grado | 93 su 100 |
+| Livello consigliato | 75 (ciclo 1) |
+| Vita al ciclo 1 | 2.186 |
+| Materiali | Pelliccia<br>Pelle<br>Gemma |
+| Ticket mostro | Box di gilda diamante |
+| Armatura | [Set Rajang furioso](../armature/set-rajang-furioso.md) |
+
+</div>
+
+Il **Rajang furioso** è il mostro di **grado 93** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 75; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 5.814.337 | 26.293 | 3.522 | 197.455 | 148.091 | 492 |
 | 19 | 10.328.120 | 29.576 | 3.550 | 212.463 | 159.348 | 496 |
 | 20 | 12.173.732 | 33.039 | 3.572 | 227.752 | 170.814 | 500 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

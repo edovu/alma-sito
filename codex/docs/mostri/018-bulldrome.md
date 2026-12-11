@@ -1,8 +1,21 @@
 # Bulldrome
 
-**Grado:** 18 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda bronzo
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Bulldrome</p>
+
+| | |
+|---|---|
+| Grado | 18 su 100 |
+| Livello consigliato | 15 (ciclo 1) |
+| Vita al ciclo 1 | 308 |
+| Materiali | Zanna<br>Pelle<br>Gemma |
+| Ticket mostro | Box di gilda bronzo |
+| Armatura | [Set Bulldrome](../armature/set-bulldrome.md) |
+
+</div>
+
+Il **Bulldrome** è il mostro di **grado 18** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 15; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 2.891.366 | 23.697 | 3.497 | 186.388 | 139.791 | 489 |
 | 19 | 7.168.064 | 27.097 | 3.530 | 201.180 | 150.885 | 493 |
 | 20 | 10.649.886 | 30.424 | 3.557 | 216.260 | 162.195 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

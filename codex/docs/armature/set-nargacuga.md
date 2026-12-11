@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Nargacuga
 
-**Rango:** B · **Tipo:** mostro grande · **Mostro:** [Nargacuga](../mostri/053-nargacuga.md) (grado 53)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Nargacuga</p>
+
+| | |
+|---|---|
+| Rango | B |
+| Tipo | mostro grande |
+| Mostro | [Nargacuga](../mostri/053-nargacuga.md) (grado 53) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.685 |
+| Slot al T5 | 11 |
+| Essenza | [Essenza del Nargacuga](../abilita/essenza-del-nargacuga.md) |
+
+</div>
+
+**Set Nargacuga** è un'armatura di **rango B**, fatta con i materiali del [Nargacuga](../mostri/053-nargacuga.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Nargacuga"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -67,5 +78,10 @@ hide:
 | T3 | 336 | 1 | [Incessante](../abilita/incessante.md) 2 | Nargacuga: Zanna ×25<br>Nargacuga: Pelle ×10<br>Minerale di dragonite ×8 | 62.450 |
 | T4 | 419 | 2 | [Incessante](../abilita/incessante.md) 2 | Nargacuga: Zanna ×35<br>Nargacuga: Pelle ×18<br>Nargacuga: Gemma ×3<br>Minerale di dragonite ×12 | 102.290 |
 | T5 | 537 | 2 | [Incessante](../abilita/incessante.md) 3 | Nargacuga: Zanna ×50<br>Nargacuga: Pelle ×30<br>Nargacuga: Gemma ×6<br>Minerale di dragonite ×20 | 220.330 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

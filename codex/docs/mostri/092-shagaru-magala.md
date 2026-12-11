@@ -1,8 +1,21 @@
 # Shagaru Magala
 
-**Grado:** 92 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda diamante
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Shagaru Magala</p>
+
+| | |
+|---|---|
+| Grado | 92 su 100 |
+| Livello consigliato | 74 (ciclo 1) |
+| Vita al ciclo 1 | 2.158 |
+| Materiali | Scaglia<br>Mantello<br>Gemma |
+| Ticket mostro | Box di gilda diamante |
+| Armatura | [Set Shagaru Magala](../armature/set-shagaru-magala.md) |
+
+</div>
+
+Il **Shagaru Magala** è il mostro di **grado 92** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 74; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 5.761.569 | 26.261 | 3.522 | 197.306 | 147.980 | 492 |
 | 19 | 10.308.886 | 29.542 | 3.550 | 212.312 | 159.234 | 496 |
 | 20 | 12.160.632 | 33.003 | 3.572 | 227.598 | 170.699 | 500 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

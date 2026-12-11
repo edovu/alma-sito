@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Fortuna
 
-**Rango:** D · **Tipo:** fattoria
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Fortuna</p>
+
+| | |
+|---|---|
+| Rango | D |
+| Tipo | fattoria |
+| Pezzi | 5 |
+| Difesa al T5 | 2.650 |
+| Slot al T5 | 8 |
+| Essenza | [Fortuna](../abilita/fortuna.md) |
+
+</div>
+
+**Set Fortuna** è un'armatura di **rango D**. Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Fortuna"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -66,5 +76,10 @@ hide:
 | T3 | 314 | 1 | [Evasione](../abilita/evasione.md) 1 | Dosbiscus ×25<br>Insetto ercole ×25 | 54.590 |
 | T4 | 403 | 1 | [Evasione](../abilita/evasione.md) 1 | Grancorno ×35<br>Mosca corno ×35<br>Seme armatura ×10 | 93.300 |
 | T5 | 530 | 1 | [Evasione](../abilita/evasione.md) 1 | Fiore mirastelle ×50<br>Scarabeo farfalla ×50<br>Seme armatura ×15 | 209.310 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

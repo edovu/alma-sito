@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Gypceros
 
-**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Gypceros](../mostri/025-gypceros.md) (grado 25)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Gypceros</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | mostro grande |
+| Mostro | [Gypceros](../mostri/025-gypceros.md) (grado 25) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.665 |
+| Slot al T5 | 9 |
+
+</div>
+
+**Set Gypceros** è un'armatura di **rango C**, fatta con i materiali del [Gypceros](../mostri/025-gypceros.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Evasione](../abilita/evasione.md) 3, [Status up](../abilita/status-up.md) 3, [Recupero](../abilita/recupero.md) 3, [Colpo doppio](../abilita/colpo-doppio.md) 2, [Guardia](../abilita/guardia.md) 2
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 322 | 1 | [Guardia](../abilita/guardia.md) 2 | Gypceros: Pelle ×25<br>Gypceros: Cresta ×10<br>Minerale di machalite ×8 | 57.300 |
 | T4 | 409 | 1 | [Guardia](../abilita/guardia.md) 2 | Gypceros: Pelle ×35<br>Gypceros: Cresta ×18<br>Gypceros: Gemma ×3<br>Minerale di machalite ×12 | 96.410 |
 | T5 | 533 | 2 | [Guardia](../abilita/guardia.md) 2 | Gypceros: Pelle ×50<br>Gypceros: Cresta ×30<br>Gypceros: Gemma ×6<br>Minerale di machalite ×20 | 213.130 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

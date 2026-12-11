@@ -1,6 +1,19 @@
 # Attacco perforante
 
-**Categoria:** Arma · **Livello massimo:** 3 (fino a 5 con [Essenza del Glavenus](essenza-del-glavenus.md)) · **Armi:** Lancia, Tonfa, Spadascia (e olio resistenza, ryuki)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Attacco perforante</p>
+
+| | |
+|---|---|
+| Categoria | [Arma](index.md#arma) |
+| Livello massimo | 3 (fino a 5 con [Essenza del Glavenus](essenza-del-glavenus.md)) |
+| Armi | Lancia, Tonfa, Spadascia (e olio resistenza, ryuki) |
+| Si trova su | armature, gemme, abilità combinate |
+
+</div>
+
+**Attacco perforante** è un'abilità della categoria *Arma* (funzionano solo con alcune classi d'arma).
 
 ## Effetto
 
@@ -44,5 +57,12 @@
 | Combinata | Livelli dati |
 |---|---|
 | [Oscurità](oscurita.md) | liv 1: +2, liv 2: +3 |
+
+
+## Vedi anche
+
+- [Tutte le abilità arma](index.md#arma)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

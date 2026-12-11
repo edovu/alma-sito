@@ -1,8 +1,21 @@
 # Kirin
 
-**Grado:** 50 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda oro
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Kirin</p>
+
+| | |
+|---|---|
+| Grado | 50 su 100 |
+| Livello consigliato | 42 (ciclo 1) |
+| Vita al ciclo 1 | 894 |
+| Materiali | Criniera<br>Pelliccia<br>Gemma |
+| Ticket mostro | Box di gilda oro |
+| Armatura | [Set Kirin](../armature/set-kirin.md) |
+
+</div>
+
+Il **Kirin** è il mostro di **grado 50** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 42; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 3.818.773 | 24.936 | 3.508 | 191.089 | 143.317 | 490 |
 | 19 | 8.825.091 | 28.143 | 3.539 | 205.975 | 154.481 | 495 |
 | 20 | 11.035.871 | 31.527 | 3.565 | 221.144 | 165.858 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

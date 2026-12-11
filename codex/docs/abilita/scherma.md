@@ -1,6 +1,19 @@
 # Scherma
 
-**Categoria:** Offensiva · **Livello massimo:** 3 · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Scherma</p>
+
+| | |
+|---|---|
+| Categoria | [Offensiva](index.md#offensiva) |
+| Livello massimo | 3 |
+| Armi | tutte |
+| Si trova su | armature, gemme |
+
+</div>
+
+**Scherma** è un'abilità della categoria *Offensiva* (aumentano direttamente l'attacco o il danno).
 
 ## Effetto
 
@@ -41,5 +54,12 @@
 |---|---|---|---|---|
 | Gemma Scherma I | 1 | 120 | Gioiello akito ×3<br>Yian Kut-Ku blu: Scaglia ×25 | 55.900 |
 | Gemma Scherma II | 2 | 300 | Gioiello scorrisangue ×5<br>Seregios: Scaglia ×20<br>Seregios: Gemma ×5 | 833.600 |
+
+
+## Vedi anche
+
+- [Tutte le abilità offensiva](index.md#offensiva)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

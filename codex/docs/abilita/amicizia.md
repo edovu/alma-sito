@@ -1,6 +1,19 @@
 # Amicizia
 
-**Categoria:** Arma · **Livello massimo:** 3 · **Armi:** Spada lunga
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Amicizia</p>
+
+| | |
+|---|---|
+| Categoria | [Arma](index.md#arma) |
+| Livello massimo | 3 |
+| Armi | Spada lunga |
+| Si trova su | armature, gemme |
+
+</div>
+
+**Amicizia** è un'abilità della categoria *Arma* (funzionano solo con alcune classi d'arma).
 
 ## Effetto
 
@@ -25,5 +38,12 @@
 |---|---|---|---|---|
 | Gemma Amicizia I | 1 | 60 | Gioiello suiko ×3<br>Qurupeco: Piuma ×15 | 20.200 |
 | Gemma Amicizia II | 2 | 300 | Gioiello scorrisangue ×5<br>Rathian dorata: Ala ×20<br>Rathian dorata: Gemma ×5 | 833.600 |
+
+
+## Vedi anche
+
+- [Tutte le abilità arma](index.md#arma)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,8 +1,21 @@
 # Regina Vespoid
 
-**Grado:** 24 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda argento
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Regina Vespoid</p>
+
+| | |
+|---|---|
+| Grado | 24 su 100 |
+| Livello consigliato | 20 (ciclo 1) |
+| Vita al ciclo 1 | 368 |
+| Materiali | Carapace<br>Aculeo<br>Gemma |
+| Ticket mostro | Box di gilda argento |
+| Armatura | [Set Regina Vespoid](../armature/set-regina-vespoid.md) |
+
+</div>
+
+Il **Regina Vespoid** è il mostro di **grado 24** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 20; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 3.018.159 | 23.962 | 3.499 | 187.267 | 140.450 | 489 |
 | 19 | 7.493.423 | 27.292 | 3.531 | 202.077 | 151.558 | 494 |
 | 20 | 10.721.756 | 30.629 | 3.558 | 217.173 | 162.880 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

@@ -1,8 +1,21 @@
 # Rathalos argentato
 
-**Grado:** 87 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda diamante
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Rathalos argentato</p>
+
+| | |
+|---|---|
+| Grado | 87 su 100 |
+| Livello consigliato | 70 (ciclo 1) |
+| Vita al ciclo 1 | 2.020 |
+| Materiali | Scaglia<br>Corazza<br>Gemma |
+| Ticket mostro | Box di gilda diamante |
+| Armatura | [Set Rathalos argentato](../armature/set-rathalos-argentato.md) |
+
+</div>
+
+Il **Rathalos argentato** è il mostro di **grado 87** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 70; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 5.500.733 | 26.102 | 3.520 | 196.563 | 147.422 | 492 |
 | 19 | 10.199.084 | 29.374 | 3.549 | 211.555 | 158.666 | 496 |
 | 20 | 12.095.236 | 32.826 | 3.572 | 226.827 | 170.121 | 500 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

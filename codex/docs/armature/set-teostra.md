@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Teostra
 
-**Rango:** B · **Tipo:** mostro grande · **Mostro:** [Teostra](../mostri/055-teostra.md) (grado 55)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Teostra</p>
+
+| | |
+|---|---|
+| Rango | B |
+| Tipo | mostro grande |
+| Mostro | [Teostra](../mostri/055-teostra.md) (grado 55) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.685 |
+| Slot al T5 | 11 |
+| Essenza | [Essenza del Teostra](../abilita/essenza-del-teostra.md) |
+
+</div>
+
+**Set Teostra** è un'armatura di **rango B**, fatta con i materiali del [Teostra](../mostri/055-teostra.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Teostra"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -67,5 +78,10 @@ hide:
 | T3 | 337 | 1 | [Pazienza](../abilita/pazienza.md) 1 | Teostra: Scaglia ×25<br>Teostra: Criniera ×10<br>Minerale di dragonite ×8 | 62.820 |
 | T4 | 419 | 2 | [Pazienza](../abilita/pazienza.md) 1 | Teostra: Scaglia ×35<br>Teostra: Criniera ×18<br>Teostra: Gemma ×3<br>Minerale di dragonite ×12 | 102.710 |
 | T5 | 537 | 2 | [Pazienza](../abilita/pazienza.md) 1 | Teostra: Scaglia ×50<br>Teostra: Criniera ×30<br>Teostra: Gemma ×6<br>Minerale di dragonite ×20 | 220.840 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

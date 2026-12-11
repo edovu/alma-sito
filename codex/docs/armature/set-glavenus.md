@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Glavenus
 
-**Rango:** B · **Tipo:** mostro grande · **Mostro:** [Glavenus](../mostri/059-glavenus.md) (grado 59)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Glavenus</p>
+
+| | |
+|---|---|
+| Rango | B |
+| Tipo | mostro grande |
+| Mostro | [Glavenus](../mostri/059-glavenus.md) (grado 59) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.690 |
+| Slot al T5 | 11 |
+| Essenza | [Essenza del Glavenus](../abilita/essenza-del-glavenus.md) |
+
+</div>
+
+**Set Glavenus** è un'armatura di **rango B**, fatta con i materiali del [Glavenus](../mostri/059-glavenus.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Glavenus"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -65,5 +76,10 @@ hide:
 | T3 | 339 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | Glavenus: Scaglia ×25<br>Glavenus: Coda ×10<br>Minerale di dragonite ×8 | 63.570 |
 | T4 | 421 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | Glavenus: Scaglia ×35<br>Glavenus: Coda ×18<br>Glavenus: Gemma ×3<br>Minerale di dragonite ×12 | 103.560 |
 | T5 | 538 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 3 | Glavenus: Scaglia ×50<br>Glavenus: Coda ×30<br>Glavenus: Gemma ×6<br>Minerale di dragonite ×20 | 221.870 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

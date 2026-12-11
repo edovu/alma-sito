@@ -1,6 +1,19 @@
 # Balistica
 
-**Categoria:** Arma · **Livello massimo:** 2 · **Armi:** Balestra pesante, Arco
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Balistica</p>
+
+| | |
+|---|---|
+| Categoria | [Arma](index.md#arma) |
+| Livello massimo | 2 |
+| Armi | Balestra pesante, Arco |
+| Si trova su | armature, gemme, abilità combinate |
+
+</div>
+
+**Balistica** è un'abilità della categoria *Arma* (funzionano solo con alcune classi d'arma).
 
 ## Effetto
 
@@ -34,5 +47,12 @@
 | Combinata | Livelli dati |
 |---|---|
 | [Sovraccarico](sovraccarico.md) | liv 1: +1, liv 2: +2, liv 3: +2 |
+
+
+## Vedi anche
+
+- [Tutte le abilità arma](index.md#arma)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

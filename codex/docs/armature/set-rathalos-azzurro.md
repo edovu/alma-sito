@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Rathalos azzurro
 
-**Rango:** B · **Tipo:** mostro grande · **Mostro:** [Rathalos azzurro](../mostri/069-rathalos-azzurro.md) (grado 69)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Rathalos azzurro</p>
+
+| | |
+|---|---|
+| Rango | B |
+| Tipo | mostro grande |
+| Mostro | [Rathalos azzurro](../mostri/069-rathalos-azzurro.md) (grado 69) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.700 |
+| Slot al T5 | 11 |
+| Essenza | [Anima Blu](../abilita/anima-blu.md) |
+
+</div>
+
+**Set Rathalos azzurro** è un'armatura di **rango B**, fatta con i materiali del [Rathalos azzurro](../mostri/069-rathalos-azzurro.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Anima Blu"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -65,5 +76,10 @@ hide:
 | T3 | 344 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Rathalos azzurro: Scaglia ×25<br>Rathalos azzurro: Corazza ×10<br>Minerale di dragonite ×8 | 65.440 |
 | T4 | 424 | 2 | [Punto debole](../abilita/punto-debole.md) 2 | Rathalos azzurro: Scaglia ×35<br>Rathalos azzurro: Corazza ×18<br>Rathalos azzurro: Gemma ×3<br>Minerale di dragonite ×12 | 105.680 |
 | T5 | 540 | 2 | [Punto debole](../abilita/punto-debole.md) 3 | Rathalos azzurro: Scaglia ×50<br>Rathalos azzurro: Corazza ×30<br>Rathalos azzurro: Gemma ×6<br>Minerale di dragonite ×20 | 224.460 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

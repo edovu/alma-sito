@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Diablos
 
-**Rango:** B · **Tipo:** mostro grande · **Mostro:** [Diablos](../mostri/061-diablos.md) (grado 61)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Diablos</p>
+
+| | |
+|---|---|
+| Rango | B |
+| Tipo | mostro grande |
+| Mostro | [Diablos](../mostri/061-diablos.md) (grado 61) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.690 |
+| Slot al T5 | 11 |
+| Essenza | [Essenza del Diablos](../abilita/essenza-del-diablos.md) |
+
+</div>
+
+**Set Diablos** è un'armatura di **rango B**, fatta con i materiali del [Diablos](../mostri/061-diablos.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Diablos"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -67,5 +78,10 @@ hide:
 | T3 | 340 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Diablos: Guscio ×25<br>Diablos: Coda ×10<br>Minerale di dragonite ×8 | 63.940 |
 | T4 | 421 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Diablos: Guscio ×35<br>Diablos: Coda ×18<br>Diablos: Gemma ×3<br>Minerale di dragonite ×12 | 103.980 |
 | T5 | 538 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 3 | Diablos: Guscio ×50<br>Diablos: Coda ×30<br>Diablos: Gemma ×6<br>Minerale di dragonite ×20 | 222.390 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

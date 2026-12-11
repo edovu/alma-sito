@@ -1,8 +1,21 @@
 # Kushala Daora
 
-**Grado:** 33 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda argento
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Kushala Daora</p>
+
+| | |
+|---|---|
+| Grado | 33 su 100 |
+| Livello consigliato | 28 (ciclo 1) |
+| Vita al ciclo 1 | 465 |
+| Materiali | Scaglia<br>Membrana<br>Gemma |
+| Ticket mostro | Box di gilda argento |
+| Armatura | [Set Kushala Daora](../armature/set-kushala-daora.md) |
+
+</div>
+
+Il **Kushala Daora** è il mostro di **grado 33** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 28; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 3.251.992 | 24.333 | 3.503 | 188.588 | 141.441 | 490 |
 | 19 | 7.972.833 | 27.585 | 3.534 | 203.424 | 152.568 | 494 |
 | 20 | 10.829.995 | 30.939 | 3.560 | 218.546 | 163.909 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

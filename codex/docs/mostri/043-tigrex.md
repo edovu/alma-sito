@@ -1,8 +1,21 @@
 # Tigrex
 
-**Grado:** 43 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda oro
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Tigrex</p>
+
+| | |
+|---|---|
+| Grado | 43 su 100 |
+| Livello consigliato | 36 (ciclo 1) |
+| Vita al ciclo 1 | 777 |
+| Materiali | Scaglia<br>Zanna<br>Gemma |
+| Ticket mostro | Box di gilda oro |
+| Armatura | [Set Tigrex](../armature/set-tigrex.md) |
+
+</div>
+
+Il **Tigrex** è il mostro di **grado 43** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 36; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 3.567.452 | 24.704 | 3.506 | 190.058 | 142.544 | 490 |
 | 19 | 8.485.021 | 27.913 | 3.537 | 204.923 | 153.693 | 494 |
 | 20 | 10.950.872 | 31.284 | 3.563 | 220.073 | 165.055 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

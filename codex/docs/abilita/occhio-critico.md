@@ -1,6 +1,19 @@
 # Occhio critico
 
-**Categoria:** Critico · **Livello massimo:** 5 · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Occhio critico</p>
+
+| | |
+|---|---|
+| Categoria | [Critico](index.md#critico) |
+| Livello massimo | 5 |
+| Armi | tutte |
+| Si trova su | armature, gemme, abilità combinate |
+
+</div>
+
+**Occhio critico** è un'abilità della categoria *Critico* (probabilità e forza dei colpi critici).
 
 ## Effetto
 
@@ -51,5 +64,12 @@
 | Combinata | Livelli dati |
 |---|---|
 | [Lampo](lampo.md) | liv 1: +3, liv 2: +5 |
+
+
+## Vedi anche
+
+- [Tutte le abilità critico](index.md#critico)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

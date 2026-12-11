@@ -1,6 +1,19 @@
 # Colpo doppio
 
-**Categoria:** Statistica · **Livello massimo:** 3 · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Colpo doppio</p>
+
+| | |
+|---|---|
+| Categoria | [Statistica](index.md#statistica) |
+| Livello massimo | 3 |
+| Armi | tutte |
+| Si trova su | armature, gemme |
+
+</div>
+
+**Colpo doppio** è un'abilità della categoria *Statistica* (vita, difesa, stamina e sopravvivenza).
 
 ## Effetto
 
@@ -43,5 +56,12 @@
 |---|---|---|---|---|
 | Gemma Colpo doppio I | 1 | 200 | Gioiello lucedisol ×3<br>Rathalos azzurro: Scaglia ×30<br>Rathalos azzurro: Corazza ×10 | 128.500 |
 | Gemma Colpo doppio II | 2 | 350 | Gioiello lapislazuli ×5<br>Alatreon: Placca ×25<br>Alatreon: Gemma ×8 | 1.188.500 |
+
+
+## Vedi anche
+
+- [Tutte le abilità statistica](index.md#statistica)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

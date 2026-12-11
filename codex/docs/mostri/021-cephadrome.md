@@ -1,8 +1,21 @@
 # Cephadrome
 
-**Grado:** 21 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda argento
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Cephadrome</p>
+
+| | |
+|---|---|
+| Grado | 21 su 100 |
+| Livello consigliato | 18 (ciclo 1) |
+| Vita al ciclo 1 | 338 |
+| Materiali | Scaglia<br>Pinna<br>Gemma |
+| Ticket mostro | Box di gilda argento |
+| Armatura | [Set Cephadrome](../armature/set-cephadrome.md) |
+
+</div>
+
+Il **Cephadrome** è il mostro di **grado 21** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 18; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 2.951.735 | 23.831 | 3.498 | 186.827 | 140.121 | 489 |
 | 19 | 7.331.134 | 27.195 | 3.530 | 201.628 | 151.221 | 494 |
 | 20 | 10.685.792 | 30.527 | 3.558 | 216.717 | 162.537 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

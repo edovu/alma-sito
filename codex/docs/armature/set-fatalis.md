@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Fatalis
 
-**Rango:** S · **Tipo:** mostro grande · **Mostro:** [Fatalis](../mostri/098-fatalis.md) (grado 98)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Fatalis</p>
+
+| | |
+|---|---|
+| Rango | S |
+| Tipo | mostro grande |
+| Mostro | [Fatalis](../mostri/098-fatalis.md) (grado 98) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.720 |
+| Slot al T5 | 15 |
+| Essenza | [Essenza del Fatalis](../abilita/essenza-del-fatalis.md) |
+
+</div>
+
+**Set Fatalis** è un'armatura di **rango S**, fatta con i materiali del [Fatalis](../mostri/098-fatalis.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Fatalis"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -67,5 +78,10 @@ hide:
 | T3 | 357 | 2 | [Incessante](../abilita/incessante.md) 2 | Fatalis: Scaglia ×25<br>Fatalis: Occhio ×10<br>Minerale di meldspar ×8 | 70.960 |
 | T4 | 434 | 2 | [Incessante](../abilita/incessante.md) 3 | Fatalis: Scaglia ×35<br>Fatalis: Occhio ×18<br>Fatalis: Gemma ×3<br>Minerale di meldspar ×12 | 111.910 |
 | T5 | 544 | 3 | [Incessante](../abilita/incessante.md) 3 | Fatalis: Scaglia ×50<br>Fatalis: Occhio ×30<br>Fatalis: Gemma ×6<br>Minerale di meldspar ×20 | 232.010 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

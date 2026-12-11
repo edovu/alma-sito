@@ -1,8 +1,21 @@
 # Monoblos
 
-**Grado:** 41 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda oro
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Monoblos</p>
+
+| | |
+|---|---|
+| Grado | 41 su 100 |
+| Livello consigliato | 34 (ciclo 1) |
+| Vita al ciclo 1 | 744 |
+| Materiali | Guscio<br>Corno<br>Gemma |
+| Ticket mostro | Box di gilda oro |
+| Armatura | [Set Monoblos](../armature/set-monoblos.md) |
+
+</div>
+
+Il **Monoblos** è il mostro di **grado 41** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 34; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 3.500.042 | 24.634 | 3.505 | 189.764 | 142.323 | 490 |
 | 19 | 8.384.799 | 27.847 | 3.536 | 204.623 | 153.467 | 494 |
 | 20 | 10.926.645 | 31.215 | 3.562 | 219.768 | 164.826 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

@@ -1,8 +1,21 @@
 # Daimyo Hermitaur
 
-**Grado:** 28 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda argento
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Daimyo Hermitaur</p>
+
+| | |
+|---|---|
+| Grado | 28 su 100 |
+| Livello consigliato | 24 (ciclo 1) |
+| Vita al ciclo 1 | 410 |
+| Materiali | Guscio<br>Chela<br>Gemma |
+| Ticket mostro | Box di gilda argento |
+| Armatura | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) |
+
+</div>
+
+Il **Daimyo Hermitaur** è il mostro di **grado 28** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 24; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 3.115.844 | 24.131 | 3.501 | 187.854 | 140.890 | 489 |
 | 19 | 7.708.118 | 27.422 | 3.532 | 202.675 | 152.006 | 494 |
 | 20 | 10.769.798 | 30.767 | 3.559 | 217.783 | 163.337 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

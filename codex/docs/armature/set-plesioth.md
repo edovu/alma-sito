@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Plesioth
 
-**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Plesioth](../mostri/040-plesioth.md) (grado 40)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Plesioth</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | mostro grande |
+| Mostro | [Plesioth](../mostri/040-plesioth.md) (grado 40) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.675 |
+| Slot al T5 | 9 |
+
+</div>
+
+**Set Plesioth** è un'armatura di **rango C**, fatta con i materiali del [Plesioth](../mostri/040-plesioth.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Recupero](../abilita/recupero.md) 3, [Evasione](../abilita/evasione.md) 3, [Status up](../abilita/status-up.md) 3, [Scherma](../abilita/scherma.md) 3, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 329 | 1 | [Scherma](../abilita/scherma.md) 2 | Plesioth: Scaglia ×25<br>Plesioth: Pinna ×10<br>Minerale di machalite ×8 | 60.040 |
 | T4 | 414 | 1 | [Scherma](../abilita/scherma.md) 2 | Plesioth: Scaglia ×35<br>Plesioth: Pinna ×18<br>Plesioth: Gemma ×3<br>Minerale di machalite ×12 | 99.550 |
 | T5 | 535 | 2 | [Scherma](../abilita/scherma.md) 3 | Plesioth: Scaglia ×50<br>Plesioth: Pinna ×30<br>Plesioth: Gemma ×6<br>Minerale di machalite ×20 | 216.980 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

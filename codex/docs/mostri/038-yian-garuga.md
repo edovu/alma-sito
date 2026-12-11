@@ -1,8 +1,21 @@
 # Yian Garuga
 
-**Grado:** 38 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda argento
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Yian Garuga</p>
+
+| | |
+|---|---|
+| Grado | 38 su 100 |
+| Livello consigliato | 32 (ciclo 1) |
+| Vita al ciclo 1 | 697 |
+| Materiali | Scaglia<br>Orecchio<br>Gemma |
+| Ticket mostro | Box di gilda argento |
+| Armatura | [Set Yian Garuga](../armature/set-yian-garuga.md) |
+
+</div>
+
+Il **Yian Garuga** è il mostro di **grado 38** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 32; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 3.402.868 | 24.524 | 3.504 | 189.323 | 141.992 | 490 |
 | 19 | 8.232.251 | 27.749 | 3.535 | 204.173 | 153.130 | 494 |
 | 20 | 10.890.353 | 31.111 | 3.562 | 219.309 | 164.482 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

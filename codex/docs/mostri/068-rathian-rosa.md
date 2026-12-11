@@ -1,8 +1,21 @@
 # Rathian rosa
 
-**Grado:** 68 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda platino
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Rathian rosa</p>
+
+| | |
+|---|---|
+| Grado | 68 su 100 |
+| Livello consigliato | 56 (ciclo 1) |
+| Vita al ciclo 1 | 1.224 |
+| Materiali | Scaglia<br>Punta<br>Gemma |
+| Ticket mostro | Box di gilda platino |
+| Armatura | [Set Rathian rosa](../armature/set-rathian-rosa.md) |
+
+</div>
+
+Il **Rathian rosa** è il mostro di **grado 68** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 56; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 4.571.374 | 25.500 | 3.514 | 193.747 | 145.311 | 491 |
 | 19 | 9.599.720 | 28.739 | 3.544 | 208.685 | 156.513 | 495 |
 | 20 | 11.255.906 | 32.155 | 3.569 | 223.904 | 167.928 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

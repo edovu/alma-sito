@@ -1,6 +1,19 @@
 # Recupero
 
-**Categoria:** Statistica · **Livello massimo:** 3 (fino a 5 con [Essenza del Deviljho](essenza-del-deviljho.md)) · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Recupero</p>
+
+| | |
+|---|---|
+| Categoria | [Statistica](index.md#statistica) |
+| Livello massimo | 3 (fino a 5 con [Essenza del Deviljho](essenza-del-deviljho.md)) |
+| Armi | tutte |
+| Si trova su | armature, gemme |
+
+</div>
+
+**Recupero** è un'abilità della categoria *Statistica* (vita, difesa, stamina e sopravvivenza).
 
 ## Effetto
 
@@ -44,5 +57,12 @@
 |---|---|---|---|---|
 | Gemma Recupero I | 1 | 60 | Gioiello suiko ×3<br>Ludroth Reale: Scaglia ×15 | 20.200 |
 | Gemma Recupero II | 2 | 300 | Gioiello scorrisangue ×5<br>Mizutsune: Scaglia ×20<br>Mizutsune: Gemma ×5 | 833.600 |
+
+
+## Vedi anche
+
+- [Tutte le abilità statistica](index.md#statistica)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

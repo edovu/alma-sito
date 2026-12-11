@@ -1,8 +1,21 @@
 # Gravios
 
-**Grado:** 64 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda platino
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Gravios</p>
+
+| | |
+|---|---|
+| Grado | 64 su 100 |
+| Livello consigliato | 53 (ciclo 1) |
+| Vita al ciclo 1 | 1.147 |
+| Materiali | Guscio<br>Carapace<br>Gemma |
+| Ticket mostro | Box di gilda platino |
+| Armatura | [Set Gravios](../armature/set-gravios.md) |
+
+</div>
+
+Il **Gravios** è il mostro di **grado 64** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 53; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 4.391.715 | 25.374 | 3.513 | 193.156 | 144.867 | 491 |
 | 19 | 9.442.319 | 28.606 | 3.543 | 208.082 | 156.061 | 495 |
 | 20 | 11.206.826 | 32.015 | 3.568 | 223.290 | 167.468 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

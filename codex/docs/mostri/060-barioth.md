@@ -1,8 +1,21 @@
 # Barioth
 
-**Grado:** 60 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda oro
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Barioth</p>
+
+| | |
+|---|---|
+| Grado | 60 su 100 |
+| Livello consigliato | 49 (ciclo 1) |
+| Vita al ciclo 1 | 1.072 |
+| Materiali | Pelliccia<br>Zanna<br>Gemma |
+| Ticket mostro | Box di gilda oro |
+| Armatura | [Set Barioth](../armature/set-barioth.md) |
+
+</div>
+
+Il **Barioth** è il mostro di **grado 60** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 49; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 4.218.752 | 25.249 | 3.512 | 192.565 | 144.424 | 491 |
 | 19 | 9.275.855 | 28.473 | 3.542 | 207.479 | 155.609 | 495 |
 | 20 | 11.157.851 | 31.875 | 3.567 | 222.677 | 167.007 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

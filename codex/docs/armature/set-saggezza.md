@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Saggezza
 
-**Rango:** C · **Tipo:** fattoria
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Saggezza</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | fattoria |
+| Pezzi | 5 |
+| Difesa al T5 | 2.685 |
+| Slot al T5 | 8 |
+| Essenza | [Saggezza](../abilita/saggezza.md) |
+
+</div>
+
+**Set Saggezza** è un'armatura di **rango C**. Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Saggezza"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -67,5 +77,10 @@ hide:
 | T3 | 334 | 1 | [Evasione](../abilita/evasione.md) 1 | Fungo dorato ×25<br>Erba lunare ×25 | 61.890 |
 | T4 | 418 | 1 | [Evasione](../abilita/evasione.md) 1 | Radice antica ×35<br>Loto celeste ×35<br>Seme armatura ×10 | 101.650 |
 | T5 | 537 | 1 | [Evasione](../abilita/evasione.md) 1 | Fiore eterno ×50<br>Fiore del drago ×50<br>Seme armatura ×15 | 219.550 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

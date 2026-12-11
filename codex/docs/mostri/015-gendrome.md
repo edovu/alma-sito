@@ -1,8 +1,21 @@
 # Gendrome
 
-**Grado:** 15 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda bronzo
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Gendrome</p>
+
+| | |
+|---|---|
+| Grado | 15 su 100 |
+| Livello consigliato | 13 (ciclo 1) |
+| Vita al ciclo 1 | 279 |
+| Materiali | Pelle<br>Scaglia<br>Gemma |
+| Ticket mostro | Box di gilda bronzo |
+| Armatura | [Set Gendrome](../armature/set-gendrome.md) |
+
+</div>
+
+Il **Gendrome** è il mostro di **grado 15** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 13; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 2.837.210 | 23.560 | 3.496 | 185.949 | 139.462 | 489 |
 | 19 | 7.004.486 | 27.000 | 3.529 | 200.732 | 150.549 | 493 |
 | 20 | 10.614.037 | 30.322 | 3.556 | 215.803 | 161.852 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

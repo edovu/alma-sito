@@ -1,8 +1,21 @@
 # Shen Gaoren
 
-**Grado:** 97 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda diamante
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Shen Gaoren</p>
+
+| | |
+|---|---|
+| Grado | 97 su 100 |
+| Livello consigliato | 78 (ciclo 1) |
+| Vita al ciclo 1 | 2.299 |
+| Materiali | Guscio<br>Corazza<br>Gemma |
+| Ticket mostro | Box di gilda diamante |
+| Armatura | [Set Shen Gaoren](../armature/set-shen-gaoren.md) |
+
+</div>
+
+Il **Shen Gaoren** è il mostro di **grado 97** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 78; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 6.027.113 | 26.421 | 3.523 | 198.050 | 148.537 | 493 |
 | 19 | 10.395.512 | 29.711 | 3.551 | 213.070 | 159.802 | 497 |
 | 20 | 12.226.203 | 33.181 | 3.572 | 228.370 | 171.277 | 500 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

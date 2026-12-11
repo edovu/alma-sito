@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Velocidrome
 
-**Rango:** D · **Tipo:** mostro grande · **Mostro:** [Velocidrome](../mostri/017-velocidrome.md) (grado 17)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Velocidrome</p>
+
+| | |
+|---|---|
+| Rango | D |
+| Tipo | mostro grande |
+| Mostro | [Velocidrome](../mostri/017-velocidrome.md) (grado 17) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.660 |
+| Slot al T5 | 8 |
+
+</div>
+
+**Set Velocidrome** è un'armatura di **rango D**, fatta con i materiali del [Velocidrome](../mostri/017-velocidrome.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Attacco su](../abilita/attacco-su.md) 3, [Occhio critico](../abilita/occhio-critico.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Incessante](../abilita/incessante.md) 2, [Punto debole](../abilita/punto-debole.md) 2
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 318 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Velocidrome: Pelle ×25<br>Velocidrome: Scaglia ×10<br>Velociprey: Scaglia ×15<br>Minerale di ferro ×8 | 55.850 |
 | T4 | 406 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Velocidrome: Pelle ×35<br>Velocidrome: Scaglia ×18<br>Velocidrome: Gemma ×3<br>Velociprey: Scaglia ×25<br>Minerale di ferro ×12 | 94.750 |
 | T5 | 532 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Velocidrome: Pelle ×50<br>Velocidrome: Scaglia ×30<br>Velocidrome: Gemma ×6<br>Velociprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.090 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

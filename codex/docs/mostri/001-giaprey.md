@@ -1,8 +1,21 @@
 # Giaprey
 
-**Grado:** 1 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda bronzo
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Giaprey</p>
+
+| | |
+|---|---|
+| Grado | 1 su 100 |
+| Livello consigliato | 1 (ciclo 1) |
+| Vita al ciclo 1 | 127 |
+| Materiali | Scaglia<br>Pelle<br>Artiglio affilato |
+| Ticket mostro | Box di gilda bronzo |
+| Armatura | [Pezzi Giaprey](../armature/pezzi-giaprey.md) |
+
+</div>
+
+Il **Giaprey** è il mostro di **grado 1** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 1; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 2.670.698 | 22.885 | 3.491 | 183.903 | 137.927 | 488 |
 | 19 | 6.242.187 | 26.550 | 3.524 | 198.645 | 148.984 | 493 |
 | 20 | 10.447.499 | 29.846 | 3.552 | 213.676 | 160.257 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Rathian rosa
 
-**Rango:** B · **Tipo:** mostro grande · **Mostro:** [Rathian rosa](../mostri/068-rathian-rosa.md) (grado 68)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Rathian rosa</p>
+
+| | |
+|---|---|
+| Rango | B |
+| Tipo | mostro grande |
+| Mostro | [Rathian rosa](../mostri/068-rathian-rosa.md) (grado 68) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.695 |
+| Slot al T5 | 11 |
+| Essenza | [Anima Rossa](../abilita/anima-rossa.md) |
+
+</div>
+
+**Set Rathian rosa** è un'armatura di **rango B**, fatta con i materiali del [Rathian rosa](../mostri/068-rathian-rosa.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Anima Rossa"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -65,5 +76,10 @@ hide:
 | T3 | 343 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Rathian rosa: Scaglia ×25<br>Rathian rosa: Punta ×10<br>Minerale di dragonite ×8 | 65.260 |
 | T4 | 424 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Rathian rosa: Scaglia ×35<br>Rathian rosa: Punta ×18<br>Rathian rosa: Gemma ×3<br>Minerale di dragonite ×12 | 105.470 |
 | T5 | 539 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Rathian rosa: Scaglia ×50<br>Rathian rosa: Punta ×30<br>Rathian rosa: Gemma ×6<br>Minerale di dragonite ×20 | 224.200 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

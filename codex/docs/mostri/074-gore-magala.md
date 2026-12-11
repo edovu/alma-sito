@@ -1,8 +1,21 @@
 # Gore Magala
 
-**Grado:** 74 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda platino
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Gore Magala</p>
+
+| | |
+|---|---|
+| Grado | 74 su 100 |
+| Livello consigliato | 60 (ciclo 1) |
+| Vita al ciclo 1 | 1.678 |
+| Materiali | Scaglia<br>Corno<br>Gemma |
+| Ticket mostro | Box di gilda platino |
+| Armatura | [Set Gore Magala](../armature/set-gore-magala.md) |
+
+</div>
+
+Il **Gore Magala** è il mostro di **grado 74** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 60; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 4.852.335 | 25.690 | 3.516 | 194.635 | 145.977 | 492 |
 | 19 | 9.817.104 | 28.938 | 3.545 | 209.590 | 157.192 | 496 |
 | 20 | 11.329.722 | 32.366 | 3.570 | 224.826 | 168.620 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

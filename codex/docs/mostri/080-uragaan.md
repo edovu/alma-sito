@@ -1,8 +1,21 @@
 # Uragaan
 
-**Grado:** 80 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda platino
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Uragaan</p>
+
+| | |
+|---|---|
+| Grado | 80 su 100 |
+| Livello consigliato | 65 (ciclo 1) |
+| Vita al ciclo 1 | 1.833 |
+| Materiali | Scaglia<br>Mento<br>Gemma |
+| Ticket mostro | Box di gilda platino |
+| Armatura | [Set Uragaan](../armature/set-uragaan.md) |
+
+</div>
+
+Il **Uragaan** è il mostro di **grado 80** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 65; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 5.145.542 | 25.880 | 3.518 | 195.525 | 146.643 | 492 |
 | 19 | 10.009.618 | 29.139 | 3.547 | 210.496 | 157.872 | 496 |
 | 20 | 11.403.777 | 32.578 | 3.572 | 225.749 | 169.312 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

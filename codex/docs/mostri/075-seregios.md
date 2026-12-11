@@ -1,8 +1,21 @@
 # Seregios
 
-**Grado:** 75 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda platino
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Seregios</p>
+
+| | |
+|---|---|
+| Grado | 75 su 100 |
+| Livello consigliato | 61 (ciclo 1) |
+| Vita al ciclo 1 | 1.704 |
+| Materiali | Piuma<br>Scaglia<br>Gemma |
+| Ticket mostro | Box di gilda platino |
+| Armatura | [Set Seregios](../armature/set-seregios.md) |
+
+</div>
+
+Il **Seregios** è il mostro di **grado 75** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 61; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 4.900.400 | 25.721 | 3.516 | 194.784 | 146.088 | 492 |
 | 19 | 9.850.991 | 28.972 | 3.546 | 209.741 | 157.306 | 496 |
 | 20 | 11.342.048 | 32.401 | 3.570 | 224.980 | 168.735 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

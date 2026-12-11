@@ -1,6 +1,18 @@
 # Falcione
 
-**Come funziona:** Danno costante e alto a ogni colpo.
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Falcione</p>
+
+| | |
+|---|---|
+| Armi | 60 |
+| Rami | Iniziale, Fattoria, Brutale, Tuono, Status, Acqua, Fuoco, Ghiaccio, Drago, Finale |
+| Combo | [vedi sotto](#combo) |
+
+</div>
+
+**Falcione** è una delle 15 classi d'arma. Danno costante e alto a ogni colpo.
 
 ## Combo
 

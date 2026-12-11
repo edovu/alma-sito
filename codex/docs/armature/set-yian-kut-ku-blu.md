@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Yian Kut-Ku blu
 
-**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Yian Kut-Ku blu](../mostri/044-yian-kut-ku-blu.md) (grado 44)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Yian Kut-Ku blu</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | mostro grande |
+| Mostro | [Yian Kut-Ku blu](../mostri/044-yian-kut-ku-blu.md) (grado 44) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.680 |
+| Slot al T5 | 9 |
+
+</div>
+
+**Set Yian Kut-Ku blu** è un'armatura di **rango C**, fatta con i materiali del [Yian Kut-Ku blu](../mostri/044-yian-kut-ku-blu.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Artiglieria](../abilita/artiglieria.md) 3, [Balistica](../abilita/balistica.md) 2, [Cartucciera](../abilita/cartucciera.md) 2, [Ripresa](../abilita/ripresa.md) 2, [Instancabile](../abilita/instancabile.md) 2, [Stamina su](../abilita/stamina-su.md) 1, [Indebolito](../abilita/indebolito.md) 1
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 331 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Yian Kut-Ku blu: Scaglia ×25<br>Yian Kut-Ku blu: Becco ×10<br>Minerale di machalite ×8 | 60.780 |
 | T4 | 416 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Yian Kut-Ku blu: Scaglia ×35<br>Yian Kut-Ku blu: Becco ×18<br>Yian Kut-Ku blu: Gemma ×3<br>Minerale di machalite ×12 | 100.390 |
 | T5 | 536 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Yian Kut-Ku blu: Scaglia ×50<br>Yian Kut-Ku blu: Becco ×30<br>Yian Kut-Ku blu: Gemma ×6<br>Minerale di machalite ×20 | 218.010 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

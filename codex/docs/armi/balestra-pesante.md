@@ -1,6 +1,19 @@
 # Balestra pesante
 
-**Come funziona:** Più dura la caccia, più diventa forte.
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Balestra pesante</p>
+
+| | |
+|---|---|
+| Tipo | a distanza |
+| Armi | 60 |
+| Rami | Iniziale, Fattoria, Brutale, Tuono, Status, Acqua, Fuoco, Ghiaccio, Drago, Finale |
+| Combo | [vedi sotto](#combo) |
+
+</div>
+
+**Balestra pesante** è una delle 15 classi d'arma. Più dura la caccia, più diventa forte.
 
 ## Combo
 

@@ -1,6 +1,19 @@
 # Spadone
 
-**Come funziona:** Colpi lenti e potenti: si carica e il colpo caricato fa molti più danni.
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Spadone</p>
+
+| | |
+|---|---|
+| Tipo | da taglio |
+| Armi | 60 |
+| Rami | Iniziale, Fattoria, Brutale, Tuono, Status, Acqua, Fuoco, Ghiaccio, Drago, Finale |
+| Combo | [vedi sotto](#combo) |
+
+</div>
+
+**Spadone** è una delle 15 classi d'arma. Colpi lenti e potenti: si carica e il colpo caricato fa molti più danni.
 
 ## Combo
 

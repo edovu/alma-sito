@@ -1,6 +1,19 @@
 # Peso piuma
 
-**Categoria:** Condizionale · **Livello massimo:** 1 · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Peso piuma</p>
+
+| | |
+|---|---|
+| Categoria | [Condizionale](index.md#condizionale) |
+| Livello massimo | 1 |
+| Armi | tutte |
+| Si trova su | armature, gemme |
+
+</div>
+
+**Peso piuma** è un'abilità della categoria *Condizionale* (si attivano solo in certe situazioni).
 
 ## Effetto
 
@@ -21,5 +34,12 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Peso piuma I | 1 | 60 | Gioiello suiko ×3<br>Hypnocatrice: Becco ×15 | 20.200 |
+
+
+## Vedi anche
+
+- [Tutte le abilità condizionale](index.md#condizionale)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

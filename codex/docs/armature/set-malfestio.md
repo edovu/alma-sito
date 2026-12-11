@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Malfestio
 
-**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Malfestio](../mostri/047-malfestio.md) (grado 47)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Malfestio</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | mostro grande |
+| Mostro | [Malfestio](../mostri/047-malfestio.md) (grado 47) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.680 |
+| Slot al T5 | 9 |
+
+</div>
+
+**Set Malfestio** è un'armatura di **rango C**, fatta con i materiali del [Malfestio](../mostri/047-malfestio.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Evasione](../abilita/evasione.md) 3, [Status up](../abilita/status-up.md) 3, [Lupo solitario](../abilita/lupo-solitario.md) 3, [Instancabile](../abilita/instancabile.md) 1, [Occhio critico](../abilita/occhio-critico.md) 1, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1, [Pazienza](../abilita/pazienza.md) 1
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 333 | 1 | [Pazienza](../abilita/pazienza.md) 1 | Malfestio: Becco ×25<br>Malfestio: Piuma ×10<br>Minerale di machalite ×8 | 61.340 |
 | T4 | 417 | 1 | [Pazienza](../abilita/pazienza.md) 1 | Malfestio: Becco ×35<br>Malfestio: Piuma ×18<br>Malfestio: Gemma ×3<br>Minerale di machalite ×12 | 101.020 |
 | T5 | 536 | 2 | [Pazienza](../abilita/pazienza.md) 1 | Malfestio: Becco ×50<br>Malfestio: Piuma ×30<br>Malfestio: Gemma ×6<br>Minerale di machalite ×20 | 218.780 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

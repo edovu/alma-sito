@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Nerscylla
 
-**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Nerscylla](../mostri/037-nerscylla.md) (grado 37)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Nerscylla</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | mostro grande |
+| Mostro | [Nerscylla](../mostri/037-nerscylla.md) (grado 37) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.675 |
+| Slot al T5 | 9 |
+
+</div>
+
+**Set Nerscylla** è un'armatura di **rango C**, fatta con i materiali del [Nerscylla](../mostri/037-nerscylla.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Status up](../abilita/status-up.md) 3, [Medicina](../abilita/medicina.md) 3, [Punto debole](../abilita/punto-debole.md) 3, [Indebolito](../abilita/indebolito.md) 2, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1, [Ripresa](../abilita/ripresa.md) 1
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 328 | 1 | [Indebolito](../abilita/indebolito.md) 2 | Nerscylla: Carapace ×25<br>Nerscylla: Seta ×10<br>Minerale di machalite ×8 | 59.490 |
 | T4 | 413 | 1 | [Indebolito](../abilita/indebolito.md) 2 | Nerscylla: Carapace ×35<br>Nerscylla: Seta ×18<br>Nerscylla: Gemma ×3<br>Minerale di machalite ×12 | 98.920 |
 | T5 | 535 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Nerscylla: Carapace ×50<br>Nerscylla: Seta ×30<br>Nerscylla: Gemma ×6<br>Minerale di machalite ×20 | 216.210 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

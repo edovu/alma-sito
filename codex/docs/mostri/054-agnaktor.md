@@ -1,8 +1,21 @@
 # Agnaktor
 
-**Grado:** 54 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda oro
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Agnaktor</p>
+
+| | |
+|---|---|
+| Grado | 54 su 100 |
+| Livello consigliato | 45 (ciclo 1) |
+| Vita al ciclo 1 | 964 |
+| Materiali | Scaglia<br>Corazza<br>Gemma |
+| Ticket mostro | Box di gilda oro |
+| Armatura | [Set Agnaktor](../armature/set-agnaktor.md) |
+
+</div>
+
+Il **Agnaktor** è il mostro di **grado 54** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 45; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 3.972.913 | 25.061 | 3.510 | 191.679 | 143.759 | 491 |
 | 19 | 9.010.855 | 28.275 | 3.540 | 206.576 | 154.932 | 495 |
 | 20 | 11.084.585 | 31.666 | 3.566 | 221.757 | 166.318 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

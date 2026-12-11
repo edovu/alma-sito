@@ -1,6 +1,19 @@
 # Indebolito
 
-**Categoria:** Condizionale · **Livello massimo:** 2 · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Indebolito</p>
+
+| | |
+|---|---|
+| Categoria | [Condizionale](index.md#condizionale) |
+| Livello massimo | 2 |
+| Armi | tutte |
+| Si trova su | armature, gemme, abilità combinate |
+
+</div>
+
+**Indebolito** è un'abilità della categoria *Condizionale* (si attivano solo in certe situazioni).
 
 ## Effetto
 
@@ -54,5 +67,12 @@
 | Combinata | Livelli dati |
 |---|---|
 | [Oscurità](oscurita.md) | liv 1: +1, liv 2: +2 |
+
+
+## Vedi anche
+
+- [Tutte le abilità condizionale](index.md#condizionale)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,8 +1,21 @@
 # Genprey
 
-**Grado:** 4 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda bronzo
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Genprey</p>
+
+| | |
+|---|---|
+| Grado | 4 su 100 |
+| Livello consigliato | 4 (ciclo 1) |
+| Vita al ciclo 1 | 157 |
+| Materiali | Scaglia<br>Zanna<br>Sacca paralitica |
+| Ticket mostro | Box di gilda bronzo |
+| Armatura | [Pezzi Genprey](../armature/pezzi-genprey.md) |
+
+</div>
+
+Il **Genprey** è il mostro di **grado 4** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 4; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 2.694.075 | 23.034 | 3.492 | 184.341 | 138.255 | 488 |
 | 19 | 6.404.648 | 26.646 | 3.525 | 199.092 | 149.319 | 493 |
 | 20 | 10.483.081 | 29.948 | 3.553 | 214.132 | 160.599 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

@@ -1,8 +1,21 @@
 # Congalala smeraldo
 
-**Grado:** 71 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda platino
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Congalala smeraldo</p>
+
+| | |
+|---|---|
+| Grado | 71 su 100 |
+| Livello consigliato | 58 (ciclo 1) |
+| Vita al ciclo 1 | 1.283 |
+| Materiali | Pelliccia<br>Artiglio<br>Gemma |
+| Ticket mostro | Box di gilda platino |
+| Armatura | [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) |
+
+</div>
+
+Il **Congalala smeraldo** è il mostro di **grado 71** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 58; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 4.710.216 | 25.595 | 3.515 | 194.191 | 145.643 | 491 |
 | 19 | 9.711.350 | 28.838 | 3.545 | 209.137 | 156.853 | 496 |
 | 20 | 11.292.784 | 32.261 | 3.569 | 224.365 | 168.274 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

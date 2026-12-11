@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Remobra
 
-**Rango:** D · **Tipo:** iniziale · **Mostro:** [Remobra](../mostri/010-remobra.md) (grado 10)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Remobra</p>
+
+| | |
+|---|---|
+| Rango | D |
+| Tipo | iniziale |
+| Mostro | [Remobra](../mostri/010-remobra.md) (grado 10) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.650 |
+| Slot al T5 | 8 |
+
+</div>
+
+**Set Remobra** è un'armatura di **rango D**, fatta con i materiali del [Remobra](../mostri/010-remobra.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Lupo solitario](../abilita/lupo-solitario.md) 3, [Status up](../abilita/status-up.md) 3, [Medicina](../abilita/medicina.md) 2, [Pazienza](../abilita/pazienza.md) 1, [Guardia](../abilita/guardia.md) 1, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 314 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Remobra: Pelle ×25<br>Remobra: Zanna ×10<br>Erba ×15<br>Pietra ×15 | 54.590 |
 | T4 | 403 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Remobra: Pelle ×35<br>Remobra: Zanna ×18<br>Remobra: Sacca velenosa ×3<br>Erba ×20<br>Pietra ×20 | 93.300 |
 | T5 | 530 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Remobra: Pelle ×50<br>Remobra: Zanna ×30<br>Remobra: Sacca velenosa ×6<br>Erba ×30<br>Pietra ×30 | 209.310 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

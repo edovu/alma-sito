@@ -1,8 +1,21 @@
 # Hypnocatrice
 
-**Grado:** 30 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda argento
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Hypnocatrice</p>
+
+| | |
+|---|---|
+| Grado | 30 su 100 |
+| Livello consigliato | 25 (ciclo 1) |
+| Vita al ciclo 1 | 432 |
+| Materiali | Becco<br>Piuma<br>Gemma |
+| Ticket mostro | Box di gilda argento |
+| Armatura | [Set Hypnocatrice](../armature/set-hypnocatrice.md) |
+
+</div>
+
+Il **Hypnocatrice** è il mostro di **grado 30** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 25; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 3.168.475 | 24.213 | 3.502 | 188.147 | 141.111 | 489 |
 | 19 | 7.814.554 | 27.487 | 3.533 | 202.975 | 152.231 | 494 |
 | 20 | 10.793.857 | 30.835 | 3.560 | 218.088 | 163.566 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

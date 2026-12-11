@@ -1,9 +1,22 @@
 # Duals (Doppie lame)
 
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Duals (Doppie lame)</p>
+
+| | |
+|---|---|
+| Tipo | da taglio |
+| Armi | 60 |
+| Rami | Iniziale, Fattoria, Brutale, Tuono, Status, Acqua, Fuoco, Ghiaccio, Drago, Finale |
+| Combo | [vedi sotto](#combo) |
+
+</div>
+
 !!! note ""
     Nel bot questa classe si chiama **Duals**: è la stessa cosa delle **Doppie lame**.
 
-**Come funziona:** Catene di colpi multipli che fanno sanguinare il mostro.
+**Duals (Doppie lame)** è una delle 15 classi d'arma. Catene di colpi multipli che fanno sanguinare il mostro.
 
 ## Combo
 

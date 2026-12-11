@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Regina Vespoid
 
-**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Regina Vespoid](../mostri/024-regina-vespoid.md) (grado 24)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Regina Vespoid</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | mostro grande |
+| Mostro | [Regina Vespoid](../mostri/024-regina-vespoid.md) (grado 24) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.665 |
+| Slot al T5 | 9 |
+
+</div>
+
+**Set Regina Vespoid** è un'armatura di **rango C**, fatta con i materiali del [Regina Vespoid](../mostri/024-regina-vespoid.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Medicina](../abilita/medicina.md) 3, [Status up](../abilita/status-up.md) 3, [Ripresa](../abilita/ripresa.md) 3, [Stamina su](../abilita/stamina-su.md) 2, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1, [Indebolito](../abilita/indebolito.md) 1
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 321 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | Regina Vespoid: Carapace ×25<br>Regina Vespoid: Aculeo ×10<br>Vespoid: Ala ×15<br>Minerale di machalite ×8 | 57.120 |
 | T4 | 408 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | Regina Vespoid: Carapace ×35<br>Regina Vespoid: Aculeo ×18<br>Regina Vespoid: Gemma ×3<br>Vespoid: Ala ×25<br>Minerale di machalite ×12 | 96.200 |
 | T5 | 533 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | Regina Vespoid: Carapace ×50<br>Regina Vespoid: Aculeo ×30<br>Regina Vespoid: Gemma ×6<br>Vespoid: Ala ×40<br>Minerale di machalite ×20 | 212.880 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

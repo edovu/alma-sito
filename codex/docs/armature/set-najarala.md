@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Najarala
 
-**Rango:** B · **Tipo:** mostro grande · **Mostro:** [Najarala](../mostri/067-najarala.md) (grado 67)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Najarala</p>
+
+| | |
+|---|---|
+| Rango | B |
+| Tipo | mostro grande |
+| Mostro | [Najarala](../mostri/067-najarala.md) (grado 67) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.695 |
+| Slot al T5 | 11 |
+
+</div>
+
+**Set Najarala** è un'armatura di **rango B**, fatta con i materiali del [Najarala](../mostri/067-najarala.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Lupo solitario](../abilita/lupo-solitario.md) 3, [Status up](../abilita/status-up.md) 3, [Medicina](../abilita/medicina.md) 3, [Indebolito](../abilita/indebolito.md) 1, [Instancabile](../abilita/instancabile.md) 1, [Punto debole](../abilita/punto-debole.md) 1, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1, [Pazienza](../abilita/pazienza.md) 1
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 343 | 1 | [Pazienza](../abilita/pazienza.md) 1 | Najarala: Pelle ×25<br>Najarala: Scaglia ×10<br>Minerale di dragonite ×8 | 65.070 |
 | T4 | 424 | 2 | [Pazienza](../abilita/pazienza.md) 1 | Najarala: Pelle ×35<br>Najarala: Scaglia ×18<br>Najarala: Gemma ×3<br>Minerale di dragonite ×12 | 105.260 |
 | T5 | 539 | 2 | [Pazienza](../abilita/pazienza.md) 1 | Najarala: Pelle ×50<br>Najarala: Scaglia ×30<br>Najarala: Gemma ×6<br>Minerale di dragonite ×20 | 223.940 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

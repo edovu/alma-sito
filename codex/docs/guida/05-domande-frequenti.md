@@ -1,0 +1,60 @@
+# Domande frequenti
+
+Le risposte brevi alle domande più comuni. Ogni risposta rimanda alla pagina con tutti i dettagli.
+
+## Primi passi
+
+??? question "Da dove comincio?"
+    Leggi [Come si gioca](01-come-si-gioca.md): in pochi minuti spiega la caccia, la stamina e le ricompense.
+    Poi tieni a portata di mano i [Comandi](02-comandi.md) e il [Glossario](../glossario/index.md).
+
+??? question "Dove vedo livello, vita, stamina e attacco?"
+    Con `/profilo` o il bottone **Profilo** della Bacheca. Come crescono con il livello è spiegato nel [Profilo](../profilo/index.md).
+
+??? question "Le risposte del bot spariscono: è normale?"
+    Sì: sono visibili solo a te e si cancellano dopo 5 minuti, per non riempire il canale.
+
+## Caccia
+
+??? question "Ho finito la stamina: cosa posso fare?"
+    Vita e stamina tornano piene a ogni nuovo mostro. Se non hai attaccato il mostro di turno, quando muore puoi usare **Ricerca** per avere comunque esperienza, zenny e qualche materiale.
+
+??? question "Sono andato a 0 vita: perdo qualcosa?"
+    No: resti fuori fino al prossimo mostro, ma tieni le ricompense per i danni già fatti. Per subire meno danni alza la difesa (armature) o usa abilità come [Guardia](../abilita/guardia.md) ed [Evasione](../abilita/evasione.md). Vedi [il contrattacco](03-stati-e-danni.md#il-contrattacco).
+
+??? question "Perché la caccia è tornata indietro di qualche mostro?"
+    Il mostro è scappato: dopo 20 minuti fugge e la caccia torna indietro di alcune posizioni. Dettagli in [Tempo e fuga](01-come-si-gioca.md#tempo-e-fuga). La [Palla pittura](03-stati-e-danni.md#palla-pittura) fa ripartire il mostro con meno vita.
+
+??? question "Come si calcola il danno di un colpo?"
+    È spiegato passo per passo in [Stati e danni](03-stati-e-danni.md#come-si-calcola-un-colpo). Per provare senza rischi usa il **Manichino** (`/dummy`).
+
+## Equipaggiamento
+
+??? question "Quale arma scelgo?"
+    Ogni classe ha una sua [combo](../armi/index.md): guarda la pagina di ogni arma e scegli lo stile che ti piace. Cambiare arma costa 1 stamina in più al primo attacco.
+
+??? question "Come ottengo armi più forti?"
+    Si creano e si potenziano dal Fabbro, ramo per ramo, con materiali, zenny e a volte [ticket sfida](../oggetti/gioielli-box-ticket.md#ticket-sfida). Ogni arma indica da quale deriva.
+
+??? question "Come si attiva un'essenza?"
+    Indossando più pezzi dello stesso set: livello 1 con 2 pezzi, livello 2 con 3-4 pezzi, livello 3 con 5 pezzi. Vedi [Armature](../armature/index.md).
+
+??? question "Posso provare un set prima di costruirlo?"
+    Sì, nella [Forgia di Gemma](/forgia/): scegli arma, pezzi, gemme e talismano e vedi abilità e danni. Le build si possono condividere nella [Bacheca delle build](/forgia/#bacheca).
+
+??? question "Dove trovo un materiale?"
+    Scrivi il nome nella ricerca in alto. I materiali dei mostri sono nella pagina del mostro e in [Materiali dei mostri](../oggetti/materiali-mostri.md); piante, minerali e insetti in [Risorse](../oggetti/risorse.md).
+
+## Economia e Gilda
+
+??? question "Posso vendere armi e armature?"
+    No. Al [Mercato](../mercato/index.md) si vendono materiali, risorse, gioielli, gemme e talismani non equipaggiati.
+
+??? question "Come evoco un mostro?"
+    Con un ticket mostro, da `/evoca` o dal bottone **Evoca** della Bacheca. Vedi [Il mostro evocato](01-come-si-gioca.md#il-mostro-evocato).
+
+??? question "Come si difende il villaggio?"
+    Durante un raid ognuno può premere **Difendi** una volta; le **esche** parano un raid perso. Vedi [Villaggio](../villaggio/index.md#raid).
+
+??? question "Ho trovato un errore nel Codex"
+    Segnalalo allo staff sul server Discord: i dati vengono dal database del bot e si correggono lì.

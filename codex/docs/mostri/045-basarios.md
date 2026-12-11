@@ -1,8 +1,21 @@
 # Basarios
 
-**Grado:** 45 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda oro
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Basarios</p>
+
+| | |
+|---|---|
+| Grado | 45 su 100 |
+| Livello consigliato | 38 (ciclo 1) |
+| Vita al ciclo 1 | 809 |
+| Materiali | Guscio<br>Carapace<br>Gemma |
+| Ticket mostro | Box di gilda oro |
+| Armatura | [Set Basarios](../armature/set-basarios.md) |
+
+</div>
+
+Il **Basarios** è il mostro di **grado 45** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 38; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 3.636.878 | 24.773 | 3.507 | 190.353 | 142.765 | 490 |
 | 19 | 8.583.958 | 27.978 | 3.537 | 205.224 | 153.918 | 495 |
 | 20 | 10.975.125 | 31.353 | 3.563 | 220.379 | 165.285 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

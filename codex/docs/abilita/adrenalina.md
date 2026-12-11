@@ -1,6 +1,19 @@
 # Adrenalina
 
-**Categoria:** Condizionale · **Livello massimo:** 3 (fino a 5 con [Essenza del Rajang](essenza-del-rajang.md)) · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Adrenalina</p>
+
+| | |
+|---|---|
+| Categoria | [Condizionale](index.md#condizionale) |
+| Livello massimo | 3 (fino a 5 con [Essenza del Rajang](essenza-del-rajang.md)) |
+| Armi | tutte |
+| Si trova su | armature, gemme |
+
+</div>
+
+**Adrenalina** è un'abilità della categoria *Condizionale* (si attivano solo in certe situazioni).
 
 ## Effetto
 
@@ -45,5 +58,12 @@
 |---|---|---|---|---|
 | Gemma Adrenalina I | 1 | 120 | Gioiello akito ×3<br>Khezu rosso: Fluido ×25 | 55.900 |
 | Gemma Adrenalina II | 2 | 300 | Gioiello scorrisangue ×5<br>Rajang furioso: Pelle ×20<br>Rajang furioso: Gemma ×5 | 833.600 |
+
+
+## Vedi anche
+
+- [Tutte le abilità condizionale](index.md#condizionale)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,8 +1,21 @@
 # Khezu
 
-**Grado:** 29 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda argento
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Khezu</p>
+
+| | |
+|---|---|
+| Grado | 29 su 100 |
+| Livello consigliato | 25 (ciclo 1) |
+| Vita al ciclo 1 | 421 |
+| Materiali | Fluido<br>Pelle<br>Gemma |
+| Ticket mostro | Box di gilda argento |
+| Armatura | [Set Khezu](../armature/set-khezu.md) |
+
+</div>
+
+Il **Khezu** è il mostro di **grado 29** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 25; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 3.141.850 | 24.172 | 3.501 | 188.001 | 141.001 | 489 |
 | 19 | 7.761.421 | 27.455 | 3.533 | 202.825 | 152.119 | 494 |
 | 20 | 10.781.824 | 30.801 | 3.559 | 217.936 | 163.452 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

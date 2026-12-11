@@ -1,8 +1,21 @@
 # Alatreon
 
-**Grado:** 94 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda diamante
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Alatreon</p>
+
+| | |
+|---|---|
+| Grado | 94 su 100 |
+| Livello consigliato | 75 (ciclo 1) |
+| Vita al ciclo 1 | 2.214 |
+| Materiali | Scaglia<br>Placca<br>Gemma |
+| Ticket mostro | Box di gilda diamante |
+| Armatura | [Set Alatreon](../armature/set-alatreon.md) |
+
+</div>
+
+Il **Alatreon** è il mostro di **grado 94** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 75; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 5.867.284 | 26.325 | 3.522 | 197.603 | 148.202 | 492 |
 | 19 | 10.346.413 | 29.609 | 3.551 | 212.615 | 159.461 | 496 |
 | 20 | 12.186.839 | 33.074 | 3.572 | 227.907 | 170.930 | 500 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

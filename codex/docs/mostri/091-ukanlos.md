@@ -1,8 +1,21 @@
 # Ukanlos
 
-**Grado:** 91 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda diamante
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Ukanlos</p>
+
+| | |
+|---|---|
+| Grado | 91 su 100 |
+| Livello consigliato | 73 (ciclo 1) |
+| Vita al ciclo 1 | 2.130 |
+| Materiali | Scaglia<br>Zanna<br>Gemma |
+| Ticket mostro | Box di gilda diamante |
+| Armatura | [Set Ukanlos](../armature/set-ukanlos.md) |
+
+</div>
+
+Il **Ukanlos** è il mostro di **grado 91** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 73; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 5.708.990 | 26.230 | 3.521 | 197.157 | 147.868 | 492 |
 | 19 | 10.288.726 | 29.508 | 3.550 | 212.160 | 159.120 | 496 |
 | 20 | 12.147.538 | 32.967 | 3.572 | 227.444 | 170.583 | 500 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

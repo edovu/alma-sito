@@ -1,8 +1,21 @@
 # Brachydios
 
-**Grado:** 82 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda diamante
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Brachydios</p>
+
+| | |
+|---|---|
+| Grado | 82 su 100 |
+| Livello consigliato | 66 (ciclo 1) |
+| Vita al ciclo 1 | 1.885 |
+| Materiali | Scaglia<br>Melma<br>Gemma |
+| Ticket mostro | Box di gilda diamante |
+| Armatura | [Set Brachydios](../armature/set-brachydios.md) |
+
+</div>
+
+Il **Brachydios** è il mostro di **grado 82** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 66; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 5.245.695 | 25.943 | 3.519 | 195.821 | 146.866 | 492 |
 | 19 | 10.067.785 | 29.206 | 3.547 | 210.799 | 158.099 | 496 |
 | 20 | 11.428.514 | 32.649 | 3.572 | 226.057 | 169.543 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

@@ -1,8 +1,21 @@
 # Lavasioth
 
-**Grado:** 48 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda oro
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Lavasioth</p>
+
+| | |
+|---|---|
+| Grado | 48 su 100 |
+| Livello consigliato | 40 (ciclo 1) |
+| Vita al ciclo 1 | 860 |
+| Materiali | Scaglia<br>Corazza<br>Gemma |
+| Ticket mostro | Box di gilda oro |
+| Armatura | [Set Lavasioth](../armature/set-lavasioth.md) |
+
+</div>
+
+Il **Lavasioth** è il mostro di **grado 48** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 40; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 3.744.636 | 24.872 | 3.508 | 190.795 | 143.096 | 490 |
 | 19 | 8.729.759 | 28.077 | 3.538 | 205.674 | 154.256 | 495 |
 | 20 | 11.011.553 | 31.457 | 3.564 | 220.838 | 165.629 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

@@ -1,8 +1,21 @@
 # Malfestio
 
-**Grado:** 47 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda oro
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Malfestio</p>
+
+| | |
+|---|---|
+| Grado | 47 su 100 |
+| Livello consigliato | 39 (ciclo 1) |
+| Vita al ciclo 1 | 843 |
+| Materiali | Becco<br>Piuma<br>Gemma |
+| Ticket mostro | Box di gilda oro |
+| Armatura | [Set Malfestio](../armature/set-malfestio.md) |
+
+</div>
+
+Il **Malfestio** è il mostro di **grado 47** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 39; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 3.708.247 | 24.840 | 3.507 | 190.647 | 142.986 | 490 |
 | 19 | 8.681.521 | 28.044 | 3.538 | 205.524 | 154.143 | 495 |
 | 20 | 10.999.404 | 31.423 | 3.564 | 220.685 | 165.514 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

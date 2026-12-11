@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Lagiacrus
 
-**Rango:** B · **Tipo:** mostro grande · **Mostro:** [Lagiacrus](../mostri/062-lagiacrus.md) (grado 62)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Lagiacrus</p>
+
+| | |
+|---|---|
+| Rango | B |
+| Tipo | mostro grande |
+| Mostro | [Lagiacrus](../mostri/062-lagiacrus.md) (grado 62) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.695 |
+| Slot al T5 | 11 |
+| Essenza | [Essenza del Lagiacrus](../abilita/essenza-del-lagiacrus.md) |
+
+</div>
+
+**Set Lagiacrus** è un'armatura di **rango B**, fatta con i materiali del [Lagiacrus](../mostri/062-lagiacrus.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Lagiacrus"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -65,5 +76,10 @@ hide:
 | T3 | 340 | 1 | [Cartucciera](../abilita/cartucciera.md) 2 | Lagiacrus: Scaglia ×25<br>Lagiacrus: Artiglio ×10<br>Minerale di dragonite ×8 | 64.130 |
 | T4 | 422 | 2 | [Cartucciera](../abilita/cartucciera.md) 2 | Lagiacrus: Scaglia ×35<br>Lagiacrus: Artiglio ×18<br>Lagiacrus: Gemma ×3<br>Minerale di dragonite ×12 | 104.190 |
 | T5 | 539 | 2 | [Cartucciera](../abilita/cartucciera.md) 2 | Lagiacrus: Scaglia ×50<br>Lagiacrus: Artiglio ×30<br>Lagiacrus: Gemma ×6<br>Minerale di dragonite ×20 | 222.650 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

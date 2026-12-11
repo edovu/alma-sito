@@ -1,6 +1,19 @@
 # Tonfa
 
-**Come funziona:** Danno costante a ogni colpo.
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Tonfa</p>
+
+| | |
+|---|---|
+| Tipo | da taglio e contundente |
+| Armi | 60 |
+| Rami | Iniziale, Fattoria, Brutale, Tuono, Status, Acqua, Fuoco, Ghiaccio, Drago, Finale |
+| Combo | [vedi sotto](#combo) |
+
+</div>
+
+**Tonfa** è una delle 15 classi d'arma. Danno costante a ogni colpo.
 
 ## Combo
 

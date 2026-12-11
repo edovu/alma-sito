@@ -1,6 +1,19 @@
 # Incessante
 
-**Categoria:** Condizionale · **Livello massimo:** 3 (fino a 5 con [Essenza dello Zinogre](essenza-dello-zinogre.md)) · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Incessante</p>
+
+| | |
+|---|---|
+| Categoria | [Condizionale](index.md#condizionale) |
+| Livello massimo | 3 (fino a 5 con [Essenza dello Zinogre](essenza-dello-zinogre.md)) |
+| Armi | tutte |
+| Si trova su | armature, gemme |
+
+</div>
+
+**Incessante** è un'abilità della categoria *Condizionale* (si attivano solo in certe situazioni).
 
 ## Effetto
 
@@ -41,5 +54,12 @@
 |---|---|---|---|---|
 | Gemma Incessante I | 1 | 120 | Gioiello akito ×3<br>Astalos: Scaglia ×25 | 55.900 |
 | Gemma Incessante II | 2 | 300 | Gioiello scorrisangue ×5<br>Zinogre: Pelo ×20<br>Zinogre: Gemma ×5 | 833.600 |
+
+
+## Vedi anche
+
+- [Tutte le abilità condizionale](index.md#condizionale)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

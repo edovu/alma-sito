@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Gendrome
 
-**Rango:** D · **Tipo:** mostro grande · **Mostro:** [Gendrome](../mostri/015-gendrome.md) (grado 15)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Gendrome</p>
+
+| | |
+|---|---|
+| Rango | D |
+| Tipo | mostro grande |
+| Mostro | [Gendrome](../mostri/015-gendrome.md) (grado 15) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.655 |
+| Slot al T5 | 8 |
+
+</div>
+
+**Set Gendrome** è un'armatura di **rango D**, fatta con i materiali del [Gendrome](../mostri/015-gendrome.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Instancabile](../abilita/instancabile.md) 3, [Status up](../abilita/status-up.md) 3, [Ripresa](../abilita/ripresa.md) 2, [Medicina](../abilita/medicina.md) 2, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 317 | 1 | [Medicina](../abilita/medicina.md) 1 | Gendrome: Pelle ×25<br>Gendrome: Scaglia ×10<br>Genprey: Scaglia ×15<br>Minerale di ferro ×8 | 55.490 |
 | T4 | 405 | 1 | [Medicina](../abilita/medicina.md) 2 | Gendrome: Pelle ×35<br>Gendrome: Scaglia ×18<br>Gendrome: Gemma ×3<br>Genprey: Scaglia ×25<br>Minerale di ferro ×12 | 94.340 |
 | T5 | 531 | 1 | [Medicina](../abilita/medicina.md) 2 | Gendrome: Pelle ×50<br>Gendrome: Scaglia ×30<br>Gendrome: Gemma ×6<br>Genprey: Scaglia ×40<br>Minerale di ferro ×20 | 210.580 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

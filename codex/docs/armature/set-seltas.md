@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Seltas
 
-**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Seltas](../mostri/027-seltas.md) (grado 27)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Seltas</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | mostro grande |
+| Mostro | [Seltas](../mostri/027-seltas.md) (grado 27) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.665 |
+| Slot al T5 | 9 |
+
+</div>
+
+**Set Seltas** è un'armatura di **rango C**, fatta con i materiali del [Seltas](../mostri/027-seltas.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Incessante](../abilita/incessante.md) 3, [Attacco perforante](../abilita/attacco-perforante.md) 3, [Bonus critico](../abilita/bonus-critico.md) 3, [Stamina su](../abilita/stamina-su.md) 2, [Punto debole](../abilita/punto-debole.md) 2
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 323 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Seltas: Carapace ×25<br>Seltas: Mandibola ×10<br>Minerale di machalite ×8 | 57.660 |
 | T4 | 409 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Seltas: Carapace ×35<br>Seltas: Mandibola ×18<br>Seltas: Gemma ×3<br>Minerale di machalite ×12 | 96.830 |
 | T5 | 533 | 2 | [Punto debole](../abilita/punto-debole.md) 2 | Seltas: Carapace ×50<br>Seltas: Mandibola ×30<br>Seltas: Gemma ×6<br>Minerale di machalite ×20 | 213.650 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

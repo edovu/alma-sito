@@ -1,8 +1,21 @@
 # Ludroth Reale
 
-**Grado:** 36 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda argento
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Ludroth Reale</p>
+
+| | |
+|---|---|
+| Grado | 36 su 100 |
+| Livello consigliato | 30 (ciclo 1) |
+| Vita al ciclo 1 | 499 |
+| Materiali | Scaglia<br>Criniera<br>Gemma |
+| Ticket mostro | Box di gilda argento |
+| Armatura | [Set Ludroth Reale](../armature/set-ludroth-reale.md) |
+
+</div>
+
+Il **Ludroth Reale** è il mostro di **grado 36** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 30; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 3.340.813 | 24.449 | 3.504 | 189.029 | 141.772 | 490 |
 | 19 | 8.129.205 | 27.683 | 3.535 | 203.873 | 152.905 | 494 |
 | 20 | 10.866.190 | 31.042 | 3.561 | 219.004 | 164.253 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

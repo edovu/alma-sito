@@ -1,8 +1,21 @@
 # Velociprey
 
-**Grado:** 6 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda bronzo
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Velociprey</p>
+
+| | |
+|---|---|
+| Grado | 6 su 100 |
+| Livello consigliato | 5 (ciclo 1) |
+| Vita al ciclo 1 | 186 |
+| Materiali | Scaglia<br>Pelle<br>Artiglio |
+| Ticket mostro | Box di gilda bronzo |
+| Armatura | [Pezzi Velociprey](../armature/pezzi-velociprey.md) |
+
+</div>
+
+Il **Velociprey** è il mostro di **grado 6** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 5; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 2.713.451 | 23.133 | 3.493 | 184.633 | 138.475 | 488 |
 | 19 | 6.513.368 | 26.710 | 3.526 | 199.390 | 149.542 | 493 |
 | 20 | 10.506.834 | 30.015 | 3.554 | 214.435 | 160.827 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

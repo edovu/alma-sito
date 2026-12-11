@@ -1,6 +1,19 @@
 # Giocoliere
 
-**Categoria:** Condizionale · **Livello massimo:** 1 (fino a 3 con [Essenza dell'Alatreon](essenza-dell-alatreon.md)) · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Giocoliere</p>
+
+| | |
+|---|---|
+| Categoria | [Condizionale](index.md#condizionale) |
+| Livello massimo | 1 (fino a 3 con [Essenza dell'Alatreon](essenza-dell-alatreon.md)) |
+| Armi | tutte |
+| Si trova su | armature, gemme |
+
+</div>
+
+**Giocoliere** è un'abilità della categoria *Condizionale* (si attivano solo in certe situazioni).
 
 ## Effetto
 
@@ -24,5 +37,12 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Giocoliere I | 1 | 120 | Gioiello akito ×3<br>Kirin: Criniera ×25 | 55.900 |
+
+
+## Vedi anche
+
+- [Tutte le abilità condizionale](index.md#condizionale)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

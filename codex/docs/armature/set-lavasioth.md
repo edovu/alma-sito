@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Lavasioth
 
-**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Lavasioth](../mostri/048-lavasioth.md) (grado 48)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Lavasioth</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | mostro grande |
+| Mostro | [Lavasioth](../mostri/048-lavasioth.md) (grado 48) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.680 |
+| Slot al T5 | 9 |
+
+</div>
+
+**Set Lavasioth** è un'armatura di **rango C**, fatta con i materiali del [Lavasioth](../mostri/048-lavasioth.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Attacco su](../abilita/attacco-su.md) 3, [Difesa su](../abilita/difesa-su.md) 3, [Scherma](../abilita/scherma.md) 3, [Occhio critico](../abilita/occhio-critico.md) 2, [Opportunista](../abilita/opportunista.md) 2
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 333 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Lavasioth: Scaglia ×25<br>Lavasioth: Corazza ×10<br>Minerale di machalite ×8 | 61.520 |
 | T4 | 417 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Lavasioth: Scaglia ×35<br>Lavasioth: Corazza ×18<br>Lavasioth: Gemma ×3<br>Minerale di machalite ×12 | 101.230 |
 | T5 | 536 | 2 | [Opportunista](../abilita/opportunista.md) 2 | Lavasioth: Scaglia ×50<br>Lavasioth: Corazza ×30<br>Lavasioth: Gemma ×6<br>Minerale di machalite ×20 | 219.040 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

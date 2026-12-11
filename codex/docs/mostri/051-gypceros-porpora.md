@@ -1,8 +1,21 @@
 # Gypceros porpora
 
-**Grado:** 51 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda oro
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Gypceros porpora</p>
+
+| | |
+|---|---|
+| Grado | 51 su 100 |
+| Livello consigliato | 42 (ciclo 1) |
+| Vita al ciclo 1 | 911 |
+| Materiali | Pelle<br>Cresta<br>Gemma |
+| Ticket mostro | Box di gilda oro |
+| Armatura | [Set Gypceros porpora](../armature/set-gypceros-porpora.md) |
+
+</div>
+
+Il **Gypceros porpora** è il mostro di **grado 51** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 42; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 3.856.544 | 24.967 | 3.509 | 191.237 | 143.428 | 490 |
 | 19 | 8.872.162 | 28.176 | 3.539 | 206.125 | 154.594 | 495 |
 | 20 | 11.048.040 | 31.562 | 3.565 | 221.298 | 165.973 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

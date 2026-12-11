@@ -1,6 +1,19 @@
 # Lama caricata
 
-**Come funziona:** Carica le fiale e poi le scarica in un colpo potentissimo.
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Lama caricata</p>
+
+| | |
+|---|---|
+| Tipo | da taglio |
+| Armi | 60 |
+| Rami | Iniziale, Fattoria, Brutale, Tuono, Status, Acqua, Fuoco, Ghiaccio, Drago, Finale |
+| Combo | [vedi sotto](#combo) |
+
+</div>
+
+**Lama caricata** è una delle 15 classi d'arma. Carica le fiale e poi le scarica in un colpo potentissimo.
 
 ## Combo
 

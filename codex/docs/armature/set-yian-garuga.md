@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Yian Garuga
 
-**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Yian Garuga](../mostri/038-yian-garuga.md) (grado 38)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Yian Garuga</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | mostro grande |
+| Mostro | [Yian Garuga](../mostri/038-yian-garuga.md) (grado 38) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.675 |
+| Slot al T5 | 9 |
+| Essenza | [Essenza del Garuga](../abilita/essenza-del-garuga.md) |
+
+</div>
+
+**Set Yian Garuga** è un'armatura di **rango C**, fatta con i materiali del [Yian Garuga](../mostri/038-yian-garuga.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Garuga"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -67,5 +78,10 @@ hide:
 | T3 | 328 | 1 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | Yian Garuga: Scaglia ×25<br>Yian Garuga: Orecchio ×10<br>Minerale di machalite ×8 | 59.680 |
 | T4 | 413 | 1 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | Yian Garuga: Scaglia ×35<br>Yian Garuga: Orecchio ×18<br>Yian Garuga: Gemma ×3<br>Minerale di machalite ×12 | 99.130 |
 | T5 | 535 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | Yian Garuga: Scaglia ×50<br>Yian Garuga: Orecchio ×30<br>Yian Garuga: Gemma ×6<br>Minerale di machalite ×20 | 216.470 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

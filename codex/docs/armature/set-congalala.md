@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Congalala
 
-**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Congalala](../mostri/026-congalala.md) (grado 26)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Congalala</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | mostro grande |
+| Mostro | [Congalala](../mostri/026-congalala.md) (grado 26) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.665 |
+| Slot al T5 | 9 |
+
+</div>
+
+**Set Congalala** è un'armatura di **rango C**, fatta con i materiali del [Congalala](../mostri/026-congalala.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Attacco su](../abilita/attacco-su.md) 3, [Colpo disarmato](../abilita/colpo-disarmato.md) 3, [Recupero](../abilita/recupero.md) 3, [Bonus critico](../abilita/bonus-critico.md) 2, [Scherma](../abilita/scherma.md) 2
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 322 | 1 | [Scherma](../abilita/scherma.md) 2 | Congalala: Artiglio ×25<br>Congalala: Pelliccia ×10<br>Conga: Pelliccia ×15<br>Minerale di machalite ×8 | 57.480 |
 | T4 | 409 | 1 | [Scherma](../abilita/scherma.md) 2 | Congalala: Artiglio ×35<br>Congalala: Pelliccia ×18<br>Congalala: Gemma ×3<br>Conga: Pelliccia ×25<br>Minerale di machalite ×12 | 96.620 |
 | T5 | 533 | 2 | [Scherma](../abilita/scherma.md) 2 | Congalala: Artiglio ×50<br>Congalala: Pelliccia ×30<br>Congalala: Gemma ×6<br>Conga: Pelliccia ×40<br>Minerale di machalite ×20 | 213.390 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,8 +1,21 @@
 # Yian Kut-Ku
 
-**Grado:** 22 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda argento
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Yian Kut-Ku</p>
+
+| | |
+|---|---|
+| Grado | 22 su 100 |
+| Livello consigliato | 19 (ciclo 1) |
+| Vita al ciclo 1 | 348 |
+| Materiali | Scaglia<br>Becco<br>Gemma |
+| Ticket mostro | Box di gilda argento |
+| Armatura | [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) |
+
+</div>
+
+Il **Yian Kut-Ku** è il mostro di **grado 22** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 19; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 2.973.212 | 23.875 | 3.499 | 186.974 | 140.230 | 489 |
 | 19 | 7.385.331 | 27.227 | 3.531 | 201.778 | 151.333 | 494 |
 | 20 | 10.697.774 | 30.561 | 3.558 | 216.869 | 162.652 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

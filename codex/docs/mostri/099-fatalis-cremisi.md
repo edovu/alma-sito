@@ -1,8 +1,21 @@
 # Fatalis cremisi
 
-**Grado:** 99 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda diamante
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Fatalis cremisi</p>
+
+| | |
+|---|---|
+| Grado | 99 su 100 |
+| Livello consigliato | 79 (ciclo 1) |
+| Vita al ciclo 1 | 2.357 |
+| Materiali | Scaglia<br>Corno<br>Gemma |
+| Ticket mostro | Box di gilda diamante |
+| Armatura | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) |
+
+</div>
+
+Il **Fatalis cremisi** è il mostro di **grado 99** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 79; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 6.134.399 | 26.485 | 3.524 | 198.347 | 148.760 | 493 |
 | 19 | 10.423.290 | 29.778 | 3.552 | 213.373 | 160.030 | 497 |
 | 20 | 12.252.480 | 33.252 | 3.572 | 228.678 | 171.509 | 500 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

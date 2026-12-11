@@ -1,6 +1,19 @@
 # Attacco forte
 
-**Categoria:** Offensiva · **Livello massimo:** 3 · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Attacco forte</p>
+
+| | |
+|---|---|
+| Categoria | [Offensiva](index.md#offensiva) |
+| Livello massimo | 3 |
+| Armi | tutte |
+| Si trova su | armature, gemme, abilità combinate |
+
+</div>
+
+**Attacco forte** è un'abilità della categoria *Offensiva* (aumentano direttamente l'attacco o il danno).
 
 ## Effetto
 
@@ -37,5 +50,12 @@
 |---|---|
 | [Furia](furia.md) | liv 3: +1 |
 | [Re del Kickboxing](re-del-kickboxing.md) | liv 1: +2 |
+
+
+## Vedi anche
+
+- [Tutte le abilità offensiva](index.md#offensiva)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

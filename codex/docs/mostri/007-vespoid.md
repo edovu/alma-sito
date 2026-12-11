@@ -1,8 +1,21 @@
 # Vespoid
 
-**Grado:** 7 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda bronzo
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Vespoid</p>
+
+| | |
+|---|---|
+| Grado | 7 su 100 |
+| Livello consigliato | 6 (ciclo 1) |
+| Vita al ciclo 1 | 197 |
+| Materiali | Ala<br>Fluido<br>Pungiglione |
+| Ticket mostro | Box di gilda bronzo |
+| Armatura | [Pezzi Vespoid](../armature/pezzi-vespoid.md) |
+
+</div>
+
+Il **Vespoid** è il mostro di **grado 7** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 6; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 2.724.264 | 23.181 | 3.494 | 184.779 | 138.584 | 488 |
 | 19 | 6.567.822 | 26.742 | 3.526 | 199.539 | 149.654 | 493 |
 | 20 | 10.518.720 | 30.049 | 3.554 | 214.587 | 160.940 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

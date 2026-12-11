@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Insetto Tuono
 
-**Rango:** D · **Tipo:** iniziale · **Mostro:** [Grande Insetto Tuono](../mostri/016-grande-insetto-tuono.md) (grado 16)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Insetto Tuono</p>
+
+| | |
+|---|---|
+| Rango | D |
+| Tipo | iniziale |
+| Mostro | [Grande Insetto Tuono](../mostri/016-grande-insetto-tuono.md) (grado 16) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.655 |
+| Slot al T5 | 8 |
+
+</div>
+
+**Set Insetto Tuono** è un'armatura di **rango D**, fatta con i materiali del [Grande Insetto Tuono](../mostri/016-grande-insetto-tuono.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Occhio critico](../abilita/occhio-critico.md) 3, [Instancabile](../abilita/instancabile.md) 2, [Medicina](../abilita/medicina.md) 2, [Indebolito](../abilita/indebolito.md) 2, [Punto debole](../abilita/punto-debole.md) 2
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 317 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Grande Insetto Tuono: Ala ×25<br>Grande Insetto Tuono: Fluido ×10<br>Pianta da linfa ×15<br>Cristallo di luce ×15 | 55.670 |
 | T4 | 405 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Grande Insetto Tuono: Ala ×35<br>Grande Insetto Tuono: Fluido ×18<br>Grande Insetto Tuono: Nucleo tonante ×3<br>Pianta da linfa ×20<br>Cristallo di luce ×20 | 94.540 |
 | T5 | 531 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Grande Insetto Tuono: Ala ×50<br>Grande Insetto Tuono: Fluido ×30<br>Grande Insetto Tuono: Nucleo tonante ×6<br>Pianta da linfa ×30<br>Cristallo di luce ×30 | 210.840 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

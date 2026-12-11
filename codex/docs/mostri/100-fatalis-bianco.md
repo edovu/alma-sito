@@ -1,8 +1,21 @@
 # Fatalis bianco
 
-**Grado:** 100 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda diamante
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Fatalis bianco</p>
+
+| | |
+|---|---|
+| Grado | 100 su 100 |
+| Livello consigliato | 80 (ciclo 1) |
+| Vita al ciclo 1 | 2.386 |
+| Materiali | Scaglia<br>Mantello<br>Gemma |
+| Ticket mostro | Box di gilda diamante |
+| Armatura | [Set Fatalis bianco](../armature/set-fatalis-bianco.md) |
+
+</div>
+
+Il **Fatalis bianco** è il mostro di **grado 100** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 80; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 6.188.235 | 26.517 | 3.524 | 198.496 | 148.872 | 493 |
 | 19 | 10.435.651 | 29.812 | 3.552 | 213.525 | 160.143 | 497 |
 | 20 | 12.265.630 | 33.288 | 3.572 | 228.833 | 171.625 | 500 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

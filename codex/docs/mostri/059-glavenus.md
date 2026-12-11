@@ -1,8 +1,21 @@
 # Glavenus
 
-**Grado:** 59 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda oro
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Glavenus</p>
+
+| | |
+|---|---|
+| Grado | 59 su 100 |
+| Livello consigliato | 49 (ciclo 1) |
+| Vita al ciclo 1 | 1.054 |
+| Materiali | Scaglia<br>Coda<br>Gemma |
+| Ticket mostro | Box di gilda oro |
+| Armatura | [Set Glavenus](../armature/set-glavenus.md) |
+
+</div>
+
+Il **Glavenus** è il mostro di **grado 59** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 49; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 4.176.614 | 25.217 | 3.511 | 192.417 | 144.313 | 491 |
 | 19 | 9.232.914 | 28.440 | 3.541 | 207.329 | 155.496 | 495 |
 | 20 | 11.145.624 | 31.840 | 3.567 | 222.523 | 166.892 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

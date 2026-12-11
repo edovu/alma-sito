@@ -1,8 +1,21 @@
 # Rathian dorata
 
-**Grado:** 84 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda diamante
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Rathian dorata</p>
+
+| | |
+|---|---|
+| Grado | 84 su 100 |
+| Livello consigliato | 68 (ciclo 1) |
+| Vita al ciclo 1 | 1.939 |
+| Materiali | Scaglia<br>Ala<br>Gemma |
+| Ticket mostro | Box di gilda diamante |
+| Armatura | [Set Rathian dorata](../armature/set-rathian-dorata.md) |
+
+</div>
+
+Il **Rathian dorata** è il mostro di **grado 84** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 68; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 5.346.946 | 26.007 | 3.519 | 196.118 | 147.088 | 492 |
 | 19 | 10.122.778 | 29.273 | 3.548 | 211.101 | 158.326 | 496 |
 | 20 | 12.056.082 | 32.719 | 3.572 | 226.365 | 169.774 | 500 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

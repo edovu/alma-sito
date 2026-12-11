@@ -1,8 +1,21 @@
 # Rajang
 
-**Grado:** 77 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda platino
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Rajang</p>
+
+| | |
+|---|---|
+| Grado | 77 su 100 |
+| Livello consigliato | 63 (ciclo 1) |
+| Vita al ciclo 1 | 1.755 |
+| Materiali | Artiglio<br>Pelliccia<br>Gemma |
+| Ticket mostro | Box di gilda platino |
+| Armatura | [Set Rajang](../armature/set-rajang.md) |
+
+</div>
+
+Il **Rajang** è il mostro di **grado 77** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 63; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 4.997.517 | 25.784 | 3.517 | 195.080 | 146.310 | 492 |
 | 19 | 9.916.641 | 29.039 | 3.546 | 210.043 | 157.532 | 496 |
 | 20 | 11.366.720 | 32.472 | 3.571 | 225.288 | 168.966 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

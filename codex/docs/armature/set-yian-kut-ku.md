@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Yian Kut-Ku
 
-**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Yian Kut-Ku](../mostri/022-yian-kut-ku.md) (grado 22)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Yian Kut-Ku</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | mostro grande |
+| Mostro | [Yian Kut-Ku](../mostri/022-yian-kut-ku.md) (grado 22) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.660 |
+| Slot al T5 | 9 |
+
+</div>
+
+**Set Yian Kut-Ku** è un'armatura di **rango C**, fatta con i materiali del [Yian Kut-Ku](../mostri/022-yian-kut-ku.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Occhio critico](../abilita/occhio-critico.md) 3, [Artiglieria](../abilita/artiglieria.md) 3, [Instancabile](../abilita/instancabile.md) 3, [Balistica](../abilita/balistica.md) 2, [Cartucciera](../abilita/cartucciera.md) 2
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 320 | 1 | [Cartucciera](../abilita/cartucciera.md) 2 | Yian Kut-Ku: Scaglia ×25<br>Yian Kut-Ku: Becco ×10<br>Minerale di machalite ×8 | 56.750 |
 | T4 | 408 | 1 | [Cartucciera](../abilita/cartucciera.md) 2 | Yian Kut-Ku: Scaglia ×35<br>Yian Kut-Ku: Becco ×18<br>Yian Kut-Ku: Gemma ×3<br>Minerale di machalite ×12 | 95.790 |
 | T5 | 532 | 2 | [Cartucciera](../abilita/cartucciera.md) 2 | Yian Kut-Ku: Scaglia ×50<br>Yian Kut-Ku: Becco ×30<br>Yian Kut-Ku: Gemma ×6<br>Minerale di machalite ×20 | 212.370 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

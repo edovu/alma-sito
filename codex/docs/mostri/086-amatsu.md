@@ -1,8 +1,21 @@
 # Amatsu
 
-**Grado:** 86 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda diamante
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Amatsu</p>
+
+| | |
+|---|---|
+| Grado | 86 su 100 |
+| Livello consigliato | 69 (ciclo 1) |
+| Vita al ciclo 1 | 1.992 |
+| Materiali | Scaglia<br>Pleura<br>Gemma |
+| Ticket mostro | Box di gilda diamante |
+| Armatura | [Set Amatsu](../armature/set-amatsu.md) |
+
+</div>
+
+Il **Amatsu** è il mostro di **grado 86** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 69; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 5.449.227 | 26.070 | 3.520 | 196.415 | 147.311 | 492 |
 | 19 | 10.174.490 | 29.340 | 3.549 | 211.404 | 158.553 | 496 |
 | 20 | 12.082.178 | 32.790 | 3.572 | 226.673 | 170.005 | 500 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

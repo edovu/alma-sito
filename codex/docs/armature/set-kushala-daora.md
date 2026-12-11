@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Kushala Daora
 
-**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Kushala Daora](../mostri/033-kushala-daora.md) (grado 33)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Kushala Daora</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | mostro grande |
+| Mostro | [Kushala Daora](../mostri/033-kushala-daora.md) (grado 33) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.670 |
+| Slot al T5 | 9 |
+| Essenza | [Essenza del Kushala Daora](../abilita/essenza-del-kushala-daora.md) |
+
+</div>
+
+**Set Kushala Daora** è un'armatura di **rango C**, fatta con i materiali del [Kushala Daora](../mostri/033-kushala-daora.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Kushala Daora"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -67,5 +78,10 @@ hide:
 | T3 | 326 | 1 | [Pazienza](../abilita/pazienza.md) 1 | Kushala Daora: Scaglia ×25<br>Kushala Daora: Membrana ×10<br>Minerale di machalite ×8 | 58.760 |
 | T4 | 412 | 1 | [Pazienza](../abilita/pazienza.md) 1 | Kushala Daora: Scaglia ×35<br>Kushala Daora: Membrana ×18<br>Kushala Daora: Gemma ×3<br>Minerale di machalite ×12 | 98.080 |
 | T5 | 534 | 2 | [Pazienza](../abilita/pazienza.md) 1 | Kushala Daora: Scaglia ×50<br>Kushala Daora: Membrana ×30<br>Kushala Daora: Gemma ×6<br>Minerale di machalite ×20 | 215.180 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

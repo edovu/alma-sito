@@ -1,8 +1,21 @@
 # Gravios nero
 
-**Grado:** 81 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda diamante
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Gravios nero</p>
+
+| | |
+|---|---|
+| Grado | 81 su 100 |
+| Livello consigliato | 66 (ciclo 1) |
+| Vita al ciclo 1 | 1.859 |
+| Materiali | Guscio<br>Midollo<br>Gemma |
+| Ticket mostro | Box di gilda diamante |
+| Armatura | [Set Gravios nero](../armature/set-gravios-nero.md) |
+
+</div>
+
+Il **Gravios nero** è il mostro di **grado 81** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 66; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 5.195.477 | 25.911 | 3.518 | 195.673 | 146.755 | 492 |
 | 19 | 10.039.092 | 29.172 | 3.547 | 210.647 | 157.986 | 496 |
 | 20 | 11.416.142 | 32.613 | 3.572 | 225.903 | 169.427 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

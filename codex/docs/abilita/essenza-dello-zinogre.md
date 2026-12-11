@@ -1,6 +1,19 @@
 # Essenza dello Zinogre
 
-**Categoria:** Set · **Livello massimo:** 3 · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Essenza dello Zinogre</p>
+
+| | |
+|---|---|
+| Categoria | [Set](index.md#set) |
+| Livello massimo | 3 |
+| Armi | tutte |
+| Si trova su | armature, gemme |
+
+</div>
+
+**Essenza dello Zinogre** è un'abilità della categoria *Set* (essenze e abilità che si attivano con più pezzi dello stesso set).
 
 ## Effetto
 
@@ -17,5 +30,12 @@ Potenzia Incessante: +1 livello (2 pezzi) / +1 (3 pezzi) / +2 (5 pezzi); i livel
 | Gemma Essenza dello Zinogre | 1 | 300 | Gioiello lapislazuli ×5<br>Zinogre: Pelo ×25<br>Zinogre: Gemma ×8 | 833.600 |
 
 La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati.
+
+
+## Vedi anche
+
+- [Tutte le abilità set](index.md#set)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

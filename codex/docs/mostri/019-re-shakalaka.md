@@ -1,8 +1,21 @@
 # Re Shakalaka
 
-**Grado:** 19 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda bronzo
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Re Shakalaka</p>
+
+| | |
+|---|---|
+| Grado | 19 su 100 |
+| Livello consigliato | 16 (ciclo 1) |
+| Vita al ciclo 1 | 318 |
+| Materiali | Piuma<br>Maschera<br>Gemma |
+| Ticket mostro | Box di gilda bronzo |
+| Armatura | [Set Re Shakalaka](../armature/set-re-shakalaka.md) |
+
+</div>
+
+Il **Re Shakalaka** è il mostro di **grado 19** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 16; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 2.910.806 | 23.742 | 3.498 | 186.534 | 139.901 | 489 |
 | 19 | 7.222.491 | 27.130 | 3.530 | 201.329 | 150.997 | 493 |
 | 20 | 10.661.848 | 30.458 | 3.557 | 216.412 | 162.309 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

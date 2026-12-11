@@ -1,8 +1,21 @@
 # Yian Kut-Ku blu
 
-**Grado:** 44 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda oro
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Yian Kut-Ku blu</p>
+
+| | |
+|---|---|
+| Grado | 44 su 100 |
+| Livello consigliato | 37 (ciclo 1) |
+| Vita al ciclo 1 | 793 |
+| Materiali | Scaglia<br>Becco<br>Gemma |
+| Ticket mostro | Box di gilda oro |
+| Armatura | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) |
+
+</div>
+
+Il **Yian Kut-Ku blu** è il mostro di **grado 44** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 37; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 3.601.917 | 24.739 | 3.506 | 190.206 | 142.654 | 490 |
 | 19 | 8.534.656 | 27.945 | 3.537 | 205.074 | 153.805 | 495 |
 | 20 | 10.962.995 | 31.319 | 3.563 | 220.226 | 165.170 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

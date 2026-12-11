@@ -1,8 +1,21 @@
 # Zinogre
 
-**Grado:** 63 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda platino
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Zinogre</p>
+
+| | |
+|---|---|
+| Grado | 63 su 100 |
+| Livello consigliato | 52 (ciclo 1) |
+| Vita al ciclo 1 | 1.128 |
+| Materiali | Artiglio<br>Pelo<br>Gemma |
+| Ticket mostro | Box di gilda platino |
+| Armatura | [Set Zinogre](../armature/set-zinogre.md) |
+
+</div>
+
+Il **Zinogre** è il mostro di **grado 63** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 52; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 4.347.827 | 25.343 | 3.513 | 193.008 | 144.756 | 491 |
 | 19 | 9.401.523 | 28.572 | 3.542 | 207.931 | 155.948 | 495 |
 | 20 | 11.194.572 | 31.980 | 3.568 | 223.137 | 167.353 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

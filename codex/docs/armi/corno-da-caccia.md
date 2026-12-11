@@ -1,6 +1,19 @@
 # Corno da caccia
 
-**Come funziona:** Due note e poi un recital: il recital è il colpo più forte e dà un buff a tutta la squadra (attacco, critico o difesa secondo le note).
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Corno da caccia</p>
+
+| | |
+|---|---|
+| Tipo | contundente |
+| Armi | 60 |
+| Rami | Iniziale, Fattoria, Brutale, Tuono, Status, Acqua, Fuoco, Ghiaccio, Drago, Finale |
+| Combo | [vedi sotto](#combo) |
+
+</div>
+
+**Corno da caccia** è una delle 15 classi d'arma. Due note e poi un recital: il recital è il colpo più forte e dà un buff a tutta la squadra (attacco, critico o difesa secondo le note).
 
 ## Combo
 

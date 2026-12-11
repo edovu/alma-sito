@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Hornetaur
 
-**Rango:** D · **Tipo:** iniziale · **Mostro:** [Hornetaur](../mostri/012-hornetaur.md) (grado 12)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Hornetaur</p>
+
+| | |
+|---|---|
+| Rango | D |
+| Tipo | iniziale |
+| Mostro | [Hornetaur](../mostri/012-hornetaur.md) (grado 12) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.655 |
+| Slot al T5 | 8 |
+
+</div>
+
+**Set Hornetaur** è un'armatura di **rango D**, fatta con i materiali del [Hornetaur](../mostri/012-hornetaur.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Attacco su](../abilita/attacco-su.md) 3, [Difesa su](../abilita/difesa-su.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Evasione](../abilita/evasione.md) 2, [Guardia](../abilita/guardia.md) 2
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 315 | 1 | [Guardia](../abilita/guardia.md) 1 | Hornetaur: Carapace ×25<br>Hornetaur: Ala ×10<br>Insettamaro ×15<br>Minerale di ferro ×15 | 54.950 |
 | T4 | 404 | 1 | [Guardia](../abilita/guardia.md) 2 | Hornetaur: Carapace ×35<br>Hornetaur: Ala ×18<br>Hornetaur: Aculeo ×3<br>Insettamaro ×20<br>Minerale di ferro ×20 | 93.720 |
 | T5 | 531 | 1 | [Guardia](../abilita/guardia.md) 2 | Hornetaur: Carapace ×50<br>Hornetaur: Ala ×30<br>Hornetaur: Aculeo ×6<br>Insettamaro ×30<br>Minerale di ferro ×30 | 209.820 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

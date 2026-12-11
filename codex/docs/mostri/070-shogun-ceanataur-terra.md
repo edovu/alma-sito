@@ -1,8 +1,21 @@
 # Shogun Ceanataur terra
 
-**Grado:** 70 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda platino
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Shogun Ceanataur terra</p>
+
+| | |
+|---|---|
+| Grado | 70 su 100 |
+| Livello consigliato | 57 (ciclo 1) |
+| Vita al ciclo 1 | 1.263 |
+| Materiali | Guscio<br>Corazza<br>Gemma |
+| Ticket mostro | Box di gilda platino |
+| Armatura | [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) |
+
+</div>
+
+Il **Shogun Ceanataur terra** è il mostro di **grado 70** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 57; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 4.663.560 | 25.563 | 3.515 | 194.043 | 145.532 | 491 |
 | 19 | 9.674.776 | 28.805 | 3.544 | 208.986 | 156.740 | 496 |
 | 20 | 11.280.485 | 32.226 | 3.569 | 224.212 | 168.159 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

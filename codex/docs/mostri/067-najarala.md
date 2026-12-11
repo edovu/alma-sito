@@ -1,8 +1,21 @@
 # Najarala
 
-**Grado:** 67 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda platino
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Najarala</p>
+
+| | |
+|---|---|
+| Grado | 67 su 100 |
+| Livello consigliato | 55 (ciclo 1) |
+| Vita al ciclo 1 | 1.204 |
+| Materiali | Pelle<br>Scaglia<br>Gemma |
+| Ticket mostro | Box di gilda platino |
+| Armatura | [Set Najarala](../armature/set-najarala.md) |
+
+</div>
+
+Il **Najarala** è il mostro di **grado 67** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 55; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 4.525.858 | 25.469 | 3.514 | 193.599 | 145.200 | 491 |
 | 19 | 9.561.262 | 28.705 | 3.543 | 208.534 | 156.400 | 495 |
 | 20 | 11.243.626 | 32.120 | 3.569 | 223.751 | 167.813 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

@@ -1,11 +1,21 @@
----
-hide:
-  - toc
----
-
 # Set Tetsucabra
 
-**Rango:** C · **Tipo:** mostro grande · **Mostro:** [Tetsucabra](../mostri/032-tetsucabra.md) (grado 32)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Tetsucabra</p>
+
+| | |
+|---|---|
+| Rango | C |
+| Tipo | mostro grande |
+| Mostro | [Tetsucabra](../mostri/032-tetsucabra.md) (grado 32) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.670 |
+| Slot al T5 | 9 |
+
+</div>
+
+**Set Tetsucabra** è un'armatura di **rango C**, fatta con i materiali del [Tetsucabra](../mostri/032-tetsucabra.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 **Abilità con tutti i pezzi al T5:** [Difesa su](../abilita/difesa-su.md) 3, [Attacco su](../abilita/attacco-su.md) 3, [Lupo solitario](../abilita/lupo-solitario.md) 3, [Concentrazione](../abilita/concentrazione.md) 2, [Colpo doppio](../abilita/colpo-doppio.md) 1, [Carica su](../abilita/carica-su.md) 1
 
@@ -58,5 +68,10 @@ hide:
 | T3 | 325 | 1 | [Carica su](../abilita/carica-su.md) 1 | Tetsucabra: Pelle ×25<br>Tetsucabra: Zanna ×10<br>Minerale di machalite ×8 | 58.580 |
 | T4 | 411 | 1 | [Carica su](../abilita/carica-su.md) 1 | Tetsucabra: Pelle ×35<br>Tetsucabra: Zanna ×18<br>Tetsucabra: Gemma ×3<br>Minerale di machalite ×12 | 97.870 |
 | T5 | 534 | 2 | [Carica su](../abilita/carica-su.md) 1 | Tetsucabra: Pelle ×50<br>Tetsucabra: Zanna ×30<br>Tetsucabra: Gemma ×6<br>Minerale di machalite ×20 | 214.930 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

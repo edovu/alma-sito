@@ -1,8 +1,21 @@
 # Daimyo Hermitaur prugna
 
-**Grado:** 52 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda oro
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Daimyo Hermitaur prugna</p>
+
+| | |
+|---|---|
+| Grado | 52 su 100 |
+| Livello consigliato | 43 (ciclo 1) |
+| Vita al ciclo 1 | 928 |
+| Materiali | Guscio<br>Corazza<br>Gemma |
+| Ticket mostro | Box di gilda oro |
+| Armatura | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) |
+
+</div>
+
+Il **Daimyo Hermitaur prugna** è il mostro di **grado 52** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 43; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 3.894.829 | 24.998 | 3.509 | 191.384 | 143.538 | 491 |
 | 19 | 8.918.820 | 28.209 | 3.539 | 206.275 | 154.707 | 495 |
 | 20 | 11.060.215 | 31.596 | 3.565 | 221.451 | 166.088 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

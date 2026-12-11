@@ -1,8 +1,21 @@
 # Seltas Regina
 
-**Grado:** 46 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda oro
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Seltas Regina</p>
+
+| | |
+|---|---|
+| Grado | 46 su 100 |
+| Livello consigliato | 38 (ciclo 1) |
+| Vita al ciclo 1 | 826 |
+| Materiali | Carapace<br>Mandibola<br>Gemma |
+| Ticket mostro | Box di gilda oro |
+| Armatura | [Set Seltas Regina](../armature/set-seltas-regina.md) |
+
+</div>
+
+Il **Seltas Regina** è il mostro di **grado 46** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 38; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 3.672.325 | 24.807 | 3.507 | 190.500 | 142.875 | 490 |
 | 19 | 8.632.917 | 28.011 | 3.538 | 205.374 | 154.030 | 495 |
 | 20 | 10.987.261 | 31.388 | 3.564 | 220.532 | 165.399 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

@@ -1,8 +1,21 @@
 # Teostra
 
-**Grado:** 55 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda oro
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Teostra</p>
+
+| | |
+|---|---|
+| Grado | 55 su 100 |
+| Livello consigliato | 46 (ciclo 1) |
+| Vita al ciclo 1 | 981 |
+| Materiali | Scaglia<br>Criniera<br>Gemma |
+| Ticket mostro | Box di gilda oro |
+| Armatura | [Set Teostra](../armature/set-teostra.md) |
+
+</div>
+
+Il **Teostra** è il mostro di **grado 55** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 46; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 4.012.697 | 25.092 | 3.510 | 191.827 | 143.870 | 491 |
 | 19 | 9.056.208 | 28.308 | 3.540 | 206.727 | 155.045 | 495 |
 | 20 | 11.096.780 | 31.701 | 3.566 | 221.910 | 166.433 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

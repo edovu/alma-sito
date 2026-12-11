@@ -1,6 +1,19 @@
 # Lancia
 
-**Come funziona:** Perfora la difesa del mostro e ne riduce i colpi.
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Lancia</p>
+
+| | |
+|---|---|
+| Tipo | da taglio |
+| Armi | 60 |
+| Rami | Iniziale, Fattoria, Brutale, Tuono, Status, Acqua, Fuoco, Ghiaccio, Drago, Finale |
+| Combo | [vedi sotto](#combo) |
+
+</div>
+
+**Lancia** è una delle 15 classi d'arma. Perfora la difesa del mostro e ne riduce i colpi.
 
 ## Combo
 

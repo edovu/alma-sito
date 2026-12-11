@@ -1,6 +1,19 @@
 # Attacco su
 
-**Categoria:** Offensiva · **Livello massimo:** 5 · **Armi:** tutte
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Attacco su</p>
+
+| | |
+|---|---|
+| Categoria | [Offensiva](index.md#offensiva) |
+| Livello massimo | 5 |
+| Armi | tutte |
+| Si trova su | armature, gemme, abilità combinate |
+
+</div>
+
+**Attacco su** è un'abilità della categoria *Offensiva* (aumentano direttamente l'attacco o il danno).
 
 ## Effetto
 
@@ -52,5 +65,12 @@
 |---|---|
 | [Furia](furia.md) | liv 1: +3, liv 2: +5 |
 | [Kickboxer](kickboxer.md) | liv 1: +3, liv 2: +5 |
+
+
+## Vedi anche
+
+- [Tutte le abilità offensiva](index.md#offensiva)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Deviljho
 
-**Rango:** A · **Tipo:** mostro grande · **Mostro:** [Deviljho](../mostri/085-deviljho.md) (grado 85)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Deviljho</p>
+
+| | |
+|---|---|
+| Rango | A |
+| Tipo | mostro grande |
+| Mostro | [Deviljho](../mostri/085-deviljho.md) (grado 85) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.710 |
+| Slot al T5 | 13 |
+| Essenza | [Essenza del Deviljho](../abilita/essenza-del-deviljho.md) |
+
+</div>
+
+**Set Deviljho** è un'armatura di **rango A**, fatta con i materiali del [Deviljho](../mostri/085-deviljho.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Deviljho"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -65,5 +76,10 @@ hide:
 | T3 | 351 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Deviljho: Scaglia ×25<br>Deviljho: Zanna ×10<br>Minerale di carbalite ×8 | 68.470 |
 | T4 | 430 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Deviljho: Scaglia ×35<br>Deviljho: Zanna ×18<br>Deviljho: Gemma ×3<br>Minerale di carbalite ×12 | 109.110 |
 | T5 | 542 | 2 | [Bonus critico](../abilita/bonus-critico.md) 3 | Deviljho: Scaglia ×50<br>Deviljho: Zanna ×30<br>Deviljho: Gemma ×6<br>Minerale di carbalite ×20 | 228.620 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

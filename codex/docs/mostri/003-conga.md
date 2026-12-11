@@ -1,8 +1,21 @@
 # Conga
 
-**Grado:** 3 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda bronzo
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Conga</p>
+
+| | |
+|---|---|
+| Grado | 3 su 100 |
+| Livello consigliato | 3 (ciclo 1) |
+| Vita al ciclo 1 | 131 |
+| Materiali | Pelliccia<br>Artiglio<br>Sacca di gas |
+| Ticket mostro | Box di gilda bronzo |
+| Armatura | [Pezzi Conga](../armature/pezzi-conga.md) |
+
+</div>
+
+Il **Conga** è il mostro di **grado 3** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 3; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 2.685.521 | 22.985 | 3.492 | 184.195 | 138.146 | 488 |
 | 19 | 6.350.403 | 26.614 | 3.525 | 198.943 | 149.207 | 493 |
 | 20 | 10.471.214 | 29.914 | 3.553 | 213.980 | 160.485 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

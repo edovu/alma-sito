@@ -1,8 +1,21 @@
 # Mizutsune
 
-**Grado:** 58 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda oro
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Mizutsune</p>
+
+| | |
+|---|---|
+| Grado | 58 su 100 |
+| Livello consigliato | 48 (ciclo 1) |
+| Vita al ciclo 1 | 1.035 |
+| Materiali | Pinna<br>Scaglia<br>Gemma |
+| Ticket mostro | Box di gilda oro |
+| Armatura | [Set Mizutsune](../armature/set-mizutsune.md) |
+
+</div>
+
+Il **Mizutsune** è il mostro di **grado 58** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 48; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 4.134.932 | 25.186 | 3.511 | 192.270 | 144.202 | 491 |
 | 19 | 9.189.467 | 28.407 | 3.541 | 207.178 | 155.383 | 495 |
 | 20 | 11.133.403 | 31.805 | 3.566 | 222.370 | 166.777 | 499 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

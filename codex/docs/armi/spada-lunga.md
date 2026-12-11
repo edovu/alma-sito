@@ -1,6 +1,19 @@
 # Spada lunga
 
-**Come funziona:** Più colpi metti a segno, più il contatore della spada sale e più fai danni.
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Spada lunga</p>
+
+| | |
+|---|---|
+| Tipo | da taglio |
+| Armi | 60 |
+| Rami | Iniziale, Fattoria, Brutale, Tuono, Status, Acqua, Fuoco, Ghiaccio, Drago, Finale |
+| Combo | [vedi sotto](#combo) |
+
+</div>
+
+**Spada lunga** è una delle 15 classi d'arma. Più colpi metti a segno, più il contatore della spada sale e più fai danni.
 
 ## Combo
 

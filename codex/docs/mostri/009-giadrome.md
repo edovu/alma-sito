@@ -1,8 +1,21 @@
 # Giadrome
 
-**Grado:** 9 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda bronzo
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Giadrome</p>
+
+| | |
+|---|---|
+| Grado | 9 su 100 |
+| Livello consigliato | 8 (ciclo 1) |
+| Vita al ciclo 1 | 223 |
+| Materiali | Pelle<br>Scaglia<br>Gemma |
+| Ticket mostro | Box di gilda bronzo |
+| Armatura | [Set Giadrome](../armature/set-giadrome.md) |
+
+</div>
+
+Il **Giadrome** è il mostro di **grado 9** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 8; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 2.748.121 | 23.278 | 3.494 | 185.071 | 138.803 | 488 |
 | 19 | 6.676.875 | 26.807 | 3.527 | 199.837 | 149.878 | 493 |
 | 20 | 10.542.511 | 30.117 | 3.555 | 214.891 | 161.168 | 497 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

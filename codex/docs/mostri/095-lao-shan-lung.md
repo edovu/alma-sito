@@ -1,8 +1,21 @@
 # Lao-Shan Lung
 
-**Grado:** 95 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda diamante
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Lao-Shan Lung</p>
+
+| | |
+|---|---|
+| Grado | 95 su 100 |
+| Livello consigliato | 76 (ciclo 1) |
+| Vita al ciclo 1 | 2.242 |
+| Materiali | Guscio<br>Roccia<br>Gemma |
+| Ticket mostro | Box di gilda diamante |
+| Armatura | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) |
+
+</div>
+
+Il **Lao-Shan Lung** è il mostro di **grado 95** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 76; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 5.920.401 | 26.357 | 3.523 | 197.752 | 148.314 | 492 |
 | 19 | 10.363.752 | 29.643 | 3.551 | 212.767 | 159.575 | 496 |
 | 20 | 12.199.953 | 33.110 | 3.572 | 228.061 | 171.046 | 500 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

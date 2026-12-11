@@ -1,11 +1,22 @@
----
-hide:
-  - toc
----
-
 # Set Rathian dorata
 
-**Rango:** A · **Tipo:** mostro grande · **Mostro:** [Rathian dorata](../mostri/084-rathian-dorata.md) (grado 84)
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Set Rathian dorata</p>
+
+| | |
+|---|---|
+| Rango | A |
+| Tipo | mostro grande |
+| Mostro | [Rathian dorata](../mostri/084-rathian-dorata.md) (grado 84) |
+| Pezzi | 5 |
+| Difesa al T5 | 2.710 |
+| Slot al T5 | 13 |
+| Essenza | [Essenza del Rathalos](../abilita/essenza-del-rathalos.md) |
+
+</div>
+
+**Set Rathian dorata** è un'armatura di **rango A**, fatta con i materiali del [Rathian dorata](../mostri/084-rathian-dorata.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
 !!! abstract "Essenza del Rathalos"
     Si attiva indossando almeno 2 pezzi di questo set.
@@ -67,5 +78,10 @@ hide:
 | T3 | 351 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Rathian dorata: Scaglia ×25<br>Rathian dorata: Ala ×10<br>Minerale di carbalite ×8 | 68.280 |
 | T4 | 429 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Rathian dorata: Scaglia ×35<br>Rathian dorata: Ala ×18<br>Rathian dorata: Gemma ×3<br>Minerale di carbalite ×12 | 108.890 |
 | T5 | 542 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Rathian dorata: Scaglia ×50<br>Rathian dorata: Ala ×30<br>Rathian dorata: Gemma ×6<br>Minerale di carbalite ×20 | 228.360 |
+
+## Vedi anche
+
+- [Elenco delle armature](index.md)
+- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

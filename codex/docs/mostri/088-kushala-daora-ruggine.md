@@ -1,8 +1,21 @@
 # Kushala Daora ruggine
 
-**Grado:** 88 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda diamante
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Kushala Daora ruggine</p>
+
+| | |
+|---|---|
+| Grado | 88 su 100 |
+| Livello consigliato | 71 (ciclo 1) |
+| Vita al ciclo 1 | 2.047 |
+| Materiali | Scaglia<br>Piastra<br>Gemma |
+| Ticket mostro | Box di gilda diamante |
+| Armatura | [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) |
+
+</div>
+
+Il **Kushala Daora ruggine** è il mostro di **grado 88** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 71; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -44,6 +57,11 @@
 | 18 | 5.552.471 | 26.134 | 3.520 | 196.712 | 147.534 | 492 |
 | 19 | 10.222.817 | 29.407 | 3.549 | 211.706 | 158.780 | 496 |
 | 20 | 12.108.301 | 32.861 | 3.572 | 226.981 | 170.236 | 500 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 

@@ -1,8 +1,21 @@
 # Shogun Ceanataur
 
-**Grado:** 31 su 100
-  
-**Ticket mostro:** si trova nel Box di gilda argento
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Shogun Ceanataur</p>
+
+| | |
+|---|---|
+| Grado | 31 su 100 |
+| Livello consigliato | 26 (ciclo 1) |
+| Vita al ciclo 1 | 443 |
+| Materiali | Guscio<br>Lama<br>Gemma |
+| Ticket mostro | Box di gilda argento |
+| Armatura | [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) |
+
+</div>
+
+Il **Shogun Ceanataur** è il mostro di **grado 31** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 26; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -40,6 +53,11 @@
 | 18 | 3.195.712 | 24.253 | 3.502 | 188.294 | 141.221 | 490 |
 | 19 | 7.867.508 | 27.520 | 3.533 | 203.124 | 152.343 | 494 |
 | 20 | 10.805.897 | 30.870 | 3.560 | 218.241 | 163.681 | 498 |
+
+## Vedi anche
+
+- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
+- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
 
 ---
 
