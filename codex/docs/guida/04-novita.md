@@ -11,12 +11,9 @@ Le note delle ultime versioni del bot, dalla più recente.
 ### Villaggio
 
 - Costi di costruzione ridotti: -10% di materiali al livello 1, sempre di più fino a -50% al livello 10
-- Un edificio completamente finanziato è pronto in **2 ore** (prima 8)
+- Un edificio completamente finanziato è pronto in 2 ore (prima 8)
 - Un edificio costruito non torna mai al livello 0: un raid perso può farlo scendere al massimo fino al livello 1
-
-### Esca
-
-- L'Esca non ha più livelli: si costruiscono **esche**, fino a 10 pronte
+- **L'Esca** non ha più livelli: si costruiscono esche, fino a 10 pronte
 - Ogni esca costa poco e sempre uguale: 10 Seme potenza, 3 Spazzatura, 5 Giaprey: Pelle
 - Si costruisce subito, senza attesa, senza limite del 34% (basta un giocatore), anche durante il potenziamento di un altro edificio e qualunque sia il livello del Capo
 - Se un raid non viene sconfitto in tempo e c'è un'esca pronta, il mostro si avventa sull'esca: l'attacco è parato al 100% e l'esca viene distrutta. La successiva parerà il raid seguente
@@ -25,27 +22,27 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 - I raid possono partire dalle 7:00 alle 23:00 (prima fino alle 22:00)
 - Se la pausa fra un raid e l'altro finisce di notte, il raid parte la mattina subito dopo il primo mostro ucciso
-- Durata: **1 ora** (prima 20 minuti), più 2 minuti per livello delle Barriere
+- Durata: 1 ora (prima 20 minuti), più 2 minuti per livello delle Barriere
 - Un raid perso ha il 15% di probabilità di andarsene senza fare danni (prima il 10%)
 
 ### Armi
 
-- Arco: il danno a soglia sale fino a x2,5 quando il mostro è quasi morto (prima x2,25); a vita piena resta x1,15
-- Balestra pesante: +4% di danno per ogni minuto di caccia (prima +5%), fino a 10 minuti: al massimo x1,55 invece di x1,65
-- Lancia: il 1° colpo ignora l'80% della difesa del mostro (prima il 100%), il 2° e il 3° il 30% (prima il 40%)
-- Martello: il 3° colpo fa x2,4 (prima x2,0)
-- Falcione insetto: ogni colpo ottiene un estratto (prima il 33%); il colore resta casuale (1 su 3 per ognuno)
-- Corno da caccia: due note rosse danno attacco +15% alla squadra, due note blu critico +15% (prima +10%). Le altre coppie restano a +10%. Con Maestro d'orchestra i valori raddoppiano
+- **Arco**: il danno a soglia sale fino a x2,5 quando il mostro è quasi morto (prima x2,25); a vita piena resta x1,15
+- **Balestra pesante**: +4% di danno per ogni minuto di caccia (prima +5%), fino a 10 minuti: al massimo x1,55 invece di x1,65
+- **Lancia**: il 1° colpo ignora l'80% della difesa del mostro (prima il 100%), il 2° e il 3° il 30% (prima il 40%)
+- **Martello**: il 3° colpo fa x2,4 (prima x2,0)
+- **Falcione insetto**: ogni colpo ottiene un estratto (prima il 33%); il colore resta casuale (1 su 3 per ognuno)
+- **Corno da caccia**: due note rosse danno attacco +15% alla squadra, due note blu critico +15%, prima copiavano il valore di rosso+bianco e blu+bianco. Le altre coppie restano a +10%. Con Maestro d'orchestra i valori raddoppiano.
 
 ### Parti del mostro
 
-- Armi da taglio (Spadone, Spada e scudo, Doppie lame, Lancia, Spada lunga, Lama caricata, Spadascia, Lancia-fucile, Tonfa): ogni attacco ha il 10% di recidere una parte del mostro. Allo scalco tutti quelli che l'hanno colpito ricevono 2 materiali in più, estratti con le normali regole del bottino
-- Armi contundenti (Martello, Corno da caccia, Tonfa): ogni attacco ha il 10% di rompere la testa del mostro: esperienza e zenny dell'uccisione +5% per tutti
+- **Armi da taglio** (Spadone, Spada e scudo, Doppie lame, Lancia, Spada lunga, Lama caricata, Spadascia, Lancia-fucile, Tonfa): ogni attacco ha il 10% di recidere una parte del mostro. Allo scalco tutti quelli che l'hanno colpito ricevono 2 materiali in più, estratti con le normali regole del bottino
+- **Armi contundenti** (Martello, Corno da caccia, Tonfa): ogni attacco ha il 10% di rompere la testa del mostro: esperienza e zenny dell'uccisione +5% per tutti
 - Ogni parte si rompe una volta sola per mostro; il Tonfa può fare entrambe le cose. Si vede nel messaggio della caccia ("parte recisa", "testa rotta")
 
-### Nuovo oggetto: Palla pittura
+### Palla pittura
 
-- Al Market (massimo 3 al giorno). Prezzo in base al ciclo della caccia: 5.000 x (4 x ciclo - 1) zenny (ciclo 1: 15.000, ciclo 2: 35.000, ciclo 5: 95.000)
+- Nuovo oggetto al Market (massimo 3 al giorno). Prezzo in base al ciclo della caccia: 5.000 x (4 x ciclo - 1) zenny (ciclo 1: 15.000, ciclo 2: 35.000, ciclo 5: 95.000)
 - Si lancia con 🎒 Oggetti sul mostro della caccia dopo averlo attaccato: il mostro viene marchiato (ne basta una per tutta la squadra). Se scappa, la prossima volta che compare quel mostro parte con il 10% di vita in meno
 - Non funziona sui mostri evocati
 
@@ -55,13 +52,13 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 ### Ticket
 
-- Ticket sfida: la probabilità di trovarne uno quando un mostro della caccia viene ucciso ora sale con il grado del mostro: 1% ogni 4 mostri (mostri 1-4: 1%, mostro 49: 13%, dal mostro 97: 25%). Prima era sempre 1%
-- Ticket mostro: resta il 5% di trovare il ticket del mostro ucciso, per chi l'ha colpito
+- **Ticket sfida**: la probabilità di trovarne uno quando un mostro della caccia viene ucciso ora sale con il grado del mostro: 1% ogni 4 mostri (mostri 1-4: 1%, mostro 49: 13%, dal mostro 97: 25%). Prima era sempre 1%
+- **Ticket mostro**: resta il 5% di trovare il ticket del mostro ucciso, per chi l'ha colpito
 
 ### Correzioni
 
-- Ricerca: quando si sale di livello il messaggio "è salito al livello" usciva con gli asterischi visibili. Ora è un messaggio a parte, come dopo un attacco
-- Profilo: l'attacco mostrava numeri come 22.549999999999997, ora è arrotondato (23)
+- **Ricerca**: quando si sale di livello il messaggio "è salito al livello" usciva con gli asterischi visibili. Ora è un messaggio a parte, come dopo un attacco
+- **Profilo**: l'attacco mostrava numeri come 22.549999999999997, ora è arrotondato (23)
 
 ## Versione 0.10.3
 
