@@ -2,6 +2,16 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.10.6
+
+### Evocazione
+
+- Quando un mostro evocato viene sconfitto o scappa, dopo 5 minuti spariscono dal canale il suo messaggio e quelli che lo riguardano (sconfitta o fuga, materiali ottenuti, chiamata a raccolta), così non coprono la caccia della Gilda
+
+### Armi
+
+- **Ramo Osso**: l'attacco sale a ogni grado. Prima andava da 1,00 a 1,06 e Ferro I (1,10) lo superava già, ora è 1,00 / 1,02 / 1,06 / 1,09 / 1,12 / 1,17 dal grado I al VI
+
 ## Versione 0.10.5
 
 ### Bacheca

@@ -32,11 +32,11 @@
 | Arma | Attacco | Affinità | Critico | Slot | Status | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|
 | Balestra pesante Osso I | — | — | — | — | — | Giaprey: Scaglia ×2 | 40 | — |
-| Balestra pesante Osso II | +1,2% | — | — | — | — | Conga: Pelliccia ×4<br>Minerale di ferro ×3 | 715 | Balestra pesante Osso I |
-| Balestra pesante Osso III | +2,5% | — | — | — | — | Velociprey: Scaglia ×6<br>Minerale di ferro ×4 | 1.601 | Balestra pesante Osso II |
-| Balestra pesante Osso IV | +3,8% | — | — | — | — | Remobra: Pelle ×8<br>Cristallo terra ×5 | 2.648 | Balestra pesante Osso III |
-| Balestra pesante Osso V | +5,1% | — | — | — | — | Hornetaur: Carapace ×10<br>Cristallo terra ×6 | 3.818 | Balestra pesante Osso IV |
-| Balestra pesante Osso VI | +6,4% | — | — | — | — | Cephalos: Scaglia ×12<br>Cristallo terra ×7<br>Ticket sfida I ×1 | 5.091 | Balestra pesante Osso V |
+| Balestra pesante Osso II | +2,3% | — | — | — | — | Conga: Pelliccia ×4<br>Minerale di ferro ×3 | 715 | Balestra pesante Osso I |
+| Balestra pesante Osso III | +6,1% | — | — | — | — | Velociprey: Scaglia ×6<br>Minerale di ferro ×4 | 1.601 | Balestra pesante Osso II |
+| Balestra pesante Osso IV | +9% | — | — | — | — | Remobra: Pelle ×8<br>Cristallo terra ×5 | 2.648 | Balestra pesante Osso III |
+| Balestra pesante Osso V | +12% | — | — | — | — | Hornetaur: Carapace ×10<br>Cristallo terra ×6 | 3.818 | Balestra pesante Osso IV |
+| Balestra pesante Osso VI | +17% | — | — | — | — | Cephalos: Scaglia ×12<br>Cristallo terra ×7<br>Ticket sfida I ×1 | 5.091 | Balestra pesante Osso V |
 
 ## Fattoria
 

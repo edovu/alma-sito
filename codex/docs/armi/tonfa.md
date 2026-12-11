@@ -34,11 +34,11 @@ Giro di **5 colpi**, ognuno ×1,45, con il **ryuki**.
 | Arma | Attacco | Affinità | Critico | Slot | Status | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|
 | Tonfa Osso I | — | — | — | — | — | Giaprey: Scaglia ×2 | 40 | — |
-| Tonfa Osso II | +1,2% | — | — | — | — | Conga: Pelliccia ×4<br>Minerale di ferro ×3 | 715 | Tonfa Osso I |
-| Tonfa Osso III | +2,5% | — | — | — | — | Velociprey: Scaglia ×6<br>Minerale di ferro ×4 | 1.601 | Tonfa Osso II |
-| Tonfa Osso IV | +3,8% | — | — | — | — | Remobra: Pelle ×8<br>Cristallo terra ×5 | 2.648 | Tonfa Osso III |
-| Tonfa Osso V | +5,1% | — | — | — | — | Hornetaur: Carapace ×10<br>Cristallo terra ×6 | 3.818 | Tonfa Osso IV |
-| Tonfa Osso VI | +6,4% | — | — | — | — | Cephalos: Scaglia ×12<br>Cristallo terra ×7<br>Ticket sfida I ×1 | 5.091 | Tonfa Osso V |
+| Tonfa Osso II | +2,3% | — | — | — | — | Conga: Pelliccia ×4<br>Minerale di ferro ×3 | 715 | Tonfa Osso I |
+| Tonfa Osso III | +6,1% | — | — | — | — | Velociprey: Scaglia ×6<br>Minerale di ferro ×4 | 1.601 | Tonfa Osso II |
+| Tonfa Osso IV | +9% | — | — | — | — | Remobra: Pelle ×8<br>Cristallo terra ×5 | 2.648 | Tonfa Osso III |
+| Tonfa Osso V | +12% | — | — | — | — | Hornetaur: Carapace ×10<br>Cristallo terra ×6 | 3.818 | Tonfa Osso IV |
+| Tonfa Osso VI | +17% | — | — | — | — | Cephalos: Scaglia ×12<br>Cristallo terra ×7<br>Ticket sfida I ×1 | 5.091 | Tonfa Osso V |
 
 ## Fattoria
 

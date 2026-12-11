@@ -46,11 +46,11 @@
 | Arma | Attacco | Affinità | Critico | Slot | Status | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|
 | Corno da caccia Osso I | — | — | — | — | — | Giaprey: Scaglia ×2 | 40 | — |
-| Corno da caccia Osso II | +1,2% | — | — | — | — | Conga: Pelliccia ×4<br>Minerale di ferro ×3 | 715 | Corno da caccia Osso I |
-| Corno da caccia Osso III | +2,5% | — | — | — | — | Velociprey: Scaglia ×6<br>Minerale di ferro ×4 | 1.601 | Corno da caccia Osso II |
-| Corno da caccia Osso IV | +3,8% | — | — | — | — | Remobra: Pelle ×8<br>Cristallo terra ×5 | 2.648 | Corno da caccia Osso III |
-| Corno da caccia Osso V | +5,1% | — | — | — | — | Hornetaur: Carapace ×10<br>Cristallo terra ×6 | 3.818 | Corno da caccia Osso IV |
-| Corno da caccia Osso VI | +6,4% | — | — | — | — | Cephalos: Scaglia ×12<br>Cristallo terra ×7<br>Ticket sfida I ×1 | 5.091 | Corno da caccia Osso V |
+| Corno da caccia Osso II | +2,3% | — | — | — | — | Conga: Pelliccia ×4<br>Minerale di ferro ×3 | 715 | Corno da caccia Osso I |
+| Corno da caccia Osso III | +6,1% | — | — | — | — | Velociprey: Scaglia ×6<br>Minerale di ferro ×4 | 1.601 | Corno da caccia Osso II |
+| Corno da caccia Osso IV | +9% | — | — | — | — | Remobra: Pelle ×8<br>Cristallo terra ×5 | 2.648 | Corno da caccia Osso III |
+| Corno da caccia Osso V | +12% | — | — | — | — | Hornetaur: Carapace ×10<br>Cristallo terra ×6 | 3.818 | Corno da caccia Osso IV |
+| Corno da caccia Osso VI | +17% | — | — | — | — | Cephalos: Scaglia ×12<br>Cristallo terra ×7<br>Ticket sfida I ×1 | 5.091 | Corno da caccia Osso V |
 
 ## Fattoria
 

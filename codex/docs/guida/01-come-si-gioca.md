@@ -73,6 +73,7 @@ Con un **ticket mostro** (`/evoca` o il bottone 🎟️ **Evoca** della Bacheca:
 
 - Scappa dopo **15 minuti** e dà **solo materiali, triplicati** (niente esperienza né zenny).
 - Non sposta mai la caccia della Gilda.
+- Quando viene sconfitto o scappa, dopo **5 minuti** i suoi messaggi spariscono dal canale (il mostro, la sconfitta o fuga, i materiali, la chiamata a raccolta), così non coprono la caccia della Gilda.
 - Il ciclo si sceglie da 1 fino al record della Gilda per quel mostro: un mostro mai raggiunto non si può evocare.
 - Un mostro evocato alla volta; ogni giocatore può evocare **una volta ogni 2 ore**.
 
