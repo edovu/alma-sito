@@ -10,6 +10,10 @@ Le note delle ultime versioni del bot, dalla più recente.
 - Ogni consegna dà da 1 a 2 materiali al livello 1 dell'edificio, e ogni livello in più alza di 1 sia il minimo che il massimo (livello 3: da 3 a 4)
 - Nella **Cassetta delle lettere** la consegna occupa una riga sola invece di un nome per giocatore. Il bottone 📦 **La mia consegna** mostra solo a te cosa hai ricevuto. I materiali arrivano comunque da soli nell'inventario, anche a chi non è presente
 
+### Esperienza
+
+- Chi è molto sotto il livello del mostro non prende più tutta l'esperienza dell'uccisione: al massimo prende quella di un mostro adatto al suo livello +20%. Un livello 3 che aiuta a uccidere il mostro 50 prende 72 punti invece di 1593 (prima saliva di 4 livelli in un colpo). Vale anche per la **Ricerca**. Chi è vicino al livello del mostro non perde niente
+
 ### Ticket mostro
 
 - I ticket ora sono per gradi di mostri: **Ticket mostri 1-20**, **21-40**, **41-60**, **61-80** e **81-100**. Con un ticket evochi il mostro che vuoi del suo grado, fino al record della Gilda: se il record è il mostro 10 del ciclo 2, il mostro 11 si evoca solo al ciclo 1
