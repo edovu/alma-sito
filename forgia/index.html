@@ -923,10 +923,20 @@ function mostraBacheca(){
         ${mie[b.id]?`<button class="btn" type="button" data-elimina="${b.id}">Elimina</button>`:''}</div></article>`;
   }).join(''):'<p class="bempty">Nessuna build pubblicata'+($('bFiltro').value?' per questo filtro':'')+'.</p>';
 }
+/* risposta della bacheca: JSON {…} oppure un errore leggibile (servizio spento, rete…) */
+const BACH_OFF='Il servizio della bacheca sul server non risponde: va avviato (alma-bacheca). Riprova più tardi.';
+async function bachJSON(url,opt){
+  let r;try{r=await fetch(url,opt)}catch(e){throw new Error('Nessuna connessione con il sito: controlla la rete e riprova.')}
+  const t=await r.text();let j=null;try{j=JSON.parse(t)}catch(e){}
+  if(!j){if(r.status===502||r.status===503||r.status===504)throw new Error(BACH_OFF+' (errore '+r.status+')');
+    throw new Error('Risposta inattesa dal server (errore '+r.status+').')}
+  if(!r.ok)throw new Error(j.errore||'Errore '+r.status);
+  return j;
+}
 function caricaBacheca(){
   $('bLista').innerHTML='<p class="bempty">Caricamento…</p>';
-  fetch(API+'?arma='+encodeURIComponent($('bFiltro').value)).then(r=>r.json()).then(j=>{BUILD=j.build||[];mostraBacheca()})
-    .catch(()=>{$('bLista').innerHTML='<p class="bempty">La bacheca non è raggiungibile in questo momento.</p>'});
+  bachJSON(API+'?arma='+encodeURIComponent($('bFiltro').value),{cache:'no-store'}).then(j=>{BUILD=j.build||[];mostraBacheca()})
+    .catch(e=>{$('bLista').innerHTML='<p class="bempty">'+esc(e.message)+'</p>'});
 }
 $('bFiltro').onchange=caricaBacheca;$('bAggiorna').onclick=caricaBacheca;
 $('bLista').onclick=e=>{
@@ -935,8 +945,8 @@ $('bLista').onclick=e=>{
   if(t.dataset.apri){applicaCodice(leggiCodice(b.codice).d);$('setName').value=b.nome;location.hash='';toast('Build caricata nella Forgia')}
   else if(t.dataset.copia)copia(b.codice,'Codice copiato negli appunti');
   else if(confirm('Eliminare la build "'+b.nome+'"?')){
-    fetch(API+'/'+id,{method:'DELETE',headers:{'X-Token':tokens()[id]}}).then(r=>r.json().then(j=>{
-      if(!r.ok)throw new Error(j.errore||'Errore');const m=tokens();delete m[id];localStorage.setItem(TOK,JSON.stringify(m));toast('Build eliminata');caricaBacheca()}))
+    bachJSON(API+'/'+id,{method:'DELETE',headers:{'X-Token':tokens()[id]}}).then(j=>{
+      const m=tokens();delete m[id];localStorage.setItem(TOK,JSON.stringify(m));toast('Build eliminata');caricaBacheca()})
       .catch(err=>toast(err.message||'Eliminazione non riuscita'));
   }
 };
@@ -957,13 +967,12 @@ $('bForm').onsubmit=e=>{
   if(!dati.utente||!dati.nome){$('bErr').textContent='Nome utente e nome della build sono obbligatori.';return}
   try{localStorage.setItem('forgia-bacheca-utente',dati.utente)}catch(e){}
   $('bInvia').disabled=true;
-  fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(dati)})
-    .then(res=>res.json().then(j=>{
-      if(!res.ok)throw new Error(j.errore||'Pubblicazione non riuscita');
+  bachJSON(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(dati)})
+    .then(j=>{
       const m=tokens();m[j.id]=j.token;try{localStorage.setItem(TOK,JSON.stringify(m))}catch(e){}
       $('bNome').value='';$('bCodice').value='';$('bNote').value='';$('bCodiceMsg').textContent='';
-      toast('Build pubblicata');$('bFiltro').value='';caricaBacheca()}))
-    .catch(err=>{$('bErr').textContent=err.message==='Failed to fetch'?'La bacheca non è raggiungibile.':err.message})
+      toast('Build pubblicata');$('bFiltro').value='';caricaBacheca()})
+    .catch(err=>{$('bErr').textContent=err.message})
     .then(()=>{$('bInvia').disabled=false});
 };
 try{$('bUtente').value=localStorage.getItem('forgia-bacheca-utente')||''}catch(e){}
