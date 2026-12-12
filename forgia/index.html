@@ -84,19 +84,63 @@ input,button{font:inherit;color:inherit}
 .pk.open .pk-btn{border-color:var(--gold)}
 .pk-pop{position:absolute;z-index:30;left:0;right:0;top:calc(100% + 6px);background:#1e160e;border:1px solid var(--gold);border-radius:8px;box-shadow:0 18px 40px #000c;display:none;overflow:hidden}
 .pk.open .pk-pop{display:block}
-.pk-s{display:flex;align-items:center;gap:8px;padding:8px 10px;border-bottom:1px solid var(--line)}
+.pk-s{display:flex;align-items:center;gap:8px;padding:4px 10px;border-bottom:1px solid var(--line)}
 .pk-s .ic{color:var(--muted);width:18px;height:18px}
-.pk-s input{flex:1;background:transparent;border:0;outline:0;font-size:16px;min-height:36px}
-.pk-l{list-style:none;margin:0;padding:6px;max-height:290px;overflow:auto}
-.pk-g{font:700 12px Cinzel,serif;color:var(--gold);letter-spacing:.08em;padding:8px 8px 4px}
-.pk-o{display:flex;gap:10px;align-items:center;padding:8px;border-radius:5px;cursor:pointer;min-height:44px}
-.pk-o .ic{color:var(--sand)}
-.pk-o b{font:600 16px Barlow Condensed,sans-serif;display:block}
-.pk-o span.d{font-size:13px;color:var(--muted)}
+.pk-s input{flex:1;background:transparent;border:0;outline:0;font-size:16px;min-height:32px}
+.pk-l{list-style:none;margin:0;padding:4px;max-height:min(440px,62vh);overflow:auto}
+.pk-g{font:700 11px Cinzel,serif;color:var(--gold);letter-spacing:.08em;padding:7px 6px 2px;position:sticky;top:-4px;background:#1e160e;z-index:1}
+.pk-o{display:flex;gap:8px;align-items:center;padding:3px 8px;border-radius:4px;cursor:pointer;min-height:30px}
+.pk-o>div{line-height:1.25}
+.pk-o .ic{color:var(--sand);width:16px;height:16px}
+.pk-o b{font:600 14.5px Barlow Condensed,sans-serif;margin-right:6px}
+.pk-o span.d{font-size:12px;color:var(--muted)}
+.pk-fi{padding:4px 10px;font-size:12px;color:var(--gold2);background:#2a1d10;border-bottom:1px solid var(--line)}
+@media(pointer:coarse){.pk-o{min-height:38px}}
+.socks .pk-pop{left:auto;right:0;width:min(420px,86vw)}
 .pk-o.act,.pk-o:hover{background:#3a2a17}
 .pk-o.sel b{color:var(--gold2)}
 .pk-o.dis{opacity:.4;cursor:not-allowed}
 .pk-none{padding:14px;color:var(--muted);font-size:14px}
+/* filtri */
+.wrap,.hd{max-width:1500px}
+.grid.tri{grid-template-columns:232px minmax(0,1.15fr) minmax(0,1fr)}
+.fcard{align-self:start;position:sticky;top:12px}
+.fcard>summary{list-style:none;cursor:pointer;font:700 15px Cinzel,serif;letter-spacing:.06em;padding:14px 16px;display:flex;align-items:center;gap:10px;color:var(--sand)}
+.fcard>summary::-webkit-details-marker{display:none}
+.fcard>summary .ic{color:var(--gold)}
+.fcard[open]>summary{border-bottom:1px solid var(--line)}
+.fcard>summary .n{margin-left:auto;font:600 12px Barlow,sans-serif;color:#1a1006;background:var(--gold);border-radius:9px;padding:0 7px}
+.fbody{padding:10px 14px 14px;display:grid;gap:12px}
+.ff{display:grid;gap:5px}
+.ff>span{font:600 13px Barlow Condensed,sans-serif;color:var(--muted);letter-spacing:.05em;text-transform:uppercase}
+.ff select,.ff input[type=number]{background:var(--bg2);border:1px solid var(--line2);border-radius:6px;padding:5px 8px;font-size:15px;min-height:34px;width:100%;color:var(--ink)}
+.tiers{display:flex;gap:4px}
+.tiers label{flex:1;position:relative}
+.tiers input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0}
+.tiers span{display:block;text-align:center;border:1px solid var(--line2);border-radius:5px;padding:4px 0;font:600 14px Barlow Condensed,sans-serif;color:var(--muted);background:#1a130c}
+.tiers input:checked+span{background:#3a2a17;border-color:var(--gold);color:var(--gold2)}
+.tiers input:focus-visible+span{outline:2px solid var(--gold);outline-offset:1px}
+.fchk{display:flex;gap:8px;align-items:center;font-size:14px;cursor:pointer}
+.fchk input{accent-color:var(--gold);width:16px;height:16px}
+.fcnt{font-size:12.5px;color:var(--dim);line-height:1.45}
+.fcnt b{color:var(--ink);font-weight:600}
+.fbody .btn{min-height:34px;justify-content:center}
+@media(max-width:1200px){.grid.tri{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.fcard{grid-column:1/-1;position:static}.fbody{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));align-items:end}.fcnt{grid-column:1/-1;order:9;margin:0}}
+@media(max-width:900px){.grid.tri{grid-template-columns:minmax(0,1fr)}}
+/* difesa */
+.hero .hp .big{color:#e0796b}.hero .hp .big .ic{color:#e0796b}
+.hero .df .big .ic{color:var(--sand)}
+.dl{list-style:none;margin:0;padding:6px 16px 10px;border-top:1px solid var(--line)}
+.dl li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px dashed #3a2c1d;font-size:14px}
+.dl li:last-child{border-bottom:0}
+.dl li span{color:var(--muted)}
+.dl li b{font-weight:600;text-align:right}
+.dl li.off b{color:var(--dim);font-weight:400}
+.msim{border-top:1px solid var(--line);padding:12px 16px 14px;display:grid;gap:8px}
+.msim label{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font:600 14px Barlow Condensed,sans-serif;color:var(--muted);letter-spacing:.05em}
+.msim input{width:110px;background:var(--bg2);border:1px solid var(--line2);border-radius:6px;padding:5px 8px;font:700 18px Barlow Condensed,sans-serif;color:var(--ink)}
+.msim .out{font-size:14px;color:var(--muted)}
+.msim .out b{color:var(--ink);font-weight:600}
 /* rules */
 .rules{margin:0 16px 14px;padding:10px 12px;border:1px dashed var(--line2);border-radius:8px;font-size:14px;color:var(--muted);background:#1a130c}
 .rules b{color:var(--ink)}
@@ -243,7 +287,7 @@ textarea.code{min-height:96px;word-break:break-all}
   <symbol id="i-claw" viewBox="0 0 24 24"><path d="M5 20c8 0 13-6 14-16-3 5-7 8-14 9z"></path></symbol>
   <symbol id="i-import" viewBox="0 0 24 24"><path d="M12 3v11M7.5 9.5L12 14l4.5-4.5"></path><path d="M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"></path></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"></path></symbol>
-  <symbol id="i-none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M6.5 17.5l11-11"></path></symbol>
+  <symbol id="i-none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M6.5 17.5l11-11"></path></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"></path></symbol><symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 5h16l-6 7v6l-4 2v-8z"></path></symbol>
 </svg>
 
 <header class="top">
@@ -314,7 +358,22 @@ textarea.code{min-height:96px;word-break:break-all}
       <div id="iCorpo"></div>
     </div>
   </section>
-  <div class="grid">
+  <div class="grid tri">
+    <details class="card fcard" id="filtri" open>
+      <summary><svg class="ic"><use href="#i-filter"></use></svg>Filtri ricerca<span class="n" id="fN" hidden></span></summary>
+      <div class="fbody">
+        <div class="ff"><span>Tier armature</span><div class="tiers" id="fTier">
+          <label><input type="checkbox" value="1"><span>T1</span></label><label><input type="checkbox" value="2"><span>T2</span></label><label><input type="checkbox" value="3"><span>T3</span></label><label><input type="checkbox" value="4"><span>T4</span></label><label><input type="checkbox" value="5"><span>T5</span></label></div></div>
+        <label class="ff"><span>Abilità</span><select id="fAb"><option value="">Qualsiasi</option></select></label>
+        <label class="ff"><span>Difesa minima</span><input type="number" id="fDef" min="0" step="10" placeholder="nessuna" inputmode="numeric"></label>
+        <label class="ff"><span>Slot gioiello minimi</span><select id="fSlot"><option value="0">Qualsiasi</option><option value="1">almeno 1</option><option value="2">almeno 2</option><option value="3">3</option></select></label>
+        <label class="ff"><span>Prezzo massimo (zenny)</span><input type="number" id="fZ" min="0" step="100" placeholder="nessuno" inputmode="numeric"></label>
+        <label class="ff"><span>Classe arma</span><select id="fCl"><option value="">Tutte</option></select></label>
+        <div class="ff" id="fDispBox" hidden><span>Il mio cacciatore</span><select id="fDisp"><option value="">Tutti i pezzi</option><option value="own">Solo quelli che ho</option><option value="ok">Che ho o posso creare</option></select></div>
+        <p class="fcnt" id="fCnt"></p>
+        <button class="btn" type="button" id="fReset">Azzera filtri</button>
+      </div>
+    </details>
     <section class="card" aria-labelledby="eqh">
       <h2 id="eqh"><svg class="ic"><use href="#i-chest"></use></svg>Equipaggiamento<small id="eqCount">7/7 pezzi · 9/9 gemme</small></h2>
       <div class="rules" id="rules" style="margin-top:14px"><b>Regole gemme (per ogni pezzo):</b> il pezzo decide quanti slot ha (max 3); il livello di ogni slot si adatta alle gemme già inserite. Una sola gemma può essere di liv 3, e dopo di lei gli slot scendono a liv 2 e poi liv 1. Senza liv 3 puoi avere fino a tre liv 2.
@@ -389,6 +448,24 @@ textarea.code{min-height:96px;word-break:break-all}
           <div><span>Modificatore arma</span><strong id="modV">×1.5</strong></div>
           <div><span>Attacco normale</span><strong id="effV">342</strong></div>
           <div class="crit"><span>Colpo critico</span><strong id="critHit">428</strong></div>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="dfh" id="difCard">
+        <h2 id="dfh"><svg class="ic"><use href="#i-def"></use></svg>Difesa e sopravvivenza</h2>
+        <div class="hero">
+          <div class="df"><div class="big"><svg class="ic"><use href="#i-def"></use></svg><span id="defBig">0</span></div><div class="cap">Difesa</div><div class="brk" id="defBrk"></div></div>
+          <div class="hp"><div class="big"><svg class="ic"><use href="#i-heart"></use></svg><span id="hpBig">0</span></div><div class="cap">Vita massima</div><div class="brk" id="hpBrk"></div></div>
+        </div>
+        <div class="kv">
+          <div><span>Danni subiti</span><strong id="redV">−0%</strong></div>
+          <div><span>Evasione</span><strong id="evaV">0%</strong></div>
+          <div><span>Stamina</span><strong id="staV">3</strong></div>
+        </div>
+        <ul class="dl" id="dfList"></ul>
+        <div class="msim">
+          <label for="mAtk">Attacco del mostro <input id="mAtk" type="number" min="0" step="10" placeholder="es. 500" inputmode="numeric"></label>
+          <div class="out" id="mOut">Scrivi l'attacco di un mostro (lo trovi nella sua pagina del Codex, tabella per ciclo) per vedere quanto ti toglie ogni contrattacco.</div>
         </div>
       </section>
 
@@ -560,6 +637,7 @@ const desc=it=>{
   if(it.ess)p.push(`${SKILLS[it.ess].name}${it.atk==null&&it.def==null&&it.lvl?' +1 pezzo':''}`);
   if(it.lvReq)p.push(`si crea dal liv. ${it.lvReq}`);
   if(it.slots)p.push(it.slots+(it.slots>1?' slot gioiello':' slot gioiello'));
+  {const z=(RECIPES[it.id]||{}).zenny;if(z)p.push(z.toLocaleString('it-IT')+' z')}
   return p.join(' · ')||'Nessuna abilità';
 };
 
@@ -617,13 +695,13 @@ const allGems=()=>SLOTS.flatMap(s=>(state.gems[s.k]||[]).filter(Boolean));
 
 /* ===== picker con ricerca ===== */
 let openPk=null;
-function picker(host,{options,value,onPick,emptyLabel,face,label}){
+function picker(host,{options,value,onPick,emptyLabel,face,label,nascosti}){
   host.className='pk';
   const cur=options.find(o=>o.id===value);
   host.innerHTML=`<button type="button" class="pk-btn" aria-haspopup="listbox" aria-expanded="false"${label?` aria-label="${label}"`:''}>
     ${face?face(cur):cur?`<svg class="ic"><use href="#${cur.icon}"/></svg><span class="v">${cur.name}</span>`:`<svg class="ic"><use href="#i-none"/></svg><span class="v empty">${emptyLabel}</span>`}
     <svg class="ic chev"><use href="#i-chev"/></svg></button>
-    <div class="pk-pop"><div class="pk-s"><svg class="ic"><use href="#i-search"/></svg><input type="search" placeholder="Cerca…" aria-label="Cerca"></div><ul class="pk-l" role="listbox"></ul></div>`;
+    <div class="pk-pop"><div class="pk-s"><svg class="ic"><use href="#i-search"/></svg><input type="search" placeholder="Cerca…" aria-label="Cerca"></div>${nascosti?`<div class="pk-fi">Filtri attivi: ${nascosti} nascost${nascosti===1?'o':'i'}</div>`:''}<ul class="pk-l" role="listbox"></ul></div>`;
   const btn=host.querySelector('.pk-btn'),inp=host.querySelector('input'),ul=host.querySelector('ul');
   let act=-1,vis=[];
   const all=[{id:null,name:emptyLabel,icon:'i-none',d:'Lascia vuoto'},...options];
@@ -633,7 +711,7 @@ function picker(host,{options,value,onPick,emptyLabel,face,label}){
     let g='',h='';
     vis.forEach((o,i)=>{
       if(o.group&&o.group!==g){g=o.group;h+=`<li class="pk-g" role="presentation">${g}</li>`}
-      h+=`<li class="pk-o${o.id===value?' sel':''}${o.dis?' dis':''}${i===act?' act':''}" role="option" data-i="${i}" aria-selected="${o.id===value}" aria-disabled="${!!o.dis}"><svg class="ic"><use href="#${o.icon}"/></svg><div><b>${o.name}</b><span class="d">${o.dis?o.dis:o.d||''}</span></div></li>`;
+      h+=`<li class="pk-o${o.id===value?' sel':''}${o.dis?' dis':''}${i===act?' act':''}" role="option" data-i="${i}" aria-selected="${o.id===value}" aria-disabled="${!!o.dis}"><svg class="ic"><use href="#${o.icon}"/></svg><div><b>${o.name}</b> <span class="d">${o.dis?o.dis:o.d||''}</span></div></li>`;
     });
     ul.innerHTML=h||'<li class="pk-none">Nessun risultato per questa ricerca.</li>';
   };
@@ -717,16 +795,18 @@ function render(note){
     return `<div class="row"><div class="slotic"><svg class="ic"><use href="#${icon}"/></svg></div><div><div class="rlab">${s.label}${it?` · ${n} slot`:''}</div><div id="pk-${s.k}"></div>${meta?`<div class="meta">${meta}</div>`:''}${it?(it.random?rcEditor(it):matList(it.id)):''}</div><div class="socks">${socks}</div></div>`;
   }).join('');
   SLOTS.forEach(s=>{
-    picker($('pk-'+s.k),{
-      options:DATA[s.k].map(it=>({id:it.id,name:it.name,group:it.group,icon:it.icon||s.icon,d:desc(it)})),
+    const ok_=DATA[s.k].filter(it=>it.id===state[s.k]||passa(s.k,it));
+    picker($('pk-'+s.k),{nascosti:DATA[s.k].length-ok_.length,
+      options:ok_.map(it=>({id:it.id,name:it.name,group:it.group,icon:it.icon||s.icon,d:desc(it)})),
       value:state[s.k],emptyLabel:`Nessun${s.k==='weapon'?'a arma':'o'}`,
       onPick:id=>{state[s.k]=id;render()}
     });
     for(let i=0;i<slotCount(s.k);i++){
       const host=$(`sk-${s.k}-${i}`);if(!host)continue;
       const l=slotMax(s.k,i);
-      picker(host,{
-        options:DATA.gem.map(g=>({id:g.id,name:g.name,icon:'i-gem',group:g.group||`Gemme livello ${g.lvl}`,d:desc(g),dis:g.lvl>l?`Con le gemme già inserite questo slot accetta fino al liv ${l}`:''})),
+      const gOk=DATA.gem.filter(g=>g.id===state.gems[s.k][i]||passa('gem',g));
+      picker(host,{nascosti:DATA.gem.length-gOk.length,
+        options:gOk.map(g=>({id:g.id,name:g.name,icon:'i-gem',group:g.group||`Gemme livello ${g.lvl}`,d:desc(g),dis:g.lvl>l?`Con le gemme già inserite questo slot accetta fino al liv ${l}`:''})),
         value:state.gems[s.k][i],emptyLabel:'Slot vuoto',label:`${s.label}, slot ${i+1}, fino al livello ${l}`,
         face:cur=>`${sock(cur?lvOf(cur.id):FD?1:l)}<span class="v${cur?'':' empty'}">${cur?cur.name.replace('Gemma ',''):FD?'Slot vuoto':`Vuoto · max ${l}`}</span>`,
         onPick:id=>{state.gems[s.k][i]=id;render()}
@@ -759,6 +839,7 @@ function render(note){
       <div class="pips">${Array.from({length:MX},(_,i)=>`<i class="pip${i<l?' on':''}"></i>`).join('')}</div></div>
       <div class="lv${!S.soglia&&raw>MX?' over':''}" title="${S.soglia?'Pezzi del set (2 = liv 1, 3 = liv 2, 5 = liv 3)':raw>MX?'Punti oltre il massimo: sprecati':(t.src[k]||[]).join(' · ')}">${S.soglia?`liv ${l}/${MX}`:`${raw}/${MX}`}</div></div>`;
   }).join('')||'<p class="note">Nessuna abilità attiva.</p>';
+  difesa(t);contaFiltri();
   save();
 }
 $('lv').max=CONFIG.maxLv||99;
@@ -982,9 +1063,9 @@ $('impFile').onchange=e=>{const f=e.target.files[0];if(!f)return;if(f.size>2e6){
   const fr=new FileReader();fr.onload=()=>{$('impTesto').value=fr.result};fr.readAsText(f)};
 $('impGOk').onclick=()=>{const r=leggiGiocatore($('impTesto').value.trim());if(r.err){$('impGErr').textContent=r.err;return}
   GIOC=r.d;try{localStorage.setItem(GK,JSON.stringify(GIOC))}catch(e){}
-  $('importDlg').close();iLimite=40;mostraInventario();toast('Cacciatore importato')};
+  $('importDlg').close();iLimite=40;mostraInventario();render();toast('Cacciatore importato')};
 $('iApplica').onclick=applicaGiocatore;
-$('iDimentica').onclick=()=>{GIOC=null;try{localStorage.removeItem(GK)}catch(e){};mostraInventario();toast('Dati del cacciatore eliminati da questo browser')};
+$('iDimentica').onclick=()=>{GIOC=null;try{localStorage.removeItem(GK)}catch(e){};mostraInventario();render();toast('Dati del cacciatore eliminati da questo browser')};
 function vista(){
   const b=location.hash==='#bacheca',inv=location.hash==='#inventario';
   $('bacheca').hidden=!b;$('inventario').hidden=!inv;document.querySelector('.grid').hidden=b||inv;$('foot').hidden=b||inv;
@@ -992,6 +1073,100 @@ function vista(){
   if(b){if(!$('bCodice').value)$('bCodice').value=codiceBuild(),controllaCodice(true);caricaBacheca();window.scrollTo(0,0)}
 }
 window.addEventListener('hashchange',vista);vista();
+/* ===== filtri di ricerca ===== */
+const FK='forgia-filtri',ARM=['head','chest','arms','waist','legs'];
+const F={tier:[],ab:'',def:0,slot:0,z:0,cl:'',disp:''};
+try{Object.assign(F,JSON.parse(localStorage.getItem(FK)||'{}'))}catch(e){}
+const giocOn=()=>{try{return !!GIOC}catch(e){return false}};
+const slotsDi=it=>it.random&&RC[it.random]?Math.max(...RC[it.random].slots):(it.slots||0);
+function passa(k,it){
+  const arm=ARM.includes(k);
+  if(arm&&F.tier.length&&!F.tier.includes(it.tier))return false;
+  if(arm&&F.def&&(it.def||0)<F.def)return false;
+  if(k==='weapon'&&F.cl&&it.group!==F.cl)return false;
+  if(F.ab&&k!=='weapon'){
+    const r=it.random&&RC[it.random];
+    if(!((it.skills||{})[F.ab]||it.ess===F.ab||(r&&(r.abilita||[]).includes(F.ab))))return false}
+  if(F.slot&&k!=='gem'&&slotsDi(it)<F.slot)return false;
+  if(F.z){const z=(RECIPES[it.id]||{}).zenny;if(z&&z>F.z)return false}
+  if(F.disp&&giocOn()&&!it.random){
+    if(quanti(k,it.id)>0)return true;
+    if(F.disp==='own'||!requisiti(k,it).ok)return false}
+  return true;
+}
+const nFiltri=()=>(F.tier.length?1:0)+!!F.ab+!!F.def+!!F.slot+!!F.z+!!F.cl+!!(F.disp&&giocOn());
+function contaFiltri(){
+  const n=nFiltri();$('fN').hidden=!n;$('fN').textContent=n;
+  $('fDispBox').hidden=!giocOn();
+  if(!FD)return;
+  const c=ks=>{let a=0,b=0;ks.forEach(k=>DATA[k].forEach(it=>{b++;if(passa(k,it))a++}));return a===b?`<b>${b}</b>`:`<b>${a}</b> su ${b}`};
+  $('fCnt').innerHTML=`Armi ${c(['weapon'])} · armature ${c(ARM)} · talismani ${c(['charm'])} · gemme ${c(['gem'])}.<br>Il pezzo già scelto resta sempre in lista.`;
+}
+function initFiltri(){
+  if(FD){
+    const cats={};Object.entries(SKILLS).forEach(([k,v])=>(cats[v.cat||'Altro']=cats[v.cat||'Altro']||[]).push([k,v.name]));
+    $('fAb').innerHTML+=Object.keys(cats).sort().map(c=>`<optgroup label="${escHtml(c)}">${cats[c].sort((a,b)=>a[1].localeCompare(b[1],'it')).map(([k,n])=>`<option value="${k}">${escHtml(n)}</option>`).join('')}</optgroup>`).join('');
+    $('fCl').innerHTML+=[...new Set(DATA.weapon.map(w=>w.group))].map(g=>`<option>${escHtml(g)}</option>`).join('');
+  }else $('fTier').closest('.ff').hidden=true;
+  const sync=()=>{$('fTier').querySelectorAll('input').forEach(x=>x.checked=F.tier.includes(+x.value));
+    $('fAb').value=F.ab;$('fDef').value=F.def||'';$('fSlot').value=F.slot;$('fZ').value=F.z||'';$('fCl').value=F.cl;$('fDisp').value=F.disp};
+  const leggi=()=>{F.tier=[...$('fTier').querySelectorAll('input:checked')].map(x=>+x.value);F.ab=$('fAb').value;
+    F.def=Math.max(0,+$('fDef').value||0);F.slot=+$('fSlot').value||0;F.z=Math.max(0,+$('fZ').value||0);F.cl=$('fCl').value;F.disp=$('fDisp').value;
+    try{localStorage.setItem(FK,JSON.stringify(F))}catch(e){}render()};
+  sync();
+  $('filtri').addEventListener('change',e=>{if(e.target.matches('input,select'))leggi()});
+  $('fReset').onclick=()=>{Object.assign(F,{tier:[],ab:'',def:0,slot:0,z:0,cl:'',disp:''});sync();leggi()};
+  if(matchMedia('(max-width:900px)').matches)$('filtri').open=false;
+}
+
+/* ===== difesa e sopravvivenza (formule del bot: balance.py, fight.counterattack) ===== */
+const MK='forgia-mostro';
+function difesa(t){
+  if(!FD){$('difCard').hidden=true;return}
+  const L=k=>t.eff[k]||0,V=k=>{const l=L(k);return l?((SKILLS[k]||{}).vals||[])[l-1]||0:0};
+  const lv=state.lv,ds=V('s47'),vs=V('s46'),gu=V('s60'),fa=V('s79'),ku=V('s76'),ev=V('s59'),re=V('s49');
+  const st=V('s62'),inst=V('s48'),rip=V('s80'),ten=L('s51')>0;
+  const wt=t.w&&t.w.type,lan=wt===6,arco=wt===14;
+  const def=Math.round(t.def*(1+ds/100)),hpBase=100+20*lv,hp=Math.round(hpBase*(1+vs/100));
+  const stB=3+Math.floor(17*(lv-1)/499),stBon=st?Math.max(1,Math.round(stB*st/100)):0;
+  const red=(1-gu/100)*(1-fa/100)*(lan?0.93:1);
+  const pc=x=>String(Math.round(x*10)/10).replace('.',',')+'%',nf=x=>x.toLocaleString('it-IT');
+  $('defBig').textContent=nf(def);
+  $('defBrk').innerHTML=`Pezzi <b>${nf(t.def)}</b>${ds?` · Difesa su <b>+${ds}%</b>`:''}`;
+  $('hpBig').textContent=nf(hp);
+  $('hpBrk').innerHTML=`Livello <b>${nf(hpBase)}</b>${vs?` · Vita su <b>+${vs}%</b>`:''}`;
+  $('redV').textContent=red<1?'−'+pc((1-red)*100):'−0%';
+  $('evaV').textContent=pc(ev)+(arco?' +30%':'');
+  $('staV').textContent=stB+stBon;
+  const r=[
+    ['Guardia',gu?`contrattacco −${pc(gu)}`:''],
+    ['Essenza del Fatalis',fa?`contrattacco −${pc(fa)}`:''],
+    ['Lancia (combo)',lan?'contrattacco −7%':''],
+    ['Arco (combo)',arco?'30% di schivare il contrattacco':''],
+    ['Essenza del Kushala',ku?`attacco del mostro −${pc(ku)} per tutta la squadra`:''],
+    ['Evasione',ev?`${pc(ev)} di non subire danni`:''],
+    ['Tenacia',ten?'un colpo letale ti lascia a 1 di vita (una volta per mostro)':''],
+    ['Recupero',re?`+${nf(Math.max(1,Math.round(hp*re/100)))} vita dopo ogni contrattacco (${pc(re)})`:''],
+    ['Stamina',`${stB} dal livello${stBon?` + ${stBon} da Stamina su`:''}`],
+    ['Instancabile',inst?`${pc(inst)} di non consumare stamina`:''],
+    ['Ripresa',rip?`${pc(rip)} di recuperare 1 stamina a ogni colpo (max 20)`:''],
+  ];
+  $('dfList').innerHTML=r.filter(x=>x[1]).map(([n,v])=>`<li><span>${n}</span><b>${v}</b></li>`).join('')+
+    (r.slice(0,8).some(x=>x[1])?'':'<li class="off"><span>Riduzioni dei danni</span><b>nessuna (Guardia, Evasione, Tenacia, Recupero…)</b></li>');
+  const A=Math.max(0,Math.round(+$('mAtk').value||0));
+  if(!A){$('mOut').innerHTML=`Scrivi l'attacco di un mostro (lo trovi nella sua pagina del Codex, tabella per ciclo) per vedere quanto ti toglie ogni contrattacco. Con questa difesa non subisci danni da mostri con attacco fino a <b>${nf(Math.floor(def/(1-ku/100)))}</b>.`;return}
+  const a2=Math.round(A*(1-ku/100)),d=Math.round(Math.max(a2-def,0)*red);
+  if(!d){$('mOut').innerHTML=`Contrattacco: <b>0 danni</b>, la tua difesa (${nf(def)}) assorbe tutto.`;return}
+  let vita=hp,n=0,tu=false;const rc=re?Math.max(1,Math.round(hp*re/100)):0;
+  while(n<999){n++;if(d>=vita){if(ten&&!tu){tu=true;vita=1}else break}else vita-=d;vita=Math.min(hp,vita+rc)}
+  const sch=ev||arco?' Evasione e schivate dell’Arco ne aggiungono qualcuno in media.':'';
+  $('mOut').innerHTML=`Ogni contrattacco ti toglie <b>${nf(d)}</b> vita`+(d>=hp?` (più della tua vita massima): ${ten?'Tenacia ti salva dal primo, il secondo ti mette KO':'basta <b>un</b> contrattacco per metterti KO'}.${sch}`
+    :n>=999?` e Recupero ti ridà più di quanto perdi: non vai mai KO.`
+    :` (${pc(d/hp*100)} della vita massima): reggi <b>${n-1}</b> contrattacch${n-1===1?'o':'i'} e vai KO al ${n}°${ten?' (Tenacia inclusa)':''}.${sch}`);
+}
+$('mAtk').value=localStorage.getItem(MK)||'';
+$('mAtk').oninput=()=>{try{localStorage.setItem(MK,$('mAtk').value)}catch(e){};render()};
+initFiltri();
 render();
 }
 </script>
