@@ -42,6 +42,9 @@ Le risposte brevi alle domande più comuni. Ogni risposta rimanda alla pagina co
 ??? question "Posso provare un set prima di costruirlo?"
     Sì, nella [Forgia di Gemma](/forgia/): scegli arma, pezzi, gemme e talismano e vedi abilità e danni. Le build si possono condividere nella [Bacheca delle build](/forgia/#bacheca).
 
+??? question "Posso vedere cosa mi manca per creare un pezzo?"
+    Sì. Nel bot apri il **Profilo** e premi **📤 Esporta per la Forgia**: ricevi in privato un file. Nella [Forgia di Gemma](/forgia/#inventario) premi **Il mio cacciatore → Importa dal bot** e carica il file: vedi armi, pezzi, gemme e amuleti che puoi creare o migliorare, e per gli altri quanti materiali, zenny e livelli mancano. Con **Carica il mio equipaggiamento** il simulatore parte dal tuo set attuale. I dati restano solo nel tuo browser.
+
 ??? question "Dove trovo un materiale?"
     Scrivi il nome nella ricerca in alto. I materiali dei mostri sono nella pagina del mostro e in [Materiali dei mostri](../oggetti/materiali-mostri.md); piante, minerali e insetti in [Risorse](../oggetti/risorse.md).
 
