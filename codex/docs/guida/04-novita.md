@@ -14,12 +14,20 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 - Chi è molto sotto il livello del mostro non prende più tutta l'esperienza dell'uccisione: al massimo prende quella di un mostro adatto al suo livello +20%. Un livello 3 che aiuta a uccidere il mostro 50 prende 72 punti invece di 1593 (prima saliva di 4 livelli in un colpo). Vale anche per la **Ricerca**. Chi è vicino al livello del mostro non perde niente
 
+### Abilità
+
+- **Tutto per tutto** più debole: il colpo fa danno x (0,3 x stamina consumata) x il valore dell'abilità (x0,9 / x1 / x1,1), invece di danno x stamina consumata x il valore. Con 10 stamina e l'abilità al livello 2 il colpo passa da x10 a x3
+
 ### Ticket mostro
 
 - I ticket ora sono per gradi di mostri: **Ticket mostri 1-20**, **21-40**, **41-60**, **61-80** e **81-100**. Con un ticket evochi il mostro che vuoi del suo grado, fino al record della Gilda: se il record è il mostro 10 del ciclo 2, il mostro 11 si evoca solo al ciclo 1
 - Dai mostri sconfitti e dai **Box di gilda** arrivano solo i nuovi ticket del grado
 - Al 🛒 **Market** il bottone 🔄 **Converti ticket** cambia tutti i ticket di un solo mostro che hai nel ticket del loro grado, uno per uno (Teostra, il mostro 55, diventa un Ticket mostri 41-60). Finché non li converti continuano a evocare il loro mostro
 - **/evoca** ha l'opzione **mostro** per scegliere il numero del mostro da evocare
+
+### Market
+
+- Nuovo bottone ♻️ **Ricicla**: ricicli un'arma o un'armatura che non ti serve (per esempio fatta due volte per sbaglio) e ti torna il 75% dei materiali e degli zenny che è costata, compresi i gradi da cui l'hai migliorata. Il pezzo che indossi non si ricicla, le altre copie sì
 
 ### Forgia
 

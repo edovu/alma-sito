@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | consuma tutta la stamina per un solo colpo: danno × stamina consumata × 0,9. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Si somma all'Essenza del Teostra |
-| 2 | consuma tutta la stamina per un solo colpo: danno × stamina consumata × 1. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Si somma all'Essenza del Teostra |
-| 3 | consuma tutta la stamina per un solo colpo: danno × stamina consumata × 1,1. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Si somma all'Essenza del Teostra |
+| 1 | consuma tutta la stamina per un solo colpo: danno × (0,3 × stamina consumata) × 0,9 (al livello 2 con 10 stamina: ×3). Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento si applicano una volta sola. Si somma all'Essenza del Teostra |
+| 2 | consuma tutta la stamina per un solo colpo: danno × (0,3 × stamina consumata) × 1 (al livello 2 con 10 stamina: ×3). Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento si applicano una volta sola. Si somma all'Essenza del Teostra |
+| 3 | consuma tutta la stamina per un solo colpo: danno × (0,3 × stamina consumata) × 1,1 (al livello 2 con 10 stamina: ×3). Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento si applicano una volta sola. Si somma all'Essenza del Teostra |
 
 ## Dove si trova
 

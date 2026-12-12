@@ -1,6 +1,6 @@
 # Mercato
 
-Al mercato si **comprano** i consumabili, si **vendono** materiali, risorse, gioielli, gemme e talismani e si **convertono** i vecchi ticket di un solo mostro.
+Al mercato si **comprano** i consumabili, si **vendono** materiali, risorse, gioielli, gemme e talismani, si **riciclano** armi e armature e si **convertono** i vecchi ticket di un solo mostro.
 
 ## Comprare
 
@@ -21,7 +21,7 @@ Si comprano solo i [consumabili](../oggetti/consumabili.md). Il prezzo dipende d
 ## Vendere
 
 - **Si vendono:** materiali dei mostri, risorse, gioielli e oggetti rari, [gemme](../gemme/index.md) e [talismani](../talismani/index.md).
-- **Non si vendono:** armi, armature, ticket mostri, ticket sfida, Box di gilda e consumabili.
+- **Non si vendono:** armi, armature (ma si [riciclano](#riciclare-armi-e-armature)), ticket mostri, ticket sfida, Box di gilda e consumabili.
 - **Prezzo massimo:** nessun oggetto si vende a più di **13.000 zenny**.
 - Gemme e talismani **non si vendono mentre sono equipaggiati o incastonati**.
 
@@ -32,6 +32,16 @@ Si comprano solo i [consumabili](../oggetti/consumabili.md). Il prezzo dipende d
 | Gioielli, Stoffa sinistra, Spazzatura | [Gioielli, box e ticket](../oggetti/gioielli-box-ticket.md) |
 | Gemme | [Gemme](../gemme/index.md) (colonna Vendita) |
 | Talismani | [Talismani](../talismani/index.md) (colonna Vendita) |
+
+## Riciclare armi e armature
+
+Il bottone ♻️ **Ricicla** serve per le armi e le armature che non ti servono (per esempio un pezzo fatto due volte per sbaglio). Scegli **Armi** o **Armature**, poi il pezzo: la scheda mostra cosa *Ti torna*, e **Ricicla 1** lo ricicla.
+
+- Ti torna il **75%** dei materiali e degli zenny che il pezzo è costato al Fabbro, **compresi i gradi da cui l'hai migliorato** (un grado III conta anche il I e il II). Ogni materiale e gli zenny sono arrotondati per difetto.
+- Il pezzo che **indossi** non si ricicla; le altre copie dello stesso pezzo sì.
+- Gemme e talismani non si riciclano: si vendono.
+
+Esempio: l'**Elmo Giaprey II** è costato il grado I più il passaggio al II; riciclandolo tornano 21 Giaprey: Scaglia, 3 Giaprey: Pelle e 11.625 zenny. I costi di ogni pezzo sono nelle pagine delle [armi](../armi/index.md) e delle [armature](../armature/index.md).
 
 ## Convertire i ticket
 

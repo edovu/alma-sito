@@ -60,7 +60,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 
 ## Market
 
-Il Market si apre **solo dal bottone della Bacheca**. Il bottone 🔄 **Converti ticket** cambia i vecchi ticket di un solo mostro nei ticket per gradi. Vedi la pagina del [Mercato](../mercato/index.md).
+Il Market si apre **solo dal bottone della Bacheca**. Il bottone ♻️ **Ricicla** ti restituisce il 75% di materiali e zenny di un'arma o un'armatura che non usi; 🔄 **Converti ticket** cambia i vecchi ticket di un solo mostro nei ticket per gradi. Vedi la pagina del [Mercato](../mercato/index.md).
 
 - **Compra:** i consumabili, con un prezzo che dipende dal tuo livello (la Palla pittura dal ciclo della caccia), un livello minimo e un limite giornaliero per giocatore (il giorno cambia a mezzanotte).
 - **Vendi:** materiali, gemme non incastonate e talismani non indossati e non bloccati.

@@ -1138,14 +1138,14 @@ write("oggetti/consumabili.md", "\n".join(s))
 
 # --- mercato
 s = ["# Mercato", "",
-     "Al mercato si **comprano** i consumabili, si **vendono** materiali, risorse, gioielli, gemme e talismani e si **convertono** i vecchi ticket di un solo mostro.", "",
+     "Al mercato si **comprano** i consumabili, si **vendono** materiali, risorse, gioielli, gemme e talismani, si **riciclano** armi e armature e si **convertono** i vecchi ticket di un solo mostro.", "",
      "## Comprare", "",
      "Si comprano solo i [consumabili](../oggetti/consumabili.md). Il prezzo dipende dal tuo livello e ogni consumabile ha un limite di acquisti al giorno.", "",
      table(["Oggetto", "Effetto", "Dal livello", "Al giorno", "Prezzo a L1", "Prezzo a L100", "Prezzo a L500"],
            [(r[1], r[2], r[5], r[6], *((num(r[8]), num(r[10]), num(r[18])) if r[8] is not None else ("in base al ciclo", "", ""))) for r in CONSUMABILI]), "",
      "## Vendere", "",
      "- **Si vendono:** materiali dei mostri, risorse, gioielli e oggetti rari, [gemme](../gemme/index.md) e [talismani](../talismani/index.md).",
-     "- **Non si vendono:** armi, armature, ticket mostri, ticket sfida, Box di gilda e consumabili.",
+     "- **Non si vendono:** armi, armature (ma si [riciclano](#riciclare-armi-e-armature)), ticket mostri, ticket sfida, Box di gilda e consumabili.",
      f"- **Prezzo massimo:** nessun oggetto si vende a più di **{num(max(list(VENDI.values()) + list(VENDI_GEMMA.values()) + list(VENDI_AMU.values())))} zenny**.",
      "- Gemme e talismani **non si vendono mentre sono equipaggiati o incastonati**.", "",
      "| Cosa vendi | Dove trovi i prezzi |", "|---|---|",
@@ -1154,6 +1154,14 @@ s = ["# Mercato", "",
      "| Gioielli, Stoffa sinistra, Spazzatura | [Gioielli, box e ticket](../oggetti/gioielli-box-ticket.md) |",
      "| Gemme | [Gemme](../gemme/index.md) (colonna Vendita) |",
      "| Talismani | [Talismani](../talismani/index.md) (colonna Vendita) |", "",
+     "## Riciclare armi e armature", "",
+     "Il bottone ♻️ **Ricicla** serve per le armi e le armature che non ti servono (per esempio un pezzo fatto due volte per sbaglio). "
+     "Scegli **Armi** o **Armature**, poi il pezzo: la scheda mostra cosa *Ti torna*, e **Ricicla 1** lo ricicla.", "",
+     "- Ti torna il **75%** dei materiali e degli zenny che il pezzo è costato al Fabbro, **compresi i gradi da cui l'hai migliorato** (un grado III conta anche il I e il II). Ogni materiale e gli zenny sono arrotondati per difetto.",
+     "- Il pezzo che **indossi** non si ricicla; le altre copie dello stesso pezzo sì.",
+     "- Gemme e talismani non si riciclano: si vendono.", "",
+     "Esempio: l'**Elmo Giaprey II** è costato il grado I più il passaggio al II; riciclandolo tornano 21 Giaprey: Scaglia, 3 Giaprey: Pelle e 11.625 zenny. "
+     "I costi di ogni pezzo sono nelle pagine delle [armi](../armi/index.md) e delle [armature](../armature/index.md).", "",
      "## Convertire i ticket", "",
      "Il bottone 🔄 **Converti ticket** mostra i **vecchi ticket di un solo mostro** che hai (fino alla 0.10.7) e cosa ricevi. "
      "**Converti tutti** li cambia insieme, gratis e uno per uno, nel [ticket mostri](../oggetti/gioielli-box-ticket.md#ticket-mostri) del loro grado "
