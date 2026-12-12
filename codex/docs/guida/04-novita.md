@@ -16,7 +16,7 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 ### Abilità
 
-- **Tutto per tutto** più debole: il colpo fa danno x (0,3 x stamina consumata) x il valore dell'abilità (x0,9 / x1 / x1,1), invece di danno x stamina consumata x il valore. Con 10 stamina e l'abilità al livello 2 il colpo passa da x10 a x3
+- **Tutto per tutto** più debole: il colpo fa danno x (0,5 x stamina consumata) x il valore dell'abilità (x0,9 / x1 / x1,1), invece di danno x stamina consumata x il valore. Con 10 stamina e l'abilità al livello 2 il colpo passa da x10 a x5
 
 ### Ticket mostro
 
