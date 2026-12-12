@@ -8,7 +8,7 @@ Ogni cacciatore sale di livello, crea armi e armature, manda il suo Palico in sp
 Nel canale della caccia c'è un messaggio fisso, la **Bacheca della Gilda**, con i bottoni **Fabbro**, **Profilo**, **Market**,
 **Spedizione**, **Manichino**, **Villaggio** ed **Evoca**: aprono gli stessi menu dei [comandi](02-comandi.md).
 
-Sotto la bacheca c'è la **Cassetta delle lettere**: elenca chi ha il Palico tornato dalla spedizione. Il bottone **Riscatta** consegna il bottino; dopo, il tasto 🔁 **Rimanda a &lt;luogo&gt;** rimanda subito il Palico nello stesso posto.
+Sotto la bacheca c'è la **Cassetta delle lettere**: elenca chi ha il Palico tornato dalla spedizione. Il bottone **Riscatta** consegna il bottino; dopo, il tasto 🔁 **Rimanda a &lt;luogo&gt;** rimanda subito il Palico nello stesso posto. Nella Cassetta compare anche l'ultima consegna di **Miniera** e **Fattoria** (una riga sola): i materiali sono già nel tuo inventario, e il bottone 📦 **La mia consegna** ti mostra cosa hai ricevuto. Dettagli nel [Villaggio](../villaggio/index.md#consegne-di-miniera-e-fattoria).
 
 Tutti i menu funzionano allo stesso modo: scegli da una tendina, si apre la scheda dell'oggetto con i bottoni d'azione e l'esito compare nella scheda.
 In basso ci sono sempre **Indietro**, **Avanti**, **Annulla** e **Chiudi**.

@@ -2,7 +2,15 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
-## Versione 0.10.6
+## Versione 0.10.8
+
+### Villaggio
+
+- **Miniera** e **Fattoria** consegnano più spesso: la Fattoria ogni 15 mostri uccisi (prima 33), la Miniera ogni 25 (prima 50). Se cadono sullo stesso mostro arrivano insieme in un'unica consegna
+- Ogni consegna dà da 1 a 2 materiali al livello 1 dell'edificio, e ogni livello in più alza di 1 sia il minimo che il massimo (livello 3: da 3 a 4)
+- Nella **Cassetta delle lettere** la consegna occupa una riga sola invece di un nome per giocatore. Il bottone 📦 **La mia consegna** mostra solo a te cosa hai ricevuto. I materiali arrivano comunque da soli nell'inventario, anche a chi non è presente
+
+## Versione 0.10.7
 
 ### Evocazione
 
@@ -10,7 +18,33 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 ### Armi
 
+- **Lancia**: il 1° e il 2° colpo del ciclo fanno x1,4 (prima x1,5); il 3° resta x2,0
 - **Ramo Osso**: l'attacco sale a ogni grado. Prima andava da 1,00 a 1,06 e Ferro I (1,10) lo superava già, ora è 1,00 / 1,02 / 1,06 / 1,09 / 1,12 / 1,17 dal grado I al VI
+
+### Ricerca
+
+- La **Ricerca** dava troppa esperienza: usava ancora la formula della 0.9, che cresce con il livello (al livello 300 dava circa 7 volte l'esperienza dell'uccisione). Ora dà l'esperienza dell'uccisione del mostro, come chi lo caccia, più quella di 2 colpi di stamina
+
+### Backup
+
+- Ogni backup notturno può essere copiato anche su un disco USB e caricato, cifrato, su Google Drive, così i dati non stanno solo sulla scheda del Raspberry
+
+### Esperienza
+
+- L'esperienza di ogni colpo non dipende più dai danni fatti, ma solo dal tuo attacco e dall'attacco dell'arma: la classe dell'arma (combo, primo colpo, difesa ignorata), le abilità e i critici non contano più. A pari livello e arma ogni classe dà la stessa esperienza, così conviene scegliere l'arma che aiuta di più la squadra
+- Prima chi infliggeva più danni prendeva più esperienza: per esempio la Lancia col primo colpo (+30% e difesa quasi tutta ignorata) o la Balestra pesante
+
+### Livelli
+
+- Quando sali di livello vedi cosa ti dà: attacco, vita e stamina nuovi, e cosa si sblocca (luoghi delle spedizioni, oggetti del Market, oggetti di Fattoria e Miniera, amuleti e gemme del Fabbro, bonus delle spedizioni ogni 50 livelli e dello scalco ogni 100)
+
+### Villaggio
+
+- Quando **Miniera** o **Fattoria** consegnano i materiali, cosa ha ricevuto ognuno resta scritto nella **Cassetta delle lettere**, in alto nel canale, finché non arriva la consegna successiva (della Miniera o della Fattoria). Prima c'era solo un messaggio nel canale, senza dire cosa si era ricevuto
+
+### Profilo
+
+- Nuovo bottone 📤 **Esporta per la Forgia**: ti manda (solo a te) un file con il tuo equipaggiamento e il tuo inventario. Importalo nella Forgia del sito per vedere cosa puoi creare o migliorare e cosa ti manca
 
 ## Versione 0.10.5
 
