@@ -258,6 +258,8 @@ textarea.code{min-height:96px;word-break:break-all}
 .ibadge.ok{background:#1f3a1c;color:#9be08a}.ibadge.no{background:#3a2216;color:#ffb08a}.ibadge.lk{background:#2a2620;color:var(--muted)}.ibadge.own{background:#1d2c3a;color:#9cc8f0}
 .bcard .mats li.ko b{color:#ff8a6b}.bcard .mats li.okm b{color:#9be08a}
 .isub{font-size:13px;color:var(--dim);margin-top:2px}
+.icod{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.icod input{flex:1;min-width:200px;text-transform:uppercase;font-family:ui-monospace,monospace;letter-spacing:.06em}
+.dsep{border:0;border-top:1px solid var(--line);margin:16px 0 12px}
 .imore{display:block;margin:12px auto}
 </style>
 </head>
@@ -351,6 +353,7 @@ textarea.code{min-height:96px;word-break:break-all}
       <h2 id="ih"><svg class="ic"><use href="#i-import"></use></svg>Il mio cacciatore<small id="iData"></small></h2>
       <div class="ibar">
         <button class="btn pri" id="iImporta" type="button"><svg class="ic"><use href="#i-import"></use></svg>Importa dal bot</button>
+        <button class="btn" id="iAggiorna" type="button" hidden>Aggiorna dal bot</button>
         <button class="btn" id="iApplica" type="button">Carica il mio equipaggiamento</button>
         <button class="btn" id="iDimentica" type="button">Dimentica i dati</button>
         <a class="btn" href="#" style="margin-left:auto">&#8592; Torna alla Forgia</a>
@@ -486,13 +489,17 @@ textarea.code{min-height:96px;word-break:break-all}
   <form method="dialog" class="dlg">
     <div class="dlg-h"><svg class="ic"><use href="#i-import"></use></svg><h2 id="impT">Importa il tuo cacciatore</h2><button class="x" value="cancel" aria-label="Chiudi"><svg class="ic"><use href="#i-x"></use></svg></button></div>
     <div class="dlg-b">
-      <p>Nel bot apri il <b>Profilo</b> e premi <b>📤 Esporta per la Forgia</b>: ricevi in privato il file <code>forgia-nome.json</code>. Caricalo qui, oppure incollane il testo.</p>
+      <p><b>Con il codice (consigliato).</b> Nel bot apri il <b>Profilo</b> e premi <b>🔗 Collega la Forgia</b>: ricevi in privato un codice personale (o direttamente il link). Scrivilo qui: la Forgia scaricherà i tuoi dati aggiornati ogni volta che la apri.</p>
+      <div class="icod"><input class="txt" id="impCodice" placeholder="ALMA-XXXX-XXXX-XXXX" autocomplete="off" spellcheck="false" aria-label="Codice dal bot" maxlength="40"><button class="btn pri" type="button" id="impCollega">Collega</button></div>
+      <p class="hint">Il codice è solo tuo: chi lo ha vede il tuo inventario. Se lo hai condiviso per sbaglio, premi <b>Nuovo codice</b> nel bot e il vecchio smette di funzionare.</p>
+      <hr class="dsep">
+      <p><b>Con il file.</b> Nel <b>Profilo</b> premi <b>📤 Esporta per la Forgia</b>: ricevi in privato il file <code>forgia-nome.json</code>. Caricalo qui, oppure incollane il testo.</p>
       <label>File del bot<input type="file" id="impFile" accept=".json,application/json"></label>
       <label style="margin-top:10px;display:block">…oppure incolla il testo<textarea class="txt code" id="impTesto" placeholder='{"formato": "alma-forgia", …}'></textarea></label>
       <p class="err" id="impGErr"></p>
-      <p class="hint">I dati restano solo in questo browser: non vengono inviati al sito né alla Bacheca.</p>
+      <p class="hint">I dati restano solo in questo browser e non vanno alla Bacheca. Con il codice, la Forgia li chiede al bot ogni volta che la apri.</p>
     </div>
-    <div class="dlg-f"><button class="btn" value="cancel">Annulla</button><button class="btn pri" type="button" id="impGOk">Importa</button></div>
+    <div class="dlg-f"><button class="btn" value="cancel">Annulla</button><button class="btn" type="button" id="impGOk">Importa il file</button></div>
   </form>
 </dialog>
 <dialog id="expDlg" aria-labelledby="expT">
@@ -1011,10 +1018,10 @@ function candidati(cat,modo){
 }
 let iLimite=40;
 function mostraInventario(){
-  const c=$('iCorpo');$('iApplica').disabled=$('iDimentica').disabled=!GIOC;
+  const c=$('iCorpo');$('iApplica').disabled=!GIOC;$('iDimentica').disabled=!GIOC&&!codice();$('iAggiorna').hidden=!codice();
   if(!GIOC){$('iData').textContent='';c.innerHTML=`<div class="bempty"><p>Importa il tuo cacciatore per vedere cosa puoi <b>creare o migliorare</b> con i materiali che hai, e cosa ti manca.</p>
-    <p>Nel bot: <b>Profilo</b> → <b>📤 Esporta per la Forgia</b>. Ricevi in privato un file da caricare qui con <b>Importa dal bot</b>.</p></div>`;return}
-  const ed=/^(\d{4})-(\d\d)-(\d\d)T(\d\d:\d\d)/.exec(GIOC.esportato);$('iData').textContent=(ed?'esportato il '+ed[3]+'/'+ed[2]+'/'+ed[1]+' alle '+ed[4]:'')+(GIOC.bot?' · bot '+GIOC.bot:'');
+    <p>Nel bot: <b>Profilo</b> → <b>🔗 Collega la Forgia</b>. Ricevi in privato un codice personale (o il link diretto) da scrivere qui con <b>Importa dal bot</b>; in alternativa <b>📤 Esporta per la Forgia</b> ti dà un file da caricare.</p></div>`;return}
+  const ed=/^(\d{4})-(\d\d)-(\d\d)T(\d\d:\d\d)/.exec(GIOC.esportato);$('iData').textContent=(codice()?'collegato al bot · dati del ':'esportato il ')+(ed?ed[3]+'/'+ed[2]+'/'+ed[1]+' alle '+ed[4]:'')+(GIOC.bot?' · bot '+GIOC.bot:'');
   const nMat=Object.keys(GIOC.materiali).length,nArmi=Object.keys(GIOC.armi).length,nArm=Object.keys(GIOC.armature).length;
   const cat=c.dataset.cat||'weapon',modo=c.dataset.modo||'next',q=(c.dataset.q||'').toLowerCase();
   let h=`<div class="ihead"><span>Cacciatore <b>${esc(GIOC.nome)}</b></span><span>Livello <b>${GIOC.livello}</b></span><span>Zenny <b>${GIOC.zenny.toLocaleString('it-IT')}</b></span>
@@ -1058,21 +1065,51 @@ function applicaGiocatore(){
   state.lv=GIOC.livello;$('setName').value=GIOC.nome;
   location.hash='';render();toast(salt.length?'Equipaggiamento caricato (alcuni pezzi non esistono più)':'Equipaggiamento caricato');
 }
-$('iImporta').onclick=()=>{$('impGErr').textContent='';$('impTesto').value='';$('impFile').value='';apriDlg($('importDlg'))};
+$('iImporta').onclick=()=>{$('impGErr').textContent='';$('impTesto').value='';$('impFile').value='';$('impCodice').value=codice();apriDlg($('importDlg'))};
 $('impFile').onchange=e=>{const f=e.target.files[0];if(!f)return;if(f.size>2e6){$('impGErr').textContent='File troppo grande.';return}
   const fr=new FileReader();fr.onload=()=>{$('impTesto').value=fr.result};fr.readAsText(f)};
 $('impGOk').onclick=()=>{const r=leggiGiocatore($('impTesto').value.trim());if(r.err){$('impGErr').textContent=r.err;return}
   GIOC=r.d;try{localStorage.setItem(GK,JSON.stringify(GIOC))}catch(e){}
   $('importDlg').close();iLimite=40;mostraInventario();render();toast('Cacciatore importato')};
 $('iApplica').onclick=applicaGiocatore;
-$('iDimentica').onclick=()=>{GIOC=null;try{localStorage.removeItem(GK)}catch(e){};mostraInventario();render();toast('Dati del cacciatore eliminati da questo browser')};
+$('iDimentica').onclick=()=>{GIOC=null;try{localStorage.removeItem(GK);localStorage.removeItem(CK)}catch(e){};mostraInventario();render();toast('Dati del cacciatore eliminati da questo browser')};
 function vista(){
-  const b=location.hash==='#bacheca',inv=location.hash==='#inventario';
+  const b=location.hash==='#bacheca',inv=location.hash.startsWith('#inventario');
+  if(inv&&location.hash!=='#inventario'){const m=/[?&]c=([^&]*)/.exec(location.hash);history.replaceState(null,'',location.pathname+location.search+'#inventario');
+    if(m){let c='';try{c=decodeURIComponent(m[1])}catch(e){}if(c)collega(c,false)}}
   $('bacheca').hidden=!b;$('inventario').hidden=!inv;document.querySelector('.grid').hidden=b||inv;$('foot').hidden=b||inv;
   if(inv){mostraInventario();window.scrollTo(0,0)}
   if(b){if(!$('bCodice').value)$('bCodice').value=codiceBuild(),controllaCodice(true);caricaBacheca();window.scrollTo(0,0)}
 }
-window.addEventListener('hashchange',vista);vista();
+window.addEventListener('hashchange',vista);
+/* ===== collegamento al bot con il codice personale ===== */
+const CK='forgia-codice',API_G='/forgia/api/giocatore';
+const codice=()=>{try{return localStorage.getItem(CK)||''}catch(e){return ''}};
+const pulisciCod=t=>String(t||'').toUpperCase().replace(/[\s ]+/g,'').slice(0,40);
+let collegaIn=false;
+async function collega(cod,silenzioso){
+  cod=pulisciCod(cod);const err=m=>{if(silenzioso)return;$('impGErr').textContent=m;if(!$('importDlg').open)toast(m)};
+  if(!/^[A-Z0-9-]{8,40}$/.test(cod))return err('Il codice non sembra giusto: copialo dal messaggio del bot (lettere, numeri e trattini).');
+  if(collegaIn)return;collegaIn=true;$('impCollega').disabled=$('iAggiorna').disabled=true;
+  try{
+    let r;try{r=await fetch(API_G,{headers:{'X-Codice':cod},cache:'no-store',credentials:'omit'})}catch(e){return err('Nessuna connessione con il sito: riprova tra poco.')}
+    const t=await r.text();let msg='';try{msg=(JSON.parse(t)||{}).errore||''}catch(e){}
+    if(r.status===404||r.status===400){if(cod===codice()){try{localStorage.removeItem(CK)}catch(e){}mostraInventario()}
+      return err(msg||'Codice non valido o rigenerato: chiedine uno nuovo dal Profilo del bot.')}
+    if(r.status===429)return err(msg||'Troppi tentativi, riprova tra qualche minuto.');
+    if(!r.ok)return err(r.status===503&&msg?msg:'Il bot non risponde, riprova più tardi o usa il file.');
+    const g=leggiGiocatore(t);if(g.err)return err(g.err);
+    GIOC=g.d;try{localStorage.setItem(GK,JSON.stringify(GIOC));localStorage.setItem(CK,cod)}catch(e){}
+    if($('importDlg').open)$('importDlg').close();
+    if(!$('inventario').hidden){mostraInventario()}render();
+    if(!silenzioso)toast('Cacciatore collegato: dati aggiornati');
+  }finally{collegaIn=false;$('impCollega').disabled=$('iAggiorna').disabled=false}
+}
+$('impCollega').onclick=()=>{$('impGErr').textContent='';collega($('impCodice').value,false)};
+$('impCodice').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();$('impCollega').click()}};
+$('iAggiorna').onclick=()=>collega(codice(),false);
+if(codice()&&location.protocol!=='file:')collega(codice(),true);
+vista();
 /* ===== filtri di ricerca ===== */
 const FK='forgia-filtri',ARM=['head','chest','arms','waist','legs'];
 const F={tier:[],ab:'',def:0,slot:0,z:0,cl:'',disp:''};

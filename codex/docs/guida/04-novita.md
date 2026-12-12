@@ -10,6 +10,12 @@ Le note delle ultime versioni del bot, dalla più recente.
 - Ogni consegna dà da 1 a 2 materiali al livello 1 dell'edificio, e ogni livello in più alza di 1 sia il minimo che il massimo (livello 3: da 3 a 4)
 - Nella **Cassetta delle lettere** la consegna occupa una riga sola invece di un nome per giocatore. Il bottone 📦 **La mia consegna** mostra solo a te cosa hai ricevuto. I materiali arrivano comunque da soli nell'inventario, anche a chi non è presente
 
+### Forgia
+
+- Nel **Profilo** il bottone 🔗 **Collega la Forgia** ti dà un codice personale e un link: aperto il link, la Forgia del sito legge da sola il tuo inventario ogni volta che la apri, senza caricare il file
+- Il codice lo vedi solo tu e il bot non lo conserva: se lo perdi o finisce in giro premi **Nuovo codice** e quello di prima smette di funzionare. Chi ha il codice vede il tuo inventario ma non può cambiarlo
+- Il bottone 📤 **Esporta per la Forgia** con il file resta
+
 ## Versione 0.10.7
 
 ### Evocazione
