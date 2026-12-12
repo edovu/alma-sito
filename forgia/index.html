@@ -1097,7 +1097,7 @@ async function collega(cod,silenzioso){
     if(r.status===404||r.status===400){if(cod===codice()){try{localStorage.removeItem(CK)}catch(e){}mostraInventario()}
       return err(msg||'Codice non valido o rigenerato: chiedine uno nuovo dal Profilo del bot.')}
     if(r.status===429)return err(msg||'Troppi tentativi, riprova tra qualche minuto.');
-    if(!r.ok)return err('Il bot non risponde, riprova più tardi o usa il file.');
+    if(!r.ok)return err(r.status===503&&msg?msg:'Il bot non risponde, riprova più tardi o usa il file.');
     const g=leggiGiocatore(t);if(g.err)return err(g.err);
     GIOC=g.d;try{localStorage.setItem(GK,JSON.stringify(GIOC));localStorage.setItem(CK,cod)}catch(e){}
     if($('importDlg').open)$('importDlg').close();
