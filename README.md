@@ -5,6 +5,7 @@
 | `/` | homepage (`index.html`) |
 | `/forgia/` | Forgia di Gemma, simulatore di set (file unico con i dati) |
 | `/forgia/#bacheca` | Bacheca della Forgia: build condivise dai giocatori (servizio `_pi/bacheca.py`) |
+| `/forgia/#inventario` | Il mio cacciatore: i dati del giocatore, chiesti al bot con il codice personale (`/forgia/api/giocatore`) |
 | `/wiki/` | Codex di Alma: **pagine pubblicate**, costruite in automatico da `codex/` |
 | `codex/` | sorgenti del Codex (Markdown): **qui si modifica** |
 | `strumenti/` | lo script che genera le pagine del Codex dal database |
@@ -14,7 +15,7 @@
 
 ## Modificare il Codex
 
-Ogni pagina del Codex ha in alto a destra l'icona della **matita**: apre la pagina su GitHub, già pronta da modificare.
+Le pagine stanno in `codex/docs/`: aprile su GitHub e modificale con la matita.
 Dopo il salvataggio ("Commit changes"), GitHub ricostruisce il Codex da solo in un paio di minuti (scheda **Actions**)
 e il Pi lo pubblica al prossimo `git pull`.
 
@@ -55,3 +56,18 @@ Moderazione: ognuno può eliminare le build pubblicate dal proprio browser. Per 
 sudo python3 /var/www/alma/_pi/bacheca.py lista                       # ultime 50 (id | data | utente | nome | arma)
 sudo python3 /var/www/alma/_pi/bacheca.py elimina 12                    # toglie la build con id 12
 ```
+
+## Il mio cacciatore: collegamento al bot
+
+La Forgia chiede i dati del giocatore a `GET /forgia/api/giocatore`, con il codice personale nell'intestazione
+`X-Codice` (il codice si ottiene nel bot: **Profilo → 🔗 Collega la Forgia**). nginx inoltra la richiesta al bot,
+che ascolta solo in locale sulla porta **8091** e risponde con lo stesso JSON del file "Esporta per la Forgia"
+(formato `alma-forgia` v1). Il codice non passa mai nell'indirizzo, quindi non finisce nei log.
+
+Dopo un `git pull` che cambia `_pi/nginx-alma.conf`:
+
+```bash
+sudo cp /var/www/alma/_pi/nginx-alma.conf /etc/nginx/sites-available/alma && sudo nginx -t && sudo systemctl reload nginx
+```
+
+Se il bot è spento la Forgia mostra "Il bot non risponde" e si può sempre usare il file.
