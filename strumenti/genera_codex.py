@@ -1149,12 +1149,12 @@ write("mercato/index.md", "\n".join(s))
 # ---------------------------------------------------------------- villaggio + achievement
 import csv
 EDIFICI = ["Capo", "Fabbro", "Barriere", "Miniera", "Fattoria", "Esca"]
-EFFETTI_EDIFICI = {  # dal codice del bot 0.10.4
+EFFETTI_EDIFICI = {  # dal codice del bot 0.10.8
     "Capo": "Nessun altro edificio può superare il suo livello. Dal livello 1 attiva i **raid** al villaggio; più è alto, più vita ha il mostro del raid.",
     "Fabbro": "Ogni livello aumenta di 1 il danno che ogni difensore fa al mostro del raid.",
     "Barriere": "Ogni livello allunga il raid di 2 minuti (la base è 1 ora), così c'è più tempo per difendersi.",
-    "Miniera": "Ogni 50 mostri uccisi dalla Gilda distribuisce **minerali** a tutti i cacciatori: da 1 fino al livello della Miniera per giocatore.",
-    "Fattoria": "Ogni 33 mostri uccisi dalla Gilda distribuisce **piante, semi e insetti** a tutti i cacciatori: da 1 fino al livello della Fattoria per giocatore.",
+    "Miniera": "Ogni **25 mostri** uccisi dalla Gilda consegna a ogni cacciatore registrato (anche se non è presente) un **minerale o oggetto gacha** a caso tra quelli sbloccati dal suo livello: da **L a L+1** pezzi, con L il livello della Miniera (livello 1: 1-2, livello 3: 3-4). Al livello 0 non consegna niente.",
+    "Fattoria": "Ogni **15 mostri** uccisi dalla Gilda consegna a ogni cacciatore registrato (anche se non è presente) una **pianta, un seme o un insetto** a caso tra quelli sbloccati dal suo livello: da **L a L+1** pezzi, con L il livello della Fattoria (livello 1: 1-2, livello 3: 3-4). Al livello 0 non consegna niente.",
     "Esca": "Non ha livelli: si costruiscono **esche**, fino a **10 pronte**. Se un raid non viene respinto, il mostro si avventa su un'esca: l'attacco è parato del tutto e l'esca viene distrutta.",
 }
 req = collections.defaultdict(lambda: collections.defaultdict(list))
@@ -1186,7 +1186,12 @@ s = ["# Villaggio", "",
      "- Quando tutti i materiali sono stati donati, l'edificio è pronto dopo **2 ore**. Si costruisce **un edificio alla volta**.",
      "- Un edificio costruito **non torna mai al livello 0**: un raid perso lo può far scendere al massimo fino al livello 1.",
      "- L'**Esca** fa eccezione: costo fisso e basso, pronta subito, senza limite per giocatore (basta uno), anche mentre un altro edificio è in costruzione e qualunque sia il livello del Capo.",
-     "- I materiali richiesti seguono la crescita della gilda: i primi livelli chiedono materiali comuni dei primi cicli, gli ultimi materiali rari dei cicli avanzati.", "",
+     "- I materiali richiesti seguono la crescita della gilda: i primi livelli chiedono materiali comuni dei primi cicli, gli ultimi materiali rari dei cicli avanzati.",
+     "", "## Consegne di Miniera e Fattoria", "",
+     "- La **Fattoria** consegna ogni **15** mostri uccisi dalla Gilda, la **Miniera** ogni **25**. Ogni 75 mostri cadono sulla stessa uccisione e arrivano in **un'unica consegna**.",
+     "- Ogni cacciatore registrato riceve un materiale a caso tra quelli raccolti **sbloccati dal suo livello**, anche se non è presente: da **L a L+1** pezzi, dove L è il livello dell'edificio (livello 1: 1-2, livello 2: 2-3, livello 3: 3-4). Al livello 0 l'edificio non consegna niente.",
+     "- I materiali vanno **da soli nell'inventario**: non c'è niente da riscattare.",
+     "- Nella **Cassetta delle lettere** la consegna è una riga sola (es. «🌾 Fattoria (livello 2) del Villaggio — Consegna 3 minuti fa a 12 cacciatori») e resta finché non arriva la consegna successiva. Il bottone 📦 **La mia consegna** mostra solo a te cosa hai ricevuto.", "",
      "## Raid", "",
      "Con il Capo almeno al livello 1, ogni tanto un mostro **attacca il villaggio**: tra le **7 e le 23**, da 5 a 8 ore dopo la fine del raid precedente, "
      "e solo se qualcuno ha attaccato o fatto una ricerca negli ultimi 15 minuti. Se la pausa finisce di notte, il raid parte la mattina, subito dopo il primo mostro ucciso.", "",
