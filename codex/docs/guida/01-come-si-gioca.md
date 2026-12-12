@@ -21,7 +21,7 @@ Le risposte del bot sono visibili **solo a te** e si cancellano dopo 5 minuti.
     - **Attacca**: un clic è un attacco.
     - **Oggetti**: usa i [consumabili](../oggetti/consumabili.md) comprati al Market.
     - **Segnala**: tagga il ruolo della caccia, una volta per mostro.
-    - **Ricerca**: si attiva quando il mostro muore, **solo per chi non l'ha attaccato**. Dà esperienza, zenny e qualche materiale, una volta per mostro.
+    - **Ricerca**: si attiva quando il mostro muore, **solo per chi non l'ha attaccato**. Dà l'esperienza dell'uccisione più quella di 2 colpi di stamina, zenny e qualche materiale, una volta per mostro.
 
 ### Stamina e vita
 
@@ -40,7 +40,7 @@ Le risposte del bot sono visibili **solo a te** e si cancellano dopo 5 minuti.
 
 Quando il mostro muore, chi l'ha colpito riceve:
 
-- **esperienza**, in base al danno fatto;
+- l'**esperienza dell'uccisione**, uguale per tutti (chi è molto sotto il livello del mostro ne prende meno: vedi [Esperienza e livelli](../profilo/index.md#esperienza-e-livelli));
 - **zenny**;
 - i **materiali** del mostro: comune, non comune e raro si tirano ognuno a parte, e nei cicli alti possono uscire più volte (vedi le [probabilità per ciclo](../mostri/index.md#rarita-dei-materiali-per-ciclo)).
 

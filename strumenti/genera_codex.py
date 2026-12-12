@@ -1308,9 +1308,10 @@ Ogni attacco costa 1 stamina, qualunque sia l'arma; il primo attacco con un'arma
 
 ## Esperienza e livelli
 
-- **In caccia**, ogni attacco dà esperienza in proporzione alla vita tolta al mostro: chi fa più danni ne prende di più.
-- **Quando il mostro muore**, tutti quelli che l'hanno colpito ricevono l'esperienza dell'uccisione (la stessa per tutti).
-- Il bottone **Ricerca**, al posto dell'attacco, dà un'esperienza fissa più quella dell'uccisione.
+- **In caccia**, ogni colpo dà esperienza in base al **tuo attacco** e all'**attacco dell'arma**: classe dell'arma, abilità e critici non contano, così a pari livello e arma ogni classe dà la stessa esperienza.
+- **Quando il mostro muore**, tutti quelli che l'hanno colpito ricevono l'esperienza dell'uccisione, la stessa per tutti. Se qualcuno ha rotto la [testa](../guida/03-stati-e-danni.md#parti-del-mostro), il bonus si aggiunge dopo.
+- **Limite per chi è molto sotto il livello del mostro:** l'esperienza dell'uccisione è al massimo quella di un mostro adatto al tuo livello **+20%** (e almeno 30 punti). Prende tutto chi è almeno a circa l'**83%** del livello consigliato del mostro (lo trovi nella sua pagina); per esempio, sul mostro 50 un livello 3 prende 72 punti invece di 1.593, un livello 10 ne prende 275, un livello 35 tutti i 1.593. Vale solo per i mostri della caccia; il messaggio di vittoria mostra l'esperienza piena e avvisa se qualcuno ne ha presa meno.
+- Il bottone **Ricerca**, al posto dell'attacco, dà l'esperienza dell'uccisione (con lo stesso limite) più quella di 2 colpi di stamina.
 - {ab_link(54)} aumenta l'esperienza guadagnata.
 - Il livello massimo è {MAXLV}.
 
