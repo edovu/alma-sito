@@ -10,7 +10,7 @@
 | Livello consigliato | 16 (ciclo 1) |
 | Vita al ciclo 1 | 318 |
 | Materiali | Piuma<br>Maschera<br>Gemma |
-| Ticket mostro | Box di gilda bronzo |
+| Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Re Shakalaka](../armature/set-re-shakalaka.md) |
 
 </div>

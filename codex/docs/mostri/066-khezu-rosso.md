@@ -10,7 +10,7 @@
 | Livello consigliato | 54 (ciclo 1) |
 | Vita al ciclo 1 | 1.185 |
 | Materiali | Fluido<br>Pelle<br>Gemma |
-| Ticket mostro | Box di gilda platino |
+| Ticket | [Ticket mostri 61-80](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Khezu rosso](../armature/set-khezu-rosso.md) |
 
 </div>

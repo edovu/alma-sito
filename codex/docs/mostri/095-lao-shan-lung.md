@@ -10,7 +10,7 @@
 | Livello consigliato | 76 (ciclo 1) |
 | Vita al ciclo 1 | 2.242 |
 | Materiali | Guscio<br>Roccia<br>Gemma |
-| Ticket mostro | Box di gilda diamante |
+| Ticket | [Ticket mostri 81-100](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) |
 
 </div>

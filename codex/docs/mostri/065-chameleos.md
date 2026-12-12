@@ -10,7 +10,7 @@
 | Livello consigliato | 53 (ciclo 1) |
 | Vita al ciclo 1 | 1.166 |
 | Materiali | Pelle<br>Coda<br>Gemma |
-| Ticket mostro | Box di gilda platino |
+| Ticket | [Ticket mostri 61-80](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Chameleos](../armature/set-chameleos.md) |
 
 </div>

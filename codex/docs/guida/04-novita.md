@@ -10,6 +10,13 @@ Le note delle ultime versioni del bot, dalla più recente.
 - Ogni consegna dà da 1 a 2 materiali al livello 1 dell'edificio, e ogni livello in più alza di 1 sia il minimo che il massimo (livello 3: da 3 a 4)
 - Nella **Cassetta delle lettere** la consegna occupa una riga sola invece di un nome per giocatore. Il bottone 📦 **La mia consegna** mostra solo a te cosa hai ricevuto. I materiali arrivano comunque da soli nell'inventario, anche a chi non è presente
 
+### Ticket mostro
+
+- I ticket ora sono per gradi di mostri: **Ticket mostri 1-20**, **21-40**, **41-60**, **61-80** e **81-100**. Con un ticket evochi il mostro che vuoi del suo grado, fino al record della Gilda: se il record è il mostro 10 del ciclo 2, il mostro 11 si evoca solo al ciclo 1
+- Dai mostri sconfitti e dai **Box di gilda** arrivano solo i nuovi ticket del grado
+- Al 🛒 **Market** il bottone 🔄 **Converti ticket** cambia tutti i ticket di un solo mostro che hai nel ticket del loro grado, uno per uno (Teostra, il mostro 55, diventa un Ticket mostri 41-60). Finché non li converti continuano a evocare il loro mostro
+- **/evoca** ha l'opzione **mostro** per scegliere il numero del mostro da evocare
+
 ### Forgia
 
 - Nel **Profilo** il bottone 🔗 **Collega la Forgia** ti dà un codice personale e un link: aperto il link, la Forgia del sito legge da sola il tuo inventario ogni volta che la apri, senza caricare il file

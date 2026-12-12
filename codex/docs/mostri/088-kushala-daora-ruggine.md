@@ -10,7 +10,7 @@
 | Livello consigliato | 71 (ciclo 1) |
 | Vita al ciclo 1 | 2.047 |
 | Materiali | Scaglia<br>Piastra<br>Gemma |
-| Ticket mostro | Box di gilda diamante |
+| Ticket | [Ticket mostri 81-100](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) |
 
 </div>

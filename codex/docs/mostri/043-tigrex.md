@@ -10,7 +10,7 @@
 | Livello consigliato | 36 (ciclo 1) |
 | Vita al ciclo 1 | 777 |
 | Materiali | Scaglia<br>Zanna<br>Gemma |
-| Ticket mostro | Box di gilda oro |
+| Ticket | [Ticket mostri 41-60](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Tigrex](../armature/set-tigrex.md) |
 
 </div>

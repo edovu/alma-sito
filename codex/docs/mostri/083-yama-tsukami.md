@@ -10,7 +10,7 @@
 | Livello consigliato | 67 (ciclo 1) |
 | Vita al ciclo 1 | 1.912 |
 | Materiali | Tentacolo<br>Radice<br>Gemma |
-| Ticket mostro | Box di gilda diamante |
+| Ticket | [Ticket mostri 81-100](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Yama Tsukami](../armature/set-yama-tsukami.md) |
 
 </div>

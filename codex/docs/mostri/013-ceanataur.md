@@ -10,7 +10,7 @@
 | Livello consigliato | 11 (ciclo 1) |
 | Vita al ciclo 1 | 261 |
 | Materiali | Corazza<br>Zampa<br>Artiglio |
-| Ticket mostro | Box di gilda bronzo |
+| Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Pezzi Ceanataur](../armature/pezzi-ceanataur.md) |
 
 </div>

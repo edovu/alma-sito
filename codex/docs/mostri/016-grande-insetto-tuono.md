@@ -10,7 +10,7 @@
 | Livello consigliato | 14 (ciclo 1) |
 | Vita al ciclo 1 | 289 |
 | Materiali | Ala<br>Fluido<br>Nucleo tonante |
-| Ticket mostro | Box di gilda bronzo |
+| Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Insetto Tuono](../armature/set-insetto-tuono.md) |
 
 </div>

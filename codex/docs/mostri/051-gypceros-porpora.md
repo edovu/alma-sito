@@ -10,7 +10,7 @@
 | Livello consigliato | 42 (ciclo 1) |
 | Vita al ciclo 1 | 911 |
 | Materiali | Pelle<br>Cresta<br>Gemma |
-| Ticket mostro | Box di gilda oro |
+| Ticket | [Ticket mostri 41-60](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Gypceros porpora](../armature/set-gypceros-porpora.md) |
 
 </div>

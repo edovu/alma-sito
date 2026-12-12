@@ -139,11 +139,15 @@ for r in oggetti:
     if m and r["id"] <= 300:
         DROP[int(m.group(2))].append((m.group(3), r["nome"], r["id"]))
 # ticket mostro
-TICKET = {}
+# 0.10.8: un ticket per ogni gruppo di 20 mostri (1421-1425); i vecchi ticket di un mostro (1300 + grado) si convertono
+TICKET_GRADO = {r["id"]: r for r in oggetti if 1421 <= r["id"] <= 1425}
+BOX_DI = {}   # nome del ticket di grado -> box che lo contengono
 for r in oggetti:
-    m = re.match(r"(Box di gilda \w+) · fa comparire il mostro \(grado (\d+)\)", r["fonte"] or "")
-    if m:
-        TICKET[int(m.group(2))] = (r["nome"], m.group(1))
+    for m in re.finditer(r"contiene (\d) (Ticket mostri \d+-\d+)", r["fonte"] or ""):
+        BOX_DI.setdefault(m.group(2), []).append(r["nome"])
+def ticket_di(g):
+    a = (g - 1) // 20 * 20 + 1
+    return f"Ticket mostri {a}-{a + 19}"
 
 # materiale -> armi che lo usano
 USO_ARMI = collections.defaultdict(set)
@@ -321,7 +325,7 @@ for g, n in sorted(MOSTRI.items()):
                      ("Livello consigliato", f"{st[0]['livello_ideale']} (ciclo 1)"),
                      ("Vita al ciclo 1", num(st[0]["vita"])),
                      ("Materiali", "<br>".join(x[1].split(": ", 1)[-1] for x in mats)),
-                     ("Ticket mostro", TICKET[g][1] if g in TICKET else ""),
+                     ("Ticket", f"[{ticket_di(g)}](../oggetti/gioielli-box-ticket.md#ticket-mostri)"),
                      ("Armatura", "<br>".join(sets))]),
          f"Il **{n}** è il mostro di **grado {g}** su {len(MOSTRI)} della caccia. Al primo ciclo è adatto a cacciatori "
          f"intorno al livello {st[0]['livello_ideale']}; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo))."]
@@ -1090,22 +1094,28 @@ s = ["# Gioielli, box e ticket", "",
      table(["Oggetto", "Dal livello", "Dove si trova", "Serve per", "Vendita"],
            [(o["nome"], o["livello"] or "—", fonte(o), uso(o["id"]), vend(o["id"])) for o in gio]), "",
      "## Box di gilda", "",
-     "I Box di gilda si trovano nelle [spedizioni](../spedizioni/index.md). Aprendoli si ottiene un **ticket mostro** "
+     "I Box di gilda si trovano nelle [spedizioni](../spedizioni/index.md). Aprendoli si ottiene il **ticket mostri** del loro grado "
      "(il Box leggendario ne dà due) e a volte un [talismano casuale](../talismani/index.md#dai-box-di-gilda). I box non si possono vendere.", ""]
 righe = []
 for o in box:
-    m = re.search(r"contiene (2 )?ticket mostro gradi (\d+)-(\d+)", o["fonte"] or "")
-    cont = f"{'2 ticket' if m.group(1) else '1 ticket'} mostro, gradi {m.group(2)}–{m.group(3)}" if m else "—"
+    m = re.search(r"contiene (\d) (Ticket mostri \d+-\d+)", o["fonte"] or "")
+    cont = f"{m.group(1)} {m.group(2)}" if m else "—"
     sp = (o["fonte"] or "").split("Spedizione: ")[-1]
     righe.append((o["nome"], cont, ", ".join(LUOGO_LINK.get(x.strip(), x.strip()) for x in sp.split(","))))
 s += [table(["Box", "Contiene", "Spedizioni"], righe), "",
-      "## Ticket mostro", "",
-      "Un ticket mostro **fa comparire** il mostro indicato, così puoi cacciarlo quando vuoi per farmare i suoi materiali. "
-      "Ogni mostro ha il suo ticket; il grado del mostro decide in quale box si trova.", ""]
-gruppi = collections.OrderedDict()
-for g in sorted(TICKET):
-    gruppi.setdefault(TICKET[g][1], []).append(f"[{MOSTRI[g]}](../mostri/{MSLUG[g]}.md)")
-s += [table(["Box", "Ticket dei mostri"], [(b, ", ".join(v)) for b, v in gruppi.items()]), "",
+      "## Ticket mostri", "",
+      "Un ticket mostri **fa comparire** accanto alla caccia un mostro **a tua scelta** del suo gruppo di 20, così puoi cacciarlo quando vuoi per farmare i suoi materiali "
+      "(vedi [Il mostro evocato](../guida/01-come-si-gioca.md#il-mostro-evocato)). Si evocano solo i mostri già raggiunti dalla Gilda, fino al ciclo del suo record.", "",
+      "Chi colpisce un mostro della caccia che viene ucciso ha il **5%** di ricevere il ticket del suo grado; gli altri arrivano dai Box di gilda.", ""]
+righe = []
+for i, o in sorted(TICKET_GRADO.items()):
+    a, b = map(int, re.search(r"(\d+)-(\d+)", o["nome"]).groups())
+    righe.append((o["nome"], f"[{MOSTRI[a]}](../mostri/{MSLUG[a]}.md) … [{MOSTRI[b]}](../mostri/{MSLUG[b]}.md) (mostri {a}-{b})",
+                  ", ".join(BOX_DI.get(o["nome"], [])) or "—"))
+s += [table(["Ticket", "Evoca", "Nei box"], righe), "",
+      "### Vecchi ticket di un solo mostro", "",
+      "Fino alla 0.10.7 ogni mostro aveva il suo ticket (es. *Ticket mostro: Teostra*). Non si trovano più, ma chi li ha può ancora usarli per evocare il loro mostro. "
+      "Al 🛒 **Market** il bottone 🔄 **Converti ticket** li cambia **gratis**, uno per uno, nel ticket del loro grado: Teostra, il mostro 55, diventa un Ticket mostri 41-60.", "",
       "## Ticket sfida", "",
       f"Ogni mostro della caccia sconfitto può dare un ticket sfida a chi l'ha colpito ({TS_PCT}). Servono a **sbloccare i potenziamenti delle armi**. "
       "I ticket di livello più alto escono solo dai cicli più avanzati (vedi [Mostri](../mostri/index.md#ticket-sfida)).", "",
@@ -1128,14 +1138,14 @@ write("oggetti/consumabili.md", "\n".join(s))
 
 # --- mercato
 s = ["# Mercato", "",
-     "Al mercato si **comprano** i consumabili e si **vendono** materiali, risorse, gioielli, gemme e talismani.", "",
+     "Al mercato si **comprano** i consumabili, si **vendono** materiali, risorse, gioielli, gemme e talismani e si **convertono** i vecchi ticket di un solo mostro.", "",
      "## Comprare", "",
      "Si comprano solo i [consumabili](../oggetti/consumabili.md). Il prezzo dipende dal tuo livello e ogni consumabile ha un limite di acquisti al giorno.", "",
      table(["Oggetto", "Effetto", "Dal livello", "Al giorno", "Prezzo a L1", "Prezzo a L100", "Prezzo a L500"],
            [(r[1], r[2], r[5], r[6], *((num(r[8]), num(r[10]), num(r[18])) if r[8] is not None else ("in base al ciclo", "", ""))) for r in CONSUMABILI]), "",
      "## Vendere", "",
      "- **Si vendono:** materiali dei mostri, risorse, gioielli e oggetti rari, [gemme](../gemme/index.md) e [talismani](../talismani/index.md).",
-     "- **Non si vendono:** armi, armature, ticket mostro, ticket sfida, Box di gilda e consumabili.",
+     "- **Non si vendono:** armi, armature, ticket mostri, ticket sfida, Box di gilda e consumabili.",
      f"- **Prezzo massimo:** nessun oggetto si vende a più di **{num(max(list(VENDI.values()) + list(VENDI_GEMMA.values()) + list(VENDI_AMU.values())))} zenny**.",
      "- Gemme e talismani **non si vendono mentre sono equipaggiati o incastonati**.", "",
      "| Cosa vendi | Dove trovi i prezzi |", "|---|---|",
@@ -1143,7 +1153,11 @@ s = ["# Mercato", "",
      "| Piante, minerali, insetti, semi | [Risorse](../oggetti/risorse.md) |",
      "| Gioielli, Stoffa sinistra, Spazzatura | [Gioielli, box e ticket](../oggetti/gioielli-box-ticket.md) |",
      "| Gemme | [Gemme](../gemme/index.md) (colonna Vendita) |",
-     "| Talismani | [Talismani](../talismani/index.md) (colonna Vendita) |"]
+     "| Talismani | [Talismani](../talismani/index.md) (colonna Vendita) |", "",
+     "## Convertire i ticket", "",
+     "Il bottone 🔄 **Converti ticket** mostra i **vecchi ticket di un solo mostro** che hai (fino alla 0.10.7) e cosa ricevi. "
+     "**Converti tutti** li cambia insieme, gratis e uno per uno, nel [ticket mostri](../oggetti/gioielli-box-ticket.md#ticket-mostri) del loro grado "
+     "(Teostra, il mostro 55, diventa un Ticket mostri 41-60). Finché non li converti continuano a evocare il loro mostro."]
 write("mercato/index.md", "\n".join(s))
 
 # ---------------------------------------------------------------- villaggio + achievement
@@ -1376,7 +1390,7 @@ GLOSSARIO = {  # termine: (definizione, link dalla cartella docs)
     "Stamina": ("quanti attacchi puoi fare su un mostro (1 per attacco, da 3 a 20 col livello); torna piena a ogni nuovo mostro", "profilo/index.md"),
     "Stato": ("effetto sul mostro: veleno, sanguinamento, paralisi, sonno, KO…", "guida/03-stati-e-danni.md#gli-stati-del-mostro"),
     "Talismano": ("accessorio con slot per le gemme; si crea dal Fabbro o si trova nei Box di gilda", "talismani/index.md"),
-    "Ticket mostro": ("serve per evocare quel mostro accanto alla caccia", "guida/01-come-si-gioca.md#il-mostro-evocato"),
+    "Ticket mostri": ("evoca accanto alla caccia un mostro a scelta del suo gruppo (1-20, 21-40, 41-60, 61-80, 81-100)", "guida/01-come-si-gioca.md#il-mostro-evocato"),
     "Ticket sfida": ("serve per sbloccare i potenziamenti delle armi", "oggetti/gioielli-box-ticket.md#ticket-sfida"),
     "Tier": ("livello di potenziamento di un pezzo di armatura, da T1 a T5", "armature/index.md"),
     "Zenny": ("la moneta del gioco", "mercato/index.md"),

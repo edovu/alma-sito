@@ -10,7 +10,7 @@
 | Livello consigliato | 27 (ciclo 1) |
 | Vita al ciclo 1 | 454 |
 | Materiali | Pelle<br>Zanna<br>Gemma |
-| Ticket mostro | Box di gilda argento |
+| Ticket | [Ticket mostri 21-40](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Tetsucabra](../armature/set-tetsucabra.md) |
 
 </div>

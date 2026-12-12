@@ -10,7 +10,7 @@
 | Livello consigliato | 20 (ciclo 1) |
 | Vita al ciclo 1 | 358 |
 | Materiali | Guscio<br>Pelle<br>Gemma |
-| Ticket mostro | Box di gilda argento |
+| Ticket | [Ticket mostri 21-40](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Barroth](../armature/set-barroth.md) |
 
 </div>

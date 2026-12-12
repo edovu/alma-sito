@@ -10,7 +10,7 @@
 | Livello consigliato | 9 (ciclo 1) |
 | Vita al ciclo 1 | 233 |
 | Materiali | Pelle<br>Zanna<br>Sacca velenosa |
-| Ticket mostro | Box di gilda bronzo |
+| Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Remobra](../armature/set-remobra.md) |
 
 </div>

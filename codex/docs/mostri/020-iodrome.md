@@ -10,7 +10,7 @@
 | Livello consigliato | 17 (ciclo 1) |
 | Vita al ciclo 1 | 328 |
 | Materiali | Pelle<br>Scaglia<br>Gemma |
-| Ticket mostro | Box di gilda bronzo |
+| Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Iodrome](../armature/set-iodrome.md) |
 
 </div>

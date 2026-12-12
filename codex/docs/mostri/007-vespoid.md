@@ -10,7 +10,7 @@
 | Livello consigliato | 6 (ciclo 1) |
 | Vita al ciclo 1 | 197 |
 | Materiali | Ala<br>Fluido<br>Pungiglione |
-| Ticket mostro | Box di gilda bronzo |
+| Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Pezzi Vespoid](../armature/pezzi-vespoid.md) |
 
 </div>

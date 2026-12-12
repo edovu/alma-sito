@@ -10,7 +10,7 @@
 | Livello consigliato | 30 (ciclo 1) |
 | Vita al ciclo 1 | 499 |
 | Materiali | Scaglia<br>Criniera<br>Gemma |
-| Ticket mostro | Box di gilda argento |
+| Ticket | [Ticket mostri 21-40](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Ludroth Reale](../armature/set-ludroth-reale.md) |
 
 </div>

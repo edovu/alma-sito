@@ -10,7 +10,7 @@
 | Livello consigliato | 79 (ciclo 1) |
 | Vita al ciclo 1 | 2.357 |
 | Materiali | Scaglia<br>Corno<br>Gemma |
-| Ticket mostro | Box di gilda diamante |
+| Ticket | [Ticket mostri 81-100](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) |
 
 </div>

@@ -10,7 +10,7 @@
 | Livello consigliato | 5 (ciclo 1) |
 | Vita al ciclo 1 | 186 |
 | Materiali | Scaglia<br>Pelle<br>Artiglio |
-| Ticket mostro | Box di gilda bronzo |
+| Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Pezzi Velociprey](../armature/pezzi-velociprey.md) |
 
 </div>

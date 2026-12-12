@@ -10,7 +10,7 @@
 | Livello consigliato | 62 (ciclo 1) |
 | Vita al ciclo 1 | 1.729 |
 | Materiali | Guscio<br>Corno<br>Gemma |
-| Ticket mostro | Box di gilda platino |
+| Ticket | [Ticket mostri 61-80](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Diablos nera](../armature/set-diablos-nera.md) |
 
 </div>

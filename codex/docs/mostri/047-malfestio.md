@@ -10,7 +10,7 @@
 | Livello consigliato | 39 (ciclo 1) |
 | Vita al ciclo 1 | 843 |
 | Materiali | Becco<br>Piuma<br>Gemma |
-| Ticket mostro | Box di gilda oro |
+| Ticket | [Ticket mostri 41-60](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Malfestio](../armature/set-malfestio.md) |
 
 </div>

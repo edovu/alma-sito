@@ -10,7 +10,7 @@
 | Livello consigliato | 15 (ciclo 1) |
 | Vita al ciclo 1 | 308 |
 | Materiali | Zanna<br>Pelle<br>Gemma |
-| Ticket mostro | Box di gilda bronzo |
+| Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Bulldrome](../armature/set-bulldrome.md) |
 
 </div>

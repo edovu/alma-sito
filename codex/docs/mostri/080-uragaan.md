@@ -10,7 +10,7 @@
 | Livello consigliato | 65 (ciclo 1) |
 | Vita al ciclo 1 | 1.833 |
 | Materiali | Scaglia<br>Mento<br>Gemma |
-| Ticket mostro | Box di gilda platino |
+| Ticket | [Ticket mostri 61-80](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Uragaan](../armature/set-uragaan.md) |
 
 </div>

@@ -10,7 +10,7 @@
 | Livello consigliato | 34 (ciclo 1) |
 | Vita al ciclo 1 | 728 |
 | Materiali | Scaglia<br>Pinna<br>Gemma |
-| Ticket mostro | Box di gilda argento |
+| Ticket | [Ticket mostri 21-40](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Plesioth](../armature/set-plesioth.md) |
 
 </div>

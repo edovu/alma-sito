@@ -10,7 +10,7 @@
 | Livello consigliato | 24 (ciclo 1) |
 | Vita al ciclo 1 | 410 |
 | Materiali | Guscio<br>Chela<br>Gemma |
-| Ticket mostro | Box di gilda argento |
+| Ticket | [Ticket mostri 21-40](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) |
 
 </div>

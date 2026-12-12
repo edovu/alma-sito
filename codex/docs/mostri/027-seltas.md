@@ -10,7 +10,7 @@
 | Livello consigliato | 23 (ciclo 1) |
 | Vita al ciclo 1 | 400 |
 | Materiali | Carapace<br>Mandibola<br>Gemma |
-| Ticket mostro | Box di gilda argento |
+| Ticket | [Ticket mostri 21-40](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Seltas](../armature/set-seltas.md) |
 
 </div>

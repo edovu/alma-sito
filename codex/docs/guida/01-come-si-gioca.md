@@ -44,7 +44,7 @@ Quando il mostro muore, chi l'ha colpito riceve:
 - **zenny**;
 - i **materiali** del mostro: comune, non comune e raro si tirano ognuno a parte, e nei cicli alti possono uscire più volte (vedi le [probabilità per ciclo](../mostri/index.md#rarita-dei-materiali-per-ciclo)).
 
-A volte esce anche il **ticket** di quel mostro (5%) o un **ticket sfida** (1% ogni 4 gradi del mostro, fino al 25%). Se qualcuno ha rotto una [parte del mostro](03-stati-e-danni.md#parti-del-mostro), ci sono materiali o esperienza e zenny in più. Dopo circa 45 secondi compare il mostro successivo.
+A volte esce anche il **ticket mostri** del suo grado (5%: per esempio il Ticket mostri 41-60 dai mostri 41-60) o un **ticket sfida** (1% ogni 4 gradi del mostro, fino al 25%). Se qualcuno ha rotto una [parte del mostro](03-stati-e-danni.md#parti-del-mostro), ci sono materiali o esperienza e zenny in più. Dopo circa 45 secondi compare il mostro successivo.
 
 ### Le armi
 
@@ -69,15 +69,17 @@ I buff dello stesso tipo non si sommano (conta il più forte); riusarne uno ne r
 
 ## Il mostro evocato
 
-Con un **ticket mostro** (`/evoca` o il bottone 🎟️ **Evoca** della Bacheca: scegli il ticket e premi **Evoca** per il ciclo più alto, o **Scegli ciclo**) fai comparire quel mostro **accanto alla caccia normale**: chiunque può attaccarlo con le solite regole.
+Con un **ticket mostri** fai comparire un mostro a tua scelta del suo grado **accanto alla caccia normale**: chiunque può attaccarlo con le solite regole. I ticket sono cinque: **Ticket mostri 1-20**, **21-40**, **41-60**, **61-80** e **81-100**.
+
+Dal bottone 🎟️ **Evoca** della Bacheca: scegli il ticket, poi il mostro (compaiono solo quelli già raggiunti dalla Gilda, con scritto *fino al ciclo N*), poi **Evoca** per il ciclo più alto o **Scegli ciclo**. Con il comando: `/evoca` con le opzioni **ticket**, **mostro** (il numero del mostro) e **ciclo**.
 
 - Scappa dopo **15 minuti** e dà **solo materiali, triplicati** (niente esperienza né zenny).
 - Non sposta mai la caccia della Gilda.
 - Quando viene sconfitto o scappa, dopo **5 minuti** i suoi messaggi spariscono dal canale (il mostro, la sconfitta o fuga, i materiali, la chiamata a raccolta), così non coprono la caccia della Gilda.
-- Il ciclo si sceglie da 1 fino al record della Gilda per quel mostro: un mostro mai raggiunto non si può evocare.
+- Il ciclo si sceglie da 1 fino al record della Gilda per quel mostro: un mostro mai raggiunto non si può evocare. Per esempio, con il record al mostro 10 del ciclo 2, il mostro 10 si evoca fino al ciclo 2 e il mostro 11 solo al ciclo 1.
 - Un mostro evocato alla volta; ogni giocatore può evocare **una volta ogni 2 ore**.
 
-I ticket mostro si ottengono uccidendo i mostri della caccia o aprendo i [Box di gilda](../oggetti/gioielli-box-ticket.md#box-di-gilda): nello stesso pannello **Evoca** c'è il bottone 🎁 **Apri box** (col numero di box che hai), dove scegli il box, vedi cosa contiene e la probabilità di un talismano, e lo apri.
+I ticket mostri si ottengono uccidendo i mostri della caccia o aprendo i [Box di gilda](../oggetti/gioielli-box-ticket.md#box-di-gilda), che danno il ticket del loro grado. I **vecchi ticket di un solo mostro** (fino alla 0.10.7) evocano ancora quel mostro, ma non si trovano più: al 🛒 Market il bottone 🔄 **Converti ticket** li cambia gratis, uno per uno, nel ticket del loro grado (Teostra, il mostro 55, diventa un Ticket mostri 41-60). Nello stesso pannello **Evoca** c'è il bottone 🎁 **Apri box** (col numero di box che hai), dove scegli il box, vedi cosa contiene e la probabilità di un talismano, e lo apri.
 
 ## Il sacco abbandonato
 

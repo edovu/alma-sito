@@ -10,7 +10,7 @@
 | Livello consigliato | 45 (ciclo 1) |
 | Vita al ciclo 1 | 964 |
 | Materiali | Scaglia<br>Corazza<br>Gemma |
-| Ticket mostro | Box di gilda oro |
+| Ticket | [Ticket mostri 41-60](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Agnaktor](../armature/set-agnaktor.md) |
 
 </div>

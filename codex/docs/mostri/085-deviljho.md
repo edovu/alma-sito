@@ -10,7 +10,7 @@
 | Livello consigliato | 69 (ciclo 1) |
 | Vita al ciclo 1 | 1.965 |
 | Materiali | Scaglia<br>Zanna<br>Gemma |
-| Ticket mostro | Box di gilda diamante |
+| Ticket | [Ticket mostri 81-100](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Deviljho](../armature/set-deviljho.md) |
 
 </div>

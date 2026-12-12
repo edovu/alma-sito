@@ -10,7 +10,7 @@
 | Livello consigliato | 35 (ciclo 1) |
 | Vita al ciclo 1 | 760 |
 | Materiali | Pelle<br>Esca<br>Gemma |
-| Ticket mostro | Box di gilda oro |
+| Ticket | [Ticket mostri 41-60](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Gobul](../armature/set-gobul.md) |
 
 </div>

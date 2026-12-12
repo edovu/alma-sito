@@ -10,7 +10,7 @@
 | Livello consigliato | 48 (ciclo 1) |
 | Vita al ciclo 1 | 1.035 |
 | Materiali | Pinna<br>Scaglia<br>Gemma |
-| Ticket mostro | Box di gilda oro |
+| Ticket | [Ticket mostri 41-60](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Mizutsune](../armature/set-mizutsune.md) |
 
 </div>

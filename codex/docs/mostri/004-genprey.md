@@ -10,7 +10,7 @@
 | Livello consigliato | 4 (ciclo 1) |
 | Vita al ciclo 1 | 157 |
 | Materiali | Scaglia<br>Zanna<br>Sacca paralitica |
-| Ticket mostro | Box di gilda bronzo |
+| Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Pezzi Genprey](../armature/pezzi-genprey.md) |
 
 </div>

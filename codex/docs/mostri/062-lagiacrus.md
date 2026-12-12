@@ -10,7 +10,7 @@
 | Livello consigliato | 51 (ciclo 1) |
 | Vita al ciclo 1 | 1.109 |
 | Materiali | Scaglia<br>Artiglio<br>Gemma |
-| Ticket mostro | Box di gilda platino |
+| Ticket | [Ticket mostri 61-80](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Lagiacrus](../armature/set-lagiacrus.md) |
 
 </div>

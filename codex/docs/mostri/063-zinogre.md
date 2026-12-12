@@ -10,7 +10,7 @@
 | Livello consigliato | 52 (ciclo 1) |
 | Vita al ciclo 1 | 1.128 |
 | Materiali | Artiglio<br>Pelo<br>Gemma |
-| Ticket mostro | Box di gilda platino |
+| Ticket | [Ticket mostri 61-80](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Zinogre](../armature/set-zinogre.md) |
 
 </div>

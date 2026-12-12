@@ -10,7 +10,7 @@
 | Livello consigliato | 38 (ciclo 1) |
 | Vita al ciclo 1 | 826 |
 | Materiali | Carapace<br>Mandibola<br>Gemma |
-| Ticket mostro | Box di gilda oro |
+| Ticket | [Ticket mostri 41-60](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Seltas Regina](../armature/set-seltas-regina.md) |
 
 </div>

@@ -10,7 +10,7 @@
 | Livello consigliato | 56 (ciclo 1) |
 | Vita al ciclo 1 | 1.224 |
 | Materiali | Scaglia<br>Punta<br>Gemma |
-| Ticket mostro | Box di gilda platino |
+| Ticket | [Ticket mostri 61-80](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Rathian rosa](../armature/set-rathian-rosa.md) |
 
 </div>

@@ -10,7 +10,7 @@
 | Livello consigliato | 37 (ciclo 1) |
 | Vita al ciclo 1 | 793 |
 | Materiali | Scaglia<br>Becco<br>Gemma |
-| Ticket mostro | Box di gilda oro |
+| Ticket | [Ticket mostri 41-60](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) |
 
 </div>

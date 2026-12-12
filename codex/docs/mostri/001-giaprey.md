@@ -10,7 +10,7 @@
 | Livello consigliato | 1 (ciclo 1) |
 | Vita al ciclo 1 | 127 |
 | Materiali | Scaglia<br>Pelle<br>Artiglio affilato |
-| Ticket mostro | Box di gilda bronzo |
+| Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Pezzi Giaprey](../armature/pezzi-giaprey.md) |
 
 </div>

@@ -10,7 +10,7 @@
 | Livello consigliato | 43 (ciclo 1) |
 | Vita al ciclo 1 | 928 |
 | Materiali | Guscio<br>Corazza<br>Gemma |
-| Ticket mostro | Box di gilda oro |
+| Ticket | [Ticket mostri 41-60](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) |
 
 </div>

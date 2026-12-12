@@ -10,7 +10,7 @@
 | Livello consigliato | 7 (ciclo 1) |
 | Vita al ciclo 1 | 210 |
 | Materiali | Corazza<br>Artiglio<br>Chela |
-| Ticket mostro | Box di gilda bronzo |
+| Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Pezzi Hermitaur](../armature/pezzi-hermitaur.md) |
 
 </div>

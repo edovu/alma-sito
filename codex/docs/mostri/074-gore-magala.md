@@ -10,7 +10,7 @@
 | Livello consigliato | 60 (ciclo 1) |
 | Vita al ciclo 1 | 1.678 |
 | Materiali | Scaglia<br>Corno<br>Gemma |
-| Ticket mostro | Box di gilda platino |
+| Ticket | [Ticket mostri 61-80](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Gore Magala](../armature/set-gore-magala.md) |
 
 </div>

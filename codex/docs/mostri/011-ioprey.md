@@ -10,7 +10,7 @@
 | Livello consigliato | 10 (ciclo 1) |
 | Vita al ciclo 1 | 242 |
 | Materiali | Scaglia<br>Pelle<br>Sacca velenosa |
-| Ticket mostro | Box di gilda bronzo |
+| Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Pezzi Ioprey](../armature/pezzi-ioprey.md) |
 
 </div>

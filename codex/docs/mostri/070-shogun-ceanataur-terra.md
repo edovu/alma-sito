@@ -10,7 +10,7 @@
 | Livello consigliato | 57 (ciclo 1) |
 | Vita al ciclo 1 | 1.263 |
 | Materiali | Guscio<br>Corazza<br>Gemma |
-| Ticket mostro | Box di gilda platino |
+| Ticket | [Ticket mostri 61-80](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) |
 
 </div>

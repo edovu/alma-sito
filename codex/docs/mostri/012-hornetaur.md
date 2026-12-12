@@ -10,7 +10,7 @@
 | Livello consigliato | 10 (ciclo 1) |
 | Vita al ciclo 1 | 251 |
 | Materiali | Carapace<br>Ala<br>Aculeo |
-| Ticket mostro | Box di gilda bronzo |
+| Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Hornetaur](../armature/set-hornetaur.md) |
 
 </div>

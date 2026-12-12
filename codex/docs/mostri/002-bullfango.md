@@ -10,7 +10,7 @@
 | Livello consigliato | 2 (ciclo 1) |
 | Vita al ciclo 1 | 131 |
 | Materiali | Pelle<br>Zanna<br>Criniera |
-| Ticket mostro | Box di gilda bronzo |
+| Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Pezzi Bullfango](../armature/pezzi-bullfango.md) |
 
 </div>

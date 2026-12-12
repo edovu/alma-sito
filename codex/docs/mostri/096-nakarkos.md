@@ -10,7 +10,7 @@
 | Livello consigliato | 77 (ciclo 1) |
 | Vita al ciclo 1 | 2.271 |
 | Materiali | Osso<br>Nucleo<br>Gemma |
-| Ticket mostro | Box di gilda diamante |
+| Ticket | [Ticket mostri 81-100](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Nakarkos](../armature/set-nakarkos.md) |
 
 </div>

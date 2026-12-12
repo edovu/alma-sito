@@ -10,7 +10,7 @@
 | Livello consigliato | 3 (ciclo 1) |
 | Vita al ciclo 1 | 131 |
 | Materiali | Pelliccia<br>Artiglio<br>Sacca di gas |
-| Ticket mostro | Box di gilda bronzo |
+| Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Pezzi Conga](../armature/pezzi-conga.md) |
 
 </div>

@@ -10,7 +10,7 @@
 | Livello consigliato | 74 (ciclo 1) |
 | Vita al ciclo 1 | 2.158 |
 | Materiali | Scaglia<br>Mantello<br>Gemma |
-| Ticket mostro | Box di gilda diamante |
+| Ticket | [Ticket mostri 81-100](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Shagaru Magala](../armature/set-shagaru-magala.md) |
 
 </div>

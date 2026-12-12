@@ -10,7 +10,7 @@
 | Livello consigliato | 21 (ciclo 1) |
 | Vita al ciclo 1 | 379 |
 | Materiali | Pelle<br>Cresta<br>Gemma |
-| Ticket mostro | Box di gilda argento |
+| Ticket | [Ticket mostri 21-40](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Gypceros](../armature/set-gypceros.md) |
 
 </div>

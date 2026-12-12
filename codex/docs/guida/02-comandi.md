@@ -31,7 +31,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 
 | Comando | A cosa serve |
 |---|---|
-| `/evoca ticket [ciclo]` | Anche dal bottone 🎟️ **Evoca** della Bacheca. Usa un ticket mostro per evocare quel mostro accanto alla caccia normale (vedi [Come si gioca](01-come-si-gioca.md#il-mostro-evocato)). |
+| `/evoca ticket [mostro] [ciclo]` | Anche dal bottone 🎟️ **Evoca** della Bacheca. Usa un ticket mostri per evocare un mostro del suo grado (**mostro** = il numero del mostro) accanto alla caccia normale (vedi [Come si gioca](01-come-si-gioca.md#il-mostro-evocato)). |
 | `/avvisa azione [mostro]` | Ricevi un ping quando compare il mostro che scegli. Azioni: `Aggiungi`, `Rimuovi`, `Lista`. |
 | `/dummy` | Il **Manichino**: allenamento con lo stesso calcolo dei danni della caccia, ma senza esperienza, zenny, materiali né statistiche. Puoi impostare difesa, vita, minuti alla fuga e stati (Paralisi, Sonno, Fiala Fatica, Olio Resistenza, KO, Buff del Corno). Mostra ultimo colpo, numero di colpi, danno totale e medio. |
 | `/record` | Il mostro più avanti (ciclo e numero) mai raggiunto dalla Gilda. |
@@ -60,7 +60,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 
 ## Market
 
-Il Market si apre **solo dal bottone della Bacheca**. Vedi la pagina del [Mercato](../mercato/index.md).
+Il Market si apre **solo dal bottone della Bacheca**. Il bottone 🔄 **Converti ticket** cambia i vecchi ticket di un solo mostro nei ticket per gradi. Vedi la pagina del [Mercato](../mercato/index.md).
 
 - **Compra:** i consumabili, con un prezzo che dipende dal tuo livello (la Palla pittura dal ciclo della caccia), un livello minimo e un limite giornaliero per giocatore (il giorno cambia a mezzanotte).
 - **Vendi:** materiali, gemme non incastonate e talismani non indossati e non bloccati.

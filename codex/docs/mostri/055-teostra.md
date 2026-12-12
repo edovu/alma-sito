@@ -10,7 +10,7 @@
 | Livello consigliato | 46 (ciclo 1) |
 | Vita al ciclo 1 | 981 |
 | Materiali | Scaglia<br>Criniera<br>Gemma |
-| Ticket mostro | Box di gilda oro |
+| Ticket | [Ticket mostri 41-60](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Teostra](../armature/set-teostra.md) |
 
 </div>

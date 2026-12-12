@@ -10,7 +10,7 @@
 | Livello consigliato | 44 (ciclo 1) |
 | Vita al ciclo 1 | 946 |
 | Materiali | Zanna<br>Pelle<br>Gemma |
-| Ticket mostro | Box di gilda oro |
+| Ticket | [Ticket mostri 41-60](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Nargacuga](../armature/set-nargacuga.md) |
 
 </div>

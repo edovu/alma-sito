@@ -10,7 +10,7 @@
 | Livello consigliato | 32 (ciclo 1) |
 | Vita al ciclo 1 | 697 |
 | Materiali | Scaglia<br>Orecchio<br>Gemma |
-| Ticket mostro | Box di gilda argento |
+| Ticket | [Ticket mostri 21-40](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Yian Garuga](../armature/set-yian-garuga.md) |
 
 </div>

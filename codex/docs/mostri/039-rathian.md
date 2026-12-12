@@ -10,7 +10,7 @@
 | Livello consigliato | 33 (ciclo 1) |
 | Vita al ciclo 1 | 713 |
 | Materiali | Scaglia<br>Punta<br>Gemma |
-| Ticket mostro | Box di gilda argento |
+| Ticket | [Ticket mostri 21-40](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Rathian](../armature/set-rathian.md) |
 
 </div>

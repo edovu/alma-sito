@@ -10,7 +10,7 @@
 | Livello consigliato | 68 (ciclo 1) |
 | Vita al ciclo 1 | 1.939 |
 | Materiali | Scaglia<br>Ala<br>Gemma |
-| Ticket mostro | Box di gilda diamante |
+| Ticket | [Ticket mostri 81-100](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Rathian dorata](../armature/set-rathian-dorata.md) |
 
 </div>

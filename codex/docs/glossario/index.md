@@ -28,7 +28,7 @@ I termini del gioco in ordine alfabetico: clicca un termine per la pagina che lo
 | [**Stamina**](../profilo/index.md) | Quanti attacchi puoi fare su un mostro (1 per attacco, da 3 a 20 col livello); torna piena a ogni nuovo mostro. |
 | [**Stato**](../guida/03-stati-e-danni.md#gli-stati-del-mostro) | Effetto sul mostro: veleno, sanguinamento, paralisi, sonno, KO…. |
 | [**Talismano**](../talismani/index.md) | Accessorio con slot per le gemme; si crea dal Fabbro o si trova nei Box di gilda. |
-| [**Ticket mostro**](../guida/01-come-si-gioca.md#il-mostro-evocato) | Serve per evocare quel mostro accanto alla caccia. |
+| [**Ticket mostri**](../guida/01-come-si-gioca.md#il-mostro-evocato) | Evoca accanto alla caccia un mostro a scelta del suo gruppo (1-20, 21-40, 41-60, 61-80, 81-100). |
 | [**Ticket sfida**](../oggetti/gioielli-box-ticket.md#ticket-sfida) | Serve per sbloccare i potenziamenti delle armi. |
 | [**Tier**](../armature/index.md) | Livello di potenziamento di un pezzo di armatura, da T1 a T5. |
 | [**Unlucky**](../abilita/index.md) | Si tira la probabilità due volte e si tiene il risultato peggiore. |

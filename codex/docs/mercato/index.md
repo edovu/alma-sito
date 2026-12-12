@@ -1,6 +1,6 @@
 # Mercato
 
-Al mercato si **comprano** i consumabili e si **vendono** materiali, risorse, gioielli, gemme e talismani.
+Al mercato si **comprano** i consumabili, si **vendono** materiali, risorse, gioielli, gemme e talismani e si **convertono** i vecchi ticket di un solo mostro.
 
 ## Comprare
 
@@ -21,7 +21,7 @@ Si comprano solo i [consumabili](../oggetti/consumabili.md). Il prezzo dipende d
 ## Vendere
 
 - **Si vendono:** materiali dei mostri, risorse, gioielli e oggetti rari, [gemme](../gemme/index.md) e [talismani](../talismani/index.md).
-- **Non si vendono:** armi, armature, ticket mostro, ticket sfida, Box di gilda e consumabili.
+- **Non si vendono:** armi, armature, ticket mostri, ticket sfida, Box di gilda e consumabili.
 - **Prezzo massimo:** nessun oggetto si vende a più di **13.000 zenny**.
 - Gemme e talismani **non si vendono mentre sono equipaggiati o incastonati**.
 
@@ -32,5 +32,9 @@ Si comprano solo i [consumabili](../oggetti/consumabili.md). Il prezzo dipende d
 | Gioielli, Stoffa sinistra, Spazzatura | [Gioielli, box e ticket](../oggetti/gioielli-box-ticket.md) |
 | Gemme | [Gemme](../gemme/index.md) (colonna Vendita) |
 | Talismani | [Talismani](../talismani/index.md) (colonna Vendita) |
+
+## Convertire i ticket
+
+Il bottone 🔄 **Converti ticket** mostra i **vecchi ticket di un solo mostro** che hai (fino alla 0.10.7) e cosa ricevi. **Converti tutti** li cambia insieme, gratis e uno per uno, nel [ticket mostri](../oggetti/gioielli-box-ticket.md#ticket-mostri) del loro grado (Teostra, il mostro 55, diventa un Ticket mostri 41-60). Finché non li converti continuano a evocare il loro mostro.
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

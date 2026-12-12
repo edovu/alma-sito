@@ -10,7 +10,7 @@
 | Livello consigliato | 78 (ciclo 1) |
 | Vita al ciclo 1 | 2.328 |
 | Materiali | Scaglia<br>Occhio<br>Gemma |
-| Ticket mostro | Box di gilda diamante |
+| Ticket | [Ticket mostri 81-100](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Fatalis](../armature/set-fatalis.md) |
 
 </div>

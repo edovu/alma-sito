@@ -10,7 +10,7 @@
 | Livello consigliato | 12 (ciclo 1) |
 | Vita al ciclo 1 | 270 |
 | Materiali | Scaglia<br>Pinna<br>Orecchio |
-| Ticket mostro | Box di gilda bronzo |
+| Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Pezzi Cephalos](../armature/pezzi-cephalos.md) |
 
 </div>

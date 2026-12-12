@@ -10,7 +10,7 @@
 | Livello consigliato | 4 (ciclo 1) |
 | Vita al ciclo 1 | 176 |
 | Materiali | Pelliccia<br>Zanna<br>Artiglio gelido |
-| Ticket mostro | Box di gilda bronzo |
+| Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Pezzi Blango](../armature/pezzi-blango.md) |
 
 </div>
