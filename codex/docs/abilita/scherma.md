@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | danno finale +5% (dopo la difesa) |
-| 2 | danno finale +10% (dopo la difesa) |
-| 3 | danno finale +20% (dopo la difesa) |
+| 1 | danno finale +3% (dopo la difesa) |
+| 2 | danno finale +5% (dopo la difesa) |
+| 3 | danno finale +10% (dopo la difesa) |
 
 ## Dove si trova
 

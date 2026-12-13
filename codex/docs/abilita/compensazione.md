@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Danno finale × un valore casuale tra 0.5 e 2.0.
+Danno finale × un valore casuale tra 0.5 e 2.0; i critici non fanno danni in più (moltiplicatore del critico sempre ×1).
 
 ## Dove si trova
 
