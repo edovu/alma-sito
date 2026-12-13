@@ -31,17 +31,18 @@
 |---|---|---|
 | [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Torso (1 → 3) |
 | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Torso (1 → 3) |
-| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Torso (2 → 3) |
-| [Set Gravios](../armature/set-gravios.md) | B | Elmo (1 → 3) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Torso (2 → 3) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Elmo (2 → 3) |
+| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Guanti (1 → 2) |
+| [Set Gravios](../armature/set-gravios.md) | B | Stivali (1 → 3) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Elmo (1) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Cinta (1 → 3) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Artiglieria I | 1 | 60 | Gioiello suiko ×3<br>Blangonga: Artiglio ×15 | 20.200 |
-| Gemma Artiglieria II | 2 | 300 | Gioiello scorrisangue ×5<br>Agnaktor: Corazza ×20<br>Agnaktor: Gemma ×5 | 833.600 |
+| Gemma Artiglieria II | 2 | 200 | Gioiello scorrisangue ×5<br>Agnaktor: Corazza ×20<br>Agnaktor: Gemma ×5 | 833.600 |
+| Gemma Artiglieria III | 3 | 300 | Gioiello lapislazuli ×8<br>Agnaktor: Corazza ×40<br>Agnaktor: Gemma ×15 | 2.500.000 |
 
 ### Abilità combinate
 

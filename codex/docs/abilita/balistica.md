@@ -28,19 +28,17 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Cinta (1 → 2) |
 | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Elmo (1 → 2) |
-| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Cinta (1 → 2) |
-| [Set Gravios](../armature/set-gravios.md) | B | Cinta (1 → 2) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Cinta (1 → 2) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Cinta (1 → 2) |
+| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Torso (1) |
+| [Set Gravios](../armature/set-gravios.md) | B | Guanti (1 → 2) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Elmo (2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Balistica I | 1 | 60 | Gioiello suiko ×3<br>Shogun Ceanataur: Guscio ×15 | 20.200 |
-| Gemma Balistica II | 2 | 300 | Gioiello scorrisangue ×5<br>Plesioth verde: Squama ×20<br>Plesioth verde: Gemma ×5 | 833.600 |
+| Gemma Balistica II | 2 | 200 | Gioiello scorrisangue ×5<br>Plesioth verde: Squama ×20<br>Plesioth verde: Gemma ×5 | 833.600 |
 
 ### Abilità combinate
 

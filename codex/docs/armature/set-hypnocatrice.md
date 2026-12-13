@@ -17,27 +17,27 @@
 
 **Set Hypnocatrice** è un'armatura di **rango C**, fatta con i materiali del [Hypnocatrice](../mostri/030-hypnocatrice.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Evasione](../abilita/evasione.md) 3, [Status up](../abilita/status-up.md) 3, [Medicina](../abilita/medicina.md) 3, [Ripresa](../abilita/ripresa.md) 2, [Colpo doppio](../abilita/colpo-doppio.md) 2
+**Abilità con tutti i pezzi al T5:** [Evasione](../abilita/evasione.md) 3, [Guardia](../abilita/guardia.md) 2, [Medicina](../abilita/medicina.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Attacco su](../abilita/attacco-su.md) 1, [Difesa su](../abilita/difesa-su.md) 1, [Recupero](../abilita/recupero.md) 1, [Anormalità](../abilita/anormalita.md) 1, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1
 
 ## Elmo Hypnocatrice
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 37 | — | [Evasione](../abilita/evasione.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
-| T2 | 204 | 1 | [Evasione](../abilita/evasione.md) 2 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
-| T3 | 324 | 1 | [Evasione](../abilita/evasione.md) 2 | Hypnocatrice: Becco ×25<br>Hypnocatrice: Piuma ×10<br>Minerale di machalite ×8 | 58.210 |
-| T4 | 411 | 2 | [Evasione](../abilita/evasione.md) 2 | Hypnocatrice: Becco ×35<br>Hypnocatrice: Piuma ×18<br>Hypnocatrice: Gemma ×3<br>Minerale di machalite ×12 | 97.460 |
-| T5 | 534 | 2 | [Evasione](../abilita/evasione.md) 3 | Hypnocatrice: Becco ×50<br>Hypnocatrice: Piuma ×30<br>Hypnocatrice: Gemma ×6<br>Minerale di machalite ×20 | 214.410 |
+| T1 | 37 | — | [Guardia](../abilita/guardia.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
+| T2 | 204 | 1 | [Guardia](../abilita/guardia.md) 1 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
+| T3 | 324 | 1 | [Guardia](../abilita/guardia.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Hypnocatrice: Becco ×25<br>Hypnocatrice: Piuma ×10<br>Minerale di machalite ×8 | 58.210 |
+| T4 | 411 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Hypnocatrice: Becco ×35<br>Hypnocatrice: Piuma ×18<br>Hypnocatrice: Gemma ×3<br>Minerale di machalite ×12 | 97.460 |
+| T5 | 534 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Hypnocatrice: Becco ×50<br>Hypnocatrice: Piuma ×30<br>Hypnocatrice: Gemma ×6<br>Minerale di machalite ×20 | 214.410 |
 
 ## Cotta Hypnocatrice
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 37 | 1 | [Status up](../abilita/status-up.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
-| T2 | 204 | 1 | [Status up](../abilita/status-up.md) 2 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
-| T3 | 324 | 1 | [Status up](../abilita/status-up.md) 2 | Hypnocatrice: Becco ×25<br>Hypnocatrice: Piuma ×10<br>Minerale di machalite ×8 | 58.210 |
-| T4 | 411 | 2 | [Status up](../abilita/status-up.md) 3 | Hypnocatrice: Becco ×35<br>Hypnocatrice: Piuma ×18<br>Hypnocatrice: Gemma ×3<br>Minerale di machalite ×12 | 97.460 |
-| T5 | 534 | 2 | [Status up](../abilita/status-up.md) 3 | Hypnocatrice: Becco ×50<br>Hypnocatrice: Piuma ×30<br>Hypnocatrice: Gemma ×6<br>Minerale di machalite ×20 | 214.410 |
+| T1 | 37 | 1 | [Evasione](../abilita/evasione.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
+| T2 | 204 | 1 | [Evasione](../abilita/evasione.md) 2 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
+| T3 | 324 | 1 | [Evasione](../abilita/evasione.md) 2 | Hypnocatrice: Becco ×25<br>Hypnocatrice: Piuma ×10<br>Minerale di machalite ×8 | 58.210 |
+| T4 | 411 | 2 | [Evasione](../abilita/evasione.md) 2 | Hypnocatrice: Becco ×35<br>Hypnocatrice: Piuma ×18<br>Hypnocatrice: Gemma ×3<br>Minerale di machalite ×12 | 97.460 |
+| T5 | 534 | 2 | [Evasione](../abilita/evasione.md) 3 | Hypnocatrice: Becco ×50<br>Hypnocatrice: Piuma ×30<br>Hypnocatrice: Gemma ×6<br>Minerale di machalite ×20 | 214.410 |
 
 ## Bracciali Hypnocatrice
 
@@ -47,27 +47,27 @@
 | T2 | 204 | 1 | [Medicina](../abilita/medicina.md) 1 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
 | T3 | 324 | 1 | [Medicina](../abilita/medicina.md) 2 | Hypnocatrice: Becco ×25<br>Hypnocatrice: Piuma ×10<br>Minerale di machalite ×8 | 58.210 |
 | T4 | 411 | 1 | [Medicina](../abilita/medicina.md) 2 | Hypnocatrice: Becco ×35<br>Hypnocatrice: Piuma ×18<br>Hypnocatrice: Gemma ×3<br>Minerale di machalite ×12 | 97.460 |
-| T5 | 534 | 2 | [Medicina](../abilita/medicina.md) 3 | Hypnocatrice: Becco ×50<br>Hypnocatrice: Piuma ×30<br>Hypnocatrice: Gemma ×6<br>Minerale di machalite ×20 | 214.410 |
+| T5 | 534 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Hypnocatrice: Becco ×50<br>Hypnocatrice: Piuma ×30<br>Hypnocatrice: Gemma ×6<br>Minerale di machalite ×20 | 214.410 |
 
 ## Spira Hypnocatrice
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 37 | — | [Ripresa](../abilita/ripresa.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
-| T2 | 204 | — | [Ripresa](../abilita/ripresa.md) 1 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
-| T3 | 324 | 1 | [Ripresa](../abilita/ripresa.md) 1 | Hypnocatrice: Becco ×25<br>Hypnocatrice: Piuma ×10<br>Minerale di machalite ×8 | 58.210 |
-| T4 | 411 | 1 | [Ripresa](../abilita/ripresa.md) 2 | Hypnocatrice: Becco ×35<br>Hypnocatrice: Piuma ×18<br>Hypnocatrice: Gemma ×3<br>Minerale di machalite ×12 | 97.460 |
-| T5 | 534 | 1 | [Ripresa](../abilita/ripresa.md) 2 | Hypnocatrice: Becco ×50<br>Hypnocatrice: Piuma ×30<br>Hypnocatrice: Gemma ×6<br>Minerale di machalite ×20 | 214.410 |
+| T1 | 37 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
+| T2 | 204 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
+| T3 | 324 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Hypnocatrice: Becco ×25<br>Hypnocatrice: Piuma ×10<br>Minerale di machalite ×8 | 58.210 |
+| T4 | 411 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Hypnocatrice: Becco ×35<br>Hypnocatrice: Piuma ×18<br>Hypnocatrice: Gemma ×3<br>Minerale di machalite ×12 | 97.460 |
+| T5 | 534 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Hypnocatrice: Becco ×50<br>Hypnocatrice: Piuma ×30<br>Hypnocatrice: Gemma ×6<br>Minerale di machalite ×20 | 214.410 |
 
 ## Schinieri Hypnocatrice
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 37 | — | [Colpo doppio](../abilita/colpo-doppio.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
-| T2 | 204 | — | [Colpo doppio](../abilita/colpo-doppio.md) 1 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
-| T3 | 324 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | Hypnocatrice: Becco ×25<br>Hypnocatrice: Piuma ×10<br>Minerale di machalite ×8 | 58.210 |
-| T4 | 411 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | Hypnocatrice: Becco ×35<br>Hypnocatrice: Piuma ×18<br>Hypnocatrice: Gemma ×3<br>Minerale di machalite ×12 | 97.460 |
-| T5 | 534 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | Hypnocatrice: Becco ×50<br>Hypnocatrice: Piuma ×30<br>Hypnocatrice: Gemma ×6<br>Minerale di machalite ×20 | 214.410 |
+| T1 | 37 | — | [Status up](../abilita/status-up.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
+| T2 | 204 | — | [Status up](../abilita/status-up.md) 2 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
+| T3 | 324 | 1 | [Status up](../abilita/status-up.md) 2 | Hypnocatrice: Becco ×25<br>Hypnocatrice: Piuma ×10<br>Minerale di machalite ×8 | 58.210 |
+| T4 | 411 | 1 | [Status up](../abilita/status-up.md) 3 | Hypnocatrice: Becco ×35<br>Hypnocatrice: Piuma ×18<br>Hypnocatrice: Gemma ×3<br>Minerale di machalite ×12 | 97.460 |
+| T5 | 534 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Hypnocatrice: Becco ×50<br>Hypnocatrice: Piuma ×30<br>Hypnocatrice: Gemma ×6<br>Minerale di machalite ×20 | 214.410 |
 
 ## Vedi anche
 

@@ -30,13 +30,14 @@
 |---|---|---|
 | [Set Qurupeco](../armature/set-qurupeco.md) | C | Torso (1 → 2) |
 | [Set Gobul](../armature/set-gobul.md) | C | Elmo (1 → 2) |
+| [Set Mizutsune](../armature/set-mizutsune.md) | B | Guanti (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Incoraggiare I | 1 | 60 | Gioiello suiko ×3<br>Seltas: Carapace ×15 | 20.200 |
-| Gemma Incoraggiare II | 2 | 300 | Gioiello scorrisangue ×5<br>Najarala: Scaglia ×20<br>Najarala: Gemma ×5 | 833.600 |
+| Gemma Incoraggiare II | 2 | 200 | Gioiello scorrisangue ×5<br>Najarala: Scaglia ×20<br>Najarala: Gemma ×5 | 833.600 |
 
 ### Abilità combinate
 

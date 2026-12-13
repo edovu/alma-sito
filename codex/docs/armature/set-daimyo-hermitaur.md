@@ -17,7 +17,7 @@
 
 **Set Daimyo Hermitaur** è un'armatura di **rango C**, fatta con i materiali del [Daimyo Hermitaur](../mostri/028-daimyo-hermitaur.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Attacco perforante](../abilita/attacco-perforante.md) 3, [Difesa su](../abilita/difesa-su.md) 3, [Vita su](../abilita/vita-su.md) 3, [Guardia](../abilita/guardia.md) 2, [Adrenalina](../abilita/adrenalina.md) 2
+**Abilità con tutti i pezzi al T5:** [Attacco perforante](../abilita/attacco-perforante.md) 3, [Guardia](../abilita/guardia.md) 2, [Evasione](../abilita/evasione.md) 2, [Recupero](../abilita/recupero.md) 2, [Vita su](../abilita/vita-su.md) 2, [Status up](../abilita/status-up.md) 1, [Fortezza](../abilita/fortezza.md) 1, [Scherma](../abilita/scherma.md) 1, [Punto debole](../abilita/punto-debole.md) 1
 
 ## Elmo Daimyo Hermitaur
 
@@ -33,41 +33,41 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 35 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Daimyo Hermitaur: Guscio ×10<br>Hermitaur: Corazza ×6 | 1.110 |
-| T2 | 203 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Daimyo Hermitaur: Guscio ×18<br>Daimyo Hermitaur: Chela ×4<br>Hermitaur: Corazza ×10 | 18.330 |
-| T3 | 323 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Daimyo Hermitaur: Guscio ×25<br>Daimyo Hermitaur: Chela ×10<br>Hermitaur: Corazza ×15<br>Minerale di machalite ×8 | 57.850 |
-| T4 | 410 | 2 | [Difesa su](../abilita/difesa-su.md) 3 | Daimyo Hermitaur: Guscio ×35<br>Daimyo Hermitaur: Chela ×18<br>Daimyo Hermitaur: Gemma ×3<br>Hermitaur: Corazza ×25<br>Minerale di machalite ×12 | 97.040 |
-| T5 | 533 | 2 | [Difesa su](../abilita/difesa-su.md) 3 | Daimyo Hermitaur: Guscio ×50<br>Daimyo Hermitaur: Chela ×30<br>Daimyo Hermitaur: Gemma ×6<br>Hermitaur: Corazza ×40<br>Minerale di machalite ×20 | 213.900 |
+| T1 | 35 | 1 | [Guardia](../abilita/guardia.md) 1 | Daimyo Hermitaur: Guscio ×10<br>Hermitaur: Corazza ×6 | 1.110 |
+| T2 | 203 | 1 | [Guardia](../abilita/guardia.md) 1 | Daimyo Hermitaur: Guscio ×18<br>Daimyo Hermitaur: Chela ×4<br>Hermitaur: Corazza ×10 | 18.330 |
+| T3 | 323 | 1 | [Guardia](../abilita/guardia.md) 2 | Daimyo Hermitaur: Guscio ×25<br>Daimyo Hermitaur: Chela ×10<br>Hermitaur: Corazza ×15<br>Minerale di machalite ×8 | 57.850 |
+| T4 | 410 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Status up](../abilita/status-up.md) 1 | Daimyo Hermitaur: Guscio ×35<br>Daimyo Hermitaur: Chela ×18<br>Daimyo Hermitaur: Gemma ×3<br>Hermitaur: Corazza ×25<br>Minerale di machalite ×12 | 97.040 |
+| T5 | 533 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Status up](../abilita/status-up.md) 1 | Daimyo Hermitaur: Guscio ×50<br>Daimyo Hermitaur: Chela ×30<br>Daimyo Hermitaur: Gemma ×6<br>Hermitaur: Corazza ×40<br>Minerale di machalite ×20 | 213.900 |
 
 ## Bracciali Daimyo Hermitaur
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 35 | — | [Vita su](../abilita/vita-su.md) 1 | Daimyo Hermitaur: Guscio ×10<br>Hermitaur: Corazza ×6 | 1.110 |
-| T2 | 203 | 1 | [Vita su](../abilita/vita-su.md) 1 | Daimyo Hermitaur: Guscio ×18<br>Daimyo Hermitaur: Chela ×4<br>Hermitaur: Corazza ×10 | 18.330 |
-| T3 | 323 | 1 | [Vita su](../abilita/vita-su.md) 2 | Daimyo Hermitaur: Guscio ×25<br>Daimyo Hermitaur: Chela ×10<br>Hermitaur: Corazza ×15<br>Minerale di machalite ×8 | 57.850 |
-| T4 | 410 | 1 | [Vita su](../abilita/vita-su.md) 2 | Daimyo Hermitaur: Guscio ×35<br>Daimyo Hermitaur: Chela ×18<br>Daimyo Hermitaur: Gemma ×3<br>Hermitaur: Corazza ×25<br>Minerale di machalite ×12 | 97.040 |
-| T5 | 533 | 2 | [Vita su](../abilita/vita-su.md) 3 | Daimyo Hermitaur: Guscio ×50<br>Daimyo Hermitaur: Chela ×30<br>Daimyo Hermitaur: Gemma ×6<br>Hermitaur: Corazza ×40<br>Minerale di machalite ×20 | 213.900 |
+| T1 | 35 | — | [Difesa su](../abilita/difesa-su.md) 1 | Daimyo Hermitaur: Guscio ×10<br>Hermitaur: Corazza ×6 | 1.110 |
+| T2 | 203 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Daimyo Hermitaur: Guscio ×18<br>Daimyo Hermitaur: Chela ×4<br>Hermitaur: Corazza ×10 | 18.330 |
+| T3 | 323 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Daimyo Hermitaur: Guscio ×25<br>Daimyo Hermitaur: Chela ×10<br>Hermitaur: Corazza ×15<br>Minerale di machalite ×8 | 57.850 |
+| T4 | 410 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | Daimyo Hermitaur: Guscio ×35<br>Daimyo Hermitaur: Chela ×18<br>Daimyo Hermitaur: Gemma ×3<br>Hermitaur: Corazza ×25<br>Minerale di machalite ×12 | 97.040 |
+| T5 | 533 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Evasione](../abilita/evasione.md) 2 | Daimyo Hermitaur: Guscio ×50<br>Daimyo Hermitaur: Chela ×30<br>Daimyo Hermitaur: Gemma ×6<br>Hermitaur: Corazza ×40<br>Minerale di machalite ×20 | 213.900 |
 
 ## Spira Daimyo Hermitaur
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 35 | — | [Guardia](../abilita/guardia.md) 1 | Daimyo Hermitaur: Guscio ×10<br>Hermitaur: Corazza ×6 | 1.110 |
-| T2 | 203 | — | [Guardia](../abilita/guardia.md) 1 | Daimyo Hermitaur: Guscio ×18<br>Daimyo Hermitaur: Chela ×4<br>Hermitaur: Corazza ×10 | 18.330 |
-| T3 | 323 | 1 | [Guardia](../abilita/guardia.md) 1 | Daimyo Hermitaur: Guscio ×25<br>Daimyo Hermitaur: Chela ×10<br>Hermitaur: Corazza ×15<br>Minerale di machalite ×8 | 57.850 |
-| T4 | 410 | 1 | [Guardia](../abilita/guardia.md) 2 | Daimyo Hermitaur: Guscio ×35<br>Daimyo Hermitaur: Chela ×18<br>Daimyo Hermitaur: Gemma ×3<br>Hermitaur: Corazza ×25<br>Minerale di machalite ×12 | 97.040 |
-| T5 | 533 | 1 | [Guardia](../abilita/guardia.md) 2 | Daimyo Hermitaur: Guscio ×50<br>Daimyo Hermitaur: Chela ×30<br>Daimyo Hermitaur: Gemma ×6<br>Hermitaur: Corazza ×40<br>Minerale di machalite ×20 | 213.900 |
+| T1 | 35 | — | [Recupero](../abilita/recupero.md) 1 | Daimyo Hermitaur: Guscio ×10<br>Hermitaur: Corazza ×6 | 1.110 |
+| T2 | 203 | — | [Recupero](../abilita/recupero.md) 1 | Daimyo Hermitaur: Guscio ×18<br>Daimyo Hermitaur: Chela ×4<br>Hermitaur: Corazza ×10 | 18.330 |
+| T3 | 323 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Daimyo Hermitaur: Guscio ×25<br>Daimyo Hermitaur: Chela ×10<br>Hermitaur: Corazza ×15<br>Minerale di machalite ×8 | 57.850 |
+| T4 | 410 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Daimyo Hermitaur: Guscio ×35<br>Daimyo Hermitaur: Chela ×18<br>Daimyo Hermitaur: Gemma ×3<br>Hermitaur: Corazza ×25<br>Minerale di machalite ×12 | 97.040 |
+| T5 | 533 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Daimyo Hermitaur: Guscio ×50<br>Daimyo Hermitaur: Chela ×30<br>Daimyo Hermitaur: Gemma ×6<br>Hermitaur: Corazza ×40<br>Minerale di machalite ×20 | 213.900 |
 
 ## Schinieri Daimyo Hermitaur
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 35 | — | [Adrenalina](../abilita/adrenalina.md) 1 | Daimyo Hermitaur: Guscio ×10<br>Hermitaur: Corazza ×6 | 1.110 |
-| T2 | 203 | — | [Adrenalina](../abilita/adrenalina.md) 1 | Daimyo Hermitaur: Guscio ×18<br>Daimyo Hermitaur: Chela ×4<br>Hermitaur: Corazza ×10 | 18.330 |
-| T3 | 323 | 1 | [Adrenalina](../abilita/adrenalina.md) 2 | Daimyo Hermitaur: Guscio ×25<br>Daimyo Hermitaur: Chela ×10<br>Hermitaur: Corazza ×15<br>Minerale di machalite ×8 | 57.850 |
-| T4 | 410 | 1 | [Adrenalina](../abilita/adrenalina.md) 2 | Daimyo Hermitaur: Guscio ×35<br>Daimyo Hermitaur: Chela ×18<br>Daimyo Hermitaur: Gemma ×3<br>Hermitaur: Corazza ×25<br>Minerale di machalite ×12 | 97.040 |
-| T5 | 533 | 2 | [Adrenalina](../abilita/adrenalina.md) 2 | Daimyo Hermitaur: Guscio ×50<br>Daimyo Hermitaur: Chela ×30<br>Daimyo Hermitaur: Gemma ×6<br>Hermitaur: Corazza ×40<br>Minerale di machalite ×20 | 213.900 |
+| T1 | 35 | — | [Vita su](../abilita/vita-su.md) 1 | Daimyo Hermitaur: Guscio ×10<br>Hermitaur: Corazza ×6 | 1.110 |
+| T2 | 203 | — | [Vita su](../abilita/vita-su.md) 1 | Daimyo Hermitaur: Guscio ×18<br>Daimyo Hermitaur: Chela ×4<br>Hermitaur: Corazza ×10 | 18.330 |
+| T3 | 323 | 1 | [Vita su](../abilita/vita-su.md) 2 | Daimyo Hermitaur: Guscio ×25<br>Daimyo Hermitaur: Chela ×10<br>Hermitaur: Corazza ×15<br>Minerale di machalite ×8 | 57.850 |
+| T4 | 410 | 1 | [Vita su](../abilita/vita-su.md) 2 | Daimyo Hermitaur: Guscio ×35<br>Daimyo Hermitaur: Chela ×18<br>Daimyo Hermitaur: Gemma ×3<br>Hermitaur: Corazza ×25<br>Minerale di machalite ×12 | 97.040 |
+| T5 | 533 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Daimyo Hermitaur: Guscio ×50<br>Daimyo Hermitaur: Chela ×30<br>Daimyo Hermitaur: Gemma ×6<br>Hermitaur: Corazza ×40<br>Minerale di machalite ×20 | 213.900 |
 
 ## Vedi anche
 

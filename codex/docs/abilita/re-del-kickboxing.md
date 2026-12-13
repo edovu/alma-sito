@@ -27,13 +27,13 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Brachydios](../armature/set-brachydios.md) | A | Guanti (1) |
+| [Set Brachydios](../armature/set-brachydios.md) | A | Elmo (1) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Re del Kickboxing I | 1 | 100 | Gioiello akito ×3<br>Brachydios: Scaglia ×25 | 42.600 |
+| Gemma Re del Kickboxing I | 1 | 120 | Gioiello akito ×3<br>Brachydios: Scaglia ×25 | 42.600 |
 
 
 ## Vedi anche

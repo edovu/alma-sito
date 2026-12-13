@@ -28,19 +28,19 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Stivali (1 → 2) |
+| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Torso (2) |
 | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Guanti (1 → 2) |
-| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Stivali (1 → 2) |
-| [Set Gravios](../armature/set-gravios.md) | B | Stivali (1 → 2) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Stivali (1 → 2) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Stivali (1 → 2) |
+| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Cinta (1 → 2) |
+| [Set Gravios](../armature/set-gravios.md) | B | Elmo (1) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Torso (1 → 2) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Torso (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Cartucciera I | 1 | 60 | Gioiello suiko ×3<br>Cephadrome: Scaglia ×15 | 20.200 |
-| Gemma Cartucciera II | 2 | 300 | Gioiello scorrisangue ×5<br>Lavasioth: Corazza ×20<br>Lavasioth: Gemma ×5 | 833.600 |
+| Gemma Cartucciera II | 2 | 200 | Gioiello scorrisangue ×5<br>Lavasioth: Corazza ×20<br>Lavasioth: Gemma ×5 | 833.600 |
 
 ### Abilità combinate
 

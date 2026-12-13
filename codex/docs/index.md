@@ -86,7 +86,7 @@ Il **Codex** è il manuale di **Alma**, il bot di caccia della Gilda su Discord:
 -   :material-diamond-stone: **[Gemme](gemme/index.md)**
 
     ---
-    Le 110 gemme da incastonare.
+    Le 139 gemme da incastonare.
 
 -   :material-necklace: **[Talismani](talismani/index.md)**
 

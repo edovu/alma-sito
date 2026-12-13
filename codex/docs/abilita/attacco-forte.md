@@ -29,20 +29,20 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Monoblos](../armature/set-monoblos.md) | C | Stivali (1 → 3) |
 | [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Elmo (1 → 3) |
-| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Torso (2 → 3) |
-| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Elmo (1 → 3) |
-| [Set Akantor](../armature/set-akantor.md) | A | Torso (2 → 3) |
-| [Set Ukanlos](../armature/set-ukanlos.md) | S | Elmo (2 → 3) |
-| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Torso (2 → 3) |
+| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Cinta (1 → 2) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Stivali (1 → 3) |
+| [Set Akantor](../armature/set-akantor.md) | A | Guanti (1) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Torso (1 → 2) |
+| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Stivali (2 → 3) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Attacco forte I | 1 | 200 | Gioiello lucedisol ×3<br>Diablos nera: Guscio ×30<br>Diablos nera: Corno ×10 | 128.500 |
-| Gemma Attacco forte II | 2 | 350 | Gioiello lapislazuli ×5<br>Lao-Shan Lung: Roccia ×25<br>Lao-Shan Lung: Gemma ×8 | 1.188.500 |
+| Gemma Attacco forte I | 1 | 120 | Gioiello akito ×3<br>Diablos nera: Guscio ×30<br>Diablos nera: Corno ×10 | 128.500 |
+| Gemma Attacco forte II | 2 | 250 | Gioiello lapislazuli ×5<br>Lao-Shan Lung: Roccia ×25<br>Lao-Shan Lung: Gemma ×8 | 1.188.500 |
+| Gemma Attacco forte III | 3 | 350 | Gioiello lapislazuli ×8<br>Lao-Shan Lung: Roccia ×40<br>Lao-Shan Lung: Gemma ×15 | 3.500.000 |
 
 ### Abilità combinate
 

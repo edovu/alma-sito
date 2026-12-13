@@ -28,15 +28,15 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Elmo (1 → 2) |
-| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Guanti (1 → 2) |
+| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Elmo (1) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Cinta (1) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Kickboxer I | 1 | 100 | Gioiello akito ×3<br>Congalala smeraldo: Pelliccia ×25 | 42.600 |
-| Gemma Kickboxer II | 2 | 200 | Gioiello lucedisol ×5<br>Blangonga rame: Pelle ×20<br>Blangonga rame: Gemma ×5 | 385.500 |
+| Gemma Kickboxer I | 1 | 120 | Gioiello akito ×3<br>Congalala smeraldo: Pelliccia ×25 | 42.600 |
+| Gemma Kickboxer II | 2 | 250 | Gioiello lucedisol ×5<br>Blangonga rame: Pelle ×20<br>Blangonga rame: Gemma ×5 | 385.500 |
 
 
 ## Vedi anche

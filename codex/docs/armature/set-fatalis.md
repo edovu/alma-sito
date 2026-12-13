@@ -27,57 +27,57 @@
 
     [Dettagli dell'abilità](../abilita/essenza-del-fatalis.md)
 
-**Abilità con tutti i pezzi al T5:** [Occhio critico](../abilita/occhio-critico.md) 3, [Attacco su](../abilita/attacco-su.md) 3, [Bonus critico](../abilita/bonus-critico.md) 3, [Incessante](../abilita/incessante.md) 3, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Scherma](../abilita/scherma.md) 1, [Tenacia](../abilita/tenacia.md) 1, [Guardia](../abilita/guardia.md) 1
+**Abilità con tutti i pezzi al T5:** [Lampo](../abilita/lampo.md) 4, [Instancabile](../abilita/instancabile.md) 3, [Incessante](../abilita/incessante.md) 2, [Furia](../abilita/furia.md) 2, [Indebolito](../abilita/indebolito.md) 2, [Punto debole](../abilita/punto-debole.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 1, [Scherma](../abilita/scherma.md) 1, [Tenacia](../abilita/tenacia.md) 1
 
 ## Elmo Fatalis
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 100 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Fatalis: Scaglia ×10 | 5.880 |
+| T1 | 100 | 2 | [Occhio critico](../abilita/occhio-critico.md) 1 | Fatalis: Scaglia ×10 | 5.880 |
 | T2 | 250 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Fatalis: Scaglia ×18<br>Fatalis: Occhio ×4 | 26.290 |
-| T3 | 357 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3 | Fatalis: Scaglia ×25<br>Fatalis: Occhio ×10<br>Minerale di meldspar ×8 | 70.960 |
-| T4 | 434 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3 | Fatalis: Scaglia ×35<br>Fatalis: Occhio ×18<br>Fatalis: Gemma ×3<br>Minerale di meldspar ×12 | 111.910 |
-| T5 | 544 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Scherma](../abilita/scherma.md) 1 | Fatalis: Scaglia ×50<br>Fatalis: Occhio ×30<br>Fatalis: Gemma ×6<br>Minerale di meldspar ×20 | 232.010 |
+| T3 | 357 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Fatalis: Scaglia ×25<br>Fatalis: Occhio ×10<br>Minerale di meldspar ×8 | 70.960 |
+| T4 | 434 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | Fatalis: Scaglia ×35<br>Fatalis: Occhio ×18<br>Fatalis: Gemma ×3<br>Minerale di meldspar ×12 | 111.910 |
+| T5 | 544 | 3 | [Lampo](../abilita/lampo.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Fatalis: Scaglia ×50<br>Fatalis: Occhio ×30<br>Fatalis: Gemma ×6<br>Minerale di meldspar ×20 | 232.010 |
 
 ## Cotta Fatalis
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 100 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Fatalis: Scaglia ×10 | 5.880 |
-| T2 | 250 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Fatalis: Scaglia ×18<br>Fatalis: Occhio ×4 | 26.290 |
-| T3 | 357 | 3 | [Attacco su](../abilita/attacco-su.md) 3 | Fatalis: Scaglia ×25<br>Fatalis: Occhio ×10<br>Minerale di meldspar ×8 | 70.960 |
-| T4 | 434 | 3 | [Attacco su](../abilita/attacco-su.md) 3<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Fatalis: Scaglia ×35<br>Fatalis: Occhio ×18<br>Fatalis: Gemma ×3<br>Minerale di meldspar ×12 | 111.910 |
-| T5 | 544 | 3 | [Attacco su](../abilita/attacco-su.md) 3<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | Fatalis: Scaglia ×50<br>Fatalis: Occhio ×30<br>Fatalis: Gemma ×6<br>Minerale di meldspar ×20 | 232.010 |
+| T1 | 100 | 2 | [Bonus critico](../abilita/bonus-critico.md) 1 | Fatalis: Scaglia ×10 | 5.880 |
+| T2 | 250 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Fatalis: Scaglia ×18<br>Fatalis: Occhio ×4 | 26.290 |
+| T3 | 357 | 3 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Incessante](../abilita/incessante.md) 1 | Fatalis: Scaglia ×25<br>Fatalis: Occhio ×10<br>Minerale di meldspar ×8 | 70.960 |
+| T4 | 434 | 3 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Incessante](../abilita/incessante.md) 1 | Fatalis: Scaglia ×35<br>Fatalis: Occhio ×18<br>Fatalis: Gemma ×3<br>Minerale di meldspar ×12 | 111.910 |
+| T5 | 544 | 3 | [Lampo](../abilita/lampo.md) 2<br>[Incessante](../abilita/incessante.md) 2 | Fatalis: Scaglia ×50<br>Fatalis: Occhio ×30<br>Fatalis: Gemma ×6<br>Minerale di meldspar ×20 | 232.010 |
 
 ## Bracciali Fatalis
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 100 | 1 | [Tenacia](../abilita/tenacia.md) 1 | Fatalis: Scaglia ×10 | 5.880 |
-| T2 | 250 | 2 | [Tenacia](../abilita/tenacia.md) 1<br>[Guardia](../abilita/guardia.md) 1 | Fatalis: Scaglia ×18<br>Fatalis: Occhio ×4 | 26.290 |
-| T3 | 357 | 2 | [Tenacia](../abilita/tenacia.md) 1<br>[Guardia](../abilita/guardia.md) 1 | Fatalis: Scaglia ×25<br>Fatalis: Occhio ×10<br>Minerale di meldspar ×8 | 70.960 |
-| T4 | 434 | 3 | [Tenacia](../abilita/tenacia.md) 1<br>[Guardia](../abilita/guardia.md) 1 | Fatalis: Scaglia ×35<br>Fatalis: Occhio ×18<br>Fatalis: Gemma ×3<br>Minerale di meldspar ×12 | 111.910 |
-| T5 | 544 | 3 | [Tenacia](../abilita/tenacia.md) 1<br>[Guardia](../abilita/guardia.md) 1 | Fatalis: Scaglia ×50<br>Fatalis: Occhio ×30<br>Fatalis: Gemma ×6<br>Minerale di meldspar ×20 | 232.010 |
+| T1 | 100 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Fatalis: Scaglia ×10 | 5.880 |
+| T2 | 250 | 2 | [Furia](../abilita/furia.md) 1 | Fatalis: Scaglia ×18<br>Fatalis: Occhio ×4 | 26.290 |
+| T3 | 357 | 2 | [Furia](../abilita/furia.md) 1 | Fatalis: Scaglia ×25<br>Fatalis: Occhio ×10<br>Minerale di meldspar ×8 | 70.960 |
+| T4 | 434 | 3 | [Furia](../abilita/furia.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Fatalis: Scaglia ×35<br>Fatalis: Occhio ×18<br>Fatalis: Gemma ×3<br>Minerale di meldspar ×12 | 111.910 |
+| T5 | 544 | 3 | [Furia](../abilita/furia.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Fatalis: Scaglia ×50<br>Fatalis: Occhio ×30<br>Fatalis: Gemma ×6<br>Minerale di meldspar ×20 | 232.010 |
 
 ## Spira Fatalis
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 100 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Fatalis: Scaglia ×10 | 5.880 |
-| T2 | 250 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Fatalis: Scaglia ×18<br>Fatalis: Occhio ×4 | 26.290 |
-| T3 | 357 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Fatalis: Scaglia ×25<br>Fatalis: Occhio ×10<br>Minerale di meldspar ×8 | 70.960 |
-| T4 | 434 | 2 | [Bonus critico](../abilita/bonus-critico.md) 3 | Fatalis: Scaglia ×35<br>Fatalis: Occhio ×18<br>Fatalis: Gemma ×3<br>Minerale di meldspar ×12 | 111.910 |
-| T5 | 544 | 3 | [Bonus critico](../abilita/bonus-critico.md) 3 | Fatalis: Scaglia ×50<br>Fatalis: Occhio ×30<br>Fatalis: Gemma ×6<br>Minerale di meldspar ×20 | 232.010 |
+| T1 | 100 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Fatalis: Scaglia ×10 | 5.880 |
+| T2 | 250 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Fatalis: Scaglia ×18<br>Fatalis: Occhio ×4 | 26.290 |
+| T3 | 357 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Fatalis: Scaglia ×25<br>Fatalis: Occhio ×10<br>Minerale di meldspar ×8 | 70.960 |
+| T4 | 434 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Fatalis: Scaglia ×35<br>Fatalis: Occhio ×18<br>Fatalis: Gemma ×3<br>Minerale di meldspar ×12 | 111.910 |
+| T5 | 544 | 3 | [Instancabile](../abilita/instancabile.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | Fatalis: Scaglia ×50<br>Fatalis: Occhio ×30<br>Fatalis: Gemma ×6<br>Minerale di meldspar ×20 | 232.010 |
 
 ## Schinieri Fatalis
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 100 | 1 | [Incessante](../abilita/incessante.md) 1 | Fatalis: Scaglia ×10 | 5.880 |
-| T2 | 250 | 2 | [Incessante](../abilita/incessante.md) 2 | Fatalis: Scaglia ×18<br>Fatalis: Occhio ×4 | 26.290 |
-| T3 | 357 | 2 | [Incessante](../abilita/incessante.md) 2 | Fatalis: Scaglia ×25<br>Fatalis: Occhio ×10<br>Minerale di meldspar ×8 | 70.960 |
-| T4 | 434 | 2 | [Incessante](../abilita/incessante.md) 3 | Fatalis: Scaglia ×35<br>Fatalis: Occhio ×18<br>Fatalis: Gemma ×3<br>Minerale di meldspar ×12 | 111.910 |
-| T5 | 544 | 3 | [Incessante](../abilita/incessante.md) 3 | Fatalis: Scaglia ×50<br>Fatalis: Occhio ×30<br>Fatalis: Gemma ×6<br>Minerale di meldspar ×20 | 232.010 |
+| T1 | 100 | 1 | [Tenacia](../abilita/tenacia.md) 1 | Fatalis: Scaglia ×10 | 5.880 |
+| T2 | 250 | 2 | [Tenacia](../abilita/tenacia.md) 1 | Fatalis: Scaglia ×18<br>Fatalis: Occhio ×4 | 26.290 |
+| T3 | 357 | 2 | [Tenacia](../abilita/tenacia.md) 1<br>[Punto debole](../abilita/punto-debole.md) 1 | Fatalis: Scaglia ×25<br>Fatalis: Occhio ×10<br>Minerale di meldspar ×8 | 70.960 |
+| T4 | 434 | 2 | [Tenacia](../abilita/tenacia.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Fatalis: Scaglia ×35<br>Fatalis: Occhio ×18<br>Fatalis: Gemma ×3<br>Minerale di meldspar ×12 | 111.910 |
+| T5 | 544 | 3 | [Tenacia](../abilita/tenacia.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Fatalis: Scaglia ×50<br>Fatalis: Occhio ×30<br>Fatalis: Gemma ×6<br>Minerale di meldspar ×20 | 232.010 |
 
 ## Vedi anche
 

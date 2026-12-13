@@ -25,7 +25,7 @@ Niente critici; danni ×(1 + chance critico / 200).
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Amatsu](../armature/set-amatsu.md) | A | Torso (1) |
+| [Set Amatsu](../armature/set-amatsu.md) | A | Cinta (1) |
 | [Set Nakarkos](../armature/set-nakarkos.md) | S | Torso (1) |
 
 ### Gemme

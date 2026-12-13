@@ -29,20 +29,37 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Gammoth](../armature/set-gammoth.md) | B | Guanti (1 → 3) |
-| [Set Gravios](../armature/set-gravios.md) | B | Guanti (1 → 3) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Guanti (1 → 3) |
-| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Guanti (1 → 3) |
-| [Set Ukanlos](../armature/set-ukanlos.md) | S | Guanti (1 → 3) |
-| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Torso (2 → 3) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Torso (2 → 3) |
+| [Set Barroth](../armature/set-barroth.md) | C | Cinta (1) |
+| [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Guanti (1) |
+| [Set Khezu](../armature/set-khezu.md) | C | Elmo (1) |
+| [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Torso (1) |
+| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Guanti (1) |
+| [Set Basarios](../armature/set-basarios.md) | C | Torso (1) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Stivali (1) |
+| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Stivali (1) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Stivali (1) |
+| [Set Gravios](../armature/set-gravios.md) | B | Torso (1) |
+| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Guanti (1), Cinta (1) |
+| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Elmo (1) |
+| [Set Rajang](../armature/set-rajang.md) | A | Torso (1) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Cinta (1) |
+| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Elmo (1) |
+| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Stivali (1) |
+| [Set Deviljho](../armature/set-deviljho.md) | A | Torso (1) |
+| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Elmo (1), Guanti (1) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Elmo (2), Guanti (1 → 2) |
+| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Stivali (2) |
+| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Guanti (1 → 2) |
+| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Cinta (1 → 2) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Elmo (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Fortezza I | 1 | 100 | Gioiello akito ×3<br>Gammoth: Pelliccia ×25 | 42.600 |
-| Gemma Fortezza II | 2 | 200 | Gioiello lucedisol ×5<br>Ukanlos: Zanna ×20<br>Ukanlos: Gemma ×5 | 385.500 |
+| Gemma Fortezza I | 1 | 120 | Gioiello akito ×3<br>Gammoth: Pelliccia ×25 | 42.600 |
+| Gemma Fortezza II | 2 | 250 | Gioiello lucedisol ×5<br>Ukanlos: Zanna ×20<br>Ukanlos: Gemma ×5 | 385.500 |
+| Gemma Fortezza III | 3 | 350 | Gioiello lapislazuli ×8<br>Ukanlos: Zanna ×40<br>Ukanlos: Gemma ×15 | 3.500.000 |
 
 
 ## Vedi anche

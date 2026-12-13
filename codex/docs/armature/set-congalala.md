@@ -17,7 +17,7 @@
 
 **Set Congalala** è un'armatura di **rango C**, fatta con i materiali del [Congalala](../mostri/026-congalala.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Attacco su](../abilita/attacco-su.md) 3, [Colpo disarmato](../abilita/colpo-disarmato.md) 3, [Recupero](../abilita/recupero.md) 3, [Bonus critico](../abilita/bonus-critico.md) 2, [Scherma](../abilita/scherma.md) 2
+**Abilità con tutti i pezzi al T5:** [Colpo disarmato](../abilita/colpo-disarmato.md) 3, [Bonus critico](../abilita/bonus-critico.md) 2, [Recupero](../abilita/recupero.md) 2, [Scherma](../abilita/scherma.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Furia](../abilita/furia.md) 1, [Lupo solitario](../abilita/lupo-solitario.md) 1, [Difesa su](../abilita/difesa-su.md) 1, [Vita su](../abilita/vita-su.md) 1
 
 ## Elmo Congalala
 
@@ -27,7 +27,7 @@
 | T2 | 201 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Congalala: Artiglio ×18<br>Congalala: Pelliccia ×4<br>Conga: Pelliccia ×10 | 18.110 |
 | T3 | 322 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Congalala: Artiglio ×25<br>Congalala: Pelliccia ×10<br>Conga: Pelliccia ×15<br>Minerale di machalite ×8 | 57.480 |
 | T4 | 409 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Congalala: Artiglio ×35<br>Congalala: Pelliccia ×18<br>Congalala: Gemma ×3<br>Conga: Pelliccia ×25<br>Minerale di machalite ×12 | 96.620 |
-| T5 | 533 | 2 | [Attacco su](../abilita/attacco-su.md) 3 | Congalala: Artiglio ×50<br>Congalala: Pelliccia ×30<br>Congalala: Gemma ×6<br>Conga: Pelliccia ×40<br>Minerale di machalite ×20 | 213.390 |
+| T5 | 533 | 2 | [Furia](../abilita/furia.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Congalala: Artiglio ×50<br>Congalala: Pelliccia ×30<br>Congalala: Gemma ×6<br>Conga: Pelliccia ×40<br>Minerale di machalite ×20 | 213.390 |
 
 ## Cotta Congalala
 
@@ -47,27 +47,27 @@
 | T2 | 201 | 1 | [Recupero](../abilita/recupero.md) 1 | Congalala: Artiglio ×18<br>Congalala: Pelliccia ×4<br>Conga: Pelliccia ×10 | 18.110 |
 | T3 | 322 | 1 | [Recupero](../abilita/recupero.md) 2 | Congalala: Artiglio ×25<br>Congalala: Pelliccia ×10<br>Conga: Pelliccia ×15<br>Minerale di machalite ×8 | 57.480 |
 | T4 | 409 | 1 | [Recupero](../abilita/recupero.md) 2 | Congalala: Artiglio ×35<br>Congalala: Pelliccia ×18<br>Congalala: Gemma ×3<br>Conga: Pelliccia ×25<br>Minerale di machalite ×12 | 96.620 |
-| T5 | 533 | 2 | [Recupero](../abilita/recupero.md) 3 | Congalala: Artiglio ×50<br>Congalala: Pelliccia ×30<br>Congalala: Gemma ×6<br>Conga: Pelliccia ×40<br>Minerale di machalite ×20 | 213.390 |
+| T5 | 533 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Congalala: Artiglio ×50<br>Congalala: Pelliccia ×30<br>Congalala: Gemma ×6<br>Conga: Pelliccia ×40<br>Minerale di machalite ×20 | 213.390 |
 
 ## Spira Congalala
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 33 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Congalala: Artiglio ×10<br>Conga: Pelliccia ×6 | 1.010 |
-| T2 | 201 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Congalala: Artiglio ×18<br>Congalala: Pelliccia ×4<br>Conga: Pelliccia ×10 | 18.110 |
-| T3 | 322 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Congalala: Artiglio ×25<br>Congalala: Pelliccia ×10<br>Conga: Pelliccia ×15<br>Minerale di machalite ×8 | 57.480 |
-| T4 | 409 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Congalala: Artiglio ×35<br>Congalala: Pelliccia ×18<br>Congalala: Gemma ×3<br>Conga: Pelliccia ×25<br>Minerale di machalite ×12 | 96.620 |
-| T5 | 533 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Congalala: Artiglio ×50<br>Congalala: Pelliccia ×30<br>Congalala: Gemma ×6<br>Conga: Pelliccia ×40<br>Minerale di machalite ×20 | 213.390 |
+| T1 | 33 | — | [Scherma](../abilita/scherma.md) 1 | Congalala: Artiglio ×10<br>Conga: Pelliccia ×6 | 1.010 |
+| T2 | 201 | — | [Scherma](../abilita/scherma.md) 1 | Congalala: Artiglio ×18<br>Congalala: Pelliccia ×4<br>Conga: Pelliccia ×10 | 18.110 |
+| T3 | 322 | 1 | [Scherma](../abilita/scherma.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Congalala: Artiglio ×25<br>Congalala: Pelliccia ×10<br>Conga: Pelliccia ×15<br>Minerale di machalite ×8 | 57.480 |
+| T4 | 409 | 1 | [Scherma](../abilita/scherma.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Congalala: Artiglio ×35<br>Congalala: Pelliccia ×18<br>Congalala: Gemma ×3<br>Conga: Pelliccia ×25<br>Minerale di machalite ×12 | 96.620 |
+| T5 | 533 | 1 | [Scherma](../abilita/scherma.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Congalala: Artiglio ×50<br>Congalala: Pelliccia ×30<br>Congalala: Gemma ×6<br>Conga: Pelliccia ×40<br>Minerale di machalite ×20 | 213.390 |
 
 ## Schinieri Congalala
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 33 | — | [Scherma](../abilita/scherma.md) 1 | Congalala: Artiglio ×10<br>Conga: Pelliccia ×6 | 1.010 |
-| T2 | 201 | — | [Scherma](../abilita/scherma.md) 1 | Congalala: Artiglio ×18<br>Congalala: Pelliccia ×4<br>Conga: Pelliccia ×10 | 18.110 |
-| T3 | 322 | 1 | [Scherma](../abilita/scherma.md) 2 | Congalala: Artiglio ×25<br>Congalala: Pelliccia ×10<br>Conga: Pelliccia ×15<br>Minerale di machalite ×8 | 57.480 |
-| T4 | 409 | 1 | [Scherma](../abilita/scherma.md) 2 | Congalala: Artiglio ×35<br>Congalala: Pelliccia ×18<br>Congalala: Gemma ×3<br>Conga: Pelliccia ×25<br>Minerale di machalite ×12 | 96.620 |
-| T5 | 533 | 2 | [Scherma](../abilita/scherma.md) 2 | Congalala: Artiglio ×50<br>Congalala: Pelliccia ×30<br>Congalala: Gemma ×6<br>Conga: Pelliccia ×40<br>Minerale di machalite ×20 | 213.390 |
+| T1 | 33 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Congalala: Artiglio ×10<br>Conga: Pelliccia ×6 | 1.010 |
+| T2 | 201 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Congalala: Artiglio ×18<br>Congalala: Pelliccia ×4<br>Conga: Pelliccia ×10 | 18.110 |
+| T3 | 322 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Congalala: Artiglio ×25<br>Congalala: Pelliccia ×10<br>Conga: Pelliccia ×15<br>Minerale di machalite ×8 | 57.480 |
+| T4 | 409 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Congalala: Artiglio ×35<br>Congalala: Pelliccia ×18<br>Congalala: Gemma ×3<br>Conga: Pelliccia ×25<br>Minerale di machalite ×12 | 96.620 |
+| T5 | 533 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Congalala: Artiglio ×50<br>Congalala: Pelliccia ×30<br>Congalala: Gemma ×6<br>Conga: Pelliccia ×40<br>Minerale di machalite ×20 | 213.390 |
 
 ## Vedi anche
 

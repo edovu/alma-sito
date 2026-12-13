@@ -28,17 +28,23 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Gore Magala](../armature/set-gore-magala.md) | A | Elmo (1 → 2) |
-| [Set Akantor](../armature/set-akantor.md) | A | Guanti (1 → 2) |
+| [Set Cephadrome](../armature/set-cephadrome.md) | C | Guanti (1) |
+| [Set Seltas](../armature/set-seltas.md) | C | Stivali (1) |
+| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Cinta (1) |
+| [Set Agnaktor](../armature/set-agnaktor.md) | B | Guanti (1) |
+| [Set Glavenus](../armature/set-glavenus.md) | B | Elmo (1) |
+| [Set Gore Magala](../armature/set-gore-magala.md) | A | Stivali (1) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Torso (1) |
+| [Set Akantor](../armature/set-akantor.md) | A | Torso (1), Stivali (1) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Guanti (1 → 2) |
-| [Set Nakarkos](../armature/set-nakarkos.md) | S | Elmo (2) |
+| [Set Nakarkos](../armature/set-nakarkos.md) | S | Cinta (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Oscurità I | 1 | 100 | Gioiello akito ×3<br>Gore Magala: Scaglia ×25 | 42.600 |
-| Gemma Oscurità II | 2 | 200 | Gioiello lucedisol ×5<br>Shagaru Magala: Mantello ×20<br>Shagaru Magala: Gemma ×5 | 385.500 |
+| Gemma Oscurità I | 1 | 120 | Gioiello akito ×3<br>Gore Magala: Scaglia ×25 | 42.600 |
+| Gemma Oscurità II | 2 | 250 | Gioiello lucedisol ×5<br>Shagaru Magala: Mantello ×20<br>Shagaru Magala: Gemma ×5 | 385.500 |
 
 
 ## Vedi anche

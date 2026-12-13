@@ -32,28 +32,41 @@
 | [Pezzi Velociprey](../armature/pezzi-velociprey.md) | D | Stivali (1 → 3) |
 | [Set Fortuna](../armature/set-fortuna.md) | D | Stivali (1) |
 | [Set Hornetaur](../armature/set-hornetaur.md) | D | Cinta (1 → 2) |
-| [Set Bulldrome](../armature/set-bulldrome.md) | D | Stivali (1 → 2) |
-| [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Elmo (1 → 2) |
-| [Set Cephadrome](../armature/set-cephadrome.md) | C | Elmo (1 → 3) |
+| [Set Bulldrome](../armature/set-bulldrome.md) | D | Cinta (1) |
+| [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Stivali (1 → 2) |
+| [Set Cephadrome](../armature/set-cephadrome.md) | C | Cinta (1 → 3) |
+| [Set Barroth](../armature/set-barroth.md) | C | Guanti (1 → 2) |
 | [Set Gypceros](../armature/set-gypceros.md) | C | Elmo (1 → 3) |
-| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Elmo (1 → 3) |
-| [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Torso (1 → 3) |
-| [Set Plesioth](../armature/set-plesioth.md) | C | Torso (1 → 3) |
-| [Set Malfestio](../armature/set-malfestio.md) | C | Elmo (1 → 3) |
+| [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Guanti (2) |
+| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Torso (1 → 3) |
+| [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Guanti (1 → 3) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Cinta (1 → 3) |
+| [Set Tigrex](../armature/set-tigrex.md) | C | Cinta (2) |
+| [Set Basarios](../armature/set-basarios.md) | C | Stivali (1 → 2) |
+| [Set Malfestio](../armature/set-malfestio.md) | C | Torso (1 → 3) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Guanti (1) |
 | [Set Saggezza](../armature/set-saggezza.md) | C | Stivali (1) |
-| [Set Nargacuga](../armature/set-nargacuga.md) | B | Elmo (1 → 3) |
-| [Set Mizutsune](../armature/set-mizutsune.md) | B | Torso (2 → 3) |
-| [Set Chameleos](../armature/set-chameleos.md) | B | Elmo (1 → 3) |
-| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Torso (2 → 3) |
-| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Elmo (1 → 3) |
-| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Stivali (1 → 3) |
+| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Guanti (1) |
+| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Elmo (1 → 2) |
+| [Set Nargacuga](../armature/set-nargacuga.md) | B | Guanti (1 → 3) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Torso (1 → 2) |
+| [Set Mizutsune](../armature/set-mizutsune.md) | B | Cinta (1 → 3) |
+| [Set Gravios](../armature/set-gravios.md) | B | Torso (2) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Stivali (1 → 3) |
+| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Elmo (1 → 2) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Stivali (1 → 3) |
+| [Set Deviljho](../armature/set-deviljho.md) | A | Elmo (2) |
+| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Cinta (1 → 3) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Guanti (1 → 2) |
+| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Torso (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Evasione I | 1 | 60 | Gioiello suiko ×3<br>Yian Kut-Ku: Scaglia ×15 | 20.200 |
-| Gemma Evasione II | 2 | 300 | Gioiello scorrisangue ×5<br>Nargacuga: Pelle ×20<br>Nargacuga: Gemma ×5 | 833.600 |
+| Gemma Evasione II | 2 | 200 | Gioiello scorrisangue ×5<br>Nargacuga: Pelle ×20<br>Nargacuga: Gemma ×5 | 833.600 |
+| Gemma Evasione III | 3 | 300 | Gioiello lapislazuli ×8<br>Nargacuga: Pelle ×40<br>Nargacuga: Gemma ×15 | 2.500.000 |
 
 
 ## Vedi anche

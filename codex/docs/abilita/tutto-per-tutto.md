@@ -52,22 +52,16 @@ Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Blangonga](../armature/set-blangonga.md) | C | Stivali (1 → 2) |
-| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Stivali (1 → 2) |
-| [Set Gobul](../armature/set-gobul.md) | C | Cinta (1 → 3) |
-| [Set Teostra](../armature/set-teostra.md) | B | Torso (2 → 3) |
-| [Set Barioth](../armature/set-barioth.md) | B | Stivali (1 → 3) |
-| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Torso (1) |
-| [Set Zinogre](../armature/set-zinogre.md) | B | Stivali (1 → 3) |
-| [Set Gore Magala](../armature/set-gore-magala.md) | A | Stivali (1 → 3) |
-| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Stivali (1 → 3) |
+| [Set Teostra](../armature/set-teostra.md) | B | Cinta (1 → 3) |
+| [Set Lunastra](../armature/set-lunastra.md) | A | Elmo (1 → 3) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Tutto per tutto I | 1 | 200 | Gioiello lucedisol ×3<br>Teostra: Scaglia ×30<br>Teostra: Criniera ×10 | 128.500 |
-| Gemma Tutto per tutto II | 2 | 350 | Gioiello lapislazuli ×5<br>Amatsu: Pleura ×25<br>Amatsu: Gemma ×8 | 1.188.500 |
+| Gemma Tutto per tutto I | 1 | 120 | Gioiello akito ×3<br>Teostra: Scaglia ×30<br>Teostra: Criniera ×10 | 128.500 |
+| Gemma Tutto per tutto II | 2 | 250 | Gioiello lapislazuli ×5<br>Amatsu: Pleura ×25<br>Amatsu: Gemma ×8 | 1.188.500 |
+| Gemma Tutto per tutto III | 3 | 350 | Gioiello lapislazuli ×8<br>Amatsu: Pleura ×40<br>Amatsu: Gemma ×15 | 3.500.000 |
 
 
 ## Vedi anche

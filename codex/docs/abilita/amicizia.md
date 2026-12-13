@@ -29,15 +29,16 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Torso (1 → 3) |
-| [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Torso (2 → 3) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Cinta (1 → 3) |
+| [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Guanti (1 → 3) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Amicizia I | 1 | 60 | Gioiello suiko ×3<br>Qurupeco: Piuma ×15 | 20.200 |
-| Gemma Amicizia II | 2 | 300 | Gioiello scorrisangue ×5<br>Rathian dorata: Ala ×20<br>Rathian dorata: Gemma ×5 | 833.600 |
+| Gemma Amicizia II | 2 | 200 | Gioiello scorrisangue ×5<br>Rathian dorata: Ala ×20<br>Rathian dorata: Gemma ×5 | 833.600 |
+| Gemma Amicizia III | 3 | 300 | Gioiello lapislazuli ×8<br>Rathian dorata: Ala ×40<br>Rathian dorata: Gemma ×15 | 2.500.000 |
 
 
 ## Vedi anche

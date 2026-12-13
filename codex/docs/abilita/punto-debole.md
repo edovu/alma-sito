@@ -29,32 +29,46 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Giadrome](../armature/set-giadrome.md) | D | Guanti (1 → 2) |
 | [Set Insetto Tuono](../armature/set-insetto-tuono.md) | D | Stivali (1 → 2) |
-| [Set Velocidrome](../armature/set-velocidrome.md) | D | Stivali (1 → 2) |
-| [Set Iodrome](../armature/set-iodrome.md) | D | Cinta (1 → 2) |
-| [Set Seltas](../armature/set-seltas.md) | C | Stivali (1 → 2) |
-| [Set Qurupeco](../armature/set-qurupeco.md) | C | Guanti (1) |
-| [Set Blangonga](../armature/set-blangonga.md) | C | Cinta (1 → 2) |
-| [Set Nerscylla](../armature/set-nerscylla.md) | C | Cinta (1 → 3) |
-| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Guanti (1 → 3) |
-| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Torso (1) |
-| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Stivali (1 → 3) |
-| [Set Diablos](../armature/set-diablos.md) | B | Cinta (1 → 3) |
-| [Set Najarala](../armature/set-najarala.md) | B | Guanti (1) |
-| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Stivali (1 → 3) |
-| [Set Seregios](../armature/set-seregios.md) | A | Stivali (1 → 3) |
-| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Cinta (1 → 3) |
-| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Cinta (1 → 3) |
-| [Set Ukanlos](../armature/set-ukanlos.md) | S | Torso (1 → 2) |
-| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Elmo (2 → 3) |
-| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Elmo (1) |
+| [Set Velocidrome](../armature/set-velocidrome.md) | D | Elmo (1 → 2) |
+| [Set Cephadrome](../armature/set-cephadrome.md) | C | Stivali (1 → 2) |
+| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Stivali (1) |
+| [Set Seltas](../armature/set-seltas.md) | C | Stivali (2) |
+| [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Stivali (1) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Torso (1 → 2) |
+| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Cinta (1 → 2) |
+| [Set Monoblos](../armature/set-monoblos.md) | C | Cinta (1 → 2) |
+| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Cinta (2) |
+| [Set Rathalos](../armature/set-rathalos.md) | C | Stivali (1) |
+| [Set Kirin](../armature/set-kirin.md) | C | Stivali (1 → 2) |
+| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Guanti (1) |
+| [Set Nargacuga](../armature/set-nargacuga.md) | B | Elmo (2) |
+| [Set Agnaktor](../armature/set-agnaktor.md) | B | Elmo (1) |
+| [Set Teostra](../armature/set-teostra.md) | B | Guanti (1) |
+| [Set Astalos](../armature/set-astalos.md) | B | Torso (1) |
+| [Set Glavenus](../armature/set-glavenus.md) | B | Stivali (1 → 2) |
+| [Set Barioth](../armature/set-barioth.md) | B | Stivali (2) |
+| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Torso (1 → 2) |
+| [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Elmo (2) |
+| [Set Gore Magala](../armature/set-gore-magala.md) | A | Guanti (1 → 2) |
+| [Set Seregios](../armature/set-seregios.md) | A | Cinta (1 → 2) |
+| [Set Valstrax](../armature/set-valstrax.md) | A | Guanti (1 → 2) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Torso (2) |
+| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Torso (2) |
+| [Set Akantor](../armature/set-akantor.md) | A | Cinta (1 → 2) |
+| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Torso (1 → 3) |
+| [Set Fatalis](../armature/set-fatalis.md) | S | Stivali (1 → 2) |
+| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Elmo (1 → 3) |
+| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Torso (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Punto debole I | 1 | 200 | Gioiello lucedisol ×3<br>Glavenus: Scaglia ×30<br>Glavenus: Coda ×10 | 128.500 |
-| Gemma Punto debole II | 2 | 350 | Gioiello lapislazuli ×5<br>Ukanlos: Zanna ×25<br>Ukanlos: Gemma ×8 | 1.188.500 |
+| Gemma Punto debole I | 1 | 120 | Gioiello akito ×3<br>Glavenus: Scaglia ×30<br>Glavenus: Coda ×10 | 128.500 |
+| Gemma Punto debole II | 2 | 250 | Gioiello lapislazuli ×5<br>Ukanlos: Zanna ×25<br>Ukanlos: Gemma ×8 | 1.188.500 |
+| Gemma Punto debole III | 3 | 350 | Gioiello lapislazuli ×8<br>Ukanlos: Zanna ×40<br>Ukanlos: Gemma ×15 | 3.500.000 |
 
 
 ## Vedi anche

@@ -27,57 +27,57 @@
 
     [Dettagli dell'abilità](../abilita/essenza-del-gore-magala.md)
 
-**Abilità con tutti i pezzi al T5:** [Punto debole](../abilita/punto-debole.md) 3, [Occhio critico](../abilita/occhio-critico.md) 3, [Incessante](../abilita/incessante.md) 3, [Attacco perforante](../abilita/attacco-perforante.md) 3, [Oscurità](../abilita/oscurita.md) 2, [Ripresa](../abilita/ripresa.md) 1, [Stamina su](../abilita/stamina-su.md) 1, [Colpo doppio](../abilita/colpo-doppio.md) 1
+**Abilità con tutti i pezzi al T5:** [Adrenalina](../abilita/adrenalina.md) 3, [Punto debole](../abilita/punto-debole.md) 3, [Incessante](../abilita/incessante.md) 2, [Oscurità](../abilita/oscurita.md) 2, [Lampo](../abilita/lampo.md) 2, [Fortezza](../abilita/fortezza.md) 2, [Indebolito](../abilita/indebolito.md) 2, [Bonus critico](../abilita/bonus-critico.md) 1, [Attacco su](../abilita/attacco-su.md) 1, [Guardia](../abilita/guardia.md) 1
 
 ## Elmo Shagaru Magala
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 95 | 2 | [Punto debole](../abilita/punto-debole.md) 2 | Shagaru Magala: Scaglia ×10 | 5.400 |
-| T2 | 246 | 2 | [Punto debole](../abilita/punto-debole.md) 2 | Shagaru Magala: Scaglia ×18<br>Shagaru Magala: Mantello ×4 | 25.580 |
-| T3 | 354 | 2 | [Punto debole](../abilita/punto-debole.md) 3 | Shagaru Magala: Scaglia ×25<br>Shagaru Magala: Mantello ×10<br>Minerale di meldspar ×8 | 69.810 |
-| T4 | 432 | 3 | [Punto debole](../abilita/punto-debole.md) 3 | Shagaru Magala: Scaglia ×35<br>Shagaru Magala: Mantello ×18<br>Shagaru Magala: Gemma ×3<br>Minerale di meldspar ×12 | 110.620 |
-| T5 | 543 | 3 | [Punto debole](../abilita/punto-debole.md) 3<br>[Ripresa](../abilita/ripresa.md) 1 | Shagaru Magala: Scaglia ×50<br>Shagaru Magala: Mantello ×30<br>Shagaru Magala: Gemma ×6<br>Minerale di meldspar ×20 | 230.440 |
+| T1 | 95 | 2 | [Adrenalina](../abilita/adrenalina.md) 1 | Shagaru Magala: Scaglia ×10 | 5.400 |
+| T2 | 246 | 2 | [Adrenalina](../abilita/adrenalina.md) 2 | Shagaru Magala: Scaglia ×18<br>Shagaru Magala: Mantello ×4 | 25.580 |
+| T3 | 354 | 2 | [Adrenalina](../abilita/adrenalina.md) 2<br>[Incessante](../abilita/incessante.md) 1 | Shagaru Magala: Scaglia ×25<br>Shagaru Magala: Mantello ×10<br>Minerale di meldspar ×8 | 69.810 |
+| T4 | 432 | 3 | [Adrenalina](../abilita/adrenalina.md) 2<br>[Incessante](../abilita/incessante.md) 1 | Shagaru Magala: Scaglia ×35<br>Shagaru Magala: Mantello ×18<br>Shagaru Magala: Gemma ×3<br>Minerale di meldspar ×12 | 110.620 |
+| T5 | 543 | 3 | [Adrenalina](../abilita/adrenalina.md) 3<br>[Incessante](../abilita/incessante.md) 2 | Shagaru Magala: Scaglia ×50<br>Shagaru Magala: Mantello ×30<br>Shagaru Magala: Gemma ×6<br>Minerale di meldspar ×20 | 230.440 |
 
 ## Cotta Shagaru Magala
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 95 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Shagaru Magala: Scaglia ×10 | 5.400 |
-| T2 | 246 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Shagaru Magala: Scaglia ×18<br>Shagaru Magala: Mantello ×4 | 25.580 |
-| T3 | 354 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3 | Shagaru Magala: Scaglia ×25<br>Shagaru Magala: Mantello ×10<br>Minerale di meldspar ×8 | 69.810 |
-| T4 | 432 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3 | Shagaru Magala: Scaglia ×35<br>Shagaru Magala: Mantello ×18<br>Shagaru Magala: Gemma ×3<br>Minerale di meldspar ×12 | 110.620 |
-| T5 | 543 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Stamina su](../abilita/stamina-su.md) 1 | Shagaru Magala: Scaglia ×50<br>Shagaru Magala: Mantello ×30<br>Shagaru Magala: Gemma ×6<br>Minerale di meldspar ×20 | 230.440 |
+| T1 | 95 | 2 | [Punto debole](../abilita/punto-debole.md) 1 | Shagaru Magala: Scaglia ×10 | 5.400 |
+| T2 | 246 | 2 | [Punto debole](../abilita/punto-debole.md) 2 | Shagaru Magala: Scaglia ×18<br>Shagaru Magala: Mantello ×4 | 25.580 |
+| T3 | 354 | 3 | [Punto debole](../abilita/punto-debole.md) 2 | Shagaru Magala: Scaglia ×25<br>Shagaru Magala: Mantello ×10<br>Minerale di meldspar ×8 | 69.810 |
+| T4 | 432 | 3 | [Punto debole](../abilita/punto-debole.md) 3<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Shagaru Magala: Scaglia ×35<br>Shagaru Magala: Mantello ×18<br>Shagaru Magala: Gemma ×3<br>Minerale di meldspar ×12 | 110.620 |
+| T5 | 543 | 3 | [Punto debole](../abilita/punto-debole.md) 3<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Shagaru Magala: Scaglia ×50<br>Shagaru Magala: Mantello ×30<br>Shagaru Magala: Gemma ×6<br>Minerale di meldspar ×20 | 230.440 |
 
 ## Bracciali Shagaru Magala
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 95 | 1 | [Oscurità](../abilita/oscurita.md) 1 | Shagaru Magala: Scaglia ×10 | 5.400 |
-| T2 | 246 | 2 | [Oscurità](../abilita/oscurita.md) 2 | Shagaru Magala: Scaglia ×18<br>Shagaru Magala: Mantello ×4 | 25.580 |
-| T3 | 354 | 2 | [Oscurità](../abilita/oscurita.md) 2 | Shagaru Magala: Scaglia ×25<br>Shagaru Magala: Mantello ×10<br>Minerale di meldspar ×8 | 69.810 |
-| T4 | 432 | 3 | [Oscurità](../abilita/oscurita.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Shagaru Magala: Scaglia ×35<br>Shagaru Magala: Mantello ×18<br>Shagaru Magala: Gemma ×3<br>Minerale di meldspar ×12 | 110.620 |
-| T5 | 543 | 3 | [Oscurità](../abilita/oscurita.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Shagaru Magala: Scaglia ×50<br>Shagaru Magala: Mantello ×30<br>Shagaru Magala: Gemma ×6<br>Minerale di meldspar ×20 | 230.440 |
-
-## Spira Shagaru Magala
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 95 | 1 | [Incessante](../abilita/incessante.md) 1 | Shagaru Magala: Scaglia ×10 | 5.400 |
-| T2 | 246 | 1 | [Incessante](../abilita/incessante.md) 1 | Shagaru Magala: Scaglia ×18<br>Shagaru Magala: Mantello ×4 | 25.580 |
-| T3 | 354 | 2 | [Incessante](../abilita/incessante.md) 2 | Shagaru Magala: Scaglia ×25<br>Shagaru Magala: Mantello ×10<br>Minerale di meldspar ×8 | 69.810 |
-| T4 | 432 | 2 | [Incessante](../abilita/incessante.md) 3 | Shagaru Magala: Scaglia ×35<br>Shagaru Magala: Mantello ×18<br>Shagaru Magala: Gemma ×3<br>Minerale di meldspar ×12 | 110.620 |
-| T5 | 543 | 3 | [Incessante](../abilita/incessante.md) 3 | Shagaru Magala: Scaglia ×50<br>Shagaru Magala: Mantello ×30<br>Shagaru Magala: Gemma ×6<br>Minerale di meldspar ×20 | 230.440 |
-
-## Schinieri Shagaru Magala
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 95 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Shagaru Magala: Scaglia ×10 | 5.400 |
 | T2 | 246 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Shagaru Magala: Scaglia ×18<br>Shagaru Magala: Mantello ×4 | 25.580 |
 | T3 | 354 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Shagaru Magala: Scaglia ×25<br>Shagaru Magala: Mantello ×10<br>Minerale di meldspar ×8 | 69.810 |
-| T4 | 432 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | Shagaru Magala: Scaglia ×35<br>Shagaru Magala: Mantello ×18<br>Shagaru Magala: Gemma ×3<br>Minerale di meldspar ×12 | 110.620 |
-| T5 | 543 | 3 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | Shagaru Magala: Scaglia ×50<br>Shagaru Magala: Mantello ×30<br>Shagaru Magala: Gemma ×6<br>Minerale di meldspar ×20 | 230.440 |
+| T4 | 432 | 3 | [Oscurità](../abilita/oscurita.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Shagaru Magala: Scaglia ×35<br>Shagaru Magala: Mantello ×18<br>Shagaru Magala: Gemma ×3<br>Minerale di meldspar ×12 | 110.620 |
+| T5 | 543 | 3 | [Oscurità](../abilita/oscurita.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Shagaru Magala: Scaglia ×50<br>Shagaru Magala: Mantello ×30<br>Shagaru Magala: Gemma ×6<br>Minerale di meldspar ×20 | 230.440 |
+
+## Spira Shagaru Magala
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 95 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Shagaru Magala: Scaglia ×10 | 5.400 |
+| T2 | 246 | 1 | [Lampo](../abilita/lampo.md) 1 | Shagaru Magala: Scaglia ×18<br>Shagaru Magala: Mantello ×4 | 25.580 |
+| T3 | 354 | 2 | [Lampo](../abilita/lampo.md) 1 | Shagaru Magala: Scaglia ×25<br>Shagaru Magala: Mantello ×10<br>Minerale di meldspar ×8 | 69.810 |
+| T4 | 432 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Shagaru Magala: Scaglia ×35<br>Shagaru Magala: Mantello ×18<br>Shagaru Magala: Gemma ×3<br>Minerale di meldspar ×12 | 110.620 |
+| T5 | 543 | 3 | [Lampo](../abilita/lampo.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Shagaru Magala: Scaglia ×50<br>Shagaru Magala: Mantello ×30<br>Shagaru Magala: Gemma ×6<br>Minerale di meldspar ×20 | 230.440 |
+
+## Schinieri Shagaru Magala
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 95 | 1 | [Vita su](../abilita/vita-su.md) 1 | Shagaru Magala: Scaglia ×10 | 5.400 |
+| T2 | 246 | 2 | [Vita su](../abilita/vita-su.md) 2 | Shagaru Magala: Scaglia ×18<br>Shagaru Magala: Mantello ×4 | 25.580 |
+| T3 | 354 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Shagaru Magala: Scaglia ×25<br>Shagaru Magala: Mantello ×10<br>Minerale di meldspar ×8 | 69.810 |
+| T4 | 432 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Shagaru Magala: Scaglia ×35<br>Shagaru Magala: Mantello ×18<br>Shagaru Magala: Gemma ×3<br>Minerale di meldspar ×12 | 110.620 |
+| T5 | 543 | 3 | [Fortezza](../abilita/fortezza.md) 2<br>[Indebolito](../abilita/indebolito.md) 2 | Shagaru Magala: Scaglia ×50<br>Shagaru Magala: Mantello ×30<br>Shagaru Magala: Gemma ×6<br>Minerale di meldspar ×20 | 230.440 |
 
 ## Vedi anche
 

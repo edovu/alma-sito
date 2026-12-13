@@ -29,18 +29,41 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Zinogre](../armature/set-zinogre.md) | B | Guanti (1 → 3) |
-| [Set Rajang](../armature/set-rajang.md) | A | Elmo (1 → 3) |
-| [Set Deviljho](../armature/set-deviljho.md) | A | Guanti (1 → 3) |
-| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Elmo (2 → 3) |
-| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Guanti (1 → 3) |
+| [Set Congalala](../armature/set-congalala.md) | C | Elmo (1) |
+| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Elmo (1) |
+| [Set Blangonga](../armature/set-blangonga.md) | C | Torso (1) |
+| [Set Tigrex](../armature/set-tigrex.md) | C | Cinta (1) |
+| [Set Rathalos](../armature/set-rathalos.md) | C | Guanti (1) |
+| [Set Teostra](../armature/set-teostra.md) | B | Torso (1) |
+| [Set Diablos](../armature/set-diablos.md) | B | Elmo (1) |
+| [Set Zinogre](../armature/set-zinogre.md) | B | Torso (1), Guanti (1) |
+| [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Cinta (1) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Elmo (1) |
+| [Set Gore Magala](../armature/set-gore-magala.md) | A | Torso (1) |
+| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Guanti (1), Cinta (1) |
+| [Set Rajang](../armature/set-rajang.md) | A | Cinta (1) |
+| [Set Valstrax](../armature/set-valstrax.md) | A | Torso (1) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Stivali (1) |
+| [Set Brachydios](../armature/set-brachydios.md) | A | Stivali (1) |
+| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Torso (1) |
+| [Set Deviljho](../armature/set-deviljho.md) | A | Elmo (1), Guanti (1) |
+| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Cinta (1) |
+| [Set Akantor](../armature/set-akantor.md) | A | Guanti (1) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Torso (1 → 2) |
+| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Elmo (1 → 2) |
+| [Set Alatreon](../armature/set-alatreon.md) | S | Torso (1 → 2) |
+| [Set Nakarkos](../armature/set-nakarkos.md) | S | Stivali (1 → 2) |
+| [Set Fatalis](../armature/set-fatalis.md) | S | Guanti (1 → 2) |
+| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Torso (1 → 2) |
+| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Cinta (2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Furia I | 1 | 100 | Gioiello akito ×3<br>Zinogre: Artiglio ×25 | 42.600 |
-| Gemma Furia II | 2 | 200 | Gioiello lucedisol ×5<br>Deviljho: Zanna ×20<br>Deviljho: Gemma ×5 | 385.500 |
+| Gemma Furia I | 1 | 120 | Gioiello akito ×3<br>Zinogre: Artiglio ×25 | 42.600 |
+| Gemma Furia II | 2 | 250 | Gioiello lucedisol ×5<br>Deviljho: Zanna ×20<br>Deviljho: Gemma ×5 | 385.500 |
+| Gemma Furia III | 3 | 350 | Gioiello lapislazuli ×8<br>Deviljho: Zanna ×40<br>Deviljho: Gemma ×15 | 3.500.000 |
 
 
 ## Vedi anche

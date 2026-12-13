@@ -17,27 +17,27 @@
 
 **Set Plesioth** è un'armatura di **rango C**, fatta con i materiali del [Plesioth](../mostri/040-plesioth.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Recupero](../abilita/recupero.md) 3, [Evasione](../abilita/evasione.md) 3, [Status up](../abilita/status-up.md) 3, [Scherma](../abilita/scherma.md) 3, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1
+**Abilità con tutti i pezzi al T5:** [Recupero](../abilita/recupero.md) 3, [Evasione](../abilita/evasione.md) 3, [Guardia](../abilita/guardia.md) 2, [Vita su](../abilita/vita-su.md) 2, [Medicina](../abilita/medicina.md) 2, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1, [Anormalità](../abilita/anormalita.md) 1, [Occhio critico](../abilita/occhio-critico.md) 1
 
 ## Elmo Plesioth
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 46 | — | [Recupero](../abilita/recupero.md) 1 | Plesioth: Scaglia ×10 | 1.780 |
-| T2 | 211 | 1 | [Recupero](../abilita/recupero.md) 2 | Plesioth: Scaglia ×18<br>Plesioth: Pinna ×4 | 19.640 |
-| T3 | 329 | 1 | [Recupero](../abilita/recupero.md) 2 | Plesioth: Scaglia ×25<br>Plesioth: Pinna ×10<br>Minerale di machalite ×8 | 60.040 |
-| T4 | 414 | 2 | [Recupero](../abilita/recupero.md) 3 | Plesioth: Scaglia ×35<br>Plesioth: Pinna ×18<br>Plesioth: Gemma ×3<br>Minerale di machalite ×12 | 99.550 |
-| T5 | 535 | 2 | [Recupero](../abilita/recupero.md) 3 | Plesioth: Scaglia ×50<br>Plesioth: Pinna ×30<br>Plesioth: Gemma ×6<br>Minerale di machalite ×20 | 216.980 |
+| T1 | 46 | — | [Guardia](../abilita/guardia.md) 1 | Plesioth: Scaglia ×10 | 1.780 |
+| T2 | 211 | 1 | [Guardia](../abilita/guardia.md) 1 | Plesioth: Scaglia ×18<br>Plesioth: Pinna ×4 | 19.640 |
+| T3 | 329 | 1 | [Guardia](../abilita/guardia.md) 2 | Plesioth: Scaglia ×25<br>Plesioth: Pinna ×10<br>Minerale di machalite ×8 | 60.040 |
+| T4 | 414 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Plesioth: Scaglia ×35<br>Plesioth: Pinna ×18<br>Plesioth: Gemma ×3<br>Minerale di machalite ×12 | 99.550 |
+| T5 | 535 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Plesioth: Scaglia ×50<br>Plesioth: Pinna ×30<br>Plesioth: Gemma ×6<br>Minerale di machalite ×20 | 216.980 |
 
 ## Cotta Plesioth
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 46 | 1 | [Evasione](../abilita/evasione.md) 1 | Plesioth: Scaglia ×10 | 1.780 |
-| T2 | 211 | 1 | [Evasione](../abilita/evasione.md) 2 | Plesioth: Scaglia ×18<br>Plesioth: Pinna ×4 | 19.640 |
-| T3 | 329 | 1 | [Evasione](../abilita/evasione.md) 2 | Plesioth: Scaglia ×25<br>Plesioth: Pinna ×10<br>Minerale di machalite ×8 | 60.040 |
-| T4 | 414 | 2 | [Evasione](../abilita/evasione.md) 3 | Plesioth: Scaglia ×35<br>Plesioth: Pinna ×18<br>Plesioth: Gemma ×3<br>Minerale di machalite ×12 | 99.550 |
-| T5 | 535 | 2 | [Evasione](../abilita/evasione.md) 3 | Plesioth: Scaglia ×50<br>Plesioth: Pinna ×30<br>Plesioth: Gemma ×6<br>Minerale di machalite ×20 | 216.980 |
+| T1 | 46 | 1 | [Recupero](../abilita/recupero.md) 1 | Plesioth: Scaglia ×10 | 1.780 |
+| T2 | 211 | 1 | [Recupero](../abilita/recupero.md) 2 | Plesioth: Scaglia ×18<br>Plesioth: Pinna ×4 | 19.640 |
+| T3 | 329 | 1 | [Recupero](../abilita/recupero.md) 2 | Plesioth: Scaglia ×25<br>Plesioth: Pinna ×10<br>Minerale di machalite ×8 | 60.040 |
+| T4 | 414 | 2 | [Recupero](../abilita/recupero.md) 2 | Plesioth: Scaglia ×35<br>Plesioth: Pinna ×18<br>Plesioth: Gemma ×3<br>Minerale di machalite ×12 | 99.550 |
+| T5 | 535 | 2 | [Recupero](../abilita/recupero.md) 3 | Plesioth: Scaglia ×50<br>Plesioth: Pinna ×30<br>Plesioth: Gemma ×6<br>Minerale di machalite ×20 | 216.980 |
 
 ## Bracciali Plesioth
 
@@ -47,27 +47,27 @@
 | T2 | 211 | 1 | [Status up](../abilita/status-up.md) 1 | Plesioth: Scaglia ×18<br>Plesioth: Pinna ×4 | 19.640 |
 | T3 | 329 | 1 | [Status up](../abilita/status-up.md) 2 | Plesioth: Scaglia ×25<br>Plesioth: Pinna ×10<br>Minerale di machalite ×8 | 60.040 |
 | T4 | 414 | 1 | [Status up](../abilita/status-up.md) 2 | Plesioth: Scaglia ×35<br>Plesioth: Pinna ×18<br>Plesioth: Gemma ×3<br>Minerale di machalite ×12 | 99.550 |
-| T5 | 535 | 2 | [Status up](../abilita/status-up.md) 3 | Plesioth: Scaglia ×50<br>Plesioth: Pinna ×30<br>Plesioth: Gemma ×6<br>Minerale di machalite ×20 | 216.980 |
+| T5 | 535 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Plesioth: Scaglia ×50<br>Plesioth: Pinna ×30<br>Plesioth: Gemma ×6<br>Minerale di machalite ×20 | 216.980 |
 
 ## Spira Plesioth
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 46 | — | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Plesioth: Scaglia ×10 | 1.780 |
-| T2 | 211 | — | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Plesioth: Scaglia ×18<br>Plesioth: Pinna ×4 | 19.640 |
-| T3 | 329 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Plesioth: Scaglia ×25<br>Plesioth: Pinna ×10<br>Minerale di machalite ×8 | 60.040 |
-| T4 | 414 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Plesioth: Scaglia ×35<br>Plesioth: Pinna ×18<br>Plesioth: Gemma ×3<br>Minerale di machalite ×12 | 99.550 |
-| T5 | 535 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Plesioth: Scaglia ×50<br>Plesioth: Pinna ×30<br>Plesioth: Gemma ×6<br>Minerale di machalite ×20 | 216.980 |
+| T1 | 46 | — | [Evasione](../abilita/evasione.md) 1 | Plesioth: Scaglia ×10 | 1.780 |
+| T2 | 211 | — | [Evasione](../abilita/evasione.md) 2 | Plesioth: Scaglia ×18<br>Plesioth: Pinna ×4 | 19.640 |
+| T3 | 329 | 1 | [Evasione](../abilita/evasione.md) 2 | Plesioth: Scaglia ×25<br>Plesioth: Pinna ×10<br>Minerale di machalite ×8 | 60.040 |
+| T4 | 414 | 1 | [Evasione](../abilita/evasione.md) 3 | Plesioth: Scaglia ×35<br>Plesioth: Pinna ×18<br>Plesioth: Gemma ×3<br>Minerale di machalite ×12 | 99.550 |
+| T5 | 535 | 1 | [Evasione](../abilita/evasione.md) 3 | Plesioth: Scaglia ×50<br>Plesioth: Pinna ×30<br>Plesioth: Gemma ×6<br>Minerale di machalite ×20 | 216.980 |
 
 ## Schinieri Plesioth
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 46 | — | [Scherma](../abilita/scherma.md) 1 | Plesioth: Scaglia ×10 | 1.780 |
-| T2 | 211 | — | [Scherma](../abilita/scherma.md) 1 | Plesioth: Scaglia ×18<br>Plesioth: Pinna ×4 | 19.640 |
-| T3 | 329 | 1 | [Scherma](../abilita/scherma.md) 2 | Plesioth: Scaglia ×25<br>Plesioth: Pinna ×10<br>Minerale di machalite ×8 | 60.040 |
-| T4 | 414 | 1 | [Scherma](../abilita/scherma.md) 2 | Plesioth: Scaglia ×35<br>Plesioth: Pinna ×18<br>Plesioth: Gemma ×3<br>Minerale di machalite ×12 | 99.550 |
-| T5 | 535 | 2 | [Scherma](../abilita/scherma.md) 3 | Plesioth: Scaglia ×50<br>Plesioth: Pinna ×30<br>Plesioth: Gemma ×6<br>Minerale di machalite ×20 | 216.980 |
+| T1 | 46 | — | [Medicina](../abilita/medicina.md) 1 | Plesioth: Scaglia ×10 | 1.780 |
+| T2 | 211 | — | [Medicina](../abilita/medicina.md) 1 | Plesioth: Scaglia ×18<br>Plesioth: Pinna ×4 | 19.640 |
+| T3 | 329 | 1 | [Medicina](../abilita/medicina.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Plesioth: Scaglia ×25<br>Plesioth: Pinna ×10<br>Minerale di machalite ×8 | 60.040 |
+| T4 | 414 | 1 | [Medicina](../abilita/medicina.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Plesioth: Scaglia ×35<br>Plesioth: Pinna ×18<br>Plesioth: Gemma ×3<br>Minerale di machalite ×12 | 99.550 |
+| T5 | 535 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Plesioth: Scaglia ×50<br>Plesioth: Pinna ×30<br>Plesioth: Gemma ×6<br>Minerale di machalite ×20 | 216.980 |
 
 ## Vedi anche
 

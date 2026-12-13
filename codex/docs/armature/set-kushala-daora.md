@@ -27,57 +27,57 @@
 
     [Dettagli dell'abilità](../abilita/essenza-del-kushala-daora.md)
 
-**Abilità con tutti i pezzi al T5:** [Difesa su](../abilita/difesa-su.md) 3, [Evasione](../abilita/evasione.md) 3, [Lupo solitario](../abilita/lupo-solitario.md) 3, [Instancabile](../abilita/instancabile.md) 3, [Pazienza](../abilita/pazienza.md) 1
+**Abilità con tutti i pezzi al T5:** [Evasione](../abilita/evasione.md) 3, [Recupero](../abilita/recupero.md) 2, [Vita su](../abilita/vita-su.md) 2, [Guardia](../abilita/guardia.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Scherma](../abilita/scherma.md) 1, [Fortezza](../abilita/fortezza.md) 1, [Occhio critico](../abilita/occhio-critico.md) 1, [Attacco su](../abilita/attacco-su.md) 1
 
 ## Elmo Kushala Daora
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 39 | — | [Difesa su](../abilita/difesa-su.md) 1 | Kushala Daora: Scaglia ×10 | 1.380 |
-| T2 | 206 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Kushala Daora: Scaglia ×18<br>Kushala Daora: Membrana ×4 | 18.870 |
-| T3 | 326 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Kushala Daora: Scaglia ×25<br>Kushala Daora: Membrana ×10<br>Minerale di machalite ×8 | 58.760 |
-| T4 | 412 | 2 | [Difesa su](../abilita/difesa-su.md) 3 | Kushala Daora: Scaglia ×35<br>Kushala Daora: Membrana ×18<br>Kushala Daora: Gemma ×3<br>Minerale di machalite ×12 | 98.080 |
-| T5 | 534 | 2 | [Difesa su](../abilita/difesa-su.md) 3 | Kushala Daora: Scaglia ×50<br>Kushala Daora: Membrana ×30<br>Kushala Daora: Gemma ×6<br>Minerale di machalite ×20 | 215.180 |
+| T1 | 39 | — | [Recupero](../abilita/recupero.md) 1 | Kushala Daora: Scaglia ×10 | 1.380 |
+| T2 | 206 | 1 | [Recupero](../abilita/recupero.md) 1 | Kushala Daora: Scaglia ×18<br>Kushala Daora: Membrana ×4 | 18.870 |
+| T3 | 326 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Kushala Daora: Scaglia ×25<br>Kushala Daora: Membrana ×10<br>Minerale di machalite ×8 | 58.760 |
+| T4 | 412 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Kushala Daora: Scaglia ×35<br>Kushala Daora: Membrana ×18<br>Kushala Daora: Gemma ×3<br>Minerale di machalite ×12 | 98.080 |
+| T5 | 534 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Kushala Daora: Scaglia ×50<br>Kushala Daora: Membrana ×30<br>Kushala Daora: Gemma ×6<br>Minerale di machalite ×20 | 215.180 |
 
 ## Cotta Kushala Daora
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 39 | 1 | [Evasione](../abilita/evasione.md) 1 | Kushala Daora: Scaglia ×10 | 1.380 |
-| T2 | 206 | 1 | [Evasione](../abilita/evasione.md) 2 | Kushala Daora: Scaglia ×18<br>Kushala Daora: Membrana ×4 | 18.870 |
-| T3 | 326 | 1 | [Evasione](../abilita/evasione.md) 2 | Kushala Daora: Scaglia ×25<br>Kushala Daora: Membrana ×10<br>Minerale di machalite ×8 | 58.760 |
-| T4 | 412 | 2 | [Evasione](../abilita/evasione.md) 3 | Kushala Daora: Scaglia ×35<br>Kushala Daora: Membrana ×18<br>Kushala Daora: Gemma ×3<br>Minerale di machalite ×12 | 98.080 |
-| T5 | 534 | 2 | [Evasione](../abilita/evasione.md) 3 | Kushala Daora: Scaglia ×50<br>Kushala Daora: Membrana ×30<br>Kushala Daora: Gemma ×6<br>Minerale di machalite ×20 | 215.180 |
+| T1 | 39 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Kushala Daora: Scaglia ×10 | 1.380 |
+| T2 | 206 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Kushala Daora: Scaglia ×18<br>Kushala Daora: Membrana ×4 | 18.870 |
+| T3 | 326 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Kushala Daora: Scaglia ×25<br>Kushala Daora: Membrana ×10<br>Minerale di machalite ×8 | 58.760 |
+| T4 | 412 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Kushala Daora: Scaglia ×35<br>Kushala Daora: Membrana ×18<br>Kushala Daora: Gemma ×3<br>Minerale di machalite ×12 | 98.080 |
+| T5 | 534 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Kushala Daora: Scaglia ×50<br>Kushala Daora: Membrana ×30<br>Kushala Daora: Gemma ×6<br>Minerale di machalite ×20 | 215.180 |
 
 ## Bracciali Kushala Daora
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 39 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Kushala Daora: Scaglia ×10 | 1.380 |
-| T2 | 206 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Kushala Daora: Scaglia ×18<br>Kushala Daora: Membrana ×4 | 18.870 |
-| T3 | 326 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Kushala Daora: Scaglia ×25<br>Kushala Daora: Membrana ×10<br>Minerale di machalite ×8 | 58.760 |
-| T4 | 412 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Kushala Daora: Scaglia ×35<br>Kushala Daora: Membrana ×18<br>Kushala Daora: Gemma ×3<br>Minerale di machalite ×12 | 98.080 |
-| T5 | 534 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 3 | Kushala Daora: Scaglia ×50<br>Kushala Daora: Membrana ×30<br>Kushala Daora: Gemma ×6<br>Minerale di machalite ×20 | 215.180 |
+| T1 | 39 | — | [Evasione](../abilita/evasione.md) 1 | Kushala Daora: Scaglia ×10 | 1.380 |
+| T2 | 206 | 1 | [Evasione](../abilita/evasione.md) 2 | Kushala Daora: Scaglia ×18<br>Kushala Daora: Membrana ×4 | 18.870 |
+| T3 | 326 | 1 | [Evasione](../abilita/evasione.md) 2 | Kushala Daora: Scaglia ×25<br>Kushala Daora: Membrana ×10<br>Minerale di machalite ×8 | 58.760 |
+| T4 | 412 | 1 | [Evasione](../abilita/evasione.md) 3 | Kushala Daora: Scaglia ×35<br>Kushala Daora: Membrana ×18<br>Kushala Daora: Gemma ×3<br>Minerale di machalite ×12 | 98.080 |
+| T5 | 534 | 2 | [Evasione](../abilita/evasione.md) 3 | Kushala Daora: Scaglia ×50<br>Kushala Daora: Membrana ×30<br>Kushala Daora: Gemma ×6<br>Minerale di machalite ×20 | 215.180 |
 
 ## Spira Kushala Daora
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 39 | — | [Instancabile](../abilita/instancabile.md) 1 | Kushala Daora: Scaglia ×10 | 1.380 |
-| T2 | 206 | — | [Instancabile](../abilita/instancabile.md) 1 | Kushala Daora: Scaglia ×18<br>Kushala Daora: Membrana ×4 | 18.870 |
-| T3 | 326 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Kushala Daora: Scaglia ×25<br>Kushala Daora: Membrana ×10<br>Minerale di machalite ×8 | 58.760 |
-| T4 | 412 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Kushala Daora: Scaglia ×35<br>Kushala Daora: Membrana ×18<br>Kushala Daora: Gemma ×3<br>Minerale di machalite ×12 | 98.080 |
-| T5 | 534 | 1 | [Instancabile](../abilita/instancabile.md) 3 | Kushala Daora: Scaglia ×50<br>Kushala Daora: Membrana ×30<br>Kushala Daora: Gemma ×6<br>Minerale di machalite ×20 | 215.180 |
+| T1 | 39 | — | [Guardia](../abilita/guardia.md) 1 | Kushala Daora: Scaglia ×10 | 1.380 |
+| T2 | 206 | — | [Guardia](../abilita/guardia.md) 1 | Kushala Daora: Scaglia ×18<br>Kushala Daora: Membrana ×4 | 18.870 |
+| T3 | 326 | 1 | [Guardia](../abilita/guardia.md) 2 | Kushala Daora: Scaglia ×25<br>Kushala Daora: Membrana ×10<br>Minerale di machalite ×8 | 58.760 |
+| T4 | 412 | 1 | [Guardia](../abilita/guardia.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Kushala Daora: Scaglia ×35<br>Kushala Daora: Membrana ×18<br>Kushala Daora: Gemma ×3<br>Minerale di machalite ×12 | 98.080 |
+| T5 | 534 | 1 | [Guardia](../abilita/guardia.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Kushala Daora: Scaglia ×50<br>Kushala Daora: Membrana ×30<br>Kushala Daora: Gemma ×6<br>Minerale di machalite ×20 | 215.180 |
 
 ## Schinieri Kushala Daora
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 39 | — | [Pazienza](../abilita/pazienza.md) 1 | Kushala Daora: Scaglia ×10 | 1.380 |
-| T2 | 206 | — | [Pazienza](../abilita/pazienza.md) 1 | Kushala Daora: Scaglia ×18<br>Kushala Daora: Membrana ×4 | 18.870 |
-| T3 | 326 | 1 | [Pazienza](../abilita/pazienza.md) 1 | Kushala Daora: Scaglia ×25<br>Kushala Daora: Membrana ×10<br>Minerale di machalite ×8 | 58.760 |
-| T4 | 412 | 1 | [Pazienza](../abilita/pazienza.md) 1 | Kushala Daora: Scaglia ×35<br>Kushala Daora: Membrana ×18<br>Kushala Daora: Gemma ×3<br>Minerale di machalite ×12 | 98.080 |
-| T5 | 534 | 2 | [Pazienza](../abilita/pazienza.md) 1 | Kushala Daora: Scaglia ×50<br>Kushala Daora: Membrana ×30<br>Kushala Daora: Gemma ×6<br>Minerale di machalite ×20 | 215.180 |
+| T1 | 39 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Kushala Daora: Scaglia ×10 | 1.380 |
+| T2 | 206 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Kushala Daora: Scaglia ×18<br>Kushala Daora: Membrana ×4 | 18.870 |
+| T3 | 326 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Kushala Daora: Scaglia ×25<br>Kushala Daora: Membrana ×10<br>Minerale di machalite ×8 | 58.760 |
+| T4 | 412 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Kushala Daora: Scaglia ×35<br>Kushala Daora: Membrana ×18<br>Kushala Daora: Gemma ×3<br>Minerale di machalite ×12 | 98.080 |
+| T5 | 534 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Kushala Daora: Scaglia ×50<br>Kushala Daora: Membrana ×30<br>Kushala Daora: Gemma ×6<br>Minerale di machalite ×20 | 215.180 |
 
 ## Vedi anche
 

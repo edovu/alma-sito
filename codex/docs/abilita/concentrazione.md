@@ -28,10 +28,11 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Barroth](../armature/set-barroth.md) | C | Guanti (1 → 2) |
-| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Guanti (1 → 2) |
-| [Set Monoblos](../armature/set-monoblos.md) | C | Torso (1) |
-| [Set Diablos](../armature/set-diablos.md) | B | Guanti (1 → 2) |
+| [Set Barroth](../armature/set-barroth.md) | C | Torso (1 → 2) |
+| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Cinta (1 → 2) |
+| [Set Qurupeco](../armature/set-qurupeco.md) | C | Stivali (1 → 2) |
+| [Set Monoblos](../armature/set-monoblos.md) | C | Guanti (1 → 2) |
+| [Set Diablos](../armature/set-diablos.md) | B | Cinta (1) |
 | [Set Uragaan](../armature/set-uragaan.md) | A | Elmo (1 → 2) |
 
 ### Gemme
@@ -39,7 +40,7 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Concentrazione I | 1 | 120 | Gioiello akito ×3<br>Malfestio: Becco ×25 | 55.900 |
-| Gemma Concentrazione II | 2 | 300 | Gioiello scorrisangue ×5<br>Shagaru Magala: Mantello ×20<br>Shagaru Magala: Gemma ×5 | 833.600 |
+| Gemma Concentrazione II | 2 | 250 | Gioiello scorrisangue ×5<br>Shagaru Magala: Mantello ×20<br>Shagaru Magala: Gemma ×5 | 833.600 |
 
 ### Abilità combinate
 

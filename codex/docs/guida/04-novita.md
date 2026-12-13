@@ -2,6 +2,33 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.10.9
+
+### Armature
+
+- Abilità delle armature dei mostri 1-100 ridistribuite: nello stesso set ogni pezzo ha un'abilità diversa, e la stessa abilità non sta più sempre nello stesso pezzo
+- I set con un'essenza hanno abilità che vanno d'accordo con l'essenza. **Teostra** ha **Tutto per tutto**, **Stamina su** e **Ripresa**, **Tigrex** ha **Guardia** e **Zinogre** ha **Incessante**
+- Nei tier alti alcune abilità si evolvono in un'abilità composta: **Occhio critico** e **Bonus critico** diventano **Lampo**, **Attacco su** diventa **Furia**, **Vita su** e **Difesa su** diventano **Fortezza**, **Attacco perforante** e **Indebolito** diventano **Oscurità**
+- Tier 1: abilità composte solo nei set dei mostri 95-100
+- Tier 2: le abilità possono già salire di un punto, e dal mostro 81 un pezzo diventa già composto
+- Tier 3: ogni pezzo ha almeno 1 slot gemma
+- Tier 4: ogni pezzo ha almeno un'abilità da 2 punti
+- Tier 5: dal mostro 41 ogni pezzo ha 2 abilità, e dal mostro 81 una delle due è composta o già al massimo
+- I pezzi che hai già prendono da soli le nuove abilità; difesa, materiali ed essenze non cambiano
+
+### Gemme
+
+- Le gemme di **livello I** si fanno al livello 60 (difesa, supporto, utilità) o al 120 (danno, critico e abilità composte)
+- Le gemme di **livello II** si fanno al livello 200 o al 250, con la stessa divisione
+- Nuove gemme di **livello III** da 3 punti, dal livello 300 o 350: si fanno migliorando la gemma II al **Fabbro**. Non c'è la gemma III per le abilità che arrivano solo a 2 punti
+- Le gemme I al 120 usano il **Gioiello akito** invece del lucedisol
+
+### Gioielli
+
+- Nelle spedizioni i gioielli escono più spesso: 30% invece di 20%
+- Dalla **Giungla** in poi ogni spedizione dà 2 tipi di gioiello: **Giungla** e **Picchi innevati** suiko e akito, **Vulcano** e **Torre antica** akito e lucedisol, dal **Crepaccio del drago** in poi scorrisangue e lapislazuli
+- Al **Market** puoi comprare fino a 15 gioielli al giorno per tipo (prima 10)
+
 ## Versione 0.10.8
 
 ### Villaggio

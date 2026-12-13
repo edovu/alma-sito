@@ -27,57 +27,57 @@
 
     [Dettagli dell'abilità](../abilita/essenza-del-diablos.md)
 
-**Abilità con tutti i pezzi al T5:** [Opportunista](../abilita/opportunista.md) 3, [Attacco forte](../abilita/attacco-forte.md) 3, [Scherma](../abilita/scherma.md) 3, [Tutto per tutto](../abilita/tutto-per-tutto.md) 3, [Stamina su](../abilita/stamina-su.md) 1, [Carica su](../abilita/carica-su.md) 1, [Instancabile](../abilita/instancabile.md) 1
+**Abilità con tutti i pezzi al T5:** [Occhio critico](../abilita/occhio-critico.md) 3, [Bonus critico](../abilita/bonus-critico.md) 3, [Difesa su](../abilita/difesa-su.md) 2, [Furia](../abilita/furia.md) 2, [Indebolito](../abilita/indebolito.md) 2, [Scherma](../abilita/scherma.md) 2, [Instancabile](../abilita/instancabile.md) 2, [Vita su](../abilita/vita-su.md) 1, [Carica su](../abilita/carica-su.md) 1
 
 ## Elmo Diablos nera
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 80 | 1 | [Opportunista](../abilita/opportunista.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos nera: Guscio ×10 | 4.180 |
-| T2 | 236 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos nera: Guscio ×18<br>Diablos nera: Corno ×4 | 23.710 |
-| T3 | 347 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos nera: Guscio ×25<br>Diablos nera: Corno ×10<br>Minerale di carbalite ×8 | 66.760 |
-| T4 | 427 | 2 | [Opportunista](../abilita/opportunista.md) 3<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos nera: Guscio ×35<br>Diablos nera: Corno ×18<br>Diablos nera: Gemma ×3<br>Minerale di carbalite ×12 | 107.180 |
-| T5 | 541 | 3 | [Opportunista](../abilita/opportunista.md) 3<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos nera: Guscio ×50<br>Diablos nera: Corno ×30<br>Diablos nera: Gemma ×6<br>Minerale di carbalite ×20 | 226.280 |
+| T1 | 80 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos nera: Guscio ×10 | 4.180 |
+| T2 | 236 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos nera: Guscio ×18<br>Diablos nera: Corno ×4 | 23.710 |
+| T3 | 347 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos nera: Guscio ×25<br>Diablos nera: Corno ×10<br>Minerale di carbalite ×8 | 66.760 |
+| T4 | 427 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Vita su](../abilita/vita-su.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos nera: Guscio ×35<br>Diablos nera: Corno ×18<br>Diablos nera: Gemma ×3<br>Minerale di carbalite ×12 | 107.180 |
+| T5 | 541 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Vita su](../abilita/vita-su.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos nera: Guscio ×50<br>Diablos nera: Corno ×30<br>Diablos nera: Gemma ×6<br>Minerale di carbalite ×20 | 226.280 |
 
 ## Cotta Diablos nera
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 80 | 1 | [Attacco forte](../abilita/attacco-forte.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos nera: Guscio ×10 | 4.180 |
-| T2 | 236 | 2 | [Attacco forte](../abilita/attacco-forte.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos nera: Guscio ×18<br>Diablos nera: Corno ×4 | 23.710 |
-| T3 | 347 | 2 | [Attacco forte](../abilita/attacco-forte.md) 3<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos nera: Guscio ×25<br>Diablos nera: Corno ×10<br>Minerale di carbalite ×8 | 66.760 |
-| T4 | 427 | 3 | [Attacco forte](../abilita/attacco-forte.md) 3<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos nera: Guscio ×35<br>Diablos nera: Corno ×18<br>Diablos nera: Gemma ×3<br>Minerale di carbalite ×12 | 107.180 |
-| T5 | 541 | 3 | [Attacco forte](../abilita/attacco-forte.md) 3<br>[Stamina su](../abilita/stamina-su.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos nera: Guscio ×50<br>Diablos nera: Corno ×30<br>Diablos nera: Gemma ×6<br>Minerale di carbalite ×20 | 226.280 |
+| T1 | 80 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos nera: Guscio ×10 | 4.180 |
+| T2 | 236 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos nera: Guscio ×18<br>Diablos nera: Corno ×4 | 23.710 |
+| T3 | 347 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos nera: Guscio ×25<br>Diablos nera: Corno ×10<br>Minerale di carbalite ×8 | 66.760 |
+| T4 | 427 | 3 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos nera: Guscio ×35<br>Diablos nera: Corno ×18<br>Diablos nera: Gemma ×3<br>Minerale di carbalite ×12 | 107.180 |
+| T5 | 541 | 3 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Difesa su](../abilita/difesa-su.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos nera: Guscio ×50<br>Diablos nera: Corno ×30<br>Diablos nera: Gemma ×6<br>Minerale di carbalite ×20 | 226.280 |
 
 ## Bracciali Diablos nera
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 80 | 1 | [Carica su](../abilita/carica-su.md) 1 | Diablos nera: Guscio ×10 | 4.180 |
-| T2 | 236 | 1 | [Carica su](../abilita/carica-su.md) 1<br>[Instancabile](../abilita/instancabile.md) 1 | Diablos nera: Guscio ×18<br>Diablos nera: Corno ×4 | 23.710 |
-| T3 | 347 | 2 | [Carica su](../abilita/carica-su.md) 1<br>[Instancabile](../abilita/instancabile.md) 1 | Diablos nera: Guscio ×25<br>Diablos nera: Corno ×10<br>Minerale di carbalite ×8 | 66.760 |
-| T4 | 427 | 2 | [Carica su](../abilita/carica-su.md) 1<br>[Instancabile](../abilita/instancabile.md) 1 | Diablos nera: Guscio ×35<br>Diablos nera: Corno ×18<br>Diablos nera: Gemma ×3<br>Minerale di carbalite ×12 | 107.180 |
-| T5 | 541 | 3 | [Carica su](../abilita/carica-su.md) 1<br>[Instancabile](../abilita/instancabile.md) 1 | Diablos nera: Guscio ×50<br>Diablos nera: Corno ×30<br>Diablos nera: Gemma ×6<br>Minerale di carbalite ×20 | 226.280 |
+| T1 | 80 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Diablos nera: Guscio ×10 | 4.180 |
+| T2 | 236 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Diablos nera: Guscio ×18<br>Diablos nera: Corno ×4 | 23.710 |
+| T3 | 347 | 2 | [Opportunista](../abilita/opportunista.md) 2 | Diablos nera: Guscio ×25<br>Diablos nera: Corno ×10<br>Minerale di carbalite ×8 | 66.760 |
+| T4 | 427 | 2 | [Opportunista](../abilita/opportunista.md) 3 | Diablos nera: Guscio ×35<br>Diablos nera: Corno ×18<br>Diablos nera: Gemma ×3<br>Minerale di carbalite ×12 | 107.180 |
+| T5 | 541 | 3 | [Furia](../abilita/furia.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | Diablos nera: Guscio ×50<br>Diablos nera: Corno ×30<br>Diablos nera: Gemma ×6<br>Minerale di carbalite ×20 | 226.280 |
 
 ## Spira Diablos nera
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 80 | 1 | [Scherma](../abilita/scherma.md) 1 | Diablos nera: Guscio ×10 | 4.180 |
-| T2 | 236 | 1 | [Scherma](../abilita/scherma.md) 1 | Diablos nera: Guscio ×18<br>Diablos nera: Corno ×4 | 23.710 |
-| T3 | 347 | 1 | [Scherma](../abilita/scherma.md) 2 | Diablos nera: Guscio ×25<br>Diablos nera: Corno ×10<br>Minerale di carbalite ×8 | 66.760 |
-| T4 | 427 | 2 | [Scherma](../abilita/scherma.md) 2 | Diablos nera: Guscio ×35<br>Diablos nera: Corno ×18<br>Diablos nera: Gemma ×3<br>Minerale di carbalite ×12 | 107.180 |
-| T5 | 541 | 2 | [Scherma](../abilita/scherma.md) 3 | Diablos nera: Guscio ×50<br>Diablos nera: Corno ×30<br>Diablos nera: Gemma ×6<br>Minerale di carbalite ×20 | 226.280 |
+| T1 | 80 | 1 | [Attacco forte](../abilita/attacco-forte.md) 1 | Diablos nera: Guscio ×10 | 4.180 |
+| T2 | 236 | 1 | [Attacco forte](../abilita/attacco-forte.md) 2 | Diablos nera: Guscio ×18<br>Diablos nera: Corno ×4 | 23.710 |
+| T3 | 347 | 1 | [Attacco forte](../abilita/attacco-forte.md) 2 | Diablos nera: Guscio ×25<br>Diablos nera: Corno ×10<br>Minerale di carbalite ×8 | 66.760 |
+| T4 | 427 | 2 | [Furia](../abilita/furia.md) 1<br>[Carica su](../abilita/carica-su.md) 1 | Diablos nera: Guscio ×35<br>Diablos nera: Corno ×18<br>Diablos nera: Gemma ×3<br>Minerale di carbalite ×12 | 107.180 |
+| T5 | 541 | 2 | [Furia](../abilita/furia.md) 1<br>[Carica su](../abilita/carica-su.md) 1 | Diablos nera: Guscio ×50<br>Diablos nera: Corno ×30<br>Diablos nera: Gemma ×6<br>Minerale di carbalite ×20 | 226.280 |
 
 ## Schinieri Diablos nera
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 80 | 1 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 1 | Diablos nera: Guscio ×10 | 4.180 |
-| T2 | 236 | 1 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 1 | Diablos nera: Guscio ×18<br>Diablos nera: Corno ×4 | 23.710 |
-| T3 | 347 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | Diablos nera: Guscio ×25<br>Diablos nera: Corno ×10<br>Minerale di carbalite ×8 | 66.760 |
-| T4 | 427 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 3 | Diablos nera: Guscio ×35<br>Diablos nera: Corno ×18<br>Diablos nera: Gemma ×3<br>Minerale di carbalite ×12 | 107.180 |
-| T5 | 541 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 3 | Diablos nera: Guscio ×50<br>Diablos nera: Corno ×30<br>Diablos nera: Gemma ×6<br>Minerale di carbalite ×20 | 226.280 |
+| T1 | 80 | 1 | [Scherma](../abilita/scherma.md) 1 | Diablos nera: Guscio ×10 | 4.180 |
+| T2 | 236 | 1 | [Scherma](../abilita/scherma.md) 1 | Diablos nera: Guscio ×18<br>Diablos nera: Corno ×4 | 23.710 |
+| T3 | 347 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Diablos nera: Guscio ×25<br>Diablos nera: Corno ×10<br>Minerale di carbalite ×8 | 66.760 |
+| T4 | 427 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Diablos nera: Guscio ×35<br>Diablos nera: Corno ×18<br>Diablos nera: Gemma ×3<br>Minerale di carbalite ×12 | 107.180 |
+| T5 | 541 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Instancabile](../abilita/instancabile.md) 2 | Diablos nera: Guscio ×50<br>Diablos nera: Corno ×30<br>Diablos nera: Gemma ×6<br>Minerale di carbalite ×20 | 226.280 |
 
 ## Vedi anche
 

@@ -29,8 +29,8 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Barioth](../armature/set-barioth.md) | B | Guanti (1) |
-| [Set Alatreon](../armature/set-alatreon.md) | S | Torso (1) |
+| [Set Barioth](../armature/set-barioth.md) | B | Elmo (1) |
+| [Set Alatreon](../armature/set-alatreon.md) | S | Elmo (1) |
 
 ### Gemme
 

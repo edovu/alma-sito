@@ -29,17 +29,31 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Chameleos](../armature/set-chameleos.md) | B | Guanti (1 → 3) |
-| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Elmo (1 → 3) |
-| [Set Lunastra](../armature/set-lunastra.md) | A | Elmo (1 → 3) |
-| [Set Alatreon](../armature/set-alatreon.md) | S | Guanti (1 → 3) |
+| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Elmo (1) |
+| [Set Gypceros](../armature/set-gypceros.md) | C | Cinta (1) |
+| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Stivali (1) |
+| [Set Nerscylla](../armature/set-nerscylla.md) | C | Torso (1) |
+| [Set Rathian](../armature/set-rathian.md) | C | Cinta (1) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Guanti (1) |
+| [Set Malfestio](../armature/set-malfestio.md) | C | Elmo (1) |
+| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Torso (1) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Elmo (1), Torso (1) |
+| [Set Najarala](../armature/set-najarala.md) | B | Torso (1), Stivali (1) |
+| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Guanti (1) |
+| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Stivali (1) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Elmo (1), Guanti (1) |
+| [Set Seregios](../armature/set-seregios.md) | A | Stivali (1) |
+| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Elmo (1), Torso (1) |
+| [Set Lunastra](../armature/set-lunastra.md) | A | Torso (1), Cinta (1) |
+| [Set Alatreon](../armature/set-alatreon.md) | S | Cinta (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Anormalità I | 1 | 100 | Gioiello akito ×3<br>Chameleos: Pelle ×25 | 42.600 |
-| Gemma Anormalità II | 2 | 200 | Gioiello lucedisol ×5<br>Lunastra: Criniera ×20<br>Lunastra: Gemma ×5 | 385.500 |
+| Gemma Anormalità I | 1 | 120 | Gioiello akito ×3<br>Chameleos: Pelle ×25 | 42.600 |
+| Gemma Anormalità II | 2 | 250 | Gioiello lucedisol ×5<br>Lunastra: Criniera ×20<br>Lunastra: Gemma ×5 | 385.500 |
+| Gemma Anormalità III | 3 | 350 | Gioiello lapislazuli ×8<br>Lunastra: Criniera ×40<br>Lunastra: Gemma ×15 | 3.500.000 |
 
 
 ## Vedi anche

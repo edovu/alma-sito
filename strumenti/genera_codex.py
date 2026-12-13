@@ -669,8 +669,8 @@ for x in set_arm:
         punti = collections.defaultdict(dict)
         neg = collections.defaultdict(dict)
         for t in tl:
-            for k in (1, 2):
-                if t[f"id_ab{k}"]:
+            for k in (1, 2, 3):
+                if t.get(f"id_ab{k}"):
                     punti[t[f"id_ab{k}"]][t["tier"]] = t[f"pt{k}"]
             if t["id_neg"]:
                 neg[t["id_neg"]][t["tier"]] = t["pt_neg"]
@@ -705,8 +705,8 @@ def abilita_set(xid):
         if not tl:
             continue
         t = tl[-1]
-        for k in (1, 2):
-            if t[f"id_ab{k}"]:
+        for k in (1, 2, 3):
+            if t.get(f"id_ab{k}"):
                 tot[t[f"id_ab{k}"]] += t[f"pt{k}"]
     return tot
 
@@ -781,7 +781,7 @@ for x in set_arm:
         p += ["", f"## {pz['nome']}", ""]
         righe = []
         for t in tl:
-            ab = [f"{ab_link(t[f'id_ab{k}'])} {t[f'pt{k}']}" for k in (1, 2) if t[f"id_ab{k}"]]
+            ab = [f"{ab_link(t[f'id_ab{k}'])} {t[f'pt{k}']}" for k in (1, 2, 3) if t.get(f"id_ab{k}")]
             if t["id_neg"]:
                 ab.append(f"{ab_link(t['id_neg'])} {t['pt_neg']} *(negativa)*")
             mats = [f"{t[f'mat{k}']} ×{num(t[f'qta{k}'])}" for k in range(1, 6) if t.get(f"mat{k}")]
@@ -920,10 +920,10 @@ mkt = list(wb["market"].iter_rows(values_only=True))
 VENDI_GEMMA = {r[1]: r[3] for r in mkt if r and r[0] == "gemma"}
 VENDI_AMU = {r[2]: r[3] for r in mkt if r and r[0] in ("amuleto base", "amuleto casuale")}
 GEMMA_ID = {g["id"]: g for g in gemme}
-FASCE = [("base", "Fascia base", "le gemme più semplici: la I dal livello 60, la II dal livello 300"),
-         ("medio", "Fascia media", "la I dal livello 120, la II dal livello 300"),
-         ("alto", "Fascia alta", "le abilità più forti: la I dal livello 200, la II dal livello 350"),
-         ("combinata", "Gemme delle abilità combinate", "la I dal livello 100, la II dal livello 200; danno livelli di più abilità insieme"),
+FASCE = [("base", "Fascia base", "le gemme più semplici: la I dal livello 60, la II dal 200, la III dal 300"),
+         ("medio", "Fascia media", "la I dal livello 120, la II dal 250, la III dal 350"),
+         ("alto", "Fascia alta", "le abilità più forti: la I dal livello 120, la II dal 250, la III dal 350"),
+         ("combinata", "Gemme delle abilità combinate", "la I dal livello 120, la II dal 250, la III dal 350; danno livelli di più abilità insieme"),
          ("essenza", "Gemme essenza", "dal livello 300; contano come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati (almeno 2)")]
 
 s = ["# Gemme", "",
@@ -932,7 +932,7 @@ s = ["# Gemme", "",
      "- Ogni pezzo ha da **0 a 3 slot**. **Qualunque gemma entra in qualunque slot.**",
      "- I punti delle gemme si **sommano** a quelli dell'armatura e del talismano, fino al livello massimo dell'abilità.",
      "- Il **livello richiesto** serve solo per **creare** la gemma al Fabbro: una volta creata, la puoi usare a qualunque livello.",
-     "- La gemma **II** si crea potenziando la gemma **I** della stessa abilità.",
+     "- La gemma **II** si crea potenziando la gemma **I** della stessa abilità, e la **III** potenziando la II (non tutte le abilità hanno la III).",
      "- Le gemme si possono **vendere** al mercato, ma non mentre sono incastonate.", "",
      "!!! tip \"Prova le gemme\"", "    Nella [Forgia di Gemma](/forgia/) puoi incastonare le gemme e vedere subito quali abilità si attivano.", "",
      "## Fasce", "",
@@ -1164,7 +1164,7 @@ s = ["# Mercato", "",
            [(r[1], r[2], r[5], r[6], *((num(r[8]), num(r[10]), num(r[18])) if r[8] is not None else ("in base al ciclo", "", ""))) for r in CONSUMABILI]), "",
      "### Gioielli", "",
      "I gioielli servono al Fabbro per [gemme](../gemme/index.md) e [talismani](../talismani/index.md). Si trovano anche nelle [spedizioni](../spedizioni/index.md); "
-     "al Market hanno un **prezzo fisso**, uguale a ogni livello, e se ne comprano al massimo **10 al giorno per tipo**. Comprati, vanno tra i materiali (non tra gli oggetti della caccia).", "",
+     "al Market hanno un **prezzo fisso**, uguale a ogni livello, e se ne comprano al massimo **15 al giorno per tipo**. Comprati, vanno tra i materiali (non tra gli oggetti della caccia).", "",
      table(["Gioiello", "Serve per", "Dal livello", "Al giorno", "Prezzo"],
            [(r[1], r[2], r[5], r[6], num(r[8]) + " zenny") for r in GIOI_MKT.values()]), "",
      "## Vendere", "",

@@ -28,16 +28,32 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Astalos](../armature/set-astalos.md) | B | Guanti (1 → 2) |
-| [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Guanti (1 → 2) |
-| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Guanti (1 → 2) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Guanti (1) |
+| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Elmo (1) |
+| [Set Kirin](../armature/set-kirin.md) | C | Torso (1) |
+| [Set Nargacuga](../armature/set-nargacuga.md) | B | Elmo (1) |
+| [Set Astalos](../armature/set-astalos.md) | B | Cinta (1) |
+| [Set Barioth](../armature/set-barioth.md) | B | Stivali (1) |
+| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Cinta (1), Stivali (1) |
+| [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Elmo (1) |
+| [Set Seregios](../armature/set-seregios.md) | A | Guanti (1) |
+| [Set Valstrax](../armature/set-valstrax.md) | A | Cinta (1) |
+| [Set Brachydios](../armature/set-brachydios.md) | A | Torso (1) |
+| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Elmo (1), Torso (1) |
+| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Cinta (1 → 2) |
+| [Set Alatreon](../armature/set-alatreon.md) | S | Guanti (2) |
+| [Set Nakarkos](../armature/set-nakarkos.md) | S | Elmo (1 → 2) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Stivali (1 → 2) |
+| [Set Fatalis](../armature/set-fatalis.md) | S | Elmo (1 → 2), Torso (2) |
+| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Guanti (1 → 2), Cinta (1 → 2) |
+| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Elmo (1 → 2), Torso (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Lampo I | 1 | 100 | Gioiello akito ×3<br>Astalos: Scaglia ×25 | 42.600 |
-| Gemma Lampo II | 2 | 200 | Gioiello lucedisol ×5<br>Rathalos argentato: Corazza ×20<br>Rathalos argentato: Gemma ×5 | 385.500 |
+| Gemma Lampo I | 1 | 120 | Gioiello akito ×3<br>Astalos: Scaglia ×25 | 42.600 |
+| Gemma Lampo II | 2 | 250 | Gioiello lucedisol ×5<br>Rathalos argentato: Corazza ×20<br>Rathalos argentato: Gemma ×5 | 385.500 |
 
 
 ## Vedi anche

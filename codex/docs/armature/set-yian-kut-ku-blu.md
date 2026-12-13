@@ -17,7 +17,7 @@
 
 **Set Yian Kut-Ku blu** è un'armatura di **rango C**, fatta con i materiali del [Yian Kut-Ku blu](../mostri/044-yian-kut-ku-blu.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Artiglieria](../abilita/artiglieria.md) 3, [Balistica](../abilita/balistica.md) 2, [Cartucciera](../abilita/cartucciera.md) 2, [Ripresa](../abilita/ripresa.md) 2, [Instancabile](../abilita/instancabile.md) 2, [Stamina su](../abilita/stamina-su.md) 1, [Indebolito](../abilita/indebolito.md) 1
+**Abilità con tutti i pezzi al T5:** [Balistica](../abilita/balistica.md) 2, [Stamina su](../abilita/stamina-su.md) 2, [Cartucciera](../abilita/cartucciera.md) 2, [Instancabile](../abilita/instancabile.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Attacco su](../abilita/attacco-su.md) 1, [Sovraccarico](../abilita/sovraccarico.md) 1, [Vita su](../abilita/vita-su.md) 1, [Difesa su](../abilita/difesa-su.md) 1, [Scherma](../abilita/scherma.md) 1
 
 ## Elmo Yian Kut-Ku blu
 
@@ -27,7 +27,7 @@
 | T2 | 214 | 1 | [Balistica](../abilita/balistica.md) 2 | Yian Kut-Ku blu: Scaglia ×18<br>Yian Kut-Ku blu: Becco ×4 | 20.080 |
 | T3 | 331 | 1 | [Balistica](../abilita/balistica.md) 2 | Yian Kut-Ku blu: Scaglia ×25<br>Yian Kut-Ku blu: Becco ×10<br>Minerale di machalite ×8 | 60.780 |
 | T4 | 416 | 2 | [Balistica](../abilita/balistica.md) 2 | Yian Kut-Ku blu: Scaglia ×35<br>Yian Kut-Ku blu: Becco ×18<br>Yian Kut-Ku blu: Gemma ×3<br>Minerale di machalite ×12 | 100.390 |
-| T5 | 536 | 2 | [Balistica](../abilita/balistica.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | Yian Kut-Ku blu: Scaglia ×50<br>Yian Kut-Ku blu: Becco ×30<br>Yian Kut-Ku blu: Gemma ×6<br>Minerale di machalite ×20 | 218.010 |
+| T5 | 536 | 2 | [Balistica](../abilita/balistica.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Yian Kut-Ku blu: Scaglia ×50<br>Yian Kut-Ku blu: Becco ×30<br>Yian Kut-Ku blu: Gemma ×6<br>Minerale di machalite ×20 | 218.010 |
 
 ## Cotta Yian Kut-Ku blu
 
@@ -37,7 +37,7 @@
 | T2 | 214 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | Yian Kut-Ku blu: Scaglia ×18<br>Yian Kut-Ku blu: Becco ×4 | 20.080 |
 | T3 | 331 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | Yian Kut-Ku blu: Scaglia ×25<br>Yian Kut-Ku blu: Becco ×10<br>Minerale di machalite ×8 | 60.780 |
 | T4 | 416 | 2 | [Artiglieria](../abilita/artiglieria.md) 3 | Yian Kut-Ku blu: Scaglia ×35<br>Yian Kut-Ku blu: Becco ×18<br>Yian Kut-Ku blu: Gemma ×3<br>Minerale di machalite ×12 | 100.390 |
-| T5 | 536 | 2 | [Artiglieria](../abilita/artiglieria.md) 3 | Yian Kut-Ku blu: Scaglia ×50<br>Yian Kut-Ku blu: Becco ×30<br>Yian Kut-Ku blu: Gemma ×6<br>Minerale di machalite ×20 | 218.010 |
+| T5 | 536 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Stamina su](../abilita/stamina-su.md) 2 | Yian Kut-Ku blu: Scaglia ×50<br>Yian Kut-Ku blu: Becco ×30<br>Yian Kut-Ku blu: Gemma ×6<br>Minerale di machalite ×20 | 218.010 |
 
 ## Bracciali Yian Kut-Ku blu
 
@@ -47,27 +47,27 @@
 | T2 | 214 | 1 | [Cartucciera](../abilita/cartucciera.md) 1 | Yian Kut-Ku blu: Scaglia ×18<br>Yian Kut-Ku blu: Becco ×4 | 20.080 |
 | T3 | 331 | 1 | [Cartucciera](../abilita/cartucciera.md) 2 | Yian Kut-Ku blu: Scaglia ×25<br>Yian Kut-Ku blu: Becco ×10<br>Minerale di machalite ×8 | 60.780 |
 | T4 | 416 | 1 | [Cartucciera](../abilita/cartucciera.md) 2 | Yian Kut-Ku blu: Scaglia ×35<br>Yian Kut-Ku blu: Becco ×18<br>Yian Kut-Ku blu: Gemma ×3<br>Minerale di machalite ×12 | 100.390 |
-| T5 | 536 | 2 | [Cartucciera](../abilita/cartucciera.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Yian Kut-Ku blu: Scaglia ×50<br>Yian Kut-Ku blu: Becco ×30<br>Yian Kut-Ku blu: Gemma ×6<br>Minerale di machalite ×20 | 218.010 |
+| T5 | 536 | 2 | [Cartucciera](../abilita/cartucciera.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Yian Kut-Ku blu: Scaglia ×50<br>Yian Kut-Ku blu: Becco ×30<br>Yian Kut-Ku blu: Gemma ×6<br>Minerale di machalite ×20 | 218.010 |
 
 ## Spira Yian Kut-Ku blu
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 50 | — | [Ripresa](../abilita/ripresa.md) 1 | Yian Kut-Ku blu: Scaglia ×10 | 2.020 |
-| T2 | 214 | — | [Ripresa](../abilita/ripresa.md) 1 | Yian Kut-Ku blu: Scaglia ×18<br>Yian Kut-Ku blu: Becco ×4 | 20.080 |
-| T3 | 331 | 1 | [Ripresa](../abilita/ripresa.md) 1 | Yian Kut-Ku blu: Scaglia ×25<br>Yian Kut-Ku blu: Becco ×10<br>Minerale di machalite ×8 | 60.780 |
-| T4 | 416 | 1 | [Ripresa](../abilita/ripresa.md) 2 | Yian Kut-Ku blu: Scaglia ×35<br>Yian Kut-Ku blu: Becco ×18<br>Yian Kut-Ku blu: Gemma ×3<br>Minerale di machalite ×12 | 100.390 |
-| T5 | 536 | 1 | [Ripresa](../abilita/ripresa.md) 2 | Yian Kut-Ku blu: Scaglia ×50<br>Yian Kut-Ku blu: Becco ×30<br>Yian Kut-Ku blu: Gemma ×6<br>Minerale di machalite ×20 | 218.010 |
-
-## Schinieri Yian Kut-Ku blu
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 50 | — | [Instancabile](../abilita/instancabile.md) 1 | Yian Kut-Ku blu: Scaglia ×10 | 2.020 |
 | T2 | 214 | — | [Instancabile](../abilita/instancabile.md) 1 | Yian Kut-Ku blu: Scaglia ×18<br>Yian Kut-Ku blu: Becco ×4 | 20.080 |
 | T3 | 331 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Yian Kut-Ku blu: Scaglia ×25<br>Yian Kut-Ku blu: Becco ×10<br>Minerale di machalite ×8 | 60.780 |
-| T4 | 416 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Yian Kut-Ku blu: Scaglia ×35<br>Yian Kut-Ku blu: Becco ×18<br>Yian Kut-Ku blu: Gemma ×3<br>Minerale di machalite ×12 | 100.390 |
-| T5 | 536 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Yian Kut-Ku blu: Scaglia ×50<br>Yian Kut-Ku blu: Becco ×30<br>Yian Kut-Ku blu: Gemma ×6<br>Minerale di machalite ×20 | 218.010 |
+| T4 | 416 | 1 | [Instancabile](../abilita/instancabile.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Yian Kut-Ku blu: Scaglia ×35<br>Yian Kut-Ku blu: Becco ×18<br>Yian Kut-Ku blu: Gemma ×3<br>Minerale di machalite ×12 | 100.390 |
+| T5 | 536 | 1 | [Instancabile](../abilita/instancabile.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Yian Kut-Ku blu: Scaglia ×50<br>Yian Kut-Ku blu: Becco ×30<br>Yian Kut-Ku blu: Gemma ×6<br>Minerale di machalite ×20 | 218.010 |
+
+## Schinieri Yian Kut-Ku blu
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 50 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Yian Kut-Ku blu: Scaglia ×10 | 2.020 |
+| T2 | 214 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Yian Kut-Ku blu: Scaglia ×18<br>Yian Kut-Ku blu: Becco ×4 | 20.080 |
+| T3 | 331 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Yian Kut-Ku blu: Scaglia ×25<br>Yian Kut-Ku blu: Becco ×10<br>Minerale di machalite ×8 | 60.780 |
+| T4 | 416 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Yian Kut-Ku blu: Scaglia ×35<br>Yian Kut-Ku blu: Becco ×18<br>Yian Kut-Ku blu: Gemma ×3<br>Minerale di machalite ×12 | 100.390 |
+| T5 | 536 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Yian Kut-Ku blu: Scaglia ×50<br>Yian Kut-Ku blu: Becco ×30<br>Yian Kut-Ku blu: Gemma ×6<br>Minerale di machalite ×20 | 218.010 |
 
 ## Vedi anche
 

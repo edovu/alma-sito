@@ -32,31 +32,51 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Pezzi Ioprey](../armature/pezzi-ioprey.md) | D | Guanti (1 → 3) |
-| [Set Bulldrome](../armature/set-bulldrome.md) | D | Cinta (1 → 2) |
-| [Set Iodrome](../armature/set-iodrome.md) | D | Stivali (1 → 2) |
-| [Set Gypceros](../armature/set-gypceros.md) | C | Guanti (1 → 3) |
-| [Set Congalala](../armature/set-congalala.md) | C | Guanti (1 → 3) |
-| [Set Khezu](../armature/set-khezu.md) | C | Guanti (1 → 3) |
+| [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Cinta (1) |
+| [Set Iodrome](../armature/set-iodrome.md) | D | Guanti (1 → 2) |
+| [Set Barroth](../armature/set-barroth.md) | C | Stivali (1 → 2) |
+| [Set Gypceros](../armature/set-gypceros.md) | C | Torso (1 → 2) |
+| [Set Congalala](../armature/set-congalala.md) | C | Guanti (1 → 2) |
+| [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Cinta (1 → 2) |
+| [Set Khezu](../armature/set-khezu.md) | C | Cinta (1 → 2) |
+| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Cinta (1) |
 | [Set Avidità](../armature/set-avidita.md) | C | Elmo (1 → 2) |
-| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Torso (1 → 3) |
-| [Set Plesioth](../armature/set-plesioth.md) | C | Elmo (1 → 3) |
+| [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Elmo (1 → 2) |
+| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Stivali (1 → 3) |
+| [Set Nerscylla](../armature/set-nerscylla.md) | C | Elmo (1 → 2) |
+| [Set Rathian](../armature/set-rathian.md) | C | Elmo (1) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Torso (1 → 3) |
+| [Set Basarios](../armature/set-basarios.md) | C | Elmo (1 → 2) |
+| [Set Malfestio](../armature/set-malfestio.md) | C | Stivali (1) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Torso (1) |
 | [Set Saggezza](../armature/set-saggezza.md) | C | Elmo (1 → 2) |
-| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Guanti (1 → 3) |
-| [Set Mizutsune](../armature/set-mizutsune.md) | B | Elmo (1 → 3) |
-| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Elmo (1 → 3) |
-| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Guanti (1 → 3) |
+| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Elmo (1 → 3) |
+| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Cinta (1) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Guanti (1 → 3) |
+| [Set Mizutsune](../armature/set-mizutsune.md) | B | Torso (1 → 3) |
+| [Set Gravios](../armature/set-gravios.md) | B | Stivali (2) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Guanti (1) |
+| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Stivali (1 → 3) |
+| [Set Najarala](../armature/set-najarala.md) | B | Elmo (1 → 2) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Cinta (1 → 3) |
+| [Set Rajang](../armature/set-rajang.md) | A | Elmo (1 → 2) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Guanti (1 → 2) |
 | [Set Brachydios](../armature/set-brachydios.md) | A | Guanti (1) |
-| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Guanti (1 → 3) |
-| [Set Deviljho](../armature/set-deviljho.md) | A | Torso (2 → 3) |
-| [Set Nakarkos](../armature/set-nakarkos.md) | S | Guanti (1 → 2) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Guanti (1) |
+| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Cinta (1 → 3) |
+| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Cinta (1) |
+| [Set Deviljho](../armature/set-deviljho.md) | A | Stivali (1 → 3) |
+| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Torso (1 → 2) |
+| [Set Lunastra](../armature/set-lunastra.md) | A | Guanti (1 → 2) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Torso (1 → 2) |
+| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Cinta (1 → 3) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Recupero I | 1 | 60 | Gioiello suiko ×3<br>Ludroth Reale: Scaglia ×15 | 20.200 |
-| Gemma Recupero II | 2 | 300 | Gioiello scorrisangue ×5<br>Mizutsune: Scaglia ×20<br>Mizutsune: Gemma ×5 | 833.600 |
+| Gemma Recupero II | 2 | 200 | Gioiello scorrisangue ×5<br>Mizutsune: Scaglia ×20<br>Mizutsune: Gemma ×5 | 833.600 |
+| Gemma Recupero III | 3 | 300 | Gioiello lapislazuli ×8<br>Mizutsune: Scaglia ×40<br>Mizutsune: Gemma ×15 | 2.500.000 |
 
 
 ## Vedi anche

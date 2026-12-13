@@ -34,27 +34,37 @@
 | [Set Gendrome](../armature/set-gendrome.md) | D | Stivali (1 → 2) |
 | [Set Insetto Tuono](../armature/set-insetto-tuono.md) | D | Guanti (1 → 2) |
 | [Set Iodrome](../armature/set-iodrome.md) | D | Elmo (1 → 2) |
-| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Elmo (1 → 3) |
-| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Guanti (1 → 3) |
-| [Set Nerscylla](../armature/set-nerscylla.md) | C | Guanti (1 → 3) |
-| [Set Rathian](../armature/set-rathian.md) | C | Guanti (1 → 3) |
-| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Elmo (1 → 3) |
-| [Set Diablos](../armature/set-diablos.md) | B | Elmo (1) |
-| [Set Chameleos](../armature/set-chameleos.md) | B | Cinta (1 → 3) |
-| [Set Najarala](../armature/set-najarala.md) | B | Guanti (1 → 3) |
-| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Guanti (1 → 3) |
-| [Set Brachydios](../armature/set-brachydios.md) | A | Torso (1) |
-| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Cinta (1 → 3) |
-| [Set Lunastra](../armature/set-lunastra.md) | A | Guanti (1 → 3) |
-| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Elmo (1) |
-| [Set Nakarkos](../armature/set-nakarkos.md) | S | Elmo (1 → 2) |
+| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Cinta (1 → 3) |
+| [Set Gypceros](../armature/set-gypceros.md) | C | Cinta (2) |
+| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Guanti (1 → 2) |
+| [Set Qurupeco](../armature/set-qurupeco.md) | C | Torso (2) |
+| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Torso (1 → 2) |
+| [Set Nerscylla](../armature/set-nerscylla.md) | C | Guanti (1 → 2) |
+| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Elmo (2) |
+| [Set Rathian](../armature/set-rathian.md) | C | Elmo (1 → 2) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Stivali (1 → 2) |
+| [Set Malfestio](../armature/set-malfestio.md) | C | Elmo (2) |
+| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Cinta (1 → 3) |
+| [Set Mizutsune](../armature/set-mizutsune.md) | B | Stivali (1) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Torso (1 → 2) |
+| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Stivali (1) |
+| [Set Najarala](../armature/set-najarala.md) | B | Stivali (1 → 2) |
+| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Torso (1 → 3) |
+| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Guanti (1 → 2) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Cinta (1) |
+| [Set Seregios](../armature/set-seregios.md) | A | Stivali (2) |
+| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Elmo (1 → 2) |
+| [Set Deviljho](../armature/set-deviljho.md) | A | Stivali (1) |
+| [Set Lunastra](../armature/set-lunastra.md) | A | Cinta (1 → 2) |
+| [Set Alatreon](../armature/set-alatreon.md) | S | Stivali (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Medicina I | 1 | 60 | Gioiello suiko ×3<br>Regina Vespoid: Carapace ×15 | 20.200 |
-| Gemma Medicina II | 2 | 300 | Gioiello scorrisangue ×5<br>Chameleos: Coda ×20<br>Chameleos: Gemma ×5 | 833.600 |
+| Gemma Medicina II | 2 | 200 | Gioiello scorrisangue ×5<br>Chameleos: Coda ×20<br>Chameleos: Gemma ×5 | 833.600 |
+| Gemma Medicina III | 3 | 300 | Gioiello lapislazuli ×8<br>Chameleos: Coda ×40<br>Chameleos: Gemma ×15 | 2.500.000 |
 
 ### Abilità combinate
 

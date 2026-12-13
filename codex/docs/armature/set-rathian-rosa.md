@@ -25,7 +25,7 @@
 
     [Dettagli dell'abilità](../abilita/anima-rossa.md)
 
-**Abilità con tutti i pezzi al T5:** [Vita su](../abilita/vita-su.md) 3, [Status up](../abilita/status-up.md) 3, [Medicina](../abilita/medicina.md) 3, [Instancabile](../abilita/instancabile.md) 3, [Adrenalina](../abilita/adrenalina.md) 1, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1
+**Abilità con tutti i pezzi al T5:** [Medicina](../abilita/medicina.md) 3, [Bonus critico](../abilita/bonus-critico.md) 2, [Scherma](../abilita/scherma.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Fortezza](../abilita/fortezza.md) 1, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1, [Instancabile](../abilita/instancabile.md) 1, [Anormalità](../abilita/anormalita.md) 1, [Difesa su](../abilita/difesa-su.md) 1, [Occhio critico](../abilita/occhio-critico.md) 1
 
 ## Elmo Rathian rosa
 
@@ -35,47 +35,47 @@
 | T2 | 230 | 1 | [Vita su](../abilita/vita-su.md) 2 | Rathian rosa: Scaglia ×18<br>Rathian rosa: Punta ×4 | 22.790 |
 | T3 | 343 | 2 | [Vita su](../abilita/vita-su.md) 2 | Rathian rosa: Scaglia ×25<br>Rathian rosa: Punta ×10<br>Minerale di dragonite ×8 | 65.260 |
 | T4 | 424 | 2 | [Vita su](../abilita/vita-su.md) 3 | Rathian rosa: Scaglia ×35<br>Rathian rosa: Punta ×18<br>Rathian rosa: Gemma ×3<br>Minerale di dragonite ×12 | 105.470 |
-| T5 | 539 | 2 | [Vita su](../abilita/vita-su.md) 3 | Rathian rosa: Scaglia ×50<br>Rathian rosa: Punta ×30<br>Rathian rosa: Gemma ×6<br>Minerale di dragonite ×20 | 224.200 |
+| T5 | 539 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Rathian rosa: Scaglia ×50<br>Rathian rosa: Punta ×30<br>Rathian rosa: Gemma ×6<br>Minerale di dragonite ×20 | 224.200 |
 
 ## Cotta Rathian rosa
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 73 | 1 | [Status up](../abilita/status-up.md) 2 | Rathian rosa: Scaglia ×10 | 3.600 |
-| T2 | 230 | 1 | [Status up](../abilita/status-up.md) 2 | Rathian rosa: Scaglia ×18<br>Rathian rosa: Punta ×4 | 22.790 |
-| T3 | 343 | 2 | [Status up](../abilita/status-up.md) 3 | Rathian rosa: Scaglia ×25<br>Rathian rosa: Punta ×10<br>Minerale di dragonite ×8 | 65.260 |
-| T4 | 424 | 2 | [Status up](../abilita/status-up.md) 3 | Rathian rosa: Scaglia ×35<br>Rathian rosa: Punta ×18<br>Rathian rosa: Gemma ×3<br>Minerale di dragonite ×12 | 105.470 |
-| T5 | 539 | 3 | [Status up](../abilita/status-up.md) 3<br>[Adrenalina](../abilita/adrenalina.md) 1 | Rathian rosa: Scaglia ×50<br>Rathian rosa: Punta ×30<br>Rathian rosa: Gemma ×6<br>Minerale di dragonite ×20 | 224.200 |
+| T1 | 73 | 1 | [Medicina](../abilita/medicina.md) 1 | Rathian rosa: Scaglia ×10 | 3.600 |
+| T2 | 230 | 1 | [Medicina](../abilita/medicina.md) 2 | Rathian rosa: Scaglia ×18<br>Rathian rosa: Punta ×4 | 22.790 |
+| T3 | 343 | 2 | [Medicina](../abilita/medicina.md) 2 | Rathian rosa: Scaglia ×25<br>Rathian rosa: Punta ×10<br>Minerale di dragonite ×8 | 65.260 |
+| T4 | 424 | 2 | [Medicina](../abilita/medicina.md) 2 | Rathian rosa: Scaglia ×35<br>Rathian rosa: Punta ×18<br>Rathian rosa: Gemma ×3<br>Minerale di dragonite ×12 | 105.470 |
+| T5 | 539 | 3 | [Medicina](../abilita/medicina.md) 3<br>[Instancabile](../abilita/instancabile.md) 1 | Rathian rosa: Scaglia ×50<br>Rathian rosa: Punta ×30<br>Rathian rosa: Gemma ×6<br>Minerale di dragonite ×20 | 224.200 |
 
 ## Bracciali Rathian rosa
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 73 | 1 | [Medicina](../abilita/medicina.md) 1 | Rathian rosa: Scaglia ×10 | 3.600 |
-| T2 | 230 | 1 | [Medicina](../abilita/medicina.md) 2 | Rathian rosa: Scaglia ×18<br>Rathian rosa: Punta ×4 | 22.790 |
-| T3 | 343 | 1 | [Medicina](../abilita/medicina.md) 2 | Rathian rosa: Scaglia ×25<br>Rathian rosa: Punta ×10<br>Minerale di dragonite ×8 | 65.260 |
-| T4 | 424 | 2 | [Medicina](../abilita/medicina.md) 3 | Rathian rosa: Scaglia ×35<br>Rathian rosa: Punta ×18<br>Rathian rosa: Gemma ×3<br>Minerale di dragonite ×12 | 105.470 |
-| T5 | 539 | 2 | [Medicina](../abilita/medicina.md) 3 | Rathian rosa: Scaglia ×50<br>Rathian rosa: Punta ×30<br>Rathian rosa: Gemma ×6<br>Minerale di dragonite ×20 | 224.200 |
+| T1 | 73 | 1 | [Status up](../abilita/status-up.md) 1 | Rathian rosa: Scaglia ×10 | 3.600 |
+| T2 | 230 | 1 | [Status up](../abilita/status-up.md) 2 | Rathian rosa: Scaglia ×18<br>Rathian rosa: Punta ×4 | 22.790 |
+| T3 | 343 | 1 | [Status up](../abilita/status-up.md) 2 | Rathian rosa: Scaglia ×25<br>Rathian rosa: Punta ×10<br>Minerale di dragonite ×8 | 65.260 |
+| T4 | 424 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Rathian rosa: Scaglia ×35<br>Rathian rosa: Punta ×18<br>Rathian rosa: Gemma ×3<br>Minerale di dragonite ×12 | 105.470 |
+| T5 | 539 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Rathian rosa: Scaglia ×50<br>Rathian rosa: Punta ×30<br>Rathian rosa: Gemma ×6<br>Minerale di dragonite ×20 | 224.200 |
 
 ## Spira Rathian rosa
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 73 | — | [Instancabile](../abilita/instancabile.md) 1 | Rathian rosa: Scaglia ×10 | 3.600 |
-| T2 | 230 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Rathian rosa: Scaglia ×18<br>Rathian rosa: Punta ×4 | 22.790 |
-| T3 | 343 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Rathian rosa: Scaglia ×25<br>Rathian rosa: Punta ×10<br>Minerale di dragonite ×8 | 65.260 |
-| T4 | 424 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Rathian rosa: Scaglia ×35<br>Rathian rosa: Punta ×18<br>Rathian rosa: Gemma ×3<br>Minerale di dragonite ×12 | 105.470 |
-| T5 | 539 | 2 | [Instancabile](../abilita/instancabile.md) 3 | Rathian rosa: Scaglia ×50<br>Rathian rosa: Punta ×30<br>Rathian rosa: Gemma ×6<br>Minerale di dragonite ×20 | 224.200 |
+| T1 | 73 | — | [Scherma](../abilita/scherma.md) 1 | Rathian rosa: Scaglia ×10 | 3.600 |
+| T2 | 230 | 1 | [Scherma](../abilita/scherma.md) 1 | Rathian rosa: Scaglia ×18<br>Rathian rosa: Punta ×4 | 22.790 |
+| T3 | 343 | 1 | [Scherma](../abilita/scherma.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Rathian rosa: Scaglia ×25<br>Rathian rosa: Punta ×10<br>Minerale di dragonite ×8 | 65.260 |
+| T4 | 424 | 1 | [Scherma](../abilita/scherma.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Rathian rosa: Scaglia ×35<br>Rathian rosa: Punta ×18<br>Rathian rosa: Gemma ×3<br>Minerale di dragonite ×12 | 105.470 |
+| T5 | 539 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Rathian rosa: Scaglia ×50<br>Rathian rosa: Punta ×30<br>Rathian rosa: Gemma ×6<br>Minerale di dragonite ×20 | 224.200 |
 
 ## Schinieri Rathian rosa
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 73 | — | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Rathian rosa: Scaglia ×10 | 3.600 |
-| T2 | 230 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Rathian rosa: Scaglia ×18<br>Rathian rosa: Punta ×4 | 22.790 |
-| T3 | 343 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Rathian rosa: Scaglia ×25<br>Rathian rosa: Punta ×10<br>Minerale di dragonite ×8 | 65.260 |
-| T4 | 424 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Rathian rosa: Scaglia ×35<br>Rathian rosa: Punta ×18<br>Rathian rosa: Gemma ×3<br>Minerale di dragonite ×12 | 105.470 |
-| T5 | 539 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Rathian rosa: Scaglia ×50<br>Rathian rosa: Punta ×30<br>Rathian rosa: Gemma ×6<br>Minerale di dragonite ×20 | 224.200 |
+| T1 | 73 | — | [Attacco su](../abilita/attacco-su.md) 1 | Rathian rosa: Scaglia ×10 | 3.600 |
+| T2 | 230 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Rathian rosa: Scaglia ×18<br>Rathian rosa: Punta ×4 | 22.790 |
+| T3 | 343 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Rathian rosa: Scaglia ×25<br>Rathian rosa: Punta ×10<br>Minerale di dragonite ×8 | 65.260 |
+| T4 | 424 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Rathian rosa: Scaglia ×35<br>Rathian rosa: Punta ×18<br>Rathian rosa: Gemma ×3<br>Minerale di dragonite ×12 | 105.470 |
+| T5 | 539 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Rathian rosa: Scaglia ×50<br>Rathian rosa: Punta ×30<br>Rathian rosa: Gemma ×6<br>Minerale di dragonite ×20 | 224.200 |
 
 ## Vedi anche
 

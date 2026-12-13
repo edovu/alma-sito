@@ -25,14 +25,16 @@ Il tiro del critico è Lucky.
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Kirin](../armature/set-kirin.md) | C | Guanti (1) |
+| [Set Kirin](../armature/set-kirin.md) | C | Stivali (1) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Guanti (1) |
+| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Elmo (1) |
 | [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Guanti (1) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Colpo fortunato I | 1 | 200 | Gioiello lucedisol ×3<br>Kirin: Criniera ×30<br>Kirin: Pelliccia ×10 | 128.500 |
+| Gemma Colpo fortunato I | 1 | 120 | Gioiello akito ×3<br>Kirin: Criniera ×30<br>Kirin: Pelliccia ×10 | 128.500 |
 
 
 ## Vedi anche

@@ -27,47 +27,47 @@
 
     [Dettagli dell'abilità](../abilita/essenza-del-fatalis.md)
 
-**Abilità con tutti i pezzi al T5:** [Bonus critico](../abilita/bonus-critico.md) 3, [Occhio critico](../abilita/occhio-critico.md) 3, [Ripresa](../abilita/ripresa.md) 3, [Incessante](../abilita/incessante.md) 3, [Instancabile](../abilita/instancabile.md) 2, [Adrenalina](../abilita/adrenalina.md) 1, [Colpo fortunato](../abilita/colpo-fortunato.md) 1, [Vita su](../abilita/vita-su.md) 1
+**Abilità con tutti i pezzi al T5:** [Lampo](../abilita/lampo.md) 4, [Incessante](../abilita/incessante.md) 3, [Scherma](../abilita/scherma.md) 2, [Furia](../abilita/furia.md) 2, [Vita su](../abilita/vita-su.md) 2, [Difesa su](../abilita/difesa-su.md) 2, [Indebolito](../abilita/indebolito.md) 1, [Punto debole](../abilita/punto-debole.md) 1, [Colpo fortunato](../abilita/colpo-fortunato.md) 1
 
 ## Elmo Fatalis bianco
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 102 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Fatalis bianco: Scaglia ×10 | 6.040 |
+| T1 | 102 | 2 | [Bonus critico](../abilita/bonus-critico.md) 1 | Fatalis bianco: Scaglia ×10 | 6.040 |
 | T2 | 251 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Fatalis bianco: Scaglia ×18<br>Fatalis bianco: Mantello ×4 | 26.530 |
-| T3 | 358 | 2 | [Bonus critico](../abilita/bonus-critico.md) 3 | Fatalis bianco: Scaglia ×25<br>Fatalis bianco: Mantello ×10<br>Minerale di meldspar ×8 | 71.350 |
-| T4 | 434 | 3 | [Bonus critico](../abilita/bonus-critico.md) 3 | Fatalis bianco: Scaglia ×35<br>Fatalis bianco: Mantello ×18<br>Fatalis bianco: Gemma ×3<br>Minerale di meldspar ×12 | 112.350 |
-| T5 | 544 | 3 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Adrenalina](../abilita/adrenalina.md) 1 | Fatalis bianco: Scaglia ×50<br>Fatalis bianco: Mantello ×30<br>Fatalis bianco: Gemma ×6<br>Minerale di meldspar ×20 | 232.530 |
+| T3 | 358 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Fatalis bianco: Scaglia ×25<br>Fatalis bianco: Mantello ×10<br>Minerale di meldspar ×8 | 71.350 |
+| T4 | 434 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | Fatalis bianco: Scaglia ×35<br>Fatalis bianco: Mantello ×18<br>Fatalis bianco: Gemma ×3<br>Minerale di meldspar ×12 | 112.350 |
+| T5 | 544 | 3 | [Lampo](../abilita/lampo.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Fatalis bianco: Scaglia ×50<br>Fatalis bianco: Mantello ×30<br>Fatalis bianco: Gemma ×6<br>Minerale di meldspar ×20 | 232.530 |
 
 ## Cotta Fatalis bianco
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 102 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Fatalis bianco: Scaglia ×10 | 6.040 |
-| T2 | 251 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Fatalis bianco: Scaglia ×18<br>Fatalis bianco: Mantello ×4 | 26.530 |
-| T3 | 358 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3 | Fatalis bianco: Scaglia ×25<br>Fatalis bianco: Mantello ×10<br>Minerale di meldspar ×8 | 71.350 |
-| T4 | 434 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Instancabile](../abilita/instancabile.md) 1 | Fatalis bianco: Scaglia ×35<br>Fatalis bianco: Mantello ×18<br>Fatalis bianco: Gemma ×3<br>Minerale di meldspar ×12 | 112.350 |
-| T5 | 544 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Instancabile](../abilita/instancabile.md) 2 | Fatalis bianco: Scaglia ×50<br>Fatalis bianco: Mantello ×30<br>Fatalis bianco: Gemma ×6<br>Minerale di meldspar ×20 | 232.530 |
+| T2 | 251 | 2 | [Lampo](../abilita/lampo.md) 1 | Fatalis bianco: Scaglia ×18<br>Fatalis bianco: Mantello ×4 | 26.530 |
+| T3 | 358 | 3 | [Lampo](../abilita/lampo.md) 1 | Fatalis bianco: Scaglia ×25<br>Fatalis bianco: Mantello ×10<br>Minerale di meldspar ×8 | 71.350 |
+| T4 | 434 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Fatalis bianco: Scaglia ×35<br>Fatalis bianco: Mantello ×18<br>Fatalis bianco: Gemma ×3<br>Minerale di meldspar ×12 | 112.350 |
+| T5 | 544 | 3 | [Lampo](../abilita/lampo.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Fatalis bianco: Scaglia ×50<br>Fatalis bianco: Mantello ×30<br>Fatalis bianco: Gemma ×6<br>Minerale di meldspar ×20 | 232.530 |
 
 ## Bracciali Fatalis bianco
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 102 | 1 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1 | Fatalis bianco: Scaglia ×10 | 6.040 |
-| T2 | 251 | 2 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | Fatalis bianco: Scaglia ×18<br>Fatalis bianco: Mantello ×4 | 26.530 |
-| T3 | 358 | 2 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | Fatalis bianco: Scaglia ×25<br>Fatalis bianco: Mantello ×10<br>Minerale di meldspar ×8 | 71.350 |
-| T4 | 434 | 3 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | Fatalis bianco: Scaglia ×35<br>Fatalis bianco: Mantello ×18<br>Fatalis bianco: Gemma ×3<br>Minerale di meldspar ×12 | 112.350 |
-| T5 | 544 | 3 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | Fatalis bianco: Scaglia ×50<br>Fatalis bianco: Mantello ×30<br>Fatalis bianco: Gemma ×6<br>Minerale di meldspar ×20 | 232.530 |
+| T2 | 251 | 2 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1 | Fatalis bianco: Scaglia ×18<br>Fatalis bianco: Mantello ×4 | 26.530 |
+| T3 | 358 | 2 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Scherma](../abilita/scherma.md) 1 | Fatalis bianco: Scaglia ×25<br>Fatalis bianco: Mantello ×10<br>Minerale di meldspar ×8 | 71.350 |
+| T4 | 434 | 3 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Fatalis bianco: Scaglia ×35<br>Fatalis bianco: Mantello ×18<br>Fatalis bianco: Gemma ×3<br>Minerale di meldspar ×12 | 112.350 |
+| T5 | 544 | 3 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Fatalis bianco: Scaglia ×50<br>Fatalis bianco: Mantello ×30<br>Fatalis bianco: Gemma ×6<br>Minerale di meldspar ×20 | 232.530 |
 
 ## Spira Fatalis bianco
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 102 | 1 | [Ripresa](../abilita/ripresa.md) 1 | Fatalis bianco: Scaglia ×10 | 6.040 |
-| T2 | 251 | 1 | [Ripresa](../abilita/ripresa.md) 1 | Fatalis bianco: Scaglia ×18<br>Fatalis bianco: Mantello ×4 | 26.530 |
-| T3 | 358 | 2 | [Ripresa](../abilita/ripresa.md) 2 | Fatalis bianco: Scaglia ×25<br>Fatalis bianco: Mantello ×10<br>Minerale di meldspar ×8 | 71.350 |
-| T4 | 434 | 2 | [Ripresa](../abilita/ripresa.md) 3 | Fatalis bianco: Scaglia ×35<br>Fatalis bianco: Mantello ×18<br>Fatalis bianco: Gemma ×3<br>Minerale di meldspar ×12 | 112.350 |
-| T5 | 544 | 3 | [Ripresa](../abilita/ripresa.md) 3 | Fatalis bianco: Scaglia ×50<br>Fatalis bianco: Mantello ×30<br>Fatalis bianco: Gemma ×6<br>Minerale di meldspar ×20 | 232.530 |
+| T1 | 102 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Fatalis bianco: Scaglia ×10 | 6.040 |
+| T2 | 251 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Fatalis bianco: Scaglia ×18<br>Fatalis bianco: Mantello ×4 | 26.530 |
+| T3 | 358 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Fatalis bianco: Scaglia ×25<br>Fatalis bianco: Mantello ×10<br>Minerale di meldspar ×8 | 71.350 |
+| T4 | 434 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Fatalis bianco: Scaglia ×35<br>Fatalis bianco: Mantello ×18<br>Fatalis bianco: Gemma ×3<br>Minerale di meldspar ×12 | 112.350 |
+| T5 | 544 | 3 | [Furia](../abilita/furia.md) 2<br>[Vita su](../abilita/vita-su.md) 2 | Fatalis bianco: Scaglia ×50<br>Fatalis bianco: Mantello ×30<br>Fatalis bianco: Gemma ×6<br>Minerale di meldspar ×20 | 232.530 |
 
 ## Schinieri Fatalis bianco
 
@@ -75,9 +75,9 @@
 |---|---|---|---|---|---|
 | T1 | 102 | 1 | [Incessante](../abilita/incessante.md) 1 | Fatalis bianco: Scaglia ×10 | 6.040 |
 | T2 | 251 | 2 | [Incessante](../abilita/incessante.md) 2 | Fatalis bianco: Scaglia ×18<br>Fatalis bianco: Mantello ×4 | 26.530 |
-| T3 | 358 | 2 | [Incessante](../abilita/incessante.md) 2 | Fatalis bianco: Scaglia ×25<br>Fatalis bianco: Mantello ×10<br>Minerale di meldspar ×8 | 71.350 |
-| T4 | 434 | 2 | [Incessante](../abilita/incessante.md) 3 | Fatalis bianco: Scaglia ×35<br>Fatalis bianco: Mantello ×18<br>Fatalis bianco: Gemma ×3<br>Minerale di meldspar ×12 | 112.350 |
-| T5 | 544 | 3 | [Incessante](../abilita/incessante.md) 3 | Fatalis bianco: Scaglia ×50<br>Fatalis bianco: Mantello ×30<br>Fatalis bianco: Gemma ×6<br>Minerale di meldspar ×20 | 232.530 |
+| T3 | 358 | 2 | [Incessante](../abilita/incessante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Fatalis bianco: Scaglia ×25<br>Fatalis bianco: Mantello ×10<br>Minerale di meldspar ×8 | 71.350 |
+| T4 | 434 | 2 | [Incessante](../abilita/incessante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Fatalis bianco: Scaglia ×35<br>Fatalis bianco: Mantello ×18<br>Fatalis bianco: Gemma ×3<br>Minerale di meldspar ×12 | 112.350 |
+| T5 | 544 | 3 | [Incessante](../abilita/incessante.md) 3<br>[Difesa su](../abilita/difesa-su.md) 2 | Fatalis bianco: Scaglia ×50<br>Fatalis bianco: Mantello ×30<br>Fatalis bianco: Gemma ×6<br>Minerale di meldspar ×20 | 232.530 |
 
 ## Vedi anche
 

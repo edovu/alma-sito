@@ -29,33 +29,24 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Stivali (1 → 2) |
-| [Set Gypceros](../armature/set-gypceros.md) | C | Cinta (1 → 2) |
-| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Stivali (1 → 2) |
-| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Guanti (1) |
-| [Set Qurupeco](../armature/set-qurupeco.md) | C | Elmo (1 → 2) |
-| [Set Monoblos](../armature/set-monoblos.md) | C | Guanti (1) |
-| [Set Tigrex](../armature/set-tigrex.md) | C | Guanti (1) |
-| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Stivali (1 → 2) |
-| [Set Rathalos](../armature/set-rathalos.md) | C | Cinta (1 → 2) |
-| [Set Kirin](../armature/set-kirin.md) | C | Torso (1 → 3) |
-| [Set Glavenus](../armature/set-glavenus.md) | B | Stivali (1 → 3) |
-| [Set Zinogre](../armature/set-zinogre.md) | B | Cinta (1 → 2) |
-| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Cinta (1 → 3) |
-| [Set Seregios](../armature/set-seregios.md) | A | Cinta (1 → 3) |
-| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Guanti (1) |
-| [Set Uragaan](../armature/set-uragaan.md) | A | Guanti (1 → 2) |
-| [Set Amatsu](../armature/set-amatsu.md) | A | Elmo (1 → 3) |
-| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Guanti (1) |
-| [Set Alatreon](../armature/set-alatreon.md) | S | Torso (1 → 2) |
-| [Set Nakarkos](../armature/set-nakarkos.md) | S | Cinta (1 → 3) |
+| [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Torso (1 → 2) |
+| [Set Kirin](../armature/set-kirin.md) | C | Cinta (1 → 3) |
+| [Set Astalos](../armature/set-astalos.md) | B | Cinta (2) |
+| [Set Mizutsune](../armature/set-mizutsune.md) | B | Stivali (1 → 2) |
+| [Set Barioth](../armature/set-barioth.md) | B | Torso (1) |
+| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Elmo (1 → 2) |
+| [Set Zinogre](../armature/set-zinogre.md) | B | Guanti (2) |
+| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Elmo (2) |
+| [Set Amatsu](../armature/set-amatsu.md) | A | Guanti (1 → 3) |
+| [Set Nakarkos](../armature/set-nakarkos.md) | S | Guanti (1) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Colpo doppio I | 1 | 200 | Gioiello lucedisol ×3<br>Rathalos azzurro: Scaglia ×30<br>Rathalos azzurro: Corazza ×10 | 128.500 |
-| Gemma Colpo doppio II | 2 | 350 | Gioiello lapislazuli ×5<br>Alatreon: Placca ×25<br>Alatreon: Gemma ×8 | 1.188.500 |
+| Gemma Colpo doppio I | 1 | 120 | Gioiello akito ×3<br>Rathalos azzurro: Scaglia ×30<br>Rathalos azzurro: Corazza ×10 | 128.500 |
+| Gemma Colpo doppio II | 2 | 250 | Gioiello lapislazuli ×5<br>Alatreon: Placca ×25<br>Alatreon: Gemma ×8 | 1.188.500 |
+| Gemma Colpo doppio III | 3 | 350 | Gioiello lapislazuli ×8<br>Alatreon: Placca ×40<br>Alatreon: Gemma ×15 | 3.500.000 |
 
 
 ## Vedi anche

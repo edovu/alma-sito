@@ -17,7 +17,7 @@
 
 **Set Iodrome** è un'armatura di **rango D**, fatta con i materiali del [Iodrome](../mostri/020-iodrome.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Status up](../abilita/status-up.md) 3, [Medicina](../abilita/medicina.md) 2, [Indebolito](../abilita/indebolito.md) 2, [Punto debole](../abilita/punto-debole.md) 2, [Recupero](../abilita/recupero.md) 2
+**Abilità con tutti i pezzi al T5:** [Status up](../abilita/status-up.md) 3, [Medicina](../abilita/medicina.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Recupero](../abilita/recupero.md) 2, [Vita su](../abilita/vita-su.md) 2, [Difesa su](../abilita/difesa-su.md) 1, [Scherma](../abilita/scherma.md) 1, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1
 
 ## Elmo Iodrome
 
@@ -33,41 +33,41 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 27 | — | [Status up](../abilita/status-up.md) 1 | Iodrome: Pelle ×10<br>Ioprey: Scaglia ×6 | 710 |
-| T2 | 197 | 1 | [Status up](../abilita/status-up.md) 2 | Iodrome: Pelle ×18<br>Iodrome: Scaglia ×4<br>Ioprey: Scaglia ×10 | 17.470 |
-| T3 | 319 | 1 | [Status up](../abilita/status-up.md) 2 | Iodrome: Pelle ×25<br>Iodrome: Scaglia ×10<br>Ioprey: Scaglia ×15<br>Minerale di ferro ×8 | 56.390 |
-| T4 | 407 | 2 | [Status up](../abilita/status-up.md) 2 | Iodrome: Pelle ×35<br>Iodrome: Scaglia ×18<br>Iodrome: Gemma ×3<br>Ioprey: Scaglia ×25<br>Minerale di ferro ×12 | 95.370 |
-| T5 | 532 | 2 | [Status up](../abilita/status-up.md) 3 | Iodrome: Pelle ×50<br>Iodrome: Scaglia ×30<br>Iodrome: Gemma ×6<br>Ioprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.860 |
+| T1 | 27 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Iodrome: Pelle ×10<br>Ioprey: Scaglia ×6 | 710 |
+| T2 | 197 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Iodrome: Pelle ×18<br>Iodrome: Scaglia ×4<br>Ioprey: Scaglia ×10 | 17.470 |
+| T3 | 319 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Iodrome: Pelle ×25<br>Iodrome: Scaglia ×10<br>Ioprey: Scaglia ×15<br>Minerale di ferro ×8 | 56.390 |
+| T4 | 407 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Iodrome: Pelle ×35<br>Iodrome: Scaglia ×18<br>Iodrome: Gemma ×3<br>Ioprey: Scaglia ×25<br>Minerale di ferro ×12 | 95.370 |
+| T5 | 532 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Iodrome: Pelle ×50<br>Iodrome: Scaglia ×30<br>Iodrome: Gemma ×6<br>Ioprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.860 |
 
 ## Bracciali Iodrome
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 27 | — | [Indebolito](../abilita/indebolito.md) 1 | Iodrome: Pelle ×10<br>Ioprey: Scaglia ×6 | 710 |
-| T2 | 197 | — | [Indebolito](../abilita/indebolito.md) 1 | Iodrome: Pelle ×18<br>Iodrome: Scaglia ×4<br>Ioprey: Scaglia ×10 | 17.470 |
-| T3 | 319 | 1 | [Indebolito](../abilita/indebolito.md) 2 | Iodrome: Pelle ×25<br>Iodrome: Scaglia ×10<br>Ioprey: Scaglia ×15<br>Minerale di ferro ×8 | 56.390 |
-| T4 | 407 | 1 | [Indebolito](../abilita/indebolito.md) 2 | Iodrome: Pelle ×35<br>Iodrome: Scaglia ×18<br>Iodrome: Gemma ×3<br>Ioprey: Scaglia ×25<br>Minerale di ferro ×12 | 95.370 |
-| T5 | 532 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Iodrome: Pelle ×50<br>Iodrome: Scaglia ×30<br>Iodrome: Gemma ×6<br>Ioprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.860 |
+| T1 | 27 | — | [Recupero](../abilita/recupero.md) 1 | Iodrome: Pelle ×10<br>Ioprey: Scaglia ×6 | 710 |
+| T2 | 197 | — | [Recupero](../abilita/recupero.md) 1 | Iodrome: Pelle ×18<br>Iodrome: Scaglia ×4<br>Ioprey: Scaglia ×10 | 17.470 |
+| T3 | 319 | 1 | [Recupero](../abilita/recupero.md) 2 | Iodrome: Pelle ×25<br>Iodrome: Scaglia ×10<br>Ioprey: Scaglia ×15<br>Minerale di ferro ×8 | 56.390 |
+| T4 | 407 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Iodrome: Pelle ×35<br>Iodrome: Scaglia ×18<br>Iodrome: Gemma ×3<br>Ioprey: Scaglia ×25<br>Minerale di ferro ×12 | 95.370 |
+| T5 | 532 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Iodrome: Pelle ×50<br>Iodrome: Scaglia ×30<br>Iodrome: Gemma ×6<br>Ioprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.860 |
 
 ## Spira Iodrome
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 27 | — | [Punto debole](../abilita/punto-debole.md) 1 | Iodrome: Pelle ×10<br>Ioprey: Scaglia ×6 | 710 |
-| T2 | 197 | — | [Punto debole](../abilita/punto-debole.md) 1 | Iodrome: Pelle ×18<br>Iodrome: Scaglia ×4<br>Ioprey: Scaglia ×10 | 17.470 |
-| T3 | 319 | — | [Punto debole](../abilita/punto-debole.md) 1 | Iodrome: Pelle ×25<br>Iodrome: Scaglia ×10<br>Ioprey: Scaglia ×15<br>Minerale di ferro ×8 | 56.390 |
-| T4 | 407 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Iodrome: Pelle ×35<br>Iodrome: Scaglia ×18<br>Iodrome: Gemma ×3<br>Ioprey: Scaglia ×25<br>Minerale di ferro ×12 | 95.370 |
-| T5 | 532 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Iodrome: Pelle ×50<br>Iodrome: Scaglia ×30<br>Iodrome: Gemma ×6<br>Ioprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.860 |
+| T1 | 27 | — | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Iodrome: Pelle ×10<br>Ioprey: Scaglia ×6 | 710 |
+| T2 | 197 | — | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Iodrome: Pelle ×18<br>Iodrome: Scaglia ×4<br>Ioprey: Scaglia ×10 | 17.470 |
+| T3 | 319 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | Iodrome: Pelle ×25<br>Iodrome: Scaglia ×10<br>Ioprey: Scaglia ×15<br>Minerale di ferro ×8 | 56.390 |
+| T4 | 407 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Iodrome: Pelle ×35<br>Iodrome: Scaglia ×18<br>Iodrome: Gemma ×3<br>Ioprey: Scaglia ×25<br>Minerale di ferro ×12 | 95.370 |
+| T5 | 532 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Iodrome: Pelle ×50<br>Iodrome: Scaglia ×30<br>Iodrome: Gemma ×6<br>Ioprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.860 |
 
 ## Schinieri Iodrome
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 27 | — | [Recupero](../abilita/recupero.md) 1 | Iodrome: Pelle ×10<br>Ioprey: Scaglia ×6 | 710 |
-| T2 | 197 | — | [Recupero](../abilita/recupero.md) 1 | Iodrome: Pelle ×18<br>Iodrome: Scaglia ×4<br>Ioprey: Scaglia ×10 | 17.470 |
-| T3 | 319 | 1 | [Recupero](../abilita/recupero.md) 1 | Iodrome: Pelle ×25<br>Iodrome: Scaglia ×10<br>Ioprey: Scaglia ×15<br>Minerale di ferro ×8 | 56.390 |
-| T4 | 407 | 1 | [Recupero](../abilita/recupero.md) 2 | Iodrome: Pelle ×35<br>Iodrome: Scaglia ×18<br>Iodrome: Gemma ×3<br>Ioprey: Scaglia ×25<br>Minerale di ferro ×12 | 95.370 |
-| T5 | 532 | 1 | [Recupero](../abilita/recupero.md) 2 | Iodrome: Pelle ×50<br>Iodrome: Scaglia ×30<br>Iodrome: Gemma ×6<br>Ioprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.860 |
+| T1 | 27 | — | [Status up](../abilita/status-up.md) 1 | Iodrome: Pelle ×10<br>Ioprey: Scaglia ×6 | 710 |
+| T2 | 197 | — | [Status up](../abilita/status-up.md) 2 | Iodrome: Pelle ×18<br>Iodrome: Scaglia ×4<br>Ioprey: Scaglia ×10 | 17.470 |
+| T3 | 319 | 1 | [Status up](../abilita/status-up.md) 2 | Iodrome: Pelle ×25<br>Iodrome: Scaglia ×10<br>Ioprey: Scaglia ×15<br>Minerale di ferro ×8 | 56.390 |
+| T4 | 407 | 1 | [Status up](../abilita/status-up.md) 2 | Iodrome: Pelle ×35<br>Iodrome: Scaglia ×18<br>Iodrome: Gemma ×3<br>Ioprey: Scaglia ×25<br>Minerale di ferro ×12 | 95.370 |
+| T5 | 532 | 1 | [Status up](../abilita/status-up.md) 3 | Iodrome: Pelle ×50<br>Iodrome: Scaglia ×30<br>Iodrome: Gemma ×6<br>Ioprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.860 |
 
 ## Vedi anche
 

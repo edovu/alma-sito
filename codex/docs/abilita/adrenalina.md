@@ -31,33 +31,27 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Cinta (1 → 2) |
-| [Set Barroth](../armature/set-barroth.md) | C | Guanti (1) |
-| [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Stivali (1 → 2) |
-| [Set Khezu](../armature/set-khezu.md) | C | Stivali (1 → 3) |
-| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Cinta (1 → 2) |
-| [Set Tigrex](../armature/set-tigrex.md) | C | Cinta (1 → 2) |
-| [Set Basarios](../armature/set-basarios.md) | C | Stivali (1 → 3) |
-| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Guanti (1) |
-| [Set Gammoth](../armature/set-gammoth.md) | B | Stivali (1 → 3) |
-| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Elmo (1) |
-| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Guanti (1 → 3) |
-| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Torso (1) |
-| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Cinta (1 → 3) |
-| [Set Rajang](../armature/set-rajang.md) | A | Torso (2 → 3) |
-| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Elmo (1) |
-| [Set Amatsu](../armature/set-amatsu.md) | A | Guanti (1) |
-| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Cinta (1 → 3) |
-| [Set Ukanlos](../armature/set-ukanlos.md) | S | Guanti (1) |
-| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Torso (2 → 3) |
-| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Elmo (1) |
+| [Set Khezu](../armature/set-khezu.md) | C | Stivali (1 → 2) |
+| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Elmo (1) |
+| [Set Rathian](../armature/set-rathian.md) | C | Stivali (1) |
+| [Set Basarios](../armature/set-basarios.md) | C | Guanti (1) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Elmo (1) |
+| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Torso (1 → 3) |
+| [Set Gore Magala](../armature/set-gore-magala.md) | A | Cinta (1 → 3) |
+| [Set Rajang](../armature/set-rajang.md) | A | Guanti (1 → 3) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Guanti (1) |
+| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Stivali (1 → 2) |
+| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Cinta (1) |
+| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Elmo (1 → 3) |
+| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Stivali (2 → 3) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Adrenalina I | 1 | 120 | Gioiello akito ×3<br>Khezu rosso: Fluido ×25 | 55.900 |
-| Gemma Adrenalina II | 2 | 300 | Gioiello scorrisangue ×5<br>Rajang furioso: Pelle ×20<br>Rajang furioso: Gemma ×5 | 833.600 |
+| Gemma Adrenalina II | 2 | 250 | Gioiello scorrisangue ×5<br>Rajang furioso: Pelle ×20<br>Rajang furioso: Gemma ×5 | 833.600 |
+| Gemma Adrenalina III | 3 | 350 | Gioiello lapislazuli ×8<br>Rajang furioso: Pelle ×40<br>Rajang furioso: Gemma ×15 | 3.500.000 |
 
 
 ## Vedi anche

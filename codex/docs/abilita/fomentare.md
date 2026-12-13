@@ -28,15 +28,17 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Qurupeco](../armature/set-qurupeco.md) | C | Guanti (1 → 2) |
-| [Set Gobul](../armature/set-gobul.md) | C | Torso (1 → 2) |
+| [Set Qurupeco](../armature/set-qurupeco.md) | C | Torso (1) |
+| [Set Gobul](../armature/set-gobul.md) | C | Elmo (1) |
+| [Set Mizutsune](../armature/set-mizutsune.md) | B | Guanti (1) |
+| [Set Uragaan](../armature/set-uragaan.md) | A | Cinta (1) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Fomentare I | 1 | 100 | Gioiello akito ×3<br>Qurupeco: Piuma ×25 | 42.600 |
-| Gemma Fomentare II | 2 | 200 | Gioiello lucedisol ×5<br>Gobul: Esca ×20<br>Gobul: Gemma ×5 | 385.500 |
+| Gemma Fomentare I | 1 | 120 | Gioiello akito ×3<br>Qurupeco: Piuma ×25 | 42.600 |
+| Gemma Fomentare II | 2 | 250 | Gioiello lucedisol ×5<br>Gobul: Esca ×20<br>Gobul: Gemma ×5 | 385.500 |
 
 
 ## Vedi anche

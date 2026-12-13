@@ -29,16 +29,20 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Guanti (1 → 3) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Elmo (1 → 3) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Guanti (1 → 3) |
+| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Torso (1) |
+| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Torso (1) |
+| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Guanti (1), Cinta (1) |
+| [Set Gravios](../armature/set-gravios.md) | B | Stivali (1) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Elmo (1), Torso (1) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Guanti (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Sovraccarico I | 1 | 100 | Gioiello akito ×3<br>Lagiacrus: Scaglia ×25 | 42.600 |
-| Gemma Sovraccarico II | 2 | 200 | Gioiello lucedisol ×5<br>Shen Gaoren: Corazza ×20<br>Shen Gaoren: Gemma ×5 | 385.500 |
+| Gemma Sovraccarico I | 1 | 120 | Gioiello akito ×3<br>Lagiacrus: Scaglia ×25 | 42.600 |
+| Gemma Sovraccarico II | 2 | 250 | Gioiello lucedisol ×5<br>Shen Gaoren: Corazza ×20<br>Shen Gaoren: Gemma ×5 | 385.500 |
+| Gemma Sovraccarico III | 3 | 350 | Gioiello lapislazuli ×8<br>Shen Gaoren: Corazza ×40<br>Shen Gaoren: Gemma ×15 | 3.500.000 |
 
 
 ## Vedi anche

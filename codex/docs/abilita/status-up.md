@@ -33,32 +33,45 @@
 |---|---|---|
 | [Pezzi Genprey](../armature/pezzi-genprey.md) | D | Cinta (1 → 3) |
 | [Set Remobra](../armature/set-remobra.md) | D | Torso (1 → 3) |
-| [Set Gendrome](../armature/set-gendrome.md) | D | Torso (1 → 3) |
-| [Set Iodrome](../armature/set-iodrome.md) | D | Torso (1 → 3) |
-| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Torso (1 → 3) |
-| [Set Gypceros](../armature/set-gypceros.md) | C | Torso (1 → 3) |
-| [Set Khezu](../armature/set-khezu.md) | C | Elmo (1 → 3) |
-| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Torso (1 → 3) |
+| [Set Gendrome](../armature/set-gendrome.md) | D | Guanti (1 → 3) |
+| [Set Iodrome](../armature/set-iodrome.md) | D | Stivali (1 → 3) |
+| [Set Cephadrome](../armature/set-cephadrome.md) | C | Elmo (1 → 2) |
+| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Elmo (1 → 3) |
+| [Set Gypceros](../armature/set-gypceros.md) | C | Cinta (1 → 3) |
+| [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Torso (1) |
+| [Set Khezu](../armature/set-khezu.md) | C | Torso (1 → 3) |
+| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Stivali (1 → 3) |
+| [Set Qurupeco](../armature/set-qurupeco.md) | C | Cinta (1 → 2) |
 | [Set Nerscylla](../armature/set-nerscylla.md) | C | Torso (1 → 3) |
-| [Set Rathian](../armature/set-rathian.md) | C | Torso (1 → 3) |
-| [Set Plesioth](../armature/set-plesioth.md) | C | Guanti (1 → 3) |
-| [Set Malfestio](../armature/set-malfestio.md) | C | Torso (1 → 3) |
-| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Torso (2 → 3) |
-| [Set Chameleos](../armature/set-chameleos.md) | B | Torso (2 → 3) |
-| [Set Najarala](../armature/set-najarala.md) | B | Torso (2 → 3) |
-| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Torso (2 → 3) |
-| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Guanti (1 → 3) |
-| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Elmo (1 → 3) |
-| [Set Seregios](../armature/set-seregios.md) | A | Torso (2 → 3) |
-| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Torso (2 → 3) |
-| [Set Lunastra](../armature/set-lunastra.md) | A | Torso (2 → 3) |
+| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Guanti (1 → 2) |
+| [Set Rathian](../armature/set-rathian.md) | C | Cinta (1 → 3) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Guanti (1 → 2) |
+| [Set Monoblos](../armature/set-monoblos.md) | C | Stivali (1 → 2) |
+| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Elmo (1) |
+| [Set Malfestio](../armature/set-malfestio.md) | C | Elmo (1 → 3) |
+| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Torso (1 → 3) |
+| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Torso (1) |
+| [Set Agnaktor](../armature/set-agnaktor.md) | B | Cinta (1 → 2) |
+| [Set Glavenus](../armature/set-glavenus.md) | B | Elmo (2) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Elmo (1 → 2) |
+| [Set Najarala](../armature/set-najarala.md) | B | Torso (1 → 2) |
+| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Guanti (1 → 2) |
+| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Stivali (1 → 3) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Elmo (1 → 2) |
+| [Set Seregios](../armature/set-seregios.md) | A | Stivali (1 → 2) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Stivali (2) |
+| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Torso (1) |
+| [Set Akantor](../armature/set-akantor.md) | A | Elmo (1) |
+| [Set Lunastra](../armature/set-lunastra.md) | A | Torso (1) |
+| [Set Alatreon](../armature/set-alatreon.md) | S | Cinta (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Status up I | 1 | 60 | Gioiello suiko ×3<br>Gypceros: Pelle ×15 | 20.200 |
-| Gemma Status up II | 2 | 300 | Gioiello scorrisangue ×5<br>Brachydios: Melma ×20<br>Brachydios: Gemma ×5 | 833.600 |
+| Gemma Status up II | 2 | 200 | Gioiello scorrisangue ×5<br>Brachydios: Melma ×20<br>Brachydios: Gemma ×5 | 833.600 |
+| Gemma Status up III | 3 | 300 | Gioiello lapislazuli ×8<br>Brachydios: Melma ×40<br>Brachydios: Gemma ×15 | 2.500.000 |
 
 ### Abilità combinate
 

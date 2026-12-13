@@ -17,9 +17,19 @@
 
 **Set Shogun Ceanataur terra** è un'armatura di **rango B**, fatta con i materiali del [Shogun Ceanataur terra](../mostri/070-shogun-ceanataur-terra.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Scherma](../abilita/scherma.md) 3, [Amicizia](../abilita/amicizia.md) 3, [Opportunista](../abilita/opportunista.md) 3, [Lampo](../abilita/lampo.md) 2, [Stamina su](../abilita/stamina-su.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 1
+**Abilità con tutti i pezzi al T5:** [Scherma](../abilita/scherma.md) 3, [Amicizia](../abilita/amicizia.md) 3, [Punto debole](../abilita/punto-debole.md) 2, [Indebolito](../abilita/indebolito.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Lampo](../abilita/lampo.md) 1, [Bonus critico](../abilita/bonus-critico.md) 1, [Attacco su](../abilita/attacco-su.md) 1, [Furia](../abilita/furia.md) 1, [Incessante](../abilita/incessante.md) 1
 
 ## Elmo Shogun Ceanataur terra
+
+| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| T1 | 75 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Shogun Ceanataur terra: Guscio ×10 | 3.750 |
+| T2 | 232 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Shogun Ceanataur terra: Guscio ×18<br>Shogun Ceanataur terra: Corazza ×4 | 23.020 |
+| T3 | 344 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Shogun Ceanataur terra: Guscio ×25<br>Shogun Ceanataur terra: Corazza ×10<br>Minerale di dragonite ×8 | 65.630 |
+| T4 | 425 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Shogun Ceanataur terra: Guscio ×35<br>Shogun Ceanataur terra: Corazza ×18<br>Shogun Ceanataur terra: Gemma ×3<br>Minerale di dragonite ×12 | 105.900 |
+| T5 | 540 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Shogun Ceanataur terra: Guscio ×50<br>Shogun Ceanataur terra: Corazza ×30<br>Shogun Ceanataur terra: Gemma ×6<br>Minerale di dragonite ×20 | 224.720 |
+
+## Cotta Shogun Ceanataur terra
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
@@ -27,47 +37,37 @@
 | T2 | 232 | 1 | [Scherma](../abilita/scherma.md) 2 | Shogun Ceanataur terra: Guscio ×18<br>Shogun Ceanataur terra: Corazza ×4 | 23.020 |
 | T3 | 344 | 2 | [Scherma](../abilita/scherma.md) 2 | Shogun Ceanataur terra: Guscio ×25<br>Shogun Ceanataur terra: Corazza ×10<br>Minerale di dragonite ×8 | 65.630 |
 | T4 | 425 | 2 | [Scherma](../abilita/scherma.md) 3 | Shogun Ceanataur terra: Guscio ×35<br>Shogun Ceanataur terra: Corazza ×18<br>Shogun Ceanataur terra: Gemma ×3<br>Minerale di dragonite ×12 | 105.900 |
-| T5 | 540 | 2 | [Scherma](../abilita/scherma.md) 3 | Shogun Ceanataur terra: Guscio ×50<br>Shogun Ceanataur terra: Corazza ×30<br>Shogun Ceanataur terra: Gemma ×6<br>Minerale di dragonite ×20 | 224.720 |
-
-## Cotta Shogun Ceanataur terra
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 75 | 1 | [Amicizia](../abilita/amicizia.md) 2 | Shogun Ceanataur terra: Guscio ×10 | 3.750 |
-| T2 | 232 | 1 | [Amicizia](../abilita/amicizia.md) 2 | Shogun Ceanataur terra: Guscio ×18<br>Shogun Ceanataur terra: Corazza ×4 | 23.020 |
-| T3 | 344 | 2 | [Amicizia](../abilita/amicizia.md) 2 | Shogun Ceanataur terra: Guscio ×25<br>Shogun Ceanataur terra: Corazza ×10<br>Minerale di dragonite ×8 | 65.630 |
-| T4 | 425 | 2 | [Amicizia](../abilita/amicizia.md) 3 | Shogun Ceanataur terra: Guscio ×35<br>Shogun Ceanataur terra: Corazza ×18<br>Shogun Ceanataur terra: Gemma ×3<br>Minerale di dragonite ×12 | 105.900 |
-| T5 | 540 | 3 | [Amicizia](../abilita/amicizia.md) 3 | Shogun Ceanataur terra: Guscio ×50<br>Shogun Ceanataur terra: Corazza ×30<br>Shogun Ceanataur terra: Gemma ×6<br>Minerale di dragonite ×20 | 224.720 |
+| T5 | 540 | 3 | [Scherma](../abilita/scherma.md) 3<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Shogun Ceanataur terra: Guscio ×50<br>Shogun Ceanataur terra: Corazza ×30<br>Shogun Ceanataur terra: Gemma ×6<br>Minerale di dragonite ×20 | 224.720 |
 
 ## Bracciali Shogun Ceanataur terra
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 75 | 1 | [Lampo](../abilita/lampo.md) 1 | Shogun Ceanataur terra: Guscio ×10 | 3.750 |
-| T2 | 232 | 1 | [Lampo](../abilita/lampo.md) 2 | Shogun Ceanataur terra: Guscio ×18<br>Shogun Ceanataur terra: Corazza ×4 | 23.020 |
-| T3 | 344 | 1 | [Lampo](../abilita/lampo.md) 2 | Shogun Ceanataur terra: Guscio ×25<br>Shogun Ceanataur terra: Corazza ×10<br>Minerale di dragonite ×8 | 65.630 |
-| T4 | 425 | 2 | [Lampo](../abilita/lampo.md) 2 | Shogun Ceanataur terra: Guscio ×35<br>Shogun Ceanataur terra: Corazza ×18<br>Shogun Ceanataur terra: Gemma ×3<br>Minerale di dragonite ×12 | 105.900 |
-| T5 | 540 | 2 | [Lampo](../abilita/lampo.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Shogun Ceanataur terra: Guscio ×50<br>Shogun Ceanataur terra: Corazza ×30<br>Shogun Ceanataur terra: Gemma ×6<br>Minerale di dragonite ×20 | 224.720 |
+| T1 | 75 | 1 | [Amicizia](../abilita/amicizia.md) 1 | Shogun Ceanataur terra: Guscio ×10 | 3.750 |
+| T2 | 232 | 1 | [Amicizia](../abilita/amicizia.md) 2 | Shogun Ceanataur terra: Guscio ×18<br>Shogun Ceanataur terra: Corazza ×4 | 23.020 |
+| T3 | 344 | 1 | [Amicizia](../abilita/amicizia.md) 2 | Shogun Ceanataur terra: Guscio ×25<br>Shogun Ceanataur terra: Corazza ×10<br>Minerale di dragonite ×8 | 65.630 |
+| T4 | 425 | 2 | [Amicizia](../abilita/amicizia.md) 3 | Shogun Ceanataur terra: Guscio ×35<br>Shogun Ceanataur terra: Corazza ×18<br>Shogun Ceanataur terra: Gemma ×3<br>Minerale di dragonite ×12 | 105.900 |
+| T5 | 540 | 2 | [Amicizia](../abilita/amicizia.md) 3<br>[Attacco su](../abilita/attacco-su.md) 1 | Shogun Ceanataur terra: Guscio ×50<br>Shogun Ceanataur terra: Corazza ×30<br>Shogun Ceanataur terra: Gemma ×6<br>Minerale di dragonite ×20 | 224.720 |
 
 ## Spira Shogun Ceanataur terra
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 75 | — | [Stamina su](../abilita/stamina-su.md) 1 | Shogun Ceanataur terra: Guscio ×10 | 3.750 |
-| T2 | 232 | 1 | [Stamina su](../abilita/stamina-su.md) 1 | Shogun Ceanataur terra: Guscio ×18<br>Shogun Ceanataur terra: Corazza ×4 | 23.020 |
-| T3 | 344 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | Shogun Ceanataur terra: Guscio ×25<br>Shogun Ceanataur terra: Corazza ×10<br>Minerale di dragonite ×8 | 65.630 |
-| T4 | 425 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | Shogun Ceanataur terra: Guscio ×35<br>Shogun Ceanataur terra: Corazza ×18<br>Shogun Ceanataur terra: Gemma ×3<br>Minerale di dragonite ×12 | 105.900 |
-| T5 | 540 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | Shogun Ceanataur terra: Guscio ×50<br>Shogun Ceanataur terra: Corazza ×30<br>Shogun Ceanataur terra: Gemma ×6<br>Minerale di dragonite ×20 | 224.720 |
+| T1 | 75 | — | [Opportunista](../abilita/opportunista.md) 1 | Shogun Ceanataur terra: Guscio ×10 | 3.750 |
+| T2 | 232 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Shogun Ceanataur terra: Guscio ×18<br>Shogun Ceanataur terra: Corazza ×4 | 23.020 |
+| T3 | 344 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Shogun Ceanataur terra: Guscio ×25<br>Shogun Ceanataur terra: Corazza ×10<br>Minerale di dragonite ×8 | 65.630 |
+| T4 | 425 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Shogun Ceanataur terra: Guscio ×35<br>Shogun Ceanataur terra: Corazza ×18<br>Shogun Ceanataur terra: Gemma ×3<br>Minerale di dragonite ×12 | 105.900 |
+| T5 | 540 | 2 | [Furia](../abilita/furia.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | Shogun Ceanataur terra: Guscio ×50<br>Shogun Ceanataur terra: Corazza ×30<br>Shogun Ceanataur terra: Gemma ×6<br>Minerale di dragonite ×20 | 224.720 |
 
 ## Schinieri Shogun Ceanataur terra
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 75 | — | [Opportunista](../abilita/opportunista.md) 1 | Shogun Ceanataur terra: Guscio ×10 | 3.750 |
-| T2 | 232 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Shogun Ceanataur terra: Guscio ×18<br>Shogun Ceanataur terra: Corazza ×4 | 23.020 |
-| T3 | 344 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Shogun Ceanataur terra: Guscio ×25<br>Shogun Ceanataur terra: Corazza ×10<br>Minerale di dragonite ×8 | 65.630 |
-| T4 | 425 | 2 | [Opportunista](../abilita/opportunista.md) 2 | Shogun Ceanataur terra: Guscio ×35<br>Shogun Ceanataur terra: Corazza ×18<br>Shogun Ceanataur terra: Gemma ×3<br>Minerale di dragonite ×12 | 105.900 |
-| T5 | 540 | 2 | [Opportunista](../abilita/opportunista.md) 3 | Shogun Ceanataur terra: Guscio ×50<br>Shogun Ceanataur terra: Corazza ×30<br>Shogun Ceanataur terra: Gemma ×6<br>Minerale di dragonite ×20 | 224.720 |
+| T1 | 75 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Shogun Ceanataur terra: Guscio ×10 | 3.750 |
+| T2 | 232 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Shogun Ceanataur terra: Guscio ×18<br>Shogun Ceanataur terra: Corazza ×4 | 23.020 |
+| T3 | 344 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Shogun Ceanataur terra: Guscio ×25<br>Shogun Ceanataur terra: Corazza ×10<br>Minerale di dragonite ×8 | 65.630 |
+| T4 | 425 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Incessante](../abilita/incessante.md) 1 | Shogun Ceanataur terra: Guscio ×35<br>Shogun Ceanataur terra: Corazza ×18<br>Shogun Ceanataur terra: Gemma ×3<br>Minerale di dragonite ×12 | 105.900 |
+| T5 | 540 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Incessante](../abilita/incessante.md) 1 | Shogun Ceanataur terra: Guscio ×50<br>Shogun Ceanataur terra: Corazza ×30<br>Shogun Ceanataur terra: Gemma ×6<br>Minerale di dragonite ×20 | 224.720 |
 
 ## Vedi anche
 

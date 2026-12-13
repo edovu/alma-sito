@@ -29,32 +29,58 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Giadrome](../armature/set-giadrome.md) | D | Stivali (1 → 2) |
 | [Pezzi Ceanataur](../armature/pezzi-ceanataur.md) | D | Guanti (1 → 3) |
-| [Set Barroth](../armature/set-barroth.md) | C | Elmo (1) |
-| [Set Congalala](../armature/set-congalala.md) | C | Cinta (1 → 2) |
-| [Set Seltas](../armature/set-seltas.md) | C | Guanti (1 → 3) |
-| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Cinta (1 → 2) |
-| [Set Tigrex](../armature/set-tigrex.md) | C | Stivali (1 → 3) |
-| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Guanti (1 → 3) |
-| [Set Rathalos](../armature/set-rathalos.md) | C | Guanti (1 → 3) |
-| [Set Nargacuga](../armature/set-nargacuga.md) | B | Guanti (1 → 3) |
+| [Set Velocidrome](../armature/set-velocidrome.md) | D | Guanti (1 → 2) |
+| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Cinta (1 → 2) |
+| [Set Congalala](../armature/set-congalala.md) | C | Elmo (2) |
+| [Set Seltas](../armature/set-seltas.md) | C | Torso (1 → 2) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Guanti (2) |
+| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Elmo (2) |
+| [Set Blangonga](../armature/set-blangonga.md) | C | Stivali (1 → 2) |
+| [Set Monoblos](../armature/set-monoblos.md) | C | Elmo (1 → 2) |
+| [Set Tigrex](../armature/set-tigrex.md) | C | Elmo (1) |
+| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Torso (1 → 2) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Cinta (1) |
+| [Set Rathalos](../armature/set-rathalos.md) | C | Stivali (1 → 2) |
+| [Set Kirin](../armature/set-kirin.md) | C | Elmo (1 → 2) |
+| [Set Nargacuga](../armature/set-nargacuga.md) | B | Cinta (1 → 3) |
+| [Set Agnaktor](../armature/set-agnaktor.md) | B | Torso (1) |
 | [Set Teostra](../armature/set-teostra.md) | B | Elmo (1 → 3) |
-| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Elmo (1 → 3) |
-| [Set Valstrax](../armature/set-valstrax.md) | A | Cinta (1 → 3) |
-| [Set Deviljho](../armature/set-deviljho.md) | A | Stivali (1 → 3) |
-| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Elmo (1 → 3) |
-| [Set Alatreon](../armature/set-alatreon.md) | S | Guanti (1) |
-| [Set Fatalis](../armature/set-fatalis.md) | S | Cinta (1 → 3) |
-| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Elmo (2 → 3) |
-| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Elmo (2 → 3) |
+| [Set Astalos](../armature/set-astalos.md) | B | Torso (1 → 3) |
+| [Set Glavenus](../armature/set-glavenus.md) | B | Torso (1) |
+| [Set Barioth](../armature/set-barioth.md) | B | Guanti (1 → 2) |
+| [Set Diablos](../armature/set-diablos.md) | B | Guanti (1 → 2) |
+| [Set Zinogre](../armature/set-zinogre.md) | B | Stivali (1) |
+| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Guanti (2) |
+| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Cinta (1 → 3) |
+| [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Torso (1) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Stivali (1 → 2) |
+| [Set Seregios](../armature/set-seregios.md) | A | Elmo (1) |
+| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Torso (1 → 3) |
+| [Set Rajang](../armature/set-rajang.md) | A | Torso (1 → 2) |
+| [Set Valstrax](../armature/set-valstrax.md) | A | Stivali (1 → 3) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Cinta (1) |
+| [Set Uragaan](../armature/set-uragaan.md) | A | Elmo (2) |
+| [Set Brachydios](../armature/set-brachydios.md) | A | Stivali (2) |
+| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Guanti (1 → 2) |
+| [Set Deviljho](../armature/set-deviljho.md) | A | Torso (1 → 2) |
+| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Elmo (1 → 2) |
+| [Set Akantor](../armature/set-akantor.md) | A | Cinta (1 → 3) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Elmo (1) |
+| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Torso (1) |
+| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Guanti (1 → 2) |
+| [Set Alatreon](../armature/set-alatreon.md) | S | Stivali (1 → 3) |
+| [Set Fatalis](../armature/set-fatalis.md) | S | Torso (1 → 2) |
+| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Guanti (1) |
+| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Elmo (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Bonus critico I | 1 | 200 | Gioiello lucedisol ×3<br>Teostra: Scaglia ×30<br>Teostra: Criniera ×10 | 128.500 |
-| Gemma Bonus critico II | 2 | 350 | Gioiello lapislazuli ×5<br>Akantor: Mascella ×25<br>Akantor: Gemma ×8 | 1.188.500 |
+| Gemma Bonus critico I | 1 | 120 | Gioiello akito ×3<br>Teostra: Scaglia ×30<br>Teostra: Criniera ×10 | 128.500 |
+| Gemma Bonus critico II | 2 | 250 | Gioiello lapislazuli ×5<br>Akantor: Mascella ×25<br>Akantor: Gemma ×8 | 1.188.500 |
+| Gemma Bonus critico III | 3 | 350 | Gioiello lapislazuli ×8<br>Akantor: Mascella ×40<br>Akantor: Gemma ×15 | 3.500.000 |
 
 ### Abilità combinate
 

@@ -24,21 +24,21 @@ Il prezzo dipende dal tuo livello e ogni consumabile ha un limite di acquisti al
 
 ### Gioielli
 
-I gioielli servono al Fabbro per [gemme](../gemme/index.md) e [talismani](../talismani/index.md). Si trovano anche nelle [spedizioni](../spedizioni/index.md); al Market hanno un **prezzo fisso**, uguale a ogni livello, e se ne comprano al massimo **10 al giorno per tipo**. Comprati, vanno tra i materiali (non tra gli oggetti della caccia).
+I gioielli servono al Fabbro per [gemme](../gemme/index.md) e [talismani](../talismani/index.md). Si trovano anche nelle [spedizioni](../spedizioni/index.md); al Market hanno un **prezzo fisso**, uguale a ogni livello, e se ne comprano al massimo **15 al giorno per tipo**. Comprati, vanno tra i materiali (non tra gli oggetti della caccia).
 
 | Gioiello | Serve per | Dal livello | Al giorno | Prezzo |
 |---|---|---|---|---|
-| Gioiello suiko | materiale per gemme e amuleti (livello 60) | 60 | 10 | 15.000 zenny |
-| Gioiello akito | materiale per gemme (livello 100-120) | 120 | 10 | 35.000 zenny |
-| Gioiello lucedisol | materiale per gemme e amuleti (livello 150-200) | 150 | 10 | 80.000 zenny |
-| Gioiello scorrisangue | materiale per gemme (livello 300) | 180 | 10 | 150.000 zenny |
-| Gioiello lapislazuli | materiale per gemme e amuleti (livello 300-350) | 180 | 10 | 210.000 zenny |
+| Gioiello suiko | materiale per gemme e amuleti (livello 60) | 60 | 15 | 15.000 zenny |
+| Gioiello akito | materiale per gemme (livello 120) | 120 | 15 | 35.000 zenny |
+| Gioiello lucedisol | materiale per gemme e amuleti (livello 150-250) | 150 | 15 | 80.000 zenny |
+| Gioiello scorrisangue | materiale per gemme (livello 200-250) | 180 | 15 | 150.000 zenny |
+| Gioiello lapislazuli | materiale per gemme e amuleti (livello 250-350) | 180 | 15 | 210.000 zenny |
 
 ## Vendere
 
 - **Si vendono:** materiali dei mostri, risorse, gioielli e oggetti rari, [gemme](../gemme/index.md) e [talismani](../talismani/index.md).
 - **Non si vendono:** armi, armature (ma si [riciclano](#riciclare-armi-e-armature)), ticket mostri, ticket sfida, Box di gilda e consumabili.
-- **Prezzo massimo:** nessun oggetto si vende a più di **13.000 zenny**.
+- **Prezzo massimo:** nessun oggetto si vende a più di **20.000 zenny**.
 - Gemme e talismani **non si vendono mentre sono equipaggiati o incastonati**.
 
 | Cosa vendi | Dove trovi i prezzi |

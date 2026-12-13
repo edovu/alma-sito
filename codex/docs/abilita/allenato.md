@@ -28,15 +28,16 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Monoblos](../armature/set-monoblos.md) | C | Torso (1 → 2) |
-| [Set Uragaan](../armature/set-uragaan.md) | A | Guanti (1 → 2) |
+| [Set Monoblos](../armature/set-monoblos.md) | C | Guanti (1) |
+| [Set Diablos](../armature/set-diablos.md) | B | Stivali (1) |
+| [Set Uragaan](../armature/set-uragaan.md) | A | Elmo (1) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Allenato I | 1 | 100 | Gioiello akito ×3<br>Monoblos: Guscio ×25 | 42.600 |
-| Gemma Allenato II | 2 | 200 | Gioiello lucedisol ×5<br>Uragaan: Mento ×20<br>Uragaan: Gemma ×5 | 385.500 |
+| Gemma Allenato I | 1 | 120 | Gioiello akito ×3<br>Monoblos: Guscio ×25 | 42.600 |
+| Gemma Allenato II | 2 | 250 | Gioiello lucedisol ×5<br>Uragaan: Mento ×20<br>Uragaan: Gemma ×5 | 385.500 |
 
 
 ## Vedi anche
