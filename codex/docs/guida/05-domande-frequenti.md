@@ -48,6 +48,9 @@ Le risposte brevi alle domande più comuni. Ogni risposta rimanda alla pagina co
 ??? question "Posso vedere cosa mi manca per creare un pezzo?"
     Sì. Nel bot apri il **Profilo** e premi **🔗 Collega la Forgia**: ricevi in privato un **codice personale** (o direttamente il link). Nella [Forgia di Gemma](/forgia/#inventario) premi **Il mio cacciatore → Importa dal bot** e scrivi il codice: da lì la Forgia scarica i tuoi dati aggiornati ogni volta che la apri (o con **Aggiorna dal bot**). Il codice è solo tuo: se lo condividi per sbaglio, chiedine uno nuovo e il vecchio smette di funzionare. In alternativa, **📤 Esporta per la Forgia** ti dà un file da caricare. Nella Forgia vedi armi, pezzi, gemme e amuleti che puoi creare o migliorare, e per gli altri quanti materiali, zenny e livelli mancano. Con **Carica il mio equipaggiamento** il simulatore parte dal tuo set attuale. I dati restano solo nel tuo browser.
 
+??? question "La Forgia non ricorda più il mio cacciatore o il mio set"
+    I dati della Forgia (cacciatore collegato, ultimo set, build pubblicate nella Bacheca) restano **nel browser e per quell'indirizzo del sito**. Se il sito cambia indirizzo, apri la Forgia dal nuovo indirizzo e ricollegati: incolla di nuovo il codice, se l'hai conservato, oppure premi **Nuovo codice** nel Profilo del bot (o reimporta il file). Il set lo recuperi con il suo codice (**Esporta build** / **Importa build**). Le build già pubblicate nella Bacheca restano visibili, ma dal nuovo indirizzo non puoi più eliminarle: per toglierle chiedi a un admin.
+
 ??? question "Dove trovo un materiale?"
     Scrivi il nome nella ricerca in alto. I materiali dei mostri sono nella pagina del mostro e in [Materiali dei mostri](../oggetti/materiali-mostri.md); piante, minerali e insetti in [Risorse](../oggetti/risorse.md).
 
