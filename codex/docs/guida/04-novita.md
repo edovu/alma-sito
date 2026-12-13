@@ -6,14 +6,15 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 ### Esperienza
 
-- Ogni uccisione e ogni **Ricerca** danno di nuovo tutta l'esperienza del mostro anche a chi è molto sotto il suo livello, ma fanno salire al massimo di **1 livello** alla volta: chi comincia tardi recupera in fretta senza saltare decine di livelli
+- Uccisioni e **Ricerca** danno tutta l'esperienza del mostro anche a chi è molto sotto il suo livello, ma al massimo **1 livello** e il **110%** dell'esperienza del proprio livello alla volta: chi comincia tardi recupera in fretta
 
 ### Mostri
 
-- Dal ciclo 3 in poi i mostri sono un po' più duri: **vita +10%** e **difesa +5%**. L'attacco non cambia
+- Dal ciclo 3 in poi i mostri sono un po' più duri: **vita +10%** e **difesa +5%**.
 - Quando un mostro scappa la caccia torna più indietro: da **35 a 50** mostri se era oltre il 50, da **15 a 30** altrimenti
 - Chi attacca un mostro in **KO**, **paralizzato** o **addormentato** non subisce il contrattacco
-- La **paralisi** dura **3 attacchi** (4 con **Status up**), ma non dà più bonus al critico né alla **Spada lunga**. Restano gli effetti delle abilità (**Medicina**, **Ricerca dello status**)
+- La **paralisi** dura **3 attacchi** (4 con **Status up**), ma non dà più bonus al critico né alla **Spada lunga**. Restano gli effetti delle abilità
+- Soglia **KO**: l'attacco che fa uscire il mostro dal KO non può rimandarlo KO, e dopo ogni KO il mostro resiste ai 2 colpi da KO successivi (**Martello**, **Corno** con **Maestro del Ko**)
 - Il **sanguinamento** fa più danni: 0,16% della vita del mostro per stack invece di 0,11%
 
 ### Armi
@@ -22,12 +23,12 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 ### Villaggio
 
-- Nuova **Mensa**: dona i **ticket sfida** del ciclo in corso (I nei cicli 1-2, II nei 3-5, III nei 6-9, IV nei 10-14, V dal 15). Ogni **5** ticket donati la caccia sale di un ciclo dal mostro successivo, ripartendo dal mostro 1 (dal mostro 50 del ciclo 2 si passa al mostro 1 del ciclo 3). Mai oltre il record della Gilda
+- Nuova **Mensa**: dona i **ticket sfida** del ciclo in corso (I-V a seconda del ciclo). Ogni **5** ticket donati la caccia sale di un ciclo dal mostro successivo, ripartendo dal mostro 1 (dal mostro 50 del ciclo 2 si passa al mostro 1 del ciclo 3). Mai oltre il record della Gilda
 - Nuova **Elezione**: con 1 ticket sfida del ciclo indici un voto per far scendere la caccia di un ciclo. Si vota per 1 ora nel canale con 🟢 (scendere) e 🔴 (restare): vince la maggioranza, il pareggio resta. Se passa, dal mostro successivo si riparte dal mostro 1 del ciclo sotto
 
 ### Market
 
-- Si comprano i **Ticket mostri** dei gradi: 1-20 a 25.000, 21-40 a 30.000, 41-60 a 50.000, 61-80 a 75.000 e 81-100 a 100.000 zenny. Al massimo 3 al giorno per tipo, e solo se ne hai meno di 5
+- Si comprano i **Ticket mostri** dei gradi: 1-20 a 25.000, 21-40 a 30.000, 41-60 a 50.000, 61-80 a 75.000 e 81-100 a 100.000 zenny. Max 3 al giorno per tipo, solo se ne hai meno di 5
 
 ## Versione 0.10.9
 
