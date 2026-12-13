@@ -12048,22 +12048,22 @@ Uno stato già attivo non si riapplica (il sanguinamento invece si accumula).</p
 </tr>
 <tr>
 <td><strong>Sanguinamento</strong></td>
-<td>come il veleno, ma 0,11% della vita massima per ogni stack (massimo 10 stack)</td>
+<td>come il veleno, ma 0,16% della vita massima per ogni stack (massimo 10 stack)</td>
 <td>fino alla fine del mostro</td>
 </tr>
 <tr>
 <td><strong>Paralisi</strong></td>
-<td>affinità +30 e moltiplicatore del critico +0,2</td>
-<td>2 attacchi (3 con <a href="../../abilita/status-up/">Status up</a>)</td>
+<td>il mostro non contrattacca</td>
+<td>3 attacchi (4 con <a href="../../abilita/status-up/">Status up</a>)</td>
 </tr>
 <tr>
 <td><strong>Sonno</strong></td>
-<td>il prossimo colpo fa danno ×2 (×2,3 con lo Spadone), poi il mostro si sveglia</td>
+<td>il prossimo colpo fa danno ×2 (×2,3 con lo Spadone), poi il mostro si sveglia; non contrattacca</td>
 <td>1 attacco</td>
 </tr>
 <tr>
 <td><strong>KO</strong></td>
-<td>il prossimo colpo fa ×1,10 (×1,15 con la Spada lunga); il KO del Martello (colpi 1-2) allunga di 1 minuto il tempo prima della fuga</td>
+<td>il prossimo colpo fa ×1,10 (×1,15 con la Spada lunga) e il mostro non contrattacca; il KO del Martello (colpi 1-2) allunga di 1 minuto il tempo prima della fuga</td>
 <td>1 attacco</td>
 </tr>
 <tr>
@@ -12086,7 +12086,7 @@ Uno stato già attivo non si riapplica (il sanguinamento invece si accumula).</p
 <ul>
 <li>Il danno di veleno e sanguinamento è diviso per la stamina di chi attacca: così chi ha più attacchi non ne fa di più in totale.</li>
 <li><a href="../../abilita/status-up/">Status up</a> moltiplica veleno, sanguinamento, sonno e KO.</li>
-<li><strong>Armi con Status</strong>: il primo colpo di ogni cacciatore avvelena sempre il mostro; poi la percentuale di Status di quell'arma è la probabilità, a ogni attacco, di paralizzare o addormentare.</li>
+<li><strong>Armi con Status</strong>: il primo colpo di ogni cacciatore avvelena sempre il mostro; poi la percentuale di Status di quell'arma è la probabilità, a ogni attacco, di paralizzare o addormentare. Con le Doppie lame si tira a ogni colpo dell'attacco.</li>
 </ul>
 <p>Nel messaggio della caccia, accanto al danno, c'è anche quanto ne hanno fatto veleno e sanguinamento (es. "5.000 danni (critico, di cui 1.200 veleno e 40 sanguinamento)"). Con <a href="../../abilita/tutto-per-tutto/">Tutto per tutto</a> veleno e sanguinamento si applicano una volta sola, non moltiplicati per la stamina.</p>
 <h2 id="parti-del-mostro">Parti del mostro<a class="headerlink" href="#parti-del-mostro" title="Permanent link">&para;</a></h2>
@@ -12116,7 +12116,7 @@ Uno stato già attivo non si riapplica (il sanguinamento invece si accumula).</p
 <h2 id="palla-pittura">Palla pittura<a class="headerlink" href="#palla-pittura" title="Permanent link">&para;</a></h2>
 <p>Si compra al <a href="../../mercato/">Mercato</a> (massimo 3 al giorno) e si lancia con 🎒 <strong>Oggetti</strong> sul mostro della caccia, dopo averlo attaccato. Il mostro resta marchiato (ne basta una per tutta la squadra): se <strong>scappa</strong>, la prossima volta che compare parte con il <strong>10% di vita in meno</strong> e con le <strong>stesse parti rotte</strong> (lo dice il registro della caccia). La testa rotta dà comunque +5% di esperienza e zenny all'uccisione; la parte recisa invece non dà più materiali, perché li ha già dati alla prima fuga. Non funziona sui mostri evocati.</p>
 <h2 id="il-contrattacco">Il contrattacco<a class="headerlink" href="#il-contrattacco" title="Permanent link">&para;</a></h2>
-<p>Dopo ogni tuo attacco il mostro contrattacca (se non è morto):</p>
+<p>Dopo ogni tuo attacco il mostro contrattacca (se non è morto). <strong>Non contrattacca</strong> se all'inizio del tuo attacco era in <strong>KO</strong>, <strong>paralizzato</strong> o <strong>addormentato</strong>.</p>
 <ul>
 <li>danno = <strong>attacco del mostro − la tua difesa</strong> (minimo 0);</li>
 <li>l'<a href="../../abilita/essenza-del-kushala-daora/"><abbr title="abilità di set: si attiva indossando 2, 3 o 5 pezzi dello stesso set">Essenza</abbr> del Kushala Daora</a> abbassa l'attacco del mostro per tutta la squadra;</li>
