@@ -463,6 +463,7 @@ COMBO = {
 
 - **Critico**: onda d'urto, +30% di danno.
 - Il KO fa più male al colpo successivo (vedi [stati](../guida/03-stati-e-danni.md)).
+- **Resistenza al KO:** l'attacco che fa uscire il mostro dal KO non può rimandarlo KO, e dopo ogni KO il mostro resiste ai **2 colpi da KO** successivi ("Il mostro resiste al KO! (ancora N)").
 - [Maestro del Ko](../abilita/maestro-del-ko.md) +15% di probabilità di KO, [Concentrazione](../abilita/concentrazione.md) +10%/+20%, [Carica su](../abilita/carica-su.md) +0,15 a ogni colpo.""",
  5: """**Due note e poi un recital**, che dà un bonus a tutta la squadra.
 
@@ -483,7 +484,7 @@ COMBO = {
 
 - L'ordine delle note non conta.
 - I bonus **non si sommano**: per ogni tipo (attacco, affinità, difesa) resta il più forte fino alla fine del mostro; tipi diversi convivono.
-- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) raddoppia i bonus (+20%, o +30% con due note uguali); con [Maestro del Ko](../abilita/maestro-del-ko.md) il recital manda il mostro KO.
+- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) raddoppia i bonus (+20%, o +30% con due note uguali); con [Maestro del Ko](../abilita/maestro-del-ko.md) il recital manda il mostro KO (con la stessa resistenza al KO del Martello: dopo ogni KO il mostro resiste ai 2 KO successivi).
 - [Incoraggiare](../abilita/incoraggiare.md) aumenta il danno del Corno quando un bonus è attivo.""",
  6: """Giro di **3 colpi** che passano la difesa del mostro.
 
@@ -1361,8 +1362,8 @@ Ogni attacco costa 1 stamina, qualunque sia l'arma; il primo attacco con un'arma
 
 - **In caccia**, ogni colpo dà esperienza in base al **tuo attacco** e all'**attacco dell'arma**: classe dell'arma, abilità e critici non contano, così a pari livello e arma ogni classe dà la stessa esperienza.
 - **Quando il mostro muore**, tutti quelli che l'hanno colpito ricevono l'esperienza dell'uccisione, la stessa per tutti. Se qualcuno ha rotto la [testa](../guida/03-stati-e-danni.md#parti-del-mostro), il bonus si aggiunge dopo.
-- **Al massimo 1 livello alla volta:** ogni uccisione e ogni Ricerca danno tutta l'esperienza del mostro, anche a chi è molto sotto il suo livello, ma fanno salire **al massimo di 1 livello**: l'esperienza in più si perde e ti fermi appena prima del livello successivo. L'esperienza dei singoli colpi non ha questo limite.
-- Il bottone **Ricerca**, al posto dell'attacco, dà l'esperienza dell'uccisione più quella di 2 colpi di stamina (anche qui al massimo 1 livello).
+- **Limite dell'uccisione:** ogni uccisione e ogni Ricerca danno l'esperienza del mostro, ma **al massimo il 110%** di quella che serve per passare dal tuo livello al successivo (al livello 1 servono 164 punti, quindi al massimo 180), e fanno salire **al massimo di 1 livello**: l'esperienza in più si perde e ti fermi appena prima del livello successivo. L'esperienza dei singoli colpi non ha questo limite.
+- Il bottone **Ricerca**, al posto dell'attacco, dà l'esperienza dell'uccisione più quella di 2 colpi di stamina (con lo stesso limite: al massimo il 110% del tuo livello e 1 livello).
 - {ab_link(54)} aumenta l'esperienza guadagnata.
 - Il livello massimo è {MAXLV}.
 

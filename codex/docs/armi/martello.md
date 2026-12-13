@@ -27,6 +27,7 @@ Giro di **3 colpi** che mandano il mostro **KO**.
 
 - **Critico**: onda d'urto, +30% di danno.
 - Il KO fa più male al colpo successivo (vedi [stati](../guida/03-stati-e-danni.md)).
+- **Resistenza al KO:** l'attacco che fa uscire il mostro dal KO non può rimandarlo KO, e dopo ogni KO il mostro resiste ai **2 colpi da KO** successivi ("Il mostro resiste al KO! (ancora N)").
 - [Maestro del Ko](../abilita/maestro-del-ko.md) +15% di probabilità di KO, [Concentrazione](../abilita/concentrazione.md) +10%/+20%, [Carica su](../abilita/carica-su.md) +0,15 a ogni colpo.
 
 ## Iniziale

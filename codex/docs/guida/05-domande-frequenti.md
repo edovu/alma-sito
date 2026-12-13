@@ -19,8 +19,8 @@ Le risposte brevi alle domande più comuni. Ogni risposta rimanda alla pagina co
 ??? question "Ho finito la stamina: cosa posso fare?"
     Vita e stamina tornano piene a ogni nuovo mostro. Se non hai attaccato il mostro di turno, quando muore puoi usare **Ricerca** per avere comunque esperienza, zenny e qualche materiale.
 
-??? question "Perché sono salito di un solo livello uccidendo un mostro forte?"
-    Ogni uccisione e ogni Ricerca danno tutta l'esperienza del mostro, ma fanno salire al massimo di **1 livello**: l'esperienza in più si perde e ti fermi appena prima del livello successivo. Dettagli in [Esperienza e livelli](../profilo/index.md#esperienza-e-livelli).
+??? question "Perché ho preso poca esperienza da un mostro forte?"
+    Ogni uccisione e ogni Ricerca danno al massimo il **110%** dell'esperienza che serve per il tuo livello attuale, e fanno salire al massimo di **1 livello**: l'esperienza in più si perde e ti fermi appena prima del livello successivo. Dettagli in [Esperienza e livelli](../profilo/index.md#esperienza-e-livelli).
 
 ??? question "Sono andato a 0 vita: perdo qualcosa?"
     No: resti fuori fino al prossimo mostro, ma tieni le ricompense per i danni già fatti. Per subire meno danni alza la difesa (armature) o usa abilità come [Guardia](../abilita/guardia.md) ed [Evasione](../abilita/evasione.md). Vedi [il contrattacco](03-stati-e-danni.md#il-contrattacco).

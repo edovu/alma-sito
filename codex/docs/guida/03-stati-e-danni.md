@@ -36,7 +36,7 @@ Uno stato già attivo non si riapplica (il sanguinamento invece si accumula).
 | **Sanguinamento** | come il veleno, ma 0,16% della vita massima per ogni stack (massimo 10 stack) | fino alla fine del mostro |
 | **Paralisi** | il mostro non contrattacca | 3 attacchi (4 con [Status up](../abilita/status-up.md)) |
 | **Sonno** | il prossimo colpo fa danno ×2 (×2,3 con lo Spadone), poi il mostro si sveglia; non contrattacca | 1 attacco |
-| **KO** | il prossimo colpo fa ×1,10 (×1,15 con la Spada lunga) e il mostro non contrattacca; il KO del Martello (colpi 1-2) allunga di 1 minuto il tempo prima della fuga | 1 attacco |
+| **KO** | il prossimo colpo fa ×1,10 (×1,15 con la Spada lunga) e il mostro non contrattacca; l'attacco che lo fa uscire dal KO non può rimandarlo KO e poi il mostro resiste ai 2 colpi da KO successivi; il KO del Martello (colpi 1-2) allunga di 1 minuto il tempo prima della fuga | 1 attacco |
 | **Fatica** (fiala fatica) | difesa del mostro −7% | fino alla fine del mostro |
 | **Olio resistenza** | difesa del mostro −10% | 3 attacchi (4 con Status up) |
 | **Ryuki** | difesa del mostro −10% | fino alla fine del mostro |
