@@ -11,11 +11,11 @@ Ogni attacco passa da questi passaggi, in quest'ordine:
    [Attacco su](../abilita/attacco-su.md) oppure [Attacco forte](../abilita/attacco-forte.md), [Pazienza](../abilita/pazienza.md),
    [Lupo solitario](../abilita/lupo-solitario.md), [Opportunista](../abilita/opportunista.md), [Peso piuma](../abilita/peso-piuma.md),
    [Essenza del Rathalos](../abilita/essenza-del-rathalos.md).
-2. **× l'arma**: il moltiplicatore d'attacco dell'[arma](../armi/index.md). Con [Compensazione](../abilita/compensazione.md) questo danno base si moltiplica per un valore casuale da ×0,5 a ×1,5 (in media ×1).
+2. **× l'arma**: il moltiplicatore d'attacco dell'[arma](../armi/index.md). Con [Compensazione](../abilita/compensazione.md) questo danno base si moltiplica per un valore casuale da ×0,5 a ×1,7 (in media ×1,1).
 3. **× la combo dell'arma**: ogni classe ha la sua sequenza di colpi (vedi la pagina di ogni arma), più [Giocoliere](../abilita/giocoliere.md).
 4. **Difesa del mostro**: viene ridotta dagli stati (fatica, olio resistenza, ryuki), dalla Lancia e da [Attacco perforante](../abilita/attacco-perforante.md); la Balestra pesante la ignora del tutto. Se la difesa è ridotta, valgono anche [Indebolito](../abilita/indebolito.md) e [Punto debole](../abilita/punto-debole.md).
 5. **[Incessante](../abilita/incessante.md)**: bonus che cresce con i colpi.
-6. **Critico**: la probabilità è l'affinità (arma + abilità + bonus). Se esce, il danno si moltiplica per il **moltiplicatore del critico**: ×1,2 di base, più quello dell'arma e di [Bonus critico](../abilita/bonus-critico.md). Con affinità negativa il "critico" vale ×0,8, cioè indebolisce il colpo.
+6. **Critico**: la probabilità è l'affinità (arma + abilità + bonus). Se esce, il danno si moltiplica per il **moltiplicatore del critico**: ×1,2 di base, più quello dell'arma e di [Bonus critico](../abilita/bonus-critico.md). Con [Compensazione](../abilita/compensazione.md) il moltiplicatore è sempre ×1: il critico esce, ma non fa danni in più. Con affinità negativa il "critico" vale ×0,8, cioè indebolisce il colpo.
 7. **− difesa del mostro** (il colpo fa sempre almeno 1 danno).
 8. **[Scherma](../abilita/scherma.md)**: +% sul danno rimasto.
 9. **Bonus della squadra e stati**: il bonus d'attacco del Corno da caccia, il KO e il sonno (vedi sotto).
