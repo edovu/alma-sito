@@ -290,7 +290,9 @@ TS_PCT = "1% ogni 4 gradi del mostro: 1% dai mostri 1-4, 2% dai mostri 5-8… fi
 s = ["# Mostri", "",
      f"Il gioco ha **{len(MOSTRI)} mostri**, in ordine di grado (dal più facile al più difficile). "
      f"Una volta battuti tutti si passa al **ciclo** successivo: gli stessi mostri tornano più forti, "
-     f"danno più esperienza e lasciano materiali più rari. I cicli sono **20**.", "",
+     f"danno più esperienza e lasciano materiali più rari. I cicli sono **20**. "
+     f"Dal **ciclo 3** in poi i mostri hanno in più il **10% di vita** e il **5% di difesa** (l'attacco no): le tabelle lo comprendono già. "
+     f"La [Mensa e l'Elezione](../villaggio/index.md#mensa-ed-elezione) del Villaggio fanno salire o scendere la caccia di un ciclo.", "",
      "## Rarità dei materiali per ciclo", "",
      "Ogni mostro ha tre materiali: uno comune, uno non comune e uno raro. Quando il mostro muore, per chi l'ha colpito "
      "**ogni materiale si tira a parte**, con la probabilità della tabella.", "",
@@ -402,7 +404,7 @@ s = ["# Armi", "",
      "| Affinità | probabilità di critico in più (può essere negativa) |",
      "| Critico | danno in più dei colpi critici |",
      "| Slot | quante gemme si possono incastonare |",
-     "| Status | probabilità di paralizzare o addormentare il mostro (solo ramo Status, che avvelena sempre al primo colpo) |",
+     "| Status | probabilità di paralizzare o addormentare il mostro a ogni attacco (a ogni colpo con le Doppie lame); solo ramo Status, che avvelena sempre al primo colpo |",
      "| Deriva da | l'arma da potenziare per ottenerla |"]
 write("armi/index.md", "\n".join(s))
 
@@ -447,6 +449,7 @@ COMBO = {
 
 - **Prossimo attacco**: con almeno un critico, +2 colpi; altrimenti 30% di probabilità di +1 colpo; se no torna a 1 colpo.
 - Ogni colpo ha il 25% di aggiungere 1 stack di **sanguinamento**.
+- Con le Doppie lame del ramo **Status** la probabilità di paralisi o sonno si tira **per ogni colpo** dell'attacco (3 colpi = 3 tiri); il veleno al primo colpo resta sicuro.
 - La difesa del mostro si toglie una volta sola da tutto l'attacco.
 - [Concentrazione](../abilita/concentrazione.md) porta la probabilità di allungare la catena a 40%/50%.
 - Con [Tutto per tutto](../abilita/tutto-per-tutto.md) l'attacco è sempre di 1 colpo.""",
@@ -502,7 +505,7 @@ COMBO = {
 | 2 | spirito +10% di attacco, fino a +30% (resta fino alla fine del mostro) |
 | 3 – fendente dello spirito | +12% per ogni altro cacciatore che ha già colpito il mostro |
 
-- Contro un mostro paralizzato o KO: +10%; il colpo sul mostro KO vale ×1,15 invece di ×1,10.
+- Contro un mostro KO: +10%; il colpo sul mostro KO vale ×1,15 invece di ×1,10. La paralisi non dà più questo bonus.
 - [Amicizia](../abilita/amicizia.md) conta come alleati in più sul fendente.""",
  8: """Il Falcione raccoglie **estratti**: ogni colpo vale **×1,65**.
 
@@ -1060,7 +1063,8 @@ def vend(i):
 
 GACHA = {o["id"] for o in oggetti if "riservato al gacha" in (o["fonte"] or "")}
 CONSUMABILI = [r for r in mkt if r and isinstance(r[0], int) and (1050 <= r[0] < 1100 or 1500 <= r[0] <= 1600)]
-GIOI_MKT = {r[0]: r for r in mkt if r and isinstance(r[0], int) and 1400 <= r[0] < 1500}   # 0.10.8: gioielli al Market, prezzo fisso
+GIOI_MKT = {r[0]: r for r in mkt if r and isinstance(r[0], int) and 1401 <= r[0] <= 1407}   # 0.10.8: gioielli al Market, prezzo fisso
+TICK_MKT = {r[0]: r for r in mkt if r and isinstance(r[0], int) and 1421 <= r[0] <= 1425}   # 0.10.10: ticket mostri al Market
 CONS_ID = {r[0] for r in CONSUMABILI}
 CAT_RIS = [("Piante e funghi", range(1001, 1050)), ("Minerali e cristalli", range(1101, 1200)), ("Insetti", range(1201, 1300))]
 
@@ -1123,18 +1127,19 @@ s += [table(["Box", "Contiene", "Spedizioni"], righe), "",
       "## Ticket mostri", "",
       "Un ticket mostri **fa comparire** accanto alla caccia un mostro **a tua scelta** del suo gruppo di 20, così puoi cacciarlo quando vuoi per farmare i suoi materiali "
       "(vedi [Il mostro evocato](../guida/01-come-si-gioca.md#il-mostro-evocato)). Si evocano solo i mostri già raggiunti dalla Gilda, fino al ciclo del suo record.", "",
-      "Chi colpisce un mostro della caccia che viene ucciso ha il **5%** di ricevere il ticket del suo grado; gli altri arrivano dai Box di gilda.", ""]
+      "Chi colpisce un mostro della caccia che viene ucciso ha il **5%** di ricevere il ticket del suo grado; gli altri arrivano dai Box di gilda "
+      "e dal [Market](../mercato/index.md#ticket-mostri), al massimo 3 al giorno per tipo e solo se ne hai meno di 5.", ""]
 righe = []
 for i, o in sorted(TICKET_GRADO.items()):
     a, b = map(int, re.search(r"(\d+)-(\d+)", o["nome"]).groups())
     righe.append((o["nome"], f"[{MOSTRI[a]}](../mostri/{MSLUG[a]}.md) … [{MOSTRI[b]}](../mostri/{MSLUG[b]}.md) (mostri {a}-{b})",
-                  ", ".join(BOX_DI.get(o["nome"], [])) or "—"))
-s += [table(["Ticket", "Evoca", "Nei box"], righe), "",
+                  ", ".join(BOX_DI.get(o["nome"], [])) or "—", num(TICK_MKT[i][8]) + " zenny" if i in TICK_MKT else "—"))
+s += [table(["Ticket", "Evoca", "Nei box", "Market"], righe), "",
       "### Vecchi ticket di un solo mostro", "",
       "Fino alla 0.10.7 ogni mostro aveva il suo ticket (es. *Ticket mostro: Teostra*). Non si trovano più, ma chi li ha può ancora usarli per evocare il loro mostro. "
       "Al 🛒 **Market** il bottone 🔄 **Converti ticket** li cambia **gratis**, uno per uno, nel ticket del loro grado: Teostra, il mostro 55, diventa un Ticket mostri 41-60.", "",
       "## Ticket sfida", "",
-      f"Ogni mostro della caccia sconfitto può dare un ticket sfida a chi l'ha colpito ({TS_PCT}). Servono a **sbloccare i potenziamenti delle armi**. "
+      f"Ogni mostro della caccia sconfitto può dare un ticket sfida a chi l'ha colpito ({TS_PCT}). Servono a **sbloccare i potenziamenti delle armi** e, quelli del ciclo in corso, per la [Mensa e l'Elezione](../villaggio/index.md#mensa-ed-elezione) del Villaggio. "
       "I ticket di livello più alto escono solo dai cicli più avanzati (vedi [Mostri](../mostri/index.md#ticket-sfida)).", "",
       table(["Ticket", "Da quale ciclo"], [(o["nome"], re.search(r"dai cicli ([^·]+)", o["fonte"]).group(1).strip()) for o in tsf])]
 write("oggetti/gioielli-box-ticket.md", "\n".join(s))
@@ -1157,7 +1162,7 @@ write("oggetti/consumabili.md", "\n".join(s))
 s = ["# Mercato", "",
      "Al mercato si **comprano** i consumabili, si **vendono** materiali, risorse, gioielli, gemme e talismani, si **riciclano** armi e armature e si **convertono** i vecchi ticket di un solo mostro.", "",
      "## Comprare", "",
-     "Si comprano i [consumabili](../oggetti/consumabili.md) e i [gioielli](#gioielli).", "",
+     "Si comprano i [consumabili](../oggetti/consumabili.md), i [gioielli](#gioielli) e i [ticket mostri](#ticket-mostri).", "",
      "### Consumabili", "",
      "Il prezzo dipende dal tuo livello e ogni consumabile ha un limite di acquisti al giorno.", "",
      table(["Oggetto", "Effetto", "Dal livello", "Al giorno", "Prezzo a L1", "Prezzo a L100", "Prezzo a L500"],
@@ -1167,6 +1172,10 @@ s = ["# Mercato", "",
      "al Market hanno un **prezzo fisso**, uguale a ogni livello, e se ne comprano al massimo **15 al giorno per tipo**. Comprati, vanno tra i materiali (non tra gli oggetti della caccia).", "",
      table(["Gioiello", "Serve per", "Dal livello", "Al giorno", "Prezzo"],
            [(r[1], r[2], r[5], r[6], num(r[8]) + " zenny") for r in GIOI_MKT.values()]), "",
+     "### Ticket mostri", "",
+     "I [ticket mostri](../oggetti/gioielli-box-ticket.md#ticket-mostri) evocano un mostro a scelta del loro gruppo di 20, fino al record della Gilda. "
+     "Prezzo fisso, dal livello 1, al massimo **3 al giorno per tipo** e solo se ne hai **meno di 5** (non si supera quota 5).", "",
+     table(["Ticket", "Al giorno", "Prezzo"], [(r[1], r[6], num(r[8]) + " zenny") for r in TICK_MKT.values()]), "",
      "## Vendere", "",
      "- **Si vendono:** materiali dei mostri, risorse, gioielli e oggetti rari, [gemme](../gemme/index.md) e [talismani](../talismani/index.md).",
      "- **Non si vendono:** armi, armature (ma si [riciclano](#riciclare-armi-e-armature)), ticket mostri, ticket sfida, Box di gilda e consumabili.",
@@ -1238,6 +1247,16 @@ s = ["# Villaggio", "",
      "- Ogni cacciatore registrato riceve un materiale a caso tra quelli raccolti **sbloccati dal suo livello**, anche se non è presente: da **L a L+1** pezzi, dove L è il livello dell'edificio (livello 1: 1-2, livello 2: 2-3, livello 3: 3-4). Al livello 0 l'edificio non consegna niente.",
      "- I materiali vanno **da soli nell'inventario**: non c'è niente da riscattare.",
      "- Nella **Cassetta delle lettere** la consegna è una riga sola (es. «🌾 Fattoria (livello 2) del Villaggio — Consegna 3 minuti fa a 12 cacciatori») e resta finché non arriva la consegna successiva. Il bottone 📦 **La mia consegna** mostra solo a te cosa hai ricevuto.", "",
+     "## Mensa ed Elezione", "",
+     "Dal menu `/villaggio` la Gilda può far **salire** o **scendere** la caccia di un ciclo. Non sono edifici: non hanno livelli né materiali. "
+     "Usano il **ticket sfida del ciclo in corso**: I nei cicli 1-2, II nei 3-5, III nei 6-9, IV nei 10-14, V dal 15 (vedi [ticket sfida](../oggetti/gioielli-box-ticket.md#ticket-sfida)).", "",
+     "- **Mensa**: ognuno dona quanti ticket vuole. Ogni **5 ticket** donati, dal mostro successivo la caccia passa al **mostro 1 del ciclo sopra** "
+     "(dal mostro 50 del ciclo 2 al mostro 1 del ciclo 3), mai oltre il ciclo del record della Gilda né oltre il ciclo 20. "
+     "Se la caccia finisce in un ciclo che vuole un altro tipo di ticket, i ticket donati tornano a chi li aveva dati.",
+     "- **Elezione**: dal ciclo 2, con **1 ticket** sfida del ciclo indici un voto (uno alla volta). Nel canale della caccia si vota per **1 ora**: "
+     "🟢 per scendere di un ciclo, 🔴 per restare. Vince la maggioranza; con un pareggio o nessun voto si resta. "
+     "Se passa, dal mostro successivo si riparte dal **mostro 1 del ciclo sotto**.",
+     "- Il mostro in corso tiene sempre il suo ciclo. La pagina **Stato** del Villaggio mostra i ticket donati alla Mensa, il cambio in attesa e l'elezione in corso.", "",
      "## Raid", "",
      "Con il Capo almeno al livello 1, ogni tanto un mostro **attacca il villaggio**: tra le **7 e le 23**, da 5 a 8 ore dopo la fine del raid precedente, "
      "e solo se qualcuno ha attaccato o fatto una ricerca negli ultimi 15 minuti. Se la pausa finisce di notte, il raid parte la mattina, subito dopo il primo mostro ucciso.", "",
@@ -1342,8 +1361,8 @@ Ogni attacco costa 1 stamina, qualunque sia l'arma; il primo attacco con un'arma
 
 - **In caccia**, ogni colpo dà esperienza in base al **tuo attacco** e all'**attacco dell'arma**: classe dell'arma, abilità e critici non contano, così a pari livello e arma ogni classe dà la stessa esperienza.
 - **Quando il mostro muore**, tutti quelli che l'hanno colpito ricevono l'esperienza dell'uccisione, la stessa per tutti. Se qualcuno ha rotto la [testa](../guida/03-stati-e-danni.md#parti-del-mostro), il bonus si aggiunge dopo.
-- **Limite per chi è molto sotto il livello del mostro:** l'esperienza dell'uccisione è al massimo quella di un mostro adatto al tuo livello **+20%** (e almeno 30 punti). Prende tutto chi è almeno a circa l'**83%** del livello consigliato del mostro (lo trovi nella sua pagina); per esempio, sul mostro 50 un livello 3 prende 72 punti invece di 1.593, un livello 10 ne prende 275, un livello 35 tutti i 1.593. Vale solo per i mostri della caccia; il messaggio di vittoria mostra l'esperienza piena e avvisa se qualcuno ne ha presa meno.
-- Il bottone **Ricerca**, al posto dell'attacco, dà l'esperienza dell'uccisione (con lo stesso limite) più quella di 2 colpi di stamina.
+- **Al massimo 1 livello alla volta:** ogni uccisione e ogni Ricerca danno tutta l'esperienza del mostro, anche a chi è molto sotto il suo livello, ma fanno salire **al massimo di 1 livello**: l'esperienza in più si perde e ti fermi appena prima del livello successivo. L'esperienza dei singoli colpi non ha questo limite.
+- Il bottone **Ricerca**, al posto dell'attacco, dà l'esperienza dell'uccisione più quella di 2 colpi di stamina (anche qui al massimo 1 livello).
 - {ab_link(54)} aumenta l'esperienza guadagnata.
 - Il livello massimo è {MAXLV}.
 

@@ -1,6 +1,6 @@
 # Mostri
 
-Il gioco ha **100 mostri**, in ordine di grado (dal più facile al più difficile). Una volta battuti tutti si passa al **ciclo** successivo: gli stessi mostri tornano più forti, danno più esperienza e lasciano materiali più rari. I cicli sono **20**.
+Il gioco ha **100 mostri**, in ordine di grado (dal più facile al più difficile). Una volta battuti tutti si passa al **ciclo** successivo: gli stessi mostri tornano più forti, danno più esperienza e lasciano materiali più rari. I cicli sono **20**. Dal **ciclo 3** in poi i mostri hanno in più il **10% di vita** e il **5% di difesa** (l'attacco no): le tabelle lo comprendono già. La [Mensa e l'Elezione](../villaggio/index.md#mensa-ed-elezione) del Villaggio fanno salire o scendere la caccia di un ciclo.
 
 ## Rarità dei materiali per ciclo
 

@@ -56,7 +56,7 @@ Tutte le classi hanno gli stessi rami. Si parte dal ramo Iniziale e, arrivati a 
 | Affinità | probabilità di critico in più (può essere negativa) |
 | Critico | danno in più dei colpi critici |
 | Slot | quante gemme si possono incastonare |
-| Status | probabilità di paralizzare o addormentare il mostro (solo ramo Status, che avvelena sempre al primo colpo) |
+| Status | probabilità di paralizzare o addormentare il mostro a ogni attacco (a ogni colpo con le Doppie lame); solo ramo Status, che avvelena sempre al primo colpo |
 | Deriva da | l'arma da potenziare per ottenerla |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

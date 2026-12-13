@@ -47,7 +47,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 
 | Comando | A cosa serve |
 |---|---|
-| `/villaggio` | Lo stato degli edifici e del raid in corso, e la donazione dei materiali agli edifici (vedi [Villaggio](../villaggio/index.md)). |
+| `/villaggio` | Lo stato degli edifici e del raid in corso, la donazione dei materiali agli edifici, la **Mensa** e l'**Elezione** per cambiare ciclo (vedi [Villaggio](../villaggio/index.md)). |
 
 ## Obiettivi e classifiche
 
@@ -60,7 +60,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 
 ## Market
 
-Il Market si apre **solo dal bottone della Bacheca**. Si comprano i consumabili e i **gioielli** per gemme e amuleti (prezzo fisso, al massimo 15 al giorno per tipo). Il bottone ♻️ **Ricicla** ti restituisce il 75% di materiali e zenny di un'arma o un'armatura che non usi; 🔄 **Converti ticket** cambia i vecchi ticket di un solo mostro nei ticket per gradi. Vedi la pagina del [Mercato](../mercato/index.md).
+Il Market si apre **solo dal bottone della Bacheca**. Si comprano i consumabili, i **gioielli** per gemme e amuleti (prezzo fisso, al massimo 15 al giorno per tipo) e i **ticket mostri** (al massimo 3 al giorno per tipo, solo se ne hai meno di 5). Il bottone ♻️ **Ricicla** ti restituisce il 75% di materiali e zenny di un'arma o un'armatura che non usi; 🔄 **Converti ticket** cambia i vecchi ticket di un solo mostro nei ticket per gradi. Vedi la pagina del [Mercato](../mercato/index.md).
 
 - **Compra:** i consumabili, con un prezzo che dipende dal tuo livello (la Palla pittura dal ciclo della caccia), un livello minimo e un limite giornaliero per giocatore (il giorno cambia a mezzanotte).
 - **Vendi:** materiali, gemme non incastonate e talismani non indossati e non bloccati.

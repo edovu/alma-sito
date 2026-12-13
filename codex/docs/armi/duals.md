@@ -32,6 +32,7 @@ Ogni attacco è una **catena da 1 a 5 colpi**; ogni colpo tira il critico per co
 
 - **Prossimo attacco**: con almeno un critico, +2 colpi; altrimenti 30% di probabilità di +1 colpo; se no torna a 1 colpo.
 - Ogni colpo ha il 25% di aggiungere 1 stack di **sanguinamento**.
+- Con le Doppie lame del ramo **Status** la probabilità di paralisi o sonno si tira **per ogni colpo** dell'attacco (3 colpi = 3 tiri); il veleno al primo colpo resta sicuro.
 - La difesa del mostro si toglie una volta sola da tutto l'attacco.
 - [Concentrazione](../abilita/concentrazione.md) porta la probabilità di allungare la catena a 40%/50%.
 - Con [Tutto per tutto](../abilita/tutto-per-tutto.md) l'attacco è sempre di 1 colpo.

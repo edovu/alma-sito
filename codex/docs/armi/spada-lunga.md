@@ -25,7 +25,7 @@ Ogni colpo vale **×1,5**; lo **spirito** cresce durante la caccia e il terzo co
 | 2 | spirito +10% di attacco, fino a +30% (resta fino alla fine del mostro) |
 | 3 – fendente dello spirito | +12% per ogni altro cacciatore che ha già colpito il mostro |
 
-- Contro un mostro paralizzato o KO: +10%; il colpo sul mostro KO vale ×1,15 invece di ×1,10.
+- Contro un mostro KO: +10%; il colpo sul mostro KO vale ×1,15 invece di ×1,10. La paralisi non dà più questo bonus.
 - [Amicizia](../abilita/amicizia.md) conta come alleati in più sul fendente.
 
 ## Iniziale

@@ -33,17 +33,17 @@ Uno stato già attivo non si riapplica (il sanguinamento invece si accumula).
 | Stato | Effetto | Quanto dura |
 |---|---|---|
 | **Veleno** | a ogni attacco di chiunque, danno extra pari all'1,1% della vita massima del mostro × 3 / stamina massima di chi attacca | fino alla fine del mostro |
-| **Sanguinamento** | come il veleno, ma 0,11% della vita massima per ogni stack (massimo 10 stack) | fino alla fine del mostro |
-| **Paralisi** | affinità +30 e moltiplicatore del critico +0,2 | 2 attacchi (3 con [Status up](../abilita/status-up.md)) |
-| **Sonno** | il prossimo colpo fa danno ×2 (×2,3 con lo Spadone), poi il mostro si sveglia | 1 attacco |
-| **KO** | il prossimo colpo fa ×1,10 (×1,15 con la Spada lunga); il KO del Martello (colpi 1-2) allunga di 1 minuto il tempo prima della fuga | 1 attacco |
+| **Sanguinamento** | come il veleno, ma 0,16% della vita massima per ogni stack (massimo 10 stack) | fino alla fine del mostro |
+| **Paralisi** | il mostro non contrattacca | 3 attacchi (4 con [Status up](../abilita/status-up.md)) |
+| **Sonno** | il prossimo colpo fa danno ×2 (×2,3 con lo Spadone), poi il mostro si sveglia; non contrattacca | 1 attacco |
+| **KO** | il prossimo colpo fa ×1,10 (×1,15 con la Spada lunga) e il mostro non contrattacca; il KO del Martello (colpi 1-2) allunga di 1 minuto il tempo prima della fuga | 1 attacco |
 | **Fatica** (fiala fatica) | difesa del mostro −7% | fino alla fine del mostro |
 | **Olio resistenza** | difesa del mostro −10% | 3 attacchi (4 con Status up) |
 | **Ryuki** | difesa del mostro −10% | fino alla fine del mostro |
 
 - Il danno di veleno e sanguinamento è diviso per la stamina di chi attacca: così chi ha più attacchi non ne fa di più in totale.
 - [Status up](../abilita/status-up.md) moltiplica veleno, sanguinamento, sonno e KO.
-- **Armi con Status**: il primo colpo di ogni cacciatore avvelena sempre il mostro; poi la percentuale di Status di quell'arma è la probabilità, a ogni attacco, di paralizzare o addormentare.
+- **Armi con Status**: il primo colpo di ogni cacciatore avvelena sempre il mostro; poi la percentuale di Status di quell'arma è la probabilità, a ogni attacco, di paralizzare o addormentare. Con le Doppie lame si tira a ogni colpo dell'attacco.
 
 Nel messaggio della caccia, accanto al danno, c'è anche quanto ne hanno fatto veleno e sanguinamento (es. "5.000 danni (critico, di cui 1.200 veleno e 40 sanguinamento)"). Con [Tutto per tutto](../abilita/tutto-per-tutto.md) veleno e sanguinamento si applicano una volta sola, non moltiplicati per la stamina.
 
@@ -64,7 +64,7 @@ Si compra al [Mercato](../mercato/index.md) (massimo 3 al giorno) e si lancia co
 
 ## Il contrattacco
 
-Dopo ogni tuo attacco il mostro contrattacca (se non è morto):
+Dopo ogni tuo attacco il mostro contrattacca (se non è morto). **Non contrattacca** se all'inizio del tuo attacco era in **KO**, **paralizzato** o **addormentato**.
 
 - danno = **attacco del mostro − la tua difesa** (minimo 0);
 - l'[Essenza del Kushala Daora](../abilita/essenza-del-kushala-daora.md) abbassa l'attacco del mostro per tutta la squadra;

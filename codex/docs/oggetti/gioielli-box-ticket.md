@@ -31,15 +31,15 @@ I Box di gilda si trovano nelle [spedizioni](../spedizioni/index.md). Aprendoli 
 
 Un ticket mostri **fa comparire** accanto alla caccia un mostro **a tua scelta** del suo gruppo di 20, così puoi cacciarlo quando vuoi per farmare i suoi materiali (vedi [Il mostro evocato](../guida/01-come-si-gioca.md#il-mostro-evocato)). Si evocano solo i mostri già raggiunti dalla Gilda, fino al ciclo del suo record.
 
-Chi colpisce un mostro della caccia che viene ucciso ha il **5%** di ricevere il ticket del suo grado; gli altri arrivano dai Box di gilda.
+Chi colpisce un mostro della caccia che viene ucciso ha il **5%** di ricevere il ticket del suo grado; gli altri arrivano dai Box di gilda e dal [Market](../mercato/index.md#ticket-mostri), al massimo 3 al giorno per tipo e solo se ne hai meno di 5.
 
-| Ticket | Evoca | Nei box |
-|---|---|---|
-| Ticket mostri 1-20 | [Giaprey](../mostri/001-giaprey.md) … [Iodrome](../mostri/020-iodrome.md) (mostri 1-20) | Box di gilda bronzo |
-| Ticket mostri 21-40 | [Cephadrome](../mostri/021-cephadrome.md) … [Plesioth](../mostri/040-plesioth.md) (mostri 21-40) | Box di gilda argento |
-| Ticket mostri 41-60 | [Monoblos](../mostri/041-monoblos.md) … [Barioth](../mostri/060-barioth.md) (mostri 41-60) | Box di gilda oro |
-| Ticket mostri 61-80 | [Diablos](../mostri/061-diablos.md) … [Uragaan](../mostri/080-uragaan.md) (mostri 61-80) | Box di gilda platino |
-| Ticket mostri 81-100 | [Gravios nero](../mostri/081-gravios-nero.md) … [Fatalis bianco](../mostri/100-fatalis-bianco.md) (mostri 81-100) | Box di gilda diamante, Box di gilda leggendario |
+| Ticket | Evoca | Nei box | Market |
+|---|---|---|---|
+| Ticket mostri 1-20 | [Giaprey](../mostri/001-giaprey.md) … [Iodrome](../mostri/020-iodrome.md) (mostri 1-20) | Box di gilda bronzo | 25.000 zenny |
+| Ticket mostri 21-40 | [Cephadrome](../mostri/021-cephadrome.md) … [Plesioth](../mostri/040-plesioth.md) (mostri 21-40) | Box di gilda argento | 30.000 zenny |
+| Ticket mostri 41-60 | [Monoblos](../mostri/041-monoblos.md) … [Barioth](../mostri/060-barioth.md) (mostri 41-60) | Box di gilda oro | 50.000 zenny |
+| Ticket mostri 61-80 | [Diablos](../mostri/061-diablos.md) … [Uragaan](../mostri/080-uragaan.md) (mostri 61-80) | Box di gilda platino | 75.000 zenny |
+| Ticket mostri 81-100 | [Gravios nero](../mostri/081-gravios-nero.md) … [Fatalis bianco](../mostri/100-fatalis-bianco.md) (mostri 81-100) | Box di gilda diamante, Box di gilda leggendario | 100.000 zenny |
 
 ### Vecchi ticket di un solo mostro
 
@@ -47,7 +47,7 @@ Fino alla 0.10.7 ogni mostro aveva il suo ticket (es. *Ticket mostro: Teostra*).
 
 ## Ticket sfida
 
-Ogni mostro della caccia sconfitto può dare un ticket sfida a chi l'ha colpito (1% ogni 4 gradi del mostro: 1% dai mostri 1-4, 2% dai mostri 5-8… fino al 25% dal mostro 97). Servono a **sbloccare i potenziamenti delle armi**. I ticket di livello più alto escono solo dai cicli più avanzati (vedi [Mostri](../mostri/index.md#ticket-sfida)).
+Ogni mostro della caccia sconfitto può dare un ticket sfida a chi l'ha colpito (1% ogni 4 gradi del mostro: 1% dai mostri 1-4, 2% dai mostri 5-8… fino al 25% dal mostro 97). Servono a **sbloccare i potenziamenti delle armi** e, quelli del ciclo in corso, per la [Mensa e l'Elezione](../villaggio/index.md#mensa-ed-elezione) del Villaggio. I ticket di livello più alto escono solo dai cicli più avanzati (vedi [Mostri](../mostri/index.md#ticket-sfida)).
 
 | Ticket | Da quale ciclo |
 |---|---|

@@ -2,6 +2,33 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.10.10
+
+### Esperienza
+
+- Ogni uccisione e ogni **Ricerca** danno di nuovo tutta l'esperienza del mostro anche a chi è molto sotto il suo livello, ma fanno salire al massimo di **1 livello** alla volta: chi comincia tardi recupera in fretta senza saltare decine di livelli
+
+### Mostri
+
+- Dal ciclo 3 in poi i mostri sono un po' più duri: **vita +10%** e **difesa +5%**. L'attacco non cambia
+- Quando un mostro scappa la caccia torna più indietro: da **35 a 50** mostri se era oltre il 50, da **15 a 30** altrimenti
+- Chi attacca un mostro in **KO**, **paralizzato** o **addormentato** non subisce il contrattacco
+- La **paralisi** dura **3 attacchi** (4 con **Status up**), ma non dà più bonus al critico né alla **Spada lunga**. Restano gli effetti delle abilità (**Medicina**, **Ricerca dello status**)
+- Il **sanguinamento** fa più danni: 0,16% della vita del mostro per stack invece di 0,11%
+
+### Armi
+
+- Le **Doppie Lame Status** tirano la probabilità di paralisi e sonno per ogni colpo dell'attacco, non più una volta sola. Il veleno al primo colpo resta sicuro
+
+### Villaggio
+
+- Nuova **Mensa**: dona i **ticket sfida** del ciclo in corso (I nei cicli 1-2, II nei 3-5, III nei 6-9, IV nei 10-14, V dal 15). Ogni **5** ticket donati la caccia sale di un ciclo dal mostro successivo, ripartendo dal mostro 1 (dal mostro 50 del ciclo 2 si passa al mostro 1 del ciclo 3). Mai oltre il record della Gilda
+- Nuova **Elezione**: con 1 ticket sfida del ciclo indici un voto per far scendere la caccia di un ciclo. Si vota per 1 ora nel canale con 🟢 (scendere) e 🔴 (restare): vince la maggioranza, il pareggio resta. Se passa, dal mostro successivo si riparte dal mostro 1 del ciclo sotto
+
+### Market
+
+- Si comprano i **Ticket mostri** dei gradi: 1-20 a 25.000, 21-40 a 30.000, 41-60 a 50.000, 61-80 a 75.000 e 81-100 a 100.000 zenny. Al massimo 3 al giorno per tipo, e solo se ne hai meno di 5
+
 ## Versione 0.10.9
 
 ### Armature
@@ -198,39 +225,3 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 - **Ricerca**: quando si sale di livello il messaggio "è salito al livello" usciva con gli asterischi visibili. Ora è un messaggio a parte, come dopo un attacco
 - **Profilo**: l'attacco mostrava numeri come 22.549999999999997, ora è arrotondato (23)
-
-## Versione 0.10.3
-
-### Bilanciamento
-
-- Corno da caccia: il colpo del recital (il terzo, quello che dà il buff alla squadra) ora fa molto più danno: x2,2 invece di x1,4. Le due note restano uguali. In media il Corno ora fa danni in linea con le altre armi, in più il buff per tutta la squadra
-
-### Nuove abilità
-
-- Tutto per tutto (3 livelli): l'attacco consuma tutta la stamina rimasta in un solo colpo, che fa danno x stamina consumata (x0,9 / x1 / x1,1 per stamina). Valgono tutte le abilità ma conta solo il primo colpo dell'arma (niente catene delle Doppie lame, spari della Lancia-fucile o colpo doppio della Balestra pesante), niente Colpo doppio e Instancabile. Si somma all'Essenza del Teostra, che si attiva sempre
-- Ripresa (3 livelli): a ogni attacco 3% / 5% / 10% di recuperare 1 stamina (mai oltre il massimo, e mai oltre 20)
-
-### Armature e gemme
-
-- Abilità delle armature ribilanciate: più punti per pezzo (l'abilità principale arriva a 3 punti), set completi più forti a ogni tier, abilità distribuite in modo più vario. Difesa, slot, materiali e prezzi non cambiano. I pezzi che possiedi già prendono subito le abilità nuove
-- Ripresa e Tutto per tutto compaiono su alcune armature (Tutto per tutto anche sulla Cotta Teostra)
-- Nuove gemme al Fabbro: Gemma Ripresa I e II (livello 60 e 300), Gemma Tutto per tutto I e II (livello 200 e 350). Si possono vendere al Market e possono uscire sugli amuleti casuali
-
-### Balestra leggera
-
-- Probabilità di applicare uno stato a ogni colpo: dal 30% al 50% (in media 3 stati ogni 6 attacchi invece di 1-2). Visto che fa più danno per ogni stato sul mostro, anche il suo danno sale un po'
-
-### Messaggio della caccia
-
-- Le mosse speciali delle armi ora compaiono nel messaggio della caccia accanto al danno, visibili a tutti: note e recital del Corno, estratti del Falcione, proiettili della Balestra leggera (con lo stato applicato), cariche dello Spadone, colpi delle Doppie lame, spari ed esplosivo della Lancia-fucile, scariche della Lama caricata, trasformazione della Spadascia, esplosione del ryuki dei Tonfa, colpo potenziato della Balestra pesante, spirito della Spada lunga, oli di Spada e scudo e Tutto per tutto
-- Veleno e sanguinamento: il danno che fanno a ogni attacco era già compreso nel danno del colpo, ma non si vedeva. Ora è scritto accanto al danno, nel messaggio della caccia (es. "5.000 danni (critico, di cui 1.200 veleno e 40 sanguinamento)"), nella risposta privata all'attacco e nel Manichino. Il numero è quello vero, dopo i moltiplicatori dell'attacco
-- Tutto per tutto: veleno e sanguinamento si applicano una volta sola, non vengono moltiplicati per la stamina consumata (solo il colpo lo è)
-
-### Spedizioni
-
-- Dopo aver riscattato il bottino del Palico c'è il tasto 🔁 **Rimanda a &lt;luogo&gt;**: lo rimanda subito nello stesso posto, senza ripassare dalla scelta del luogo. Compare sotto il bottino riscattato dalla cassetta delle lettere (per 10 minuti) e nel menu Spedizione finché il Palico è a casa
-
-### Per lo staff
-
-- /stop ferma solo i nuovi mostri: la caccia in corso continua con i suoi bottoni finché il mostro viene sconfitto o scappa (un mostro "stanco" riprende il tempo normale della caccia e può scappare). Poi si può usare /spegni. /start fa ripartire gli spawn; anche un riavvio li fa ripartire
-- Dati di gioco nella cartella catalogo/ del repository (un file CSV per tabella): a ogni avvio il bot aggiorna armi, armature, gemme, mostri, Market, ecc. da quei file, con un backup prima. I dati dei giocatori non vengono mai toccati; se il catalogo nuovo toglie qualcosa che un giocatore possiede o usa ancora, il bot non cambia niente e lo scrive nel canale di log

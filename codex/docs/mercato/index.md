@@ -4,7 +4,7 @@ Al mercato si **comprano** i consumabili, si **vendono** materiali, risorse, gio
 
 ## Comprare
 
-Si comprano i [consumabili](../oggetti/consumabili.md) e i [gioielli](#gioielli).
+Si comprano i [consumabili](../oggetti/consumabili.md), i [gioielli](#gioielli) e i [ticket mostri](#ticket-mostri).
 
 ### Consumabili
 
@@ -33,6 +33,18 @@ I gioielli servono al Fabbro per [gemme](../gemme/index.md) e [talismani](../tal
 | Gioiello lucedisol | materiale per gemme e amuleti (livello 150-250) | 150 | 15 | 80.000 zenny |
 | Gioiello scorrisangue | materiale per gemme (livello 200-250) | 180 | 15 | 150.000 zenny |
 | Gioiello lapislazuli | materiale per gemme e amuleti (livello 250-350) | 180 | 15 | 210.000 zenny |
+
+### Ticket mostri
+
+I [ticket mostri](../oggetti/gioielli-box-ticket.md#ticket-mostri) evocano un mostro a scelta del loro gruppo di 20, fino al record della Gilda. Prezzo fisso, dal livello 1, al massimo **3 al giorno per tipo** e solo se ne hai **meno di 5** (non si supera quota 5).
+
+| Ticket | Al giorno | Prezzo |
+|---|---|---|
+| Ticket mostri 1-20 | 3 | 25.000 zenny |
+| Ticket mostri 21-40 | 3 | 30.000 zenny |
+| Ticket mostri 41-60 | 3 | 50.000 zenny |
+| Ticket mostri 61-80 | 3 | 75.000 zenny |
+| Ticket mostri 81-100 | 3 | 100.000 zenny |
 
 ## Vendere
 

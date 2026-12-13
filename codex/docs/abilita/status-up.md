@@ -19,11 +19,11 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | danni nel tempo e sanguinamento ×1,25; olio resistenza 4 attacchi, paralisi 3 attacchi |
-| 2 | danni nel tempo e sanguinamento ×1,5; olio resistenza 4 attacchi, paralisi 3 attacchi |
-| 3 | danni nel tempo e sanguinamento ×1,8; olio resistenza 4 attacchi, paralisi 3 attacchi |
-| 4 *(con essenza)* | danni nel tempo e sanguinamento ×2,1; olio resistenza 4 attacchi, paralisi 3 attacchi |
-| 5 *(con essenza)* | danni nel tempo e sanguinamento ×2,4; olio resistenza 4 attacchi, paralisi 3 attacchi |
+| 1 | danni nel tempo e sanguinamento ×1,25; olio resistenza 4 attacchi, paralisi 4 attacchi |
+| 2 | danni nel tempo e sanguinamento ×1,5; olio resistenza 4 attacchi, paralisi 4 attacchi |
+| 3 | danni nel tempo e sanguinamento ×1,8; olio resistenza 4 attacchi, paralisi 4 attacchi |
+| 4 *(con essenza)* | danni nel tempo e sanguinamento ×2,1; olio resistenza 4 attacchi, paralisi 4 attacchi |
+| 5 *(con essenza)* | danni nel tempo e sanguinamento ×2,4; olio resistenza 4 attacchi, paralisi 4 attacchi |
 
 ## Dove si trova
 

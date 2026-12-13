@@ -27,20 +27,20 @@ Le risposte del bot sono visibili **solo a te** e si cancellano dopo 5 minuti.
 
 - Ogni attacco costa **1 stamina**, più 1 al primo attacco dopo aver cambiato arma. La stamina massima va da **3 al livello 1** a **20 al livello 500** (più l'abilità [Stamina su](../abilita/stamina-su.md)).
 - La vita è **100 + 20 per livello** (più [Vita su](../abilita/vita-su.md)).
-- Dopo ogni tuo attacco il mostro **contrattacca**: il danno è il suo attacco meno la tua difesa (la somma dei pezzi d'armatura). A 0 vita sei fuori fino al prossimo mostro.
+- Dopo ogni tuo attacco il mostro **contrattacca**: il danno è il suo attacco meno la tua difesa (la somma dei pezzi d'armatura). Se all'inizio del tuo attacco il mostro è in KO, paralizzato o addormentato, non contrattacca. A 0 vita sei fuori fino al prossimo mostro.
 - Vita e stamina tornano piene a ogni nuovo mostro.
 
 ### Tempo e fuga
 
 - Il mostro resta **20 minuti**, poi scappa: il messaggio mostra il conto alla rovescia. KO e stati possono allungare il tempo.
-- Se scappa, la caccia **torna indietro di qualche mostro**: da 5 a 15 posizioni fino al mostro 50, da 15 a 25 oltre. Sotto il mostro 1 si torna al ciclo precedente.
+- Se scappa, la caccia **torna indietro di qualche mostro**: da 15 a 30 posizioni fino al mostro 50, da 35 a 50 oltre. Sotto il mostro 1 si torna al ciclo precedente.
 - **Mostro stanco:** dopo qualche fuga di fila il mostro non scappa più e resta finché non viene ucciso. Le fughe consentite sono 2 dalle 8 alle 22, 1 dalle 22 alle 2, nessuna dalle 2 alle 8. Alle 8 del mattino il suo timer riparte.
 
 ### Uccisione
 
 Quando il mostro muore, chi l'ha colpito riceve:
 
-- l'**esperienza dell'uccisione**, uguale per tutti (chi è molto sotto il livello del mostro ne prende meno: vedi [Esperienza e livelli](../profilo/index.md#esperienza-e-livelli));
+- l'**esperienza dell'uccisione**, uguale per tutti, ma si sale al massimo di **1 livello** per uccisione (vedi [Esperienza e livelli](../profilo/index.md#esperienza-e-livelli));
 - **zenny**;
 - i **materiali** del mostro: comune, non comune e raro si tirano ognuno a parte, e nei cicli alti possono uscire più volte (vedi le [probabilità per ciclo](../mostri/index.md#rarita-dei-materiali-per-ciclo)).
 
