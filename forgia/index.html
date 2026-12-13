@@ -560,6 +560,8 @@ D.CONFIG={
     const cl=w?CLASSE[w.type]:[1,1,''], wa=w?w.atk:1;
     let mod=cl[0],modMax=cl[1]; if(e.s31&&w&&(w.type===1||w.type===4)){const c=w.type===1?0.2:0.15;mod+=c;modMax+=c}
     let raw=atk*wa*mod;
+    // 0.10.10: Compensazione moltiplica il danno base per un valore casuale da 0,5 a 2,0: qui la media ×1,25
+    if(e.s42){raw*=1.25}
     let prob=(w?w.aff:0)+(v('s3')||0)+(v('s16')||0)+(v('s23')||0)-(v('s28')||0);
     let cm=(prob<0?0.8:1.2)+(v('s2')||0)+(e.s23?[0.05,0.10,0.20][e.s23-1]:0)+(e.s26?0.05:0)+((w?w.critMult:1)-1)+(w&&w.type===2?0.3:0);
     if(e.s42)cm=1;  // 0.10.10: Compensazione, il critico non fa danni in più
@@ -567,7 +569,7 @@ D.CONFIG={
     const conv=!!e.s15; if(conv){raw*=1+Math.max(0,prob)/200}
     const pr=conv?0:Math.max(0,Math.min(100,prob));
     const normal=raw*sch*extra, critHit=conv?normal:raw*cm*sch*extra;
-    return {atk:Math.round(atk),passi,wa,mod,modMax,nota:cl[2],raw:Math.round(raw),prob:conv?0:prob,pr,cm:Math.round(cm*100)/100,conv,
+    return {atk:Math.round(atk),passi,wa,mod,modMax,nota:e.s42?(cl[2]?cl[2]+'; ':'')+'Compensazione: danno base da ×0,5 a ×2,0, qui la media ×1,25':cl[2],raw:Math.round(raw),prob:conv?0:prob,pr,cm:Math.round(cm*100)/100,conv,
             normal:Math.round(normal),critHit:Math.round(critHit),medio:Math.round(normal*(1-pr/100)+critHit*pr/100),extra,sch};
   }
 };

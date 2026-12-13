@@ -21,7 +21,7 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 - Le **Doppie Lame Status** tirano la probabilità di paralisi e sonno per ogni colpo dell'attacco, non più una volta sola
 - **Scherma**: +3/5/10% del danno finale (era 5/10/20%)
-- **Compensazione**: il moltiplicatore del critico è sempre x1 e nessuna abilità lo cambia
+- **Compensazione**: il moltiplicatore casuale vale sul danno base, non più sul danno finale, e il critico è sempre x1
 
 ### Villaggio
 
