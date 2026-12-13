@@ -854,6 +854,21 @@ for a in abil:
         p += ["## Effetto", "", effetto(a)[0].upper() + effetto(a)[1:] + "."]
     if a["malus"]:
         p += ["", f"!!! warning \"Attenzione\"", f"    {a['malus'][0].upper()}{a['malus'][1:]}."]
+    if a["id"] == 81:
+        p += ["", "## Esempi e consigli", "",
+              "Il colpo vale **(1 + 0,5 × stamina consumata) × il valore dell'abilità**:", "",
+              table(["Stamina consumata", "Livello 1 (×0,9)", "Livello 2 (×1)", "Livello 3 (×1,1)"],
+                    [(st, *("×" + f"{(1 + 0.5 * st) * v:.2f}".rstrip("0").rstrip(".").replace(".", ",") for v in (0.9, 1, 1.1))) for st in (1, 3, 5, 10, 20)]), "",
+              "Con Tutto per tutto ogni attacco usa **tutta la stamina**, che torna piena al mostro successivo: si fa quindi **un solo colpo per mostro**, "
+              "ed è sempre il **primo colpo della combo** dell'arma. Conviene un'arma con un primo colpo forte "
+              "(vedi le [combo delle armi](../armi/index.md)):", "",
+              "- **Arco**: da ×1,15 fino a ×2,5 sul mostro quasi morto;",
+              "- **Falcione** ×1,65;",
+              "- **Balestra pesante**: da ×1,15 fino a ×1,55 a caccia avanzata, e ignora la difesa;",
+              "- **Spadone**, **Doppie lame** e **Spada lunga** ×1,5; **Tonfa** ×1,45;",
+              "- ×1,4: Lancia, Spadascia, Martello, Balestra leggera, Lancia-fucile, Corno;",
+              "- ×1,3: Spada e scudo, Lama caricata.", "",
+              "Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×1,35–1,65."]
     p += ["", "## Dove si trova", ""]
     trovato = False
     if ESS_SET.get(i):
@@ -1044,7 +1059,8 @@ def vend(i):
 
 
 GACHA = {o["id"] for o in oggetti if "riservato al gacha" in (o["fonte"] or "")}
-CONSUMABILI = [r for r in mkt if r and isinstance(r[0], int) and 1050 <= r[0] <= 1600]
+CONSUMABILI = [r for r in mkt if r and isinstance(r[0], int) and (1050 <= r[0] < 1100 or 1500 <= r[0] <= 1600)]
+GIOI_MKT = {r[0]: r for r in mkt if r and isinstance(r[0], int) and 1400 <= r[0] < 1500}   # 0.10.8: gioielli al Market, prezzo fisso
 CONS_ID = {r[0] for r in CONSUMABILI}
 CAT_RIS = [("Piante e funghi", range(1001, 1050)), ("Minerali e cristalli", range(1101, 1200)), ("Insetti", range(1201, 1300))]
 
@@ -1092,7 +1108,8 @@ s = ["# Gioielli, box e ticket", "",
      "## Gioielli e oggetti rari delle spedizioni", "",
      "I gioielli servono soprattutto per creare **gemme** e **talismani**. Si ottengono anche smontando i [talismani casuali](../talismani/index.md).", "",
      table(["Oggetto", "Dal livello", "Dove si trova", "Serve per", "Vendita"],
-           [(o["nome"], o["livello"] or "—", fonte(o), uso(o["id"]), vend(o["id"])) for o in gio]), "",
+           [(o["nome"], o["livello"] or "—", fonte(o) + (f"<br>[Market](../mercato/index.md#gioielli): {num(GIOI_MKT[o['id']][8])} zenny, dal livello {GIOI_MKT[o['id']][5]}" if o["id"] in GIOI_MKT else ""),
+             uso(o["id"]), vend(o["id"])) for o in gio]), "",
      "## Box di gilda", "",
      "I Box di gilda si trovano nelle [spedizioni](../spedizioni/index.md). Aprendoli si ottiene il **ticket mostri** del loro grado "
      "(il Box leggendario ne dà due) e a volte un [talismano casuale](../talismani/index.md#dai-box-di-gilda). I box non si possono vendere.", ""]
@@ -1140,9 +1157,16 @@ write("oggetti/consumabili.md", "\n".join(s))
 s = ["# Mercato", "",
      "Al mercato si **comprano** i consumabili, si **vendono** materiali, risorse, gioielli, gemme e talismani, si **riciclano** armi e armature e si **convertono** i vecchi ticket di un solo mostro.", "",
      "## Comprare", "",
-     "Si comprano solo i [consumabili](../oggetti/consumabili.md). Il prezzo dipende dal tuo livello e ogni consumabile ha un limite di acquisti al giorno.", "",
+     "Si comprano i [consumabili](../oggetti/consumabili.md) e i [gioielli](#gioielli).", "",
+     "### Consumabili", "",
+     "Il prezzo dipende dal tuo livello e ogni consumabile ha un limite di acquisti al giorno.", "",
      table(["Oggetto", "Effetto", "Dal livello", "Al giorno", "Prezzo a L1", "Prezzo a L100", "Prezzo a L500"],
            [(r[1], r[2], r[5], r[6], *((num(r[8]), num(r[10]), num(r[18])) if r[8] is not None else ("in base al ciclo", "", ""))) for r in CONSUMABILI]), "",
+     "### Gioielli", "",
+     "I gioielli servono al Fabbro per [gemme](../gemme/index.md) e [talismani](../talismani/index.md). Si trovano anche nelle [spedizioni](../spedizioni/index.md); "
+     "al Market hanno un **prezzo fisso**, uguale a ogni livello, e se ne comprano al massimo **10 al giorno per tipo**. Comprati, vanno tra i materiali (non tra gli oggetti della caccia).", "",
+     table(["Gioiello", "Serve per", "Dal livello", "Al giorno", "Prezzo"],
+           [(r[1], r[2], r[5], r[6], num(r[8]) + " zenny") for r in GIOI_MKT.values()]), "",
      "## Vendere", "",
      "- **Si vendono:** materiali dei mostri, risorse, gioielli e oggetti rari, [gemme](../gemme/index.md) e [talismani](../talismani/index.md).",
      "- **Non si vendono:** armi, armature (ma si [riciclano](#riciclare-armi-e-armature)), ticket mostri, ticket sfida, Box di gilda e consumabili.",

@@ -8,11 +8,11 @@ I gioielli servono soprattutto per creare **gemme** e **talismani**. Si ottengon
 |---|---|---|---|---|
 | Spazzatura | 1 | Spedizione: [Foresta e Colline](../spedizioni/index.md#foresta-e-colline) | edifici del villaggio (10) | 37 |
 | Stoffa sinistra | 150 | Spedizione: [Torre antica](../spedizioni/index.md#torre-antica), [Santuario celeste](../spedizioni/index.md#santuario-celeste) | — | 260 |
-| Gioiello suiko | 60 | Spedizione: [Giungla](../spedizioni/index.md#giungla) | gemme (21), talismani (1) | 370 |
-| Gioiello akito | 120 | Spedizione: [Vulcano](../spedizioni/index.md#vulcano) | gemme (20) | 870 |
-| Gioiello lucedisol | 150 | Spedizione: [Torre antica](../spedizioni/index.md#torre-antica) | gemme (18), talismani (1) | 2.000 |
-| Gioiello scorrisangue | 180 | Spedizione: [Crepaccio del drago](../spedizioni/index.md#crepaccio-del-drago), [Foresta antica](../spedizioni/index.md#foresta-antica) | gemme (23) | 3.700 |
-| Gioiello lapislazuli | 180 | Spedizione: [Crepaccio del drago](../spedizioni/index.md#crepaccio-del-drago), [Caverna di cristallo](../spedizioni/index.md#caverna-di-cristallo), [Santuario celeste](../spedizioni/index.md#santuario-celeste) | gemme (28), talismani (1) | 5.200 |
+| Gioiello suiko | 60 | Spedizione: [Giungla](../spedizioni/index.md#giungla)<br>[Market](../mercato/index.md#gioielli): 15.000 zenny, dal livello 60 | gemme (21), talismani (1) | 370 |
+| Gioiello akito | 120 | Spedizione: [Vulcano](../spedizioni/index.md#vulcano)<br>[Market](../mercato/index.md#gioielli): 35.000 zenny, dal livello 120 | gemme (20) | 870 |
+| Gioiello lucedisol | 150 | Spedizione: [Torre antica](../spedizioni/index.md#torre-antica)<br>[Market](../mercato/index.md#gioielli): 80.000 zenny, dal livello 150 | gemme (18), talismani (1) | 2.000 |
+| Gioiello scorrisangue | 180 | Spedizione: [Crepaccio del drago](../spedizioni/index.md#crepaccio-del-drago), [Foresta antica](../spedizioni/index.md#foresta-antica)<br>[Market](../mercato/index.md#gioielli): 150.000 zenny, dal livello 180 | gemme (23) | 3.700 |
+| Gioiello lapislazuli | 180 | Spedizione: [Crepaccio del drago](../spedizioni/index.md#crepaccio-del-drago), [Caverna di cristallo](../spedizioni/index.md#caverna-di-cristallo), [Santuario celeste](../spedizioni/index.md#santuario-celeste)<br>[Market](../mercato/index.md#gioielli): 210.000 zenny, dal livello 180 | gemme (28), talismani (1) | 5.200 |
 
 ## Box di gilda
 

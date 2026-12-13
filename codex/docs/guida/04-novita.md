@@ -10,13 +10,17 @@ Le note delle ultime versioni del bot, dalla più recente.
 - Ogni consegna dà da 1 a 2 materiali al livello 1 dell'edificio, e ogni livello in più alza di 1 sia il minimo che il massimo (livello 3: da 3 a 4)
 - Nella **Cassetta delle lettere** la consegna occupa una riga sola invece di un nome per giocatore. Il bottone 📦 **La mia consegna** mostra solo a te cosa hai ricevuto. I materiali arrivano comunque da soli nell'inventario, anche a chi non è presente
 
+### Spedizioni
+
+- Gli oggetti rari delle spedizioni escono più spesso: 20% invece di 8% (per esempio i gioielli)
+
 ### Esperienza
 
 - Chi è molto sotto il livello del mostro non prende più tutta l'esperienza dell'uccisione: al massimo prende quella di un mostro adatto al suo livello +20%. Un livello 3 che aiuta a uccidere il mostro 50 prende 72 punti invece di 1593 (prima saliva di 4 livelli in un colpo). Vale anche per la **Ricerca**. Chi è vicino al livello del mostro non perde niente
 
 ### Abilità
 
-- **Tutto per tutto** più debole: il colpo fa danno x (0,5 x stamina consumata) x il valore dell'abilità (x0,9 / x1 / x1,1), invece di danno x stamina consumata x il valore. Con 10 stamina e l'abilità al livello 2 il colpo passa da x10 a x5
+- **Tutto per tutto** più debole: il colpo fa danno x (1 + 0,5 x stamina consumata) x il valore dell'abilità (x0,9 / x1 / x1,1), invece di danno x stamina consumata x il valore. Con 10 stamina e l'abilità al livello 2 il colpo passa da x10 a x6
 
 ### Ticket mostro
 
@@ -27,6 +31,7 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 ### Market
 
+- Al Market si comprano i **gioielli** per gemme e amuleti, dal loro livello e al massimo 10 al giorno per tipo: **Gioiello suiko** 15.000 zenny, **akito** 35.000, **lucedisol** 80.000, **scorrisangue** 150.000, **lapislazuli** 210.000
 - Nuovo bottone ♻️ **Ricicla**: ricicli un'arma o un'armatura che non ti serve (per esempio fatta due volte per sbaglio) e ti torna il 75% dei materiali e degli zenny che è costata, compresi i gradi da cui l'hai migliorata. Il pezzo che indossi non si ricicla, le altre copie sì
 
 ### Forgia

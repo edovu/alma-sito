@@ -4,7 +4,11 @@ Al mercato si **comprano** i consumabili, si **vendono** materiali, risorse, gio
 
 ## Comprare
 
-Si comprano solo i [consumabili](../oggetti/consumabili.md). Il prezzo dipende dal tuo livello e ogni consumabile ha un limite di acquisti al giorno.
+Si comprano i [consumabili](../oggetti/consumabili.md) e i [gioielli](#gioielli).
+
+### Consumabili
+
+Il prezzo dipende dal tuo livello e ogni consumabile ha un limite di acquisti al giorno.
 
 | Oggetto | Effetto | Dal livello | Al giorno | Prezzo a L1 | Prezzo a L100 | Prezzo a L500 |
 |---|---|---|---|---|---|---|
@@ -17,6 +21,18 @@ Si comprano solo i [consumabili](../oggetti/consumabili.md). Il prezzo dipende d
 | Mega cote | affinità +20 | 200 | 3 | 1.500 | 21.000 | 130.000 |
 | Pozione | recupera 30% della vita max | 1 | 5 | 930 | 13.000 | 84.000 |
 | Bomba botte | danno pari allo 0,5% della vita max del mostro (ignora difesa) | 50 | 5 | 1.100 | 16.000 | 100.000 |
+
+### Gioielli
+
+I gioielli servono al Fabbro per [gemme](../gemme/index.md) e [talismani](../talismani/index.md). Si trovano anche nelle [spedizioni](../spedizioni/index.md); al Market hanno un **prezzo fisso**, uguale a ogni livello, e se ne comprano al massimo **10 al giorno per tipo**. Comprati, vanno tra i materiali (non tra gli oggetti della caccia).
+
+| Gioiello | Serve per | Dal livello | Al giorno | Prezzo |
+|---|---|---|---|---|
+| Gioiello suiko | materiale per gemme e amuleti (livello 60) | 60 | 10 | 15.000 zenny |
+| Gioiello akito | materiale per gemme (livello 100-120) | 120 | 10 | 35.000 zenny |
+| Gioiello lucedisol | materiale per gemme e amuleti (livello 150-200) | 150 | 10 | 80.000 zenny |
+| Gioiello scorrisangue | materiale per gemme (livello 300) | 180 | 10 | 150.000 zenny |
+| Gioiello lapislazuli | materiale per gemme e amuleti (livello 300-350) | 180 | 10 | 210.000 zenny |
 
 ## Vendere
 

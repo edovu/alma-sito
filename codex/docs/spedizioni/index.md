@@ -38,7 +38,7 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Insettamaro | comune | 70% | 1–3 |
 | Minerale di ferro | non comune | 40% | 1–2 |
 | Seme potenza | non comune | 40% | 1–2 |
-| Spazzatura | raro | 8% | 1 |
+| Spazzatura | raro | 20% | 1 |
 | Box di gilda bronzo | box | 5% | 1 |
 
 ## Palude
@@ -52,7 +52,7 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Pianta da linfa | comune | 70% | 1–3 |
 | Larva serpente | non comune | 40% | 1–2 |
 | Seme armatura | non comune | 40% | 1–2 |
-| Cristallo di luce | raro | 8% | 1 |
+| Cristallo di luce | raro | 20% | 1 |
 | Box di gilda bronzo | box | 5% | 1 |
 
 ## Deserto
@@ -66,7 +66,7 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Cristallo terra | comune | 70% | 1–3 |
 | Novacristallo | non comune | 40% | 1–2 |
 | Insetto ercole | non comune | 40% | 1–2 |
-| Cristallo di luce | raro | 8% | 1 |
+| Cristallo di luce | raro | 20% | 1 |
 | Box di gilda argento | box | 5% | 1 |
 
 ## Giungla
@@ -81,7 +81,7 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Granzucca | non comune | 40% | 1–2 |
 | Insetto ercole | non comune | 40% | 1–2 |
 | Seme potenza | non comune | 40% | 1–2 |
-| Gioiello suiko | raro | 8% | 1 |
+| Gioiello suiko | raro | 20% | 1 |
 | Box di gilda argento | box | 5% | 1 |
 
 ## Picchi innevati
@@ -95,7 +95,7 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Mosca corno | comune | 70% | 1–3 |
 | Cristallo puro | non comune | 40% | 1–2 |
 | Seme armatura | non comune | 40% | 1–2 |
-| Scaglia nera | raro | 8% | 1 |
+| Scaglia nera | raro | 20% | 1 |
 | Box di gilda oro | box | 4% | 1 |
 
 ## Vulcano
@@ -109,7 +109,7 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Minerale di dragonite | comune | 70% | 1–3 |
 | Scaglia nera | non comune | 40% | 1–2 |
 | Cristallo puro | non comune | 40% | 1–2 |
-| Gioiello akito | raro | 8% | 1 |
+| Gioiello akito | raro | 20% | 1 |
 | Box di gilda oro | box | 4% | 1 |
 
 ## Torre antica
@@ -123,8 +123,8 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Grancorno | comune | 70% | 1–3 |
 | Fiore mirastelle | non comune | 40% | 1–2 |
 | Scarabeo farfalla | non comune | 40% | 1–2 |
-| Stoffa sinistra | raro | 8% | 1 |
-| Gioiello lucedisol | raro | 8% | 1 |
+| Stoffa sinistra | raro | 20% | 1 |
+| Gioiello lucedisol | raro | 20% | 1 |
 | Box di gilda platino | box | 3% | 1 |
 
 ## Crepaccio del drago
@@ -138,8 +138,8 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Minerale di dragonite | comune | 70% | 1–3 |
 | Trassaco prismatico | non comune | 40% | 1–2 |
 | Insetto drago | non comune | 40% | 1–2 |
-| Gioiello scorrisangue | raro | 8% | 1 |
-| Gioiello lapislazuli | raro | 8% | 1 |
+| Gioiello scorrisangue | raro | 20% | 1 |
+| Gioiello lapislazuli | raro | 20% | 1 |
 | Box di gilda diamante | box | 2% | 1 |
 
 ## Foresta antica
@@ -153,7 +153,7 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Trassaco prismatico | comune | 70% | 1–3 |
 | Insetto drago | non comune | 40% | 1–2 |
 | Minerale di carbalite | non comune | 40% | 1–2 |
-| Gioiello scorrisangue | raro | 8% | 1 |
+| Gioiello scorrisangue | raro | 20% | 1 |
 | Box di gilda leggendario | box | 2% | 1 |
 
 ## Caverna di cristallo
@@ -167,7 +167,7 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Cristallo puro | comune | 70% | 1–3 |
 | Fungo dorato | non comune | 40% | 1–2 |
 | Erba lunare | non comune | 40% | 1–2 |
-| Gioiello lapislazuli | raro | 8% | 1 |
+| Gioiello lapislazuli | raro | 20% | 1 |
 | Box di gilda leggendario | box | 2% | 1 |
 
 ## Santuario celeste
@@ -181,8 +181,8 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 | Fungo dorato | comune | 70% | 1–3 |
 | Foglia di cristallo | non comune | 40% | 1–2 |
 | Minerale di carbalite | non comune | 40% | 1–2 |
-| Gioiello lapislazuli | raro | 8% | 1 |
-| Stoffa sinistra | raro | 8% | 1 |
+| Gioiello lapislazuli | raro | 20% | 1 |
+| Stoffa sinistra | raro | 20% | 1 |
 | Box di gilda leggendario | box | 2% | 1 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->
