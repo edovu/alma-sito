@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Danno base (attacco × arma, prima della difesa del mostro) × un valore casuale tra 0.5 e 2.0.
+Danno base (attacco × arma, prima della difesa del mostro) × un valore casuale tra 0.5 e 1.5 (in media ×1).
 
 ## Dove si trova
 
