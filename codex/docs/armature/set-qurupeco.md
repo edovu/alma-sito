@@ -21,8 +21,8 @@
 !!! abstract "Essenza del Qurupeco"
     Si attiva indossando almeno 2 pezzi di questo set.
 
-    - **Livello 1** (2 pezzi): il mostro evocato con ticket dà +1 materiali
-    - **Livello 2** (3-4 pezzi): il mostro evocato con ticket dà +2 materiali
+    - **Livello 1** (2 pezzi): il bersaglio della missione dà +1 materiali
+    - **Livello 2** (3-4 pezzi): il bersaglio della missione dà +2 materiali
 
     [Dettagli dell'abilità](../abilita/essenza-del-qurupeco.md)
 

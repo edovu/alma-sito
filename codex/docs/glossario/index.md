@@ -5,7 +5,7 @@ I termini del gioco in ordine alfabetico: clicca un termine per la pagina che lo
 | Termine | Significato |
 |---|---|
 | [**Affinità**](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo) | Probabilità in % che un colpo sia critico; può essere negativa (vedi Critico). |
-| [**Box di gilda**](../oggetti/gioielli-box-ticket.md#box-di-gilda) | Scatola che contiene talismani, ticket mostro o altri premi; si apre con `/apri box`. |
+| [**Box di gilda**](../oggetti/gioielli-box-ticket.md#box-di-gilda) | Scatola con ticket mostri, oggetti delle spedizioni e a volte un talismano; si apre con `/apri box`. |
 | [**Caccia**](../guida/01-come-si-gioca.md) | Il mostro di turno nel canale: tutti lo attaccano insieme finché muore o scappa. |
 | [**Ciclo**](../mostri/index.md) | Dopo il mostro 100 la caccia passa al ciclo successivo e riparte dal mostro 1, più forte e con bottino migliore (fino al ciclo 20). |
 | [**Combinata**](../abilita/index.md) | Abilità che dà livelli di altre abilità; si sommano a quelli posseduti, fino al max di ciascuna. |
@@ -28,7 +28,7 @@ I termini del gioco in ordine alfabetico: clicca un termine per la pagina che lo
 | [**Stamina**](../profilo/index.md) | Quanti attacchi puoi fare su un mostro (1 per attacco, da 3 a 20 col livello); torna piena a ogni nuovo mostro. |
 | [**Stato**](../guida/03-stati-e-danni.md#gli-stati-del-mostro) | Effetto sul mostro: veleno, sanguinamento, paralisi, sonno, KO…. |
 | [**Talismano**](../talismani/index.md) | Accessorio con slot per le gemme; si crea dal Fabbro o si trova nei Box di gilda. |
-| [**Ticket mostri**](../guida/01-come-si-gioca.md#il-mostro-evocato) | Evoca accanto alla caccia un mostro a scelta del suo gruppo (1-20, 21-40, 41-60, 61-80, 81-100). |
+| [**Ticket mostri**](../guida/01-come-si-gioca.md#le-missioni) | Serve a postare una missione su un mostro a scelta del suo gruppo (1-20, 21-40, 41-60, 61-80, 81-100). |
 | [**Ticket sfida**](../oggetti/gioielli-box-ticket.md#ticket-sfida) | Serve per sbloccare i potenziamenti delle armi. |
 | [**Tier**](../armature/index.md) | Livello di potenziamento di un pezzo di armatura, da T1 a T5. |
 | [**Unlucky**](../abilita/index.md) | Si tira la probabilità due volte e si tiene il risultato peggiore. |

@@ -18,7 +18,7 @@
 
 Il Falcione raccoglie **estratti**: ogni colpo vale **×1,65**.
 
-- A ogni attacco ottieni un estratto, di colore a caso (1 su 3 per ognuno), che dura 5 attacchi:
+- A ogni attacco ottieni un estratto, che dura 5 attacchi. Un estratto che **non hai** è **5 volte** più probabile di uno già attivo: con un estratto attivo, riprendere lo stesso capita 1 volta su 11; senza estratti, ogni colore è 1 su 3.
 
 | Estratto | Effetto |
 |---|---|
@@ -26,7 +26,7 @@ Il Falcione raccoglie **estratti**: ogni colpo vale **×1,65**.
 | giallo | difesa +10% contro i contrattacchi |
 | bianco | affinità +10 |
 
-- **Tutti e tre insieme**: diventano +15% ciascuno e durano 10 attacchi; in più, a ogni attacco, 25% di probabilità di un **estratto verde** che cura il 10% della vita.
+- **Tutti e tre insieme**: diventano +15% ciascuno e durano 10 attacchi; in più, a ogni attacco, 25% di probabilità di un **estratto verde** che cura il **5%** della vita massima.
 - **Critico**: avvelena il mostro (se non lo è già).
 
 ## Iniziale

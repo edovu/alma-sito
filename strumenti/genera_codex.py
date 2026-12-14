@@ -209,7 +209,7 @@ write("index.md", "\n".join([
     "    3. Scegli un'**[arma](armi/index.md)** e prova i set nella **[Forgia di Gemma](/forgia/)**.", "",
     "## Manuale del cacciatore", "",
     '<div class="grid cards" markdown>', "",
-    card("compass", "Come si gioca", "guida/01-come-si-gioca.md", "La caccia, la stamina, le fughe, i mostri evocati e il sacco abbandonato."),
+    card("compass", "Come si gioca", "guida/01-come-si-gioca.md", "La caccia, la stamina, le fughe, le missioni e il sacco abbandonato."),
     card("slash-forward-box", "Comandi", "guida/02-comandi.md", "Tutti i comandi del bot e a cosa servono."),
     card("account-circle", "Profilo e livelli", "profilo/index.md", "Livello, esperienza, vita, stamina, attacco e difesa."),
     card("sword-cross", "Stati e danni", "guida/03-stati-e-danni.md", "Come si calcola un colpo, gli stati del mostro e il contrattacco."),
@@ -242,7 +242,7 @@ BOXFREQ = lambda p: "raro" if p >= 4 else "molto raro"
 ORD = {"comune": 0, "non comune": 1, "raro": 2, "box": 3}
 s = ["# Spedizioni", "",
      "Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu cacci. Ogni luogo si sblocca a un livello "
-     "e, oltre ai materiali, può dare un **Box di gilda** (che contiene i ticket per far comparire i mostri e, a volte, un talismano).", "",
+     "e, oltre ai materiali, può dare un **Box di gilda** (che contiene i ticket per postare le missioni, oggetti delle spedizioni e, a volte, un talismano).", "",
      "## Come funziona", "",
      "- Il Palico si manda con `/spedizione` o dal bottone **Spedizione** della Bacheca, e sta via **20 minuti**.",
      "- **Un viaggio alla volta**: prima di ripartire va riscattato il bottino. Puoi richiamarlo durante il viaggio, ma il viaggio va perso.",
@@ -510,7 +510,7 @@ COMBO = {
 - [Amicizia](../abilita/amicizia.md) conta come alleati in più sul fendente.""",
  8: """Il Falcione raccoglie **estratti**: ogni colpo vale **×1,65**.
 
-- A ogni attacco ottieni un estratto, di colore a caso (1 su 3 per ognuno), che dura 5 attacchi:
+- A ogni attacco ottieni un estratto, che dura 5 attacchi. Un estratto che **non hai** è **5 volte** più probabile di uno già attivo: con un estratto attivo, riprendere lo stesso capita 1 volta su 11; senza estratti, ogni colore è 1 su 3.
 
 | Estratto | Effetto |
 |---|---|
@@ -518,7 +518,7 @@ COMBO = {
 | giallo | difesa +10% contro i contrattacchi |
 | bianco | affinità +10 |
 
-- **Tutti e tre insieme**: diventano +15% ciascuno e durano 10 attacchi; in più, a ogni attacco, 25% di probabilità di un **estratto verde** che cura il 10% della vita.
+- **Tutti e tre insieme**: diventano +15% ciascuno e durano 10 attacchi; in più, a ogni attacco, 25% di probabilità di un **estratto verde** che cura il **5%** della vita massima.
 - **Critico**: avvelena il mostro (se non lo è già).""",
  9: """Giro di **6 colpi**: carica la lama, carica le fiale, scarica.
 
@@ -1116,8 +1116,9 @@ s = ["# Gioielli, box e ticket", "",
            [(o["nome"], o["livello"] or "—", fonte(o) + (f"<br>[Market](../mercato/index.md#gioielli): {num(GIOI_MKT[o['id']][8])} zenny, dal livello {GIOI_MKT[o['id']][5]}" if o["id"] in GIOI_MKT else ""),
              uso(o["id"]), vend(o["id"])) for o in gio]), "",
      "## Box di gilda", "",
-     "I Box di gilda si trovano nelle [spedizioni](../spedizioni/index.md). Aprendoli si ottiene il **ticket mostri** del loro grado "
-     "(il Box leggendario ne dà due) e a volte un [talismano casuale](../talismani/index.md#dai-box-di-gilda). I box non si possono vendere.", ""]
+     "I Box di gilda si trovano nelle [spedizioni](../spedizioni/index.md). Aprendoli (`/apri box` o 🎁 **Apri box** nel pannello **Posta una missione**) si ottengono "
+     "**2 ticket mostri** del loro grado (il Box leggendario **3**), **2 oggetti comuni e 1 non comune** a caso tra quelli delle spedizioni dove si trova quel box, "
+     "con le loro quantità, e a volte un [talismano casuale](../talismani/index.md#dai-box-di-gilda). I box non si possono vendere.", ""]
 righe = []
 for o in box:
     m = re.search(r"contiene (\d) (Ticket mostri \d+-\d+)", o["fonte"] or "")
@@ -1126,18 +1127,18 @@ for o in box:
     righe.append((o["nome"], cont, ", ".join(LUOGO_LINK.get(x.strip(), x.strip()) for x in sp.split(","))))
 s += [table(["Box", "Contiene", "Spedizioni"], righe), "",
       "## Ticket mostri", "",
-      "Un ticket mostri **fa comparire** accanto alla caccia un mostro **a tua scelta** del suo gruppo di 20, così puoi cacciarlo quando vuoi per farmare i suoi materiali "
-      "(vedi [Il mostro evocato](../guida/01-come-si-gioca.md#il-mostro-evocato)). Si evocano solo i mostri già raggiunti dalla Gilda, fino al ciclo del suo record.", "",
-      "Chi colpisce un mostro della caccia che viene ucciso ha il **5%** di ricevere il ticket del suo grado; gli altri arrivano dai Box di gilda "
+      "Un ticket mostri serve a **postare una missione**: fa comparire accanto alla caccia un mostro **a tua scelta** del suo gruppo di 20, così puoi cacciarlo quando vuoi per farmare i suoi materiali "
+      "(vedi [Le missioni](../guida/01-come-si-gioca.md#le-missioni)). Si scelgono solo i mostri già raggiunti dalla Gilda, fino al ciclo del suo record.", "",
+      "Chi colpisce un mostro della caccia che viene ucciso ha il **10%** di ricevere il ticket del suo grado; gli altri arrivano dai Box di gilda "
       "e dal [Market](../mercato/index.md#ticket-mostri), al massimo 3 al giorno per tipo e solo se ne hai meno di 5.", ""]
 righe = []
 for i, o in sorted(TICKET_GRADO.items()):
     a, b = map(int, re.search(r"(\d+)-(\d+)", o["nome"]).groups())
     righe.append((o["nome"], f"[{MOSTRI[a]}](../mostri/{MSLUG[a]}.md) … [{MOSTRI[b]}](../mostri/{MSLUG[b]}.md) (mostri {a}-{b})",
                   ", ".join(BOX_DI.get(o["nome"], [])) or "—", num(TICK_MKT[i][8]) + " zenny" if i in TICK_MKT else "—"))
-s += [table(["Ticket", "Evoca", "Nei box", "Market"], righe), "",
+s += [table(["Ticket", "Mostri", "Nei box", "Market"], righe), "",
       "### Vecchi ticket di un solo mostro", "",
-      "Fino alla 0.10.7 ogni mostro aveva il suo ticket (es. *Ticket mostro: Teostra*). Non si trovano più, ma chi li ha può ancora usarli per evocare il loro mostro. "
+      "Fino alla 0.10.7 ogni mostro aveva il suo ticket (es. *Ticket mostro: Teostra*). Non si trovano più, ma chi li ha può ancora usarli per postare una missione sul loro mostro. "
       "Al 🛒 **Market** il bottone 🔄 **Converti ticket** li cambia **gratis**, uno per uno, nel ticket del loro grado: Teostra, il mostro 55, diventa un Ticket mostri 41-60.", "",
       "## Ticket sfida", "",
       f"Ogni mostro della caccia sconfitto può dare un ticket sfida a chi l'ha colpito ({TS_PCT}). Servono a **sbloccare i potenziamenti delle armi** e, quelli del ciclo in corso, per la [Mensa e l'Elezione](../villaggio/index.md#mensa-ed-elezione) del Villaggio. "
@@ -1174,7 +1175,7 @@ s = ["# Mercato", "",
      table(["Gioiello", "Serve per", "Dal livello", "Al giorno", "Prezzo"],
            [(r[1], r[2], r[5], r[6], num(r[8]) + " zenny") for r in GIOI_MKT.values()]), "",
      "### Ticket mostri", "",
-     "I [ticket mostri](../oggetti/gioielli-box-ticket.md#ticket-mostri) evocano un mostro a scelta del loro gruppo di 20, fino al record della Gilda. "
+     "Con i [ticket mostri](../oggetti/gioielli-box-ticket.md#ticket-mostri) si posta una missione su un mostro a scelta del loro gruppo di 20, fino al record della Gilda. "
      "Prezzo fisso, dal livello 1, al massimo **3 al giorno per tipo** e solo se ne hai **meno di 5** (non si supera quota 5).", "",
      table(["Ticket", "Al giorno", "Prezzo"], [(r[1], r[6], num(r[8]) + " zenny") for r in TICK_MKT.values()]), "",
      "## Vendere", "",
@@ -1199,18 +1200,19 @@ s = ["# Mercato", "",
      "## Convertire i ticket", "",
      "Il bottone 🔄 **Converti ticket** mostra i **vecchi ticket di un solo mostro** che hai (fino alla 0.10.7) e cosa ricevi. "
      "**Converti tutti** li cambia insieme, gratis e uno per uno, nel [ticket mostri](../oggetti/gioielli-box-ticket.md#ticket-mostri) del loro grado "
-     "(Teostra, il mostro 55, diventa un Ticket mostri 41-60). Finché non li converti continuano a evocare il loro mostro."]
+     "(Teostra, il mostro 55, diventa un Ticket mostri 41-60). Finché non li converti servono ancora per una missione sul loro mostro."]
 write("mercato/index.md", "\n".join(s))
 
 # ---------------------------------------------------------------- villaggio + achievement
 import csv
-EDIFICI = ["Capo", "Fabbro", "Barriere", "Miniera", "Fattoria", "Esca"]
+EDIFICI = ["Capo", "Fabbro", "Barriere", "Miniera", "Fattoria", "Calderone", "Esca"]
 EFFETTI_EDIFICI = {  # dal codice del bot 0.10.8
     "Capo": "Nessun altro edificio può superare il suo livello. Dal livello 1 attiva i **raid** al villaggio; più è alto, più vita ha il mostro del raid.",
     "Fabbro": "Ogni livello aumenta di 1 il danno che ogni difensore fa al mostro del raid.",
     "Barriere": "Ogni livello allunga il raid di 2 minuti (la base è 1 ora), così c'è più tempo per difendersi.",
-    "Miniera": "Ogni **25 mostri** uccisi dalla Gilda consegna a ogni cacciatore registrato (anche se non è presente) un **minerale o oggetto gacha** a caso tra quelli sbloccati dal suo livello: da **L a L+1** pezzi, con L il livello della Miniera (livello 1: 1-2, livello 3: 3-4). Al livello 0 non consegna niente.",
-    "Fattoria": "Ogni **15 mostri** uccisi dalla Gilda consegna a ogni cacciatore registrato (anche se non è presente) una **pianta, un seme o un insetto** a caso tra quelli sbloccati dal suo livello: da **L a L+1** pezzi, con L il livello della Fattoria (livello 1: 1-2, livello 3: 3-4). Al livello 0 non consegna niente.",
+    "Miniera": "Ogni **25 mostri** uccisi dalla Gilda consegna a ogni cacciatore registrato (anche se non è presente) **3 minerali o oggetti gacha diversi** a caso tra quelli sbloccati dal suo livello: da **L a L+1** pezzi ciascuno, con L il livello della Miniera (livello 1: 1-2, livello 3: 3-4). Al livello 0 non consegna niente.",
+    "Fattoria": "Ogni **15 mostri** uccisi dalla Gilda consegna a ogni cacciatore registrato (anche se non è presente) **3 oggetti diversi** tra piante, semi e insetti, a caso tra quelli sbloccati dal suo livello: da **L a L+1** pezzi ciascuno, con L il livello della Fattoria (livello 1: 1-2, livello 3: 3-4). Al livello 0 non consegna niente.",
+    "Calderone": "Livelli da 1 a **5**. Ogni **33 mostri** uccisi dalla Gilda consegna a ogni cacciatore **1 materiale di mostro** a caso per livello del Calderone (×1-2 ciascuno; comune 60%, non comune 30%, raro 10%), dei mostri 1-20 al livello 1, 1-40 al 2 e così via. Permette anche di **scambiare materiali**: vedi [Calderone](#scambiare-materiali-al-calderone).",
     "Esca": "Non ha livelli: si costruiscono **esche**, fino a **10 pronte**. Se un raid non viene respinto, il mostro si avventa su un'esca: l'attacco è parato del tutto e l'esca viene distrutta.",
 }
 req = collections.defaultdict(lambda: collections.defaultdict(list))
@@ -1234,7 +1236,7 @@ def ogg_link(i, nome):
 
 s = ["# Villaggio", "",
      "Il villaggio è della **gilda**: i cacciatori lo fanno crescere **donando materiali**. "
-     f"Ci sono **{len(EDIFICI)} edifici**, ognuno dal livello 0 al **10** (l'Esca invece conta le esche pronte, fino a 10). Stato e donazioni da `/villaggio` o dal bottone **Villaggio** della Bacheca.", "",
+     f"Ci sono **{len(EDIFICI)} edifici**, ognuno dal livello 0 al **10** (il Calderone fino al **5**; l'Esca invece conta le esche pronte, fino a 10). Stato e donazioni da `/villaggio` o dal bottone **Villaggio** della Bacheca.", "",
      "## Regole", "",
      "- Ogni livello chiede **3 materiali**: due dei mostri legati all'edificio e uno di fattoria, miniera o insetti.",
      "- Un solo giocatore non può donare più di **un terzo circa** di ogni materiale: per ogni livello servono **almeno 3 cacciatori** che donano.",
@@ -1243,18 +1245,23 @@ s = ["# Villaggio", "",
      "- Un edificio costruito **non torna mai al livello 0**: un raid perso lo può far scendere al massimo fino al livello 1.",
      "- L'**Esca** fa eccezione: costo fisso e basso, pronta subito, senza limite per giocatore (basta uno), anche mentre un altro edificio è in costruzione e qualunque sia il livello del Capo.",
      "- I materiali richiesti seguono la crescita della gilda: i primi livelli chiedono materiali comuni dei primi cicli, gli ultimi materiali rari dei cicli avanzati.",
-     "", "## Consegne di Miniera e Fattoria", "",
-     "- La **Fattoria** consegna ogni **15** mostri uccisi dalla Gilda, la **Miniera** ogni **25**. Ogni 75 mostri cadono sulla stessa uccisione e arrivano in **un'unica consegna**.",
-     "- Ogni cacciatore registrato riceve un materiale a caso tra quelli raccolti **sbloccati dal suo livello**, anche se non è presente: da **L a L+1** pezzi, dove L è il livello dell'edificio (livello 1: 1-2, livello 2: 2-3, livello 3: 3-4). Al livello 0 l'edificio non consegna niente.",
+     "", "## Consegne di Miniera, Fattoria e Calderone", "",
+     "- La **Fattoria** consegna ogni **15** mostri uccisi dalla Gilda, la **Miniera** ogni **25**, il [Calderone](#calderone) ogni **33**. Se cadono sulla stessa uccisione arrivano in **un'unica consegna**.",
+     "- Ogni cacciatore registrato riceve **3 oggetti diversi** a caso tra quelli raccolti **sbloccati dal suo livello**, anche se non è presente: da **L a L+1** pezzi ciascuno, dove L è il livello dell'edificio (livello 1: 1-2, livello 2: 2-3, livello 3: 3-4). Al livello 0 l'edificio non consegna niente.",
      "- I materiali vanno **da soli nell'inventario**: non c'è niente da riscattare.",
      "- Nella **Cassetta delle lettere** la consegna è una riga sola (es. «🌾 Fattoria (livello 2) del Villaggio — Consegna 3 minuti fa a 12 cacciatori») e resta finché non arriva la consegna successiva. Il bottone 📦 **La mia consegna** mostra solo a te cosa hai ricevuto.", "",
+     "## Scambiare materiali al Calderone", "",
+     "Dal menu `/villaggio` → **Calderone (scambia materiali)** il [Calderone](#calderone) trasforma **10 materiali di un mostro** in **5 materiali della stessa rarità** "
+     "(comune, non comune o raro) **di un altro mostro**. Il materiale che dai può essere di qualunque mostro; quello che ricevi è dei mostri **1-20** al livello 1 del Calderone, "
+     "**1-40** al 2, **1-60** al 3, **1-80** al 4 e **1-100** al 5.", "",
+     "Scegli rarità e gruppo del materiale da dare, il materiale, poi il gruppo di mostri e il materiale da avere: **Trasforma (10 → 5)** fa uno scambio, **Trasforma tutto** usa tutti quelli che hai.", "",
      "## Mensa ed Elezione", "",
      "Dal menu `/villaggio` la Gilda può far **salire** o **scendere** la caccia di un ciclo. Non sono edifici: non hanno livelli né materiali. "
      "Usano il **ticket sfida del ciclo in corso**: I nei cicli 1-2, II nei 3-5, III nei 6-9, IV nei 10-14, V dal 15 (vedi [ticket sfida](../oggetti/gioielli-box-ticket.md#ticket-sfida)).", "",
      "- **Mensa**: ognuno dona quanti ticket vuole. Ogni **5 ticket** donati, dal mostro successivo la caccia passa al **mostro 1 del ciclo sopra** "
      "(dal mostro 50 del ciclo 2 al mostro 1 del ciclo 3), mai oltre il ciclo del record della Gilda né oltre il ciclo 20. "
      "Se la caccia finisce in un ciclo che vuole un altro tipo di ticket, i ticket donati tornano a chi li aveva dati.",
-     "- **Elezione**: dal ciclo 2, con **1 ticket** sfida del ciclo indici un voto (uno alla volta). Nel canale della caccia si vota per **1 ora**: "
+     "- **Elezione**: dal ciclo 2, con **1 ticket** sfida del ciclo indici un voto (uno alla volta). Nel canale della caccia si vota per **15 minuti**: "
      "🟢 per scendere di un ciclo, 🔴 per restare. Vince la maggioranza; con un pareggio o nessun voto si resta. "
      "Se passa, dal mostro successivo si riparte dal **mostro 1 del ciclo sotto**.",
      "- Il mostro in corso tiene sempre il suo ciclo. La pagina **Stato** del Villaggio mostra i ticket donati alla Mensa, il cambio in attesa e l'elezione in corso.", "",
@@ -1392,7 +1399,7 @@ write("guida/index.md", "\n".join(x for x in [
     "Il manuale del cacciatore: le regole del gioco, dalla prima caccia alla gestione della Gilda. "
     "Se sei nuovo, leggi le pagine nell'ordine.", "",
     "| Pagina | Di cosa parla |", "|---|---|",
-    riga_guida("01-come-si-gioca.md", "la Bacheca, la caccia, stamina e vita, fughe, ricompense, mostri evocati"),
+    riga_guida("01-come-si-gioca.md", "la Bacheca, la caccia, stamina e vita, fughe, ricompense, missioni"),
     riga_guida("02-comandi.md", "tutti i comandi del bot"),
     "| [Profilo](../profilo/index.md) | livello, esperienza, statistiche e la tabella dei livelli |",
     riga_guida("03-stati-e-danni.md", "il calcolo dei danni, gli stati del mostro, le parti rotte, il contrattacco"),
@@ -1423,7 +1430,7 @@ write("equipaggiamento/index.md", "\n".join([
 # ---------------------------------------------------------------- glossario + tooltip
 GLOSSARIO = {  # termine: (definizione, link dalla cartella docs)
     "Affinità": ("probabilità in % che un colpo sia critico; può essere negativa (vedi Critico)", "guida/03-stati-e-danni.md#come-si-calcola-un-colpo"),
-    "Box di gilda": ("scatola che contiene talismani, ticket mostro o altri premi; si apre con `/apri box`", "oggetti/gioielli-box-ticket.md#box-di-gilda"),
+    "Box di gilda": ("scatola con ticket mostri, oggetti delle spedizioni e a volte un talismano; si apre con `/apri box`", "oggetti/gioielli-box-ticket.md#box-di-gilda"),
     "Caccia": ("il mostro di turno nel canale: tutti lo attaccano insieme finché muore o scappa", "guida/01-come-si-gioca.md"),
     "Ciclo": ("dopo il mostro 100 la caccia passa al ciclo successivo e riparte dal mostro 1, più forte e con bottino migliore (fino al ciclo 20)", "mostri/index.md"),
     "Combo": ("la sequenza di colpi propria di ogni classe d'arma, con moltiplicatori ed effetti", "armi/index.md"),
@@ -1443,7 +1450,7 @@ GLOSSARIO = {  # termine: (definizione, link dalla cartella docs)
     "Stamina": ("quanti attacchi puoi fare su un mostro (1 per attacco, da 3 a 20 col livello); torna piena a ogni nuovo mostro", "profilo/index.md"),
     "Stato": ("effetto sul mostro: veleno, sanguinamento, paralisi, sonno, KO…", "guida/03-stati-e-danni.md#gli-stati-del-mostro"),
     "Talismano": ("accessorio con slot per le gemme; si crea dal Fabbro o si trova nei Box di gilda", "talismani/index.md"),
-    "Ticket mostri": ("evoca accanto alla caccia un mostro a scelta del suo gruppo (1-20, 21-40, 41-60, 61-80, 81-100)", "guida/01-come-si-gioca.md#il-mostro-evocato"),
+    "Ticket mostri": ("serve a postare una missione su un mostro a scelta del suo gruppo (1-20, 21-40, 41-60, 61-80, 81-100)", "guida/01-come-si-gioca.md#le-missioni"),
     "Ticket sfida": ("serve per sbloccare i potenziamenti delle armi", "oggetti/gioielli-box-ticket.md#ticket-sfida"),
     "Tier": ("livello di potenziamento di un pezzo di armatura, da T1 a T5", "armature/index.md"),
     "Zenny": ("la moneta del gioco", "mercato/index.md"),

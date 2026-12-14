@@ -4,7 +4,7 @@ Il manuale del cacciatore: le regole del gioco, dalla prima caccia alla gestione
 
 | Pagina | Di cosa parla |
 |---|---|
-| [Come si gioca](01-come-si-gioca.md) | la Bacheca, la caccia, stamina e vita, fughe, ricompense, mostri evocati |
+| [Come si gioca](01-come-si-gioca.md) | la Bacheca, la caccia, stamina e vita, fughe, ricompense, missioni |
 | [Comandi](02-comandi.md) | tutti i comandi del bot |
 | [Profilo](../profilo/index.md) | livello, esperienza, statistiche e la tabella dei livelli |
 | [Stati e danni](03-stati-e-danni.md) | il calcolo dei danni, gli stati del mostro, le parti rotte, il contrattacco |

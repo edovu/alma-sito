@@ -8,7 +8,7 @@ I consumabili si **comprano al mercato** e si usano durante la caccia. Gli effet
 | Pillola demoniaca | attacco +10% | 2 attacchi +1 ogni 100 livelli | 100 | max 5 | non si somma a Seme potenza |
 | Seme armatura | difesa +10% | 3 contrattacchi +1 ogni 100 livelli | 10 | max 5 | non si somma a Pillola armatura |
 | Pillola armatura | difesa +20% | 3 contrattacchi +1 ogni 100 livelli | 100 | max 3 | non si somma a Seme armatura |
-| Palla pittura | marchia il mostro: se scappa, la prossima volta che compare parte con il 10% di vita in meno | fino al ritorno del mostro | 1 | max 3 | basta una per mostro; prezzo: 5.000 × (4 × ciclo della caccia − 1) zenny; non sui mostri evocati |
+| Palla pittura | marchia il mostro: se scappa, la prossima volta che compare parte con il 10% di vita in meno | fino al ritorno del mostro | 1 | max 3 | basta una per mostro; prezzo: 5.000 × (4 × ciclo della caccia − 1) zenny; non sui bersagli delle missioni |
 | Cote | affinità +10 | 1 attacco + tier dell'arma (I-VI) | 30 | max 3 | non si somma a Mega cote |
 | Mega cote | affinità +20 | 1 attacco + tier dell'arma (I-VI) | 200 | max 3 | non si somma a Cote |
 | Pozione | recupera 30% della vita max | immediato; rifiutata a vita piena | 1 | max 5 | max 1 per giocatore per mostro |

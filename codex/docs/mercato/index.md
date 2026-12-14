@@ -36,15 +36,15 @@ I gioielli servono al Fabbro per [gemme](../gemme/index.md) e [talismani](../tal
 
 ### Ticket mostri
 
-I [ticket mostri](../oggetti/gioielli-box-ticket.md#ticket-mostri) evocano un mostro a scelta del loro gruppo di 20, fino al record della Gilda. Prezzo fisso, dal livello 1, al massimo **3 al giorno per tipo** e solo se ne hai **meno di 5** (non si supera quota 5).
+Con i [ticket mostri](../oggetti/gioielli-box-ticket.md#ticket-mostri) si posta una missione su un mostro a scelta del loro gruppo di 20, fino al record della Gilda. Prezzo fisso, dal livello 1, al massimo **3 al giorno per tipo** e solo se ne hai **meno di 5** (non si supera quota 5).
 
 | Ticket | Al giorno | Prezzo |
 |---|---|---|
-| Ticket mostri 1-20 | 3 | 25.000 zenny |
-| Ticket mostri 21-40 | 3 | 30.000 zenny |
-| Ticket mostri 41-60 | 3 | 50.000 zenny |
-| Ticket mostri 61-80 | 3 | 75.000 zenny |
-| Ticket mostri 81-100 | 3 | 100.000 zenny |
+| Ticket mostri 1-20 | 2 | 25.000 zenny |
+| Ticket mostri 21-40 | 2 | 30.000 zenny |
+| Ticket mostri 41-60 | 2 | 50.000 zenny |
+| Ticket mostri 61-80 | 2 | 75.000 zenny |
+| Ticket mostri 81-100 | 2 | 100.000 zenny |
 
 ## Vendere
 
@@ -73,6 +73,6 @@ Esempio: l'**Elmo Giaprey II** è costato il grado I più il passaggio al II; ri
 
 ## Convertire i ticket
 
-Il bottone 🔄 **Converti ticket** mostra i **vecchi ticket di un solo mostro** che hai (fino alla 0.10.7) e cosa ricevi. **Converti tutti** li cambia insieme, gratis e uno per uno, nel [ticket mostri](../oggetti/gioielli-box-ticket.md#ticket-mostri) del loro grado (Teostra, il mostro 55, diventa un Ticket mostri 41-60). Finché non li converti continuano a evocare il loro mostro.
+Il bottone 🔄 **Converti ticket** mostra i **vecchi ticket di un solo mostro** che hai (fino alla 0.10.7) e cosa ricevi. **Converti tutti** li cambia insieme, gratis e uno per uno, nel [ticket mostri](../oggetti/gioielli-box-ticket.md#ticket-mostri) del loro grado (Teostra, il mostro 55, diventa un Ticket mostri 41-60). Finché non li converti servono ancora per una missione sul loro mostro.
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

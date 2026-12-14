@@ -27,7 +27,7 @@ Le risorse si raccolgono nella **Fattoria** e nella **Miniera** del villaggio e 
 |---|---|---|---|---|
 | Pietra | 1 | Miniera del villaggio<br>Spedizione: [Foresta e Colline](../spedizioni/index.md#foresta-e-colline), [Deserto](../spedizioni/index.md#deserto) | pezzi di armatura (25) | 23 |
 | Minerale di ferro | 1 | Miniera del villaggio<br>Spedizione: [Foresta e Colline](../spedizioni/index.md#foresta-e-colline), [Deserto](../spedizioni/index.md#deserto) | pezzi di armatura (160), armi (30), talismani (1) | 23 |
-| Cristallo terra | 35 | Miniera del villaggio<br>Spedizione: [Deserto](../spedizioni/index.md#deserto), [Picchi innevati](../spedizioni/index.md#picchi-innevati) | armi (60), edifici del villaggio (3) | 160 |
+| Cristallo terra | 35 | Miniera del villaggio<br>Spedizione: [Deserto](../spedizioni/index.md#deserto), [Picchi innevati](../spedizioni/index.md#picchi-innevati) | armi (60), edifici del villaggio (4) | 160 |
 | Minerale di machalite | 75 | Miniera del villaggio<br>Spedizione: [Picchi innevati](../spedizioni/index.md#picchi-innevati), [Vulcano](../spedizioni/index.md#vulcano) | pezzi di armatura (450), armi (30), edifici del villaggio (3) | 270 |
 | Minerale di dragonite | 120 | Miniera del villaggio<br>Spedizione: [Vulcano](../spedizioni/index.md#vulcano), [Torre antica](../spedizioni/index.md#torre-antica), [Crepaccio del drago](../spedizioni/index.md#crepaccio-del-drago) | pezzi di armatura (300), armi (90) | 390 |
 | Minerale di carbalite | 180 | Miniera del villaggio<br>Spedizione: [Crepaccio del drago](../spedizioni/index.md#crepaccio-del-drago), [Foresta antica](../spedizioni/index.md#foresta-antica), [Santuario celeste](../spedizioni/index.md#santuario-celeste) | pezzi di armatura (300), armi (15), talismani (1) | 540 |
@@ -37,13 +37,13 @@ Le risorse si raccolgono nella **Fattoria** e nella **Miniera** del villaggio e 
 | Cristallo di luce | 10 | Miniera del villaggio<br>Spedizione: [Palude](../spedizioni/index.md#palude), [Deserto](../spedizioni/index.md#deserto) | pezzi di armatura (25) | 68 |
 | Novacristallo | 35 | Miniera del villaggio<br>Spedizione: [Deserto](../spedizioni/index.md#deserto), [Torre antica](../spedizioni/index.md#torre-antica) | — | 160 |
 | Cristallo puro | 90 | Miniera del villaggio<br>Spedizione: [Picchi innevati](../spedizioni/index.md#picchi-innevati), [Vulcano](../spedizioni/index.md#vulcano), [Crepaccio del drago](../spedizioni/index.md#crepaccio-del-drago), [Caverna di cristallo](../spedizioni/index.md#caverna-di-cristallo) | — | 310 |
-| Minerale di meldspar | 200 | Miniera del villaggio<br>Spedizione: [Foresta antica](../spedizioni/index.md#foresta-antica), [Caverna di cristallo](../spedizioni/index.md#caverna-di-cristallo) | pezzi di armatura (150), armi (30), edifici del villaggio (3) | 600 |
+| Minerale di meldspar | 200 | Miniera del villaggio<br>Spedizione: [Foresta antica](../spedizioni/index.md#foresta-antica), [Caverna di cristallo](../spedizioni/index.md#caverna-di-cristallo) | pezzi di armatura (150), armi (30), edifici del villaggio (4) | 600 |
 | Minerale di fucium | 230 | Miniera del villaggio<br>Spedizione: [Caverna di cristallo](../spedizioni/index.md#caverna-di-cristallo), [Santuario celeste](../spedizioni/index.md#santuario-celeste) | armi (60) | 670 |
 | Minerale di eltalite | 270 | Miniera del villaggio<br>Spedizione: [Santuario celeste](../spedizioni/index.md#santuario-celeste) | armi (45), edifici del villaggio (3) | 780 |
-| Minerale di firestone | 310 | Miniera del villaggio | armi (60), edifici del villaggio (3) | 910 |
+| Minerale di firestone | 310 | Miniera del villaggio | armi (60), edifici del villaggio (4) | 910 |
 | Minerale di allfire | 350 | Miniera del villaggio | armi (45), talismani (1) | 1.000 |
-| Minerale di ultimas | 390 | Miniera del villaggio | armi (135), edifici del villaggio (6) | 1.200 |
-| Cristallo dell'aurora | 440 | Miniera del villaggio | armi (90), edifici del villaggio (9) | 1.500 |
+| Minerale di ultimas | 390 | Miniera del villaggio | armi (135), edifici del villaggio (7) | 1.200 |
+| Cristallo dell'aurora | 440 | Miniera del villaggio | armi (90), edifici del villaggio (10) | 1.500 |
 | Cristallo eterno | 490 | Miniera del villaggio | armi (60) | 2.000 |
 
 ## Insetti

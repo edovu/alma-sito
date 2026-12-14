@@ -2,6 +2,39 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.10.11
+
+### Missioni
+
+- **Evoca mostro** diventa **Posta una missione** (**/missione**): il mostro è il **Bersaglio missione**
+- Si può postare una missione **ogni ora** (prima 2 ore)
+- I materiali del bersaglio sono **x2** (prima x3)
+- Chi posta la missione riceve i materiali anche se non riesce ad attaccare
+- Dopo la sconfitta, per **60 secondi** il bottone **Raccogli!** dà i materiali anche a chi non ha combattuto
+
+### Ticket e box
+
+- I mostri danno il ticket del loro grado al **10%** (prima 5%)
+- I **Box di gilda** contengono **2 ticket** (il leggendario 3) e anche oggetti comuni e non comuni delle spedizioni
+- Al Market si comprano al massimo **2 ticket** di grado al giorno (prima 3)
+
+### Villaggio
+
+- Nuovo edificio: il **Calderone** (livelli 1-5). Ogni **33 mostri** dà a tutti materiali di mostro casuali, uno per livello
+- Con il Calderone puoi trasformare **10** materiali di un mostro in **5** della stessa rarità di un altro mostro: al livello 1 dei mostri 1-20, al 2 fino al 40 e così via
+- **Miniera** e **Fattoria** danno **3 oggetti** diversi a ogni consegna, ognuno nella quantità di prima
+- L'**Elezione** dura **15 minuti** (prima 1 ora)
+- Le **spedizioni** portano più oggetti: comuni 2-5, non comuni 2-4, rari 1-2
+
+### Caccia
+
+- I mostri non scappano dalle 2 alle **7** (prima alle 8): alle 7 un mostro stanco riprende il timer e può scappare anche se nessuno lo attacca
+- Il **primo giorno di ogni mese** la caccia riparte dal **ciclo 1, mostro 1** (il record della Gilda resta)
+
+### Armi
+
+- **Falcione insetto**: un estratto già attivo esce molto più di rado (1 volta su 11 invece di 1 su 3); l'**estratto verde** cura il **5%** della vita
+
 ## Versione 0.10.10
 
 ### Esperienza
@@ -165,67 +198,3 @@ Le note delle ultime versioni del bot, dalla più recente.
 ### Evocazione
 
 - Ogni giocatore può evocare un mostro ogni 2 ore (prima ogni 6). Vale subito anche per chi sta già aspettando
-
-## Versione 0.10.4
-
-### Bacheca
-
-- Nuovo bottone 🎟️ **Evoca**: mostra i tuoi ticket mostro (con fino a che ciclo puoi evocare ognuno), scegli il ticket e premi **Evoca** per evocarlo al ciclo più alto, oppure **Scegli ciclo** per un ciclo più basso. Dice anche quanto manca alla prossima evocazione e se c'è già un mostro evocato in campo. Il comando /evoca resta
-
-### Caccia
-
-- Il messaggio del mostro ha come titolo solo il nome del mostro; sotto, più piccolo, ciclo e numero (es. *Ciclo 1 · Mostro 18*)
-
-### Villaggio
-
-- Costi di costruzione ridotti: -10% di materiali al livello 1, sempre di più fino a -50% al livello 10
-- Un edificio completamente finanziato è pronto in 2 ore (prima 8)
-- Un edificio costruito non torna mai al livello 0: un raid perso può farlo scendere al massimo fino al livello 1
-- **L'Esca** non ha più livelli: si costruiscono esche, fino a 10 pronte
-- Ogni esca costa poco e sempre uguale: 10 Seme potenza, 3 Spazzatura, 5 Giaprey: Pelle
-- Si costruisce subito, senza attesa, senza limite del 34% (basta un giocatore), anche durante il potenziamento di un altro edificio e qualunque sia il livello del Capo
-- Se un raid non viene sconfitto in tempo e c'è un'esca pronta, il mostro si avventa sull'esca: l'attacco è parato al 100% e l'esca viene distrutta. La successiva parerà il raid seguente
-
-### Raid
-
-- I raid possono partire dalle 7:00 alle 23:00 (prima fino alle 22:00)
-- Se la pausa fra un raid e l'altro finisce di notte, il raid parte la mattina subito dopo il primo mostro ucciso
-- Durata: 1 ora (prima 20 minuti), più 2 minuti per livello delle Barriere
-- Un raid perso ha il 15% di probabilità di andarsene senza fare danni (prima il 10%)
-
-### Armi
-
-- **Arco**: il danno a soglia sale fino a x2,5 quando il mostro è quasi morto (prima x2,25); a vita piena resta x1,15
-- **Balestra pesante**: +4% di danno per ogni minuto di caccia (prima +5%), fino a 10 minuti: al massimo x1,55 invece di x1,65
-- **Lancia**: il 1° colpo ignora l'80% della difesa del mostro (prima il 100%), il 2° e il 3° il 30% (prima il 40%)
-- **Martello**: il 3° colpo fa x2,4 (prima x2,0)
-- **Falcione insetto**: ogni colpo ottiene un estratto (prima il 33%); il colore resta casuale (1 su 3 per ognuno)
-- **Corno da caccia**: due note rosse danno attacco +15% alla squadra, due note blu critico +15%, prima copiavano il valore di rosso+bianco e blu+bianco. Le altre coppie restano a +10%. Con Maestro d'orchestra i valori raddoppiano.
-
-### Parti del mostro
-
-- **Armi da taglio** (Spadone, Spada e scudo, Doppie lame, Lancia, Spada lunga, Lama caricata, Spadascia, Lancia-fucile, Tonfa): ogni attacco ha il 10% di recidere una parte del mostro. Allo scalco tutti quelli che l'hanno colpito ricevono 2 materiali in più, estratti con le normali regole del bottino
-- **Armi contundenti** (Martello, Corno da caccia, Tonfa): ogni attacco ha il 10% di rompere la testa del mostro: esperienza e zenny dell'uccisione +5% per tutti
-- Ogni parte si rompe una volta sola per mostro; il Tonfa può fare entrambe le cose. Si vede nel messaggio della caccia ("parte recisa", "testa rotta")
-- Se un mostro con una parte recisa scappa, la parte resta alla Gilda: chi l'ha colpito riceve comunque i 2 materiali in più
-
-### Palla pittura
-
-- Nuovo oggetto al Market (massimo 3 al giorno). Prezzo in base al ciclo della caccia: 5.000 x (4 x ciclo - 1) zenny (ciclo 1: 15.000, ciclo 2: 35.000, ciclo 5: 95.000)
-- Si lancia con 🎒 Oggetti sul mostro della caccia dopo averlo attaccato: il mostro viene marchiato (ne basta una per tutta la squadra). Se scappa, la prossima volta che compare quel mostro parte con il 10% di vita in meno
-- Se il mostro marchiato scappa con una parte recisa o la testa rotta, quando ricompare le ha ancora: niente materiali extra una seconda volta, ma con la testa rotta l'uccisione dà comunque +5% di esperienza e zenny
-- Non funziona sui mostri evocati
-
-### Spedizioni
-
-- I Palico trovano più spesso gli oggetti non comuni: 40% invece del 35%
-
-### Ticket
-
-- **Ticket sfida**: la probabilità di trovarne uno quando un mostro della caccia viene ucciso ora sale con il grado del mostro: 1% ogni 4 mostri (mostri 1-4: 1%, mostro 49: 13%, dal mostro 97: 25%). Prima era sempre 1%
-- **Ticket mostro**: resta il 5% di trovare il ticket del mostro ucciso, per chi l'ha colpito
-
-### Correzioni
-
-- **Ricerca**: quando si sale di livello il messaggio "è salito al livello" usciva con gli asterischi visibili. Ora è un messaggio a parte, come dopo un attacco
-- **Profilo**: l'attacco mostrava numeri come 22.549999999999997, ora è arrotondato (23)

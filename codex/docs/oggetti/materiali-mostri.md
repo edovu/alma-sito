@@ -16,7 +16,7 @@ Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **rar
 | Genprey: Scaglia | [Genprey](../mostri/004-genprey.md) | comune | pezzi di armatura (30), edifici del villaggio (1) | 26 |
 | Genprey: Zanna | [Genprey](../mostri/004-genprey.md) | non comune | pezzi di armatura (4) | 47 |
 | Genprey: Sacca paralitica | [Genprey](../mostri/004-genprey.md) | raro | pezzi di armatura (2) | 86 |
-| Blango: Pelliccia | [Blango](../mostri/005-blango.md) | comune | pezzi di armatura (35), armi (15), edifici del villaggio (1) | 31 |
+| Blango: Pelliccia | [Blango](../mostri/005-blango.md) | comune | pezzi di armatura (35), armi (15), edifici del villaggio (2) | 31 |
 | Blango: Zanna | [Blango](../mostri/005-blango.md) | non comune | armi (15), pezzi di armatura (8) | 52 |
 | Blango: Artiglio gelido | [Blango](../mostri/005-blango.md) | raro | pezzi di armatura (4) | 96 |
 | Velociprey: Scaglia | [Velociprey](../mostri/006-velociprey.md) | comune | pezzi di armatura (35), armi (15) | 33 |
@@ -38,7 +38,7 @@ Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **rar
 | Ioprey: Pelle | [Ioprey](../mostri/011-ioprey.md) | non comune | pezzi di armatura (4) | 83 |
 | Ioprey: Sacca velenosa | [Ioprey](../mostri/011-ioprey.md) | raro | pezzi di armatura (2) | 150 |
 | Hornetaur: Carapace | [Hornetaur](../mostri/012-hornetaur.md) | comune | pezzi di armatura (25), armi (15), edifici del villaggio (1) | 51 |
-| Hornetaur: Ala | [Hornetaur](../mostri/012-hornetaur.md) | non comune | pezzi di armatura (20) | 88 |
+| Hornetaur: Ala | [Hornetaur](../mostri/012-hornetaur.md) | non comune | pezzi di armatura (20), edifici del villaggio (1) | 88 |
 | Hornetaur: Aculeo | [Hornetaur](../mostri/012-hornetaur.md) | raro | pezzi di armatura (10) | 160 |
 | Ceanataur: Corazza | [Ceanataur](../mostri/013-ceanataur.md) | comune | pezzi di armatura (35), edifici del villaggio (3) | 54 |
 | Ceanataur: Zampa | [Ceanataur](../mostri/013-ceanataur.md) | non comune | pezzi di armatura (8) | 92 |
@@ -76,7 +76,7 @@ Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **rar
 | Regina Vespoid: Carapace | [Regina Vespoid](../mostri/024-regina-vespoid.md) | comune | pezzi di armatura (25), gemme (1) | 78 |
 | Regina Vespoid: Aculeo | [Regina Vespoid](../mostri/024-regina-vespoid.md) | non comune | pezzi di armatura (20) | 140 |
 | Regina Vespoid: Gemma | [Regina Vespoid](../mostri/024-regina-vespoid.md) | raro | pezzi di armatura (10) | 250 |
-| Gypceros: Pelle | [Gypceros](../mostri/025-gypceros.md) | comune | pezzi di armatura (25), armi (15), gemme (1) | 81 |
+| Gypceros: Pelle | [Gypceros](../mostri/025-gypceros.md) | comune | pezzi di armatura (25), armi (15), gemme (1), edifici del villaggio (1) | 81 |
 | Gypceros: Cresta | [Gypceros](../mostri/025-gypceros.md) | non comune | pezzi di armatura (20), armi (15) | 140 |
 | Gypceros: Gemma | [Gypceros](../mostri/025-gypceros.md) | raro | pezzi di armatura (10) | 260 |
 | Congalala: Artiglio | [Congalala](../mostri/026-congalala.md) | comune | pezzi di armatura (25), gemme (1), edifici del villaggio (1) | 83 |
@@ -98,7 +98,7 @@ Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **rar
 | Shogun Ceanataur: Lama | [Shogun Ceanataur](../mostri/031-shogun-ceanataur.md) | non comune | pezzi di armatura (20), edifici del villaggio (1) | 160 |
 | Shogun Ceanataur: Gemma | [Shogun Ceanataur](../mostri/031-shogun-ceanataur.md) | raro | pezzi di armatura (10) | 290 |
 | Tetsucabra: Pelle | [Tetsucabra](../mostri/032-tetsucabra.md) | comune | pezzi di armatura (25), armi (15), gemme (1), edifici del villaggio (1) | 95 |
-| Tetsucabra: Zanna | [Tetsucabra](../mostri/032-tetsucabra.md) | non comune | pezzi di armatura (20) | 160 |
+| Tetsucabra: Zanna | [Tetsucabra](../mostri/032-tetsucabra.md) | non comune | pezzi di armatura (20), edifici del villaggio (1) | 160 |
 | Tetsucabra: Gemma | [Tetsucabra](../mostri/032-tetsucabra.md) | raro | pezzi di armatura (10) | 300 |
 | Kushala Daora: Scaglia | [Kushala Daora](../mostri/033-kushala-daora.md) | comune | pezzi di armatura (25), armi (15) | 97 |
 | Kushala Daora: Membrana | [Kushala Daora](../mostri/033-kushala-daora.md) | non comune | pezzi di armatura (20), armi (15), gemme (1) | 170 |
@@ -136,7 +136,7 @@ Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **rar
 | Yian Kut-Ku blu: Scaglia | [Yian Kut-Ku blu](../mostri/044-yian-kut-ku-blu.md) | comune | pezzi di armatura (25), gemme (1) | 120 |
 | Yian Kut-Ku blu: Becco | [Yian Kut-Ku blu](../mostri/044-yian-kut-ku-blu.md) | non comune | pezzi di armatura (20) | 200 |
 | Yian Kut-Ku blu: Gemma | [Yian Kut-Ku blu](../mostri/044-yian-kut-ku-blu.md) | raro | pezzi di armatura (10) | 370 |
-| Basarios: Guscio | [Basarios](../mostri/045-basarios.md) | comune | pezzi di armatura (25), edifici del villaggio (1) | 120 |
+| Basarios: Guscio | [Basarios](../mostri/045-basarios.md) | comune | pezzi di armatura (25), edifici del villaggio (2) | 120 |
 | Basarios: Carapace | [Basarios](../mostri/045-basarios.md) | non comune | pezzi di armatura (20), edifici del villaggio (2) | 210 |
 | Basarios: Gemma | [Basarios](../mostri/045-basarios.md) | raro | pezzi di armatura (10) | 370 |
 | Seltas Regina: Carapace | [Seltas Regina](../mostri/046-seltas-regina.md) | comune | pezzi di armatura (25), gemme (1) | 120 |
@@ -158,7 +158,7 @@ Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **rar
 | Gypceros porpora: Cresta | [Gypceros porpora](../mostri/051-gypceros-porpora.md) | non comune | pezzi di armatura (20), edifici del villaggio (1) | 220 |
 | Gypceros porpora: Gemma | [Gypceros porpora](../mostri/051-gypceros-porpora.md) | raro | pezzi di armatura (10) | 400 |
 | Daimyo Hermitaur prugna: Guscio | [Daimyo Hermitaur prugna](../mostri/052-daimyo-hermitaur-prugna.md) | comune | pezzi di armatura (25), gemme (1) | 130 |
-| Daimyo Hermitaur prugna: Corazza | [Daimyo Hermitaur prugna](../mostri/052-daimyo-hermitaur-prugna.md) | non comune | pezzi di armatura (20), edifici del villaggio (1) | 230 |
+| Daimyo Hermitaur prugna: Corazza | [Daimyo Hermitaur prugna](../mostri/052-daimyo-hermitaur-prugna.md) | non comune | pezzi di armatura (20), edifici del villaggio (2) | 230 |
 | Daimyo Hermitaur prugna: Gemma | [Daimyo Hermitaur prugna](../mostri/052-daimyo-hermitaur-prugna.md) | raro | pezzi di armatura (10) | 420 |
 | Nargacuga: Zanna | [Nargacuga](../mostri/053-nargacuga.md) | comune | pezzi di armatura (25), armi (15), edifici del villaggio (1) | 130 |
 | Nargacuga: Pelle | [Nargacuga](../mostri/053-nargacuga.md) | non comune | pezzi di armatura (20), armi (15), gemme (3) | 230 |
@@ -196,7 +196,7 @@ Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **rar
 | Gravios: Guscio | [Gravios](../mostri/064-gravios.md) | comune | pezzi di armatura (25), edifici del villaggio (2) | 150 |
 | Gravios: Carapace | [Gravios](../mostri/064-gravios.md) | non comune | pezzi di armatura (20), gemme (2), edifici del villaggio (2) | 260 |
 | Gravios: Gemma | [Gravios](../mostri/064-gravios.md) | raro | pezzi di armatura (10), gemme (2), edifici del villaggio (1) | 480 |
-| Chameleos: Pelle | [Chameleos](../mostri/065-chameleos.md) | comune | pezzi di armatura (25), gemme (1) | 150 |
+| Chameleos: Pelle | [Chameleos](../mostri/065-chameleos.md) | comune | pezzi di armatura (25), gemme (1), edifici del villaggio (1) | 150 |
 | Chameleos: Coda | [Chameleos](../mostri/065-chameleos.md) | non comune | pezzi di armatura (20), armi (15), gemme (2) | 260 |
 | Chameleos: Gemma | [Chameleos](../mostri/065-chameleos.md) | raro | armi (15), pezzi di armatura (10), gemme (2) | 480 |
 | Khezu rosso: Fluido | [Khezu rosso](../mostri/066-khezu-rosso.md) | comune | pezzi di armatura (25), gemme (1) | 150 |
@@ -218,7 +218,7 @@ Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **rar
 | Congalala smeraldo: Artiglio | [Congalala smeraldo](../mostri/071-congalala-smeraldo.md) | non comune | pezzi di armatura (20) | 280 |
 | Congalala smeraldo: Gemma | [Congalala smeraldo](../mostri/071-congalala-smeraldo.md) | raro | pezzi di armatura (10), edifici del villaggio (1) | 510 |
 | Plesioth verde: Scaglia | [Plesioth verde](../mostri/072-plesioth-verde.md) | comune | pezzi di armatura (25) | 160 |
-| Plesioth verde: Squama | [Plesioth verde](../mostri/072-plesioth-verde.md) | non comune | pezzi di armatura (20), armi (15), gemme (1) | 280 |
+| Plesioth verde: Squama | [Plesioth verde](../mostri/072-plesioth-verde.md) | non comune | pezzi di armatura (20), armi (15), gemme (1), edifici del villaggio (1) | 280 |
 | Plesioth verde: Gemma | [Plesioth verde](../mostri/072-plesioth-verde.md) | raro | armi (15), pezzi di armatura (10), gemme (1) | 510 |
 | Blangonga rame: Pelliccia | [Blangonga rame](../mostri/073-blangonga-rame.md) | comune | pezzi di armatura (25) | 160 |
 | Blangonga rame: Pelle | [Blangonga rame](../mostri/073-blangonga-rame.md) | non comune | pezzi di armatura (20), gemme (1) | 280 |
@@ -256,7 +256,7 @@ Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **rar
 | Rathian dorata: Scaglia | [Rathian dorata](../mostri/084-rathian-dorata.md) | comune | pezzi di armatura (25) | 180 |
 | Rathian dorata: Ala | [Rathian dorata](../mostri/084-rathian-dorata.md) | non comune | pezzi di armatura (20), gemme (2), edifici del villaggio (2) | 310 |
 | Rathian dorata: Gemma | [Rathian dorata](../mostri/084-rathian-dorata.md) | raro | pezzi di armatura (10), gemme (2), edifici del villaggio (1) | 570 |
-| Deviljho: Scaglia | [Deviljho](../mostri/085-deviljho.md) | comune | pezzi di armatura (25), armi (15) | 180 |
+| Deviljho: Scaglia | [Deviljho](../mostri/085-deviljho.md) | comune | pezzi di armatura (25), armi (15), edifici del villaggio (1) | 180 |
 | Deviljho: Zanna | [Deviljho](../mostri/085-deviljho.md) | non comune | pezzi di armatura (20), armi (15), gemme (5) | 320 |
 | Deviljho: Gemma | [Deviljho](../mostri/085-deviljho.md) | raro | pezzi di armatura (10), gemme (5), edifici del villaggio (1) | 570 |
 | Amatsu: Scaglia | [Amatsu](../mostri/086-amatsu.md) | comune | pezzi di armatura (25) | 180 |
@@ -278,7 +278,7 @@ Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **rar
 | Ukanlos: Zanna | [Ukanlos](../mostri/091-ukanlos.md) | non comune | pezzi di armatura (20), armi (15), gemme (4), edifici del villaggio (2) | 330 |
 | Ukanlos: Gemma | [Ukanlos](../mostri/091-ukanlos.md) | raro | armi (15), pezzi di armatura (10), gemme (4), edifici del villaggio (2) | 610 |
 | Shagaru Magala: Scaglia | [Shagaru Magala](../mostri/092-shagaru-magala.md) | comune | pezzi di armatura (25) | 190 |
-| Shagaru Magala: Mantello | [Shagaru Magala](../mostri/092-shagaru-magala.md) | non comune | pezzi di armatura (20), gemme (2), edifici del villaggio (1) | 330 |
+| Shagaru Magala: Mantello | [Shagaru Magala](../mostri/092-shagaru-magala.md) | non comune | pezzi di armatura (20), gemme (2), edifici del villaggio (2) | 330 |
 | Shagaru Magala: Gemma | [Shagaru Magala](../mostri/092-shagaru-magala.md) | raro | pezzi di armatura (10), gemme (2), edifici del villaggio (1) | 610 |
 | Rajang furioso: Pelliccia | [Rajang furioso](../mostri/093-rajang-furioso.md) | comune | pezzi di armatura (25) | 190 |
 | Rajang furioso: Pelle | [Rajang furioso](../mostri/093-rajang-furioso.md) | non comune | pezzi di armatura (20), armi (15), gemme (2) | 340 |

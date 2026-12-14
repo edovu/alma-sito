@@ -6,7 +6,7 @@ hide:
 
 # Codex di Alma
 
-Il **Codex** è il manuale di **Alma**, il bot di caccia della Gilda su Discord: come si gioca, cosa fanno armi e abilità, dove trovare i materiali. I dati (mostri, armi, armature, prezzi…) vengono direttamente dal database del bot. Aggiornato alla **versione 0.10.10**.
+Il **Codex** è il manuale di **Alma**, il bot di caccia della Gilda su Discord: come si gioca, cosa fanno armi e abilità, dove trovare i materiali. I dati (mostri, armi, armature, prezzi…) vengono direttamente dal database del bot. Aggiornato alla **versione 0.10.11**.
 
 !!! tip "Nuovo cacciatore? Inizia da qui"
     1. Leggi **[Come si gioca](guida/01-come-si-gioca.md)**: la caccia, la stamina e le ricompense in cinque minuti.
@@ -20,7 +20,7 @@ Il **Codex** è il manuale di **Alma**, il bot di caccia della Gilda su Discord:
 -   :material-compass: **[Come si gioca](guida/01-come-si-gioca.md)**
 
     ---
-    La caccia, la stamina, le fughe, i mostri evocati e il sacco abbandonato.
+    La caccia, la stamina, le fughe, le missioni e il sacco abbandonato.
 
 -   :material-slash-forward-box: **[Comandi](guida/02-comandi.md)**
 

@@ -25,13 +25,13 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 | `/inventario [cerca]` | I tuoi materiali, con ricerca per nome del materiale o del mostro. |
 | `/cassa` | Le armi e le armature che possiedi. |
 | `/gemme` | Le gemme nell'inventario (quelle non incastonate). |
-| `/apri box` | Apre un [Box di gilda](../oggetti/gioielli-box-ticket.md#box-di-gilda) (anche dal bottone 🎁 **Apri box** nel pannello Evoca della Bacheca). Se hai già 50 talismani, i box che danno talismani non si aprono. |
+| `/apri box` | Apre un [Box di gilda](../oggetti/gioielli-box-ticket.md#box-di-gilda) (anche dal bottone 🎁 **Apri box** nel pannello Posta una missione della Bacheca): ticket mostri e oggetti delle spedizioni. Se hai già 50 talismani, i box che danno talismani non si aprono. |
 
 ## Caccia
 
 | Comando | A cosa serve |
 |---|---|
-| `/evoca ticket [mostro] [ciclo]` | Anche dal bottone 🎟️ **Evoca** della Bacheca. Usa un ticket mostri per evocare un mostro del suo grado (**mostro** = il numero del mostro) accanto alla caccia normale (vedi [Come si gioca](01-come-si-gioca.md#il-mostro-evocato)). |
+| `/missione ticket [mostro] [ciclo]` | Anche dal bottone 🎟️ **Posta una missione** della Bacheca. Usa un ticket mostri per postare una missione su un mostro del suo grado (**mostro** = il numero del mostro), accanto alla caccia normale (vedi [Le missioni](01-come-si-gioca.md#le-missioni)). |
 | `/avvisa azione [mostro]` | Ricevi un ping quando compare il mostro che scegli. Azioni: `Aggiungi`, `Rimuovi`, `Lista`. |
 | `/dummy` | Il **Manichino**: allenamento con lo stesso calcolo dei danni della caccia, ma senza esperienza, zenny, materiali né statistiche. Puoi impostare difesa, vita, minuti alla fuga e stati (Paralisi, Sonno, Fiala Fatica, Olio Resistenza, KO, Buff del Corno). Mostra ultimo colpo, numero di colpi, danno totale e medio. |
 | `/record` | Il mostro più avanti (ciclo e numero) mai raggiunto dalla Gilda. |
@@ -47,7 +47,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 
 | Comando | A cosa serve |
 |---|---|
-| `/villaggio` | Lo stato degli edifici e del raid in corso, la donazione dei materiali agli edifici, la **Mensa** e l'**Elezione** per cambiare ciclo (vedi [Villaggio](../villaggio/index.md)). |
+| `/villaggio` | Lo stato degli edifici e del raid in corso, la donazione dei materiali agli edifici, lo scambio di materiali al **Calderone**, la **Mensa** e l'**Elezione** per cambiare ciclo (vedi [Villaggio](../villaggio/index.md)). |
 
 ## Obiettivi e classifiche
 
@@ -60,7 +60,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 
 ## Market
 
-Il Market si apre **solo dal bottone della Bacheca**. Si comprano i consumabili, i **gioielli** per gemme e amuleti (prezzo fisso, al massimo 15 al giorno per tipo) e i **ticket mostri** (al massimo 3 al giorno per tipo, solo se ne hai meno di 5). Il bottone ♻️ **Ricicla** ti restituisce il 75% di materiali e zenny di un'arma o un'armatura che non usi; 🔄 **Converti ticket** cambia i vecchi ticket di un solo mostro nei ticket per gradi. Vedi la pagina del [Mercato](../mercato/index.md).
+Il Market si apre **solo dal bottone della Bacheca**. Si comprano i consumabili, i **gioielli** per gemme e amuleti (prezzo fisso, al massimo 15 al giorno per tipo) e i **ticket mostri** (al massimo 2 al giorno per tipo, solo se ne hai meno di 5). Il bottone ♻️ **Ricicla** ti restituisce il 75% di materiali e zenny di un'arma o un'armatura che non usi; 🔄 **Converti ticket** cambia i vecchi ticket di un solo mostro nei ticket per gradi. Vedi la pagina del [Mercato](../mercato/index.md).
 
 - **Compra:** i consumabili, con un prezzo che dipende dal tuo livello (la Palla pittura dal ciclo della caccia), un livello minimo e un limite giornaliero per giocatore (il giorno cambia a mezzanotte).
 - **Vendi:** materiali, gemme non incastonate e talismani non indossati e non bloccati.

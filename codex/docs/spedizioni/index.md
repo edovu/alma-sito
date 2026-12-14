@@ -1,6 +1,6 @@
 # Spedizioni
 
-Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu cacci. Ogni luogo si sblocca a un livello e, oltre ai materiali, può dare un **Box di gilda** (che contiene i ticket per far comparire i mostri e, a volte, un talismano).
+Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu cacci. Ogni luogo si sblocca a un livello e, oltre ai materiali, può dare un **Box di gilda** (che contiene i ticket per postare le missioni, oggetti delle spedizioni e, a volte, un talismano).
 
 ## Come funziona
 
@@ -33,12 +33,12 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 
 | Oggetto | Rarità | Probabilità | Quantità |
 |---|---|---|---|
-| Erba | comune | 70% | 1–3 |
-| Pietra | comune | 70% | 1–3 |
-| Insettamaro | comune | 70% | 1–3 |
-| Seme potenza | non comune | 40% | 1–2 |
-| Minerale di ferro | non comune | 40% | 1–2 |
-| Spazzatura | raro | 20% | 1 |
+| Erba | comune | 70% | 2–5 |
+| Pietra | comune | 70% | 2–5 |
+| Insettamaro | comune | 70% | 2–5 |
+| Seme potenza | non comune | 40% | 2–4 |
+| Minerale di ferro | non comune | 40% | 2–4 |
+| Spazzatura | raro | 20% | 1–2 |
 | Box di gilda bronzo | box | 5% | 1 |
 
 ## Palude
@@ -47,12 +47,12 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 
 | Oggetto | Rarità | Probabilità | Quantità |
 |---|---|---|---|
-| Erba | comune | 70% | 1–3 |
-| Pianta da linfa | comune | 70% | 1–3 |
-| Insettamaro | comune | 70% | 1–3 |
-| Seme armatura | non comune | 40% | 1–2 |
-| Larva serpente | non comune | 40% | 1–2 |
-| Cristallo di luce | raro | 20% | 1 |
+| Erba | comune | 70% | 2–5 |
+| Pianta da linfa | comune | 70% | 2–5 |
+| Insettamaro | comune | 70% | 2–5 |
+| Seme armatura | non comune | 40% | 2–4 |
+| Larva serpente | non comune | 40% | 2–4 |
+| Cristallo di luce | raro | 20% | 1–2 |
 | Box di gilda bronzo | box | 5% | 1 |
 
 ## Deserto
@@ -61,12 +61,12 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 
 | Oggetto | Rarità | Probabilità | Quantità |
 |---|---|---|---|
-| Pietra | comune | 70% | 1–3 |
-| Minerale di ferro | comune | 70% | 1–3 |
-| Cristallo terra | comune | 70% | 1–3 |
-| Novacristallo | non comune | 40% | 1–2 |
-| Insetto ercole | non comune | 40% | 1–2 |
-| Cristallo di luce | raro | 20% | 1 |
+| Pietra | comune | 70% | 2–5 |
+| Minerale di ferro | comune | 70% | 2–5 |
+| Cristallo terra | comune | 70% | 2–5 |
+| Novacristallo | non comune | 40% | 2–4 |
+| Insetto ercole | non comune | 40% | 2–4 |
+| Cristallo di luce | raro | 20% | 1–2 |
 | Box di gilda argento | box | 5% | 1 |
 
 ## Giungla
@@ -75,14 +75,14 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 
 | Oggetto | Rarità | Probabilità | Quantità |
 |---|---|---|---|
-| Pianta da linfa | comune | 70% | 1–3 |
-| Dosbiscus | comune | 70% | 1–3 |
-| Larva serpente | comune | 70% | 1–3 |
-| Granzucca | non comune | 40% | 1–2 |
-| Seme potenza | non comune | 40% | 1–2 |
-| Insetto ercole | non comune | 40% | 1–2 |
-| Gioiello suiko | raro | 30% | 1 |
-| Gioiello akito | raro | 30% | 1 |
+| Pianta da linfa | comune | 70% | 2–5 |
+| Dosbiscus | comune | 70% | 2–5 |
+| Larva serpente | comune | 70% | 2–5 |
+| Granzucca | non comune | 40% | 2–4 |
+| Seme potenza | non comune | 40% | 2–4 |
+| Insetto ercole | non comune | 40% | 2–4 |
+| Gioiello suiko | raro | 30% | 1–2 |
+| Gioiello akito | raro | 30% | 1–2 |
 | Box di gilda argento | box | 5% | 1 |
 
 ## Picchi innevati
@@ -91,14 +91,14 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 
 | Oggetto | Rarità | Probabilità | Quantità |
 |---|---|---|---|
-| Cristallo terra | comune | 70% | 1–3 |
-| Minerale di machalite | comune | 70% | 1–3 |
-| Mosca corno | comune | 70% | 1–3 |
-| Seme armatura | non comune | 40% | 1–2 |
-| Cristallo puro | non comune | 40% | 1–2 |
-| Scaglia nera | raro | 20% | 1 |
-| Gioiello suiko | raro | 30% | 1 |
-| Gioiello akito | raro | 30% | 1 |
+| Cristallo terra | comune | 70% | 2–5 |
+| Minerale di machalite | comune | 70% | 2–5 |
+| Mosca corno | comune | 70% | 2–5 |
+| Seme armatura | non comune | 40% | 2–4 |
+| Cristallo puro | non comune | 40% | 2–4 |
+| Scaglia nera | raro | 20% | 1–2 |
+| Gioiello suiko | raro | 30% | 1–2 |
+| Gioiello akito | raro | 30% | 1–2 |
 | Box di gilda oro | box | 4% | 1 |
 
 ## Vulcano
@@ -107,13 +107,13 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 
 | Oggetto | Rarità | Probabilità | Quantità |
 |---|---|---|---|
-| Minerale di machalite | comune | 70% | 1–3 |
-| Minerale di dragonite | comune | 70% | 1–3 |
-| Cella di fuoco | comune | 70% | 1–3 |
-| Scaglia nera | non comune | 40% | 1–2 |
-| Cristallo puro | non comune | 40% | 1–2 |
-| Gioiello akito | raro | 30% | 1 |
-| Gioiello lucedisol | raro | 30% | 1 |
+| Minerale di machalite | comune | 70% | 2–5 |
+| Minerale di dragonite | comune | 70% | 2–5 |
+| Cella di fuoco | comune | 70% | 2–5 |
+| Scaglia nera | non comune | 40% | 2–4 |
+| Cristallo puro | non comune | 40% | 2–4 |
+| Gioiello akito | raro | 30% | 1–2 |
+| Gioiello lucedisol | raro | 30% | 1–2 |
 | Box di gilda oro | box | 4% | 1 |
 
 ## Torre antica
@@ -122,14 +122,14 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 
 | Oggetto | Rarità | Probabilità | Quantità |
 |---|---|---|---|
-| Grancorno | comune | 70% | 1–3 |
-| Minerale di dragonite | comune | 70% | 1–3 |
-| Novacristallo | comune | 70% | 1–3 |
-| Fiore mirastelle | non comune | 40% | 1–2 |
-| Scarabeo farfalla | non comune | 40% | 1–2 |
-| Stoffa sinistra | raro | 20% | 1 |
-| Gioiello akito | raro | 30% | 1 |
-| Gioiello lucedisol | raro | 30% | 1 |
+| Grancorno | comune | 70% | 2–5 |
+| Minerale di dragonite | comune | 70% | 2–5 |
+| Novacristallo | comune | 70% | 2–5 |
+| Fiore mirastelle | non comune | 40% | 2–4 |
+| Scarabeo farfalla | non comune | 40% | 2–4 |
+| Stoffa sinistra | raro | 20% | 1–2 |
+| Gioiello akito | raro | 30% | 1–2 |
+| Gioiello lucedisol | raro | 30% | 1–2 |
 | Box di gilda platino | box | 3% | 1 |
 
 ## Crepaccio del drago
@@ -138,13 +138,13 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 
 | Oggetto | Rarità | Probabilità | Quantità |
 |---|---|---|---|
-| Minerale di dragonite | comune | 70% | 1–3 |
-| Minerale di carbalite | comune | 70% | 1–3 |
-| Cristallo puro | comune | 70% | 1–3 |
-| Trassaco prismatico | non comune | 40% | 1–2 |
-| Insetto drago | non comune | 40% | 1–2 |
-| Gioiello scorrisangue | raro | 30% | 1 |
-| Gioiello lapislazuli | raro | 30% | 1 |
+| Minerale di dragonite | comune | 70% | 2–5 |
+| Minerale di carbalite | comune | 70% | 2–5 |
+| Cristallo puro | comune | 70% | 2–5 |
+| Trassaco prismatico | non comune | 40% | 2–4 |
+| Insetto drago | non comune | 40% | 2–4 |
+| Gioiello scorrisangue | raro | 30% | 1–2 |
+| Gioiello lapislazuli | raro | 30% | 1–2 |
 | Box di gilda diamante | box | 2% | 1 |
 
 ## Foresta antica
@@ -153,13 +153,13 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 
 | Oggetto | Rarità | Probabilità | Quantità |
 |---|---|---|---|
-| Trassaco prismatico | comune | 70% | 1–3 |
-| Erba lunare | comune | 70% | 1–3 |
-| Minerale di meldspar | comune | 70% | 1–3 |
-| Minerale di carbalite | non comune | 40% | 1–2 |
-| Insetto drago | non comune | 40% | 1–2 |
-| Gioiello scorrisangue | raro | 30% | 1 |
-| Gioiello lapislazuli | raro | 30% | 1 |
+| Trassaco prismatico | comune | 70% | 2–5 |
+| Erba lunare | comune | 70% | 2–5 |
+| Minerale di meldspar | comune | 70% | 2–5 |
+| Minerale di carbalite | non comune | 40% | 2–4 |
+| Insetto drago | non comune | 40% | 2–4 |
+| Gioiello scorrisangue | raro | 30% | 1–2 |
+| Gioiello lapislazuli | raro | 30% | 1–2 |
 | Box di gilda leggendario | box | 2% | 1 |
 
 ## Caverna di cristallo
@@ -168,13 +168,13 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 
 | Oggetto | Rarità | Probabilità | Quantità |
 |---|---|---|---|
-| Cristallo puro | comune | 70% | 1–3 |
-| Minerale di meldspar | comune | 70% | 1–3 |
-| Minerale di fucium | comune | 70% | 1–3 |
-| Erba lunare | non comune | 40% | 1–2 |
-| Fungo dorato | non comune | 40% | 1–2 |
-| Gioiello scorrisangue | raro | 30% | 1 |
-| Gioiello lapislazuli | raro | 30% | 1 |
+| Cristallo puro | comune | 70% | 2–5 |
+| Minerale di meldspar | comune | 70% | 2–5 |
+| Minerale di fucium | comune | 70% | 2–5 |
+| Erba lunare | non comune | 40% | 2–4 |
+| Fungo dorato | non comune | 40% | 2–4 |
+| Gioiello scorrisangue | raro | 30% | 1–2 |
+| Gioiello lapislazuli | raro | 30% | 1–2 |
 | Box di gilda leggendario | box | 2% | 1 |
 
 ## Santuario celeste
@@ -183,14 +183,14 @@ Il tuo **Palico** va in spedizione in un luogo a raccogliere materiali mentre tu
 
 | Oggetto | Rarità | Probabilità | Quantità |
 |---|---|---|---|
-| Fungo dorato | comune | 70% | 1–3 |
-| Minerale di fucium | comune | 70% | 1–3 |
-| Minerale di eltalite | comune | 70% | 1–3 |
-| Foglia di cristallo | non comune | 40% | 1–2 |
-| Minerale di carbalite | non comune | 40% | 1–2 |
-| Stoffa sinistra | raro | 20% | 1 |
-| Gioiello scorrisangue | raro | 30% | 1 |
-| Gioiello lapislazuli | raro | 30% | 1 |
+| Fungo dorato | comune | 70% | 2–5 |
+| Minerale di fucium | comune | 70% | 2–5 |
+| Minerale di eltalite | comune | 70% | 2–5 |
+| Foglia di cristallo | non comune | 40% | 2–4 |
+| Minerale di carbalite | non comune | 40% | 2–4 |
+| Stoffa sinistra | raro | 20% | 1–2 |
+| Gioiello scorrisangue | raro | 30% | 1–2 |
+| Gioiello lapislazuli | raro | 30% | 1–2 |
 | Box di gilda leggendario | box | 2% | 1 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

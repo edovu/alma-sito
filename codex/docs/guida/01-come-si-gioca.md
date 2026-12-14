@@ -6,9 +6,9 @@ Ogni cacciatore sale di livello, crea armi e armature, manda il suo Palico in sp
 ## La Bacheca della Gilda
 
 Nel canale della caccia c'è un messaggio fisso, la **Bacheca della Gilda**, con i bottoni **Fabbro**, **Profilo**, **Market**,
-**Spedizione**, **Manichino**, **Villaggio** ed **Evoca**: aprono gli stessi menu dei [comandi](02-comandi.md).
+**Spedizione**, **Manichino**, **Villaggio** e **Posta una missione**: aprono gli stessi menu dei [comandi](02-comandi.md).
 
-Sotto la bacheca c'è la **Cassetta delle lettere**: elenca chi ha il Palico tornato dalla spedizione. Il bottone **Riscatta** consegna il bottino; dopo, il tasto 🔁 **Rimanda a &lt;luogo&gt;** rimanda subito il Palico nello stesso posto. Nella Cassetta compare anche l'ultima consegna di **Miniera** e **Fattoria** (una riga sola): i materiali sono già nel tuo inventario, e il bottone 📦 **La mia consegna** ti mostra cosa hai ricevuto. Dettagli nel [Villaggio](../villaggio/index.md#consegne-di-miniera-e-fattoria).
+Sotto la bacheca c'è la **Cassetta delle lettere**: elenca chi ha il Palico tornato dalla spedizione. Il bottone **Riscatta** consegna il bottino; dopo, il tasto 🔁 **Rimanda a &lt;luogo&gt;** rimanda subito il Palico nello stesso posto. Nella Cassetta compare anche l'ultima consegna di **Miniera** e **Fattoria** (una riga sola): i materiali sono già nel tuo inventario, e il bottone 📦 **La mia consegna** ti mostra cosa hai ricevuto. Dettagli nel [Villaggio](../villaggio/index.md#consegne-di-miniera-fattoria-e-calderone).
 
 Tutti i menu funzionano allo stesso modo: scegli da una tendina, si apre la scheda dell'oggetto con i bottoni d'azione e l'esito compare nella scheda.
 In basso ci sono sempre **Indietro**, **Avanti**, **Annulla** e **Chiudi**.
@@ -34,7 +34,8 @@ Le risposte del bot sono visibili **solo a te** e si cancellano dopo 5 minuti.
 
 - Il mostro resta **20 minuti**, poi scappa: il messaggio mostra il conto alla rovescia. KO e stati possono allungare il tempo.
 - Se scappa, la caccia **torna indietro di qualche mostro**: da 15 a 30 posizioni fino al mostro 50, da 35 a 50 oltre. Sotto il mostro 1 si torna al ciclo precedente.
-- **Mostro stanco:** dopo qualche fuga di fila il mostro non scappa più e resta finché non viene ucciso. Le fughe consentite sono 2 dalle 8 alle 22, 1 dalle 22 alle 2, nessuna dalle 2 alle 8. Alle 8 del mattino il suo timer riparte.
+- **Mostro stanco:** dopo qualche fuga di fila il mostro non scappa più e resta finché non viene ucciso. Le fughe consentite sono 2 dalle 7 alle 22, 1 dalle 22 alle 2, nessuna dalle 2 alle 7. Alle 7 del mattino il suo timer riparte: da lì può scappare anche se nessuno lo attacca.
+- **Inizio del mese:** il primo giorno di ogni mese, il primo mostro che compare riporta la caccia al **ciclo 1, mostro 1**. Il record della Gilda resta.
 
 ### Uccisione
 
@@ -67,19 +68,21 @@ Per provare un'arma senza rischi c'è il **Manichino** (`/dummy`).
 I [consumabili](../oggetti/consumabili.md) si usano dal bottone **Oggetti**, solo **dopo aver attaccato** quel mostro e se sei ancora in piedi. Valgono solo per quel mostro.
 I buff dello stesso tipo non si sommano (conta il più forte); riusarne uno ne rinnova la durata.
 
-## Il mostro evocato
+## Le missioni
 
-Con un **ticket mostri** fai comparire un mostro a tua scelta del suo grado **accanto alla caccia normale**: chiunque può attaccarlo con le solite regole. I ticket sono cinque: **Ticket mostri 1-20**, **21-40**, **41-60**, **61-80** e **81-100**.
+Con un **ticket mostri** posti una **missione**: compare il **Bersaglio missione**, un mostro a tua scelta del suo grado, **accanto alla caccia normale**, e chiunque può attaccarlo con le solite regole. I ticket sono cinque: **Ticket mostri 1-20**, **21-40**, **41-60**, **61-80** e **81-100**.
 
-Dal bottone 🎟️ **Evoca** della Bacheca: scegli il ticket, poi il mostro (compaiono solo quelli già raggiunti dalla Gilda, con scritto *fino al ciclo N*), poi **Evoca** per il ciclo più alto o **Scegli ciclo**. Con il comando: `/evoca` con le opzioni **ticket**, **mostro** (il numero del mostro) e **ciclo**.
+Dal bottone 🎟️ **Posta una missione** della Bacheca: scegli il ticket, poi il mostro (compaiono solo quelli già raggiunti dalla Gilda, con scritto *fino al ciclo N*), poi **Posta** per il ciclo più alto o **Scegli ciclo**. Con il comando: `/missione` con le opzioni **ticket**, **mostro** (il numero del mostro) e **ciclo**.
 
-- Scappa dopo **15 minuti** e dà **solo materiali, triplicati** (niente esperienza né zenny).
+- Scappa dopo **15 minuti** e dà **solo materiali, raddoppiati** (×2; niente esperienza né zenny).
+- **Chi posta la missione** riceve i materiali anche se non riesce ad attaccare.
+- Dopo la sconfitta, per **60 secondi** il bottone 🧺 **Raccogli!** dà una volta i materiali (×2) anche a chi non ha combattuto, come la Ricerca.
 - Non sposta mai la caccia della Gilda.
 - Quando viene sconfitto o scappa, dopo **5 minuti** i suoi messaggi spariscono dal canale (il mostro, la sconfitta o fuga, i materiali, la chiamata a raccolta), così non coprono la caccia della Gilda.
-- Il ciclo si sceglie da 1 fino al record della Gilda per quel mostro: un mostro mai raggiunto non si può evocare. Per esempio, con il record al mostro 10 del ciclo 2, il mostro 10 si evoca fino al ciclo 2 e il mostro 11 solo al ciclo 1.
-- Un mostro evocato alla volta; ogni giocatore può evocare **una volta ogni 2 ore**.
+- Il ciclo si sceglie da 1 fino al record della Gilda per quel mostro: su un mostro mai raggiunto non si posta una missione. Per esempio, con il record al mostro 10 del ciclo 2, il mostro 10 si sceglie fino al ciclo 2 e il mostro 11 solo al ciclo 1.
+- Una missione alla volta; ogni giocatore può postarne **una ogni ora**.
 
-I ticket mostri si ottengono uccidendo i mostri della caccia o aprendo i [Box di gilda](../oggetti/gioielli-box-ticket.md#box-di-gilda), che danno il ticket del loro grado. I **vecchi ticket di un solo mostro** (fino alla 0.10.7) evocano ancora quel mostro, ma non si trovano più: al 🛒 Market il bottone 🔄 **Converti ticket** li cambia gratis, uno per uno, nel ticket del loro grado (Teostra, il mostro 55, diventa un Ticket mostri 41-60). Nello stesso pannello **Evoca** c'è il bottone 🎁 **Apri box** (col numero di box che hai), dove scegli il box, vedi cosa contiene e la probabilità di un talismano, e lo apri.
+I ticket mostri si ottengono uccidendo i mostri della caccia (10%), aprendo i [Box di gilda](../oggetti/gioielli-box-ticket.md#box-di-gilda), che danno 2 ticket del loro grado (il leggendario 3), o al [Market](../mercato/index.md#ticket-mostri). I **vecchi ticket di un solo mostro** (fino alla 0.10.7) servono ancora per una missione su quel mostro, ma non si trovano più: al 🛒 Market il bottone 🔄 **Converti ticket** li cambia gratis, uno per uno, nel ticket del loro grado (Teostra, il mostro 55, diventa un Ticket mostri 41-60). Nello stesso pannello **Posta una missione** c'è il bottone 🎁 **Apri box** (col numero di box che hai), dove scegli il box, vedi cosa contiene e la probabilità di un talismano, e lo apri.
 
 ## Il sacco abbandonato
 

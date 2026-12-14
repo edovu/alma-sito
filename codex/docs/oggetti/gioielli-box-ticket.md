@@ -16,24 +16,24 @@ I gioielli servono soprattutto per creare **gemme** e **talismani**. Si ottengon
 
 ## Box di gilda
 
-I Box di gilda si trovano nelle [spedizioni](../spedizioni/index.md). Aprendoli si ottiene il **ticket mostri** del loro grado (il Box leggendario ne dà due) e a volte un [talismano casuale](../talismani/index.md#dai-box-di-gilda). I box non si possono vendere.
+I Box di gilda si trovano nelle [spedizioni](../spedizioni/index.md). Aprendoli (`/apri box` o 🎁 **Apri box** nel pannello **Posta una missione**) si ottengono **2 ticket mostri** del loro grado (il Box leggendario **3**), **2 oggetti comuni e 1 non comune** a caso tra quelli delle spedizioni dove si trova quel box, con le loro quantità, e a volte un [talismano casuale](../talismani/index.md#dai-box-di-gilda). I box non si possono vendere.
 
 | Box | Contiene | Spedizioni |
 |---|---|---|
-| Box di gilda bronzo | 1 Ticket mostri 1-20 | [Foresta e Colline](../spedizioni/index.md#foresta-e-colline), [Palude](../spedizioni/index.md#palude) |
-| Box di gilda argento | 1 Ticket mostri 21-40 | [Deserto](../spedizioni/index.md#deserto), [Giungla](../spedizioni/index.md#giungla) |
-| Box di gilda oro | 1 Ticket mostri 41-60 | [Picchi innevati](../spedizioni/index.md#picchi-innevati), [Vulcano](../spedizioni/index.md#vulcano) |
-| Box di gilda platino | 1 Ticket mostri 61-80 | [Torre antica](../spedizioni/index.md#torre-antica) |
-| Box di gilda diamante | 1 Ticket mostri 81-100 | [Crepaccio del drago](../spedizioni/index.md#crepaccio-del-drago) |
-| Box di gilda leggendario | 2 Ticket mostri 81-100 | [Foresta antica](../spedizioni/index.md#foresta-antica), [Caverna di cristallo](../spedizioni/index.md#caverna-di-cristallo), [Santuario celeste](../spedizioni/index.md#santuario-celeste) |
+| Box di gilda bronzo | 2 Ticket mostri 1-20 | Foresta e Colli, Paludi |
+| Box di gilda argento | 2 Ticket mostri 21-40 | [Deserto](../spedizioni/index.md#deserto), [Giungla](../spedizioni/index.md#giungla) |
+| Box di gilda oro | 2 Ticket mostri 41-60 | [Picchi innevati](../spedizioni/index.md#picchi-innevati), [Vulcano](../spedizioni/index.md#vulcano) |
+| Box di gilda platino | 2 Ticket mostri 61-80 | [Torre antica](../spedizioni/index.md#torre-antica) |
+| Box di gilda diamante | 2 Ticket mostri 81-100 | [Crepaccio del drago](../spedizioni/index.md#crepaccio-del-drago) |
+| Box di gilda leggendario | 3 Ticket mostri 81-100 | [Foresta antica](../spedizioni/index.md#foresta-antica), [Caverna di cristallo](../spedizioni/index.md#caverna-di-cristallo), [Santuario celeste](../spedizioni/index.md#santuario-celeste) |
 
 ## Ticket mostri
 
-Un ticket mostri **fa comparire** accanto alla caccia un mostro **a tua scelta** del suo gruppo di 20, così puoi cacciarlo quando vuoi per farmare i suoi materiali (vedi [Il mostro evocato](../guida/01-come-si-gioca.md#il-mostro-evocato)). Si evocano solo i mostri già raggiunti dalla Gilda, fino al ciclo del suo record.
+Un ticket mostri serve a **postare una missione**: fa comparire accanto alla caccia un mostro **a tua scelta** del suo gruppo di 20, così puoi cacciarlo quando vuoi per farmare i suoi materiali (vedi [Le missioni](../guida/01-come-si-gioca.md#le-missioni)). Si scelgono solo i mostri già raggiunti dalla Gilda, fino al ciclo del suo record.
 
-Chi colpisce un mostro della caccia che viene ucciso ha il **5%** di ricevere il ticket del suo grado; gli altri arrivano dai Box di gilda e dal [Market](../mercato/index.md#ticket-mostri), al massimo 3 al giorno per tipo e solo se ne hai meno di 5.
+Chi colpisce un mostro della caccia che viene ucciso ha il **10%** di ricevere il ticket del suo grado; gli altri arrivano dai Box di gilda e dal [Market](../mercato/index.md#ticket-mostri), al massimo 3 al giorno per tipo e solo se ne hai meno di 5.
 
-| Ticket | Evoca | Nei box | Market |
+| Ticket | Mostri | Nei box | Market |
 |---|---|---|---|
 | Ticket mostri 1-20 | [Giaprey](../mostri/001-giaprey.md) … [Iodrome](../mostri/020-iodrome.md) (mostri 1-20) | Box di gilda bronzo | 25.000 zenny |
 | Ticket mostri 21-40 | [Cephadrome](../mostri/021-cephadrome.md) … [Plesioth](../mostri/040-plesioth.md) (mostri 21-40) | Box di gilda argento | 30.000 zenny |
@@ -43,7 +43,7 @@ Chi colpisce un mostro della caccia che viene ucciso ha il **5%** di ricevere il
 
 ### Vecchi ticket di un solo mostro
 
-Fino alla 0.10.7 ogni mostro aveva il suo ticket (es. *Ticket mostro: Teostra*). Non si trovano più, ma chi li ha può ancora usarli per evocare il loro mostro. Al 🛒 **Market** il bottone 🔄 **Converti ticket** li cambia **gratis**, uno per uno, nel ticket del loro grado: Teostra, il mostro 55, diventa un Ticket mostri 41-60.
+Fino alla 0.10.7 ogni mostro aveva il suo ticket (es. *Ticket mostro: Teostra*). Non si trovano più, ma chi li ha può ancora usarli per postare una missione sul loro mostro. Al 🛒 **Market** il bottone 🔄 **Converti ticket** li cambia **gratis**, uno per uno, nel ticket del loro grado: Teostra, il mostro 55, diventa un Ticket mostri 41-60.
 
 ## Ticket sfida
 

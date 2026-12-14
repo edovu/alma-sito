@@ -19,8 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | il mostro evocato con ticket dà +1 materiali |
-| 2 | il mostro evocato con ticket dà +2 materiali |
+| 1 | il bersaglio della missione dà +1 materiali |
+| 2 | il bersaglio della missione dà +2 materiali |
 
 ## Dove si trova
 
