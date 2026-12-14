@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | attacco ×1,2 più un bonus fisso in base al livello del giocatore; sostituisce Attacco su |
-| 2 | attacco ×1,25 più un bonus fisso in base al livello del giocatore; sostituisce Attacco su |
-| 3 | attacco ×1,35 più un bonus fisso in base al livello del giocatore; sostituisce Attacco su |
+| 1 | attacco +100 × 1,2 per ogni 100 livelli completi (niente sotto il livello 100); sostituisce Attacco su |
+| 2 | attacco +100 × 1,25 per ogni 100 livelli completi (niente sotto il livello 100); sostituisce Attacco su |
+| 3 | attacco +100 × 1,35 per ogni 100 livelli completi (niente sotto il livello 100); sostituisce Attacco su |
 
 ## Dove si trova
 

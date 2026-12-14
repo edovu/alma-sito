@@ -6,27 +6,28 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 ### Esperienza
 
-- Uccisioni e **Ricerca** danno tutta l'esperienza del mostro anche a chi è molto sotto il suo livello, ma al massimo **1 livello** e il **110%** dell'esperienza del proprio livello alla volta
+- Uccisioni e **Ricerca** danno tutta l'esperienza anche a chi è molto sotto il mostro, ma al massimo **1 livello** e il **110%** dell'esperienza del proprio livello alla volta
 
 ### Mostri
 
 - Dal ciclo 3 in poi i mostri sono un po' più duri: **vita +10%** e **difesa +5%**
 - Quando un mostro scappa la caccia torna più indietro: da **35 a 50** mostri se era oltre il 50, da **15 a 30** altrimenti
 - Chi attacca un mostro in **KO**, **paralizzato** o **addormentato** non subisce il contrattacco
-- La **paralisi** dura **3 attacchi** (4 con **Status up**), ma non dà più bonus al critico né alla **Spada lunga**. Restano gli effetti delle abilità
+- La **paralisi** dura **3 attacchi** (4 con **Status up**), ma non dà più bonus al critico né alla **Spada lunga**
 - Soglia **KO**: il colpo che chiude un KO non può rimandare KO il mostro, che poi resiste ai 2 colpi da KO successivi
 - Il **sanguinamento** fa più danni: 0,16% della vita del mostro per stack invece di 0,11%
 
 ### Armi e abilità
 
-- Le **Doppie Lame Status** tirano la probabilità di paralisi e sonno per ogni colpo dell'attacco, non più una volta sola
+- Le **Doppie Lame Status** tirano paralisi e sonno per ogni colpo dell'attacco
+- **Attacco Forte**: attacco base + 100 per ogni 100 livelli completi x il valore (1,20/1,25/1,35)
 - **Scherma**: +3/5/10% del danno finale (era 5/10/20%)
 - **Compensazione**: moltiplica il danno base (non più il danno finale) per un valore casuale da x0,5 a x1,7 (era x0,5-2,0), ma il critico vale sempre x1
 
 ### Villaggio
 
 - Nuova **Mensa**: dona i **ticket sfida** del ciclo in corso (I-V a seconda del ciclo). Ogni **5** ticket donati la caccia sale di un ciclo dal mostro successivo, ripartendo dal mostro 1. Mai oltre il record della Gilda
-- Nuova **Elezione**: con 1 ticket sfida del ciclo indici un voto per far scendere la caccia di un ciclo. Si vota per 1 ora nel canale con 🟢 (scendere) e 🔴 (restare): vince la maggioranza, il pareggio resta. Se passa, dal mostro successivo si riparte dal mostro 1 del ciclo sotto
+- Nuova **Elezione**: con 1 ticket sfida del ciclo indici un voto per far scendere la caccia di un ciclo. Si vota per 1 ora con 🟢 (scendere) e 🔴 (restare), il pareggio resta. Se passa, dal mostro successivo si riparte dal mostro 1 del ciclo sotto
 
 ### Market
 
