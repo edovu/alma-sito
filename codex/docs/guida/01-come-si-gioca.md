@@ -41,7 +41,7 @@ Le risposte del bot sono visibili **solo a te** e si cancellano dopo 5 minuti.
 
 Quando il mostro muore, chi l'ha colpito riceve:
 
-- l'**esperienza dell'uccisione**, uguale per tutti, ma al massimo il 110% dell'esperienza del tuo livello e al massimo **1 livello** per uccisione (vedi [Esperienza e livelli](../profilo/index.md#esperienza-e-livelli));
+- l'**esperienza dell'uccisione**, uguale per tutti, ma al massimo il 120% dell'esperienza del tuo livello e al massimo **1 livello** per uccisione (vedi [Esperienza e livelli](../profilo/index.md#esperienza-e-livelli));
 - **zenny**;
 - i **materiali** del mostro: comune, non comune e raro si tirano ognuno a parte, e nei cicli alti possono uscire più volte (vedi le [probabilità per ciclo](../mostri/index.md#rarita-dei-materiali-per-ciclo)).
 

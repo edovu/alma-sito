@@ -12,10 +12,14 @@ Le note delle ultime versioni del bot, dalla più recente.
 - Chi posta la missione riceve i materiali anche se non riesce ad attaccare
 - Dopo la sconfitta, per **60 secondi** il bottone **Raccogli!** dà i materiali anche a chi non ha combattuto
 
+### Esperienza
+
+- Uccisioni e **Ricerca** danno al massimo il **120%** dell'esperienza del tuo livello (prima 110%), sempre al massimo 1 livello alla volta
+
 ### Ticket e box
 
 - I mostri danno il ticket del loro grado al **10%** (prima 5%)
-- I mostri della caccia danno anche i **Box di gilda** che il tuo Palico può trovare: il più alto all'**1%**, quello prima al 2%, i precedenti al 3%
+- I mostri della caccia danno i **Box di gilda** che il tuo Palico può trovare: il più alto **1%**, il precedente 2%, gli altri 3%
 - I **Box di gilda** contengono **2 ticket** (il leggendario 3) e anche oggetti comuni e non comuni delle spedizioni
 - Al Market si comprano al massimo **2 ticket** di grado al giorno (prima 3)
 
@@ -29,7 +33,7 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 ### Caccia
 
-- I mostri non scappano dalle 2 alle **7** (prima alle 8): alle 7 un mostro stanco riprende il timer e può scappare anche se nessuno lo attacca
+- I mostri non scappano dalle 2 alle **7** (prima 8): poi un mostro stanco riprende il timer e può scappare
 - Il **primo giorno di ogni mese** la caccia riparte dal **ciclo 1, mostro 1** (il record della Gilda resta)
 
 ### Armi
