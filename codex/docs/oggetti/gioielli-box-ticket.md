@@ -18,6 +18,23 @@ I gioielli servono soprattutto per creare **gemme** e **talismani**. Si ottengon
 
 I Box di gilda si trovano nelle [spedizioni](../spedizioni/index.md). Aprendoli (`/apri box` o 🎁 **Apri box** nel pannello **Posta una missione**) si ottengono **2 ticket mostri** del loro grado (il Box leggendario **3**), **2 oggetti comuni e 1 non comune** a caso tra quelli delle spedizioni dove si trova quel box, con le loro quantità, e a volte un [talismano casuale](../talismani/index.md#dai-box-di-gilda). I box non si possono vendere.
 
+### Dai mostri della caccia
+
+Chi colpisce un mostro della caccia che viene ucciso (non dalle missioni) può trovare anche un box. Conta il **tuo livello**, non quello del mostro: si tira per ogni box che il tuo Palico può già trovare in spedizione, uno per uno. Il box più alto che hai sbloccato esce all'**1%**, quello prima al **2%**, tutti gli altri al **3%**.
+
+| Livello | Box possibili |
+|---|---|
+| 1 | bronzo 1% |
+| 35 | argento 1%, bronzo 2% |
+| 90 | oro 1%, argento 2%, bronzo 3% |
+| 150 | platino 1%, oro 2%, argento e bronzo 3% |
+| 180 | diamante 1%, platino 2%, oro, argento e bronzo 3% |
+| 200 | leggendario 1%, diamante 2%, gli altri 3% |
+
+*Il livello è quello che sblocca il luogo di spedizione dove si trova il box.*
+
+### Dove si trovano
+
 | Box | Contiene | Spedizioni |
 |---|---|---|
 | Box di gilda bronzo | 2 Ticket mostri 1-20 | [Foresta e Colline](../spedizioni/index.md#foresta-e-colline), [Palude](../spedizioni/index.md#palude) |

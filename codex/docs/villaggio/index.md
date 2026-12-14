@@ -23,7 +23,7 @@ Il villaggio è della **gilda**: i cacciatori lo fanno crescere **donando materi
 
 Dal menu `/villaggio` → **Calderone (scambia materiali)** il [Calderone](#calderone) trasforma **10 materiali di un mostro** in **5 materiali della stessa rarità** (comune, non comune o raro) **di un altro mostro**. Il materiale che dai può essere di qualunque mostro; quello che ricevi è dei mostri **1-20** al livello 1 del Calderone, **1-40** al 2, **1-60** al 3, **1-80** al 4 e **1-100** al 5.
 
-Scegli rarità e gruppo del materiale da dare, il materiale, poi il gruppo di mostri e il materiale da avere: **Trasforma (10 → 5)** fa uno scambio, **Trasforma tutto** usa tutti quelli che hai.
+Scegli rarità e gruppo del materiale da dare, il materiale, poi il gruppo di mostri e il materiale da avere, e premi **Trasforma (10 → 5)**. Ogni cacciatore può fare **uno scambio ogni 3 ore**: finché non passano, il bottone è disattivato e il menu dice quando potrai rifarlo.
 
 ## Mensa ed Elezione
 

@@ -1118,7 +1118,15 @@ s = ["# Gioielli, box e ticket", "",
      "## Box di gilda", "",
      "I Box di gilda si trovano nelle [spedizioni](../spedizioni/index.md). Aprendoli (`/apri box` o 🎁 **Apri box** nel pannello **Posta una missione**) si ottengono "
      "**2 ticket mostri** del loro grado (il Box leggendario **3**), **2 oggetti comuni e 1 non comune** a caso tra quelli delle spedizioni dove si trova quel box, "
-     "con le loro quantità, e a volte un [talismano casuale](../talismani/index.md#dai-box-di-gilda). I box non si possono vendere.", ""]
+     "con le loro quantità, e a volte un [talismano casuale](../talismani/index.md#dai-box-di-gilda). I box non si possono vendere.", "",
+     "### Dai mostri della caccia", "",
+     "Chi colpisce un mostro della caccia che viene ucciso (non dalle missioni) può trovare anche un box. Conta il **tuo livello**, non quello del mostro: "
+     "si tira per ogni box che il tuo Palico può già trovare in spedizione, uno per uno. Il box più alto che hai sbloccato esce all'**1%**, quello prima al **2%**, tutti gli altri al **3%**.", "",
+     table(["Livello", "Box possibili"], [("1", "bronzo 1%"), ("35", "argento 1%, bronzo 2%"), ("90", "oro 1%, argento 2%, bronzo 3%"),
+                                          ("150", "platino 1%, oro 2%, argento e bronzo 3%"), ("180", "diamante 1%, platino 2%, oro, argento e bronzo 3%"),
+                                          ("200", "leggendario 1%, diamante 2%, gli altri 3%")]), "",
+     "*Il livello è quello che sblocca il luogo di spedizione dove si trova il box.*", "",
+     "### Dove si trovano", ""]
 righe = []
 for o in box:
     m = re.search(r"contiene (\d) (Ticket mostri \d+-\d+)", o["fonte"] or "")
@@ -1254,7 +1262,8 @@ s = ["# Villaggio", "",
      "Dal menu `/villaggio` → **Calderone (scambia materiali)** il [Calderone](#calderone) trasforma **10 materiali di un mostro** in **5 materiali della stessa rarità** "
      "(comune, non comune o raro) **di un altro mostro**. Il materiale che dai può essere di qualunque mostro; quello che ricevi è dei mostri **1-20** al livello 1 del Calderone, "
      "**1-40** al 2, **1-60** al 3, **1-80** al 4 e **1-100** al 5.", "",
-     "Scegli rarità e gruppo del materiale da dare, il materiale, poi il gruppo di mostri e il materiale da avere: **Trasforma (10 → 5)** fa uno scambio, **Trasforma tutto** usa tutti quelli che hai.", "",
+     "Scegli rarità e gruppo del materiale da dare, il materiale, poi il gruppo di mostri e il materiale da avere, e premi **Trasforma (10 → 5)**. "
+     "Ogni cacciatore può fare **uno scambio ogni 3 ore**: finché non passano, il bottone è disattivato e il menu dice quando potrai rifarlo.", "",
      "## Mensa ed Elezione", "",
      "Dal menu `/villaggio` la Gilda può far **salire** o **scendere** la caccia di un ciclo. Non sono edifici: non hanno livelli né materiali. "
      "Usano il **ticket sfida del ciclo in corso**: I nei cicli 1-2, II nei 3-5, III nei 6-9, IV nei 10-14, V dal 15 (vedi [ticket sfida](../oggetti/gioielli-box-ticket.md#ticket-sfida)).", "",

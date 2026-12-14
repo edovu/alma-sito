@@ -15,13 +15,14 @@ Le note delle ultime versioni del bot, dalla più recente.
 ### Ticket e box
 
 - I mostri danno il ticket del loro grado al **10%** (prima 5%)
+- I mostri della caccia danno anche i **Box di gilda** che il tuo Palico può trovare: il più alto all'**1%**, quello prima al 2%, i precedenti al 3%
 - I **Box di gilda** contengono **2 ticket** (il leggendario 3) e anche oggetti comuni e non comuni delle spedizioni
 - Al Market si comprano al massimo **2 ticket** di grado al giorno (prima 3)
 
 ### Villaggio
 
 - Nuovo edificio: il **Calderone** (livelli 1-5). Ogni **33 mostri** dà a tutti materiali di mostro casuali, uno per livello
-- Con il Calderone puoi trasformare **10** materiali di un mostro in **5** della stessa rarità di un altro mostro: al livello 1 dei mostri 1-20, al 2 fino al 40 e così via
+- Con il Calderone puoi trasformare **10** materiali di un mostro in **5** della stessa rarità di un altro mostro, una volta ogni **3 ore**: al livello 1 dei mostri 1-20, al 2 fino al 40 e così via
 - **Miniera** e **Fattoria** danno **3 oggetti** diversi a ogni consegna, ognuno nella quantità di prima
 - L'**Elezione** dura **15 minuti** (prima 1 ora)
 - Le **spedizioni** portano più oggetti: comuni 2-5, non comuni 2-4, rari 1-2
