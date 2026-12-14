@@ -6,7 +6,7 @@ I gioielli servono soprattutto per creare **gemme** e **talismani**. Si ottengon
 
 | Oggetto | Dal livello | Dove si trova | Serve per | Vendita |
 |---|---|---|---|---|
-| Spazzatura | 1 | Spedizione: Foresta e Colli | edifici del villaggio (10) | 37 |
+| Spazzatura | 1 | Spedizione: [Foresta e Colline](../spedizioni/index.md#foresta-e-colline) | edifici del villaggio (10) | 37 |
 | Stoffa sinistra | 150 | Spedizione: [Torre antica](../spedizioni/index.md#torre-antica), [Santuario celeste](../spedizioni/index.md#santuario-celeste) | — | 260 |
 | Gioiello suiko | 60 | Spedizione: [Giungla](../spedizioni/index.md#giungla), [Picchi innevati](../spedizioni/index.md#picchi-innevati)<br>[Market](../mercato/index.md#gioielli): 15.000 zenny, dal livello 60 | gemme (21), talismani (1) | 370 |
 | Gioiello akito | 120 | Spedizione: [Giungla](../spedizioni/index.md#giungla), [Picchi innevati](../spedizioni/index.md#picchi-innevati), [Vulcano](../spedizioni/index.md#vulcano), [Torre antica](../spedizioni/index.md#torre-antica)<br>[Market](../mercato/index.md#gioielli): 35.000 zenny, dal livello 120 | gemme (29) | 870 |
@@ -20,7 +20,7 @@ I Box di gilda si trovano nelle [spedizioni](../spedizioni/index.md). Aprendoli 
 
 | Box | Contiene | Spedizioni |
 |---|---|---|
-| Box di gilda bronzo | 2 Ticket mostri 1-20 | Foresta e Colli, Paludi |
+| Box di gilda bronzo | 2 Ticket mostri 1-20 | [Foresta e Colline](../spedizioni/index.md#foresta-e-colline), [Palude](../spedizioni/index.md#palude) |
 | Box di gilda argento | 2 Ticket mostri 21-40 | [Deserto](../spedizioni/index.md#deserto), [Giungla](../spedizioni/index.md#giungla) |
 | Box di gilda oro | 2 Ticket mostri 41-60 | [Picchi innevati](../spedizioni/index.md#picchi-innevati), [Vulcano](../spedizioni/index.md#vulcano) |
 | Box di gilda platino | 2 Ticket mostri 61-80 | [Torre antica](../spedizioni/index.md#torre-antica) |
