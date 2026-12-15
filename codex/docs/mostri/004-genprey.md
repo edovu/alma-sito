@@ -7,15 +7,15 @@
 | | |
 |---|---|
 | Grado | 4 su 100 |
-| Livello consigliato | 4 (ciclo 1) |
-| Vita al ciclo 1 | 157 |
+| Livello consigliato | 6 (ciclo 1) |
+| Vita al ciclo 1 | 197 |
 | Materiali | Scaglia<br>Zanna<br>Sacca paralitica |
 | Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Pezzi Genprey](../armature/pezzi-genprey.md) |
 
 </div>
 
-Il **Genprey** è il mostro di **grado 4** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 4; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+Il **Genprey** è il mostro di **grado 4** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 6; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -33,26 +33,16 @@ Il **Genprey** è il mostro di **grado 4** su 100 della caccia. Al primo ciclo �
 
 | Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
 |---|---|---|---|---|---|---|
-| 1 | 157 | 9 | 69 | 72 | 54 | 4 |
-| 2 | 2.504 | 82 | 915 | 4.248 | 3.186 | 83 |
-| 3 | 10.854 | 211 | 1.380 | 10.518 | 7.888 | 150 |
-| 4 | 21.878 | 378 | 1.764 | 18.007 | 13.506 | 206 |
-| 5 | 41.029 | 580 | 2.048 | 26.426 | 19.820 | 254 |
-| 6 | 72.641 | 868 | 2.317 | 35.614 | 26.710 | 295 |
-| 7 | 119.348 | 1.325 | 2.499 | 45.465 | 34.099 | 329 |
-| 8 | 194.356 | 2.014 | 2.680 | 55.907 | 41.930 | 358 |
-| 9 | 300.435 | 2.919 | 2.858 | 66.883 | 50.162 | 383 |
-| 10 | 413.936 | 4.022 | 2.979 | 78.348 | 58.761 | 404 |
-| 11 | 581.574 | 5.317 | 3.074 | 90.267 | 67.700 | 421 |
-| 12 | 743.551 | 6.799 | 3.182 | 102.608 | 76.956 | 436 |
-| 13 | 978.915 | 8.454 | 3.241 | 115.348 | 86.511 | 449 |
-| 14 | 1.189.352 | 10.270 | 3.318 | 128.464 | 96.348 | 460 |
-| 15 | 1.417.425 | 12.240 | 3.383 | 141.937 | 106.453 | 469 |
-| 16 | 1.754.949 | 14.357 | 3.408 | 155.751 | 116.813 | 476 |
-| 17 | 2.258.389 | 18.475 | 3.454 | 169.890 | 127.417 | 483 |
-| 18 | 2.963.483 | 24.186 | 3.492 | 184.341 | 138.255 | 488 |
-| 19 | 7.045.113 | 27.978 | 3.525 | 199.092 | 149.319 | 493 |
-| 20 | 11.531.389 | 31.445 | 3.553 | 214.132 | 160.599 | 497 |
+| 1 | 197 | 11 | 113 | 131 | 98 | 6 |
+| 2 | 12.191 | 237 | 1.587 | 10.727 | 8.045 | 151 |
+| 3 | 45.659 | 646 | 2.368 | 20.513 | 20.018 | 255 |
+| 4 | 132.966 | 1.476 | 2.882 | 32.483 | 34.328 | 330 |
+| 5 | 333.900 | 3.243 | 3.287 | 43.752 | 50.415 | 383 |
+| 6 | 646.440 | 5.910 | 3.541 | 53.704 | 68.064 | 422 |
+| 7 | 1.085.677 | 9.375 | 3.732 | 61.750 | 86.899 | 449 |
+| 8 | 1.569.590 | 13.554 | 3.893 | 67.554 | 106.863 | 469 |
+| 9 | 2.513.925 | 20.566 | 3.973 | 70.792 | 127.846 | 483 |
+| 10 | 8.013.017 | 30.925 | 4.056 | 71.183 | 149.766 | 493 |
 
 ## Vedi anche
 

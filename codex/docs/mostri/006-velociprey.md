@@ -7,15 +7,15 @@
 | | |
 |---|---|
 | Grado | 6 su 100 |
-| Livello consigliato | 5 (ciclo 1) |
-| Vita al ciclo 1 | 186 |
+| Livello consigliato | 10 (ciclo 1) |
+| Vita al ciclo 1 | 242 |
 | Materiali | Scaglia<br>Pelle<br>Artiglio |
 | Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Pezzi Velociprey](../armature/pezzi-velociprey.md) |
 
 </div>
 
-Il **Velociprey** è il mostro di **grado 6** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 5; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+Il **Velociprey** è il mostro di **grado 6** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 10; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -37,26 +37,16 @@ Il **Velociprey** è il mostro di **grado 6** su 100 della caccia. Al primo cicl
 
 | Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
 |---|---|---|---|---|---|---|
-| 1 | 186 | 10 | 89 | 110 | 82 | 5 |
-| 2 | 2.564 | 83 | 930 | 4.358 | 3.268 | 84 |
-| 3 | 11.007 | 214 | 1.380 | 10.657 | 7.993 | 151 |
-| 4 | 24.548 | 381 | 1.764 | 18.167 | 13.626 | 207 |
-| 5 | 41.348 | 584 | 2.055 | 26.603 | 19.952 | 255 |
-| 6 | 73.250 | 876 | 2.317 | 35.804 | 26.853 | 295 |
-| 7 | 120.365 | 1.337 | 2.504 | 45.669 | 34.251 | 330 |
-| 8 | 195.916 | 2.030 | 2.684 | 56.122 | 42.091 | 359 |
-| 9 | 302.507 | 2.939 | 2.858 | 67.108 | 50.331 | 383 |
-| 10 | 416.412 | 4.046 | 2.982 | 78.582 | 58.937 | 404 |
-| 11 | 584.619 | 5.346 | 3.076 | 90.509 | 67.882 | 422 |
-| 12 | 746.988 | 6.830 | 3.184 | 102.859 | 77.145 | 436 |
-| 13 | 982.944 | 8.488 | 3.243 | 115.607 | 86.705 | 449 |
-| 14 | 1.193.744 | 10.308 | 3.319 | 128.730 | 96.548 | 460 |
-| 15 | 1.422.159 | 12.281 | 3.384 | 142.210 | 106.658 | 469 |
-| 16 | 1.760.789 | 14.405 | 3.409 | 156.030 | 117.023 | 476 |
-| 17 | 2.271.846 | 18.585 | 3.454 | 170.176 | 127.632 | 483 |
-| 18 | 2.984.796 | 24.290 | 3.493 | 184.633 | 138.475 | 488 |
-| 19 | 7.164.705 | 28.046 | 3.526 | 199.390 | 149.542 | 493 |
-| 20 | 11.557.517 | 31.516 | 3.554 | 214.435 | 160.827 | 497 |
+| 1 | 242 | 13 | 204 | 224 | 168 | 10 |
+| 2 | 12.530 | 244 | 1.587 | 11.007 | 8.255 | 154 |
+| 3 | 46.376 | 655 | 2.384 | 20.754 | 20.284 | 257 |
+| 4 | 135.242 | 1.502 | 2.893 | 32.718 | 34.633 | 331 |
+| 5 | 338.491 | 3.288 | 3.287 | 43.966 | 50.753 | 384 |
+| 6 | 653.185 | 5.973 | 3.545 | 53.885 | 68.429 | 423 |
+| 7 | 1.094.582 | 9.451 | 3.735 | 61.889 | 87.288 | 450 |
+| 8 | 1.580.042 | 13.644 | 3.895 | 67.645 | 107.273 | 469 |
+| 9 | 2.543.973 | 20.812 | 3.976 | 70.828 | 128.276 | 483 |
+| 10 | 8.277.208 | 31.074 | 4.057 | 71.160 | 150.213 | 493 |
 
 ## Vedi anche
 

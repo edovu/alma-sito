@@ -7,15 +7,15 @@
 | | |
 |---|---|
 | Grado | 88 su 100 |
-| Livello consigliato | 71 (ciclo 1) |
-| Vita al ciclo 1 | 2.047 |
+| Livello consigliato | 131 (ciclo 1) |
+| Vita al ciclo 1 | 6.957 |
 | Materiali | Scaglia<br>Piastra<br>Gemma |
 | Ticket | [Ticket mostri 81-100](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) |
 
 </div>
 
-Il **Kushala Daora ruggine** è il mostro di **grado 88** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 71; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+Il **Kushala Daora ruggine** è il mostro di **grado 88** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 131; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -37,26 +37,16 @@ Il **Kushala Daora ruggine** è il mostro di **grado 88** su 100 della caccia. A
 
 | Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
 |---|---|---|---|---|---|---|
-| 1 | 2.047 | 67 | 792 | 3.394 | 2.545 | 71 |
-| 2 | 7.690 | 179 | 1.312 | 9.422 | 7.066 | 140 |
-| 3 | 20.186 | 349 | 1.693 | 16.741 | 12.556 | 198 |
-| 4 | 38.575 | 545 | 1.992 | 25.024 | 18.768 | 247 |
-| 5 | 62.740 | 813 | 2.273 | 34.097 | 25.572 | 289 |
-| 6 | 111.511 | 1.238 | 2.495 | 43.848 | 32.886 | 324 |
-| 7 | 182.156 | 1.888 | 2.680 | 54.199 | 40.650 | 354 |
-| 8 | 266.404 | 2.760 | 2.834 | 65.093 | 48.820 | 379 |
-| 9 | 394.418 | 3.831 | 2.956 | 76.482 | 57.362 | 400 |
-| 10 | 557.504 | 5.098 | 3.055 | 88.330 | 66.248 | 419 |
-| 11 | 716.326 | 6.550 | 3.166 | 100.606 | 75.455 | 434 |
-| 12 | 946.958 | 8.177 | 3.228 | 113.284 | 84.963 | 447 |
-| 13 | 1.154.469 | 9.969 | 3.307 | 126.341 | 94.756 | 458 |
-| 14 | 1.379.789 | 11.914 | 3.373 | 139.758 | 104.819 | 467 |
-| 15 | 1.712.054 | 14.006 | 3.400 | 153.518 | 115.139 | 475 |
-| 16 | 2.154.116 | 17.622 | 3.447 | 167.606 | 125.705 | 482 |
-| 17 | 2.851.282 | 23.326 | 3.487 | 182.008 | 136.506 | 487 |
-| 18 | 6.107.718 | 27.441 | 3.520 | 196.712 | 147.534 | 492 |
-| 19 | 11.245.099 | 30.877 | 3.549 | 211.706 | 158.780 | 496 |
-| 20 | 13.319.131 | 34.504 | 3.572 | 226.981 | 170.236 | 500 |
+| 1 | 6.957 | 162 | 1.237 | 8.555 | 6.416 | 131 |
+| 2 | 40.305 | 569 | 2.241 | 18.593 | 17.925 | 241 |
+| 3 | 107.787 | 1.289 | 2.838 | 30.595 | 31.909 | 320 |
+| 4 | 279.808 | 2.899 | 3.234 | 42.026 | 47.736 | 376 |
+| 5 | 592.166 | 5.415 | 3.495 | 52.187 | 65.074 | 416 |
+| 6 | 1.015.639 | 8.770 | 3.703 | 60.604 | 83.807 | 445 |
+| 7 | 1.487.030 | 12.841 | 3.871 | 66.790 | 103.597 | 466 |
+| 8 | 2.288.567 | 18.723 | 3.957 | 70.458 | 124.424 | 481 |
+| 9 | 5.988.043 | 29.745 | 4.045 | 71.322 | 146.199 | 492 |
+| 10 | 13.738.801 | 37.465 | 4.107 | 69.129 | 168.850 | 499 |
 
 ## Vedi anche
 

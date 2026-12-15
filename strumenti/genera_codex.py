@@ -265,17 +265,11 @@ write("spedizioni/index.md", "\n".join(s))
 
 # ---------------------------------------------------------------- mostri
 def prob_materiali(ciclo):
-    """dal bot 0.10.5 (alma/balance.py material_chances): % di comune, non comune, raro; oltre 100 = più uscite, max 300"""
+    """dal bot 0.11 (alma/balance.py material_chances): % di comune, non comune, raro; oltre 100 = +2 pezzi, max 200"""
     m1 = 100 + 20 * (ciclo - 1)
-    m2 = {2: 15, 3: 35, 4: 55, 5: 80}.get(ciclo, 0) if ciclo < 6 else 100 + 20 * (ciclo - 6)
-    m3, passo = (5, 0) if ciclo >= 5 else (0, 0)
-    for _ in range(6, ciclo + 1):
-        if m3 >= 100:
-            m3 += 20
-        else:
-            m3 = min(100, m3 + (10 if passo % 2 == 0 else 5))
-            passo += 1
-    return tuple(min(x, 300) for x in (m1, m2, m3))
+    m2 = 100 + 20 * (ciclo - 4) if ciclo >= 4 else {2: 30, 3: 60}.get(ciclo, 0)
+    m3 = {5: 5, 6: 30, 7: 35, 8: 60, 9: 65, 10: 100}.get(ciclo, 0)
+    return tuple(min(x, 200) for x in (m1, m2, m3))
 
 
 def pct_mat(x):
@@ -283,32 +277,33 @@ def pct_mat(x):
         return "—"
     if x <= 100:
         return f"{x}%"
-    return f"{x}% ({x // 100} {'sicuri' if x >= 200 else 'sicuro'}" + (f" + {x % 100}%" if x % 100 else "") + ")"
+    return f"{x}% (sicuro + {x - 100}% di 2 pezzi in più)" if x < 200 else "200% (sicuro + 2 pezzi in più)"
 
 
 TS_PCT = "1% ogni 4 gradi del mostro: 1% dai mostri 1-4, 2% dai mostri 5-8… fino al 25% dal mostro 97"
 s = ["# Mostri", "",
      f"Il gioco ha **{len(MOSTRI)} mostri**, in ordine di grado (dal più facile al più difficile). "
      f"Una volta battuti tutti si passa al **ciclo** successivo: gli stessi mostri tornano più forti, "
-     f"danno più esperienza e lasciano materiali più rari. I cicli sono **20**. "
-     f"Dal **ciclo 3** in poi i mostri hanno in più il **10% di vita** e il **5% di difesa** (l'attacco no): le tabelle lo comprendono già. "
+     f"danno più esperienza e lasciano materiali più rari. I cicli sono **10** (1000 mostri in tutto): dopo il ciclo 10 si ripete il 10. "
+     f"Dal **mostro 101** (cioè dal ciclo 2) i mostri hanno vita **×1,21**, difesa **×1,155** e attacco **×1,15**: le tabelle lo comprendono già. "
+     f"Ogni mostro ha un **livello consigliato** (nella sua pagina, per ogni ciclo), che conta anche per l'[esperienza](../profilo/index.md#esperienza-e-livelli). "
      f"La [Mensa e l'Elezione](../villaggio/index.md#mensa-ed-elezione) del Villaggio fanno salire o scendere la caccia di un ciclo.", "",
      "## Rarità dei materiali per ciclo", "",
      "Ogni mostro ha tre materiali: uno comune, uno non comune e uno raro. Quando il mostro muore, per chi l'ha colpito "
      "**ogni materiale si tira a parte**, con la probabilità della tabella.", "",
-     "- **Oltre il 100%** il materiale esce più volte: ogni 100% è un'uscita sicura e il resto è la probabilità di un'uscita in più "
-     "(120% = 1 sicura + 20% di una seconda). Il massimo è **300%**, cioè 3 uscite.",
+     "- **Oltre il 100%** il materiale esce sicuro e il resto è la probabilità di avere **2 pezzi in più** "
+     "(120% = sicuro + 20% di 2 pezzi in più). Il massimo è **200%**.",
      "- **Quantità di ogni uscita:** 1-3 pezzi (+1 ogni 100 livelli, di più con [Fortuna](../abilita/fortuna.md)), e ogni pezzo vale quanto il ciclo.",
      "- [Benedizione](../abilita/benedizione.md): se un materiale non esce, il tiro si ritenta una volta.",
-     "- Il sacco abbandonato e la [parte recisa](../guida/03-stati-e-danni.md#parti-del-mostro) danno invece un solo materiale, scelto come prima della 0.10.5.", "",
+     "- Il sacco abbandonato e la [parte recisa](../guida/03-stati-e-danni.md#parti-del-mostro) danno invece un solo materiale: nei primi cicli quasi sempre il comune, nei cicli alti più spesso il non comune e il raro.", "",
      table(["Ciclo", "Comune", "Non comune", "Raro"],
-           [(c, *(pct_mat(x) for x in prob_materiali(c))) for c in range(1, 21)]),
+           [(c, *(pct_mat(x) for x in prob_materiali(c))) for c in range(1, 11)]),
      "",
      "## Ticket sfida", "",
      f"Ogni mostro della caccia sconfitto può dare un ticket sfida a chi l'ha colpito ({TS_PCT}). Quale ticket esce dipende dal ciclo:", ""]
 grp = collections.OrderedDict()
 for r in ticket_sfida:
-    k = f"{r['ciclo_da']}–{r['ciclo_a']}" if r["ciclo_a"] else f"{r['ciclo_da']} e oltre"
+    k = (str(r["ciclo_da"]) if r["ciclo_a"] == r["ciclo_da"] else f"{r['ciclo_da']}–{r['ciclo_a']}") if r["ciclo_a"] else f"{r['ciclo_da']} e oltre"
     grp.setdefault(k, []).append(f"{r['ticket']} ({pct(r['quota_%'])})")
 s += [table(["Cicli", "Ticket possibili"], [(k, ", ".join(v)) for k, v in grp.items()]), "",
       "## Elenco dei mostri", "",
@@ -1165,7 +1160,7 @@ s = ["# Consumabili", "",
      "Il prezzo **cresce con il livello del cacciatore**. Prezzi in zenny:", "",
      table(["Oggetto"] + [f"L{l}" for l in LIVP], [(r[1], *[num(r[8 + i]) for i in range(len(LIVP))]) for r in CONSUMABILI if r[8] is not None]), "",
      *[f"La **{r[1]}** ha un prezzo diverso: dipende dal **ciclo della caccia**, non dal livello: "
-       "5.000 × (4 × ciclo − 1) zenny (ciclo 1: 15.000, ciclo 2: 35.000, ciclo 5: 95.000)." for r in CONSUMABILI if r[8] is None]]
+       "5.000 × (8 × ciclo − 5) zenny (ciclo 1: 15.000, ciclo 2: 55.000, ciclo 3: 95.000)." for r in CONSUMABILI if r[8] is None]]
 write("oggetti/consumabili.md", "\n".join(s))
 
 # --- mercato
@@ -1266,9 +1261,9 @@ s = ["# Villaggio", "",
      "Ogni cacciatore può fare **uno scambio ogni 3 ore**: finché non passano, il bottone è disattivato e il menu dice quando potrai rifarlo.", "",
      "## Mensa ed Elezione", "",
      "Dal menu `/villaggio` la Gilda può far **salire** o **scendere** la caccia di un ciclo. Non sono edifici: non hanno livelli né materiali. "
-     "Usano il **ticket sfida del ciclo in corso**: I nei cicli 1-2, II nei 3-5, III nei 6-9, IV nei 10-14, V dal 15 (vedi [ticket sfida](../oggetti/gioielli-box-ticket.md#ticket-sfida)).", "",
+     "Usano il **ticket sfida del ciclo in corso**: I nel ciclo 1, II nei cicli 2-3, III nei 4-5, IV nei 6-7, V dall'8 (vedi [ticket sfida](../oggetti/gioielli-box-ticket.md#ticket-sfida)).", "",
      "- **Mensa**: ognuno dona quanti ticket vuole. Ogni **5 ticket** donati, dal mostro successivo la caccia passa al **mostro 1 del ciclo sopra** "
-     "(dal mostro 50 del ciclo 2 al mostro 1 del ciclo 3), mai oltre il ciclo del record della Gilda né oltre il ciclo 20. "
+     "(dal mostro 50 del ciclo 2 al mostro 1 del ciclo 3), mai oltre il ciclo del record della Gilda né oltre il ciclo 10. "
      "Se la caccia finisce in un ciclo che vuole un altro tipo di ticket, i ticket donati tornano a chi li aveva dati.",
      "- **Elezione**: dal ciclo 2, con **1 ticket** sfida del ciclo indici un voto (uno alla volta). Nel canale della caccia si vota per **15 minuti**: "
      "🟢 per scendere di un ciclo, 🔴 per restare. Vince la maggioranza; con un pareggio o nessun voto si resta. "
@@ -1378,9 +1373,13 @@ Ogni attacco costa 1 stamina, qualunque sia l'arma; il primo attacco con un'arma
 
 - **In caccia**, ogni colpo dà esperienza in base al **tuo attacco** e all'**attacco dell'arma**: classe dell'arma, abilità e critici non contano, così a pari livello e arma ogni classe dà la stessa esperienza.
 - **Quando il mostro muore**, tutti quelli che l'hanno colpito ricevono l'esperienza dell'uccisione, la stessa per tutti. Se qualcuno ha rotto la [testa](../guida/03-stati-e-danni.md#parti-del-mostro), il bonus si aggiunge dopo.
+- **Livello del mostro:** ogni mostro ha un livello, il **livello consigliato** della sua pagina (diverso per ogni ciclo). Vale per i colpi, l'uccisione e la Ricerca:
+    - se sei **sopra** il mostro, prendi tutta l'esperienza fino a **10 livelli** sopra (o il 10% del suo livello, se è di più); poi cala, fino al **10%** dopo altri 20 livelli (o il 20%, se è di più). Esempio con un mostro di livello 100: tutto fino al 110, poi cala fino al 10% al 130;
+    - se sei **sotto** il mostro, prendi al massimo l'esperienza dell'ultimo mostro con livello consigliato fino al tuo livello ×1,2.
 - **Limite dell'uccisione:** ogni uccisione e ogni Ricerca danno l'esperienza del mostro, ma **al massimo il 120%** di quella che serve per passare dal tuo livello al successivo (al livello 1 servono 164 punti, quindi al massimo 197), e fanno salire **al massimo di 1 livello**: l'esperienza in più si perde e ti fermi appena prima del livello successivo. L'esperienza dei singoli colpi non ha questo limite.
 - Il bottone **Ricerca**, al posto dell'attacco, dà l'esperienza dell'uccisione più quella di 2 colpi di stamina (con lo stesso limite: al massimo il 120% del tuo livello e 1 livello).
 - {ab_link(54)} aumenta l'esperienza guadagnata.
+- Dal livello **100** per salire di livello serve più esperienza: +15% al 100, che cresce fino a +75% al livello 499 (sono già nella [tabella dei livelli](livelli.md)).
 - Il livello massimo è {MAXLV}.
 
 Alcune tappe (tutti i livelli nella [tabella dei livelli](livelli.md)):
@@ -1441,7 +1440,7 @@ GLOSSARIO = {  # termine: (definizione, link dalla cartella docs)
     "Affinità": ("probabilità in % che un colpo sia critico; può essere negativa (vedi Critico)", "guida/03-stati-e-danni.md#come-si-calcola-un-colpo"),
     "Box di gilda": ("scatola con ticket mostri, oggetti delle spedizioni e a volte un talismano; si apre con `/apri box`", "oggetti/gioielli-box-ticket.md#box-di-gilda"),
     "Caccia": ("il mostro di turno nel canale: tutti lo attaccano insieme finché muore o scappa", "guida/01-come-si-gioca.md"),
-    "Ciclo": ("dopo il mostro 100 la caccia passa al ciclo successivo e riparte dal mostro 1, più forte e con bottino migliore (fino al ciclo 20)", "mostri/index.md"),
+    "Ciclo": ("dopo il mostro 100 la caccia passa al ciclo successivo e riparte dal mostro 1, più forte e con bottino migliore (fino al ciclo 10, che poi si ripete)", "mostri/index.md"),
     "Combo": ("la sequenza di colpi propria di ogni classe d'arma, con moltiplicatori ed effetti", "armi/index.md"),
     "Contrattacco": ("il danno che il mostro ti fa dopo ogni tuo attacco", "guida/03-stati-e-danni.md#il-contrattacco"),
     "Critico": ("colpo che fa più danni del normale; la probabilità è l'affinità", "guida/03-stati-e-danni.md#come-si-calcola-un-colpo"),

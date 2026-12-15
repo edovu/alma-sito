@@ -7,15 +7,15 @@
 | | |
 |---|---|
 | Grado | 52 su 100 |
-| Livello consigliato | 43 (ciclo 1) |
-| Vita al ciclo 1 | 928 |
+| Livello consigliato | 82 (ciclo 1) |
+| Vita al ciclo 1 | 2.474 |
 | Materiali | Guscio<br>Corazza<br>Gemma |
 | Ticket | [Ticket mostri 41-60](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) |
 
 </div>
 
-Il **Daimyo Hermitaur prugna** è il mostro di **grado 52** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 43; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+Il **Daimyo Hermitaur prugna** è il mostro di **grado 52** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 82; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -33,26 +33,16 @@ Il **Daimyo Hermitaur prugna** è il mostro di **grado 52** su 100 della caccia.
 
 | Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
 |---|---|---|---|---|---|---|
-| 1 | 928 | 38 | 564 | 1.678 | 1.259 | 43 |
-| 2 | 4.915 | 133 | 1.167 | 7.076 | 5.307 | 116 |
-| 3 | 16.577 | 287 | 1.580 | 13.983 | 10.487 | 178 |
-| 4 | 30.280 | 470 | 1.906 | 21.944 | 16.458 | 230 |
-| 5 | 54.138 | 701 | 2.163 | 30.747 | 23.061 | 274 |
-| 6 | 88.888 | 1.063 | 2.409 | 40.265 | 30.198 | 312 |
-| 7 | 146.241 | 1.623 | 2.608 | 50.408 | 37.806 | 344 |
-| 8 | 233.874 | 2.423 | 2.771 | 61.112 | 45.834 | 370 |
-| 9 | 352.386 | 3.423 | 2.903 | 72.328 | 54.246 | 393 |
-| 10 | 505.264 | 4.620 | 3.035 | 84.014 | 63.011 | 412 |
-| 11 | 656.873 | 6.006 | 3.128 | 96.139 | 72.105 | 429 |
-| 12 | 876.841 | 7.572 | 3.220 | 108.675 | 81.506 | 442 |
-| 13 | 1.077.655 | 9.306 | 3.280 | 121.598 | 91.199 | 454 |
-| 14 | 1.296.690 | 11.197 | 3.350 | 134.888 | 101.166 | 464 |
-| 15 | 1.618.040 | 13.236 | 3.396 | 148.526 | 111.395 | 472 |
-| 16 | 1.947.837 | 15.935 | 3.431 | 162.498 | 121.873 | 479 |
-| 17 | 2.596.948 | 21.245 | 3.473 | 176.788 | 132.591 | 485 |
-| 18 | 4.284.312 | 26.248 | 3.509 | 191.384 | 143.538 | 491 |
-| 19 | 9.810.702 | 29.619 | 3.539 | 206.275 | 154.707 | 495 |
-| 20 | 12.166.237 | 33.176 | 3.565 | 221.451 | 166.088 | 498 |
+| 1 | 2.474 | 81 | 908 | 4.193 | 3.145 | 82 |
+| 2 | 23.947 | 413 | 2.024 | 14.327 | 13.446 | 206 |
+| 3 | 73.452 | 952 | 2.665 | 26.294 | 26.639 | 294 |
+| 4 | 212.937 | 2.206 | 3.082 | 38.026 | 41.850 | 358 |
+| 5 | 453.971 | 4.410 | 3.424 | 48.710 | 58.673 | 403 |
+| 6 | 817.906 | 7.479 | 3.659 | 57.823 | 76.956 | 436 |
+| 7 | 1.308.287 | 11.297 | 3.816 | 64.837 | 96.348 | 460 |
+| 8 | 1.930.444 | 15.792 | 3.919 | 69.447 | 116.813 | 476 |
+| 9 | 3.259.831 | 26.604 | 4.016 | 71.351 | 138.255 | 488 |
+| 10 | 12.684.528 | 34.590 | 4.086 | 70.286 | 160.599 | 497 |
 
 ## Vedi anche
 

@@ -32,9 +32,13 @@ Ogni attacco costa 1 stamina, qualunque sia l'arma; il primo attacco con un'arma
 
 - **In caccia**, ogni colpo dà esperienza in base al **tuo attacco** e all'**attacco dell'arma**: classe dell'arma, abilità e critici non contano, così a pari livello e arma ogni classe dà la stessa esperienza.
 - **Quando il mostro muore**, tutti quelli che l'hanno colpito ricevono l'esperienza dell'uccisione, la stessa per tutti. Se qualcuno ha rotto la [testa](../guida/03-stati-e-danni.md#parti-del-mostro), il bonus si aggiunge dopo.
+- **Livello del mostro:** ogni mostro ha un livello, il **livello consigliato** della sua pagina (diverso per ogni ciclo). Vale per i colpi, l'uccisione e la Ricerca:
+    - se sei **sopra** il mostro, prendi tutta l'esperienza fino a **10 livelli** sopra (o il 10% del suo livello, se è di più); poi cala, fino al **10%** dopo altri 20 livelli (o il 20%, se è di più). Esempio con un mostro di livello 100: tutto fino al 110, poi cala fino al 10% al 130;
+    - se sei **sotto** il mostro, prendi al massimo l'esperienza dell'ultimo mostro con livello consigliato fino al tuo livello ×1,2.
 - **Limite dell'uccisione:** ogni uccisione e ogni Ricerca danno l'esperienza del mostro, ma **al massimo il 120%** di quella che serve per passare dal tuo livello al successivo (al livello 1 servono 164 punti, quindi al massimo 197), e fanno salire **al massimo di 1 livello**: l'esperienza in più si perde e ti fermi appena prima del livello successivo. L'esperienza dei singoli colpi non ha questo limite.
 - Il bottone **Ricerca**, al posto dell'attacco, dà l'esperienza dell'uccisione più quella di 2 colpi di stamina (con lo stesso limite: al massimo il 120% del tuo livello e 1 livello).
 - [Saggezza](../abilita/saggezza.md) aumenta l'esperienza guadagnata.
+- Dal livello **100** per salire di livello serve più esperienza: +15% al 100, che cresce fino a +75% al livello 499 (sono già nella [tabella dei livelli](livelli.md)).
 - Il livello massimo è 500.
 
 Alcune tappe (tutti i livelli nella [tabella dei livelli](livelli.md)):
@@ -53,13 +57,13 @@ Alcune tappe (tutti i livelli nella [tabella dei livelli](livelli.md)):
 | 50 | 128.581 | 51 | 1.100 | 4 |
 | 75 | 354.114 | 80 | 1.600 | 5 |
 | 100 | 744.306 | 115 | 2.100 | 6 |
-| 150 | 2.209.480 | 201 | 3.100 | 8 |
-| 200 | 5.114.700 | 310 | 4.100 | 9 |
-| 250 | 10.321.431 | 441 | 5.100 | 11 |
-| 300 | 21.214.243 | 649 | 6.100 | 13 |
-| 350 | 92.325.745 | 1.094 | 7.100 | 14 |
-| 400 | 371.049.764 | 1.953 | 8.100 | 16 |
-| 450 | 1.053.821.181 | 3.404 | 9.100 | 18 |
-| 500 | 3.955.355.036 | 5.819 | 10.100 | 20 |
+| 150 | 2.489.912 | 201 | 3.100 | 8 |
+| 200 | 6.167.759 | 310 | 4.100 | 9 |
+| 250 | 13.148.643 | 441 | 5.100 | 11 |
+| 300 | 28.612.243 | 649 | 6.100 | 13 |
+| 350 | 135.194.560 | 1.094 | 7.100 | 14 |
+| 400 | 572.437.237 | 1.953 | 8.100 | 16 |
+| 450 | 1.694.931.332 | 3.404 | 9.100 | 18 |
+| 500 | 6.700.364.171 | 5.819 | 10.100 | 20 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

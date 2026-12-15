@@ -118,12 +118,12 @@ Ci sono **63 achievement** in **9 categorie**, 7 per categoria. Si sbloccano da 
 | Achievement | Come si sblocca | Trofeo |
 |---|---|---|
 | Secondo Giro | Partecipa all'uccisione di un mostro del ciclo 2. |  |
-| Cacciatore Esperto | Partecipa all'uccisione di un mostro del ciclo 5. |  |
-| Domatore di Draghi | Partecipa all'uccisione di un mostro del ciclo 8. |  |
-| Cacciatore Anziano | Partecipa all'uccisione di un mostro del ciclo 12. |  |
-| Leggenda Vivente | Partecipa all'uccisione di un mostro del ciclo 15. |  |
-| Ammazzadraghi | Partecipa all'uccisione di un mostro del ciclo 18. |  |
-| Ultimo Cacciatore | Partecipa all'uccisione di un mostro del ciclo 20. | :material-trophy: Ciclo Finale |
+| Cacciatore Esperto | Partecipa all'uccisione di un mostro del ciclo 3. |  |
+| Domatore di Draghi | Partecipa all'uccisione di un mostro del ciclo 4. |  |
+| Cacciatore Anziano | Partecipa all'uccisione di un mostro del ciclo 6. |  |
+| Leggenda Vivente | Partecipa all'uccisione di un mostro del ciclo 8. |  |
+| Ammazzadraghi | Partecipa all'uccisione di un mostro del ciclo 9. |  |
+| Ultimo Cacciatore | Partecipa all'uccisione di un mostro del ciclo 10. | :material-trophy: Ciclo Finale |
 
 ## Trofei
 
@@ -139,6 +139,6 @@ I trofei sono i riconoscimenti più difficili: si ottengono completando l'ultimo
 | :material-trophy: Signore della Caccia | Partecipa all'uccisione di 20.000 mostri. | Uccisioni |
 | :material-trophy: Vetta del Cacciatore | Raggiungi il livello 500. | Livello |
 | :material-trophy: Cuore del Villaggio | Dona 30.000 materiali al villaggio. | Villaggio |
-| :material-trophy: Ciclo Finale | Partecipa all'uccisione di un mostro del ciclo 20. | Cicli |
+| :material-trophy: Ciclo Finale | Partecipa all'uccisione di un mostro del ciclo 10. | Cicli |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

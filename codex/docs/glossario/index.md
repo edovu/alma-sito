@@ -7,7 +7,7 @@ I termini del gioco in ordine alfabetico: clicca un termine per la pagina che lo
 | [**Affinità**](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo) | Probabilità in % che un colpo sia critico; può essere negativa (vedi Critico). |
 | [**Box di gilda**](../oggetti/gioielli-box-ticket.md#box-di-gilda) | Scatola con ticket mostri, oggetti delle spedizioni e a volte un talismano; si apre con `/apri box`. |
 | [**Caccia**](../guida/01-come-si-gioca.md) | Il mostro di turno nel canale: tutti lo attaccano insieme finché muore o scappa. |
-| [**Ciclo**](../mostri/index.md) | Dopo il mostro 100 la caccia passa al ciclo successivo e riparte dal mostro 1, più forte e con bottino migliore (fino al ciclo 20). |
+| [**Ciclo**](../mostri/index.md) | Dopo il mostro 100 la caccia passa al ciclo successivo e riparte dal mostro 1, più forte e con bottino migliore (fino al ciclo 10, che poi si ripete). |
 | [**Combinata**](../abilita/index.md) | Abilità che dà livelli di altre abilità; si sommano a quelli posseduti, fino al max di ciascuna. |
 | [**Combo**](../armi/index.md) | La sequenza di colpi propria di ogni classe d'arma, con moltiplicatori ed effetti. |
 | [**Contrattacco**](../guida/03-stati-e-danni.md#il-contrattacco) | Il danno che il mostro ti fa dopo ogni tuo attacco. |

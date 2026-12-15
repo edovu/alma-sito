@@ -7,15 +7,15 @@
 | | |
 |---|---|
 | Grado | 87 su 100 |
-| Livello consigliato | 70 (ciclo 1) |
-| Vita al ciclo 1 | 2.020 |
+| Livello consigliato | 130 (ciclo 1) |
+| Vita al ciclo 1 | 6.847 |
 | Materiali | Scaglia<br>Corazza<br>Gemma |
 | Ticket | [Ticket mostri 81-100](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Rathalos argentato](../armature/set-rathalos-argentato.md) |
 
 </div>
 
-Il **Rathalos argentato** è il mostro di **grado 87** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 70; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+Il **Rathalos argentato** è il mostro di **grado 87** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 130; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -37,26 +37,16 @@ Il **Rathalos argentato** è il mostro di **grado 87** su 100 della caccia. Al p
 
 | Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
 |---|---|---|---|---|---|---|
-| 1 | 2.020 | 66 | 784 | 3.342 | 2.507 | 70 |
-| 2 | 7.633 | 178 | 1.307 | 9.354 | 7.016 | 139 |
-| 3 | 20.083 | 346 | 1.689 | 16.663 | 12.497 | 197 |
-| 4 | 38.425 | 543 | 1.988 | 24.937 | 18.703 | 247 |
-| 5 | 62.480 | 810 | 2.270 | 34.002 | 25.502 | 288 |
-| 6 | 111.038 | 1.233 | 2.495 | 43.747 | 32.810 | 324 |
-| 7 | 181.410 | 1.880 | 2.680 | 54.093 | 40.570 | 354 |
-| 8 | 265.466 | 2.751 | 2.833 | 64.981 | 48.736 | 379 |
-| 9 | 393.215 | 3.820 | 2.955 | 76.366 | 57.275 | 400 |
-| 10 | 556.017 | 5.084 | 3.054 | 88.210 | 66.157 | 418 |
-| 11 | 714.639 | 6.534 | 3.165 | 100.482 | 75.361 | 434 |
-| 12 | 944.976 | 8.160 | 3.227 | 113.155 | 84.867 | 447 |
-| 13 | 1.152.304 | 9.951 | 3.306 | 126.209 | 94.657 | 458 |
-| 14 | 1.377.452 | 11.894 | 3.372 | 139.623 | 104.717 | 467 |
-| 15 | 1.709.413 | 13.984 | 3.399 | 153.379 | 115.034 | 475 |
-| 16 | 2.147.819 | 17.571 | 3.446 | 167.464 | 125.598 | 482 |
-| 17 | 2.844.484 | 23.270 | 3.486 | 181.862 | 136.397 | 487 |
-| 18 | 6.050.806 | 27.407 | 3.520 | 196.563 | 147.422 | 492 |
-| 19 | 11.218.992 | 30.843 | 3.549 | 211.555 | 158.666 | 496 |
-| 20 | 13.304.760 | 34.467 | 3.572 | 226.827 | 170.121 | 500 |
+| 1 | 6.847 | 159 | 1.225 | 8.423 | 6.318 | 130 |
+| 2 | 39.981 | 565 | 2.241 | 18.473 | 17.796 | 240 |
+| 3 | 106.876 | 1.277 | 2.832 | 30.476 | 31.759 | 319 |
+| 4 | 277.803 | 2.878 | 3.229 | 41.917 | 47.570 | 376 |
+| 5 | 588.954 | 5.385 | 3.493 | 52.093 | 64.894 | 416 |
+| 6 | 1.011.334 | 8.733 | 3.703 | 60.530 | 83.614 | 445 |
+| 7 | 1.481.933 | 12.796 | 3.869 | 66.740 | 103.394 | 466 |
+| 8 | 2.275.553 | 18.615 | 3.957 | 70.435 | 124.211 | 481 |
+| 9 | 5.871.325 | 29.672 | 4.043 | 71.328 | 145.977 | 492 |
+| 10 | 13.708.964 | 37.383 | 4.106 | 69.167 | 168.620 | 499 |
 
 ## Vedi anche
 

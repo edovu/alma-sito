@@ -7,15 +7,15 @@
 | | |
 |---|---|
 | Grado | 51 su 100 |
-| Livello consigliato | 42 (ciclo 1) |
-| Vita al ciclo 1 | 911 |
+| Livello consigliato | 80 (ciclo 1) |
+| Vita al ciclo 1 | 2.415 |
 | Materiali | Pelle<br>Cresta<br>Gemma |
 | Ticket | [Ticket mostri 41-60](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
 | Armatura | [Set Gypceros porpora](../armature/set-gypceros-porpora.md) |
 
 </div>
 
-Il **Gypceros porpora** è il mostro di **grado 51** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 42; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+Il **Gypceros porpora** è il mostro di **grado 51** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 80; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
 
 ## Materiali
 
@@ -33,26 +33,16 @@ Il **Gypceros porpora** è il mostro di **grado 51** su 100 della caccia. Al pri
 
 | Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
 |---|---|---|---|---|---|---|
-| 1 | 911 | 37 | 555 | 1.636 | 1.227 | 42 |
-| 2 | 4.871 | 132 | 1.161 | 7.014 | 5.260 | 115 |
-| 3 | 14.649 | 285 | 1.580 | 13.908 | 10.431 | 177 |
-| 4 | 30.151 | 468 | 1.902 | 21.860 | 16.395 | 230 |
-| 5 | 53.919 | 698 | 2.160 | 30.656 | 22.992 | 274 |
-| 6 | 88.513 | 1.058 | 2.406 | 40.166 | 30.125 | 312 |
-| 7 | 145.625 | 1.617 | 2.606 | 50.303 | 37.728 | 343 |
-| 8 | 233.006 | 2.414 | 2.769 | 61.002 | 45.752 | 370 |
-| 9 | 351.256 | 3.412 | 2.901 | 72.213 | 54.160 | 393 |
-| 10 | 503.851 | 4.606 | 3.035 | 83.895 | 62.921 | 412 |
-| 11 | 655.257 | 5.991 | 3.127 | 96.016 | 72.012 | 429 |
-| 12 | 874.929 | 7.555 | 3.220 | 108.548 | 81.411 | 442 |
-| 13 | 1.075.554 | 9.287 | 3.279 | 121.467 | 91.100 | 454 |
-| 14 | 1.294.413 | 11.177 | 3.350 | 134.753 | 101.065 | 464 |
-| 15 | 1.615.460 | 13.215 | 3.396 | 148.388 | 111.291 | 472 |
-| 16 | 1.942.779 | 15.894 | 3.430 | 162.356 | 121.767 | 479 |
-| 17 | 2.589.732 | 21.186 | 3.473 | 176.644 | 132.483 | 485 |
-| 18 | 4.242.198 | 26.215 | 3.509 | 191.237 | 143.428 | 490 |
-| 19 | 9.759.378 | 29.585 | 3.539 | 206.125 | 154.594 | 495 |
-| 20 | 12.152.844 | 33.140 | 3.565 | 221.298 | 165.973 | 498 |
+| 1 | 2.415 | 79 | 892 | 4.084 | 3.063 | 80 |
+| 2 | 23.712 | 410 | 2.014 | 14.209 | 13.326 | 205 |
+| 3 | 72.842 | 944 | 2.658 | 26.174 | 26.496 | 294 |
+| 4 | 211.235 | 2.189 | 3.082 | 37.913 | 41.690 | 357 |
+| 5 | 451.261 | 4.384 | 3.421 | 48.610 | 58.498 | 403 |
+| 6 | 814.133 | 7.444 | 3.657 | 57.742 | 76.768 | 436 |
+| 7 | 1.303.463 | 11.255 | 3.813 | 64.778 | 96.149 | 459 |
+| 8 | 1.924.245 | 15.741 | 3.918 | 69.413 | 116.603 | 476 |
+| 9 | 3.240.050 | 26.490 | 4.016 | 71.346 | 138.036 | 488 |
+| 10 | 12.655.817 | 34.511 | 4.086 | 70.312 | 160.371 | 497 |
 
 ## Vedi anche
 

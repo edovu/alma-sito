@@ -16,7 +16,7 @@ Le risposte del bot sono visibili **solo a te** e si cancellano dopo 5 minuti.
 
 ## La caccia
 
-- I mostri compaiono **uno alla volta**, in ordine dal [mostro](../mostri/index.md) 1 al 100. Dopo il 100 parte il **ciclo** successivo, con mostri più forti, fino al ciclo 20 (che poi si ripete). Il messaggio della caccia ha come titolo il nome del mostro e sotto, in corsivo, *Ciclo X · Mostro N*.
+- I mostri compaiono **uno alla volta**, in ordine dal [mostro](../mostri/index.md) 1 al 100. Dopo il 100 parte il **ciclo** successivo, con mostri più forti, fino al ciclo 10 (che poi si ripete). Il messaggio della caccia ha come titolo il nome del mostro e sotto, in corsivo, *Ciclo X · Mostro N*.
 - Sotto al mostro ci sono quattro bottoni:
     - **Attacca**: un clic è un attacco.
     - **Oggetti**: usa i [consumabili](../oggetti/consumabili.md) comprati al Market.
