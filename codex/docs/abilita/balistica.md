@@ -38,7 +38,7 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Balistica I | 1 | 60 | Gioiello suiko ×3<br>Shogun Ceanataur: Guscio ×15 | 20.200 |
-| Gemma Balistica II | 2 | 200 | Gioiello scorrisangue ×5<br>Plesioth verde: Squama ×20<br>Plesioth verde: Gemma ×5 | 833.600 |
+| Gemma Balistica II | 2 | 200 | Gioiello scorrisangue ×6<br>Plesioth verde: Squama ×22<br>Plesioth verde: Gemma ×6 | 833.600 |
 
 ### Abilità combinate
 

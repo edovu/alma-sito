@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 69 | 1 | [Vita su](../abilita/vita-su.md) 1 | Gravios: Guscio ×10 | 3.320 |
 | T2 | 228 | 1 | [Vita su](../abilita/vita-su.md) 2 | Gravios: Guscio ×18<br>Gravios: Carapace ×4 | 22.330 |
-| T3 | 341 | 2 | [Vita su](../abilita/vita-su.md) 2 | Gravios: Guscio ×25<br>Gravios: Carapace ×10<br>Minerale di dragonite ×8 | 64.500 |
-| T4 | 423 | 2 | [Vita su](../abilita/vita-su.md) 2 | Gravios: Guscio ×35<br>Gravios: Carapace ×18<br>Gravios: Gemma ×3<br>Minerale di dragonite ×12 | 104.620 |
-| T5 | 539 | 2 | [Vita su](../abilita/vita-su.md) 3<br>[Cartucciera](../abilita/cartucciera.md) 1 | Gravios: Guscio ×50<br>Gravios: Carapace ×30<br>Gravios: Gemma ×6<br>Minerale di dragonite ×20 | 223.170 |
+| T3 | 341 | 2 | [Vita su](../abilita/vita-su.md) 2 | Gravios: Guscio ×28<br>Gravios: Carapace ×11<br>Minerale di dragonite ×9 | 64.500 |
+| T4 | 423 | 2 | [Vita su](../abilita/vita-su.md) 2 | Gravios: Guscio ×41<br>Gravios: Carapace ×21<br>Gravios: Gemma ×4<br>Minerale di dragonite ×14 | 104.620 |
+| T5 | 539 | 2 | [Vita su](../abilita/vita-su.md) 3<br>[Cartucciera](../abilita/cartucciera.md) 1 | Gravios: Guscio ×60<br>Gravios: Carapace ×36<br>Gravios: Gemma ×8<br>Minerale di dragonite ×24 | 223.170 |
 
 ## Cotta Gravios
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 69 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Gravios: Guscio ×10 | 3.320 |
 | T2 | 228 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Gravios: Guscio ×18<br>Gravios: Carapace ×4 | 22.330 |
-| T3 | 341 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Gravios: Guscio ×25<br>Gravios: Carapace ×10<br>Minerale di dragonite ×8 | 64.500 |
-| T4 | 423 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Evasione](../abilita/evasione.md) 2 | Gravios: Guscio ×35<br>Gravios: Carapace ×18<br>Gravios: Gemma ×3<br>Minerale di dragonite ×12 | 104.620 |
-| T5 | 539 | 3 | [Fortezza](../abilita/fortezza.md) 1<br>[Evasione](../abilita/evasione.md) 2 | Gravios: Guscio ×50<br>Gravios: Carapace ×30<br>Gravios: Gemma ×6<br>Minerale di dragonite ×20 | 223.170 |
+| T3 | 341 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Gravios: Guscio ×28<br>Gravios: Carapace ×11<br>Minerale di dragonite ×9 | 64.500 |
+| T4 | 423 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Evasione](../abilita/evasione.md) 2 | Gravios: Guscio ×41<br>Gravios: Carapace ×21<br>Gravios: Gemma ×4<br>Minerale di dragonite ×14 | 104.620 |
+| T5 | 539 | 3 | [Fortezza](../abilita/fortezza.md) 1<br>[Evasione](../abilita/evasione.md) 2 | Gravios: Guscio ×60<br>Gravios: Carapace ×36<br>Gravios: Gemma ×8<br>Minerale di dragonite ×24 | 223.170 |
 
 ## Bracciali Gravios
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 69 | 1 | [Balistica](../abilita/balistica.md) 1 | Gravios: Guscio ×10 | 3.320 |
 | T2 | 228 | 1 | [Balistica](../abilita/balistica.md) 1 | Gravios: Guscio ×18<br>Gravios: Carapace ×4 | 22.330 |
-| T3 | 341 | 1 | [Balistica](../abilita/balistica.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | Gravios: Guscio ×25<br>Gravios: Carapace ×10<br>Minerale di dragonite ×8 | 64.500 |
-| T4 | 423 | 2 | [Balistica](../abilita/balistica.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | Gravios: Guscio ×35<br>Gravios: Carapace ×18<br>Gravios: Gemma ×3<br>Minerale di dragonite ×12 | 104.620 |
-| T5 | 539 | 2 | [Balistica](../abilita/balistica.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | Gravios: Guscio ×50<br>Gravios: Carapace ×30<br>Gravios: Gemma ×6<br>Minerale di dragonite ×20 | 223.170 |
+| T3 | 341 | 1 | [Balistica](../abilita/balistica.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | Gravios: Guscio ×28<br>Gravios: Carapace ×11<br>Minerale di dragonite ×9 | 64.500 |
+| T4 | 423 | 2 | [Balistica](../abilita/balistica.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | Gravios: Guscio ×41<br>Gravios: Carapace ×21<br>Gravios: Gemma ×4<br>Minerale di dragonite ×14 | 104.620 |
+| T5 | 539 | 2 | [Balistica](../abilita/balistica.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | Gravios: Guscio ×60<br>Gravios: Carapace ×36<br>Gravios: Gemma ×8<br>Minerale di dragonite ×24 | 223.170 |
 
 ## Spira Gravios
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 69 | — | [Guardia](../abilita/guardia.md) 1 | Gravios: Guscio ×10 | 3.320 |
 | T2 | 228 | 1 | [Guardia](../abilita/guardia.md) 1 | Gravios: Guscio ×18<br>Gravios: Carapace ×4 | 22.330 |
-| T3 | 341 | 1 | [Guardia](../abilita/guardia.md) 2 | Gravios: Guscio ×25<br>Gravios: Carapace ×10<br>Minerale di dragonite ×8 | 64.500 |
-| T4 | 423 | 1 | [Guardia](../abilita/guardia.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Gravios: Guscio ×35<br>Gravios: Carapace ×18<br>Gravios: Gemma ×3<br>Minerale di dragonite ×12 | 104.620 |
-| T5 | 539 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Gravios: Guscio ×50<br>Gravios: Carapace ×30<br>Gravios: Gemma ×6<br>Minerale di dragonite ×20 | 223.170 |
+| T3 | 341 | 1 | [Guardia](../abilita/guardia.md) 2 | Gravios: Guscio ×28<br>Gravios: Carapace ×11<br>Minerale di dragonite ×9 | 64.500 |
+| T4 | 423 | 1 | [Guardia](../abilita/guardia.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Gravios: Guscio ×41<br>Gravios: Carapace ×21<br>Gravios: Gemma ×4<br>Minerale di dragonite ×14 | 104.620 |
+| T5 | 539 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Gravios: Guscio ×60<br>Gravios: Carapace ×36<br>Gravios: Gemma ×8<br>Minerale di dragonite ×24 | 223.170 |
 
 ## Schinieri Gravios
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 69 | — | [Artiglieria](../abilita/artiglieria.md) 1 | Gravios: Guscio ×10 | 3.320 |
 | T2 | 228 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | Gravios: Guscio ×18<br>Gravios: Carapace ×4 | 22.330 |
-| T3 | 341 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | Gravios: Guscio ×25<br>Gravios: Carapace ×10<br>Minerale di dragonite ×8 | 64.500 |
-| T4 | 423 | 2 | [Artiglieria](../abilita/artiglieria.md) 3 | Gravios: Guscio ×35<br>Gravios: Carapace ×18<br>Gravios: Gemma ×3<br>Minerale di dragonite ×12 | 104.620 |
-| T5 | 539 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Recupero](../abilita/recupero.md) 2 | Gravios: Guscio ×50<br>Gravios: Carapace ×30<br>Gravios: Gemma ×6<br>Minerale di dragonite ×20 | 223.170 |
+| T3 | 341 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | Gravios: Guscio ×28<br>Gravios: Carapace ×11<br>Minerale di dragonite ×9 | 64.500 |
+| T4 | 423 | 2 | [Artiglieria](../abilita/artiglieria.md) 3 | Gravios: Guscio ×41<br>Gravios: Carapace ×21<br>Gravios: Gemma ×4<br>Minerale di dragonite ×14 | 104.620 |
+| T5 | 539 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Recupero](../abilita/recupero.md) 2 | Gravios: Guscio ×60<br>Gravios: Carapace ×36<br>Gravios: Gemma ×8<br>Minerale di dragonite ×24 | 223.170 |
 
 ## Vedi anche
 

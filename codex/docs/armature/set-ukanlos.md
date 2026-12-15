@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 94 | 2 | [Vita su](../abilita/vita-su.md) 1 | Ukanlos: Scaglia ×10 | 5.330 |
 | T2 | 245 | 2 | [Vita su](../abilita/vita-su.md) 2 | Ukanlos: Scaglia ×18<br>Ukanlos: Zanna ×4 | 25.470 |
-| T3 | 354 | 2 | [Vita su](../abilita/vita-su.md) 2 | Ukanlos: Scaglia ×25<br>Ukanlos: Zanna ×10<br>Minerale di meldspar ×8 | 69.620 |
-| T4 | 432 | 3 | [Vita su](../abilita/vita-su.md) 3<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Ukanlos: Scaglia ×35<br>Ukanlos: Zanna ×18<br>Ukanlos: Gemma ×3<br>Minerale di meldspar ×12 | 110.400 |
-| T5 | 543 | 3 | [Fortezza](../abilita/fortezza.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Ukanlos: Scaglia ×50<br>Ukanlos: Zanna ×30<br>Ukanlos: Gemma ×6<br>Minerale di meldspar ×20 | 230.180 |
+| T3 | 354 | 2 | [Vita su](../abilita/vita-su.md) 2 | Ukanlos: Scaglia ×28<br>Ukanlos: Zanna ×11<br>Minerale di meldspar ×9 | 69.620 |
+| T4 | 432 | 3 | [Vita su](../abilita/vita-su.md) 3<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Ukanlos: Scaglia ×41<br>Ukanlos: Zanna ×21<br>Ukanlos: Gemma ×4<br>Minerale di meldspar ×14 | 110.400 |
+| T5 | 543 | 3 | [Fortezza](../abilita/fortezza.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Ukanlos: Scaglia ×60<br>Ukanlos: Zanna ×36<br>Ukanlos: Gemma ×8<br>Minerale di meldspar ×24 | 230.180 |
 
 ## Cotta Ukanlos
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 94 | 2 | [Attacco forte](../abilita/attacco-forte.md) 1 | Ukanlos: Scaglia ×10 | 5.330 |
 | T2 | 245 | 2 | [Attacco forte](../abilita/attacco-forte.md) 2 | Ukanlos: Scaglia ×18<br>Ukanlos: Zanna ×4 | 25.470 |
-| T3 | 354 | 3 | [Attacco forte](../abilita/attacco-forte.md) 2 | Ukanlos: Scaglia ×25<br>Ukanlos: Zanna ×10<br>Minerale di meldspar ×8 | 69.620 |
-| T4 | 432 | 3 | [Furia](../abilita/furia.md) 1<br>[Recupero](../abilita/recupero.md) 2 | Ukanlos: Scaglia ×35<br>Ukanlos: Zanna ×18<br>Ukanlos: Gemma ×3<br>Minerale di meldspar ×12 | 110.400 |
-| T5 | 543 | 3 | [Furia](../abilita/furia.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Ukanlos: Scaglia ×50<br>Ukanlos: Zanna ×30<br>Ukanlos: Gemma ×6<br>Minerale di meldspar ×20 | 230.180 |
+| T3 | 354 | 3 | [Attacco forte](../abilita/attacco-forte.md) 2 | Ukanlos: Scaglia ×28<br>Ukanlos: Zanna ×11<br>Minerale di meldspar ×9 | 69.620 |
+| T4 | 432 | 3 | [Furia](../abilita/furia.md) 1<br>[Recupero](../abilita/recupero.md) 2 | Ukanlos: Scaglia ×41<br>Ukanlos: Zanna ×21<br>Ukanlos: Gemma ×4<br>Minerale di meldspar ×14 | 110.400 |
+| T5 | 543 | 3 | [Furia](../abilita/furia.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Ukanlos: Scaglia ×60<br>Ukanlos: Zanna ×36<br>Ukanlos: Gemma ×8<br>Minerale di meldspar ×24 | 230.180 |
 
 ## Bracciali Ukanlos
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 94 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Ukanlos: Scaglia ×10 | 5.330 |
 | T2 | 245 | 2 | [Fortezza](../abilita/fortezza.md) 1 | Ukanlos: Scaglia ×18<br>Ukanlos: Zanna ×4 | 25.470 |
-| T3 | 354 | 2 | [Fortezza](../abilita/fortezza.md) 1 | Ukanlos: Scaglia ×25<br>Ukanlos: Zanna ×10<br>Minerale di meldspar ×8 | 69.620 |
-| T4 | 432 | 3 | [Fortezza](../abilita/fortezza.md) 1<br>[Evasione](../abilita/evasione.md) 2 | Ukanlos: Scaglia ×35<br>Ukanlos: Zanna ×18<br>Ukanlos: Gemma ×3<br>Minerale di meldspar ×12 | 110.400 |
-| T5 | 543 | 3 | [Fortezza](../abilita/fortezza.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Ukanlos: Scaglia ×50<br>Ukanlos: Zanna ×30<br>Ukanlos: Gemma ×6<br>Minerale di meldspar ×20 | 230.180 |
+| T3 | 354 | 2 | [Fortezza](../abilita/fortezza.md) 1 | Ukanlos: Scaglia ×28<br>Ukanlos: Zanna ×11<br>Minerale di meldspar ×9 | 69.620 |
+| T4 | 432 | 3 | [Fortezza](../abilita/fortezza.md) 1<br>[Evasione](../abilita/evasione.md) 2 | Ukanlos: Scaglia ×41<br>Ukanlos: Zanna ×21<br>Ukanlos: Gemma ×4<br>Minerale di meldspar ×14 | 110.400 |
+| T5 | 543 | 3 | [Fortezza](../abilita/fortezza.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Ukanlos: Scaglia ×60<br>Ukanlos: Zanna ×36<br>Ukanlos: Gemma ×8<br>Minerale di meldspar ×24 | 230.180 |
 
 ## Spira Ukanlos
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 94 | 1 | [Guardia](../abilita/guardia.md) 1 | Ukanlos: Scaglia ×10 | 5.330 |
 | T2 | 245 | 1 | [Guardia](../abilita/guardia.md) 2 | Ukanlos: Scaglia ×18<br>Ukanlos: Zanna ×4 | 25.470 |
-| T3 | 354 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | Ukanlos: Scaglia ×25<br>Ukanlos: Zanna ×10<br>Minerale di meldspar ×8 | 69.620 |
-| T4 | 432 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | Ukanlos: Scaglia ×35<br>Ukanlos: Zanna ×18<br>Ukanlos: Gemma ×3<br>Minerale di meldspar ×12 | 110.400 |
-| T5 | 543 | 3 | [Guardia](../abilita/guardia.md) 3<br>[Carica su](../abilita/carica-su.md) 1 | Ukanlos: Scaglia ×50<br>Ukanlos: Zanna ×30<br>Ukanlos: Gemma ×6<br>Minerale di meldspar ×20 | 230.180 |
+| T3 | 354 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | Ukanlos: Scaglia ×28<br>Ukanlos: Zanna ×11<br>Minerale di meldspar ×9 | 69.620 |
+| T4 | 432 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | Ukanlos: Scaglia ×41<br>Ukanlos: Zanna ×21<br>Ukanlos: Gemma ×4<br>Minerale di meldspar ×14 | 110.400 |
+| T5 | 543 | 3 | [Guardia](../abilita/guardia.md) 3<br>[Carica su](../abilita/carica-su.md) 1 | Ukanlos: Scaglia ×60<br>Ukanlos: Zanna ×36<br>Ukanlos: Gemma ×8<br>Minerale di meldspar ×24 | 230.180 |
 
 ## Schinieri Ukanlos
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 94 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Ukanlos: Scaglia ×10 | 5.330 |
 | T2 | 245 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Ukanlos: Scaglia ×18<br>Ukanlos: Zanna ×4 | 25.470 |
-| T3 | 354 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Ukanlos: Scaglia ×25<br>Ukanlos: Zanna ×10<br>Minerale di meldspar ×8 | 69.620 |
-| T4 | 432 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Ukanlos: Scaglia ×35<br>Ukanlos: Zanna ×18<br>Ukanlos: Gemma ×3<br>Minerale di meldspar ×12 | 110.400 |
-| T5 | 543 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | Ukanlos: Scaglia ×50<br>Ukanlos: Zanna ×30<br>Ukanlos: Gemma ×6<br>Minerale di meldspar ×20 | 230.180 |
+| T3 | 354 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Ukanlos: Scaglia ×28<br>Ukanlos: Zanna ×11<br>Minerale di meldspar ×9 | 69.620 |
+| T4 | 432 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Ukanlos: Scaglia ×41<br>Ukanlos: Zanna ×21<br>Ukanlos: Gemma ×4<br>Minerale di meldspar ×14 | 110.400 |
+| T5 | 543 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | Ukanlos: Scaglia ×60<br>Ukanlos: Zanna ×36<br>Ukanlos: Gemma ×8<br>Minerale di meldspar ×24 | 230.180 |
 
 ## Vedi anche
 

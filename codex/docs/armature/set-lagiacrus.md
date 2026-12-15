@@ -33,9 +33,9 @@
 |---|---|---|---|---|---|
 | T1 | 67 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 1 | Lagiacrus: Scaglia ×10 | 3.180 |
 | T2 | 226 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 1 | Lagiacrus: Scaglia ×18<br>Lagiacrus: Artiglio ×4 | 22.100 |
-| T3 | 340 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Lagiacrus: Scaglia ×25<br>Lagiacrus: Artiglio ×10<br>Minerale di dragonite ×8 | 64.130 |
-| T4 | 422 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Lagiacrus: Scaglia ×35<br>Lagiacrus: Artiglio ×18<br>Lagiacrus: Gemma ×3<br>Minerale di dragonite ×12 | 104.190 |
-| T5 | 539 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Lagiacrus: Scaglia ×50<br>Lagiacrus: Artiglio ×30<br>Lagiacrus: Gemma ×6<br>Minerale di dragonite ×20 | 222.650 |
+| T3 | 340 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Lagiacrus: Scaglia ×28<br>Lagiacrus: Artiglio ×11<br>Minerale di dragonite ×9 | 64.130 |
+| T4 | 422 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Lagiacrus: Scaglia ×41<br>Lagiacrus: Artiglio ×21<br>Lagiacrus: Gemma ×4<br>Minerale di dragonite ×14 | 104.190 |
+| T5 | 539 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Lagiacrus: Scaglia ×60<br>Lagiacrus: Artiglio ×36<br>Lagiacrus: Gemma ×8<br>Minerale di dragonite ×24 | 222.650 |
 
 ## Cotta Lagiacrus
 
@@ -43,9 +43,9 @@
 |---|---|---|---|---|---|
 | T1 | 67 | 1 | [Stamina su](../abilita/stamina-su.md) 1 | Lagiacrus: Scaglia ×10 | 3.180 |
 | T2 | 226 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | Lagiacrus: Scaglia ×18<br>Lagiacrus: Artiglio ×4 | 22.100 |
-| T3 | 340 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | Lagiacrus: Scaglia ×25<br>Lagiacrus: Artiglio ×10<br>Minerale di dragonite ×8 | 64.130 |
-| T4 | 422 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | Lagiacrus: Scaglia ×35<br>Lagiacrus: Artiglio ×18<br>Lagiacrus: Gemma ×3<br>Minerale di dragonite ×12 | 104.190 |
-| T5 | 539 | 3 | [Stamina su](../abilita/stamina-su.md) 2<br>[Balistica](../abilita/balistica.md) 1 | Lagiacrus: Scaglia ×50<br>Lagiacrus: Artiglio ×30<br>Lagiacrus: Gemma ×6<br>Minerale di dragonite ×20 | 222.650 |
+| T3 | 340 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | Lagiacrus: Scaglia ×28<br>Lagiacrus: Artiglio ×11<br>Minerale di dragonite ×9 | 64.130 |
+| T4 | 422 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | Lagiacrus: Scaglia ×41<br>Lagiacrus: Artiglio ×21<br>Lagiacrus: Gemma ×4<br>Minerale di dragonite ×14 | 104.190 |
+| T5 | 539 | 3 | [Stamina su](../abilita/stamina-su.md) 2<br>[Balistica](../abilita/balistica.md) 1 | Lagiacrus: Scaglia ×60<br>Lagiacrus: Artiglio ×36<br>Lagiacrus: Gemma ×8<br>Minerale di dragonite ×24 | 222.650 |
 
 ## Bracciali Lagiacrus
 
@@ -53,9 +53,9 @@
 |---|---|---|---|---|---|
 | T1 | 67 | 1 | [Artiglieria](../abilita/artiglieria.md) 1 | Lagiacrus: Scaglia ×10 | 3.180 |
 | T2 | 226 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | Lagiacrus: Scaglia ×18<br>Lagiacrus: Artiglio ×4 | 22.100 |
-| T3 | 340 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | Lagiacrus: Scaglia ×25<br>Lagiacrus: Artiglio ×10<br>Minerale di dragonite ×8 | 64.130 |
-| T4 | 422 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Lagiacrus: Scaglia ×35<br>Lagiacrus: Artiglio ×18<br>Lagiacrus: Gemma ×3<br>Minerale di dragonite ×12 | 104.190 |
-| T5 | 539 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Lagiacrus: Scaglia ×50<br>Lagiacrus: Artiglio ×30<br>Lagiacrus: Gemma ×6<br>Minerale di dragonite ×20 | 222.650 |
+| T3 | 340 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | Lagiacrus: Scaglia ×28<br>Lagiacrus: Artiglio ×11<br>Minerale di dragonite ×9 | 64.130 |
+| T4 | 422 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Lagiacrus: Scaglia ×41<br>Lagiacrus: Artiglio ×21<br>Lagiacrus: Gemma ×4<br>Minerale di dragonite ×14 | 104.190 |
+| T5 | 539 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Lagiacrus: Scaglia ×60<br>Lagiacrus: Artiglio ×36<br>Lagiacrus: Gemma ×8<br>Minerale di dragonite ×24 | 222.650 |
 
 ## Spira Lagiacrus
 
@@ -63,9 +63,9 @@
 |---|---|---|---|---|---|
 | T1 | 67 | — | [Cartucciera](../abilita/cartucciera.md) 1 | Lagiacrus: Scaglia ×10 | 3.180 |
 | T2 | 226 | 1 | [Cartucciera](../abilita/cartucciera.md) 2 | Lagiacrus: Scaglia ×18<br>Lagiacrus: Artiglio ×4 | 22.100 |
-| T3 | 340 | 1 | [Cartucciera](../abilita/cartucciera.md) 2 | Lagiacrus: Scaglia ×25<br>Lagiacrus: Artiglio ×10<br>Minerale di dragonite ×8 | 64.130 |
-| T4 | 422 | 1 | [Cartucciera](../abilita/cartucciera.md) 2 | Lagiacrus: Scaglia ×35<br>Lagiacrus: Artiglio ×18<br>Lagiacrus: Gemma ×3<br>Minerale di dragonite ×12 | 104.190 |
-| T5 | 539 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Incessante](../abilita/incessante.md) 2 | Lagiacrus: Scaglia ×50<br>Lagiacrus: Artiglio ×30<br>Lagiacrus: Gemma ×6<br>Minerale di dragonite ×20 | 222.650 |
+| T3 | 340 | 1 | [Cartucciera](../abilita/cartucciera.md) 2 | Lagiacrus: Scaglia ×28<br>Lagiacrus: Artiglio ×11<br>Minerale di dragonite ×9 | 64.130 |
+| T4 | 422 | 1 | [Cartucciera](../abilita/cartucciera.md) 2 | Lagiacrus: Scaglia ×41<br>Lagiacrus: Artiglio ×21<br>Lagiacrus: Gemma ×4<br>Minerale di dragonite ×14 | 104.190 |
+| T5 | 539 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Incessante](../abilita/incessante.md) 2 | Lagiacrus: Scaglia ×60<br>Lagiacrus: Artiglio ×36<br>Lagiacrus: Gemma ×8<br>Minerale di dragonite ×24 | 222.650 |
 
 ## Schinieri Lagiacrus
 
@@ -73,9 +73,9 @@
 |---|---|---|---|---|---|
 | T1 | 67 | — | [Ripresa](../abilita/ripresa.md) 1 | Lagiacrus: Scaglia ×10 | 3.180 |
 | T2 | 226 | 1 | [Ripresa](../abilita/ripresa.md) 1 | Lagiacrus: Scaglia ×18<br>Lagiacrus: Artiglio ×4 | 22.100 |
-| T3 | 340 | 1 | [Ripresa](../abilita/ripresa.md) 2 | Lagiacrus: Scaglia ×25<br>Lagiacrus: Artiglio ×10<br>Minerale di dragonite ×8 | 64.130 |
-| T4 | 422 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Lagiacrus: Scaglia ×35<br>Lagiacrus: Artiglio ×18<br>Lagiacrus: Gemma ×3<br>Minerale di dragonite ×12 | 104.190 |
-| T5 | 539 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Lagiacrus: Scaglia ×50<br>Lagiacrus: Artiglio ×30<br>Lagiacrus: Gemma ×6<br>Minerale di dragonite ×20 | 222.650 |
+| T3 | 340 | 1 | [Ripresa](../abilita/ripresa.md) 2 | Lagiacrus: Scaglia ×28<br>Lagiacrus: Artiglio ×11<br>Minerale di dragonite ×9 | 64.130 |
+| T4 | 422 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Lagiacrus: Scaglia ×41<br>Lagiacrus: Artiglio ×21<br>Lagiacrus: Gemma ×4<br>Minerale di dragonite ×14 | 104.190 |
+| T5 | 539 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Lagiacrus: Scaglia ×60<br>Lagiacrus: Artiglio ×36<br>Lagiacrus: Gemma ×8<br>Minerale di dragonite ×24 | 222.650 |
 
 ## Vedi anche
 

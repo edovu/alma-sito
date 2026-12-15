@@ -6,11 +6,10 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 ### Missioni
 
-- **Evoca mostro** diventa **Posta una missione** (**/missione**): il mostro è il **Bersaglio missione**
-- Si può postare una missione **ogni ora** (prima 2 ore)
-- I materiali del bersaglio sono **x2** (prima x3)
-- Chi posta la missione riceve i materiali anche se non riesce ad attaccare
-- Dopo la sconfitta, per **60 secondi** il bottone **Raccogli!** dà i materiali anche a chi non ha combattuto
+- **Evoca mostro** diventa **Posta una missione** (**/missione**), il mostro è il **Bersaglio missione**
+- Una missione **ogni ora** (prima 2), materiali **x2** (prima x3)
+- Chi posta la missione riceve i materiali anche senza attaccare
+- Per **60 secondi** dopo la sconfitta **Raccogli!** dà i materiali a chi non ha combattuto
 
 ### Esperienza
 
@@ -27,7 +26,7 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 - Nuovo edificio: il **Calderone** (livelli 1-5). Ogni **33 mostri** dà a tutti materiali di mostro casuali, uno per livello
 - Con il Calderone puoi trasformare **10** materiali di un mostro in **5** della stessa rarità di un altro mostro, una volta ogni **3 ore**: al livello 1 dei mostri 1-20, al 2 fino al 40 e così via
-- **Miniera** e **Fattoria** danno **3 oggetti** diversi a ogni consegna, ognuno nella quantità di prima
+- **Miniera** e **Fattoria** danno **3 oggetti** diversi a consegna
 - L'**Elezione** dura **15 minuti** (prima 1 ora)
 - Le **spedizioni** portano più oggetti: comuni 2-5, non comuni 2-4, rari 1-2
 
@@ -36,9 +35,10 @@ Le note delle ultime versioni del bot, dalla più recente.
 - I mostri non scappano dalle 2 alle **7** (prima 8): poi un mostro stanco riprende il timer e può scappare
 - Il **primo giorno di ogni mese** la caccia riparte dal **ciclo 1, mostro 1** (il record della Gilda resta)
 
-### Armi
+### Armi e oggetti
 
-- **Falcione insetto**: un estratto già attivo esce molto più di rado (1 volta su 11 invece di 1 su 3); l'**estratto verde** cura il **5%** della vita
+- **Falcione insetto**: un estratto già attivo esce 1 volta su 11 (prima 1 su 3); l'**estratto verde** cura il **5%**
+- Armi e armature dal grado **III** e gemme dal grado **II** chiedono più materiali: +10% al primo grado, +5% per ogni grado dopo
 
 ## Versione 0.10.10
 

@@ -53,7 +53,7 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Lampo I | 1 | 120 | Gioiello akito ×3<br>Astalos: Scaglia ×25 | 42.600 |
-| Gemma Lampo II | 2 | 250 | Gioiello lucedisol ×5<br>Rathalos argentato: Corazza ×20<br>Rathalos argentato: Gemma ×5 | 385.500 |
+| Gemma Lampo II | 2 | 250 | Gioiello lucedisol ×6<br>Rathalos argentato: Corazza ×22<br>Rathalos argentato: Gemma ×6 | 385.500 |
 
 
 ## Vedi anche

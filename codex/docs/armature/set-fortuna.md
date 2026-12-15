@@ -33,9 +33,9 @@
 |---|---|---|---|---|---|
 | T1 | 16 | — | [Benedizione](../abilita/benedizione.md) 1 | Erba ×12<br>Insettamaro ×12 | 300 |
 | T2 | 190 | 1 | [Benedizione](../abilita/benedizione.md) 1 | Pianta da linfa ×18<br>Larva serpente ×18 | 16.400 |
-| T3 | 314 | 1 | [Benedizione](../abilita/benedizione.md) 1 | Dosbiscus ×25<br>Insetto ercole ×25 | 54.590 |
-| T4 | 403 | 1 | [Benedizione](../abilita/benedizione.md) 1 | Grancorno ×35<br>Mosca corno ×35<br>Seme armatura ×10 | 93.300 |
-| T5 | 530 | 2 | [Benedizione](../abilita/benedizione.md) 1 | Fiore mirastelle ×50<br>Scarabeo farfalla ×50<br>Seme armatura ×15 | 209.310 |
+| T3 | 314 | 1 | [Benedizione](../abilita/benedizione.md) 1 | Dosbiscus ×28<br>Insetto ercole ×28 | 54.590 |
+| T4 | 403 | 1 | [Benedizione](../abilita/benedizione.md) 1 | Grancorno ×41<br>Mosca corno ×41<br>Seme armatura ×12 | 93.300 |
+| T5 | 530 | 2 | [Benedizione](../abilita/benedizione.md) 1 | Fiore mirastelle ×60<br>Scarabeo farfalla ×60<br>Seme armatura ×18 | 209.310 |
 
 ## Cotta Fortuna
 
@@ -43,9 +43,9 @@
 |---|---|---|---|---|---|
 | T1 | 16 | — | [Instancabile](../abilita/instancabile.md) 1 | Erba ×12<br>Insettamaro ×12 | 300 |
 | T2 | 190 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Pianta da linfa ×18<br>Larva serpente ×18 | 16.400 |
-| T3 | 314 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Dosbiscus ×25<br>Insetto ercole ×25 | 54.590 |
-| T4 | 403 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Grancorno ×35<br>Mosca corno ×35<br>Seme armatura ×10 | 93.300 |
-| T5 | 530 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Fiore mirastelle ×50<br>Scarabeo farfalla ×50<br>Seme armatura ×15 | 209.310 |
+| T3 | 314 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Dosbiscus ×28<br>Insetto ercole ×28 | 54.590 |
+| T4 | 403 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Grancorno ×41<br>Mosca corno ×41<br>Seme armatura ×12 | 93.300 |
+| T5 | 530 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Fiore mirastelle ×60<br>Scarabeo farfalla ×60<br>Seme armatura ×18 | 209.310 |
 
 ## Bracciali Fortuna
 
@@ -53,9 +53,9 @@
 |---|---|---|---|---|---|
 | T1 | 16 | — | [Difesa su](../abilita/difesa-su.md) 1 | Erba ×12<br>Insettamaro ×12 | 300 |
 | T2 | 190 | — | [Difesa su](../abilita/difesa-su.md) 1 | Pianta da linfa ×18<br>Larva serpente ×18 | 16.400 |
-| T3 | 314 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Dosbiscus ×25<br>Insetto ercole ×25 | 54.590 |
-| T4 | 403 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Grancorno ×35<br>Mosca corno ×35<br>Seme armatura ×10 | 93.300 |
-| T5 | 530 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | Fiore mirastelle ×50<br>Scarabeo farfalla ×50<br>Seme armatura ×15 | 209.310 |
+| T3 | 314 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Dosbiscus ×28<br>Insetto ercole ×28 | 54.590 |
+| T4 | 403 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Grancorno ×41<br>Mosca corno ×41<br>Seme armatura ×12 | 93.300 |
+| T5 | 530 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | Fiore mirastelle ×60<br>Scarabeo farfalla ×60<br>Seme armatura ×18 | 209.310 |
 
 ## Spira Fortuna
 
@@ -63,9 +63,9 @@
 |---|---|---|---|---|---|
 | T1 | 16 | — | [Vita su](../abilita/vita-su.md) 1 | Erba ×12<br>Insettamaro ×12 | 300 |
 | T2 | 190 | — | [Vita su](../abilita/vita-su.md) 1 | Pianta da linfa ×18<br>Larva serpente ×18 | 16.400 |
-| T3 | 314 | — | [Vita su](../abilita/vita-su.md) 1 | Dosbiscus ×25<br>Insetto ercole ×25 | 54.590 |
-| T4 | 403 | 1 | [Vita su](../abilita/vita-su.md) 1 | Grancorno ×35<br>Mosca corno ×35<br>Seme armatura ×10 | 93.300 |
-| T5 | 530 | 1 | [Vita su](../abilita/vita-su.md) 1 | Fiore mirastelle ×50<br>Scarabeo farfalla ×50<br>Seme armatura ×15 | 209.310 |
+| T3 | 314 | — | [Vita su](../abilita/vita-su.md) 1 | Dosbiscus ×28<br>Insetto ercole ×28 | 54.590 |
+| T4 | 403 | 1 | [Vita su](../abilita/vita-su.md) 1 | Grancorno ×41<br>Mosca corno ×41<br>Seme armatura ×12 | 93.300 |
+| T5 | 530 | 1 | [Vita su](../abilita/vita-su.md) 1 | Fiore mirastelle ×60<br>Scarabeo farfalla ×60<br>Seme armatura ×18 | 209.310 |
 
 ## Schinieri Fortuna
 
@@ -73,9 +73,9 @@
 |---|---|---|---|---|---|
 | T1 | 16 | — | [Evasione](../abilita/evasione.md) 1 | Erba ×12<br>Insettamaro ×12 | 300 |
 | T2 | 190 | — | [Evasione](../abilita/evasione.md) 1 | Pianta da linfa ×18<br>Larva serpente ×18 | 16.400 |
-| T3 | 314 | 1 | [Evasione](../abilita/evasione.md) 1 | Dosbiscus ×25<br>Insetto ercole ×25 | 54.590 |
-| T4 | 403 | 1 | [Evasione](../abilita/evasione.md) 1 | Grancorno ×35<br>Mosca corno ×35<br>Seme armatura ×10 | 93.300 |
-| T5 | 530 | 1 | [Evasione](../abilita/evasione.md) 1 | Fiore mirastelle ×50<br>Scarabeo farfalla ×50<br>Seme armatura ×15 | 209.310 |
+| T3 | 314 | 1 | [Evasione](../abilita/evasione.md) 1 | Dosbiscus ×28<br>Insetto ercole ×28 | 54.590 |
+| T4 | 403 | 1 | [Evasione](../abilita/evasione.md) 1 | Grancorno ×41<br>Mosca corno ×41<br>Seme armatura ×12 | 93.300 |
+| T5 | 530 | 1 | [Evasione](../abilita/evasione.md) 1 | Fiore mirastelle ×60<br>Scarabeo farfalla ×60<br>Seme armatura ×18 | 209.310 |
 
 ## Vedi anche
 

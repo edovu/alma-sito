@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 55 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Rathalos: Scaglia ×10 | 2.330 |
 | T2 | 217 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Rathalos: Scaglia ×18<br>Rathalos: Corazza ×4 | 20.640 |
-| T3 | 334 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Rathalos: Scaglia ×25<br>Rathalos: Corazza ×10<br>Minerale di machalite ×8 | 61.710 |
-| T4 | 417 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Rathalos: Scaglia ×35<br>Rathalos: Corazza ×18<br>Rathalos: Gemma ×3<br>Minerale di machalite ×12 | 101.440 |
-| T5 | 537 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Rathalos: Scaglia ×50<br>Rathalos: Corazza ×30<br>Rathalos: Gemma ×6<br>Minerale di machalite ×20 | 219.290 |
+| T3 | 334 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Rathalos: Scaglia ×28<br>Rathalos: Corazza ×11<br>Minerale di machalite ×9 | 61.710 |
+| T4 | 417 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Rathalos: Scaglia ×41<br>Rathalos: Corazza ×21<br>Rathalos: Gemma ×4<br>Minerale di machalite ×14 | 101.440 |
+| T5 | 537 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Rathalos: Scaglia ×60<br>Rathalos: Corazza ×36<br>Rathalos: Gemma ×8<br>Minerale di machalite ×24 | 219.290 |
 
 ## Cotta Rathalos
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 55 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Rathalos: Scaglia ×10 | 2.330 |
 | T2 | 217 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Rathalos: Scaglia ×18<br>Rathalos: Corazza ×4 | 20.640 |
-| T3 | 334 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Rathalos: Scaglia ×25<br>Rathalos: Corazza ×10<br>Minerale di machalite ×8 | 61.710 |
-| T4 | 417 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Rathalos: Scaglia ×35<br>Rathalos: Corazza ×18<br>Rathalos: Gemma ×3<br>Minerale di machalite ×12 | 101.440 |
-| T5 | 537 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Instancabile](../abilita/instancabile.md) 1 | Rathalos: Scaglia ×50<br>Rathalos: Corazza ×30<br>Rathalos: Gemma ×6<br>Minerale di machalite ×20 | 219.290 |
+| T3 | 334 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Rathalos: Scaglia ×28<br>Rathalos: Corazza ×11<br>Minerale di machalite ×9 | 61.710 |
+| T4 | 417 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Rathalos: Scaglia ×41<br>Rathalos: Corazza ×21<br>Rathalos: Gemma ×4<br>Minerale di machalite ×14 | 101.440 |
+| T5 | 537 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Instancabile](../abilita/instancabile.md) 1 | Rathalos: Scaglia ×60<br>Rathalos: Corazza ×36<br>Rathalos: Gemma ×8<br>Minerale di machalite ×24 | 219.290 |
 
 ## Bracciali Rathalos
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 55 | — | [Attacco su](../abilita/attacco-su.md) 1 | Rathalos: Scaglia ×10 | 2.330 |
 | T2 | 217 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Rathalos: Scaglia ×18<br>Rathalos: Corazza ×4 | 20.640 |
-| T3 | 334 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Rathalos: Scaglia ×25<br>Rathalos: Corazza ×10<br>Minerale di machalite ×8 | 61.710 |
-| T4 | 417 | 1 | [Attacco su](../abilita/attacco-su.md) 3 | Rathalos: Scaglia ×35<br>Rathalos: Corazza ×18<br>Rathalos: Gemma ×3<br>Minerale di machalite ×12 | 101.440 |
-| T5 | 537 | 2 | [Furia](../abilita/furia.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Rathalos: Scaglia ×50<br>Rathalos: Corazza ×30<br>Rathalos: Gemma ×6<br>Minerale di machalite ×20 | 219.290 |
+| T3 | 334 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Rathalos: Scaglia ×28<br>Rathalos: Corazza ×11<br>Minerale di machalite ×9 | 61.710 |
+| T4 | 417 | 1 | [Attacco su](../abilita/attacco-su.md) 3 | Rathalos: Scaglia ×41<br>Rathalos: Corazza ×21<br>Rathalos: Gemma ×4<br>Minerale di machalite ×14 | 101.440 |
+| T5 | 537 | 2 | [Furia](../abilita/furia.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Rathalos: Scaglia ×60<br>Rathalos: Corazza ×36<br>Rathalos: Gemma ×8<br>Minerale di machalite ×24 | 219.290 |
 
 ## Spira Rathalos
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 55 | — | [Incessante](../abilita/incessante.md) 1 | Rathalos: Scaglia ×10 | 2.330 |
 | T2 | 217 | — | [Incessante](../abilita/incessante.md) 1 | Rathalos: Scaglia ×18<br>Rathalos: Corazza ×4 | 20.640 |
-| T3 | 334 | 1 | [Incessante](../abilita/incessante.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Rathalos: Scaglia ×25<br>Rathalos: Corazza ×10<br>Minerale di machalite ×8 | 61.710 |
-| T4 | 417 | 1 | [Incessante](../abilita/incessante.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Rathalos: Scaglia ×35<br>Rathalos: Corazza ×18<br>Rathalos: Gemma ×3<br>Minerale di machalite ×12 | 101.440 |
-| T5 | 537 | 1 | [Incessante](../abilita/incessante.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Rathalos: Scaglia ×50<br>Rathalos: Corazza ×30<br>Rathalos: Gemma ×6<br>Minerale di machalite ×20 | 219.290 |
+| T3 | 334 | 1 | [Incessante](../abilita/incessante.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Rathalos: Scaglia ×28<br>Rathalos: Corazza ×11<br>Minerale di machalite ×9 | 61.710 |
+| T4 | 417 | 1 | [Incessante](../abilita/incessante.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Rathalos: Scaglia ×41<br>Rathalos: Corazza ×21<br>Rathalos: Gemma ×4<br>Minerale di machalite ×14 | 101.440 |
+| T5 | 537 | 1 | [Incessante](../abilita/incessante.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Rathalos: Scaglia ×60<br>Rathalos: Corazza ×36<br>Rathalos: Gemma ×8<br>Minerale di machalite ×24 | 219.290 |
 
 ## Schinieri Rathalos
 
@@ -75,9 +75,9 @@
 |---|---|---|---|---|---|
 | T1 | 55 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Rathalos: Scaglia ×10 | 2.330 |
 | T2 | 217 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Rathalos: Scaglia ×18<br>Rathalos: Corazza ×4 | 20.640 |
-| T3 | 334 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Rathalos: Scaglia ×25<br>Rathalos: Corazza ×10<br>Minerale di machalite ×8 | 61.710 |
-| T4 | 417 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Rathalos: Scaglia ×35<br>Rathalos: Corazza ×18<br>Rathalos: Gemma ×3<br>Minerale di machalite ×12 | 101.440 |
-| T5 | 537 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Rathalos: Scaglia ×50<br>Rathalos: Corazza ×30<br>Rathalos: Gemma ×6<br>Minerale di machalite ×20 | 219.290 |
+| T3 | 334 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Rathalos: Scaglia ×28<br>Rathalos: Corazza ×11<br>Minerale di machalite ×9 | 61.710 |
+| T4 | 417 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Rathalos: Scaglia ×41<br>Rathalos: Corazza ×21<br>Rathalos: Gemma ×4<br>Minerale di machalite ×14 | 101.440 |
+| T5 | 537 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Rathalos: Scaglia ×60<br>Rathalos: Corazza ×36<br>Rathalos: Gemma ×8<br>Minerale di machalite ×24 | 219.290 |
 
 ## Vedi anche
 

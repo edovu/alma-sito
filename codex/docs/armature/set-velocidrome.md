@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 24 | — | [Punto debole](../abilita/punto-debole.md) 1 | Velocidrome: Pelle ×10<br>Velociprey: Scaglia ×6 | 580 |
 | T2 | 195 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Velocidrome: Pelle ×18<br>Velocidrome: Scaglia ×4<br>Velociprey: Scaglia ×10 | 17.150 |
-| T3 | 318 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Velocidrome: Pelle ×25<br>Velocidrome: Scaglia ×10<br>Velociprey: Scaglia ×15<br>Minerale di ferro ×8 | 55.850 |
-| T4 | 406 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Velocidrome: Pelle ×35<br>Velocidrome: Scaglia ×18<br>Velocidrome: Gemma ×3<br>Velociprey: Scaglia ×25<br>Minerale di ferro ×12 | 94.750 |
-| T5 | 532 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Velocidrome: Pelle ×50<br>Velocidrome: Scaglia ×30<br>Velocidrome: Gemma ×6<br>Velociprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.090 |
+| T3 | 318 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Velocidrome: Pelle ×28<br>Velocidrome: Scaglia ×11<br>Velociprey: Scaglia ×17<br>Minerale di ferro ×9 | 55.850 |
+| T4 | 406 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Velocidrome: Pelle ×41<br>Velocidrome: Scaglia ×21<br>Velocidrome: Gemma ×4<br>Velociprey: Scaglia ×29<br>Minerale di ferro ×14 | 94.750 |
+| T5 | 532 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Velocidrome: Pelle ×60<br>Velocidrome: Scaglia ×36<br>Velocidrome: Gemma ×8<br>Velociprey: Scaglia ×48<br>Minerale di ferro ×24 | 211.090 |
 
 ## Cotta Velocidrome
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 24 | — | [Scherma](../abilita/scherma.md) 1 | Velocidrome: Pelle ×10<br>Velociprey: Scaglia ×6 | 580 |
 | T2 | 195 | 1 | [Scherma](../abilita/scherma.md) 1 | Velocidrome: Pelle ×18<br>Velocidrome: Scaglia ×4<br>Velociprey: Scaglia ×10 | 17.150 |
-| T3 | 318 | 1 | [Scherma](../abilita/scherma.md) 2 | Velocidrome: Pelle ×25<br>Velocidrome: Scaglia ×10<br>Velociprey: Scaglia ×15<br>Minerale di ferro ×8 | 55.850 |
-| T4 | 406 | 2 | [Scherma](../abilita/scherma.md) 2 | Velocidrome: Pelle ×35<br>Velocidrome: Scaglia ×18<br>Velocidrome: Gemma ×3<br>Velociprey: Scaglia ×25<br>Minerale di ferro ×12 | 94.750 |
-| T5 | 532 | 2 | [Scherma](../abilita/scherma.md) 2 | Velocidrome: Pelle ×50<br>Velocidrome: Scaglia ×30<br>Velocidrome: Gemma ×6<br>Velociprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.090 |
+| T3 | 318 | 1 | [Scherma](../abilita/scherma.md) 2 | Velocidrome: Pelle ×28<br>Velocidrome: Scaglia ×11<br>Velociprey: Scaglia ×17<br>Minerale di ferro ×9 | 55.850 |
+| T4 | 406 | 2 | [Scherma](../abilita/scherma.md) 2 | Velocidrome: Pelle ×41<br>Velocidrome: Scaglia ×21<br>Velocidrome: Gemma ×4<br>Velociprey: Scaglia ×29<br>Minerale di ferro ×14 | 94.750 |
+| T5 | 532 | 2 | [Scherma](../abilita/scherma.md) 2 | Velocidrome: Pelle ×60<br>Velocidrome: Scaglia ×36<br>Velocidrome: Gemma ×8<br>Velociprey: Scaglia ×48<br>Minerale di ferro ×24 | 211.090 |
 
 ## Bracciali Velocidrome
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 24 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Velocidrome: Pelle ×10<br>Velociprey: Scaglia ×6 | 580 |
 | T2 | 195 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Velocidrome: Pelle ×18<br>Velocidrome: Scaglia ×4<br>Velociprey: Scaglia ×10 | 17.150 |
-| T3 | 318 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Velocidrome: Pelle ×25<br>Velocidrome: Scaglia ×10<br>Velociprey: Scaglia ×15<br>Minerale di ferro ×8 | 55.850 |
-| T4 | 406 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Velocidrome: Pelle ×35<br>Velocidrome: Scaglia ×18<br>Velocidrome: Gemma ×3<br>Velociprey: Scaglia ×25<br>Minerale di ferro ×12 | 94.750 |
-| T5 | 532 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Velocidrome: Pelle ×50<br>Velocidrome: Scaglia ×30<br>Velocidrome: Gemma ×6<br>Velociprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.090 |
+| T3 | 318 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Velocidrome: Pelle ×28<br>Velocidrome: Scaglia ×11<br>Velociprey: Scaglia ×17<br>Minerale di ferro ×9 | 55.850 |
+| T4 | 406 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Velocidrome: Pelle ×41<br>Velocidrome: Scaglia ×21<br>Velocidrome: Gemma ×4<br>Velociprey: Scaglia ×29<br>Minerale di ferro ×14 | 94.750 |
+| T5 | 532 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Velocidrome: Pelle ×60<br>Velocidrome: Scaglia ×36<br>Velocidrome: Gemma ×8<br>Velociprey: Scaglia ×48<br>Minerale di ferro ×24 | 211.090 |
 
 ## Spira Velocidrome
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 24 | — | [Attacco su](../abilita/attacco-su.md) 1 | Velocidrome: Pelle ×10<br>Velociprey: Scaglia ×6 | 580 |
 | T2 | 195 | — | [Attacco su](../abilita/attacco-su.md) 2 | Velocidrome: Pelle ×18<br>Velocidrome: Scaglia ×4<br>Velociprey: Scaglia ×10 | 17.150 |
-| T3 | 318 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Velocidrome: Pelle ×25<br>Velocidrome: Scaglia ×10<br>Velociprey: Scaglia ×15<br>Minerale di ferro ×8 | 55.850 |
-| T4 | 406 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Velocidrome: Pelle ×35<br>Velocidrome: Scaglia ×18<br>Velocidrome: Gemma ×3<br>Velociprey: Scaglia ×25<br>Minerale di ferro ×12 | 94.750 |
-| T5 | 532 | 1 | [Attacco su](../abilita/attacco-su.md) 3 | Velocidrome: Pelle ×50<br>Velocidrome: Scaglia ×30<br>Velocidrome: Gemma ×6<br>Velociprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.090 |
+| T3 | 318 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Velocidrome: Pelle ×28<br>Velocidrome: Scaglia ×11<br>Velociprey: Scaglia ×17<br>Minerale di ferro ×9 | 55.850 |
+| T4 | 406 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Velocidrome: Pelle ×41<br>Velocidrome: Scaglia ×21<br>Velocidrome: Gemma ×4<br>Velociprey: Scaglia ×29<br>Minerale di ferro ×14 | 94.750 |
+| T5 | 532 | 1 | [Attacco su](../abilita/attacco-su.md) 3 | Velocidrome: Pelle ×60<br>Velocidrome: Scaglia ×36<br>Velocidrome: Gemma ×8<br>Velociprey: Scaglia ×48<br>Minerale di ferro ×24 | 211.090 |
 
 ## Schinieri Velocidrome
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 24 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Velocidrome: Pelle ×10<br>Velociprey: Scaglia ×6 | 580 |
 | T2 | 195 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Velocidrome: Pelle ×18<br>Velocidrome: Scaglia ×4<br>Velociprey: Scaglia ×10 | 17.150 |
-| T3 | 318 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Velocidrome: Pelle ×25<br>Velocidrome: Scaglia ×10<br>Velociprey: Scaglia ×15<br>Minerale di ferro ×8 | 55.850 |
-| T4 | 406 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Velocidrome: Pelle ×35<br>Velocidrome: Scaglia ×18<br>Velocidrome: Gemma ×3<br>Velociprey: Scaglia ×25<br>Minerale di ferro ×12 | 94.750 |
-| T5 | 532 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Velocidrome: Pelle ×50<br>Velocidrome: Scaglia ×30<br>Velocidrome: Gemma ×6<br>Velociprey: Scaglia ×40<br>Minerale di ferro ×20 | 211.090 |
+| T3 | 318 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Velocidrome: Pelle ×28<br>Velocidrome: Scaglia ×11<br>Velociprey: Scaglia ×17<br>Minerale di ferro ×9 | 55.850 |
+| T4 | 406 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Velocidrome: Pelle ×41<br>Velocidrome: Scaglia ×21<br>Velocidrome: Gemma ×4<br>Velociprey: Scaglia ×29<br>Minerale di ferro ×14 | 94.750 |
+| T5 | 532 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Velocidrome: Pelle ×60<br>Velocidrome: Scaglia ×36<br>Velocidrome: Gemma ×8<br>Velociprey: Scaglia ×48<br>Minerale di ferro ×24 | 211.090 |
 
 ## Vedi anche
 

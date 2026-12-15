@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 32 | — | [Evasione](../abilita/evasione.md) 1 | Gypceros: Pelle ×10 | 960 |
 | T2 | 201 | 1 | [Evasione](../abilita/evasione.md) 2 | Gypceros: Pelle ×18<br>Gypceros: Cresta ×4 | 18.000 |
-| T3 | 322 | 1 | [Evasione](../abilita/evasione.md) 2 | Gypceros: Pelle ×25<br>Gypceros: Cresta ×10<br>Minerale di machalite ×8 | 57.300 |
-| T4 | 409 | 2 | [Evasione](../abilita/evasione.md) 2 | Gypceros: Pelle ×35<br>Gypceros: Cresta ×18<br>Gypceros: Gemma ×3<br>Minerale di machalite ×12 | 96.410 |
-| T5 | 533 | 2 | [Evasione](../abilita/evasione.md) 3 | Gypceros: Pelle ×50<br>Gypceros: Cresta ×30<br>Gypceros: Gemma ×6<br>Minerale di machalite ×20 | 213.130 |
+| T3 | 322 | 1 | [Evasione](../abilita/evasione.md) 2 | Gypceros: Pelle ×28<br>Gypceros: Cresta ×11<br>Minerale di machalite ×9 | 57.300 |
+| T4 | 409 | 2 | [Evasione](../abilita/evasione.md) 2 | Gypceros: Pelle ×41<br>Gypceros: Cresta ×21<br>Gypceros: Gemma ×4<br>Minerale di machalite ×14 | 96.410 |
+| T5 | 533 | 2 | [Evasione](../abilita/evasione.md) 3 | Gypceros: Pelle ×60<br>Gypceros: Cresta ×36<br>Gypceros: Gemma ×8<br>Minerale di machalite ×24 | 213.130 |
 
 ## Cotta Gypceros
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 32 | 1 | [Recupero](../abilita/recupero.md) 1 | Gypceros: Pelle ×10 | 960 |
 | T2 | 201 | 1 | [Recupero](../abilita/recupero.md) 1 | Gypceros: Pelle ×18<br>Gypceros: Cresta ×4 | 18.000 |
-| T3 | 322 | 1 | [Recupero](../abilita/recupero.md) 2 | Gypceros: Pelle ×25<br>Gypceros: Cresta ×10<br>Minerale di machalite ×8 | 57.300 |
-| T4 | 409 | 2 | [Recupero](../abilita/recupero.md) 2 | Gypceros: Pelle ×35<br>Gypceros: Cresta ×18<br>Gypceros: Gemma ×3<br>Minerale di machalite ×12 | 96.410 |
-| T5 | 533 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Gypceros: Pelle ×50<br>Gypceros: Cresta ×30<br>Gypceros: Gemma ×6<br>Minerale di machalite ×20 | 213.130 |
+| T3 | 322 | 1 | [Recupero](../abilita/recupero.md) 2 | Gypceros: Pelle ×28<br>Gypceros: Cresta ×11<br>Minerale di machalite ×9 | 57.300 |
+| T4 | 409 | 2 | [Recupero](../abilita/recupero.md) 2 | Gypceros: Pelle ×41<br>Gypceros: Cresta ×21<br>Gypceros: Gemma ×4<br>Minerale di machalite ×14 | 96.410 |
+| T5 | 533 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Gypceros: Pelle ×60<br>Gypceros: Cresta ×36<br>Gypceros: Gemma ×8<br>Minerale di machalite ×24 | 213.130 |
 
 ## Bracciali Gypceros
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 32 | — | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Gypceros: Pelle ×10 | 960 |
 | T2 | 201 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Gypceros: Pelle ×18<br>Gypceros: Cresta ×4 | 18.000 |
-| T3 | 322 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | Gypceros: Pelle ×25<br>Gypceros: Cresta ×10<br>Minerale di machalite ×8 | 57.300 |
-| T4 | 409 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | Gypceros: Pelle ×35<br>Gypceros: Cresta ×18<br>Gypceros: Gemma ×3<br>Minerale di machalite ×12 | 96.410 |
-| T5 | 533 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | Gypceros: Pelle ×50<br>Gypceros: Cresta ×30<br>Gypceros: Gemma ×6<br>Minerale di machalite ×20 | 213.130 |
+| T3 | 322 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | Gypceros: Pelle ×28<br>Gypceros: Cresta ×11<br>Minerale di machalite ×9 | 57.300 |
+| T4 | 409 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | Gypceros: Pelle ×41<br>Gypceros: Cresta ×21<br>Gypceros: Gemma ×4<br>Minerale di machalite ×14 | 96.410 |
+| T5 | 533 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | Gypceros: Pelle ×60<br>Gypceros: Cresta ×36<br>Gypceros: Gemma ×8<br>Minerale di machalite ×24 | 213.130 |
 
 ## Spira Gypceros
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 32 | — | [Status up](../abilita/status-up.md) 1 | Gypceros: Pelle ×10 | 960 |
 | T2 | 201 | — | [Status up](../abilita/status-up.md) 2 | Gypceros: Pelle ×18<br>Gypceros: Cresta ×4 | 18.000 |
-| T3 | 322 | 1 | [Status up](../abilita/status-up.md) 2 | Gypceros: Pelle ×25<br>Gypceros: Cresta ×10<br>Minerale di machalite ×8 | 57.300 |
-| T4 | 409 | 1 | [Status up](../abilita/status-up.md) 3 | Gypceros: Pelle ×35<br>Gypceros: Cresta ×18<br>Gypceros: Gemma ×3<br>Minerale di machalite ×12 | 96.410 |
-| T5 | 533 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Medicina](../abilita/medicina.md) 2 | Gypceros: Pelle ×50<br>Gypceros: Cresta ×30<br>Gypceros: Gemma ×6<br>Minerale di machalite ×20 | 213.130 |
+| T3 | 322 | 1 | [Status up](../abilita/status-up.md) 2 | Gypceros: Pelle ×28<br>Gypceros: Cresta ×11<br>Minerale di machalite ×9 | 57.300 |
+| T4 | 409 | 1 | [Status up](../abilita/status-up.md) 3 | Gypceros: Pelle ×41<br>Gypceros: Cresta ×21<br>Gypceros: Gemma ×4<br>Minerale di machalite ×14 | 96.410 |
+| T5 | 533 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Medicina](../abilita/medicina.md) 2 | Gypceros: Pelle ×60<br>Gypceros: Cresta ×36<br>Gypceros: Gemma ×8<br>Minerale di machalite ×24 | 213.130 |
 
 ## Schinieri Gypceros
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 32 | — | [Guardia](../abilita/guardia.md) 1 | Gypceros: Pelle ×10 | 960 |
 | T2 | 201 | — | [Guardia](../abilita/guardia.md) 1 | Gypceros: Pelle ×18<br>Gypceros: Cresta ×4 | 18.000 |
-| T3 | 322 | 1 | [Guardia](../abilita/guardia.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gypceros: Pelle ×25<br>Gypceros: Cresta ×10<br>Minerale di machalite ×8 | 57.300 |
-| T4 | 409 | 1 | [Guardia](../abilita/guardia.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gypceros: Pelle ×35<br>Gypceros: Cresta ×18<br>Gypceros: Gemma ×3<br>Minerale di machalite ×12 | 96.410 |
-| T5 | 533 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gypceros: Pelle ×50<br>Gypceros: Cresta ×30<br>Gypceros: Gemma ×6<br>Minerale di machalite ×20 | 213.130 |
+| T3 | 322 | 1 | [Guardia](../abilita/guardia.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gypceros: Pelle ×28<br>Gypceros: Cresta ×11<br>Minerale di machalite ×9 | 57.300 |
+| T4 | 409 | 1 | [Guardia](../abilita/guardia.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gypceros: Pelle ×41<br>Gypceros: Cresta ×21<br>Gypceros: Gemma ×4<br>Minerale di machalite ×14 | 96.410 |
+| T5 | 533 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gypceros: Pelle ×60<br>Gypceros: Cresta ×36<br>Gypceros: Gemma ×8<br>Minerale di machalite ×24 | 213.130 |
 
 ## Vedi anche
 

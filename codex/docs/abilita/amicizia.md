@@ -37,8 +37,8 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Amicizia I | 1 | 60 | Gioiello suiko ×3<br>Qurupeco: Piuma ×15 | 20.200 |
-| Gemma Amicizia II | 2 | 200 | Gioiello scorrisangue ×5<br>Rathian dorata: Ala ×20<br>Rathian dorata: Gemma ×5 | 833.600 |
-| Gemma Amicizia III | 3 | 300 | Gioiello lapislazuli ×8<br>Rathian dorata: Ala ×40<br>Rathian dorata: Gemma ×15 | 2.500.000 |
+| Gemma Amicizia II | 2 | 200 | Gioiello scorrisangue ×6<br>Rathian dorata: Ala ×22<br>Rathian dorata: Gemma ×6 | 833.600 |
+| Gemma Amicizia III | 3 | 300 | Gioiello lapislazuli ×10<br>Rathian dorata: Ala ×46<br>Rathian dorata: Gemma ×18 | 2.500.000 |
 
 
 ## Vedi anche

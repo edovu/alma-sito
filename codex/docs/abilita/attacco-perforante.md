@@ -49,8 +49,8 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Attacco perforante I | 1 | 120 | Gioiello akito ×3<br>Monoblos: Guscio ×25 | 55.900 |
-| Gemma Attacco perforante II | 2 | 250 | Gioiello scorrisangue ×5<br>Monoblos bianco: Corno ×20<br>Monoblos bianco: Gemma ×5 | 833.600 |
-| Gemma Attacco perforante III | 3 | 350 | Gioiello lapislazuli ×8<br>Monoblos bianco: Corno ×40<br>Monoblos bianco: Gemma ×15 | 3.500.000 |
+| Gemma Attacco perforante II | 2 | 250 | Gioiello scorrisangue ×6<br>Monoblos bianco: Corno ×22<br>Monoblos bianco: Gemma ×6 | 833.600 |
+| Gemma Attacco perforante III | 3 | 350 | Gioiello lapislazuli ×10<br>Monoblos bianco: Corno ×46<br>Monoblos bianco: Gemma ×18 | 3.500.000 |
 
 ### Abilità combinate
 

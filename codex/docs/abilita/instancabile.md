@@ -96,8 +96,8 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Instancabile I | 1 | 60 | Gioiello suiko ×3<br>Velocidrome: Pelle ×15 | 20.200 |
-| Gemma Instancabile II | 2 | 200 | Gioiello scorrisangue ×5<br>Barioth: Zanna ×20<br>Barioth: Gemma ×5 | 833.600 |
-| Gemma Instancabile III | 3 | 300 | Gioiello lapislazuli ×8<br>Barioth: Zanna ×40<br>Barioth: Gemma ×15 | 2.500.000 |
+| Gemma Instancabile II | 2 | 200 | Gioiello scorrisangue ×6<br>Barioth: Zanna ×22<br>Barioth: Gemma ×6 | 833.600 |
+| Gemma Instancabile III | 3 | 300 | Gioiello lapislazuli ×10<br>Barioth: Zanna ×46<br>Barioth: Gemma ×18 | 2.500.000 |
 
 
 ## Vedi anche

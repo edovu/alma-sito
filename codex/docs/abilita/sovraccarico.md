@@ -41,8 +41,8 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Sovraccarico I | 1 | 120 | Gioiello akito ×3<br>Lagiacrus: Scaglia ×25 | 42.600 |
-| Gemma Sovraccarico II | 2 | 250 | Gioiello lucedisol ×5<br>Shen Gaoren: Corazza ×20<br>Shen Gaoren: Gemma ×5 | 385.500 |
-| Gemma Sovraccarico III | 3 | 350 | Gioiello lapislazuli ×8<br>Shen Gaoren: Corazza ×40<br>Shen Gaoren: Gemma ×15 | 3.500.000 |
+| Gemma Sovraccarico II | 2 | 250 | Gioiello lucedisol ×6<br>Shen Gaoren: Corazza ×22<br>Shen Gaoren: Gemma ×6 | 385.500 |
+| Gemma Sovraccarico III | 3 | 350 | Gioiello lapislazuli ×10<br>Shen Gaoren: Corazza ×46<br>Shen Gaoren: Gemma ×18 | 3.500.000 |
 
 
 ## Vedi anche

@@ -41,8 +41,8 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Attacco forte I | 1 | 120 | Gioiello akito ×3<br>Diablos nera: Guscio ×30<br>Diablos nera: Corno ×10 | 128.500 |
-| Gemma Attacco forte II | 2 | 250 | Gioiello lapislazuli ×5<br>Lao-Shan Lung: Roccia ×25<br>Lao-Shan Lung: Gemma ×8 | 1.188.500 |
-| Gemma Attacco forte III | 3 | 350 | Gioiello lapislazuli ×8<br>Lao-Shan Lung: Roccia ×40<br>Lao-Shan Lung: Gemma ×15 | 3.500.000 |
+| Gemma Attacco forte II | 2 | 250 | Gioiello lapislazuli ×6<br>Lao-Shan Lung: Roccia ×28<br>Lao-Shan Lung: Gemma ×9 | 1.188.500 |
+| Gemma Attacco forte III | 3 | 350 | Gioiello lapislazuli ×10<br>Lao-Shan Lung: Roccia ×46<br>Lao-Shan Lung: Gemma ×18 | 3.500.000 |
 
 ### Abilità combinate
 

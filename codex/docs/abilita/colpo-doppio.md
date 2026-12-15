@@ -45,8 +45,8 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Colpo doppio I | 1 | 120 | Gioiello akito ×3<br>Rathalos azzurro: Scaglia ×30<br>Rathalos azzurro: Corazza ×10 | 128.500 |
-| Gemma Colpo doppio II | 2 | 250 | Gioiello lapislazuli ×5<br>Alatreon: Placca ×25<br>Alatreon: Gemma ×8 | 1.188.500 |
-| Gemma Colpo doppio III | 3 | 350 | Gioiello lapislazuli ×8<br>Alatreon: Placca ×40<br>Alatreon: Gemma ×15 | 3.500.000 |
+| Gemma Colpo doppio II | 2 | 250 | Gioiello lapislazuli ×6<br>Alatreon: Placca ×28<br>Alatreon: Gemma ×9 | 1.188.500 |
+| Gemma Colpo doppio III | 3 | 350 | Gioiello lapislazuli ×10<br>Alatreon: Placca ×46<br>Alatreon: Gemma ×18 | 3.500.000 |
 
 
 ## Vedi anche

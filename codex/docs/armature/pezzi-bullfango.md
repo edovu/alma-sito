@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 1 | — | [Attacco su](../abilita/attacco-su.md) 1 | Bullfango: Pelle ×10 | 60 |
 | T2 | 184 | — | [Attacco su](../abilita/attacco-su.md) 2 | Bullfango: Pelle ×18<br>Bullfango: Zanna ×4 | 15.570 |
-| T3 | 310 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Bullfango: Pelle ×25<br>Bullfango: Zanna ×10<br>Minerale di ferro ×8 | 53.160 |
-| T4 | 400 | 1 | [Attacco su](../abilita/attacco-su.md) 3 | Bullfango: Pelle ×35<br>Bullfango: Zanna ×18<br>Bullfango: Criniera ×3<br>Minerale di ferro ×12 | 91.660 |
-| T5 | 529 | 1 | [Attacco su](../abilita/attacco-su.md) 3 | Bullfango: Pelle ×50<br>Bullfango: Zanna ×30<br>Bullfango: Criniera ×6<br>Minerale di ferro ×20 | 207.270 |
+| T3 | 310 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Bullfango: Pelle ×28<br>Bullfango: Zanna ×11<br>Minerale di ferro ×9 | 53.160 |
+| T4 | 400 | 1 | [Attacco su](../abilita/attacco-su.md) 3 | Bullfango: Pelle ×41<br>Bullfango: Zanna ×21<br>Bullfango: Criniera ×4<br>Minerale di ferro ×14 | 91.660 |
+| T5 | 529 | 1 | [Attacco su](../abilita/attacco-su.md) 3 | Bullfango: Pelle ×60<br>Bullfango: Zanna ×36<br>Bullfango: Criniera ×8<br>Minerale di ferro ×24 | 207.270 |
 
 ## Schinieri Bullfango
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 1 | — | [Difesa su](../abilita/difesa-su.md) 1 | Bullfango: Pelle ×10 | 60 |
 | T2 | 184 | — | [Difesa su](../abilita/difesa-su.md) 2 | Bullfango: Pelle ×18<br>Bullfango: Zanna ×4 | 15.570 |
-| T3 | 310 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Bullfango: Pelle ×25<br>Bullfango: Zanna ×10<br>Minerale di ferro ×8 | 53.160 |
-| T4 | 400 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | Bullfango: Pelle ×35<br>Bullfango: Zanna ×18<br>Bullfango: Criniera ×3<br>Minerale di ferro ×12 | 91.660 |
-| T5 | 529 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | Bullfango: Pelle ×50<br>Bullfango: Zanna ×30<br>Bullfango: Criniera ×6<br>Minerale di ferro ×20 | 207.270 |
+| T3 | 310 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Bullfango: Pelle ×28<br>Bullfango: Zanna ×11<br>Minerale di ferro ×9 | 53.160 |
+| T4 | 400 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | Bullfango: Pelle ×41<br>Bullfango: Zanna ×21<br>Bullfango: Criniera ×4<br>Minerale di ferro ×14 | 91.660 |
+| T5 | 529 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | Bullfango: Pelle ×60<br>Bullfango: Zanna ×36<br>Bullfango: Criniera ×8<br>Minerale di ferro ×24 | 207.270 |
 
 ## Vedi anche
 

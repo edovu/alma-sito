@@ -61,7 +61,7 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Stamina su I | 1 | 120 | Gioiello akito ×3<br>Plesioth: Scaglia ×30<br>Plesioth: Pinna ×10 | 128.500 |
-| Gemma Stamina su II | 2 | 250 | Gioiello lapislazuli ×5<br>Kushala Daora ruggine: Piastra ×25<br>Kushala Daora ruggine: Gemma ×8 | 1.188.500 |
+| Gemma Stamina su II | 2 | 250 | Gioiello lapislazuli ×6<br>Kushala Daora ruggine: Piastra ×28<br>Kushala Daora ruggine: Gemma ×9 | 1.188.500 |
 
 
 ## Vedi anche

@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 22 | — | [Instancabile](../abilita/instancabile.md) 1 | Gendrome: Pelle ×10<br>Genprey: Scaglia ×6 | 490 |
 | T2 | 193 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Gendrome: Pelle ×18<br>Gendrome: Scaglia ×4<br>Genprey: Scaglia ×10 | 16.930 |
-| T3 | 317 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Gendrome: Pelle ×25<br>Gendrome: Scaglia ×10<br>Genprey: Scaglia ×15<br>Minerale di ferro ×8 | 55.490 |
-| T4 | 405 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Gendrome: Pelle ×35<br>Gendrome: Scaglia ×18<br>Gendrome: Gemma ×3<br>Genprey: Scaglia ×25<br>Minerale di ferro ×12 | 94.340 |
-| T5 | 531 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Gendrome: Pelle ×50<br>Gendrome: Scaglia ×30<br>Gendrome: Gemma ×6<br>Genprey: Scaglia ×40<br>Minerale di ferro ×20 | 210.580 |
+| T3 | 317 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Gendrome: Pelle ×28<br>Gendrome: Scaglia ×11<br>Genprey: Scaglia ×17<br>Minerale di ferro ×9 | 55.490 |
+| T4 | 405 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Gendrome: Pelle ×41<br>Gendrome: Scaglia ×21<br>Gendrome: Gemma ×4<br>Genprey: Scaglia ×29<br>Minerale di ferro ×14 | 94.340 |
+| T5 | 531 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Gendrome: Pelle ×60<br>Gendrome: Scaglia ×36<br>Gendrome: Gemma ×8<br>Genprey: Scaglia ×48<br>Minerale di ferro ×24 | 210.580 |
 
 ## Cotta Gendrome
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 22 | — | [Stamina su](../abilita/stamina-su.md) 1 | Gendrome: Pelle ×10<br>Genprey: Scaglia ×6 | 490 |
 | T2 | 193 | 1 | [Stamina su](../abilita/stamina-su.md) 1 | Gendrome: Pelle ×18<br>Gendrome: Scaglia ×4<br>Genprey: Scaglia ×10 | 16.930 |
-| T3 | 317 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | Gendrome: Pelle ×25<br>Gendrome: Scaglia ×10<br>Genprey: Scaglia ×15<br>Minerale di ferro ×8 | 55.490 |
-| T4 | 405 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | Gendrome: Pelle ×35<br>Gendrome: Scaglia ×18<br>Gendrome: Gemma ×3<br>Genprey: Scaglia ×25<br>Minerale di ferro ×12 | 94.340 |
-| T5 | 531 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | Gendrome: Pelle ×50<br>Gendrome: Scaglia ×30<br>Gendrome: Gemma ×6<br>Genprey: Scaglia ×40<br>Minerale di ferro ×20 | 210.580 |
+| T3 | 317 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | Gendrome: Pelle ×28<br>Gendrome: Scaglia ×11<br>Genprey: Scaglia ×17<br>Minerale di ferro ×9 | 55.490 |
+| T4 | 405 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | Gendrome: Pelle ×41<br>Gendrome: Scaglia ×21<br>Gendrome: Gemma ×4<br>Genprey: Scaglia ×29<br>Minerale di ferro ×14 | 94.340 |
+| T5 | 531 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | Gendrome: Pelle ×60<br>Gendrome: Scaglia ×36<br>Gendrome: Gemma ×8<br>Genprey: Scaglia ×48<br>Minerale di ferro ×24 | 210.580 |
 
 ## Bracciali Gendrome
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 22 | — | [Status up](../abilita/status-up.md) 1 | Gendrome: Pelle ×10<br>Genprey: Scaglia ×6 | 490 |
 | T2 | 193 | — | [Status up](../abilita/status-up.md) 2 | Gendrome: Pelle ×18<br>Gendrome: Scaglia ×4<br>Genprey: Scaglia ×10 | 16.930 |
-| T3 | 317 | 1 | [Status up](../abilita/status-up.md) 2 | Gendrome: Pelle ×25<br>Gendrome: Scaglia ×10<br>Genprey: Scaglia ×15<br>Minerale di ferro ×8 | 55.490 |
-| T4 | 405 | 1 | [Status up](../abilita/status-up.md) 2 | Gendrome: Pelle ×35<br>Gendrome: Scaglia ×18<br>Gendrome: Gemma ×3<br>Genprey: Scaglia ×25<br>Minerale di ferro ×12 | 94.340 |
-| T5 | 531 | 2 | [Status up](../abilita/status-up.md) 3 | Gendrome: Pelle ×50<br>Gendrome: Scaglia ×30<br>Gendrome: Gemma ×6<br>Genprey: Scaglia ×40<br>Minerale di ferro ×20 | 210.580 |
+| T3 | 317 | 1 | [Status up](../abilita/status-up.md) 2 | Gendrome: Pelle ×28<br>Gendrome: Scaglia ×11<br>Genprey: Scaglia ×17<br>Minerale di ferro ×9 | 55.490 |
+| T4 | 405 | 1 | [Status up](../abilita/status-up.md) 2 | Gendrome: Pelle ×41<br>Gendrome: Scaglia ×21<br>Gendrome: Gemma ×4<br>Genprey: Scaglia ×29<br>Minerale di ferro ×14 | 94.340 |
+| T5 | 531 | 2 | [Status up](../abilita/status-up.md) 3 | Gendrome: Pelle ×60<br>Gendrome: Scaglia ×36<br>Gendrome: Gemma ×8<br>Genprey: Scaglia ×48<br>Minerale di ferro ×24 | 210.580 |
 
 ## Spira Gendrome
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 22 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Gendrome: Pelle ×10<br>Genprey: Scaglia ×6 | 490 |
 | T2 | 193 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Gendrome: Pelle ×18<br>Gendrome: Scaglia ×4<br>Genprey: Scaglia ×10 | 16.930 |
-| T3 | 317 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Gendrome: Pelle ×25<br>Gendrome: Scaglia ×10<br>Genprey: Scaglia ×15<br>Minerale di ferro ×8 | 55.490 |
-| T4 | 405 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Gendrome: Pelle ×35<br>Gendrome: Scaglia ×18<br>Gendrome: Gemma ×3<br>Genprey: Scaglia ×25<br>Minerale di ferro ×12 | 94.340 |
-| T5 | 531 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Gendrome: Pelle ×50<br>Gendrome: Scaglia ×30<br>Gendrome: Gemma ×6<br>Genprey: Scaglia ×40<br>Minerale di ferro ×20 | 210.580 |
+| T3 | 317 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Gendrome: Pelle ×28<br>Gendrome: Scaglia ×11<br>Genprey: Scaglia ×17<br>Minerale di ferro ×9 | 55.490 |
+| T4 | 405 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Gendrome: Pelle ×41<br>Gendrome: Scaglia ×21<br>Gendrome: Gemma ×4<br>Genprey: Scaglia ×29<br>Minerale di ferro ×14 | 94.340 |
+| T5 | 531 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Gendrome: Pelle ×60<br>Gendrome: Scaglia ×36<br>Gendrome: Gemma ×8<br>Genprey: Scaglia ×48<br>Minerale di ferro ×24 | 210.580 |
 
 ## Schinieri Gendrome
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 22 | — | [Medicina](../abilita/medicina.md) 1 | Gendrome: Pelle ×10<br>Genprey: Scaglia ×6 | 490 |
 | T2 | 193 | — | [Medicina](../abilita/medicina.md) 1 | Gendrome: Pelle ×18<br>Gendrome: Scaglia ×4<br>Genprey: Scaglia ×10 | 16.930 |
-| T3 | 317 | 1 | [Medicina](../abilita/medicina.md) 2 | Gendrome: Pelle ×25<br>Gendrome: Scaglia ×10<br>Genprey: Scaglia ×15<br>Minerale di ferro ×8 | 55.490 |
-| T4 | 405 | 1 | [Medicina](../abilita/medicina.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gendrome: Pelle ×35<br>Gendrome: Scaglia ×18<br>Gendrome: Gemma ×3<br>Genprey: Scaglia ×25<br>Minerale di ferro ×12 | 94.340 |
-| T5 | 531 | 1 | [Medicina](../abilita/medicina.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gendrome: Pelle ×50<br>Gendrome: Scaglia ×30<br>Gendrome: Gemma ×6<br>Genprey: Scaglia ×40<br>Minerale di ferro ×20 | 210.580 |
+| T3 | 317 | 1 | [Medicina](../abilita/medicina.md) 2 | Gendrome: Pelle ×28<br>Gendrome: Scaglia ×11<br>Genprey: Scaglia ×17<br>Minerale di ferro ×9 | 55.490 |
+| T4 | 405 | 1 | [Medicina](../abilita/medicina.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gendrome: Pelle ×41<br>Gendrome: Scaglia ×21<br>Gendrome: Gemma ×4<br>Genprey: Scaglia ×29<br>Minerale di ferro ×14 | 94.340 |
+| T5 | 531 | 1 | [Medicina](../abilita/medicina.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gendrome: Pelle ×60<br>Gendrome: Scaglia ×36<br>Gendrome: Gemma ×8<br>Genprey: Scaglia ×48<br>Minerale di ferro ×24 | 210.580 |
 
 ## Vedi anche
 

@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 48 | — | [Incoraggiare](../abilita/incoraggiare.md) 1 | Gobul: Pelle ×10 | 1.890 |
 | T2 | 213 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 2 | Gobul: Pelle ×18<br>Gobul: Esca ×4 | 19.860 |
-| T3 | 330 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 2 | Gobul: Pelle ×25<br>Gobul: Esca ×10<br>Minerale di machalite ×8 | 60.410 |
-| T4 | 415 | 2 | [Incoraggiare](../abilita/incoraggiare.md) 2 | Gobul: Pelle ×35<br>Gobul: Esca ×18<br>Gobul: Gemma ×3<br>Minerale di machalite ×12 | 99.970 |
-| T5 | 535 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Maestro del Ko](../abilita/maestro-del-ko.md) 1 | Gobul: Pelle ×50<br>Gobul: Esca ×30<br>Gobul: Gemma ×6<br>Minerale di machalite ×20 | 217.490 |
+| T3 | 330 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 2 | Gobul: Pelle ×28<br>Gobul: Esca ×11<br>Minerale di machalite ×9 | 60.410 |
+| T4 | 415 | 2 | [Incoraggiare](../abilita/incoraggiare.md) 2 | Gobul: Pelle ×41<br>Gobul: Esca ×21<br>Gobul: Gemma ×4<br>Minerale di machalite ×14 | 99.970 |
+| T5 | 535 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Maestro del Ko](../abilita/maestro-del-ko.md) 1 | Gobul: Pelle ×60<br>Gobul: Esca ×36<br>Gobul: Gemma ×8<br>Minerale di machalite ×24 | 217.490 |
 
 ## Cotta Gobul
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 48 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Gobul: Pelle ×10 | 1.890 |
 | T2 | 213 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Gobul: Pelle ×18<br>Gobul: Esca ×4 | 19.860 |
-| T3 | 330 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Gobul: Pelle ×25<br>Gobul: Esca ×10<br>Minerale di machalite ×8 | 60.410 |
-| T4 | 415 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Gobul: Pelle ×35<br>Gobul: Esca ×18<br>Gobul: Gemma ×3<br>Minerale di machalite ×12 | 99.970 |
-| T5 | 535 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Gobul: Pelle ×50<br>Gobul: Esca ×30<br>Gobul: Gemma ×6<br>Minerale di machalite ×20 | 217.490 |
+| T3 | 330 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Gobul: Pelle ×28<br>Gobul: Esca ×11<br>Minerale di machalite ×9 | 60.410 |
+| T4 | 415 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Gobul: Pelle ×41<br>Gobul: Esca ×21<br>Gobul: Gemma ×4<br>Minerale di machalite ×14 | 99.970 |
+| T5 | 535 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Gobul: Pelle ×60<br>Gobul: Esca ×36<br>Gobul: Gemma ×8<br>Minerale di machalite ×24 | 217.490 |
 
 ## Bracciali Gobul
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 48 | — | [Pazienza](../abilita/pazienza.md) 1 | Gobul: Pelle ×10 | 1.890 |
 | T2 | 213 | 1 | [Pazienza](../abilita/pazienza.md) 1 | Gobul: Pelle ×18<br>Gobul: Esca ×4 | 19.860 |
-| T3 | 330 | 1 | [Pazienza](../abilita/pazienza.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Gobul: Pelle ×25<br>Gobul: Esca ×10<br>Minerale di machalite ×8 | 60.410 |
-| T4 | 415 | 1 | [Pazienza](../abilita/pazienza.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | Gobul: Pelle ×35<br>Gobul: Esca ×18<br>Gobul: Gemma ×3<br>Minerale di machalite ×12 | 99.970 |
-| T5 | 535 | 2 | [Pazienza](../abilita/pazienza.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | Gobul: Pelle ×50<br>Gobul: Esca ×30<br>Gobul: Gemma ×6<br>Minerale di machalite ×20 | 217.490 |
+| T3 | 330 | 1 | [Pazienza](../abilita/pazienza.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Gobul: Pelle ×28<br>Gobul: Esca ×11<br>Minerale di machalite ×9 | 60.410 |
+| T4 | 415 | 1 | [Pazienza](../abilita/pazienza.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | Gobul: Pelle ×41<br>Gobul: Esca ×21<br>Gobul: Gemma ×4<br>Minerale di machalite ×14 | 99.970 |
+| T5 | 535 | 2 | [Pazienza](../abilita/pazienza.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | Gobul: Pelle ×60<br>Gobul: Esca ×36<br>Gobul: Gemma ×8<br>Minerale di machalite ×24 | 217.490 |
 
 ## Spira Gobul
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 48 | — | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1 | Gobul: Pelle ×10 | 1.890 |
 | T2 | 213 | — | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1 | Gobul: Pelle ×18<br>Gobul: Esca ×4 | 19.860 |
-| T3 | 330 | 1 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Gobul: Pelle ×25<br>Gobul: Esca ×10<br>Minerale di machalite ×8 | 60.410 |
-| T4 | 415 | 1 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Gobul: Pelle ×35<br>Gobul: Esca ×18<br>Gobul: Gemma ×3<br>Minerale di machalite ×12 | 99.970 |
-| T5 | 535 | 1 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Gobul: Pelle ×50<br>Gobul: Esca ×30<br>Gobul: Gemma ×6<br>Minerale di machalite ×20 | 217.490 |
+| T3 | 330 | 1 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Gobul: Pelle ×28<br>Gobul: Esca ×11<br>Minerale di machalite ×9 | 60.410 |
+| T4 | 415 | 1 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Gobul: Pelle ×41<br>Gobul: Esca ×21<br>Gobul: Gemma ×4<br>Minerale di machalite ×14 | 99.970 |
+| T5 | 535 | 1 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Gobul: Pelle ×60<br>Gobul: Esca ×36<br>Gobul: Gemma ×8<br>Minerale di machalite ×24 | 217.490 |
 
 ## Schinieri Gobul
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 48 | — | [Attacco su](../abilita/attacco-su.md) 1 | Gobul: Pelle ×10 | 1.890 |
 | T2 | 213 | — | [Attacco su](../abilita/attacco-su.md) 1 | Gobul: Pelle ×18<br>Gobul: Esca ×4 | 19.860 |
-| T3 | 330 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gobul: Pelle ×25<br>Gobul: Esca ×10<br>Minerale di machalite ×8 | 60.410 |
-| T4 | 415 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gobul: Pelle ×35<br>Gobul: Esca ×18<br>Gobul: Gemma ×3<br>Minerale di machalite ×12 | 99.970 |
-| T5 | 535 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gobul: Pelle ×50<br>Gobul: Esca ×30<br>Gobul: Gemma ×6<br>Minerale di machalite ×20 | 217.490 |
+| T3 | 330 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gobul: Pelle ×28<br>Gobul: Esca ×11<br>Minerale di machalite ×9 | 60.410 |
+| T4 | 415 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gobul: Pelle ×41<br>Gobul: Esca ×21<br>Gobul: Gemma ×4<br>Minerale di machalite ×14 | 99.970 |
+| T5 | 535 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gobul: Pelle ×60<br>Gobul: Esca ×36<br>Gobul: Gemma ×8<br>Minerale di machalite ×24 | 217.490 |
 
 ## Vedi anche
 

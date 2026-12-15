@@ -67,8 +67,8 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Punto debole I | 1 | 120 | Gioiello akito ×3<br>Glavenus: Scaglia ×30<br>Glavenus: Coda ×10 | 128.500 |
-| Gemma Punto debole II | 2 | 250 | Gioiello lapislazuli ×5<br>Ukanlos: Zanna ×25<br>Ukanlos: Gemma ×8 | 1.188.500 |
-| Gemma Punto debole III | 3 | 350 | Gioiello lapislazuli ×8<br>Ukanlos: Zanna ×40<br>Ukanlos: Gemma ×15 | 3.500.000 |
+| Gemma Punto debole II | 2 | 250 | Gioiello lapislazuli ×6<br>Ukanlos: Zanna ×28<br>Ukanlos: Gemma ×9 | 1.188.500 |
+| Gemma Punto debole III | 3 | 350 | Gioiello lapislazuli ×10<br>Ukanlos: Zanna ×46<br>Ukanlos: Gemma ×18 | 3.500.000 |
 
 
 ## Vedi anche

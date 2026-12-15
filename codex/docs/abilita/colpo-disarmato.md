@@ -43,8 +43,8 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Colpo disarmato I | 1 | 60 | Gioiello suiko ×3<br>Congalala: Artiglio ×15 | 20.200 |
-| Gemma Colpo disarmato II | 2 | 200 | Gioiello scorrisangue ×5<br>Rajang: Pelliccia ×20<br>Rajang: Gemma ×5 | 833.600 |
-| Gemma Colpo disarmato III | 3 | 300 | Gioiello lapislazuli ×8<br>Rajang: Pelliccia ×40<br>Rajang: Gemma ×15 | 2.500.000 |
+| Gemma Colpo disarmato II | 2 | 200 | Gioiello scorrisangue ×6<br>Rajang: Pelliccia ×22<br>Rajang: Gemma ×6 | 833.600 |
+| Gemma Colpo disarmato III | 3 | 300 | Gioiello lapislazuli ×10<br>Rajang: Pelliccia ×46<br>Rajang: Gemma ×18 | 2.500.000 |
 
 ### Abilità combinate
 

@@ -66,8 +66,8 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Lupo solitario I | 1 | 60 | Gioiello suiko ×3<br>Iodrome: Pelle ×15 | 20.200 |
-| Gemma Lupo solitario II | 2 | 200 | Gioiello scorrisangue ×5<br>Valstrax: Scaglia ×20<br>Valstrax: Gemma ×5 | 833.600 |
-| Gemma Lupo solitario III | 3 | 300 | Gioiello lapislazuli ×8<br>Valstrax: Scaglia ×40<br>Valstrax: Gemma ×15 | 2.500.000 |
+| Gemma Lupo solitario II | 2 | 200 | Gioiello scorrisangue ×6<br>Valstrax: Scaglia ×22<br>Valstrax: Gemma ×6 | 833.600 |
+| Gemma Lupo solitario III | 3 | 300 | Gioiello lapislazuli ×10<br>Valstrax: Scaglia ×46<br>Valstrax: Gemma ×18 | 2.500.000 |
 
 
 ## Vedi anche

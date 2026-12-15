@@ -79,8 +79,8 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Bonus critico I | 1 | 120 | Gioiello akito ×3<br>Teostra: Scaglia ×30<br>Teostra: Criniera ×10 | 128.500 |
-| Gemma Bonus critico II | 2 | 250 | Gioiello lapislazuli ×5<br>Akantor: Mascella ×25<br>Akantor: Gemma ×8 | 1.188.500 |
-| Gemma Bonus critico III | 3 | 350 | Gioiello lapislazuli ×8<br>Akantor: Mascella ×40<br>Akantor: Gemma ×15 | 3.500.000 |
+| Gemma Bonus critico II | 2 | 250 | Gioiello lapislazuli ×6<br>Akantor: Mascella ×28<br>Akantor: Gemma ×9 | 1.188.500 |
+| Gemma Bonus critico III | 3 | 350 | Gioiello lapislazuli ×10<br>Akantor: Mascella ×46<br>Akantor: Gemma ×18 | 3.500.000 |
 
 ### Abilità combinate
 

@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 98 | 2 | [Occhio critico](../abilita/occhio-critico.md) 1 | Nakarkos: Osso ×10 | 5.720 |
 | T2 | 248 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Nakarkos: Osso ×18<br>Nakarkos: Nucleo ×4 | 26.060 |
-| T3 | 356 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Nakarkos: Osso ×25<br>Nakarkos: Nucleo ×10<br>Minerale di meldspar ×8 | 70.580 |
-| T4 | 433 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | Nakarkos: Osso ×35<br>Nakarkos: Nucleo ×18<br>Nakarkos: Gemma ×3<br>Minerale di meldspar ×12 | 111.480 |
-| T5 | 543 | 3 | [Lampo](../abilita/lampo.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | Nakarkos: Osso ×50<br>Nakarkos: Nucleo ×30<br>Nakarkos: Gemma ×6<br>Minerale di meldspar ×20 | 231.490 |
+| T3 | 356 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Nakarkos: Osso ×28<br>Nakarkos: Nucleo ×11<br>Minerale di meldspar ×9 | 70.580 |
+| T4 | 433 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | Nakarkos: Osso ×41<br>Nakarkos: Nucleo ×21<br>Nakarkos: Gemma ×4<br>Minerale di meldspar ×14 | 111.480 |
+| T5 | 543 | 3 | [Lampo](../abilita/lampo.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | Nakarkos: Osso ×60<br>Nakarkos: Nucleo ×36<br>Nakarkos: Gemma ×8<br>Minerale di meldspar ×24 | 231.490 |
 
 ## Cotta Nakarkos
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 98 | 2 | [Conversione critica](../abilita/conversione-critica.md) 1 | Nakarkos: Osso ×10 | 5.720 |
 | T2 | 248 | 2 | [Conversione critica](../abilita/conversione-critica.md) 1 | Nakarkos: Osso ×18<br>Nakarkos: Nucleo ×4 | 26.060 |
-| T3 | 356 | 3 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Scherma](../abilita/scherma.md) 1 | Nakarkos: Osso ×25<br>Nakarkos: Nucleo ×10<br>Minerale di meldspar ×8 | 70.580 |
-| T4 | 433 | 3 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Nakarkos: Osso ×35<br>Nakarkos: Nucleo ×18<br>Nakarkos: Gemma ×3<br>Minerale di meldspar ×12 | 111.480 |
-| T5 | 543 | 3 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Nakarkos: Osso ×50<br>Nakarkos: Nucleo ×30<br>Nakarkos: Gemma ×6<br>Minerale di meldspar ×20 | 231.490 |
+| T3 | 356 | 3 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Scherma](../abilita/scherma.md) 1 | Nakarkos: Osso ×28<br>Nakarkos: Nucleo ×11<br>Minerale di meldspar ×9 | 70.580 |
+| T4 | 433 | 3 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Nakarkos: Osso ×41<br>Nakarkos: Nucleo ×21<br>Nakarkos: Gemma ×4<br>Minerale di meldspar ×14 | 111.480 |
+| T5 | 543 | 3 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Nakarkos: Osso ×60<br>Nakarkos: Nucleo ×36<br>Nakarkos: Gemma ×8<br>Minerale di meldspar ×24 | 231.490 |
 
 ## Bracciali Nakarkos
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 98 | 1 | [Indebolito](../abilita/indebolito.md) 1 | Nakarkos: Osso ×10 | 5.720 |
 | T2 | 248 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Nakarkos: Osso ×18<br>Nakarkos: Nucleo ×4 | 26.060 |
-| T3 | 356 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Nakarkos: Osso ×25<br>Nakarkos: Nucleo ×10<br>Minerale di meldspar ×8 | 70.580 |
-| T4 | 433 | 3 | [Indebolito](../abilita/indebolito.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Nakarkos: Osso ×35<br>Nakarkos: Nucleo ×18<br>Nakarkos: Gemma ×3<br>Minerale di meldspar ×12 | 111.480 |
-| T5 | 543 | 3 | [Indebolito](../abilita/indebolito.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Nakarkos: Osso ×50<br>Nakarkos: Nucleo ×30<br>Nakarkos: Gemma ×6<br>Minerale di meldspar ×20 | 231.490 |
+| T3 | 356 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Nakarkos: Osso ×28<br>Nakarkos: Nucleo ×11<br>Minerale di meldspar ×9 | 70.580 |
+| T4 | 433 | 3 | [Indebolito](../abilita/indebolito.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Nakarkos: Osso ×41<br>Nakarkos: Nucleo ×21<br>Nakarkos: Gemma ×4<br>Minerale di meldspar ×14 | 111.480 |
+| T5 | 543 | 3 | [Indebolito](../abilita/indebolito.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Nakarkos: Osso ×60<br>Nakarkos: Nucleo ×36<br>Nakarkos: Gemma ×8<br>Minerale di meldspar ×24 | 231.490 |
 
 ## Spira Nakarkos
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 98 | 1 | [Oscurità](../abilita/oscurita.md) 1 | Nakarkos: Osso ×10 | 5.720 |
 | T2 | 248 | 1 | [Oscurità](../abilita/oscurita.md) 1 | Nakarkos: Osso ×18<br>Nakarkos: Nucleo ×4 | 26.060 |
-| T3 | 356 | 2 | [Oscurità](../abilita/oscurita.md) 2 | Nakarkos: Osso ×25<br>Nakarkos: Nucleo ×10<br>Minerale di meldspar ×8 | 70.580 |
-| T4 | 433 | 2 | [Oscurità](../abilita/oscurita.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Nakarkos: Osso ×35<br>Nakarkos: Nucleo ×18<br>Nakarkos: Gemma ×3<br>Minerale di meldspar ×12 | 111.480 |
-| T5 | 543 | 3 | [Oscurità](../abilita/oscurita.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Nakarkos: Osso ×50<br>Nakarkos: Nucleo ×30<br>Nakarkos: Gemma ×6<br>Minerale di meldspar ×20 | 231.490 |
+| T3 | 356 | 2 | [Oscurità](../abilita/oscurita.md) 2 | Nakarkos: Osso ×28<br>Nakarkos: Nucleo ×11<br>Minerale di meldspar ×9 | 70.580 |
+| T4 | 433 | 2 | [Oscurità](../abilita/oscurita.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Nakarkos: Osso ×41<br>Nakarkos: Nucleo ×21<br>Nakarkos: Gemma ×4<br>Minerale di meldspar ×14 | 111.480 |
+| T5 | 543 | 3 | [Oscurità](../abilita/oscurita.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Nakarkos: Osso ×60<br>Nakarkos: Nucleo ×36<br>Nakarkos: Gemma ×8<br>Minerale di meldspar ×24 | 231.490 |
 
 ## Schinieri Nakarkos
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 98 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Nakarkos: Osso ×10 | 5.720 |
 | T2 | 248 | 2 | [Furia](../abilita/furia.md) 1 | Nakarkos: Osso ×18<br>Nakarkos: Nucleo ×4 | 26.060 |
-| T3 | 356 | 2 | [Furia](../abilita/furia.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | Nakarkos: Osso ×25<br>Nakarkos: Nucleo ×10<br>Minerale di meldspar ×8 | 70.580 |
-| T4 | 433 | 2 | [Furia](../abilita/furia.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Nakarkos: Osso ×35<br>Nakarkos: Nucleo ×18<br>Nakarkos: Gemma ×3<br>Minerale di meldspar ×12 | 111.480 |
-| T5 | 543 | 3 | [Furia](../abilita/furia.md) 2<br>[Vita su](../abilita/vita-su.md) 2 | Nakarkos: Osso ×50<br>Nakarkos: Nucleo ×30<br>Nakarkos: Gemma ×6<br>Minerale di meldspar ×20 | 231.490 |
+| T3 | 356 | 2 | [Furia](../abilita/furia.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | Nakarkos: Osso ×28<br>Nakarkos: Nucleo ×11<br>Minerale di meldspar ×9 | 70.580 |
+| T4 | 433 | 2 | [Furia](../abilita/furia.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Nakarkos: Osso ×41<br>Nakarkos: Nucleo ×21<br>Nakarkos: Gemma ×4<br>Minerale di meldspar ×14 | 111.480 |
+| T5 | 543 | 3 | [Furia](../abilita/furia.md) 2<br>[Vita su](../abilita/vita-su.md) 2 | Nakarkos: Osso ×60<br>Nakarkos: Nucleo ×36<br>Nakarkos: Gemma ×8<br>Minerale di meldspar ×24 | 231.490 |
 
 ## Vedi anche
 

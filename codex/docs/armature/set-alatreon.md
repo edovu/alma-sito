@@ -33,9 +33,9 @@
 |---|---|---|---|---|---|
 | T1 | 96 | 2 | [Giocoliere](../abilita/giocoliere.md) 1 | Alatreon: Scaglia ×10 | 5.560 |
 | T2 | 247 | 2 | [Giocoliere](../abilita/giocoliere.md) 1 | Alatreon: Scaglia ×18<br>Alatreon: Placca ×4 | 25.820 |
-| T3 | 355 | 2 | [Giocoliere](../abilita/giocoliere.md) 1<br>[Instancabile](../abilita/instancabile.md) 1 | Alatreon: Scaglia ×25<br>Alatreon: Placca ×10<br>Minerale di meldspar ×8 | 70.190 |
-| T4 | 433 | 3 | [Giocoliere](../abilita/giocoliere.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Alatreon: Scaglia ×35<br>Alatreon: Placca ×18<br>Alatreon: Gemma ×3<br>Minerale di meldspar ×12 | 111.050 |
-| T5 | 543 | 3 | [Giocoliere](../abilita/giocoliere.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Alatreon: Scaglia ×50<br>Alatreon: Placca ×30<br>Alatreon: Gemma ×6<br>Minerale di meldspar ×20 | 230.970 |
+| T3 | 355 | 2 | [Giocoliere](../abilita/giocoliere.md) 1<br>[Instancabile](../abilita/instancabile.md) 1 | Alatreon: Scaglia ×28<br>Alatreon: Placca ×11<br>Minerale di meldspar ×9 | 70.190 |
+| T4 | 433 | 3 | [Giocoliere](../abilita/giocoliere.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Alatreon: Scaglia ×41<br>Alatreon: Placca ×21<br>Alatreon: Gemma ×4<br>Minerale di meldspar ×14 | 111.050 |
+| T5 | 543 | 3 | [Giocoliere](../abilita/giocoliere.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Alatreon: Scaglia ×60<br>Alatreon: Placca ×36<br>Alatreon: Gemma ×8<br>Minerale di meldspar ×24 | 230.970 |
 
 ## Cotta Alatreon
 
@@ -43,9 +43,9 @@
 |---|---|---|---|---|---|
 | T1 | 96 | 2 | [Attacco su](../abilita/attacco-su.md) 1 | Alatreon: Scaglia ×10 | 5.560 |
 | T2 | 247 | 2 | [Furia](../abilita/furia.md) 1 | Alatreon: Scaglia ×18<br>Alatreon: Placca ×4 | 25.820 |
-| T3 | 355 | 3 | [Furia](../abilita/furia.md) 1 | Alatreon: Scaglia ×25<br>Alatreon: Placca ×10<br>Minerale di meldspar ×8 | 70.190 |
-| T4 | 433 | 3 | [Furia](../abilita/furia.md) 1<br>[Stamina su](../abilita/stamina-su.md) 2 | Alatreon: Scaglia ×35<br>Alatreon: Placca ×18<br>Alatreon: Gemma ×3<br>Minerale di meldspar ×12 | 111.050 |
-| T5 | 543 | 3 | [Furia](../abilita/furia.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | Alatreon: Scaglia ×50<br>Alatreon: Placca ×30<br>Alatreon: Gemma ×6<br>Minerale di meldspar ×20 | 230.970 |
+| T3 | 355 | 3 | [Furia](../abilita/furia.md) 1 | Alatreon: Scaglia ×28<br>Alatreon: Placca ×11<br>Minerale di meldspar ×9 | 70.190 |
+| T4 | 433 | 3 | [Furia](../abilita/furia.md) 1<br>[Stamina su](../abilita/stamina-su.md) 2 | Alatreon: Scaglia ×41<br>Alatreon: Placca ×21<br>Alatreon: Gemma ×4<br>Minerale di meldspar ×14 | 111.050 |
+| T5 | 543 | 3 | [Furia](../abilita/furia.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | Alatreon: Scaglia ×60<br>Alatreon: Placca ×36<br>Alatreon: Gemma ×8<br>Minerale di meldspar ×24 | 230.970 |
 
 ## Bracciali Alatreon
 
@@ -53,9 +53,9 @@
 |---|---|---|---|---|---|
 | T1 | 96 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Alatreon: Scaglia ×10 | 5.560 |
 | T2 | 247 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Alatreon: Scaglia ×18<br>Alatreon: Placca ×4 | 25.820 |
-| T3 | 355 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Alatreon: Scaglia ×25<br>Alatreon: Placca ×10<br>Minerale di meldspar ×8 | 70.190 |
-| T4 | 433 | 3 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Alatreon: Scaglia ×35<br>Alatreon: Placca ×18<br>Alatreon: Gemma ×3<br>Minerale di meldspar ×12 | 111.050 |
-| T5 | 543 | 3 | [Lampo](../abilita/lampo.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | Alatreon: Scaglia ×50<br>Alatreon: Placca ×30<br>Alatreon: Gemma ×6<br>Minerale di meldspar ×20 | 230.970 |
+| T3 | 355 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Alatreon: Scaglia ×28<br>Alatreon: Placca ×11<br>Minerale di meldspar ×9 | 70.190 |
+| T4 | 433 | 3 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Alatreon: Scaglia ×41<br>Alatreon: Placca ×21<br>Alatreon: Gemma ×4<br>Minerale di meldspar ×14 | 111.050 |
+| T5 | 543 | 3 | [Lampo](../abilita/lampo.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | Alatreon: Scaglia ×60<br>Alatreon: Placca ×36<br>Alatreon: Gemma ×8<br>Minerale di meldspar ×24 | 230.970 |
 
 ## Spira Alatreon
 
@@ -63,9 +63,9 @@
 |---|---|---|---|---|---|
 | T1 | 96 | 1 | [Status up](../abilita/status-up.md) 1 | Alatreon: Scaglia ×10 | 5.560 |
 | T2 | 247 | 1 | [Status up](../abilita/status-up.md) 2 | Alatreon: Scaglia ×18<br>Alatreon: Placca ×4 | 25.820 |
-| T3 | 355 | 2 | [Status up](../abilita/status-up.md) 2 | Alatreon: Scaglia ×25<br>Alatreon: Placca ×10<br>Minerale di meldspar ×8 | 70.190 |
-| T4 | 433 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Alatreon: Scaglia ×35<br>Alatreon: Placca ×18<br>Alatreon: Gemma ×3<br>Minerale di meldspar ×12 | 111.050 |
-| T5 | 543 | 3 | [Anormalità](../abilita/anormalita.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Alatreon: Scaglia ×50<br>Alatreon: Placca ×30<br>Alatreon: Gemma ×6<br>Minerale di meldspar ×20 | 230.970 |
+| T3 | 355 | 2 | [Status up](../abilita/status-up.md) 2 | Alatreon: Scaglia ×28<br>Alatreon: Placca ×11<br>Minerale di meldspar ×9 | 70.190 |
+| T4 | 433 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Alatreon: Scaglia ×41<br>Alatreon: Placca ×21<br>Alatreon: Gemma ×4<br>Minerale di meldspar ×14 | 111.050 |
+| T5 | 543 | 3 | [Anormalità](../abilita/anormalita.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Alatreon: Scaglia ×60<br>Alatreon: Placca ×36<br>Alatreon: Gemma ×8<br>Minerale di meldspar ×24 | 230.970 |
 
 ## Schinieri Alatreon
 
@@ -73,9 +73,9 @@
 |---|---|---|---|---|---|
 | T1 | 96 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Alatreon: Scaglia ×10 | 5.560 |
 | T2 | 247 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Alatreon: Scaglia ×18<br>Alatreon: Placca ×4 | 25.820 |
-| T3 | 355 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Medicina](../abilita/medicina.md) 1 | Alatreon: Scaglia ×25<br>Alatreon: Placca ×10<br>Minerale di meldspar ×8 | 70.190 |
-| T4 | 433 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Medicina](../abilita/medicina.md) 1 | Alatreon: Scaglia ×35<br>Alatreon: Placca ×18<br>Alatreon: Gemma ×3<br>Minerale di meldspar ×12 | 111.050 |
-| T5 | 543 | 3 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Medicina](../abilita/medicina.md) 2 | Alatreon: Scaglia ×50<br>Alatreon: Placca ×30<br>Alatreon: Gemma ×6<br>Minerale di meldspar ×20 | 230.970 |
+| T3 | 355 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Medicina](../abilita/medicina.md) 1 | Alatreon: Scaglia ×28<br>Alatreon: Placca ×11<br>Minerale di meldspar ×9 | 70.190 |
+| T4 | 433 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Medicina](../abilita/medicina.md) 1 | Alatreon: Scaglia ×41<br>Alatreon: Placca ×21<br>Alatreon: Gemma ×4<br>Minerale di meldspar ×14 | 111.050 |
+| T5 | 543 | 3 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Medicina](../abilita/medicina.md) 2 | Alatreon: Scaglia ×60<br>Alatreon: Placca ×36<br>Alatreon: Gemma ×8<br>Minerale di meldspar ×24 | 230.970 |
 
 ## Vedi anche
 

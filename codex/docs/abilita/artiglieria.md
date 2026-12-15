@@ -41,8 +41,8 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Artiglieria I | 1 | 60 | Gioiello suiko ×3<br>Blangonga: Artiglio ×15 | 20.200 |
-| Gemma Artiglieria II | 2 | 200 | Gioiello scorrisangue ×5<br>Agnaktor: Corazza ×20<br>Agnaktor: Gemma ×5 | 833.600 |
-| Gemma Artiglieria III | 3 | 300 | Gioiello lapislazuli ×8<br>Agnaktor: Corazza ×40<br>Agnaktor: Gemma ×15 | 2.500.000 |
+| Gemma Artiglieria II | 2 | 200 | Gioiello scorrisangue ×6<br>Agnaktor: Corazza ×22<br>Agnaktor: Gemma ×6 | 833.600 |
+| Gemma Artiglieria III | 3 | 300 | Gioiello lapislazuli ×10<br>Agnaktor: Corazza ×46<br>Agnaktor: Gemma ×18 | 2.500.000 |
 
 ### Abilità combinate
 

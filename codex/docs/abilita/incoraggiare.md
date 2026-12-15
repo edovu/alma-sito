@@ -37,7 +37,7 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Incoraggiare I | 1 | 60 | Gioiello suiko ×3<br>Seltas: Carapace ×15 | 20.200 |
-| Gemma Incoraggiare II | 2 | 200 | Gioiello scorrisangue ×5<br>Najarala: Scaglia ×20<br>Najarala: Gemma ×5 | 833.600 |
+| Gemma Incoraggiare II | 2 | 200 | Gioiello scorrisangue ×6<br>Najarala: Scaglia ×22<br>Najarala: Gemma ×6 | 833.600 |
 
 ### Abilità combinate
 

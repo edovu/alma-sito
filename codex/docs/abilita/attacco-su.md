@@ -102,8 +102,8 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Attacco su I | 1 | 120 | Gioiello akito ×3<br>Tigrex: Scaglia ×30<br>Tigrex: Zanna ×10 | 128.500 |
-| Gemma Attacco su II | 2 | 250 | Gioiello lapislazuli ×5<br>Deviljho: Zanna ×25<br>Deviljho: Gemma ×8 | 1.188.500 |
-| Gemma Attacco su III | 3 | 350 | Gioiello lapislazuli ×8<br>Deviljho: Zanna ×40<br>Deviljho: Gemma ×15 | 3.500.000 |
+| Gemma Attacco su II | 2 | 250 | Gioiello lapislazuli ×6<br>Deviljho: Zanna ×28<br>Deviljho: Gemma ×9 | 1.188.500 |
+| Gemma Attacco su III | 3 | 350 | Gioiello lapislazuli ×10<br>Deviljho: Zanna ×46<br>Deviljho: Gemma ×18 | 3.500.000 |
 
 ### Abilità combinate
 

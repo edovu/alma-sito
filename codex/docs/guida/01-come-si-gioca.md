@@ -33,8 +33,8 @@ Le risposte del bot sono visibili **solo a te** e si cancellano dopo 5 minuti.
 ### Tempo e fuga
 
 - Il mostro resta **20 minuti**, poi scappa: il messaggio mostra il conto alla rovescia. KO e stati possono allungare il tempo.
-- Se scappa, la caccia **torna indietro di qualche mostro**: da 15 a 30 posizioni fino al mostro 50, da 35 a 50 oltre. Sotto il mostro 1 si torna al ciclo precedente.
-- **Mostro stanco:** dopo qualche fuga di fila il mostro non scappa più e resta finché non viene ucciso. Le fughe consentite sono 2 dalle 7 alle 22, 1 dalle 22 alle 2, nessuna dalle 2 alle 7. Alle 7 del mattino il suo timer riparte: da lì può scappare anche se nessuno lo attacca.
+- Se scappa, la caccia **torna indietro di qualche mostro**: da **15 a 25** posizioni, qualunque sia il mostro. Sotto il mostro 1 si torna al ciclo precedente.
+- **Mostro stanco:** dopo qualche fuga di fila il mostro non scappa più e resta finché non viene ucciso. Le fughe consentite sono 2 dalle 7 alle 23, 1 dalle 23 alle 3, nessuna dalle 3 alle 7. Alle 7 del mattino il suo timer riparte: da lì può scappare anche se nessuno lo attacca.
 - **Inizio del mese:** il primo giorno di ogni mese, il primo mostro che compare riporta la caccia al **ciclo 1, mostro 1**. Il record della Gilda resta.
 
 ### Uccisione

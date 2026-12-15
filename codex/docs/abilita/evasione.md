@@ -65,8 +65,8 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Evasione I | 1 | 60 | Gioiello suiko ×3<br>Yian Kut-Ku: Scaglia ×15 | 20.200 |
-| Gemma Evasione II | 2 | 200 | Gioiello scorrisangue ×5<br>Nargacuga: Pelle ×20<br>Nargacuga: Gemma ×5 | 833.600 |
-| Gemma Evasione III | 3 | 300 | Gioiello lapislazuli ×8<br>Nargacuga: Pelle ×40<br>Nargacuga: Gemma ×15 | 2.500.000 |
+| Gemma Evasione II | 2 | 200 | Gioiello scorrisangue ×6<br>Nargacuga: Pelle ×22<br>Nargacuga: Gemma ×6 | 833.600 |
+| Gemma Evasione III | 3 | 300 | Gioiello lapislazuli ×10<br>Nargacuga: Pelle ×46<br>Nargacuga: Gemma ×18 | 2.500.000 |
 
 
 ## Vedi anche

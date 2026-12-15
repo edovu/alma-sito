@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 38 | — | [Attacco su](../abilita/attacco-su.md) 1 | Tetsucabra: Pelle ×10 | 1.320 |
 | T2 | 206 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Tetsucabra: Pelle ×18<br>Tetsucabra: Zanna ×4 | 18.760 |
-| T3 | 325 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Tetsucabra: Pelle ×25<br>Tetsucabra: Zanna ×10<br>Minerale di machalite ×8 | 58.580 |
-| T4 | 411 | 2 | [Attacco su](../abilita/attacco-su.md) 3 | Tetsucabra: Pelle ×35<br>Tetsucabra: Zanna ×18<br>Tetsucabra: Gemma ×3<br>Minerale di machalite ×12 | 97.870 |
-| T5 | 534 | 2 | [Furia](../abilita/furia.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Tetsucabra: Pelle ×50<br>Tetsucabra: Zanna ×30<br>Tetsucabra: Gemma ×6<br>Minerale di machalite ×20 | 214.930 |
+| T3 | 325 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Tetsucabra: Pelle ×28<br>Tetsucabra: Zanna ×11<br>Minerale di machalite ×9 | 58.580 |
+| T4 | 411 | 2 | [Attacco su](../abilita/attacco-su.md) 3 | Tetsucabra: Pelle ×41<br>Tetsucabra: Zanna ×21<br>Tetsucabra: Gemma ×4<br>Minerale di machalite ×14 | 97.870 |
+| T5 | 534 | 2 | [Furia](../abilita/furia.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Tetsucabra: Pelle ×60<br>Tetsucabra: Zanna ×36<br>Tetsucabra: Gemma ×8<br>Minerale di machalite ×24 | 214.930 |
 
 ## Cotta Tetsucabra
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 38 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Tetsucabra: Pelle ×10 | 1.320 |
 | T2 | 206 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Tetsucabra: Pelle ×18<br>Tetsucabra: Zanna ×4 | 18.760 |
-| T3 | 325 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Tetsucabra: Pelle ×25<br>Tetsucabra: Zanna ×10<br>Minerale di machalite ×8 | 58.580 |
-| T4 | 411 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Tetsucabra: Pelle ×35<br>Tetsucabra: Zanna ×18<br>Tetsucabra: Gemma ×3<br>Minerale di machalite ×12 | 97.870 |
-| T5 | 534 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Tetsucabra: Pelle ×50<br>Tetsucabra: Zanna ×30<br>Tetsucabra: Gemma ×6<br>Minerale di machalite ×20 | 214.930 |
+| T3 | 325 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Tetsucabra: Pelle ×28<br>Tetsucabra: Zanna ×11<br>Minerale di machalite ×9 | 58.580 |
+| T4 | 411 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Tetsucabra: Pelle ×41<br>Tetsucabra: Zanna ×21<br>Tetsucabra: Gemma ×4<br>Minerale di machalite ×14 | 97.870 |
+| T5 | 534 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Tetsucabra: Pelle ×60<br>Tetsucabra: Zanna ×36<br>Tetsucabra: Gemma ×8<br>Minerale di machalite ×24 | 214.930 |
 
 ## Bracciali Tetsucabra
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 38 | — | [Instancabile](../abilita/instancabile.md) 1 | Tetsucabra: Pelle ×10 | 1.320 |
 | T2 | 206 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Tetsucabra: Pelle ×18<br>Tetsucabra: Zanna ×4 | 18.760 |
-| T3 | 325 | 1 | [Instancabile](../abilita/instancabile.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Tetsucabra: Pelle ×25<br>Tetsucabra: Zanna ×10<br>Minerale di machalite ×8 | 58.580 |
-| T4 | 411 | 1 | [Instancabile](../abilita/instancabile.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Tetsucabra: Pelle ×35<br>Tetsucabra: Zanna ×18<br>Tetsucabra: Gemma ×3<br>Minerale di machalite ×12 | 97.870 |
-| T5 | 534 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Tetsucabra: Pelle ×50<br>Tetsucabra: Zanna ×30<br>Tetsucabra: Gemma ×6<br>Minerale di machalite ×20 | 214.930 |
+| T3 | 325 | 1 | [Instancabile](../abilita/instancabile.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Tetsucabra: Pelle ×28<br>Tetsucabra: Zanna ×11<br>Minerale di machalite ×9 | 58.580 |
+| T4 | 411 | 1 | [Instancabile](../abilita/instancabile.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Tetsucabra: Pelle ×41<br>Tetsucabra: Zanna ×21<br>Tetsucabra: Gemma ×4<br>Minerale di machalite ×14 | 97.870 |
+| T5 | 534 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Tetsucabra: Pelle ×60<br>Tetsucabra: Zanna ×36<br>Tetsucabra: Gemma ×8<br>Minerale di machalite ×24 | 214.930 |
 
 ## Spira Tetsucabra
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 38 | — | [Concentrazione](../abilita/concentrazione.md) 1 | Tetsucabra: Pelle ×10 | 1.320 |
 | T2 | 206 | — | [Concentrazione](../abilita/concentrazione.md) 1 | Tetsucabra: Pelle ×18<br>Tetsucabra: Zanna ×4 | 18.760 |
-| T3 | 325 | 1 | [Concentrazione](../abilita/concentrazione.md) 2 | Tetsucabra: Pelle ×25<br>Tetsucabra: Zanna ×10<br>Minerale di machalite ×8 | 58.580 |
-| T4 | 411 | 1 | [Concentrazione](../abilita/concentrazione.md) 2 | Tetsucabra: Pelle ×35<br>Tetsucabra: Zanna ×18<br>Tetsucabra: Gemma ×3<br>Minerale di machalite ×12 | 97.870 |
-| T5 | 534 | 1 | [Concentrazione](../abilita/concentrazione.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Tetsucabra: Pelle ×50<br>Tetsucabra: Zanna ×30<br>Tetsucabra: Gemma ×6<br>Minerale di machalite ×20 | 214.930 |
+| T3 | 325 | 1 | [Concentrazione](../abilita/concentrazione.md) 2 | Tetsucabra: Pelle ×28<br>Tetsucabra: Zanna ×11<br>Minerale di machalite ×9 | 58.580 |
+| T4 | 411 | 1 | [Concentrazione](../abilita/concentrazione.md) 2 | Tetsucabra: Pelle ×41<br>Tetsucabra: Zanna ×21<br>Tetsucabra: Gemma ×4<br>Minerale di machalite ×14 | 97.870 |
+| T5 | 534 | 1 | [Concentrazione](../abilita/concentrazione.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Tetsucabra: Pelle ×60<br>Tetsucabra: Zanna ×36<br>Tetsucabra: Gemma ×8<br>Minerale di machalite ×24 | 214.930 |
 
 ## Schinieri Tetsucabra
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 38 | — | [Difesa su](../abilita/difesa-su.md) 1 | Tetsucabra: Pelle ×10 | 1.320 |
 | T2 | 206 | — | [Difesa su](../abilita/difesa-su.md) 2 | Tetsucabra: Pelle ×18<br>Tetsucabra: Zanna ×4 | 18.760 |
-| T3 | 325 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Tetsucabra: Pelle ×25<br>Tetsucabra: Zanna ×10<br>Minerale di machalite ×8 | 58.580 |
-| T4 | 411 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Tetsucabra: Pelle ×35<br>Tetsucabra: Zanna ×18<br>Tetsucabra: Gemma ×3<br>Minerale di machalite ×12 | 97.870 |
-| T5 | 534 | 2 | [Difesa su](../abilita/difesa-su.md) 3 | Tetsucabra: Pelle ×50<br>Tetsucabra: Zanna ×30<br>Tetsucabra: Gemma ×6<br>Minerale di machalite ×20 | 214.930 |
+| T3 | 325 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Tetsucabra: Pelle ×28<br>Tetsucabra: Zanna ×11<br>Minerale di machalite ×9 | 58.580 |
+| T4 | 411 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Tetsucabra: Pelle ×41<br>Tetsucabra: Zanna ×21<br>Tetsucabra: Gemma ×4<br>Minerale di machalite ×14 | 97.870 |
+| T5 | 534 | 2 | [Difesa su](../abilita/difesa-su.md) 3 | Tetsucabra: Pelle ×60<br>Tetsucabra: Zanna ×36<br>Tetsucabra: Gemma ×8<br>Minerale di machalite ×24 | 214.930 |
 
 ## Vedi anche
 

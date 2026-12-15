@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 91 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Kushala Daora ruggine: Scaglia ×10 | 5.090 |
 | T2 | 243 | 2 | [Fortezza](../abilita/fortezza.md) 1 | Kushala Daora ruggine: Scaglia ×18<br>Kushala Daora ruggine: Piastra ×4 | 25.110 |
-| T3 | 352 | 2 | [Fortezza](../abilita/fortezza.md) 1 | Kushala Daora ruggine: Scaglia ×25<br>Kushala Daora ruggine: Piastra ×10<br>Minerale di carbalite ×8 | 69.050 |
-| T4 | 431 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Kushala Daora ruggine: Scaglia ×35<br>Kushala Daora ruggine: Piastra ×18<br>Kushala Daora ruggine: Gemma ×3<br>Minerale di carbalite ×12 | 109.750 |
-| T5 | 542 | 3 | [Fortezza](../abilita/fortezza.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Kushala Daora ruggine: Scaglia ×50<br>Kushala Daora ruggine: Piastra ×30<br>Kushala Daora ruggine: Gemma ×6<br>Minerale di carbalite ×20 | 229.400 |
+| T3 | 352 | 2 | [Fortezza](../abilita/fortezza.md) 1 | Kushala Daora ruggine: Scaglia ×28<br>Kushala Daora ruggine: Piastra ×11<br>Minerale di carbalite ×9 | 69.050 |
+| T4 | 431 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Kushala Daora ruggine: Scaglia ×41<br>Kushala Daora ruggine: Piastra ×21<br>Kushala Daora ruggine: Gemma ×4<br>Minerale di carbalite ×14 | 109.750 |
+| T5 | 542 | 3 | [Fortezza](../abilita/fortezza.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Kushala Daora ruggine: Scaglia ×60<br>Kushala Daora ruggine: Piastra ×36<br>Kushala Daora ruggine: Gemma ×8<br>Minerale di carbalite ×24 | 229.400 |
 
 ## Cotta Kushala Daora ruggine
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 91 | 1 | [Recupero](../abilita/recupero.md) 1 | Kushala Daora ruggine: Scaglia ×10 | 5.090 |
 | T2 | 243 | 2 | [Recupero](../abilita/recupero.md) 1 | Kushala Daora ruggine: Scaglia ×18<br>Kushala Daora ruggine: Piastra ×4 | 25.110 |
-| T3 | 352 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Kushala Daora ruggine: Scaglia ×25<br>Kushala Daora ruggine: Piastra ×10<br>Minerale di carbalite ×8 | 69.050 |
-| T4 | 431 | 3 | [Recupero](../abilita/recupero.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Kushala Daora ruggine: Scaglia ×35<br>Kushala Daora ruggine: Piastra ×18<br>Kushala Daora ruggine: Gemma ×3<br>Minerale di carbalite ×12 | 109.750 |
-| T5 | 542 | 3 | [Recupero](../abilita/recupero.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | Kushala Daora ruggine: Scaglia ×50<br>Kushala Daora ruggine: Piastra ×30<br>Kushala Daora ruggine: Gemma ×6<br>Minerale di carbalite ×20 | 229.400 |
+| T3 | 352 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Kushala Daora ruggine: Scaglia ×28<br>Kushala Daora ruggine: Piastra ×11<br>Minerale di carbalite ×9 | 69.050 |
+| T4 | 431 | 3 | [Recupero](../abilita/recupero.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Kushala Daora ruggine: Scaglia ×41<br>Kushala Daora ruggine: Piastra ×21<br>Kushala Daora ruggine: Gemma ×4<br>Minerale di carbalite ×14 | 109.750 |
+| T5 | 542 | 3 | [Recupero](../abilita/recupero.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | Kushala Daora ruggine: Scaglia ×60<br>Kushala Daora ruggine: Piastra ×36<br>Kushala Daora ruggine: Gemma ×8<br>Minerale di carbalite ×24 | 229.400 |
 
 ## Bracciali Kushala Daora ruggine
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 91 | 1 | [Vita su](../abilita/vita-su.md) 1 | Kushala Daora ruggine: Scaglia ×10 | 5.090 |
 | T2 | 243 | 1 | [Vita su](../abilita/vita-su.md) 2 | Kushala Daora ruggine: Scaglia ×18<br>Kushala Daora ruggine: Piastra ×4 | 25.110 |
-| T3 | 352 | 2 | [Vita su](../abilita/vita-su.md) 2 | Kushala Daora ruggine: Scaglia ×25<br>Kushala Daora ruggine: Piastra ×10<br>Minerale di carbalite ×8 | 69.050 |
-| T4 | 431 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Kushala Daora ruggine: Scaglia ×35<br>Kushala Daora ruggine: Piastra ×18<br>Kushala Daora ruggine: Gemma ×3<br>Minerale di carbalite ×12 | 109.750 |
-| T5 | 542 | 3 | [Fortezza](../abilita/fortezza.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Kushala Daora ruggine: Scaglia ×50<br>Kushala Daora ruggine: Piastra ×30<br>Kushala Daora ruggine: Gemma ×6<br>Minerale di carbalite ×20 | 229.400 |
+| T3 | 352 | 2 | [Vita su](../abilita/vita-su.md) 2 | Kushala Daora ruggine: Scaglia ×28<br>Kushala Daora ruggine: Piastra ×11<br>Minerale di carbalite ×9 | 69.050 |
+| T4 | 431 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Kushala Daora ruggine: Scaglia ×41<br>Kushala Daora ruggine: Piastra ×21<br>Kushala Daora ruggine: Gemma ×4<br>Minerale di carbalite ×14 | 109.750 |
+| T5 | 542 | 3 | [Fortezza](../abilita/fortezza.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Kushala Daora ruggine: Scaglia ×60<br>Kushala Daora ruggine: Piastra ×36<br>Kushala Daora ruggine: Gemma ×8<br>Minerale di carbalite ×24 | 229.400 |
 
 ## Spira Kushala Daora ruggine
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 91 | 1 | [Evasione](../abilita/evasione.md) 1 | Kushala Daora ruggine: Scaglia ×10 | 5.090 |
 | T2 | 243 | 1 | [Evasione](../abilita/evasione.md) 2 | Kushala Daora ruggine: Scaglia ×18<br>Kushala Daora ruggine: Piastra ×4 | 25.110 |
-| T3 | 352 | 1 | [Evasione](../abilita/evasione.md) 2 | Kushala Daora ruggine: Scaglia ×25<br>Kushala Daora ruggine: Piastra ×10<br>Minerale di carbalite ×8 | 69.050 |
-| T4 | 431 | 2 | [Evasione](../abilita/evasione.md) 3 | Kushala Daora ruggine: Scaglia ×35<br>Kushala Daora ruggine: Piastra ×18<br>Kushala Daora ruggine: Gemma ×3<br>Minerale di carbalite ×12 | 109.750 |
-| T5 | 542 | 2 | [Evasione](../abilita/evasione.md) 3<br>[Adrenalina](../abilita/adrenalina.md) 1 | Kushala Daora ruggine: Scaglia ×50<br>Kushala Daora ruggine: Piastra ×30<br>Kushala Daora ruggine: Gemma ×6<br>Minerale di carbalite ×20 | 229.400 |
+| T3 | 352 | 1 | [Evasione](../abilita/evasione.md) 2 | Kushala Daora ruggine: Scaglia ×28<br>Kushala Daora ruggine: Piastra ×11<br>Minerale di carbalite ×9 | 69.050 |
+| T4 | 431 | 2 | [Evasione](../abilita/evasione.md) 3 | Kushala Daora ruggine: Scaglia ×41<br>Kushala Daora ruggine: Piastra ×21<br>Kushala Daora ruggine: Gemma ×4<br>Minerale di carbalite ×14 | 109.750 |
+| T5 | 542 | 2 | [Evasione](../abilita/evasione.md) 3<br>[Adrenalina](../abilita/adrenalina.md) 1 | Kushala Daora ruggine: Scaglia ×60<br>Kushala Daora ruggine: Piastra ×36<br>Kushala Daora ruggine: Gemma ×8<br>Minerale di carbalite ×24 | 229.400 |
 
 ## Schinieri Kushala Daora ruggine
 
@@ -75,9 +75,9 @@
 |---|---|---|---|---|---|
 | T1 | 91 | 1 | [Guardia](../abilita/guardia.md) 1 | Kushala Daora ruggine: Scaglia ×10 | 5.090 |
 | T2 | 243 | 1 | [Guardia](../abilita/guardia.md) 2 | Kushala Daora ruggine: Scaglia ×18<br>Kushala Daora ruggine: Piastra ×4 | 25.110 |
-| T3 | 352 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Kushala Daora ruggine: Scaglia ×25<br>Kushala Daora ruggine: Piastra ×10<br>Minerale di carbalite ×8 | 69.050 |
-| T4 | 431 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Kushala Daora ruggine: Scaglia ×35<br>Kushala Daora ruggine: Piastra ×18<br>Kushala Daora ruggine: Gemma ×3<br>Minerale di carbalite ×12 | 109.750 |
-| T5 | 542 | 2 | [Guardia](../abilita/guardia.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Kushala Daora ruggine: Scaglia ×50<br>Kushala Daora ruggine: Piastra ×30<br>Kushala Daora ruggine: Gemma ×6<br>Minerale di carbalite ×20 | 229.400 |
+| T3 | 352 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Kushala Daora ruggine: Scaglia ×28<br>Kushala Daora ruggine: Piastra ×11<br>Minerale di carbalite ×9 | 69.050 |
+| T4 | 431 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Kushala Daora ruggine: Scaglia ×41<br>Kushala Daora ruggine: Piastra ×21<br>Kushala Daora ruggine: Gemma ×4<br>Minerale di carbalite ×14 | 109.750 |
+| T5 | 542 | 2 | [Guardia](../abilita/guardia.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Kushala Daora ruggine: Scaglia ×60<br>Kushala Daora ruggine: Piastra ×36<br>Kushala Daora ruggine: Gemma ×8<br>Minerale di carbalite ×24 | 229.400 |
 
 ## Vedi anche
 

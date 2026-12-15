@@ -63,8 +63,8 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Medicina I | 1 | 60 | Gioiello suiko ×3<br>Regina Vespoid: Carapace ×15 | 20.200 |
-| Gemma Medicina II | 2 | 200 | Gioiello scorrisangue ×5<br>Chameleos: Coda ×20<br>Chameleos: Gemma ×5 | 833.600 |
-| Gemma Medicina III | 3 | 300 | Gioiello lapislazuli ×8<br>Chameleos: Coda ×40<br>Chameleos: Gemma ×15 | 2.500.000 |
+| Gemma Medicina II | 2 | 200 | Gioiello scorrisangue ×6<br>Chameleos: Coda ×22<br>Chameleos: Gemma ×6 | 833.600 |
+| Gemma Medicina III | 3 | 300 | Gioiello lapislazuli ×10<br>Chameleos: Coda ×46<br>Chameleos: Gemma ×18 | 2.500.000 |
 
 ### Abilità combinate
 

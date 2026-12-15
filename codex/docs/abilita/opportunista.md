@@ -49,8 +49,8 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Opportunista I | 1 | 120 | Gioiello akito ×3<br>Rathalos: Scaglia ×25 | 55.900 |
-| Gemma Opportunista II | 2 | 250 | Gioiello scorrisangue ×5<br>Rathalos argentato: Corazza ×20<br>Rathalos argentato: Gemma ×5 | 833.600 |
-| Gemma Opportunista III | 3 | 350 | Gioiello lapislazuli ×8<br>Rathalos argentato: Corazza ×40<br>Rathalos argentato: Gemma ×15 | 3.500.000 |
+| Gemma Opportunista II | 2 | 250 | Gioiello scorrisangue ×6<br>Rathalos argentato: Corazza ×22<br>Rathalos argentato: Gemma ×6 | 833.600 |
+| Gemma Opportunista III | 3 | 350 | Gioiello lapislazuli ×10<br>Rathalos argentato: Corazza ×46<br>Rathalos argentato: Gemma ×18 | 3.500.000 |
 
 ### Abilità combinate
 

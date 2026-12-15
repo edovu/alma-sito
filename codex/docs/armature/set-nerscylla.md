@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 43 | — | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Nerscylla: Carapace ×10 | 1.600 |
 | T2 | 209 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Nerscylla: Carapace ×18<br>Nerscylla: Seta ×4 | 19.310 |
-| T3 | 328 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Recupero](../abilita/recupero.md) 1 | Nerscylla: Carapace ×25<br>Nerscylla: Seta ×10<br>Minerale di machalite ×8 | 59.490 |
-| T4 | 413 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Recupero](../abilita/recupero.md) 2 | Nerscylla: Carapace ×35<br>Nerscylla: Seta ×18<br>Nerscylla: Gemma ×3<br>Minerale di machalite ×12 | 98.920 |
-| T5 | 535 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Recupero](../abilita/recupero.md) 2 | Nerscylla: Carapace ×50<br>Nerscylla: Seta ×30<br>Nerscylla: Gemma ×6<br>Minerale di machalite ×20 | 216.210 |
+| T3 | 328 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Recupero](../abilita/recupero.md) 1 | Nerscylla: Carapace ×28<br>Nerscylla: Seta ×11<br>Minerale di machalite ×9 | 59.490 |
+| T4 | 413 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Recupero](../abilita/recupero.md) 2 | Nerscylla: Carapace ×41<br>Nerscylla: Seta ×21<br>Nerscylla: Gemma ×4<br>Minerale di machalite ×14 | 98.920 |
+| T5 | 535 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Recupero](../abilita/recupero.md) 2 | Nerscylla: Carapace ×60<br>Nerscylla: Seta ×36<br>Nerscylla: Gemma ×8<br>Minerale di machalite ×24 | 216.210 |
 
 ## Cotta Nerscylla
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 43 | 1 | [Status up](../abilita/status-up.md) 1 | Nerscylla: Carapace ×10 | 1.600 |
 | T2 | 209 | 1 | [Status up](../abilita/status-up.md) 2 | Nerscylla: Carapace ×18<br>Nerscylla: Seta ×4 | 19.310 |
-| T3 | 328 | 1 | [Status up](../abilita/status-up.md) 2 | Nerscylla: Carapace ×25<br>Nerscylla: Seta ×10<br>Minerale di machalite ×8 | 59.490 |
-| T4 | 413 | 2 | [Status up](../abilita/status-up.md) 3 | Nerscylla: Carapace ×35<br>Nerscylla: Seta ×18<br>Nerscylla: Gemma ×3<br>Minerale di machalite ×12 | 98.920 |
-| T5 | 535 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Nerscylla: Carapace ×50<br>Nerscylla: Seta ×30<br>Nerscylla: Gemma ×6<br>Minerale di machalite ×20 | 216.210 |
+| T3 | 328 | 1 | [Status up](../abilita/status-up.md) 2 | Nerscylla: Carapace ×28<br>Nerscylla: Seta ×11<br>Minerale di machalite ×9 | 59.490 |
+| T4 | 413 | 2 | [Status up](../abilita/status-up.md) 3 | Nerscylla: Carapace ×41<br>Nerscylla: Seta ×21<br>Nerscylla: Gemma ×4<br>Minerale di machalite ×14 | 98.920 |
+| T5 | 535 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Nerscylla: Carapace ×60<br>Nerscylla: Seta ×36<br>Nerscylla: Gemma ×8<br>Minerale di machalite ×24 | 216.210 |
 
 ## Bracciali Nerscylla
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 43 | — | [Medicina](../abilita/medicina.md) 1 | Nerscylla: Carapace ×10 | 1.600 |
 | T2 | 209 | 1 | [Medicina](../abilita/medicina.md) 1 | Nerscylla: Carapace ×18<br>Nerscylla: Seta ×4 | 19.310 |
-| T3 | 328 | 1 | [Medicina](../abilita/medicina.md) 2 | Nerscylla: Carapace ×25<br>Nerscylla: Seta ×10<br>Minerale di machalite ×8 | 59.490 |
-| T4 | 413 | 1 | [Medicina](../abilita/medicina.md) 2 | Nerscylla: Carapace ×35<br>Nerscylla: Seta ×18<br>Nerscylla: Gemma ×3<br>Minerale di machalite ×12 | 98.920 |
-| T5 | 535 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Nerscylla: Carapace ×50<br>Nerscylla: Seta ×30<br>Nerscylla: Gemma ×6<br>Minerale di machalite ×20 | 216.210 |
+| T3 | 328 | 1 | [Medicina](../abilita/medicina.md) 2 | Nerscylla: Carapace ×28<br>Nerscylla: Seta ×11<br>Minerale di machalite ×9 | 59.490 |
+| T4 | 413 | 1 | [Medicina](../abilita/medicina.md) 2 | Nerscylla: Carapace ×41<br>Nerscylla: Seta ×21<br>Nerscylla: Gemma ×4<br>Minerale di machalite ×14 | 98.920 |
+| T5 | 535 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Nerscylla: Carapace ×60<br>Nerscylla: Seta ×36<br>Nerscylla: Gemma ×8<br>Minerale di machalite ×24 | 216.210 |
 
 ## Spira Nerscylla
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 43 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Nerscylla: Carapace ×10 | 1.600 |
 | T2 | 209 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Nerscylla: Carapace ×18<br>Nerscylla: Seta ×4 | 19.310 |
-| T3 | 328 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Nerscylla: Carapace ×25<br>Nerscylla: Seta ×10<br>Minerale di machalite ×8 | 59.490 |
-| T4 | 413 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Nerscylla: Carapace ×35<br>Nerscylla: Seta ×18<br>Nerscylla: Gemma ×3<br>Minerale di machalite ×12 | 98.920 |
-| T5 | 535 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Nerscylla: Carapace ×50<br>Nerscylla: Seta ×30<br>Nerscylla: Gemma ×6<br>Minerale di machalite ×20 | 216.210 |
+| T3 | 328 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Nerscylla: Carapace ×28<br>Nerscylla: Seta ×11<br>Minerale di machalite ×9 | 59.490 |
+| T4 | 413 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Nerscylla: Carapace ×41<br>Nerscylla: Seta ×21<br>Nerscylla: Gemma ×4<br>Minerale di machalite ×14 | 98.920 |
+| T5 | 535 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Nerscylla: Carapace ×60<br>Nerscylla: Seta ×36<br>Nerscylla: Gemma ×8<br>Minerale di machalite ×24 | 216.210 |
 
 ## Schinieri Nerscylla
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 43 | — | [Indebolito](../abilita/indebolito.md) 1 | Nerscylla: Carapace ×10 | 1.600 |
 | T2 | 209 | — | [Indebolito](../abilita/indebolito.md) 1 | Nerscylla: Carapace ×18<br>Nerscylla: Seta ×4 | 19.310 |
-| T3 | 328 | 1 | [Indebolito](../abilita/indebolito.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Nerscylla: Carapace ×25<br>Nerscylla: Seta ×10<br>Minerale di machalite ×8 | 59.490 |
-| T4 | 413 | 1 | [Indebolito](../abilita/indebolito.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Nerscylla: Carapace ×35<br>Nerscylla: Seta ×18<br>Nerscylla: Gemma ×3<br>Minerale di machalite ×12 | 98.920 |
-| T5 | 535 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Nerscylla: Carapace ×50<br>Nerscylla: Seta ×30<br>Nerscylla: Gemma ×6<br>Minerale di machalite ×20 | 216.210 |
+| T3 | 328 | 1 | [Indebolito](../abilita/indebolito.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Nerscylla: Carapace ×28<br>Nerscylla: Seta ×11<br>Minerale di machalite ×9 | 59.490 |
+| T4 | 413 | 1 | [Indebolito](../abilita/indebolito.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Nerscylla: Carapace ×41<br>Nerscylla: Seta ×21<br>Nerscylla: Gemma ×4<br>Minerale di machalite ×14 | 98.920 |
+| T5 | 535 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Nerscylla: Carapace ×60<br>Nerscylla: Seta ×36<br>Nerscylla: Gemma ×8<br>Minerale di machalite ×24 | 216.210 |
 
 ## Vedi anche
 

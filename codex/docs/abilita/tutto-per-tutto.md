@@ -60,8 +60,8 @@ Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Tutto per tutto I | 1 | 120 | Gioiello akito ×3<br>Teostra: Scaglia ×30<br>Teostra: Criniera ×10 | 128.500 |
-| Gemma Tutto per tutto II | 2 | 250 | Gioiello lapislazuli ×5<br>Amatsu: Pleura ×25<br>Amatsu: Gemma ×8 | 1.188.500 |
-| Gemma Tutto per tutto III | 3 | 350 | Gioiello lapislazuli ×8<br>Amatsu: Pleura ×40<br>Amatsu: Gemma ×15 | 3.500.000 |
+| Gemma Tutto per tutto II | 2 | 250 | Gioiello lapislazuli ×6<br>Amatsu: Pleura ×28<br>Amatsu: Gemma ×9 | 1.188.500 |
+| Gemma Tutto per tutto III | 3 | 350 | Gioiello lapislazuli ×10<br>Amatsu: Pleura ×46<br>Amatsu: Gemma ×18 | 3.500.000 |
 
 
 ## Vedi anche

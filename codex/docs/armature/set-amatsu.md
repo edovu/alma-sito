@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 89 | 1 | [Stamina su](../abilita/stamina-su.md) 1 | Amatsu: Scaglia ×10 | 4.940 |
 | T2 | 242 | 2 | [Stamina su](../abilita/stamina-su.md) 1 | Amatsu: Scaglia ×18<br>Amatsu: Pleura ×4 | 24.880 |
-| T3 | 351 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | Amatsu: Scaglia ×25<br>Amatsu: Pleura ×10<br>Minerale di carbalite ×8 | 68.660 |
-| T4 | 430 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | Amatsu: Scaglia ×35<br>Amatsu: Pleura ×18<br>Amatsu: Gemma ×3<br>Minerale di carbalite ×12 | 109.320 |
-| T5 | 542 | 3 | [Stamina su](../abilita/stamina-su.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | Amatsu: Scaglia ×50<br>Amatsu: Pleura ×30<br>Amatsu: Gemma ×6<br>Minerale di carbalite ×20 | 228.880 |
+| T3 | 351 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | Amatsu: Scaglia ×28<br>Amatsu: Pleura ×11<br>Minerale di carbalite ×9 | 68.660 |
+| T4 | 430 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | Amatsu: Scaglia ×41<br>Amatsu: Pleura ×21<br>Amatsu: Gemma ×4<br>Minerale di carbalite ×14 | 109.320 |
+| T5 | 542 | 3 | [Stamina su](../abilita/stamina-su.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | Amatsu: Scaglia ×60<br>Amatsu: Pleura ×36<br>Amatsu: Gemma ×8<br>Minerale di carbalite ×24 | 228.880 |
 
 ## Cotta Amatsu
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 89 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Amatsu: Scaglia ×10 | 4.940 |
 | T2 | 242 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Amatsu: Scaglia ×18<br>Amatsu: Pleura ×4 | 24.880 |
-| T3 | 351 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Amatsu: Scaglia ×25<br>Amatsu: Pleura ×10<br>Minerale di carbalite ×8 | 68.660 |
-| T4 | 430 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Incessante](../abilita/incessante.md) 1 | Amatsu: Scaglia ×35<br>Amatsu: Pleura ×18<br>Amatsu: Gemma ×3<br>Minerale di carbalite ×12 | 109.320 |
-| T5 | 542 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Incessante](../abilita/incessante.md) 1 | Amatsu: Scaglia ×50<br>Amatsu: Pleura ×30<br>Amatsu: Gemma ×6<br>Minerale di carbalite ×20 | 228.880 |
+| T3 | 351 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Amatsu: Scaglia ×28<br>Amatsu: Pleura ×11<br>Minerale di carbalite ×9 | 68.660 |
+| T4 | 430 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Incessante](../abilita/incessante.md) 1 | Amatsu: Scaglia ×41<br>Amatsu: Pleura ×21<br>Amatsu: Gemma ×4<br>Minerale di carbalite ×14 | 109.320 |
+| T5 | 542 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Incessante](../abilita/incessante.md) 1 | Amatsu: Scaglia ×60<br>Amatsu: Pleura ×36<br>Amatsu: Gemma ×8<br>Minerale di carbalite ×24 | 228.880 |
 
 ## Bracciali Amatsu
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 89 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 1 | Amatsu: Scaglia ×10 | 4.940 |
 | T2 | 242 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | Amatsu: Scaglia ×18<br>Amatsu: Pleura ×4 | 24.880 |
-| T3 | 351 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | Amatsu: Scaglia ×25<br>Amatsu: Pleura ×10<br>Minerale di carbalite ×8 | 68.660 |
-| T4 | 430 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 3 | Amatsu: Scaglia ×35<br>Amatsu: Pleura ×18<br>Amatsu: Gemma ×3<br>Minerale di carbalite ×12 | 109.320 |
-| T5 | 542 | 3 | [Colpo doppio](../abilita/colpo-doppio.md) 3<br>[Scherma](../abilita/scherma.md) 1 | Amatsu: Scaglia ×50<br>Amatsu: Pleura ×30<br>Amatsu: Gemma ×6<br>Minerale di carbalite ×20 | 228.880 |
+| T3 | 351 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | Amatsu: Scaglia ×28<br>Amatsu: Pleura ×11<br>Minerale di carbalite ×9 | 68.660 |
+| T4 | 430 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 3 | Amatsu: Scaglia ×41<br>Amatsu: Pleura ×21<br>Amatsu: Gemma ×4<br>Minerale di carbalite ×14 | 109.320 |
+| T5 | 542 | 3 | [Colpo doppio](../abilita/colpo-doppio.md) 3<br>[Scherma](../abilita/scherma.md) 1 | Amatsu: Scaglia ×60<br>Amatsu: Pleura ×36<br>Amatsu: Gemma ×8<br>Minerale di carbalite ×24 | 228.880 |
 
 ## Spira Amatsu
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 89 | 1 | [Conversione critica](../abilita/conversione-critica.md) 1 | Amatsu: Scaglia ×10 | 4.940 |
 | T2 | 242 | 1 | [Conversione critica](../abilita/conversione-critica.md) 1 | Amatsu: Scaglia ×18<br>Amatsu: Pleura ×4 | 24.880 |
-| T3 | 351 | 1 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Amatsu: Scaglia ×25<br>Amatsu: Pleura ×10<br>Minerale di carbalite ×8 | 68.660 |
-| T4 | 430 | 2 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Amatsu: Scaglia ×35<br>Amatsu: Pleura ×18<br>Amatsu: Gemma ×3<br>Minerale di carbalite ×12 | 109.320 |
-| T5 | 542 | 2 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Amatsu: Scaglia ×50<br>Amatsu: Pleura ×30<br>Amatsu: Gemma ×6<br>Minerale di carbalite ×20 | 228.880 |
+| T3 | 351 | 1 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Amatsu: Scaglia ×28<br>Amatsu: Pleura ×11<br>Minerale di carbalite ×9 | 68.660 |
+| T4 | 430 | 2 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Amatsu: Scaglia ×41<br>Amatsu: Pleura ×21<br>Amatsu: Gemma ×4<br>Minerale di carbalite ×14 | 109.320 |
+| T5 | 542 | 2 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Amatsu: Scaglia ×60<br>Amatsu: Pleura ×36<br>Amatsu: Gemma ×8<br>Minerale di carbalite ×24 | 228.880 |
 
 ## Schinieri Amatsu
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 89 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Amatsu: Scaglia ×10 | 4.940 |
 | T2 | 242 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Amatsu: Scaglia ×18<br>Amatsu: Pleura ×4 | 24.880 |
-| T3 | 351 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Amatsu: Scaglia ×25<br>Amatsu: Pleura ×10<br>Minerale di carbalite ×8 | 68.660 |
-| T4 | 430 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Amatsu: Scaglia ×35<br>Amatsu: Pleura ×18<br>Amatsu: Gemma ×3<br>Minerale di carbalite ×12 | 109.320 |
-| T5 | 542 | 2 | [Instancabile](../abilita/instancabile.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | Amatsu: Scaglia ×50<br>Amatsu: Pleura ×30<br>Amatsu: Gemma ×6<br>Minerale di carbalite ×20 | 228.880 |
+| T3 | 351 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Amatsu: Scaglia ×28<br>Amatsu: Pleura ×11<br>Minerale di carbalite ×9 | 68.660 |
+| T4 | 430 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Amatsu: Scaglia ×41<br>Amatsu: Pleura ×21<br>Amatsu: Gemma ×4<br>Minerale di carbalite ×14 | 109.320 |
+| T5 | 542 | 2 | [Instancabile](../abilita/instancabile.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | Amatsu: Scaglia ×60<br>Amatsu: Pleura ×36<br>Amatsu: Gemma ×8<br>Minerale di carbalite ×24 | 228.880 |
 
 ## Vedi anche
 

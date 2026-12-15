@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 63 | 1 | [Scherma](../abilita/scherma.md) 1 | Mizutsune: Pinna ×10 | 2.910 |
 | T2 | 224 | 1 | [Scherma](../abilita/scherma.md) 2 | Mizutsune: Pinna ×18<br>Mizutsune: Scaglia ×4 | 21.650 |
-| T3 | 338 | 2 | [Scherma](../abilita/scherma.md) 2 | Mizutsune: Pinna ×25<br>Mizutsune: Scaglia ×10<br>Minerale di dragonite ×8 | 63.380 |
-| T4 | 420 | 2 | [Scherma](../abilita/scherma.md) 2 | Mizutsune: Pinna ×35<br>Mizutsune: Scaglia ×18<br>Mizutsune: Gemma ×3<br>Minerale di dragonite ×12 | 103.350 |
-| T5 | 538 | 2 | [Scherma](../abilita/scherma.md) 3<br>[Difesa su](../abilita/difesa-su.md) 1 | Mizutsune: Pinna ×50<br>Mizutsune: Scaglia ×30<br>Mizutsune: Gemma ×6<br>Minerale di dragonite ×20 | 221.620 |
+| T3 | 338 | 2 | [Scherma](../abilita/scherma.md) 2 | Mizutsune: Pinna ×28<br>Mizutsune: Scaglia ×11<br>Minerale di dragonite ×9 | 63.380 |
+| T4 | 420 | 2 | [Scherma](../abilita/scherma.md) 2 | Mizutsune: Pinna ×41<br>Mizutsune: Scaglia ×21<br>Mizutsune: Gemma ×4<br>Minerale di dragonite ×14 | 103.350 |
+| T5 | 538 | 2 | [Scherma](../abilita/scherma.md) 3<br>[Difesa su](../abilita/difesa-su.md) 1 | Mizutsune: Pinna ×60<br>Mizutsune: Scaglia ×36<br>Mizutsune: Gemma ×8<br>Minerale di dragonite ×24 | 221.620 |
 
 ## Cotta Mizutsune
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 63 | 1 | [Recupero](../abilita/recupero.md) 1 | Mizutsune: Pinna ×10 | 2.910 |
 | T2 | 224 | 1 | [Recupero](../abilita/recupero.md) 2 | Mizutsune: Pinna ×18<br>Mizutsune: Scaglia ×4 | 21.650 |
-| T3 | 338 | 2 | [Recupero](../abilita/recupero.md) 2 | Mizutsune: Pinna ×25<br>Mizutsune: Scaglia ×10<br>Minerale di dragonite ×8 | 63.380 |
-| T4 | 420 | 2 | [Recupero](../abilita/recupero.md) 3 | Mizutsune: Pinna ×35<br>Mizutsune: Scaglia ×18<br>Mizutsune: Gemma ×3<br>Minerale di dragonite ×12 | 103.350 |
-| T5 | 538 | 3 | [Recupero](../abilita/recupero.md) 3<br>[Guardia](../abilita/guardia.md) 1 | Mizutsune: Pinna ×50<br>Mizutsune: Scaglia ×30<br>Mizutsune: Gemma ×6<br>Minerale di dragonite ×20 | 221.620 |
+| T3 | 338 | 2 | [Recupero](../abilita/recupero.md) 2 | Mizutsune: Pinna ×28<br>Mizutsune: Scaglia ×11<br>Minerale di dragonite ×9 | 63.380 |
+| T4 | 420 | 2 | [Recupero](../abilita/recupero.md) 3 | Mizutsune: Pinna ×41<br>Mizutsune: Scaglia ×21<br>Mizutsune: Gemma ×4<br>Minerale di dragonite ×14 | 103.350 |
+| T5 | 538 | 3 | [Recupero](../abilita/recupero.md) 3<br>[Guardia](../abilita/guardia.md) 1 | Mizutsune: Pinna ×60<br>Mizutsune: Scaglia ×36<br>Mizutsune: Gemma ×8<br>Minerale di dragonite ×24 | 221.620 |
 
 ## Bracciali Mizutsune
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 63 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 1 | Mizutsune: Pinna ×10 | 2.910 |
 | T2 | 224 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 1 | Mizutsune: Pinna ×18<br>Mizutsune: Scaglia ×4 | 21.650 |
-| T3 | 338 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 2 | Mizutsune: Pinna ×25<br>Mizutsune: Scaglia ×10<br>Minerale di dragonite ×8 | 63.380 |
-| T4 | 420 | 2 | [Incoraggiare](../abilita/incoraggiare.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Mizutsune: Pinna ×35<br>Mizutsune: Scaglia ×18<br>Mizutsune: Gemma ×3<br>Minerale di dragonite ×12 | 103.350 |
-| T5 | 538 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Mizutsune: Pinna ×50<br>Mizutsune: Scaglia ×30<br>Mizutsune: Gemma ×6<br>Minerale di dragonite ×20 | 221.620 |
+| T3 | 338 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 2 | Mizutsune: Pinna ×28<br>Mizutsune: Scaglia ×11<br>Minerale di dragonite ×9 | 63.380 |
+| T4 | 420 | 2 | [Incoraggiare](../abilita/incoraggiare.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Mizutsune: Pinna ×41<br>Mizutsune: Scaglia ×21<br>Mizutsune: Gemma ×4<br>Minerale di dragonite ×14 | 103.350 |
+| T5 | 538 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Mizutsune: Pinna ×60<br>Mizutsune: Scaglia ×36<br>Mizutsune: Gemma ×8<br>Minerale di dragonite ×24 | 221.620 |
 
 ## Spira Mizutsune
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 63 | — | [Evasione](../abilita/evasione.md) 1 | Mizutsune: Pinna ×10 | 2.910 |
 | T2 | 224 | 1 | [Evasione](../abilita/evasione.md) 2 | Mizutsune: Pinna ×18<br>Mizutsune: Scaglia ×4 | 21.650 |
-| T3 | 338 | 1 | [Evasione](../abilita/evasione.md) 2 | Mizutsune: Pinna ×25<br>Mizutsune: Scaglia ×10<br>Minerale di dragonite ×8 | 63.380 |
-| T4 | 420 | 1 | [Evasione](../abilita/evasione.md) 3 | Mizutsune: Pinna ×35<br>Mizutsune: Scaglia ×18<br>Mizutsune: Gemma ×3<br>Minerale di dragonite ×12 | 103.350 |
-| T5 | 538 | 2 | [Evasione](../abilita/evasione.md) 3<br>[Instancabile](../abilita/instancabile.md) 1 | Mizutsune: Pinna ×50<br>Mizutsune: Scaglia ×30<br>Mizutsune: Gemma ×6<br>Minerale di dragonite ×20 | 221.620 |
+| T3 | 338 | 1 | [Evasione](../abilita/evasione.md) 2 | Mizutsune: Pinna ×28<br>Mizutsune: Scaglia ×11<br>Minerale di dragonite ×9 | 63.380 |
+| T4 | 420 | 1 | [Evasione](../abilita/evasione.md) 3 | Mizutsune: Pinna ×41<br>Mizutsune: Scaglia ×21<br>Mizutsune: Gemma ×4<br>Minerale di dragonite ×14 | 103.350 |
+| T5 | 538 | 2 | [Evasione](../abilita/evasione.md) 3<br>[Instancabile](../abilita/instancabile.md) 1 | Mizutsune: Pinna ×60<br>Mizutsune: Scaglia ×36<br>Mizutsune: Gemma ×8<br>Minerale di dragonite ×24 | 221.620 |
 
 ## Schinieri Mizutsune
 
@@ -75,9 +75,9 @@
 |---|---|---|---|---|---|
 | T1 | 63 | — | [Colpo doppio](../abilita/colpo-doppio.md) 1 | Mizutsune: Pinna ×10 | 2.910 |
 | T2 | 224 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 1 | Mizutsune: Pinna ×18<br>Mizutsune: Scaglia ×4 | 21.650 |
-| T3 | 338 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Medicina](../abilita/medicina.md) 1 | Mizutsune: Pinna ×25<br>Mizutsune: Scaglia ×10<br>Minerale di dragonite ×8 | 63.380 |
-| T4 | 420 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Medicina](../abilita/medicina.md) 1 | Mizutsune: Pinna ×35<br>Mizutsune: Scaglia ×18<br>Mizutsune: Gemma ×3<br>Minerale di dragonite ×12 | 103.350 |
-| T5 | 538 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Medicina](../abilita/medicina.md) 1 | Mizutsune: Pinna ×50<br>Mizutsune: Scaglia ×30<br>Mizutsune: Gemma ×6<br>Minerale di dragonite ×20 | 221.620 |
+| T3 | 338 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Medicina](../abilita/medicina.md) 1 | Mizutsune: Pinna ×28<br>Mizutsune: Scaglia ×11<br>Minerale di dragonite ×9 | 63.380 |
+| T4 | 420 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Medicina](../abilita/medicina.md) 1 | Mizutsune: Pinna ×41<br>Mizutsune: Scaglia ×21<br>Mizutsune: Gemma ×4<br>Minerale di dragonite ×14 | 103.350 |
+| T5 | 538 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Medicina](../abilita/medicina.md) 1 | Mizutsune: Pinna ×60<br>Mizutsune: Scaglia ×36<br>Mizutsune: Gemma ×8<br>Minerale di dragonite ×24 | 221.620 |
 
 ## Vedi anche
 

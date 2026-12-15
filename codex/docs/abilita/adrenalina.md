@@ -50,8 +50,8 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Adrenalina I | 1 | 120 | Gioiello akito ×3<br>Khezu rosso: Fluido ×25 | 55.900 |
-| Gemma Adrenalina II | 2 | 250 | Gioiello scorrisangue ×5<br>Rajang furioso: Pelle ×20<br>Rajang furioso: Gemma ×5 | 833.600 |
-| Gemma Adrenalina III | 3 | 350 | Gioiello lapislazuli ×8<br>Rajang furioso: Pelle ×40<br>Rajang furioso: Gemma ×15 | 3.500.000 |
+| Gemma Adrenalina II | 2 | 250 | Gioiello scorrisangue ×6<br>Rajang furioso: Pelle ×22<br>Rajang furioso: Gemma ×6 | 833.600 |
+| Gemma Adrenalina III | 3 | 350 | Gioiello lapislazuli ×10<br>Rajang furioso: Pelle ×46<br>Rajang furioso: Gemma ×18 | 3.500.000 |
 
 
 ## Vedi anche

@@ -34,9 +34,9 @@
 |---|---|---|---|---|---|
 | T1 | 40 | — | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1 | Qurupeco: Piuma ×10 | 1.430 |
 | T2 | 207 | 1 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1 | Qurupeco: Piuma ×18<br>Qurupeco: Sacca ×4 | 18.980 |
-| T3 | 326 | 1 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1<br>[Instancabile](../abilita/instancabile.md) 1 | Qurupeco: Piuma ×25<br>Qurupeco: Sacca ×10<br>Minerale di machalite ×8 | 58.940 |
-| T4 | 412 | 2 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Qurupeco: Piuma ×35<br>Qurupeco: Sacca ×18<br>Qurupeco: Gemma ×3<br>Minerale di machalite ×12 | 98.290 |
-| T5 | 534 | 2 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Qurupeco: Piuma ×50<br>Qurupeco: Sacca ×30<br>Qurupeco: Gemma ×6<br>Minerale di machalite ×20 | 215.440 |
+| T3 | 326 | 1 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1<br>[Instancabile](../abilita/instancabile.md) 1 | Qurupeco: Piuma ×28<br>Qurupeco: Sacca ×11<br>Minerale di machalite ×9 | 58.940 |
+| T4 | 412 | 2 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Qurupeco: Piuma ×41<br>Qurupeco: Sacca ×21<br>Qurupeco: Gemma ×4<br>Minerale di machalite ×14 | 98.290 |
+| T5 | 534 | 2 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Qurupeco: Piuma ×60<br>Qurupeco: Sacca ×36<br>Qurupeco: Gemma ×8<br>Minerale di machalite ×24 | 215.440 |
 
 ## Cotta Qurupeco
 
@@ -44,9 +44,9 @@
 |---|---|---|---|---|---|
 | T1 | 40 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 1 | Qurupeco: Piuma ×10 | 1.430 |
 | T2 | 207 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 2 | Qurupeco: Piuma ×18<br>Qurupeco: Sacca ×4 | 18.980 |
-| T3 | 326 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 2 | Qurupeco: Piuma ×25<br>Qurupeco: Sacca ×10<br>Minerale di machalite ×8 | 58.940 |
-| T4 | 412 | 2 | [Incoraggiare](../abilita/incoraggiare.md) 2 | Qurupeco: Piuma ×35<br>Qurupeco: Sacca ×18<br>Qurupeco: Gemma ×3<br>Minerale di machalite ×12 | 98.290 |
-| T5 | 534 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Medicina](../abilita/medicina.md) 2 | Qurupeco: Piuma ×50<br>Qurupeco: Sacca ×30<br>Qurupeco: Gemma ×6<br>Minerale di machalite ×20 | 215.440 |
+| T3 | 326 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 2 | Qurupeco: Piuma ×28<br>Qurupeco: Sacca ×11<br>Minerale di machalite ×9 | 58.940 |
+| T4 | 412 | 2 | [Incoraggiare](../abilita/incoraggiare.md) 2 | Qurupeco: Piuma ×41<br>Qurupeco: Sacca ×21<br>Qurupeco: Gemma ×4<br>Minerale di machalite ×14 | 98.290 |
+| T5 | 534 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Medicina](../abilita/medicina.md) 2 | Qurupeco: Piuma ×60<br>Qurupeco: Sacca ×36<br>Qurupeco: Gemma ×8<br>Minerale di machalite ×24 | 215.440 |
 
 ## Bracciali Qurupeco
 
@@ -54,9 +54,9 @@
 |---|---|---|---|---|---|
 | T1 | 40 | — | [Maestro del Ko](../abilita/maestro-del-ko.md) 1 | Qurupeco: Piuma ×10 | 1.430 |
 | T2 | 207 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1 | Qurupeco: Piuma ×18<br>Qurupeco: Sacca ×4 | 18.980 |
-| T3 | 326 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1<br>[Stamina su](../abilita/stamina-su.md) 1 | Qurupeco: Piuma ×25<br>Qurupeco: Sacca ×10<br>Minerale di machalite ×8 | 58.940 |
-| T4 | 412 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1<br>[Stamina su](../abilita/stamina-su.md) 2 | Qurupeco: Piuma ×35<br>Qurupeco: Sacca ×18<br>Qurupeco: Gemma ×3<br>Minerale di machalite ×12 | 98.290 |
-| T5 | 534 | 2 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1<br>[Stamina su](../abilita/stamina-su.md) 2 | Qurupeco: Piuma ×50<br>Qurupeco: Sacca ×30<br>Qurupeco: Gemma ×6<br>Minerale di machalite ×20 | 215.440 |
+| T3 | 326 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1<br>[Stamina su](../abilita/stamina-su.md) 1 | Qurupeco: Piuma ×28<br>Qurupeco: Sacca ×11<br>Minerale di machalite ×9 | 58.940 |
+| T4 | 412 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1<br>[Stamina su](../abilita/stamina-su.md) 2 | Qurupeco: Piuma ×41<br>Qurupeco: Sacca ×21<br>Qurupeco: Gemma ×4<br>Minerale di machalite ×14 | 98.290 |
+| T5 | 534 | 2 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1<br>[Stamina su](../abilita/stamina-su.md) 2 | Qurupeco: Piuma ×60<br>Qurupeco: Sacca ×36<br>Qurupeco: Gemma ×8<br>Minerale di machalite ×24 | 215.440 |
 
 ## Spira Qurupeco
 
@@ -64,9 +64,9 @@
 |---|---|---|---|---|---|
 | T1 | 40 | — | [Status up](../abilita/status-up.md) 1 | Qurupeco: Piuma ×10 | 1.430 |
 | T2 | 207 | — | [Status up](../abilita/status-up.md) 1 | Qurupeco: Piuma ×18<br>Qurupeco: Sacca ×4 | 18.980 |
-| T3 | 326 | 1 | [Status up](../abilita/status-up.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | Qurupeco: Piuma ×25<br>Qurupeco: Sacca ×10<br>Minerale di machalite ×8 | 58.940 |
-| T4 | 412 | 1 | [Status up](../abilita/status-up.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | Qurupeco: Piuma ×35<br>Qurupeco: Sacca ×18<br>Qurupeco: Gemma ×3<br>Minerale di machalite ×12 | 98.290 |
-| T5 | 534 | 1 | [Status up](../abilita/status-up.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | Qurupeco: Piuma ×50<br>Qurupeco: Sacca ×30<br>Qurupeco: Gemma ×6<br>Minerale di machalite ×20 | 215.440 |
+| T3 | 326 | 1 | [Status up](../abilita/status-up.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | Qurupeco: Piuma ×28<br>Qurupeco: Sacca ×11<br>Minerale di machalite ×9 | 58.940 |
+| T4 | 412 | 1 | [Status up](../abilita/status-up.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | Qurupeco: Piuma ×41<br>Qurupeco: Sacca ×21<br>Qurupeco: Gemma ×4<br>Minerale di machalite ×14 | 98.290 |
+| T5 | 534 | 1 | [Status up](../abilita/status-up.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | Qurupeco: Piuma ×60<br>Qurupeco: Sacca ×36<br>Qurupeco: Gemma ×8<br>Minerale di machalite ×24 | 215.440 |
 
 ## Schinieri Qurupeco
 
@@ -74,9 +74,9 @@
 |---|---|---|---|---|---|
 | T1 | 40 | — | [Benedizione](../abilita/benedizione.md) 1 | Qurupeco: Piuma ×10 | 1.430 |
 | T2 | 207 | — | [Benedizione](../abilita/benedizione.md) 1 | Qurupeco: Piuma ×18<br>Qurupeco: Sacca ×4 | 18.980 |
-| T3 | 326 | 1 | [Benedizione](../abilita/benedizione.md) 1<br>[Concentrazione](../abilita/concentrazione.md) 1 | Qurupeco: Piuma ×25<br>Qurupeco: Sacca ×10<br>Minerale di machalite ×8 | 58.940 |
-| T4 | 412 | 1 | [Benedizione](../abilita/benedizione.md) 1<br>[Concentrazione](../abilita/concentrazione.md) 2 | Qurupeco: Piuma ×35<br>Qurupeco: Sacca ×18<br>Qurupeco: Gemma ×3<br>Minerale di machalite ×12 | 98.290 |
-| T5 | 534 | 2 | [Benedizione](../abilita/benedizione.md) 1<br>[Concentrazione](../abilita/concentrazione.md) 2 | Qurupeco: Piuma ×50<br>Qurupeco: Sacca ×30<br>Qurupeco: Gemma ×6<br>Minerale di machalite ×20 | 215.440 |
+| T3 | 326 | 1 | [Benedizione](../abilita/benedizione.md) 1<br>[Concentrazione](../abilita/concentrazione.md) 1 | Qurupeco: Piuma ×28<br>Qurupeco: Sacca ×11<br>Minerale di machalite ×9 | 58.940 |
+| T4 | 412 | 1 | [Benedizione](../abilita/benedizione.md) 1<br>[Concentrazione](../abilita/concentrazione.md) 2 | Qurupeco: Piuma ×41<br>Qurupeco: Sacca ×21<br>Qurupeco: Gemma ×4<br>Minerale di machalite ×14 | 98.290 |
+| T5 | 534 | 2 | [Benedizione](../abilita/benedizione.md) 1<br>[Concentrazione](../abilita/concentrazione.md) 2 | Qurupeco: Piuma ×60<br>Qurupeco: Sacca ×36<br>Qurupeco: Gemma ×8<br>Minerale di machalite ×24 | 215.440 |
 
 ## Vedi anche
 

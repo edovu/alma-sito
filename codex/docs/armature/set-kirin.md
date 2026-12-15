@@ -33,9 +33,9 @@
 |---|---|---|---|---|---|
 | T1 | 56 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Kirin: Criniera ×10 | 2.390 |
 | T2 | 218 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Kirin: Criniera ×18<br>Kirin: Pelliccia ×4 | 20.750 |
-| T3 | 334 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Kirin: Criniera ×25<br>Kirin: Pelliccia ×10<br>Minerale di machalite ×8 | 61.890 |
-| T4 | 418 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Kirin: Criniera ×35<br>Kirin: Pelliccia ×18<br>Kirin: Gemma ×3<br>Minerale di machalite ×12 | 101.650 |
-| T5 | 537 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Kirin: Criniera ×50<br>Kirin: Pelliccia ×30<br>Kirin: Gemma ×6<br>Minerale di machalite ×20 | 219.550 |
+| T3 | 334 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Kirin: Criniera ×28<br>Kirin: Pelliccia ×11<br>Minerale di machalite ×9 | 61.890 |
+| T4 | 418 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Kirin: Criniera ×41<br>Kirin: Pelliccia ×21<br>Kirin: Gemma ×4<br>Minerale di machalite ×14 | 101.650 |
+| T5 | 537 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Kirin: Criniera ×60<br>Kirin: Pelliccia ×36<br>Kirin: Gemma ×8<br>Minerale di machalite ×24 | 219.550 |
 
 ## Cotta Kirin
 
@@ -43,9 +43,9 @@
 |---|---|---|---|---|---|
 | T1 | 56 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Kirin: Criniera ×10 | 2.390 |
 | T2 | 218 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Kirin: Criniera ×18<br>Kirin: Pelliccia ×4 | 20.750 |
-| T3 | 334 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Kirin: Criniera ×25<br>Kirin: Pelliccia ×10<br>Minerale di machalite ×8 | 61.890 |
-| T4 | 418 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Kirin: Criniera ×35<br>Kirin: Pelliccia ×18<br>Kirin: Gemma ×3<br>Minerale di machalite ×12 | 101.650 |
-| T5 | 537 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Incessante](../abilita/incessante.md) 2 | Kirin: Criniera ×50<br>Kirin: Pelliccia ×30<br>Kirin: Gemma ×6<br>Minerale di machalite ×20 | 219.550 |
+| T3 | 334 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Kirin: Criniera ×28<br>Kirin: Pelliccia ×11<br>Minerale di machalite ×9 | 61.890 |
+| T4 | 418 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Kirin: Criniera ×41<br>Kirin: Pelliccia ×21<br>Kirin: Gemma ×4<br>Minerale di machalite ×14 | 101.650 |
+| T5 | 537 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Incessante](../abilita/incessante.md) 2 | Kirin: Criniera ×60<br>Kirin: Pelliccia ×36<br>Kirin: Gemma ×8<br>Minerale di machalite ×24 | 219.550 |
 
 ## Bracciali Kirin
 
@@ -53,9 +53,9 @@
 |---|---|---|---|---|---|
 | T1 | 56 | — | [Instancabile](../abilita/instancabile.md) 1 | Kirin: Criniera ×10 | 2.390 |
 | T2 | 218 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Kirin: Criniera ×18<br>Kirin: Pelliccia ×4 | 20.750 |
-| T3 | 334 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Kirin: Criniera ×25<br>Kirin: Pelliccia ×10<br>Minerale di machalite ×8 | 61.890 |
-| T4 | 418 | 1 | [Instancabile](../abilita/instancabile.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Kirin: Criniera ×35<br>Kirin: Pelliccia ×18<br>Kirin: Gemma ×3<br>Minerale di machalite ×12 | 101.650 |
-| T5 | 537 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Kirin: Criniera ×50<br>Kirin: Pelliccia ×30<br>Kirin: Gemma ×6<br>Minerale di machalite ×20 | 219.550 |
+| T3 | 334 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Kirin: Criniera ×28<br>Kirin: Pelliccia ×11<br>Minerale di machalite ×9 | 61.890 |
+| T4 | 418 | 1 | [Instancabile](../abilita/instancabile.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Kirin: Criniera ×41<br>Kirin: Pelliccia ×21<br>Kirin: Gemma ×4<br>Minerale di machalite ×14 | 101.650 |
+| T5 | 537 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Kirin: Criniera ×60<br>Kirin: Pelliccia ×36<br>Kirin: Gemma ×8<br>Minerale di machalite ×24 | 219.550 |
 
 ## Spira Kirin
 
@@ -63,9 +63,9 @@
 |---|---|---|---|---|---|
 | T1 | 56 | — | [Colpo doppio](../abilita/colpo-doppio.md) 1 | Kirin: Criniera ×10 | 2.390 |
 | T2 | 218 | — | [Colpo doppio](../abilita/colpo-doppio.md) 2 | Kirin: Criniera ×18<br>Kirin: Pelliccia ×4 | 20.750 |
-| T3 | 334 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | Kirin: Criniera ×25<br>Kirin: Pelliccia ×10<br>Minerale di machalite ×8 | 61.890 |
-| T4 | 418 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 3 | Kirin: Criniera ×35<br>Kirin: Pelliccia ×18<br>Kirin: Gemma ×3<br>Minerale di machalite ×12 | 101.650 |
-| T5 | 537 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 3<br>[Stamina su](../abilita/stamina-su.md) 1 | Kirin: Criniera ×50<br>Kirin: Pelliccia ×30<br>Kirin: Gemma ×6<br>Minerale di machalite ×20 | 219.550 |
+| T3 | 334 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | Kirin: Criniera ×28<br>Kirin: Pelliccia ×11<br>Minerale di machalite ×9 | 61.890 |
+| T4 | 418 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 3 | Kirin: Criniera ×41<br>Kirin: Pelliccia ×21<br>Kirin: Gemma ×4<br>Minerale di machalite ×14 | 101.650 |
+| T5 | 537 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 3<br>[Stamina su](../abilita/stamina-su.md) 1 | Kirin: Criniera ×60<br>Kirin: Pelliccia ×36<br>Kirin: Gemma ×8<br>Minerale di machalite ×24 | 219.550 |
 
 ## Schinieri Kirin
 
@@ -73,9 +73,9 @@
 |---|---|---|---|---|---|
 | T1 | 56 | — | [Colpo fortunato](../abilita/colpo-fortunato.md) 1 | Kirin: Criniera ×10 | 2.390 |
 | T2 | 218 | — | [Colpo fortunato](../abilita/colpo-fortunato.md) 1 | Kirin: Criniera ×18<br>Kirin: Pelliccia ×4 | 20.750 |
-| T3 | 334 | 1 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Punto debole](../abilita/punto-debole.md) 1 | Kirin: Criniera ×25<br>Kirin: Pelliccia ×10<br>Minerale di machalite ×8 | 61.890 |
-| T4 | 418 | 1 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Kirin: Criniera ×35<br>Kirin: Pelliccia ×18<br>Kirin: Gemma ×3<br>Minerale di machalite ×12 | 101.650 |
-| T5 | 537 | 2 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Kirin: Criniera ×50<br>Kirin: Pelliccia ×30<br>Kirin: Gemma ×6<br>Minerale di machalite ×20 | 219.550 |
+| T3 | 334 | 1 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Punto debole](../abilita/punto-debole.md) 1 | Kirin: Criniera ×28<br>Kirin: Pelliccia ×11<br>Minerale di machalite ×9 | 61.890 |
+| T4 | 418 | 1 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Kirin: Criniera ×41<br>Kirin: Pelliccia ×21<br>Kirin: Gemma ×4<br>Minerale di machalite ×14 | 101.650 |
+| T5 | 537 | 2 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Kirin: Criniera ×60<br>Kirin: Pelliccia ×36<br>Kirin: Gemma ×8<br>Minerale di machalite ×24 | 219.550 |
 
 ## Vedi anche
 

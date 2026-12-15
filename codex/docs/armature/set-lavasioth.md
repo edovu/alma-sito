@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 54 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Lavasioth: Scaglia ×10 | 2.260 |
 | T2 | 217 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Lavasioth: Scaglia ×18<br>Lavasioth: Corazza ×4 | 20.530 |
-| T3 | 333 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Lavasioth: Scaglia ×25<br>Lavasioth: Corazza ×10<br>Minerale di machalite ×8 | 61.520 |
-| T4 | 417 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Lavasioth: Scaglia ×35<br>Lavasioth: Corazza ×18<br>Lavasioth: Gemma ×3<br>Minerale di machalite ×12 | 101.230 |
-| T5 | 536 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Lavasioth: Scaglia ×50<br>Lavasioth: Corazza ×30<br>Lavasioth: Gemma ×6<br>Minerale di machalite ×20 | 219.040 |
+| T3 | 333 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Lavasioth: Scaglia ×28<br>Lavasioth: Corazza ×11<br>Minerale di machalite ×9 | 61.520 |
+| T4 | 417 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Lavasioth: Scaglia ×41<br>Lavasioth: Corazza ×21<br>Lavasioth: Gemma ×4<br>Minerale di machalite ×14 | 101.230 |
+| T5 | 536 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Lavasioth: Scaglia ×60<br>Lavasioth: Corazza ×36<br>Lavasioth: Gemma ×8<br>Minerale di machalite ×24 | 219.040 |
 
 ## Cotta Lavasioth
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 54 | 1 | [Scherma](../abilita/scherma.md) 1 | Lavasioth: Scaglia ×10 | 2.260 |
 | T2 | 217 | 1 | [Scherma](../abilita/scherma.md) 1 | Lavasioth: Scaglia ×18<br>Lavasioth: Corazza ×4 | 20.530 |
-| T3 | 333 | 1 | [Scherma](../abilita/scherma.md) 2 | Lavasioth: Scaglia ×25<br>Lavasioth: Corazza ×10<br>Minerale di machalite ×8 | 61.520 |
-| T4 | 417 | 2 | [Scherma](../abilita/scherma.md) 2 | Lavasioth: Scaglia ×35<br>Lavasioth: Corazza ×18<br>Lavasioth: Gemma ×3<br>Minerale di machalite ×12 | 101.230 |
-| T5 | 536 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Lavasioth: Scaglia ×50<br>Lavasioth: Corazza ×30<br>Lavasioth: Gemma ×6<br>Minerale di machalite ×20 | 219.040 |
+| T3 | 333 | 1 | [Scherma](../abilita/scherma.md) 2 | Lavasioth: Scaglia ×28<br>Lavasioth: Corazza ×11<br>Minerale di machalite ×9 | 61.520 |
+| T4 | 417 | 2 | [Scherma](../abilita/scherma.md) 2 | Lavasioth: Scaglia ×41<br>Lavasioth: Corazza ×21<br>Lavasioth: Gemma ×4<br>Minerale di machalite ×14 | 101.230 |
+| T5 | 536 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Lavasioth: Scaglia ×60<br>Lavasioth: Corazza ×36<br>Lavasioth: Gemma ×8<br>Minerale di machalite ×24 | 219.040 |
 
 ## Bracciali Lavasioth
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 54 | — | [Attacco su](../abilita/attacco-su.md) 1 | Lavasioth: Scaglia ×10 | 2.260 |
 | T2 | 217 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Lavasioth: Scaglia ×18<br>Lavasioth: Corazza ×4 | 20.530 |
-| T3 | 333 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Lavasioth: Scaglia ×25<br>Lavasioth: Corazza ×10<br>Minerale di machalite ×8 | 61.520 |
-| T4 | 417 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Lavasioth: Scaglia ×35<br>Lavasioth: Corazza ×18<br>Lavasioth: Gemma ×3<br>Minerale di machalite ×12 | 101.230 |
-| T5 | 536 | 2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Evasione](../abilita/evasione.md) 1 | Lavasioth: Scaglia ×50<br>Lavasioth: Corazza ×30<br>Lavasioth: Gemma ×6<br>Minerale di machalite ×20 | 219.040 |
+| T3 | 333 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Lavasioth: Scaglia ×28<br>Lavasioth: Corazza ×11<br>Minerale di machalite ×9 | 61.520 |
+| T4 | 417 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Lavasioth: Scaglia ×41<br>Lavasioth: Corazza ×21<br>Lavasioth: Gemma ×4<br>Minerale di machalite ×14 | 101.230 |
+| T5 | 536 | 2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Evasione](../abilita/evasione.md) 1 | Lavasioth: Scaglia ×60<br>Lavasioth: Corazza ×36<br>Lavasioth: Gemma ×8<br>Minerale di machalite ×24 | 219.040 |
 
 ## Spira Lavasioth
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 54 | — | [Vita su](../abilita/vita-su.md) 1 | Lavasioth: Scaglia ×10 | 2.260 |
 | T2 | 217 | — | [Vita su](../abilita/vita-su.md) 1 | Lavasioth: Scaglia ×18<br>Lavasioth: Corazza ×4 | 20.530 |
-| T3 | 333 | 1 | [Vita su](../abilita/vita-su.md) 2 | Lavasioth: Scaglia ×25<br>Lavasioth: Corazza ×10<br>Minerale di machalite ×8 | 61.520 |
-| T4 | 417 | 1 | [Vita su](../abilita/vita-su.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Lavasioth: Scaglia ×35<br>Lavasioth: Corazza ×18<br>Lavasioth: Gemma ×3<br>Minerale di machalite ×12 | 101.230 |
-| T5 | 536 | 1 | [Vita su](../abilita/vita-su.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Lavasioth: Scaglia ×50<br>Lavasioth: Corazza ×30<br>Lavasioth: Gemma ×6<br>Minerale di machalite ×20 | 219.040 |
+| T3 | 333 | 1 | [Vita su](../abilita/vita-su.md) 2 | Lavasioth: Scaglia ×28<br>Lavasioth: Corazza ×11<br>Minerale di machalite ×9 | 61.520 |
+| T4 | 417 | 1 | [Vita su](../abilita/vita-su.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Lavasioth: Scaglia ×41<br>Lavasioth: Corazza ×21<br>Lavasioth: Gemma ×4<br>Minerale di machalite ×14 | 101.230 |
+| T5 | 536 | 1 | [Vita su](../abilita/vita-su.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Lavasioth: Scaglia ×60<br>Lavasioth: Corazza ×36<br>Lavasioth: Gemma ×8<br>Minerale di machalite ×24 | 219.040 |
 
 ## Schinieri Lavasioth
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 54 | — | [Difesa su](../abilita/difesa-su.md) 1 | Lavasioth: Scaglia ×10 | 2.260 |
 | T2 | 217 | — | [Difesa su](../abilita/difesa-su.md) 2 | Lavasioth: Scaglia ×18<br>Lavasioth: Corazza ×4 | 20.530 |
-| T3 | 333 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Lavasioth: Scaglia ×25<br>Lavasioth: Corazza ×10<br>Minerale di machalite ×8 | 61.520 |
-| T4 | 417 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | Lavasioth: Scaglia ×35<br>Lavasioth: Corazza ×18<br>Lavasioth: Gemma ×3<br>Minerale di machalite ×12 | 101.230 |
-| T5 | 536 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Lavasioth: Scaglia ×50<br>Lavasioth: Corazza ×30<br>Lavasioth: Gemma ×6<br>Minerale di machalite ×20 | 219.040 |
+| T3 | 333 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Lavasioth: Scaglia ×28<br>Lavasioth: Corazza ×11<br>Minerale di machalite ×9 | 61.520 |
+| T4 | 417 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | Lavasioth: Scaglia ×41<br>Lavasioth: Corazza ×21<br>Lavasioth: Gemma ×4<br>Minerale di machalite ×14 | 101.230 |
+| T5 | 536 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Lavasioth: Scaglia ×60<br>Lavasioth: Corazza ×36<br>Lavasioth: Gemma ×8<br>Minerale di machalite ×24 | 219.040 |
 
 ## Vedi anche
 

@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 34 | — | [Scherma](../abilita/scherma.md) 1 | Seltas: Carapace ×10 | 1.060 |
 | T2 | 202 | 1 | [Scherma](../abilita/scherma.md) 1 | Seltas: Carapace ×18<br>Seltas: Mandibola ×4 | 18.220 |
-| T3 | 323 | 1 | [Scherma](../abilita/scherma.md) 2 | Seltas: Carapace ×25<br>Seltas: Mandibola ×10<br>Minerale di machalite ×8 | 57.660 |
-| T4 | 409 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | Seltas: Carapace ×35<br>Seltas: Mandibola ×18<br>Seltas: Gemma ×3<br>Minerale di machalite ×12 | 96.830 |
-| T5 | 533 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | Seltas: Carapace ×50<br>Seltas: Mandibola ×30<br>Seltas: Gemma ×6<br>Minerale di machalite ×20 | 213.650 |
+| T3 | 323 | 1 | [Scherma](../abilita/scherma.md) 2 | Seltas: Carapace ×28<br>Seltas: Mandibola ×11<br>Minerale di machalite ×9 | 57.660 |
+| T4 | 409 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | Seltas: Carapace ×41<br>Seltas: Mandibola ×21<br>Seltas: Gemma ×4<br>Minerale di machalite ×14 | 96.830 |
+| T5 | 533 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | Seltas: Carapace ×60<br>Seltas: Mandibola ×36<br>Seltas: Gemma ×8<br>Minerale di machalite ×24 | 213.650 |
 
 ## Cotta Seltas
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 34 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Seltas: Carapace ×10 | 1.060 |
 | T2 | 202 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Seltas: Carapace ×18<br>Seltas: Mandibola ×4 | 18.220 |
-| T3 | 323 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Seltas: Carapace ×25<br>Seltas: Mandibola ×10<br>Minerale di machalite ×8 | 57.660 |
-| T4 | 409 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Seltas: Carapace ×35<br>Seltas: Mandibola ×18<br>Seltas: Gemma ×3<br>Minerale di machalite ×12 | 96.830 |
-| T5 | 533 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Seltas: Carapace ×50<br>Seltas: Mandibola ×30<br>Seltas: Gemma ×6<br>Minerale di machalite ×20 | 213.650 |
+| T3 | 323 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Seltas: Carapace ×28<br>Seltas: Mandibola ×11<br>Minerale di machalite ×9 | 57.660 |
+| T4 | 409 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Seltas: Carapace ×41<br>Seltas: Mandibola ×21<br>Seltas: Gemma ×4<br>Minerale di machalite ×14 | 96.830 |
+| T5 | 533 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Seltas: Carapace ×60<br>Seltas: Mandibola ×36<br>Seltas: Gemma ×8<br>Minerale di machalite ×24 | 213.650 |
 
 ## Bracciali Seltas
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 34 | — | [Incessante](../abilita/incessante.md) 1 | Seltas: Carapace ×10 | 1.060 |
 | T2 | 202 | 1 | [Incessante](../abilita/incessante.md) 2 | Seltas: Carapace ×18<br>Seltas: Mandibola ×4 | 18.220 |
-| T3 | 323 | 1 | [Incessante](../abilita/incessante.md) 2 | Seltas: Carapace ×25<br>Seltas: Mandibola ×10<br>Minerale di machalite ×8 | 57.660 |
-| T4 | 409 | 1 | [Incessante](../abilita/incessante.md) 2 | Seltas: Carapace ×35<br>Seltas: Mandibola ×18<br>Seltas: Gemma ×3<br>Minerale di machalite ×12 | 96.830 |
-| T5 | 533 | 2 | [Incessante](../abilita/incessante.md) 3 | Seltas: Carapace ×50<br>Seltas: Mandibola ×30<br>Seltas: Gemma ×6<br>Minerale di machalite ×20 | 213.650 |
+| T3 | 323 | 1 | [Incessante](../abilita/incessante.md) 2 | Seltas: Carapace ×28<br>Seltas: Mandibola ×11<br>Minerale di machalite ×9 | 57.660 |
+| T4 | 409 | 1 | [Incessante](../abilita/incessante.md) 2 | Seltas: Carapace ×41<br>Seltas: Mandibola ×21<br>Seltas: Gemma ×4<br>Minerale di machalite ×14 | 96.830 |
+| T5 | 533 | 2 | [Incessante](../abilita/incessante.md) 3 | Seltas: Carapace ×60<br>Seltas: Mandibola ×36<br>Seltas: Gemma ×8<br>Minerale di machalite ×24 | 213.650 |
 
 ## Spira Seltas
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 34 | — | [Indebolito](../abilita/indebolito.md) 1 | Seltas: Carapace ×10 | 1.060 |
 | T2 | 202 | — | [Indebolito](../abilita/indebolito.md) 1 | Seltas: Carapace ×18<br>Seltas: Mandibola ×4 | 18.220 |
-| T3 | 323 | 1 | [Indebolito](../abilita/indebolito.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Seltas: Carapace ×25<br>Seltas: Mandibola ×10<br>Minerale di machalite ×8 | 57.660 |
-| T4 | 409 | 1 | [Indebolito](../abilita/indebolito.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Seltas: Carapace ×35<br>Seltas: Mandibola ×18<br>Seltas: Gemma ×3<br>Minerale di machalite ×12 | 96.830 |
-| T5 | 533 | 1 | [Indebolito](../abilita/indebolito.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Seltas: Carapace ×50<br>Seltas: Mandibola ×30<br>Seltas: Gemma ×6<br>Minerale di machalite ×20 | 213.650 |
+| T3 | 323 | 1 | [Indebolito](../abilita/indebolito.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Seltas: Carapace ×28<br>Seltas: Mandibola ×11<br>Minerale di machalite ×9 | 57.660 |
+| T4 | 409 | 1 | [Indebolito](../abilita/indebolito.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Seltas: Carapace ×41<br>Seltas: Mandibola ×21<br>Seltas: Gemma ×4<br>Minerale di machalite ×14 | 96.830 |
+| T5 | 533 | 1 | [Indebolito](../abilita/indebolito.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Seltas: Carapace ×60<br>Seltas: Mandibola ×36<br>Seltas: Gemma ×8<br>Minerale di machalite ×24 | 213.650 |
 
 ## Schinieri Seltas
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 34 | — | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Seltas: Carapace ×10 | 1.060 |
 | T2 | 202 | — | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Seltas: Carapace ×18<br>Seltas: Mandibola ×4 | 18.220 |
-| T3 | 323 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Seltas: Carapace ×25<br>Seltas: Mandibola ×10<br>Minerale di machalite ×8 | 57.660 |
-| T4 | 409 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | Seltas: Carapace ×35<br>Seltas: Mandibola ×18<br>Seltas: Gemma ×3<br>Minerale di machalite ×12 | 96.830 |
-| T5 | 533 | 2 | [Oscurità](../abilita/oscurita.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Seltas: Carapace ×50<br>Seltas: Mandibola ×30<br>Seltas: Gemma ×6<br>Minerale di machalite ×20 | 213.650 |
+| T3 | 323 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Seltas: Carapace ×28<br>Seltas: Mandibola ×11<br>Minerale di machalite ×9 | 57.660 |
+| T4 | 409 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | Seltas: Carapace ×41<br>Seltas: Mandibola ×21<br>Seltas: Gemma ×4<br>Minerale di machalite ×14 | 96.830 |
+| T5 | 533 | 2 | [Oscurità](../abilita/oscurita.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Seltas: Carapace ×60<br>Seltas: Mandibola ×36<br>Seltas: Gemma ×8<br>Minerale di machalite ×24 | 213.650 |
 
 ## Vedi anche
 
