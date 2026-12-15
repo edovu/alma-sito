@@ -11883,19 +11883,19 @@
 
 
 <h1 id="mostri">Mostri<a class="headerlink" href="#mostri" title="Permanent link">&para;</a></h1>
-<p>Il gioco ha <strong>100 mostri</strong>, in ordine di grado (dal più facile al più difficile). Una volta battuti tutti si passa al <strong>ciclo</strong> successivo: gli stessi mostri tornano più forti, danno più esperienza e lasciano materiali più rari. I cicli sono <strong>20</strong>. Dal <strong>ciclo 3</strong> in poi i mostri hanno in più il <strong>10% di vita</strong> e il <strong>5% di difesa</strong> (l'attacco no): le tabelle lo comprendono già. La <a href="../villaggio/#mensa-ed-elezione">Mensa e l'Elezione</a> del Villaggio fanno salire o scendere la caccia di un ciclo.</p>
+<p>Il gioco ha <strong>100 mostri</strong>, in ordine di grado (dal più facile al più difficile). Una volta battuti tutti si passa al <strong>ciclo</strong> successivo: gli stessi mostri tornano più forti, danno più esperienza e lasciano materiali più rari. I cicli sono <strong>10</strong> (1000 mostri in tutto): dopo il ciclo 10 si ripete il 10. Dal <strong>mostro 101</strong> (cioè dal ciclo 2) i mostri hanno vita <strong>×1,21</strong>, difesa <strong>×1,155</strong> e attacco <strong>×1,15</strong>: le tabelle lo comprendono già. Ogni mostro ha un <strong>livello consigliato</strong> (nella sua pagina, per ogni ciclo), che conta anche per l'<a href="../profilo/#esperienza-e-livelli">esperienza</a>. La <a href="../villaggio/#mensa-ed-elezione">Mensa e l'Elezione</a> del Villaggio fanno salire o scendere la caccia di un ciclo.</p>
 <h2 id="rarita-dei-materiali-per-ciclo">Rarità dei materiali per ciclo<a class="headerlink" href="#rarita-dei-materiali-per-ciclo" title="Permanent link">&para;</a></h2>
 <p>Ogni mostro ha tre materiali: uno comune, uno non comune e uno raro. Quando il mostro muore, per chi l'ha colpito <strong>ogni materiale si tira a parte</strong>, con la probabilità della tabella.</p>
 <ul>
-<li><strong>Oltre il 100%</strong> il materiale esce più volte: ogni 100% è un'uscita sicura e il resto è la probabilità di un'uscita in più (120% = 1 sicura + 20% di una seconda). Il massimo è <strong>300%</strong>, cioè 3 uscite.</li>
+<li><strong>Oltre il 100%</strong> il materiale esce sicuro e il resto è la probabilità di avere <strong>2 pezzi in più</strong> (120% = sicuro + 20% di 2 pezzi in più). Il massimo è <strong>200%</strong>.</li>
 <li><strong>Quantità di ogni uscita:</strong> 1-3 pezzi (+1 ogni 100 livelli, di più con <a href="../abilita/fortuna/">Fortuna</a>), e ogni pezzo vale quanto il ciclo.</li>
 <li><a href="../abilita/benedizione/">Benedizione</a>: se un materiale non esce, il tiro si ritenta una volta.</li>
-<li>Il sacco abbandonato e la <a href="../guida/03-stati-e-danni/#parti-del-mostro">parte recisa</a> danno invece un solo materiale, scelto come prima della 0.10.5.</li>
+<li>Il sacco abbandonato e la <a href="../guida/03-stati-e-danni/#parti-del-mostro">parte recisa</a> danno invece un solo materiale: nei primi cicli quasi sempre il comune, nei cicli alti più spesso il non comune e il raro.</li>
 </ul>
 <table>
 <thead>
 <tr>
-<th><abbr title="dopo il mostro 100 la caccia passa al ciclo successivo e riparte dal mostro 1, più forte e con bottino migliore (fino al ciclo 20)">Ciclo</abbr></th>
+<th><abbr title="dopo il mostro 100 la caccia passa al ciclo successivo e riparte dal mostro 1, più forte e con bottino migliore (fino al ciclo 10, che poi si ripete)">Ciclo</abbr></th>
 <th>Comune</th>
 <th>Non comune</th>
 <th>Raro</th>
@@ -11910,117 +11910,57 @@
 </tr>
 <tr>
 <td>2</td>
-<td>120% (1 sicuro + 20%)</td>
-<td>15%</td>
+<td>120% (sicuro + 20% di 2 pezzi in più)</td>
+<td>30%</td>
 <td>—</td>
 </tr>
 <tr>
 <td>3</td>
-<td>140% (1 sicuro + 40%)</td>
-<td>35%</td>
+<td>140% (sicuro + 40% di 2 pezzi in più)</td>
+<td>60%</td>
 <td>—</td>
 </tr>
 <tr>
 <td>4</td>
-<td>160% (1 sicuro + 60%)</td>
-<td>55%</td>
+<td>160% (sicuro + 60% di 2 pezzi in più)</td>
+<td>100%</td>
 <td>—</td>
 </tr>
 <tr>
 <td>5</td>
-<td>180% (1 sicuro + 80%)</td>
-<td>80%</td>
+<td>180% (sicuro + 80% di 2 pezzi in più)</td>
+<td>120% (sicuro + 20% di 2 pezzi in più)</td>
 <td>5%</td>
 </tr>
 <tr>
 <td>6</td>
-<td>200% (2 sicuri)</td>
-<td>100%</td>
-<td>15%</td>
-</tr>
-<tr>
-<td>7</td>
-<td>220% (2 sicuri + 20%)</td>
-<td>120% (1 sicuro + 20%)</td>
-<td>20%</td>
-</tr>
-<tr>
-<td>8</td>
-<td>240% (2 sicuri + 40%)</td>
-<td>140% (1 sicuro + 40%)</td>
+<td>200% (sicuro + 2 pezzi in più)</td>
+<td>140% (sicuro + 40% di 2 pezzi in più)</td>
 <td>30%</td>
 </tr>
 <tr>
-<td>9</td>
-<td>260% (2 sicuri + 60%)</td>
-<td>160% (1 sicuro + 60%)</td>
+<td>7</td>
+<td>200% (sicuro + 2 pezzi in più)</td>
+<td>160% (sicuro + 60% di 2 pezzi in più)</td>
 <td>35%</td>
 </tr>
 <tr>
-<td>10</td>
-<td>280% (2 sicuri + 80%)</td>
-<td>180% (1 sicuro + 80%)</td>
-<td>45%</td>
-</tr>
-<tr>
-<td>11</td>
-<td>300% (3 sicuri)</td>
-<td>200% (2 sicuri)</td>
-<td>50%</td>
-</tr>
-<tr>
-<td>12</td>
-<td>300% (3 sicuri)</td>
-<td>220% (2 sicuri + 20%)</td>
+<td>8</td>
+<td>200% (sicuro + 2 pezzi in più)</td>
+<td>180% (sicuro + 80% di 2 pezzi in più)</td>
 <td>60%</td>
 </tr>
 <tr>
-<td>13</td>
-<td>300% (3 sicuri)</td>
-<td>240% (2 sicuri + 40%)</td>
+<td>9</td>
+<td>200% (sicuro + 2 pezzi in più)</td>
+<td>200% (sicuro + 2 pezzi in più)</td>
 <td>65%</td>
 </tr>
 <tr>
-<td>14</td>
-<td>300% (3 sicuri)</td>
-<td>260% (2 sicuri + 60%)</td>
-<td>75%</td>
-</tr>
-<tr>
-<td>15</td>
-<td>300% (3 sicuri)</td>
-<td>280% (2 sicuri + 80%)</td>
-<td>80%</td>
-</tr>
-<tr>
-<td>16</td>
-<td>300% (3 sicuri)</td>
-<td>300% (3 sicuri)</td>
-<td>90%</td>
-</tr>
-<tr>
-<td>17</td>
-<td>300% (3 sicuri)</td>
-<td>300% (3 sicuri)</td>
-<td>95%</td>
-</tr>
-<tr>
-<td>18</td>
-<td>300% (3 sicuri)</td>
-<td>300% (3 sicuri)</td>
+<td>10</td>
+<td>200% (sicuro + 2 pezzi in più)</td>
+<td>200% (sicuro + 2 pezzi in più)</td>
 <td>100%</td>
-</tr>
-<tr>
-<td>19</td>
-<td>300% (3 sicuri)</td>
-<td>300% (3 sicuri)</td>
-<td>120% (1 sicuro + 20%)</td>
-</tr>
-<tr>
-<td>20</td>
-<td>300% (3 sicuri)</td>
-<td>300% (3 sicuri)</td>
-<td>140% (1 sicuro + 40%)</td>
 </tr>
 </tbody>
 </table>
@@ -12035,23 +11975,23 @@
 </thead>
 <tbody>
 <tr>
-<td>1–2</td>
+<td>1</td>
 <td>Ticket sfida I (100%)</td>
 </tr>
 <tr>
-<td>3–5</td>
+<td>2–3</td>
 <td>Ticket sfida I (67%), Ticket sfida II (33%)</td>
 </tr>
 <tr>
-<td>6–9</td>
+<td>4–5</td>
 <td>Ticket sfida I (57%), Ticket sfida II (29%), Ticket sfida III (14%)</td>
 </tr>
 <tr>
-<td>10–14</td>
+<td>6–7</td>
 <td>Ticket sfida I (53%), Ticket sfida II (27%), Ticket sfida III (13%), Ticket sfida IV (6,7%)</td>
 </tr>
 <tr>
-<td>15 e oltre</td>
+<td>8 e oltre</td>
 <td>Ticket sfida I (52%), Ticket sfida II (26%), Ticket sfida III (13%), Ticket sfida IV (6,5%), Ticket sfida V (3,2%)</td>
 </tr>
 </tbody>
@@ -12076,595 +12016,595 @@
 <tr>
 <td>2</td>
 <td><a href="002-bullfango/">Bullfango</a></td>
-<td>2</td>
+<td>3</td>
 <td>Pelle, Zanna, Criniera</td>
 </tr>
 <tr>
 <td>3</td>
 <td><a href="003-conga/">Conga</a></td>
-<td>3</td>
+<td>4</td>
 <td>Pelliccia, Artiglio, Sacca di gas</td>
 </tr>
 <tr>
 <td>4</td>
 <td><a href="004-genprey/">Genprey</a></td>
-<td>4</td>
+<td>6</td>
 <td>Scaglia, Zanna, Sacca paralitica</td>
 </tr>
 <tr>
 <td>5</td>
 <td><a href="005-blango/">Blango</a></td>
-<td>4</td>
+<td>8</td>
 <td>Pelliccia, Zanna, Artiglio gelido</td>
 </tr>
 <tr>
 <td>6</td>
 <td><a href="006-velociprey/">Velociprey</a></td>
-<td>5</td>
+<td>10</td>
 <td>Scaglia, Pelle, Artiglio</td>
 </tr>
 <tr>
 <td>7</td>
 <td><a href="007-vespoid/">Vespoid</a></td>
-<td>6</td>
+<td>11</td>
 <td>Ala, Fluido, Pungiglione</td>
 </tr>
 <tr>
 <td>8</td>
 <td><a href="008-hermitaur/">Hermitaur</a></td>
-<td>7</td>
+<td>13</td>
 <td>Corazza, Artiglio, Chela</td>
 </tr>
 <tr>
 <td>9</td>
 <td><a href="009-giadrome/">Giadrome</a></td>
-<td>8</td>
+<td>15</td>
 <td>Pelle, Scaglia, Gemma</td>
 </tr>
 <tr>
 <td>10</td>
 <td><a href="010-remobra/">Remobra</a></td>
-<td>9</td>
+<td>16</td>
 <td>Pelle, Zanna, Sacca velenosa</td>
 </tr>
 <tr>
 <td>11</td>
 <td><a href="011-ioprey/">Ioprey</a></td>
-<td>10</td>
+<td>18</td>
 <td>Scaglia, Pelle, Sacca velenosa</td>
 </tr>
 <tr>
 <td>12</td>
 <td><a href="012-hornetaur/">Hornetaur</a></td>
-<td>10</td>
+<td>20</td>
 <td>Carapace, Ala, Aculeo</td>
 </tr>
 <tr>
 <td>13</td>
 <td><a href="013-ceanataur/">Ceanataur</a></td>
-<td>11</td>
+<td>21</td>
 <td>Corazza, Zampa, Artiglio</td>
 </tr>
 <tr>
 <td>14</td>
 <td><a href="014-cephalos/">Cephalos</a></td>
-<td>12</td>
+<td>23</td>
 <td>Scaglia, Pinna, Orecchio</td>
 </tr>
 <tr>
 <td>15</td>
 <td><a href="015-gendrome/">Gendrome</a></td>
-<td>13</td>
+<td>25</td>
 <td>Pelle, Scaglia, Gemma</td>
 </tr>
 <tr>
 <td>16</td>
 <td><a href="016-grande-insetto-tuono/">Grande Insetto Tuono</a></td>
-<td>14</td>
+<td>26</td>
 <td>Ala, Fluido, Nucleo tonante</td>
 </tr>
 <tr>
 <td>17</td>
 <td><a href="017-velocidrome/">Velocidrome</a></td>
-<td>15</td>
+<td>28</td>
 <td>Pelle, Scaglia, Gemma</td>
 </tr>
 <tr>
 <td>18</td>
 <td><a href="018-bulldrome/">Bulldrome</a></td>
-<td>15</td>
+<td>30</td>
 <td>Zanna, Pelle, Gemma</td>
 </tr>
 <tr>
 <td>19</td>
 <td><a href="019-re-shakalaka/">Re Shakalaka</a></td>
-<td>16</td>
+<td>31</td>
 <td>Piuma, Maschera, Gemma</td>
 </tr>
 <tr>
 <td>20</td>
 <td><a href="020-iodrome/">Iodrome</a></td>
-<td>17</td>
+<td>33</td>
 <td>Pelle, Scaglia, Gemma</td>
 </tr>
 <tr>
 <td>21</td>
 <td><a href="021-cephadrome/">Cephadrome</a></td>
-<td>18</td>
+<td>34</td>
 <td>Scaglia, Pinna, Gemma</td>
 </tr>
 <tr>
 <td>22</td>
 <td><a href="022-yian-kut-ku/">Yian Kut-Ku</a></td>
-<td>19</td>
+<td>36</td>
 <td>Scaglia, Becco, Gemma</td>
 </tr>
 <tr>
 <td>23</td>
 <td><a href="023-barroth/">Barroth</a></td>
-<td>20</td>
+<td>38</td>
 <td>Guscio, Pelle, Gemma</td>
 </tr>
 <tr>
 <td>24</td>
 <td><a href="024-regina-vespoid/">Regina Vespoid</a></td>
-<td>20</td>
+<td>39</td>
 <td>Carapace, Aculeo, Gemma</td>
 </tr>
 <tr>
 <td>25</td>
 <td><a href="025-gypceros/">Gypceros</a></td>
-<td>21</td>
+<td>41</td>
 <td>Pelle, Cresta, Gemma</td>
 </tr>
 <tr>
 <td>26</td>
 <td><a href="026-congalala/">Congalala</a></td>
-<td>22</td>
+<td>42</td>
 <td>Artiglio, Pelliccia, Gemma</td>
 </tr>
 <tr>
 <td>27</td>
 <td><a href="027-seltas/">Seltas</a></td>
-<td>23</td>
+<td>44</td>
 <td>Carapace, Mandibola, Gemma</td>
 </tr>
 <tr>
 <td>28</td>
 <td><a href="028-daimyo-hermitaur/">Daimyo Hermitaur</a></td>
-<td>24</td>
+<td>46</td>
 <td>Guscio, Chela, Gemma</td>
 </tr>
 <tr>
 <td>29</td>
 <td><a href="029-khezu/">Khezu</a></td>
-<td>25</td>
+<td>47</td>
 <td>Fluido, Pelle, Gemma</td>
 </tr>
 <tr>
 <td>30</td>
 <td><a href="030-hypnocatrice/">Hypnocatrice</a></td>
-<td>25</td>
+<td>49</td>
 <td>Becco, Piuma, Gemma</td>
 </tr>
 <tr>
 <td>31</td>
 <td><a href="031-shogun-ceanataur/">Shogun Ceanataur</a></td>
-<td>26</td>
+<td>50</td>
 <td>Guscio, Lama, Gemma</td>
 </tr>
 <tr>
 <td>32</td>
 <td><a href="032-tetsucabra/">Tetsucabra</a></td>
-<td>27</td>
+<td>52</td>
 <td>Pelle, Zanna, Gemma</td>
 </tr>
 <tr>
 <td>33</td>
 <td><a href="033-kushala-daora/">Kushala Daora</a></td>
-<td>28</td>
+<td>53</td>
 <td>Scaglia, Membrana, Gemma</td>
 </tr>
 <tr>
 <td>34</td>
 <td><a href="034-qurupeco/">Qurupeco</a></td>
-<td>29</td>
+<td>55</td>
 <td>Piuma, Sacca, Gemma</td>
 </tr>
 <tr>
 <td>35</td>
 <td><a href="035-blangonga/">Blangonga</a></td>
-<td>30</td>
+<td>56</td>
 <td>Artiglio, Pelliccia, Gemma</td>
 </tr>
 <tr>
 <td>36</td>
 <td><a href="036-ludroth-reale/">Ludroth Reale</a></td>
-<td>30</td>
+<td>58</td>
 <td>Scaglia, Criniera, Gemma</td>
 </tr>
 <tr>
 <td>37</td>
 <td><a href="037-nerscylla/">Nerscylla</a></td>
-<td>31</td>
+<td>60</td>
 <td>Carapace, Seta, Gemma</td>
 </tr>
 <tr>
 <td>38</td>
 <td><a href="038-yian-garuga/">Yian Garuga</a></td>
-<td>32</td>
+<td>61</td>
 <td>Scaglia, Orecchio, Gemma</td>
 </tr>
 <tr>
 <td>39</td>
 <td><a href="039-rathian/">Rathian</a></td>
-<td>33</td>
+<td>63</td>
 <td>Scaglia, Punta, Gemma</td>
 </tr>
 <tr>
 <td>40</td>
 <td><a href="040-plesioth/">Plesioth</a></td>
-<td>34</td>
+<td>64</td>
 <td>Scaglia, Pinna, Gemma</td>
 </tr>
 <tr>
 <td>41</td>
 <td><a href="041-monoblos/">Monoblos</a></td>
-<td>34</td>
+<td>66</td>
 <td>Guscio, Corno, Gemma</td>
 </tr>
 <tr>
 <td>42</td>
 <td><a href="042-gobul/">Gobul</a></td>
-<td>35</td>
+<td>67</td>
 <td>Pelle, Esca, Gemma</td>
 </tr>
 <tr>
 <td>43</td>
 <td><a href="043-tigrex/">Tigrex</a></td>
-<td>36</td>
+<td>69</td>
 <td>Scaglia, Zanna, Gemma</td>
 </tr>
 <tr>
 <td>44</td>
 <td><a href="044-yian-kut-ku-blu/">Yian Kut-Ku blu</a></td>
-<td>37</td>
+<td>70</td>
 <td>Scaglia, Becco, Gemma</td>
 </tr>
 <tr>
 <td>45</td>
 <td><a href="045-basarios/">Basarios</a></td>
-<td>38</td>
+<td>72</td>
 <td>Guscio, Carapace, Gemma</td>
 </tr>
 <tr>
 <td>46</td>
 <td><a href="046-seltas-regina/">Seltas Regina</a></td>
-<td>38</td>
+<td>73</td>
 <td>Carapace, Mandibola, Gemma</td>
 </tr>
 <tr>
 <td>47</td>
 <td><a href="047-malfestio/">Malfestio</a></td>
-<td>39</td>
+<td>75</td>
 <td>Becco, Piuma, Gemma</td>
 </tr>
 <tr>
 <td>48</td>
 <td><a href="048-lavasioth/">Lavasioth</a></td>
-<td>40</td>
+<td>76</td>
 <td>Scaglia, Corazza, Gemma</td>
 </tr>
 <tr>
 <td>49</td>
 <td><a href="049-rathalos/">Rathalos</a></td>
-<td>41</td>
+<td>78</td>
 <td>Scaglia, Corazza, Gemma</td>
 </tr>
 <tr>
 <td>50</td>
 <td><a href="050-kirin/">Kirin</a></td>
-<td>42</td>
+<td>79</td>
 <td>Criniera, Pelliccia, Gemma</td>
 </tr>
 <tr>
 <td>51</td>
 <td><a href="051-gypceros-porpora/">Gypceros porpora</a></td>
-<td>42</td>
+<td>80</td>
 <td>Pelle, Cresta, Gemma</td>
 </tr>
 <tr>
 <td>52</td>
 <td><a href="052-daimyo-hermitaur-prugna/">Daimyo Hermitaur prugna</a></td>
-<td>43</td>
+<td>82</td>
 <td>Guscio, Corazza, Gemma</td>
 </tr>
 <tr>
 <td>53</td>
 <td><a href="053-nargacuga/">Nargacuga</a></td>
-<td>44</td>
+<td>83</td>
 <td>Zanna, Pelle, Gemma</td>
 </tr>
 <tr>
 <td>54</td>
 <td><a href="054-agnaktor/">Agnaktor</a></td>
-<td>45</td>
+<td>85</td>
 <td>Scaglia, Corazza, Gemma</td>
 </tr>
 <tr>
 <td>55</td>
 <td><a href="055-teostra/">Teostra</a></td>
-<td>46</td>
+<td>86</td>
 <td>Scaglia, Criniera, Gemma</td>
 </tr>
 <tr>
 <td>56</td>
 <td><a href="056-gammoth/">Gammoth</a></td>
-<td>46</td>
+<td>88</td>
 <td>Pelliccia, Zanna, Gemma</td>
 </tr>
 <tr>
 <td>57</td>
 <td><a href="057-astalos/">Astalos</a></td>
-<td>47</td>
+<td>89</td>
 <td>Scaglia, Membrana, Gemma</td>
 </tr>
 <tr>
 <td>58</td>
 <td><a href="058-mizutsune/">Mizutsune</a></td>
-<td>48</td>
+<td>91</td>
 <td>Pinna, Scaglia, Gemma</td>
 </tr>
 <tr>
 <td>59</td>
 <td><a href="059-glavenus/">Glavenus</a></td>
-<td>49</td>
+<td>92</td>
 <td>Scaglia, Coda, Gemma</td>
 </tr>
 <tr>
 <td>60</td>
 <td><a href="060-barioth/">Barioth</a></td>
-<td>49</td>
+<td>93</td>
 <td>Pelliccia, Zanna, Gemma</td>
 </tr>
 <tr>
 <td>61</td>
 <td><a href="061-diablos/">Diablos</a></td>
-<td>50</td>
+<td>95</td>
 <td>Guscio, Coda, Gemma</td>
 </tr>
 <tr>
 <td>62</td>
 <td><a href="062-lagiacrus/">Lagiacrus</a></td>
-<td>51</td>
+<td>96</td>
 <td>Scaglia, Artiglio, Gemma</td>
 </tr>
 <tr>
 <td>63</td>
 <td><a href="063-zinogre/">Zinogre</a></td>
-<td>52</td>
+<td>98</td>
 <td>Artiglio, Pelo, Gemma</td>
 </tr>
 <tr>
 <td>64</td>
 <td><a href="064-gravios/">Gravios</a></td>
-<td>53</td>
+<td>99</td>
 <td>Guscio, Carapace, Gemma</td>
 </tr>
 <tr>
 <td>65</td>
 <td><a href="065-chameleos/">Chameleos</a></td>
-<td>53</td>
+<td>100</td>
 <td>Pelle, Coda, Gemma</td>
 </tr>
 <tr>
 <td>66</td>
 <td><a href="066-khezu-rosso/">Khezu rosso</a></td>
-<td>54</td>
+<td>102</td>
 <td>Fluido, Pelle, Gemma</td>
 </tr>
 <tr>
 <td>67</td>
 <td><a href="067-najarala/">Najarala</a></td>
-<td>55</td>
+<td>103</td>
 <td>Pelle, Scaglia, Gemma</td>
 </tr>
 <tr>
 <td>68</td>
 <td><a href="068-rathian-rosa/">Rathian rosa</a></td>
-<td>56</td>
+<td>105</td>
 <td>Scaglia, Punta, Gemma</td>
 </tr>
 <tr>
 <td>69</td>
 <td><a href="069-rathalos-azzurro/">Rathalos azzurro</a></td>
-<td>56</td>
+<td>106</td>
 <td>Scaglia, Corazza, Gemma</td>
 </tr>
 <tr>
 <td>70</td>
 <td><a href="070-shogun-ceanataur-terra/">Shogun Ceanataur terra</a></td>
-<td>57</td>
+<td>107</td>
 <td>Guscio, Corazza, Gemma</td>
 </tr>
 <tr>
 <td>71</td>
 <td><a href="071-congalala-smeraldo/">Congalala smeraldo</a></td>
-<td>58</td>
+<td>109</td>
 <td>Pelliccia, Artiglio, Gemma</td>
 </tr>
 <tr>
 <td>72</td>
 <td><a href="072-plesioth-verde/">Plesioth verde</a></td>
-<td>59</td>
+<td>110</td>
 <td>Scaglia, Squama, Gemma</td>
 </tr>
 <tr>
 <td>73</td>
 <td><a href="073-blangonga-rame/">Blangonga rame</a></td>
-<td>60</td>
+<td>111</td>
 <td>Pelliccia, Pelle, Gemma</td>
 </tr>
 <tr>
 <td>74</td>
 <td><a href="074-gore-magala/">Gore Magala</a></td>
-<td>60</td>
+<td>113</td>
 <td>Scaglia, Corno, Gemma</td>
 </tr>
 <tr>
 <td>75</td>
 <td><a href="075-seregios/">Seregios</a></td>
-<td>61</td>
+<td>114</td>
 <td>Piuma, Scaglia, Gemma</td>
 </tr>
 <tr>
 <td>76</td>
 <td><a href="076-diablos-nera/">Diablos nera</a></td>
-<td>62</td>
+<td>115</td>
 <td>Guscio, Corno, Gemma</td>
 </tr>
 <tr>
 <td>77</td>
 <td><a href="077-rajang/">Rajang</a></td>
-<td>63</td>
+<td>117</td>
 <td>Artiglio, Pelliccia, Gemma</td>
 </tr>
 <tr>
 <td>78</td>
 <td><a href="078-valstrax/">Valstrax</a></td>
-<td>63</td>
+<td>118</td>
 <td>Membrana, Scaglia, Gemma</td>
 </tr>
 <tr>
 <td>79</td>
 <td><a href="079-monoblos-bianco/">Monoblos bianco</a></td>
-<td>64</td>
+<td>119</td>
 <td>Guscio, Corno, Gemma</td>
 </tr>
 <tr>
 <td>80</td>
 <td><a href="080-uragaan/">Uragaan</a></td>
-<td>65</td>
+<td>121</td>
 <td>Scaglia, Mento, Gemma</td>
 </tr>
 <tr>
 <td>81</td>
 <td><a href="081-gravios-nero/">Gravios nero</a></td>
-<td>66</td>
+<td>122</td>
 <td>Guscio, Midollo, Gemma</td>
 </tr>
 <tr>
 <td>82</td>
 <td><a href="082-brachydios/">Brachydios</a></td>
-<td>66</td>
+<td>123</td>
 <td>Scaglia, Melma, Gemma</td>
 </tr>
 <tr>
 <td>83</td>
 <td><a href="083-yama-tsukami/">Yama Tsukami</a></td>
-<td>67</td>
+<td>125</td>
 <td>Tentacolo, Radice, Gemma</td>
 </tr>
 <tr>
 <td>84</td>
 <td><a href="084-rathian-dorata/">Rathian dorata</a></td>
-<td>68</td>
+<td>126</td>
 <td>Scaglia, Ala, Gemma</td>
 </tr>
 <tr>
 <td>85</td>
 <td><a href="085-deviljho/">Deviljho</a></td>
-<td>69</td>
+<td>127</td>
 <td>Scaglia, Zanna, Gemma</td>
 </tr>
 <tr>
 <td>86</td>
 <td><a href="086-amatsu/">Amatsu</a></td>
-<td>69</td>
+<td>129</td>
 <td>Scaglia, Pleura, Gemma</td>
 </tr>
 <tr>
 <td>87</td>
 <td><a href="087-rathalos-argentato/">Rathalos argentato</a></td>
-<td>70</td>
+<td>130</td>
 <td>Scaglia, Corazza, Gemma</td>
 </tr>
 <tr>
 <td>88</td>
 <td><a href="088-kushala-daora-ruggine/">Kushala Daora ruggine</a></td>
-<td>71</td>
+<td>131</td>
 <td>Scaglia, Piastra, Gemma</td>
 </tr>
 <tr>
 <td>89</td>
 <td><a href="089-akantor/">Akantor</a></td>
-<td>72</td>
+<td>133</td>
 <td>Scaglia, Mascella, Gemma</td>
 </tr>
 <tr>
 <td>90</td>
 <td><a href="090-lunastra/">Lunastra</a></td>
-<td>72</td>
+<td>134</td>
 <td>Scaglia, Criniera, Gemma</td>
 </tr>
 <tr>
 <td>91</td>
 <td><a href="091-ukanlos/">Ukanlos</a></td>
-<td>73</td>
+<td>135</td>
 <td>Scaglia, Zanna, Gemma</td>
 </tr>
 <tr>
 <td>92</td>
 <td><a href="092-shagaru-magala/">Shagaru Magala</a></td>
-<td>74</td>
+<td>136</td>
 <td>Scaglia, Mantello, Gemma</td>
 </tr>
 <tr>
 <td>93</td>
 <td><a href="093-rajang-furioso/">Rajang furioso</a></td>
-<td>75</td>
+<td>138</td>
 <td>Pelliccia, Pelle, Gemma</td>
 </tr>
 <tr>
 <td>94</td>
 <td><a href="094-alatreon/">Alatreon</a></td>
-<td>75</td>
+<td>139</td>
 <td>Scaglia, Placca, Gemma</td>
 </tr>
 <tr>
 <td>95</td>
 <td><a href="095-lao-shan-lung/">Lao-Shan Lung</a></td>
-<td>76</td>
+<td>140</td>
 <td>Guscio, Roccia, Gemma</td>
 </tr>
 <tr>
 <td>96</td>
 <td><a href="096-nakarkos/">Nakarkos</a></td>
-<td>77</td>
+<td>141</td>
 <td>Osso, Nucleo, Gemma</td>
 </tr>
 <tr>
 <td>97</td>
 <td><a href="097-shen-gaoren/">Shen Gaoren</a></td>
-<td>78</td>
+<td>143</td>
 <td>Guscio, Corazza, Gemma</td>
 </tr>
 <tr>
 <td>98</td>
 <td><a href="098-fatalis/">Fatalis</a></td>
-<td>78</td>
+<td>144</td>
 <td>Scaglia, Occhio, Gemma</td>
 </tr>
 <tr>
 <td>99</td>
 <td><a href="099-fatalis-cremisi/">Fatalis cremisi</a></td>
-<td>79</td>
+<td>145</td>
 <td>Scaglia, Corno, Gemma</td>
 </tr>
 <tr>
 <td>100</td>
 <td><a href="100-fatalis-bianco/">Fatalis bianco</a></td>
-<td>80</td>
+<td>146</td>
 <td>Scaglia, Mantello, Gemma</td>
 </tr>
 </tbody>
