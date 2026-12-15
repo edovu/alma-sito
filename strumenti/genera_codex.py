@@ -285,7 +285,7 @@ s = ["# Mostri", "",
      f"Il gioco ha **{len(MOSTRI)} mostri**, in ordine di grado (dal più facile al più difficile). "
      f"Una volta battuti tutti si passa al **ciclo** successivo: gli stessi mostri tornano più forti, "
      f"danno più esperienza e lasciano materiali più rari. I cicli sono **10** (1000 mostri in tutto): dopo il ciclo 10 si ripete il 10. "
-     f"Dal **mostro 101** (cioè dal ciclo 2) i mostri hanno vita **×1,21**, difesa **×1,155** e attacco **×1,15**: le tabelle lo comprendono già. "
+     f"Dal **mostro 101** (cioè dal ciclo 2) i mostri hanno vita **×1,21**, difesa **×1,155**. L'attacco invece cresce poco a poco lungo tutti i 1000 mostri, da +0% al mostro 1 fino a +15% al mostro 1000; l'esperienza scende poco a poco, da −0% fino a −70% al mostro 1000, ma non cala mai da un mostro al successivo (dal mostro 819 resta ferma). Le tabelle comprendono già tutto. "
      f"Ogni mostro ha un **livello consigliato** (nella sua pagina, per ogni ciclo), che conta anche per l'[esperienza](../profilo/index.md#esperienza-e-livelli). "
      f"La [Mensa e l'Elezione](../villaggio/index.md#mensa-ed-elezione) del Villaggio fanno salire o scendere la caccia di un ciclo.", "",
      "## Rarità dei materiali per ciclo", "",
