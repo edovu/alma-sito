@@ -20,6 +20,7 @@ Le note delle ultime versioni del bot, dalla più recente.
 ### Correzioni
 
 - La terza abilità dei pezzi d'armatura appariva con **-** (es. Compensazione -1) ma è sempre stata un bonus: ora si vede **+1**
+- Nel canale dei log gli errori mostrano solo l'avviso, senza il log completo
 
 ## Versione 0.11
 
