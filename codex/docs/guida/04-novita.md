@@ -2,6 +2,45 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.11
+
+### Caccia
+
+- **10 cicli** da **1000 mostri**: più vita, difesa e attacco andando avanti; l'esperienza dei mostri scende fino al **-70%**
+- Dopo una fuga si perdono **15-25 mostri**
+
+### Status
+
+- **Soglia di tolleranza**: uno status si riapplica dopo 3, 6, 12... colpi (-1 con **Status su**)
+- Paralisi e KO **2 attacchi**, fatica **-10%** difesa, sonno **x2**, veleno **2%** della vita, sanguinamento **0,2%** a stack, **esplosione** 3%
+- Sotto la vita del mostro vedi gli status attivi
+
+### Armi
+
+- Ogni classe ha un **effetto sul critico** e combo nuove
+- Danno: Osso/Ferro/Brutale **+10%**, Status **+20%**, elementali **+40%**
+- **Fulmine/Marea** da Ferro VI, **Fiamma/Gelo** da Brutale VI, **Status/Drago** da Osso VI; **Fatalis** da ogni VI elementale
+- Armi, armature e gemme alte chiedono **più materiali**
+
+### Abilità
+
+- Nuove **Schivata critica**, **Evasione potente**, **Evasione assoluta**
+- Rivisti Compensazione, Incessante, Attacco forte, Furia, Rajang, Fatalis
+
+### Oggetti
+
+- **Ticket esperienza** al Market: **+20.000** esperienza, uno al giorno sotto il livello 120
+- Talismani dai box: **5%** dal livello **120**
+- Le spedizioni non tornano mai vuote, a volte **2-3 box**
+- Fattoria ogni **11** mostri, Miniera ogni **22**, **+1** pezzo
+
+### Bacheca
+
+- Nuovi bottoni **Box di gilda**, **Set** e **Codice build**: incolla il codice **FG1** della Forgia e Alma ti veste (crea quello che manca o non cambia niente)
+- **/set salva**, **/set carica**, **/set elenco**, **/build**
+- Nuovo canale **alma-village**: stessi menu senza missioni, finestre da **10 minuti**
+- Nel canale della caccia le finestre durano **30 secondi**
+
 ## Versione 0.10.11
 
 ### Missioni

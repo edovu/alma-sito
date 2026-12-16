@@ -1,7 +1,7 @@
 # Comandi
 
 Tutti i comandi sono **comandi slash** (scrivi `/` in Discord e scegli dalla lista) e si usano **nel server**, nel canale della caccia, non in messaggio privato.
-Le risposte sono visibili **solo a te** e si cancellano dopo 5 minuti. Molti menu si aprono anche dai bottoni della **Bacheca della Gilda**.
+Le risposte sono visibili **solo a te** e si cancellano da sole (30 secondi nel canale della caccia, 10 minuti in alma-village). Molti menu si aprono anche dai bottoni della **Bacheca della Gilda**.
 
 Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 
@@ -14,7 +14,8 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 | `/amuleto` | Apre l'equipaggiamento direttamente sul talismano. |
 | `/incastona tipo` | Incastona una gemma nel talismano (`Charm`) o in un pezzo d'armatura (`Armatura`). Nell'arma si incastona dal menu `/equip` → Gemme. |
 | `/rimuovi_gemma tipo` | Toglie le gemme dal talismano, dall'armatura o da tutto (`Tutte`); tornano nell'inventario. |
-| `/set` | Salva e richiama fino a **10 set** di equipaggiamento (arma, armatura, talismano e gemme). |
+| `/set salva numero [nome]`<br>`/set carica numero`<br>`/set elenco` | Salva l'equipaggiamento che indossi in un set (da 1 a 10), lo indossa di nuovo, o apre l'elenco con **Salva qui**, **Carica** e **Rinomina**. Anche dal bottone 🧰 **Set** della Bacheca. Caricando, un pezzo che non hai più resta quello che indossi. |
+| `/build codice` | Incolla un codice **FG1** della [Forgia di Gemma](/forgia/): Alma ti fa indossare la build, migliorando o creando quello che manca; se anche una sola cosa non si può avere non cambia niente. Anche dal bottone 📋 **Codice build** della Bacheca. |
 
 ## Fabbro e inventario
 
@@ -25,7 +26,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 | `/inventario [cerca]` | I tuoi materiali, con ricerca per nome del materiale o del mostro. |
 | `/cassa` | Le armi e le armature che possiedi. |
 | `/gemme` | Le gemme nell'inventario (quelle non incastonate). |
-| `/apri box` | Apre un [Box di gilda](../oggetti/gioielli-box-ticket.md#box-di-gilda) (anche dal bottone 🎁 **Apri box** nel pannello Posta una missione della Bacheca): ticket mostri e oggetti delle spedizioni. Se hai già 50 talismani, i box che danno talismani non si aprono. |
+| `/apri box` | Apre un [Box di gilda](../oggetti/gioielli-box-ticket.md#box-di-gilda) (anche dal bottone 🎁 **Box di gilda** della Bacheca): ticket mostri e oggetti delle spedizioni. Se hai già 50 talismani, i box che danno talismani non si aprono. |
 
 ## Caccia
 

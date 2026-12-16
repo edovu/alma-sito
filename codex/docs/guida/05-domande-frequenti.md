@@ -12,7 +12,7 @@ Le risposte brevi alle domande più comuni. Ogni risposta rimanda alla pagina co
     Con `/profilo` o il bottone **Profilo** della Bacheca. Come crescono con il livello è spiegato nel [Profilo](../profilo/index.md).
 
 ??? question "Le risposte del bot spariscono: è normale?"
-    Sì: sono visibili solo a te e si cancellano dopo 5 minuti, per non riempire il canale.
+    Sì: sono visibili solo a te e si cancellano da sole (30 secondi nel canale della caccia, 10 minuti in alma-village), per non riempire il canale.
 
 ## Caccia
 

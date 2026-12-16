@@ -6,13 +6,18 @@ Ogni cacciatore sale di livello, crea armi e armature, manda il suo Palico in sp
 ## La Bacheca della Gilda
 
 Nel canale della caccia c'è un messaggio fisso, la **Bacheca della Gilda**, con i bottoni **Fabbro**, **Profilo**, **Market**,
-**Spedizione**, **Manichino**, **Villaggio** e **Posta una missione**: aprono gli stessi menu dei [comandi](02-comandi.md).
+**Spedizione**, **Posta una missione**, 🎁 **Box di gilda**, 📋 **Codice build**, 🧰 **Set**, **Manichino** e **Villaggio**: aprono gli stessi menu dei [comandi](02-comandi.md).
+
+Nel canale **alma-village** c'è una seconda bacheca fissa con gli stessi bottoni, tranne **Posta una missione**: è comoda per gestire equipaggiamento, Fabbro e Villaggio senza i messaggi della caccia. Quel canale non viene mai ripulito.
+
+- **Codice build**: incolla il codice **FG1** di una build fatta nella [Forgia di Gemma](/forgia/) (o usa `/build`). Per ogni pezzo Alma te lo fa indossare se lo hai; se no lo **migliora** dall'oggetto precedente che possiedi o lo **crea** al Fabbro se è un oggetto base (gemme comprese). I talismani casuali devono essere già tuoi. Se anche una sola cosa non si può avere, **non cambia niente**. Un pezzo vuoto nel codice lascia quello che indossi; il livello del codice non conta.
+- **Set**: salva l'equipaggiamento che indossi in uno di **10 set** e richiamalo quando vuoi (anche con `/set`). Caricando un set, un pezzo che non hai più resta quello che indossi.
 
 Sotto la bacheca c'è la **Cassetta delle lettere**: elenca chi ha il Palico tornato dalla spedizione. Il bottone **Riscatta** consegna il bottino; dopo, il tasto 🔁 **Rimanda a &lt;luogo&gt;** rimanda subito il Palico nello stesso posto. Nella Cassetta compare anche l'ultima consegna di **Miniera** e **Fattoria** (una riga sola): i materiali sono già nel tuo inventario, e il bottone 📦 **La mia consegna** ti mostra cosa hai ricevuto. Dettagli nel [Villaggio](../villaggio/index.md#consegne-di-miniera-fattoria-e-calderone).
 
 Tutti i menu funzionano allo stesso modo: scegli da una tendina, si apre la scheda dell'oggetto con i bottoni d'azione e l'esito compare nella scheda.
 In basso ci sono sempre **Indietro**, **Avanti**, **Annulla** e **Chiudi**.
-Le risposte del bot sono visibili **solo a te** e si cancellano dopo 5 minuti.
+Le risposte del bot sono visibili **solo a te** e si cancellano da sole: dopo **30 secondi** nel canale della caccia, dopo **10 minuti** in alma-village.
 
 ## La caccia
 

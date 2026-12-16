@@ -1116,7 +1116,7 @@ s = ["# Gioielli, box e ticket", "",
            [(o["nome"], o["livello"] or "—", fonte(o) + (f"<br>[Market](../mercato/index.md#gioielli): {num(GIOI_MKT[o['id']][8])} zenny, dal livello {GIOI_MKT[o['id']][5]}" if o["id"] in GIOI_MKT else ""),
              uso(o["id"]), vend(o["id"])) for o in gio]), "",
      "## Box di gilda", "",
-     "I Box di gilda si trovano nelle [spedizioni](../spedizioni/index.md). Aprendoli (`/apri box` o 🎁 **Apri box** nel pannello **Posta una missione**) si ottengono "
+     "I Box di gilda si trovano nelle [spedizioni](../spedizioni/index.md). Aprendoli (`/apri box` o il bottone 🎁 **Box di gilda** della Bacheca) si ottengono "
      "**2 ticket mostri** del loro grado (il Box leggendario **3**), **2 oggetti comuni e 1 non comune** a caso tra quelli delle spedizioni dove si trova quel box, "
      "con le loro quantità, e a volte un [talismano casuale](../talismani/index.md#dai-box-di-gilda). I box non si possono vendere.", "",
      "### Dai mostri della caccia", "",
