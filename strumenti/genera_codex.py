@@ -990,14 +990,13 @@ s = ["# Talismani", "",
      "Quelli che vuoi conservare si possono **bloccare**: un talismano bloccato non si vende e non si smonta. "
      "Smontando un talismano casuale si ottengono gioielli.", "",
      "### Dai Box di gilda", "",
-     "Ogni Box di gilda ha il **5%** di contenere anche un talismano casuale, ma solo i box di **livello 120 o più** "
-     "(il livello di un box è quello del luogo di spedizione più avanzato dove si trova). La rarità dipende dal livello del box: "
-     "fino al 200 **Raro**, fino al 300 **Epico**, oltre **Leggendario**.", "",
-     table(["Box", "Livello", "Contiene un talismano", "Rarità"],
-           [(f"Box di gilda {b}", lv, "5%" if lv >= 120 else "—", "Raro" if 120 <= lv <= 200 else "Epico" if 200 < lv <= 300 else "Leggendario" if lv > 300 else "—")
-            for b, lv in zip(BOX, [10, 60, 120, 150, 180, 280])]),
+     "Ogni Box di gilda (tutti: bronzo, argento, oro, platino, diamante e leggendario) ha il **5%** di contenere anche un talismano casuale, "
+     "se chi lo apre è almeno al **livello 120**. La rarità dipende dal **livello del cacciatore** che apre il box, non dal box. "
+     "La scheda del box nel bot mostra quale rarità puoi trovare.", "",
+     table(["Livello del cacciatore", "Contiene un talismano", "Rarità"],
+           [("sotto il 120", "—", "—"), ("120-200", "5%", "Raro"), ("201-300", "5%", "Epico"), ("oltre il 300", "5%", "Leggendario")]),
      "",
-     "*Per ora nessun box dà talismani Comuni o Leggendari.*", "",
+     "*Per ora nessun box dà talismani Comuni.*", "",
      "### Abilità che possono uscire", "",
      "Solo le abilità che hanno una gemma di fascia base, media o alta. "
      "Ogni abilità ha un peso in base alla fascia della sua gemma: **base 3, media 2, alta 1** (un'abilità di fascia base esce tre volte più spesso di una di fascia alta). "
