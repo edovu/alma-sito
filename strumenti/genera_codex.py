@@ -624,7 +624,7 @@ COMBO = {
 
 | Colpo | Effetto |
 |---|---|
-| 1 | applica il **ryuki** sul mostro: difesa −10% fino alla fine del mostro |
+| 1 | applica il **ryuki** sul mostro: difesa −10% già da questo colpo, fino alla fine del mostro |
 | 2, 3, 4 | normali |
 | 5 | **esplosione del ryuki**: ×2 (il ryuki resta); un altro +10% se sul mostro c'è un'esplosione in carica |
 

@@ -41,7 +41,7 @@ Uno stato già attivo non si riapplica (veleno e sanguinamento invece si accumul
 | **Fatica** | difesa del mostro **−10%** | **3 attacchi** |
 | **Sonno** | il prossimo colpo fa danno **×2**, poi il mostro si sveglia; non contrattacca | 1 attacco |
 | **Esplosione** | ogni **3 colpi d'esplosione** scatta un'esplosione: **3%** della vita massima del mostro come danno fisso (niente difesa né critico) | subito |
-| **Ryuki** (Tonfa) | difesa del mostro −10% | fino alla fine del mostro |
+| **Ryuki** (Tonfa) | difesa del mostro −10%, già dal colpo che lo applica | fino alla fine del mostro |
 
 - Gli attacchi che contano sono quelli di **tutti** i cacciatori, non solo di chi ha applicato lo stato.
 - **Soglia di tolleranza** (paralisi, KO, fatica, sonno, esplosione): la prima volta lo stato entra subito; dopo, il mostro resiste: per riapplicarlo servono **3 colpi** che lo infliggono, poi **6**, poi **12**, e così via (il doppio ogni volta). Nel registro compare "Il mostro resiste: paralisi 1/3". I colpi mentre lo stato è attivo non contano.
