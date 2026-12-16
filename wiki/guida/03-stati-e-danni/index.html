@@ -758,6 +758,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Gli stati del mostro">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#le-sigle-sotto-la-vita-del-mostro" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Le sigle sotto la vita del mostro
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -8990,6 +9007,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -9076,6 +9097,34 @@
     
   
     Compensazione
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../abilita/evasione-potente/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Evasione potente
   
 
     
@@ -9272,6 +9321,34 @@
     
   
     Peso piuma
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../abilita/schivata-critica/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schivata critica
   
 
     
@@ -10192,6 +10269,8 @@
       
         
       
+        
+      
     
     
     
@@ -10278,6 +10357,34 @@
     
   
     Anormalità
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../abilita/evasione-assoluta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Evasione assoluta
   
 
     
@@ -11906,6 +12013,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Gli stati del mostro">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#le-sigle-sotto-la-vita-del-mostro" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Le sigle sotto la vita del mostro
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -12008,7 +12132,7 @@
 
 <h1 id="stati-e-danni">Stati e danni<a class="headerlink" href="#stati-e-danni" title="Permanent link">&para;</a></h1>
 <p>Come si calcola un colpo, cosa fanno gli stati del mostro e come funziona il contrattacco.
-I valori sono quelli del bot alla versione 0.10.4.</p>
+I valori sono quelli del bot alla versione 0.11.</p>
 <h2 id="come-si-calcola-un-colpo">Come si calcola un colpo<a class="headerlink" href="#come-si-calcola-un-colpo" title="Permanent link">&para;</a></h2>
 <p>Ogni attacco passa da questi passaggi, in quest'ordine:</p>
 <ol>
@@ -12016,22 +12140,23 @@ I valori sono quelli del bot alla versione 0.10.4.</p>
    <a href="../../abilita/attacco-su/">Attacco su</a> oppure <a href="../../abilita/attacco-forte/">Attacco forte</a>, <a href="../../abilita/pazienza/">Pazienza</a>,
    <a href="../../abilita/lupo-solitario/">Lupo solitario</a>, <a href="../../abilita/opportunista/">Opportunista</a>, <a href="../../abilita/peso-piuma/">Peso piuma</a>,
    <a href="../../abilita/essenza-del-rathalos/"><abbr title="abilità di set: si attiva indossando 2, 3 o 5 pezzi dello stesso set">Essenza</abbr> del Rathalos</a>.
-   Attacco forte aggiunge 100 × il suo valore (1,20 / 1,25 / 1,35) per ogni 100 livelli completi: al livello 190 con Attacco forte 3, 286 + 135 = 421.</li>
-<li><strong>× l'arma</strong>: il moltiplicatore d'attacco dell'<a href="../../armi/">arma</a>. Con <a href="../../abilita/compensazione/">Compensazione</a> questo danno base si moltiplica per un valore casuale da ×0,5 a ×1,7 (in media ×1,1).</li>
+   Attacco forte aggiunge 100 × il suo valore (1,30 / 1,35 / 1,50) per ogni 100 livelli completi: al livello 190 con Attacco forte 3, 286 + 150 = 436.</li>
+<li><strong>× l'arma</strong>: il moltiplicatore d'attacco dell'<a href="../../armi/">arma</a>. Con <a href="../../abilita/compensazione/">Compensazione</a> questo danno base si moltiplica per ×1,7. Dopo una schivata, <a href="../../abilita/evasione-potente/">Evasione potente</a> aggiunge +5/10%.</li>
 <li><strong>× la combo dell'arma</strong>: ogni classe ha la sua sequenza di colpi (vedi la pagina di ogni arma), più <a href="../../abilita/giocoliere/">Giocoliere</a>.</li>
-<li><strong>Difesa del mostro</strong>: viene ridotta dagli stati (fatica, olio resistenza, ryuki), dalla Lancia e da <a href="../../abilita/attacco-perforante/">Attacco perforante</a>; la Balestra pesante la ignora del tutto. Se la difesa è ridotta, valgono anche <a href="../../abilita/indebolito/">Indebolito</a> e <a href="../../abilita/punto-debole/">Punto debole</a>.</li>
-<li><strong><a href="../../abilita/incessante/">Incessante</a></strong>: bonus che cresce con i colpi.</li>
-<li><strong>Critico</strong>: la probabilità è l'affinità (arma + abilità + bonus). Se esce, il danno si moltiplica per il <strong>moltiplicatore del critico</strong>: ×1,2 di base, più quello dell'arma e di <a href="../../abilita/bonus-critico/">Bonus critico</a>. Con <a href="../../abilita/compensazione/">Compensazione</a> il moltiplicatore è sempre ×1: il critico esce, ma non fa danni in più. Con affinità negativa il "critico" vale ×0,8, cioè indebolisce il colpo.</li>
+<li><strong>Difesa del mostro</strong>: viene ridotta dagli stati (fatica, olio resistenza, ryuki), dalla Lancia e da <a href="../../abilita/attacco-perforante/">Attacco perforante</a>. Se la difesa è ridotta, valgono anche <a href="../../abilita/indebolito/">Indebolito</a> e <a href="../../abilita/punto-debole/">Punto debole</a>.</li>
+<li><strong><a href="../../abilita/incessante/">Incessante</a></strong>: bonus che cresce con i colpi sul mostro attuale.</li>
+<li><strong>Critico</strong>: la probabilità è l'affinità (arma + abilità + bonus). Se esce, il danno si moltiplica per il <strong>moltiplicatore del critico</strong>: ×1,2 di base (×1,5 con la Spada e scudo), più quello dell'arma, di <a href="../../abilita/bonus-critico/">Bonus critico</a> e, dopo una schivata, di <a href="../../abilita/schivata-critica/">Schivata critica</a> (+0,1). Ogni classe d'arma ha anche un <strong>effetto sul critico</strong> (vedi la pagina di ogni arma: KO, status, cariche, difesa ignorata...). Con <a href="../../abilita/compensazione/">Compensazione</a> il moltiplicatore è sempre ×1: il critico esce, ma non fa danni in più. Con affinità negativa il "critico" vale ×0,8, cioè indebolisce il colpo.</li>
 <li><strong>− difesa del mostro</strong> (il colpo fa sempre almeno 1 danno).</li>
-<li><strong><a href="../../abilita/scherma/">Scherma</a></strong>: +% sul danno rimasto.</li>
+<li><strong><a href="../../abilita/scherma/">Scherma</a></strong>: +% sul danno rimasto. Poi ogni danno varia un poco a caso, da ×0,98 a ×1,02.</li>
 <li><strong>Bonus della squadra e stati</strong>: il bonus d'attacco del Corno da caccia, il KO e il sonno (vedi sotto).</li>
 <li><strong>Veleno e sanguinamento</strong>: si aggiungono al danno del colpo.</li>
 <li><strong>Abilità sugli stati</strong>: <a href="../../abilita/ricerca-dello-status/">Ricerca dello status</a> (×1,15 se il mostro aveva già uno stato) e <a href="../../abilita/medicina/">Medicina</a> (se il colpo applica uno stato).</li>
 <li><strong>Bonus finali</strong>: <a href="../../abilita/adrenalina/">Adrenalina</a>, le essenze di squadra (Gore Magala, Fatalis, Mizutsune), l'<a href="../../abilita/essenza-del-teostra/"><abbr title="abilità di set: si attiva indossando 2, 3 o 5 pezzi dello stesso set">Essenza</abbr> del Teostra</a>, <a href="../../abilita/tutto-per-tutto/">Tutto per tutto</a> e <a href="../../abilita/colpo-doppio/">Colpo doppio</a> (danno ×2).</li>
+<li><strong>Esplosione</strong>: se l'attacco fa scattare un'esplosione, si aggiunge il suo danno fisso (vedi sotto).</li>
 </ol>
 <p>Per provare tutto senza rischi c'è il <strong>Manichino</strong> (<code>/dummy</code>), che usa lo stesso calcolo.</p>
 <h2 id="gli-stati-del-mostro">Gli stati del mostro<a class="headerlink" href="#gli-stati-del-mostro" title="Permanent link">&para;</a></h2>
-<p>Gli stati si applicano con le combo delle armi, con le armi che hanno lo <strong>Status</strong> (nella tabella delle armi), e con alcuni critici.
+<p>Gli stati si applicano con le combo delle armi, con le armi che hanno lo <strong>Status</strong> (nella tabella delle armi), e con gli effetti sul critico delle armi.
 Uno stato già attivo non si riapplica (il sanguinamento invece si accumula).</p>
 <table>
 <thead>
@@ -12044,52 +12169,115 @@ Uno stato già attivo non si riapplica (il sanguinamento invece si accumula).</p
 <tbody>
 <tr>
 <td><strong>Veleno</strong></td>
-<td>a ogni attacco di chiunque, danno extra pari all'1,1% della vita massima del mostro × 3 / stamina massima di chi attacca</td>
+<td>a ogni attacco di chiunque, danno extra pari al <strong>2%</strong> della vita massima del mostro</td>
 <td>fino alla fine del mostro</td>
 </tr>
 <tr>
 <td><strong>Sanguinamento</strong></td>
-<td>come il veleno, ma 0,16% della vita massima per ogni stack (massimo 10 stack)</td>
+<td>come il veleno, ma <strong>0,2%</strong> della vita massima per ogni stack (massimo 10 stack, cioè 2%)</td>
 <td>fino alla fine del mostro</td>
 </tr>
 <tr>
 <td><strong>Paralisi</strong></td>
 <td>il mostro non contrattacca</td>
-<td>3 attacchi (4 con <a href="../../abilita/status-up/">Status up</a>)</td>
-</tr>
-<tr>
-<td><strong>Sonno</strong></td>
-<td>il prossimo colpo fa danno ×2 (×2,3 con lo Spadone), poi il mostro si sveglia; non contrattacca</td>
-<td>1 attacco</td>
+<td><strong>2 attacchi</strong></td>
 </tr>
 <tr>
 <td><strong>KO</strong></td>
-<td>il prossimo colpo fa ×1,10 (×1,15 con la Spada lunga) e il mostro non contrattacca; l'attacco che lo fa uscire dal KO non può rimandarlo KO e poi il mostro resiste ai 2 colpi da KO successivi; il KO del Martello (colpi 1-2) allunga di 1 minuto il tempo prima della fuga</td>
+<td>il mostro non contrattacca e i colpi fanno <strong>×1,05</strong>; il KO del Martello (colpi 1-2) allunga di 1 minuto il tempo prima della fuga</td>
+<td><strong>2 attacchi</strong></td>
+</tr>
+<tr>
+<td><strong>Fatica</strong></td>
+<td>difesa del mostro <strong>−10%</strong></td>
+<td><strong>3 attacchi</strong></td>
+</tr>
+<tr>
+<td><strong>Sonno</strong></td>
+<td>il prossimo colpo fa danno <strong>×2</strong>, poi il mostro si sveglia; non contrattacca</td>
 <td>1 attacco</td>
 </tr>
 <tr>
-<td><strong>Fatica</strong> (fiala fatica)</td>
-<td>difesa del mostro −7%</td>
+<td><strong>Esplosione</strong></td>
+<td>ogni <strong>3 colpi d'esplosione</strong> scatta un'esplosione: <strong>3%</strong> della vita massima del mostro come danno fisso (niente difesa né critico)</td>
+<td>subito</td>
+</tr>
+<tr>
+<td><strong>Ryuki</strong> (Tonfa)</td>
+<td>difesa del mostro −10%</td>
 <td>fino alla fine del mostro</td>
 </tr>
 <tr>
 <td><strong>Olio resistenza</strong></td>
-<td>difesa del mostro −10%</td>
-<td>3 attacchi (4 con Status up)</td>
-</tr>
-<tr>
-<td><strong>Ryuki</strong></td>
-<td>difesa del mostro −10%</td>
-<td>fino alla fine del mostro</td>
+<td>difesa del mostro −10% (solo sul <a href="../02-comandi/">Manichino</a>)</td>
+<td>3 attacchi</td>
 </tr>
 </tbody>
 </table>
 <ul>
-<li>Il danno di veleno e sanguinamento è diviso per la stamina di chi attacca: così chi ha più attacchi non ne fa di più in totale.</li>
-<li><a href="../../abilita/status-up/">Status up</a> moltiplica veleno, sanguinamento, sonno e KO.</li>
+<li>Gli attacchi che contano sono quelli di <strong>tutti</strong> i cacciatori, non solo di chi ha applicato lo stato.</li>
+<li><strong>Soglia di tolleranza</strong> (paralisi, KO, fatica, sonno, esplosione): la prima volta lo stato entra subito; dopo, il mostro resiste: per riapplicarlo servono <strong>3 colpi</strong> che lo infliggono, poi <strong>6</strong>, poi <strong>12</strong>, e così via (il doppio ogni volta). Nel registro compare "Il mostro resiste: paralisi 1/3". I colpi mentre lo stato è attivo non contano.</li>
+<li>Per l'<strong>esplosione</strong> la soglia si aggiunge ai 3 colpi: la prima dopo 3 colpi d'esplosione, la seconda dopo altri 6, poi 9, 15, 27…</li>
+<li><a href="../../abilita/status-up/">Status up</a>: veleno e sanguinamento ×1,25 / 1,5 / 1,8 (fino a ×2,4 con l'<a href="../../abilita/essenza-del-seregios/"><abbr title="abilità di set: si attiva indossando 2, 3 o 5 pezzi dello stesso set">Essenza</abbr> del Seregios</a>); la soglia di tolleranza scende di 1 colpo; paralisi e fatica durano 1 attacco in più (2 dal livello 4).</li>
 <li><strong>Armi con Status</strong>: il primo colpo di ogni cacciatore avvelena sempre il mostro; poi la percentuale di Status di quell'arma è la probabilità, a ogni attacco, di paralizzare o addormentare. Con le Doppie lame si tira a ogni colpo dell'attacco.</li>
 </ul>
-<p>Nel messaggio della caccia, accanto al danno, c'è anche quanto ne hanno fatto veleno e sanguinamento (es. "5.000 danni (critico, di cui 1.200 veleno e 40 sanguinamento)"). Con <a href="../../abilita/tutto-per-tutto/">Tutto per tutto</a> veleno e sanguinamento si applicano una volta sola, non moltiplicati per la stamina.</p>
+<p>Nel messaggio della caccia, accanto al danno, c'è anche quanto ne hanno fatto veleno e sanguinamento (es. "5.000 danni (critico, di cui 1.200 veleno e 40 sanguinamento)"). Con <a href="../../abilita/tutto-per-tutto/">Tutto per tutto</a> veleno e sanguinamento si applicano una volta sola.</p>
+<h3 id="le-sigle-sotto-la-vita-del-mostro">Le sigle sotto la vita del mostro<a class="headerlink" href="#le-sigle-sotto-la-vita-del-mostro" title="Permanent link">&para;</a></h3>
+<p>Sotto la barra della vita del mostro compaiono gli stati attivi, in breve:</p>
+<table>
+<thead>
+<tr>
+<th>Sigla</th>
+<th>Significato</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Par N</td>
+<td>paralizzato, per altri N attacchi</td>
+</tr>
+<tr>
+<td>Slp</td>
+<td>addormentato</td>
+</tr>
+<tr>
+<td>Ko N</td>
+<td>KO, per altri N attacchi</td>
+</tr>
+<tr>
+<td>Stn N</td>
+<td>affaticato, per altri N attacchi</td>
+</tr>
+<tr>
+<td>Vln</td>
+<td>avvelenato</td>
+</tr>
+<tr>
+<td>Bld N</td>
+<td>sanguina, con N stack</td>
+</tr>
+<tr>
+<td>Res</td>
+<td>olio resistenza</td>
+</tr>
+<tr>
+<td>Ryu</td>
+<td>ryuki</td>
+</tr>
+<tr>
+<td>Svr</td>
+<td>parte recisa</td>
+</tr>
+<tr>
+<td>Brk</td>
+<td>testa rotta</td>
+</tr>
+<tr>
+<td>Esp N</td>
+<td>esplosione in carica: N colpi d'esplosione già messi a segno</td>
+</tr>
+</tbody>
+</table>
 <h2 id="parti-del-mostro">Parti del mostro<a class="headerlink" href="#parti-del-mostro" title="Permanent link">&para;</a></h2>
 <p>Ogni attacco ha il <strong>10%</strong> di rompere una parte del mostro. Ogni parte si rompe <strong>una volta sola per mostro</strong> e il premio va a tutti quelli che l'hanno colpito.</p>
 <table>
