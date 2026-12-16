@@ -18,6 +18,7 @@ Le note delle ultime versioni del bot, dalla più recente.
 ### Admin
 
 - **/datigiocatore**: i dati del personaggio di un giocatore (file JSON e codice build) per debug e beta test, con la possibilità di copiare la build su un account di prova
+- **/daioggetto** (prima /give) e **/daiequip**: dare oggetti, armi e armature a un giocatore, cercandoli per nome
 
 ## Versione 0.11.1
 
