@@ -17,7 +17,7 @@ Ci sono **83 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 | [Amicizia](amicizia.md) | Condizionale | tutte le armi: danno ×(1,05 + 0,03/0,05/0,1 per ogni altro giocatore che ha già colpito il mostro) | max 3 | [Gemma Amicizia](../oggetti/gemma-amicizia-i.md) |
 | [Anormalità](anormalita.md) | Combinata | dà livelli di Status up, Medicina, Ricerca dello status | max 3 | [Gemma Anormalità](../oggetti/gemma-anormalita-i.md) |
 | [Artiglieria](artiglieria.md) | Arma | Lancia-fucile: danno base degli spari ×1,2/1,4/1,7; Balestra pesante: danni ×1,2/1,4/1,7 | max 3; solo Lancia-fucile, Balestra pesante | [Gemma Artiglieria](../oggetti/gemma-artiglieria-i.md) |
-| [Attacco forte](attacco-forte.md) | Offensiva | attacco = (attacco base + 50 per ogni 100 livelli completi) × 1,25/1,3/1,45 (+0,01 per ogni livello di Attacco su); sostituisce Attacco su | max 3 | [Gemma Attacco forte](../oggetti/gemma-attacco-forte-i.md) |
+| [Attacco forte](attacco-forte.md) | Offensiva | attacco = (attacco base + 35 per ogni 100 livelli completi) × 1,25/1,3/1,45 (+0,01 per ogni livello di Attacco su); sostituisce Attacco su | max 3 | [Gemma Attacco forte](../oggetti/gemma-attacco-forte-i.md) |
 | [Attacco perforante](attacco-perforante.md) | Arma | le riduzioni di difesa del mostro sono più forti di 0,05/0,1/0,2/0,25/0,3 | max 3 (5 con [Essenza del Glavenus](essenza-del-glavenus.md)); solo Lancia, Tonfa, Spadascia (e olio resistenza, ryuki) | [Gemma Attacco perforante](../oggetti/gemma-attacco-perforante-i.md) |
 | [Attacco su](attacco-su.md) | Offensiva | attacco ×1,05/1,08/1,13/1,18/1,25 (ignorato se hai Attacco forte: lì ogni livello dà +0,01 al valore di Attacco forte) | max 5 | [Gemma Attacco su](../oggetti/gemma-attacco-su-i.md) |
 | [Balistica](balistica.md) | Arma | Balestra pesante: conta 1,5·1/2 minuti di caccia in più; Arco: moltiplicatore massimo +0,1·1/2 | max 2; solo Balestra pesante, Arco | [Gemma Balistica](../oggetti/gemma-balistica-i.md) |
@@ -28,7 +28,7 @@ Ci sono **83 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 | [Colpo disarmato](colpo-disarmato.md) | Offensiva | da disarmato, danno arma ×1,25/1,45/1,85 | max 3; solo disarmato | [Gemma Colpo disarmato](../oggetti/gemma-colpo-disarmato-i.md) |
 | [Colpo doppio](colpo-doppio.md) | Statistica | 2/4/7% di probabilità che un attacco colpisca due volte, senza consumare altra stamina | max 3 | [Gemma Colpo doppio](../oggetti/gemma-colpo-doppio-i.md) |
 | [Colpo fortunato](colpo-fortunato.md) | Critico | il tiro del critico è Lucky | max 1 | [Gemma Colpo fortunato](../oggetti/gemma-colpo-fortunato-i.md) |
-| [Compensazione](compensazione.md) | Condizionale | danno base (attacco × arma, prima della difesa del mostro) ×1,7; i critici non fanno danni in più (moltiplicatore del critico sempre ×1) | max 1 | — |
+| [Compensazione](compensazione.md) | Condizionale | danno base (attacco × arma, prima della difesa del mostro) ×1,5; i critici non fanno danni in più (moltiplicatore del critico sempre ×1) | max 1 | — |
 | [Concentrazione](concentrazione.md) | Arma | Spadone: affinità +10·1/2 sulle cariche 1-3; Martello: affinità +10·1/2; Duals: probabilità di concatenare un colpo +10·1/2% | max 2; solo Spadone, Martello, Doppie lame | [Gemma Concentrazione](../oggetti/gemma-concentrazione-i.md) |
 | [Conversione critica](conversione-critica.md) | Critico | niente critici; danni ×(1 + affinità totale / 100), anche oltre 100 | max 1 | [Gemma Conversione critica](../oggetti/gemma-conversione-critica-i.md) |
 | [Difesa su](difesa-su.md) | Statistica | difesa +3/5/10/15/25% | max 5 | [Gemma Difesa su](../oggetti/gemma-difesa-su-i.md) |
@@ -62,7 +62,7 @@ Ci sono **83 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 | [Recupero](recupero.md) | Statistica | dopo ogni attacco, prima del contrattacco (anche se non c'è), recuperi 0,5/1/2/3/4% della vita massima | max 3 (5 con [Essenza del Deviljho](essenza-del-deviljho.md)) | [Gemma Recupero](../oggetti/gemma-recupero-i.md) |
 | [Ricerca dello status](ricerca-dello-status.md) | Status | danni ×1,15 se il mostro ha già lo status che infliggi | max 1 | [Gemma Ricerca dello status](../oggetti/gemma-ricerca-dello-status-i.md) |
 | [Ripresa](ripresa.md) | Statistica | 10/15% di probabilità di recuperare 1 punto di stamina a ogni colpo (massimo 20) | max 2 | [Gemma Ripresa](../oggetti/gemma-ripresa-i.md) |
-| [Scherma](scherma.md) | Offensiva | danno finale +5/8/15% (dopo la difesa) | max 3 | [Gemma Scherma](../oggetti/gemma-scherma-i.md) |
+| [Scherma](scherma.md) | Offensiva | danno finale +3/5/10% (dopo la difesa) | max 3 | [Gemma Scherma](../oggetti/gemma-scherma-i.md) |
 | [Schivata critica](schivata-critica.md) | Condizionale | dopo una schivata (Evasione o Arco), l'attacco successivo ha affinità +5/10/20 e moltiplicatore critico +0,1 | max 3 | [Gemma Schivata critica](../oggetti/gemma-schivata-critica-i.md) |
 | [Sovraccarico](sovraccarico.md) | Combinata | dà livelli di Artiglieria, Balistica, Cartucciera | max 3; solo Lancia-fucile, Balestra pesante, Arco | [Gemma Sovraccarico](../oggetti/gemma-sovraccarico-i.md) |
 | [Stamina su](stamina-su.md) | Statistica | stamina massima +1/2/3/4 | max 2 (4 con [Essenza del Lagiacrus](essenza-del-lagiacrus.md)) | [Gemma Stamina su](../oggetti/gemma-stamina-su-i.md) |

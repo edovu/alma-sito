@@ -11,6 +11,9 @@ Le note delle ultime versioni del bot, dalla più recente.
 ### Abilità
 
 - **Instancabile**: 5 / 8 / 10 / 15 / 20% che l'attacco non costi stamina (prima fino al 30%)
+- **Compensazione**: danno base ×1,5 (prima ×1,7)
+- **Attacco forte**: +35 all'attacco base ogni 100 livelli (prima +50)
+- **Scherma**: +3 / 5 / 10% del danno finale (prima 5 / 8 / 15%)
 
 ## Versione 0.11.1
 
