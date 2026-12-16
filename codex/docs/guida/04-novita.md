@@ -2,6 +2,12 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.11.2
+
+### Status
+
+- **Veleno** e **sanguinamento** vanno a **stack**: ogni colpo che li infligge aggiunge uno stack da **0,05%** della vita del mostro a ogni attacco, fino a **20 stack** (1%)
+
 ## Versione 0.11.1
 
 ### Mostri

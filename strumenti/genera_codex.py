@@ -514,7 +514,7 @@ COMBO = {
 | bianco | affinità +10 |
 
 - **Tutti e tre insieme**: diventano +15% ciascuno e durano 10 attacchi, e finché durano non arrivano estratti nuovi; in più, a ogni attacco, 33% di probabilità di un **estratto verde** che cura il **5%** della vita massima.
-- **Critico**: avvelena il mostro (se non lo è già).""",
+- **Critico**: avvelena il mostro (uno stack di veleno in più).""",
  9: """Giro di **3 colpi**: carica lo scudo, carica la lama, scarica.
 
 | Colpo | Danno | Effetto |

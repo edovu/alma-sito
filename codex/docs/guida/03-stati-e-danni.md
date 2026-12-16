@@ -30,12 +30,12 @@ Per provare tutto senza rischi c'è il **Manichino** (`/dummy`), che usa lo stes
 ## Gli stati del mostro
 
 Gli stati si applicano con le combo delle armi, con le armi che hanno lo **Status** (nella tabella delle armi), e con gli effetti sul critico delle armi.
-Uno stato già attivo non si riapplica (il sanguinamento invece si accumula).
+Uno stato già attivo non si riapplica (veleno e sanguinamento invece si accumulano a stack).
 
 | Stato | Effetto | Quanto dura |
 |---|---|---|
-| **Veleno** | a ogni attacco di chiunque, danno extra pari all'**1%** della vita massima del mostro | fino alla fine del mostro |
-| **Sanguinamento** | come il veleno, ma **0,1%** della vita massima per ogni stack (massimo 10 stack, cioè 1%) | fino alla fine del mostro |
+| **Veleno** | a ogni attacco di chiunque, danno extra pari allo **0,05%** della vita massima del mostro per ogni stack; ogni colpo che avvelena aggiunge uno stack (massimo 20, cioè 1%) | fino alla fine del mostro |
+| **Sanguinamento** | come il veleno: **0,05%** della vita massima per ogni stack (massimo 20 stack, cioè 1%) | fino alla fine del mostro |
 | **Paralisi** | il mostro non contrattacca | **2 attacchi** |
 | **KO** | il mostro non contrattacca e i colpi fanno **×1,05**; il KO del Martello (colpi 1-2) allunga di 1 minuto il tempo prima della fuga | **2 attacchi** |
 | **Fatica** | difesa del mostro **−10%** | **3 attacchi** |
@@ -61,7 +61,7 @@ Sotto la barra della vita del mostro compaiono gli stati attivi, in breve:
 | Slp | addormentato |
 | Ko N | KO, per altri N attacchi |
 | Stn N | affaticato, per altri N attacchi |
-| Vln | avvelenato |
+| Vln N | avvelenato, con N stack |
 | Bld N | sanguina, con N stack |
 | Ryu | ryuki |
 | Svr | parte recisa |
