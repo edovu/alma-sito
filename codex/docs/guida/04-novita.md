@@ -15,6 +15,10 @@ Le note delle ultime versioni del bot, dalla più recente.
 - **Attacco forte**: +35 all'attacco base ogni 100 livelli (prima +50)
 - **Scherma**: +3 / 5 / 10% del danno finale (prima 5 / 8 / 15%)
 
+### Admin
+
+- **/datigiocatore**: i dati del personaggio di un giocatore (file JSON e codice build) per debug e beta test, con la possibilità di copiare la build su un account di prova
+
 ## Versione 0.11.1
 
 ### Mostri
