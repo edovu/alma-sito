@@ -7,7 +7,7 @@ Il gioco ha **100 mostri**, in ordine di grado (dal più facile al più difficil
 Ogni mostro ha tre materiali: uno comune, uno non comune e uno raro. Quando il mostro muore, per chi l'ha colpito **ogni materiale si tira a parte**, con la probabilità della tabella.
 
 - **Oltre il 100%** il materiale esce sicuro e il resto è la probabilità di avere **2 pezzi in più** (120% = sicuro + 20% di 2 pezzi in più). Il massimo è **200%**.
-- **Quantità di ogni uscita:** 1-3 pezzi (+1 ogni 100 livelli, di più con [Fortuna](../abilita/fortuna.md)), e ogni pezzo vale quanto il ciclo.
+- **Quantità di ogni uscita** (dalla 0.11.1): un numero a caso **da 1 al massimo**. Il massimo è 3 pezzi, +1 ogni 100 livelli, a volte 1-3 in più per fortuna e +2 se il materiale supera il 100% e il tiro riesce, il tutto **moltiplicato per il ciclo**. L'abilità [Fortuna](../abilita/fortuna.md) aggiunge poi +1/+2 di ogni oggetto.
 - [Benedizione](../abilita/benedizione.md): se un materiale non esce, il tiro si ritenta una volta.
 - Il sacco abbandonato e la [parte recisa](../guida/03-stati-e-danni.md#parti-del-mostro) danno invece un solo materiale: nei primi cicli quasi sempre il comune, nei cicli alti più spesso il non comune e il raro.
 

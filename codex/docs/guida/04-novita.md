@@ -2,6 +2,12 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.11.1
+
+### Bottino
+
+- I materiali dei mostri danno sempre **almeno 1** pezzo: la quantità va da **1** al massimo, che cresce con il ciclo come prima
+
 ## Versione 0.11
 
 ### Caccia
