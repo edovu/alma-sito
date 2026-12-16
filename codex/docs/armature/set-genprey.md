@@ -10,7 +10,7 @@
 | Tipo | mostro piccolo |
 | Mostro | [Genprey](../mostri/004-genprey.md) (grado 4) |
 | Pezzi | 5 |
-| Difesa al T5 | 2.645 |
+| Difesa al T5 | 2.775 |
 | Slot al T5 | 5 |
 
 </div>
@@ -26,8 +26,8 @@
 | T1 | 1 | — | [Medicina](../abilita/medicina.md) 1 | Genprey: Scaglia ×10 | 110 |
 | T2 | 185 | — | [Medicina](../abilita/medicina.md) 2 | Genprey: Scaglia ×18<br>Genprey: Zanna ×4 | 15.780 |
 | T3 | 311 | 1 | [Medicina](../abilita/medicina.md) 2 | Genprey: Scaglia ×49<br>Genprey: Zanna ×20<br>Minerale di ferro ×16 | 53.510 |
-| T4 | 401 | 1 | [Medicina](../abilita/medicina.md) 3 | Genprey: Scaglia ×103<br>Genprey: Zanna ×53<br>Genprey: Sacca paralitica ×10<br>Minerale di ferro ×35 | 92.070 |
-| T5 | 529 | 1 | [Medicina](../abilita/medicina.md) 3 | Genprey: Scaglia ×300<br>Genprey: Zanna ×180<br>Genprey: Sacca paralitica ×40<br>Minerale di ferro ×120 | 207.780 |
+| T4 | 421 | 1 | [Medicina](../abilita/medicina.md) 3 | Genprey: Scaglia ×103<br>Genprey: Zanna ×53<br>Genprey: Sacca paralitica ×10<br>Minerale di ferro ×35 | 92.070 |
+| T5 | 555 | 1 | [Medicina](../abilita/medicina.md) 3 | Genprey: Scaglia ×300<br>Genprey: Zanna ×180<br>Genprey: Sacca paralitica ×40<br>Minerale di ferro ×120 | 207.780 |
 
 ## Cotta Genprey
 
@@ -36,8 +36,8 @@
 | T1 | 1 | — | [Instancabile](../abilita/instancabile.md) 1 | Genprey: Scaglia ×10 | 110 |
 | T2 | 185 | — | [Instancabile](../abilita/instancabile.md) 2 | Genprey: Scaglia ×18<br>Genprey: Zanna ×4 | 15.780 |
 | T3 | 311 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Genprey: Scaglia ×49<br>Genprey: Zanna ×20<br>Minerale di ferro ×16 | 53.510 |
-| T4 | 401 | 1 | [Instancabile](../abilita/instancabile.md) 3 | Genprey: Scaglia ×103<br>Genprey: Zanna ×53<br>Genprey: Sacca paralitica ×10<br>Minerale di ferro ×35 | 92.070 |
-| T5 | 529 | 1 | [Instancabile](../abilita/instancabile.md) 3 | Genprey: Scaglia ×300<br>Genprey: Zanna ×180<br>Genprey: Sacca paralitica ×40<br>Minerale di ferro ×120 | 207.780 |
+| T4 | 421 | 1 | [Instancabile](../abilita/instancabile.md) 3 | Genprey: Scaglia ×103<br>Genprey: Zanna ×53<br>Genprey: Sacca paralitica ×10<br>Minerale di ferro ×35 | 92.070 |
+| T5 | 555 | 1 | [Instancabile](../abilita/instancabile.md) 3 | Genprey: Scaglia ×300<br>Genprey: Zanna ×180<br>Genprey: Sacca paralitica ×40<br>Minerale di ferro ×120 | 207.780 |
 
 ## Bracciali Genprey
 
@@ -46,8 +46,8 @@
 | T1 | 1 | — | [Amicizia](../abilita/amicizia.md) 1 | Genprey: Scaglia ×10 | 110 |
 | T2 | 185 | — | [Amicizia](../abilita/amicizia.md) 2 | Genprey: Scaglia ×18<br>Genprey: Zanna ×4 | 15.780 |
 | T3 | 311 | 1 | [Amicizia](../abilita/amicizia.md) 2 | Genprey: Scaglia ×49<br>Genprey: Zanna ×20<br>Minerale di ferro ×16 | 53.510 |
-| T4 | 401 | 1 | [Amicizia](../abilita/amicizia.md) 3 | Genprey: Scaglia ×103<br>Genprey: Zanna ×53<br>Genprey: Sacca paralitica ×10<br>Minerale di ferro ×35 | 92.070 |
-| T5 | 529 | 1 | [Amicizia](../abilita/amicizia.md) 3 | Genprey: Scaglia ×300<br>Genprey: Zanna ×180<br>Genprey: Sacca paralitica ×40<br>Minerale di ferro ×120 | 207.780 |
+| T4 | 421 | 1 | [Amicizia](../abilita/amicizia.md) 3 | Genprey: Scaglia ×103<br>Genprey: Zanna ×53<br>Genprey: Sacca paralitica ×10<br>Minerale di ferro ×35 | 92.070 |
+| T5 | 555 | 1 | [Amicizia](../abilita/amicizia.md) 3 | Genprey: Scaglia ×300<br>Genprey: Zanna ×180<br>Genprey: Sacca paralitica ×40<br>Minerale di ferro ×120 | 207.780 |
 
 ## Spira Genprey
 
@@ -56,8 +56,8 @@
 | T1 | 1 | — | [Status up](../abilita/status-up.md) 1 | Genprey: Scaglia ×10 | 110 |
 | T2 | 185 | — | [Status up](../abilita/status-up.md) 2 | Genprey: Scaglia ×18<br>Genprey: Zanna ×4 | 15.780 |
 | T3 | 311 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Genprey: Scaglia ×49<br>Genprey: Zanna ×20<br>Minerale di ferro ×16 | 53.510 |
-| T4 | 401 | 1 | [Status up](../abilita/status-up.md) 3 | Genprey: Scaglia ×103<br>Genprey: Zanna ×53<br>Genprey: Sacca paralitica ×10<br>Minerale di ferro ×35 | 92.070 |
-| T5 | 529 | 1 | [Status up](../abilita/status-up.md) 3 | Genprey: Scaglia ×300<br>Genprey: Zanna ×180<br>Genprey: Sacca paralitica ×40<br>Minerale di ferro ×120 | 207.780 |
+| T4 | 421 | 1 | [Status up](../abilita/status-up.md) 3 | Genprey: Scaglia ×103<br>Genprey: Zanna ×53<br>Genprey: Sacca paralitica ×10<br>Minerale di ferro ×35 | 92.070 |
+| T5 | 555 | 1 | [Status up](../abilita/status-up.md) 3 | Genprey: Scaglia ×300<br>Genprey: Zanna ×180<br>Genprey: Sacca paralitica ×40<br>Minerale di ferro ×120 | 207.780 |
 
 ## Schinieri Genprey
 
@@ -66,8 +66,8 @@
 | T1 | 1 | — | [Evasione](../abilita/evasione.md) 1 | Genprey: Scaglia ×10 | 110 |
 | T2 | 185 | — | [Evasione](../abilita/evasione.md) 2 | Genprey: Scaglia ×18<br>Genprey: Zanna ×4 | 15.780 |
 | T3 | 311 | 1 | [Evasione](../abilita/evasione.md) 2 | Genprey: Scaglia ×49<br>Genprey: Zanna ×20<br>Minerale di ferro ×16 | 53.510 |
-| T4 | 401 | 1 | [Evasione](../abilita/evasione.md) 3 | Genprey: Scaglia ×103<br>Genprey: Zanna ×53<br>Genprey: Sacca paralitica ×10<br>Minerale di ferro ×35 | 92.070 |
-| T5 | 529 | 1 | [Evasione](../abilita/evasione.md) 3 | Genprey: Scaglia ×300<br>Genprey: Zanna ×180<br>Genprey: Sacca paralitica ×40<br>Minerale di ferro ×120 | 207.780 |
+| T4 | 421 | 1 | [Evasione](../abilita/evasione.md) 3 | Genprey: Scaglia ×103<br>Genprey: Zanna ×53<br>Genprey: Sacca paralitica ×10<br>Minerale di ferro ×35 | 92.070 |
+| T5 | 555 | 1 | [Evasione](../abilita/evasione.md) 3 | Genprey: Scaglia ×300<br>Genprey: Zanna ×180<br>Genprey: Sacca paralitica ×40<br>Minerale di ferro ×120 | 207.780 |
 
 ## Vedi anche
 

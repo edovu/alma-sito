@@ -10,7 +10,7 @@
 | Tipo | mostro grande |
 | Mostro | [Congalala](../mostri/026-congalala.md) (grado 26) |
 | Pezzi | 5 |
-| Difesa al T5 | 2.665 |
+| Difesa al T5 | 2.800 |
 | Slot al T5 | 9 |
 
 </div>
@@ -26,8 +26,8 @@
 | T1 | 33 | — | [Attacco su](../abilita/attacco-su.md) 1 | Congalala: Artiglio ×10<br>Conga: Pelliccia ×6 | 1.010 |
 | T2 | 201 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Congalala: Artiglio ×18<br>Congalala: Pelliccia ×4<br>Conga: Pelliccia ×10 | 18.110 |
 | T3 | 322 | 1 | [Furia](../abilita/furia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Congalala: Artiglio ×49<br>Congalala: Pelliccia ×20<br>Conga: Pelliccia ×30<br>Minerale di machalite ×16 | 57.480 |
-| T4 | 409 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Congalala: Artiglio ×103<br>Congalala: Pelliccia ×53<br>Congalala: Gemma ×10<br>Conga: Pelliccia ×73<br>Minerale di machalite ×35 | 96.620 |
-| T5 | 533 | 2 | [Furia](../abilita/furia.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Congalala: Artiglio ×300<br>Congalala: Pelliccia ×180<br>Congalala: Gemma ×40<br>Conga: Pelliccia ×240<br>Minerale di machalite ×120 | 213.390 |
+| T4 | 429 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Congalala: Artiglio ×103<br>Congalala: Pelliccia ×53<br>Congalala: Gemma ×10<br>Conga: Pelliccia ×73<br>Minerale di machalite ×35 | 96.620 |
+| T5 | 560 | 2 | [Furia](../abilita/furia.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Congalala: Artiglio ×300<br>Congalala: Pelliccia ×180<br>Congalala: Gemma ×40<br>Conga: Pelliccia ×240<br>Minerale di machalite ×120 | 213.390 |
 
 ## Cotta Congalala
 
@@ -36,8 +36,8 @@
 | T1 | 33 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 1 | Congalala: Artiglio ×10<br>Conga: Pelliccia ×6 | 1.010 |
 | T2 | 201 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | Congalala: Artiglio ×18<br>Congalala: Pelliccia ×4<br>Conga: Pelliccia ×10 | 18.110 |
 | T3 | 322 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | Congalala: Artiglio ×49<br>Congalala: Pelliccia ×20<br>Conga: Pelliccia ×30<br>Minerale di machalite ×16 | 57.480 |
-| T4 | 409 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 3 | Congalala: Artiglio ×103<br>Congalala: Pelliccia ×53<br>Congalala: Gemma ×10<br>Conga: Pelliccia ×73<br>Minerale di machalite ×35 | 96.620 |
-| T5 | 533 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 3 | Congalala: Artiglio ×300<br>Congalala: Pelliccia ×180<br>Congalala: Gemma ×40<br>Conga: Pelliccia ×240<br>Minerale di machalite ×120 | 213.390 |
+| T4 | 429 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 3 | Congalala: Artiglio ×103<br>Congalala: Pelliccia ×53<br>Congalala: Gemma ×10<br>Conga: Pelliccia ×73<br>Minerale di machalite ×35 | 96.620 |
+| T5 | 560 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 3 | Congalala: Artiglio ×300<br>Congalala: Pelliccia ×180<br>Congalala: Gemma ×40<br>Conga: Pelliccia ×240<br>Minerale di machalite ×120 | 213.390 |
 
 ## Bracciali Congalala
 
@@ -46,8 +46,8 @@
 | T1 | 33 | — | [Recupero](../abilita/recupero.md) 1 | Congalala: Artiglio ×10<br>Conga: Pelliccia ×6 | 1.010 |
 | T2 | 201 | 1 | [Recupero](../abilita/recupero.md) 1 | Congalala: Artiglio ×18<br>Congalala: Pelliccia ×4<br>Conga: Pelliccia ×10 | 18.110 |
 | T3 | 322 | 1 | [Recupero](../abilita/recupero.md) 2 | Congalala: Artiglio ×49<br>Congalala: Pelliccia ×20<br>Conga: Pelliccia ×30<br>Minerale di machalite ×16 | 57.480 |
-| T4 | 409 | 1 | [Recupero](../abilita/recupero.md) 2 | Congalala: Artiglio ×103<br>Congalala: Pelliccia ×53<br>Congalala: Gemma ×10<br>Conga: Pelliccia ×73<br>Minerale di machalite ×35 | 96.620 |
-| T5 | 533 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Congalala: Artiglio ×300<br>Congalala: Pelliccia ×180<br>Congalala: Gemma ×40<br>Conga: Pelliccia ×240<br>Minerale di machalite ×120 | 213.390 |
+| T4 | 429 | 1 | [Recupero](../abilita/recupero.md) 2 | Congalala: Artiglio ×103<br>Congalala: Pelliccia ×53<br>Congalala: Gemma ×10<br>Conga: Pelliccia ×73<br>Minerale di machalite ×35 | 96.620 |
+| T5 | 560 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Congalala: Artiglio ×300<br>Congalala: Pelliccia ×180<br>Congalala: Gemma ×40<br>Conga: Pelliccia ×240<br>Minerale di machalite ×120 | 213.390 |
 
 ## Spira Congalala
 
@@ -56,8 +56,8 @@
 | T1 | 33 | — | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Congalala: Artiglio ×10<br>Conga: Pelliccia ×6 | 1.010 |
 | T2 | 201 | — | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Congalala: Artiglio ×18<br>Congalala: Pelliccia ×4<br>Conga: Pelliccia ×10 | 18.110 |
 | T3 | 322 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Congalala: Artiglio ×49<br>Congalala: Pelliccia ×20<br>Conga: Pelliccia ×30<br>Minerale di machalite ×16 | 57.480 |
-| T4 | 409 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Congalala: Artiglio ×103<br>Congalala: Pelliccia ×53<br>Congalala: Gemma ×10<br>Conga: Pelliccia ×73<br>Minerale di machalite ×35 | 96.620 |
-| T5 | 533 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Congalala: Artiglio ×300<br>Congalala: Pelliccia ×180<br>Congalala: Gemma ×40<br>Conga: Pelliccia ×240<br>Minerale di machalite ×120 | 213.390 |
+| T4 | 429 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Congalala: Artiglio ×103<br>Congalala: Pelliccia ×53<br>Congalala: Gemma ×10<br>Conga: Pelliccia ×73<br>Minerale di machalite ×35 | 96.620 |
+| T5 | 560 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Congalala: Artiglio ×300<br>Congalala: Pelliccia ×180<br>Congalala: Gemma ×40<br>Conga: Pelliccia ×240<br>Minerale di machalite ×120 | 213.390 |
 
 ## Schinieri Congalala
 
@@ -66,8 +66,8 @@
 | T1 | 33 | — | [Opportunista](../abilita/opportunista.md) 1 | Congalala: Artiglio ×10<br>Conga: Pelliccia ×6 | 1.010 |
 | T2 | 201 | — | [Opportunista](../abilita/opportunista.md) 1 | Congalala: Artiglio ×18<br>Congalala: Pelliccia ×4<br>Conga: Pelliccia ×10 | 18.110 |
 | T3 | 322 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Congalala: Artiglio ×49<br>Congalala: Pelliccia ×20<br>Conga: Pelliccia ×30<br>Minerale di machalite ×16 | 57.480 |
-| T4 | 409 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | Congalala: Artiglio ×103<br>Congalala: Pelliccia ×53<br>Congalala: Gemma ×10<br>Conga: Pelliccia ×73<br>Minerale di machalite ×35 | 96.620 |
-| T5 | 533 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | Congalala: Artiglio ×300<br>Congalala: Pelliccia ×180<br>Congalala: Gemma ×40<br>Conga: Pelliccia ×240<br>Minerale di machalite ×120 | 213.390 |
+| T4 | 429 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | Congalala: Artiglio ×103<br>Congalala: Pelliccia ×53<br>Congalala: Gemma ×10<br>Conga: Pelliccia ×73<br>Minerale di machalite ×35 | 96.620 |
+| T5 | 560 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | Congalala: Artiglio ×300<br>Congalala: Pelliccia ×180<br>Congalala: Gemma ×40<br>Conga: Pelliccia ×240<br>Minerale di machalite ×120 | 213.390 |
 
 ## Vedi anche
 

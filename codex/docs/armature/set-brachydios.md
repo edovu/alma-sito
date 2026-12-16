@@ -10,7 +10,7 @@
 | Tipo | mostro grande |
 | Mostro | [Brachydios](../mostri/082-brachydios.md) (grado 82) |
 | Pezzi | 5 |
-| Difesa al T5 | 2.705 |
+| Difesa al T5 | 2.840 |
 | Slot al T5 | 13 |
 
 </div>
@@ -26,8 +26,8 @@
 | T1 | 86 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 1 | Brachydios: Scaglia ×10 | 4.630 |
 | T2 | 239 | 2 | [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1 | Brachydios: Scaglia ×18<br>Brachydios: Melma ×4 | 24.410 |
 | T3 | 350 | 2 | [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1 | Brachydios: Scaglia ×49<br>Brachydios: Melma ×20<br>Minerale di carbalite ×16 | 67.900 |
-| T4 | 429 | 2 | [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
-| T5 | 541 | 3 | [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | Brachydios: Scaglia ×300<br>Brachydios: Melma ×180<br>Brachydios: Gemma ×40<br>Minerale di carbalite ×120 | 227.840 |
+| T4 | 450 | 2 | [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
+| T5 | 568 | 3 | [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | Brachydios: Scaglia ×300<br>Brachydios: Melma ×180<br>Brachydios: Gemma ×40<br>Minerale di carbalite ×120 | 227.840 |
 
 ## Cotta Brachydios
 
@@ -36,8 +36,8 @@
 | T1 | 86 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Brachydios: Scaglia ×10 | 4.630 |
 | T2 | 239 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Brachydios: Scaglia ×18<br>Brachydios: Melma ×4 | 24.410 |
 | T3 | 350 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Brachydios: Scaglia ×49<br>Brachydios: Melma ×20<br>Minerale di carbalite ×16 | 67.900 |
-| T4 | 429 | 3 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
-| T5 | 541 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | Brachydios: Scaglia ×300<br>Brachydios: Melma ×180<br>Brachydios: Gemma ×40<br>Minerale di carbalite ×120 | 227.840 |
+| T4 | 450 | 3 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
+| T5 | 568 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | Brachydios: Scaglia ×300<br>Brachydios: Melma ×180<br>Brachydios: Gemma ×40<br>Minerale di carbalite ×120 | 227.840 |
 
 ## Bracciali Brachydios
 
@@ -46,8 +46,8 @@
 | T1 | 86 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Brachydios: Scaglia ×10 | 4.630 |
 | T2 | 239 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Brachydios: Scaglia ×18<br>Brachydios: Melma ×4 | 24.410 |
 | T3 | 350 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Brachydios: Scaglia ×49<br>Brachydios: Melma ×20<br>Minerale di carbalite ×16 | 67.900 |
-| T4 | 429 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
-| T5 | 541 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | Brachydios: Scaglia ×300<br>Brachydios: Melma ×180<br>Brachydios: Gemma ×40<br>Minerale di carbalite ×120 | 227.840 |
+| T4 | 450 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
+| T5 | 568 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | Brachydios: Scaglia ×300<br>Brachydios: Melma ×180<br>Brachydios: Gemma ×40<br>Minerale di carbalite ×120 | 227.840 |
 
 ## Spira Brachydios
 
@@ -56,8 +56,8 @@
 | T1 | 86 | 1 | [Amicizia](../abilita/amicizia.md) 1 | Brachydios: Scaglia ×10 | 4.630 |
 | T2 | 239 | 1 | [Amicizia](../abilita/amicizia.md) 2 | Brachydios: Scaglia ×18<br>Brachydios: Melma ×4 | 24.410 |
 | T3 | 350 | 1 | [Amicizia](../abilita/amicizia.md) 2 | Brachydios: Scaglia ×49<br>Brachydios: Melma ×20<br>Minerale di carbalite ×16 | 67.900 |
-| T4 | 429 | 2 | [Amicizia](../abilita/amicizia.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
-| T5 | 541 | 2 | [Amicizia](../abilita/amicizia.md) 3<br>[Vita su](../abilita/vita-su.md) 1 | Brachydios: Scaglia ×300<br>Brachydios: Melma ×180<br>Brachydios: Gemma ×40<br>Minerale di carbalite ×120 | 227.840 |
+| T4 | 450 | 2 | [Amicizia](../abilita/amicizia.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
+| T5 | 568 | 2 | [Amicizia](../abilita/amicizia.md) 3<br>[Vita su](../abilita/vita-su.md) 1 | Brachydios: Scaglia ×300<br>Brachydios: Melma ×180<br>Brachydios: Gemma ×40<br>Minerale di carbalite ×120 | 227.840 |
 
 ## Schinieri Brachydios
 
@@ -66,8 +66,8 @@
 | T1 | 86 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Brachydios: Scaglia ×10 | 4.630 |
 | T2 | 239 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Brachydios: Scaglia ×18<br>Brachydios: Melma ×4 | 24.410 |
 | T3 | 350 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Brachydios: Scaglia ×49<br>Brachydios: Melma ×20<br>Minerale di carbalite ×16 | 67.900 |
-| T4 | 429 | 2 | [Furia](../abilita/furia.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
-| T5 | 541 | 2 | [Furia](../abilita/furia.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Brachydios: Scaglia ×300<br>Brachydios: Melma ×180<br>Brachydios: Gemma ×40<br>Minerale di carbalite ×120 | 227.840 |
+| T4 | 450 | 2 | [Furia](../abilita/furia.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
+| T5 | 568 | 2 | [Furia](../abilita/furia.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Brachydios: Scaglia ×300<br>Brachydios: Melma ×180<br>Brachydios: Gemma ×40<br>Minerale di carbalite ×120 | 227.840 |
 
 ## Vedi anche
 

@@ -10,7 +10,7 @@
 | Tipo | mostro grande |
 | Mostro | [Rathalos azzurro](../mostri/069-rathalos-azzurro.md) (grado 69) |
 | Pezzi | 5 |
-| Difesa al T5 | 2.700 |
+| Difesa al T5 | 2.835 |
 | Slot al T5 | 11 |
 | Essenza | [Anima Blu](../abilita/anima-blu.md) |
 
@@ -34,8 +34,8 @@
 | T1 | 74 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Rathalos azzurro: Scaglia ×10 | 3.670 |
 | T2 | 231 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Rathalos azzurro: Scaglia ×18<br>Rathalos azzurro: Corazza ×4 | 22.900 |
 | T3 | 344 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Rathalos azzurro: Scaglia ×49<br>Rathalos azzurro: Corazza ×20<br>Minerale di dragonite ×16 | 65.440 |
-| T4 | 424 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Rathalos azzurro: Scaglia ×103<br>Rathalos azzurro: Corazza ×53<br>Rathalos azzurro: Gemma ×10<br>Minerale di dragonite ×35 | 105.680 |
-| T5 | 540 | 2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Indebolito](../abilita/indebolito.md) 1 | Rathalos azzurro: Scaglia ×300<br>Rathalos azzurro: Corazza ×180<br>Rathalos azzurro: Gemma ×40<br>Minerale di dragonite ×120 | 224.460 |
+| T4 | 445 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Rathalos azzurro: Scaglia ×103<br>Rathalos azzurro: Corazza ×53<br>Rathalos azzurro: Gemma ×10<br>Minerale di dragonite ×35 | 105.680 |
+| T5 | 567 | 2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Indebolito](../abilita/indebolito.md) 1 | Rathalos azzurro: Scaglia ×300<br>Rathalos azzurro: Corazza ×180<br>Rathalos azzurro: Gemma ×40<br>Minerale di dragonite ×120 | 224.460 |
 
 ## Cotta Rathalos azzurro
 
@@ -44,8 +44,8 @@
 | T1 | 74 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Rathalos azzurro: Scaglia ×10 | 3.670 |
 | T2 | 231 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Rathalos azzurro: Scaglia ×18<br>Rathalos azzurro: Corazza ×4 | 22.900 |
 | T3 | 344 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | Rathalos azzurro: Scaglia ×49<br>Rathalos azzurro: Corazza ×20<br>Minerale di dragonite ×16 | 65.440 |
-| T4 | 424 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | Rathalos azzurro: Scaglia ×103<br>Rathalos azzurro: Corazza ×53<br>Rathalos azzurro: Gemma ×10<br>Minerale di dragonite ×35 | 105.680 |
-| T5 | 540 | 3 | [Punto debole](../abilita/punto-debole.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | Rathalos azzurro: Scaglia ×300<br>Rathalos azzurro: Corazza ×180<br>Rathalos azzurro: Gemma ×40<br>Minerale di dragonite ×120 | 224.460 |
+| T4 | 445 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | Rathalos azzurro: Scaglia ×103<br>Rathalos azzurro: Corazza ×53<br>Rathalos azzurro: Gemma ×10<br>Minerale di dragonite ×35 | 105.680 |
+| T5 | 567 | 3 | [Punto debole](../abilita/punto-debole.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | Rathalos azzurro: Scaglia ×300<br>Rathalos azzurro: Corazza ×180<br>Rathalos azzurro: Gemma ×40<br>Minerale di dragonite ×120 | 224.460 |
 
 ## Bracciali Rathalos azzurro
 
@@ -54,8 +54,8 @@
 | T1 | 74 | 1 | [Scherma](../abilita/scherma.md) 1 | Rathalos azzurro: Scaglia ×10 | 3.670 |
 | T2 | 231 | 1 | [Scherma](../abilita/scherma.md) 1 | Rathalos azzurro: Scaglia ×18<br>Rathalos azzurro: Corazza ×4 | 22.900 |
 | T3 | 344 | 1 | [Scherma](../abilita/scherma.md) 2 | Rathalos azzurro: Scaglia ×49<br>Rathalos azzurro: Corazza ×20<br>Minerale di dragonite ×16 | 65.440 |
-| T4 | 424 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Rathalos azzurro: Scaglia ×103<br>Rathalos azzurro: Corazza ×53<br>Rathalos azzurro: Gemma ×10<br>Minerale di dragonite ×35 | 105.680 |
-| T5 | 540 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Rathalos azzurro: Scaglia ×300<br>Rathalos azzurro: Corazza ×180<br>Rathalos azzurro: Gemma ×40<br>Minerale di dragonite ×120 | 224.460 |
+| T4 | 445 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Rathalos azzurro: Scaglia ×103<br>Rathalos azzurro: Corazza ×53<br>Rathalos azzurro: Gemma ×10<br>Minerale di dragonite ×35 | 105.680 |
+| T5 | 567 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Rathalos azzurro: Scaglia ×300<br>Rathalos azzurro: Corazza ×180<br>Rathalos azzurro: Gemma ×40<br>Minerale di dragonite ×120 | 224.460 |
 
 ## Spira Rathalos azzurro
 
@@ -64,8 +64,8 @@
 | T1 | 74 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Rathalos azzurro: Scaglia ×10 | 3.670 |
 | T2 | 231 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Rathalos azzurro: Scaglia ×18<br>Rathalos azzurro: Corazza ×4 | 22.900 |
 | T3 | 344 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Rathalos azzurro: Scaglia ×49<br>Rathalos azzurro: Corazza ×20<br>Minerale di dragonite ×16 | 65.440 |
-| T4 | 424 | 1 | [Bonus critico](../abilita/bonus-critico.md) 3 | Rathalos azzurro: Scaglia ×103<br>Rathalos azzurro: Corazza ×53<br>Rathalos azzurro: Gemma ×10<br>Minerale di dragonite ×35 | 105.680 |
-| T5 | 540 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Incessante](../abilita/incessante.md) 2 | Rathalos azzurro: Scaglia ×300<br>Rathalos azzurro: Corazza ×180<br>Rathalos azzurro: Gemma ×40<br>Minerale di dragonite ×120 | 224.460 |
+| T4 | 445 | 1 | [Bonus critico](../abilita/bonus-critico.md) 3 | Rathalos azzurro: Scaglia ×103<br>Rathalos azzurro: Corazza ×53<br>Rathalos azzurro: Gemma ×10<br>Minerale di dragonite ×35 | 105.680 |
+| T5 | 567 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Incessante](../abilita/incessante.md) 2 | Rathalos azzurro: Scaglia ×300<br>Rathalos azzurro: Corazza ×180<br>Rathalos azzurro: Gemma ×40<br>Minerale di dragonite ×120 | 224.460 |
 
 ## Schinieri Rathalos azzurro
 
@@ -74,8 +74,8 @@
 | T1 | 74 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Rathalos azzurro: Scaglia ×10 | 3.670 |
 | T2 | 231 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Rathalos azzurro: Scaglia ×18<br>Rathalos azzurro: Corazza ×4 | 22.900 |
 | T3 | 344 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Rathalos azzurro: Scaglia ×49<br>Rathalos azzurro: Corazza ×20<br>Minerale di dragonite ×16 | 65.440 |
-| T4 | 424 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Rathalos azzurro: Scaglia ×103<br>Rathalos azzurro: Corazza ×53<br>Rathalos azzurro: Gemma ×10<br>Minerale di dragonite ×35 | 105.680 |
-| T5 | 540 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Rathalos azzurro: Scaglia ×300<br>Rathalos azzurro: Corazza ×180<br>Rathalos azzurro: Gemma ×40<br>Minerale di dragonite ×120 | 224.460 |
+| T4 | 445 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Rathalos azzurro: Scaglia ×103<br>Rathalos azzurro: Corazza ×53<br>Rathalos azzurro: Gemma ×10<br>Minerale di dragonite ×35 | 105.680 |
+| T5 | 567 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Rathalos azzurro: Scaglia ×300<br>Rathalos azzurro: Corazza ×180<br>Rathalos azzurro: Gemma ×40<br>Minerale di dragonite ×120 | 224.460 |
 
 ## Vedi anche
 

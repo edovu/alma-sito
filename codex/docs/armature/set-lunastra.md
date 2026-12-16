@@ -10,7 +10,7 @@
 | Tipo | mostro grande |
 | Mostro | [Lunastra](../mostri/090-lunastra.md) (grado 90) |
 | Pezzi | 5 |
-| Difesa al T5 | 2.715 |
+| Difesa al T5 | 2.850 |
 | Slot al T5 | 13 |
 | Essenza | [Essenza del Teostra](../abilita/essenza-del-teostra.md) |
 
@@ -36,8 +36,8 @@
 | T1 | 93 | 1 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 1 | Lunastra: Scaglia ×10 | 5.250 |
 | T2 | 245 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | Lunastra: Scaglia ×18<br>Lunastra: Criniera ×4 | 25.350 |
 | T3 | 353 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | Lunastra: Scaglia ×49<br>Lunastra: Criniera ×20<br>Minerale di carbalite ×16 | 69.430 |
-| T4 | 431 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Lunastra: Scaglia ×103<br>Lunastra: Criniera ×53<br>Lunastra: Gemma ×10<br>Minerale di carbalite ×35 | 110.180 |
-| T5 | 543 | 3 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Lunastra: Scaglia ×300<br>Lunastra: Criniera ×180<br>Lunastra: Gemma ×40<br>Minerale di carbalite ×120 | 229.920 |
+| T4 | 453 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Lunastra: Scaglia ×103<br>Lunastra: Criniera ×53<br>Lunastra: Gemma ×10<br>Minerale di carbalite ×35 | 110.180 |
+| T5 | 570 | 3 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Lunastra: Scaglia ×300<br>Lunastra: Criniera ×180<br>Lunastra: Gemma ×40<br>Minerale di carbalite ×120 | 229.920 |
 
 ## Cotta Lunastra
 
@@ -46,8 +46,8 @@
 | T1 | 93 | 1 | [Status up](../abilita/status-up.md) 1 | Lunastra: Scaglia ×10 | 5.250 |
 | T2 | 245 | 2 | [Anormalità](../abilita/anormalita.md) 1 | Lunastra: Scaglia ×18<br>Lunastra: Criniera ×4 | 25.350 |
 | T3 | 353 | 2 | [Anormalità](../abilita/anormalita.md) 1 | Lunastra: Scaglia ×49<br>Lunastra: Criniera ×20<br>Minerale di carbalite ×16 | 69.430 |
-| T4 | 431 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | Lunastra: Scaglia ×103<br>Lunastra: Criniera ×53<br>Lunastra: Gemma ×10<br>Minerale di carbalite ×35 | 110.180 |
-| T5 | 543 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | Lunastra: Scaglia ×300<br>Lunastra: Criniera ×180<br>Lunastra: Gemma ×40<br>Minerale di carbalite ×120 | 229.920 |
+| T4 | 453 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | Lunastra: Scaglia ×103<br>Lunastra: Criniera ×53<br>Lunastra: Gemma ×10<br>Minerale di carbalite ×35 | 110.180 |
+| T5 | 570 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | Lunastra: Scaglia ×300<br>Lunastra: Criniera ×180<br>Lunastra: Gemma ×40<br>Minerale di carbalite ×120 | 229.920 |
 
 ## Bracciali Lunastra
 
@@ -56,8 +56,8 @@
 | T1 | 93 | 1 | [Stamina su](../abilita/stamina-su.md) 1 | Lunastra: Scaglia ×10 | 5.250 |
 | T2 | 245 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | Lunastra: Scaglia ×18<br>Lunastra: Criniera ×4 | 25.350 |
 | T3 | 353 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Lunastra: Scaglia ×49<br>Lunastra: Criniera ×20<br>Minerale di carbalite ×16 | 69.430 |
-| T4 | 431 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Lunastra: Scaglia ×103<br>Lunastra: Criniera ×53<br>Lunastra: Gemma ×10<br>Minerale di carbalite ×35 | 110.180 |
-| T5 | 543 | 3 | [Stamina su](../abilita/stamina-su.md) 2<br>[Evasione](../abilita/evasione.md) 2 | Lunastra: Scaglia ×300<br>Lunastra: Criniera ×180<br>Lunastra: Gemma ×40<br>Minerale di carbalite ×120 | 229.920 |
+| T4 | 453 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Lunastra: Scaglia ×103<br>Lunastra: Criniera ×53<br>Lunastra: Gemma ×10<br>Minerale di carbalite ×35 | 110.180 |
+| T5 | 570 | 3 | [Stamina su](../abilita/stamina-su.md) 2<br>[Evasione](../abilita/evasione.md) 2 | Lunastra: Scaglia ×300<br>Lunastra: Criniera ×180<br>Lunastra: Gemma ×40<br>Minerale di carbalite ×120 | 229.920 |
 
 ## Spira Lunastra
 
@@ -66,8 +66,8 @@
 | T1 | 93 | 1 | [Medicina](../abilita/medicina.md) 1 | Lunastra: Scaglia ×10 | 5.250 |
 | T2 | 245 | 1 | [Medicina](../abilita/medicina.md) 2 | Lunastra: Scaglia ×18<br>Lunastra: Criniera ×4 | 25.350 |
 | T3 | 353 | 1 | [Medicina](../abilita/medicina.md) 2 | Lunastra: Scaglia ×49<br>Lunastra: Criniera ×20<br>Minerale di carbalite ×16 | 69.430 |
-| T4 | 431 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Lunastra: Scaglia ×103<br>Lunastra: Criniera ×53<br>Lunastra: Gemma ×10<br>Minerale di carbalite ×35 | 110.180 |
-| T5 | 543 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Lunastra: Scaglia ×300<br>Lunastra: Criniera ×180<br>Lunastra: Gemma ×40<br>Minerale di carbalite ×120 | 229.920 |
+| T4 | 453 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Lunastra: Scaglia ×103<br>Lunastra: Criniera ×53<br>Lunastra: Gemma ×10<br>Minerale di carbalite ×35 | 110.180 |
+| T5 | 570 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Lunastra: Scaglia ×300<br>Lunastra: Criniera ×180<br>Lunastra: Gemma ×40<br>Minerale di carbalite ×120 | 229.920 |
 
 ## Schinieri Lunastra
 
@@ -76,8 +76,8 @@
 | T1 | 93 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Lunastra: Scaglia ×10 | 5.250 |
 | T2 | 245 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Lunastra: Scaglia ×18<br>Lunastra: Criniera ×4 | 25.350 |
 | T3 | 353 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Lunastra: Scaglia ×49<br>Lunastra: Criniera ×20<br>Minerale di carbalite ×16 | 69.430 |
-| T4 | 431 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Lunastra: Scaglia ×103<br>Lunastra: Criniera ×53<br>Lunastra: Gemma ×10<br>Minerale di carbalite ×35 | 110.180 |
-| T5 | 543 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Lunastra: Scaglia ×300<br>Lunastra: Criniera ×180<br>Lunastra: Gemma ×40<br>Minerale di carbalite ×120 | 229.920 |
+| T4 | 453 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Lunastra: Scaglia ×103<br>Lunastra: Criniera ×53<br>Lunastra: Gemma ×10<br>Minerale di carbalite ×35 | 110.180 |
+| T5 | 570 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Lunastra: Scaglia ×300<br>Lunastra: Criniera ×180<br>Lunastra: Gemma ×40<br>Minerale di carbalite ×120 | 229.920 |
 
 ## Vedi anche
 

@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | attacco = (attacco base + 50 per ogni 50 livelli completi) × 1,25 (+0,01 per ogni livello di Attacco su); sostituisce Attacco su |
-| 2 | attacco = (attacco base + 50 per ogni 50 livelli completi) × 1,3 (+0,01 per ogni livello di Attacco su); sostituisce Attacco su |
-| 3 | attacco = (attacco base + 50 per ogni 50 livelli completi) × 1,45 (+0,01 per ogni livello di Attacco su); sostituisce Attacco su |
+| 1 | attacco = (attacco base + 50 per ogni 100 livelli completi) × 1,25 (+0,01 per ogni livello di Attacco su); sostituisce Attacco su |
+| 2 | attacco = (attacco base + 50 per ogni 100 livelli completi) × 1,3 (+0,01 per ogni livello di Attacco su); sostituisce Attacco su |
+| 3 | attacco = (attacco base + 50 per ogni 100 livelli completi) × 1,45 (+0,01 per ogni livello di Attacco su); sostituisce Attacco su |
 
 ## Dove si trova
 

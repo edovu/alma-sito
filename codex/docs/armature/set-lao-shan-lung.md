@@ -10,7 +10,7 @@
 | Tipo | mostro grande |
 | Mostro | [Lao-Shan Lung](../mostri/095-lao-shan-lung.md) (grado 95) |
 | Pezzi | 5 |
-| Difesa al T5 | 2.715 |
+| Difesa al T5 | 2.850 |
 | Slot al T5 | 15 |
 
 </div>
@@ -26,8 +26,8 @@
 | T1 | 97 | 2 | [Instancabile](../abilita/instancabile.md) 1 | Lao-Shan Lung: Guscio ×10 | 5.640 |
 | T2 | 248 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Lao-Shan Lung: Guscio ×18<br>Lao-Shan Lung: Roccia ×4 | 25.940 |
 | T3 | 356 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Lao-Shan Lung: Guscio ×49<br>Lao-Shan Lung: Roccia ×20<br>Minerale di meldspar ×16 | 70.390 |
-| T4 | 433 | 3 | [Instancabile](../abilita/instancabile.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Lao-Shan Lung: Guscio ×103<br>Lao-Shan Lung: Roccia ×53<br>Lao-Shan Lung: Gemma ×10<br>Minerale di meldspar ×35 | 111.260 |
-| T5 | 543 | 3 | [Instancabile](../abilita/instancabile.md) 3<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | Lao-Shan Lung: Guscio ×300<br>Lao-Shan Lung: Roccia ×180<br>Lao-Shan Lung: Gemma ×40<br>Minerale di meldspar ×120 | 231.230 |
+| T4 | 455 | 3 | [Instancabile](../abilita/instancabile.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Lao-Shan Lung: Guscio ×103<br>Lao-Shan Lung: Roccia ×53<br>Lao-Shan Lung: Gemma ×10<br>Minerale di meldspar ×35 | 111.260 |
+| T5 | 570 | 3 | [Instancabile](../abilita/instancabile.md) 3<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | Lao-Shan Lung: Guscio ×300<br>Lao-Shan Lung: Roccia ×180<br>Lao-Shan Lung: Gemma ×40<br>Minerale di meldspar ×120 | 231.230 |
 
 ## Cotta Lao-Shan Lung
 
@@ -36,8 +36,8 @@
 | T1 | 97 | 2 | [Guardia](../abilita/guardia.md) 1 | Lao-Shan Lung: Guscio ×10 | 5.640 |
 | T2 | 248 | 2 | [Guardia](../abilita/guardia.md) 2 | Lao-Shan Lung: Guscio ×18<br>Lao-Shan Lung: Roccia ×4 | 25.940 |
 | T3 | 356 | 3 | [Guardia](../abilita/guardia.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Lao-Shan Lung: Guscio ×49<br>Lao-Shan Lung: Roccia ×20<br>Minerale di meldspar ×16 | 70.390 |
-| T4 | 433 | 3 | [Guardia](../abilita/guardia.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Lao-Shan Lung: Guscio ×103<br>Lao-Shan Lung: Roccia ×53<br>Lao-Shan Lung: Gemma ×10<br>Minerale di meldspar ×35 | 111.260 |
-| T5 | 543 | 3 | [Guardia](../abilita/guardia.md) 3<br>[Evasione](../abilita/evasione.md) 2 | Lao-Shan Lung: Guscio ×300<br>Lao-Shan Lung: Roccia ×180<br>Lao-Shan Lung: Gemma ×40<br>Minerale di meldspar ×120 | 231.230 |
+| T4 | 455 | 3 | [Guardia](../abilita/guardia.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Lao-Shan Lung: Guscio ×103<br>Lao-Shan Lung: Roccia ×53<br>Lao-Shan Lung: Gemma ×10<br>Minerale di meldspar ×35 | 111.260 |
+| T5 | 570 | 3 | [Guardia](../abilita/guardia.md) 3<br>[Evasione](../abilita/evasione.md) 2 | Lao-Shan Lung: Guscio ×300<br>Lao-Shan Lung: Roccia ×180<br>Lao-Shan Lung: Gemma ×40<br>Minerale di meldspar ×120 | 231.230 |
 
 ## Bracciali Lao-Shan Lung
 
@@ -46,8 +46,8 @@
 | T1 | 97 | 1 | [Tenacia](../abilita/tenacia.md) 1 | Lao-Shan Lung: Guscio ×10 | 5.640 |
 | T2 | 248 | 2 | [Tenacia](../abilita/tenacia.md) 1 | Lao-Shan Lung: Guscio ×18<br>Lao-Shan Lung: Roccia ×4 | 25.940 |
 | T3 | 356 | 2 | [Tenacia](../abilita/tenacia.md) 1<br>[Scherma](../abilita/scherma.md) 1 | Lao-Shan Lung: Guscio ×49<br>Lao-Shan Lung: Roccia ×20<br>Minerale di meldspar ×16 | 70.390 |
-| T4 | 433 | 3 | [Tenacia](../abilita/tenacia.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Lao-Shan Lung: Guscio ×103<br>Lao-Shan Lung: Roccia ×53<br>Lao-Shan Lung: Gemma ×10<br>Minerale di meldspar ×35 | 111.260 |
-| T5 | 543 | 3 | [Tenacia](../abilita/tenacia.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Lao-Shan Lung: Guscio ×300<br>Lao-Shan Lung: Roccia ×180<br>Lao-Shan Lung: Gemma ×40<br>Minerale di meldspar ×120 | 231.230 |
+| T4 | 455 | 3 | [Tenacia](../abilita/tenacia.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Lao-Shan Lung: Guscio ×103<br>Lao-Shan Lung: Roccia ×53<br>Lao-Shan Lung: Gemma ×10<br>Minerale di meldspar ×35 | 111.260 |
+| T5 | 570 | 3 | [Tenacia](../abilita/tenacia.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Lao-Shan Lung: Guscio ×300<br>Lao-Shan Lung: Roccia ×180<br>Lao-Shan Lung: Gemma ×40<br>Minerale di meldspar ×120 | 231.230 |
 
 ## Spira Lao-Shan Lung
 
@@ -56,8 +56,8 @@
 | T1 | 97 | 1 | [Guardia](../abilita/guardia.md) 2 | Lao-Shan Lung: Guscio ×10 | 5.640 |
 | T2 | 248 | 1 | [Fortezza](../abilita/fortezza.md) 1 | Lao-Shan Lung: Guscio ×18<br>Lao-Shan Lung: Roccia ×4 | 25.940 |
 | T3 | 356 | 2 | [Fortezza](../abilita/fortezza.md) 2 | Lao-Shan Lung: Guscio ×49<br>Lao-Shan Lung: Roccia ×20<br>Minerale di meldspar ×16 | 70.390 |
-| T4 | 433 | 2 | [Fortezza](../abilita/fortezza.md) 2 | Lao-Shan Lung: Guscio ×103<br>Lao-Shan Lung: Roccia ×53<br>Lao-Shan Lung: Gemma ×10<br>Minerale di meldspar ×35 | 111.260 |
-| T5 | 543 | 3 | [Fortezza](../abilita/fortezza.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Lao-Shan Lung: Guscio ×300<br>Lao-Shan Lung: Roccia ×180<br>Lao-Shan Lung: Gemma ×40<br>Minerale di meldspar ×120 | 231.230 |
+| T4 | 455 | 2 | [Fortezza](../abilita/fortezza.md) 2 | Lao-Shan Lung: Guscio ×103<br>Lao-Shan Lung: Roccia ×53<br>Lao-Shan Lung: Gemma ×10<br>Minerale di meldspar ×35 | 111.260 |
+| T5 | 570 | 3 | [Fortezza](../abilita/fortezza.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Lao-Shan Lung: Guscio ×300<br>Lao-Shan Lung: Roccia ×180<br>Lao-Shan Lung: Gemma ×40<br>Minerale di meldspar ×120 | 231.230 |
 
 ## Schinieri Lao-Shan Lung
 
@@ -66,8 +66,8 @@
 | T1 | 97 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Lao-Shan Lung: Guscio ×10 | 5.640 |
 | T2 | 248 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Lao-Shan Lung: Guscio ×18<br>Lao-Shan Lung: Roccia ×4 | 25.940 |
 | T3 | 356 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Lao-Shan Lung: Guscio ×49<br>Lao-Shan Lung: Roccia ×20<br>Minerale di meldspar ×16 | 70.390 |
-| T4 | 433 | 2 | [Difesa su](../abilita/difesa-su.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Lao-Shan Lung: Guscio ×103<br>Lao-Shan Lung: Roccia ×53<br>Lao-Shan Lung: Gemma ×10<br>Minerale di meldspar ×35 | 111.260 |
-| T5 | 543 | 3 | [Difesa su](../abilita/difesa-su.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | Lao-Shan Lung: Guscio ×300<br>Lao-Shan Lung: Roccia ×180<br>Lao-Shan Lung: Gemma ×40<br>Minerale di meldspar ×120 | 231.230 |
+| T4 | 455 | 2 | [Difesa su](../abilita/difesa-su.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Lao-Shan Lung: Guscio ×103<br>Lao-Shan Lung: Roccia ×53<br>Lao-Shan Lung: Gemma ×10<br>Minerale di meldspar ×35 | 111.260 |
+| T5 | 570 | 3 | [Difesa su](../abilita/difesa-su.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | Lao-Shan Lung: Guscio ×300<br>Lao-Shan Lung: Roccia ×180<br>Lao-Shan Lung: Gemma ×40<br>Minerale di meldspar ×120 | 231.230 |
 
 ## Vedi anche
 

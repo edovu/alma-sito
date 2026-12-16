@@ -10,7 +10,7 @@
 | Tipo | mostro grande |
 | Mostro | [Yian Kut-Ku blu](../mostri/044-yian-kut-ku-blu.md) (grado 44) |
 | Pezzi | 5 |
-| Difesa al T5 | 2.680 |
+| Difesa al T5 | 2.815 |
 | Slot al T5 | 9 |
 
 </div>
@@ -26,8 +26,8 @@
 | T1 | 50 | — | [Balistica](../abilita/balistica.md) 1 | Yian Kut-Ku blu: Scaglia ×10 | 2.020 |
 | T2 | 214 | 1 | [Balistica](../abilita/balistica.md) 2 | Yian Kut-Ku blu: Scaglia ×18<br>Yian Kut-Ku blu: Becco ×4 | 20.080 |
 | T3 | 331 | 1 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Balistica](../abilita/balistica.md) 1 | Yian Kut-Ku blu: Scaglia ×49<br>Yian Kut-Ku blu: Becco ×20<br>Minerale di machalite ×16 | 60.780 |
-| T4 | 416 | 2 | [Balistica](../abilita/balistica.md) 2 | Yian Kut-Ku blu: Scaglia ×103<br>Yian Kut-Ku blu: Becco ×53<br>Yian Kut-Ku blu: Gemma ×10<br>Minerale di machalite ×35 | 100.390 |
-| T5 | 536 | 2 | [Balistica](../abilita/balistica.md) 2<br>[Amicizia](../abilita/amicizia.md) 1 | Yian Kut-Ku blu: Scaglia ×300<br>Yian Kut-Ku blu: Becco ×180<br>Yian Kut-Ku blu: Gemma ×40<br>Minerale di machalite ×120 | 218.010 |
+| T4 | 437 | 2 | [Balistica](../abilita/balistica.md) 2 | Yian Kut-Ku blu: Scaglia ×103<br>Yian Kut-Ku blu: Becco ×53<br>Yian Kut-Ku blu: Gemma ×10<br>Minerale di machalite ×35 | 100.390 |
+| T5 | 563 | 2 | [Balistica](../abilita/balistica.md) 2<br>[Amicizia](../abilita/amicizia.md) 1 | Yian Kut-Ku blu: Scaglia ×300<br>Yian Kut-Ku blu: Becco ×180<br>Yian Kut-Ku blu: Gemma ×40<br>Minerale di machalite ×120 | 218.010 |
 
 ## Cotta Yian Kut-Ku blu
 
@@ -36,8 +36,8 @@
 | T1 | 50 | 1 | [Artiglieria](../abilita/artiglieria.md) 1 | Yian Kut-Ku blu: Scaglia ×10 | 2.020 |
 | T2 | 214 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | Yian Kut-Ku blu: Scaglia ×18<br>Yian Kut-Ku blu: Becco ×4 | 20.080 |
 | T3 | 331 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | Yian Kut-Ku blu: Scaglia ×49<br>Yian Kut-Ku blu: Becco ×20<br>Minerale di machalite ×16 | 60.780 |
-| T4 | 416 | 2 | [Artiglieria](../abilita/artiglieria.md) 3 | Yian Kut-Ku blu: Scaglia ×103<br>Yian Kut-Ku blu: Becco ×53<br>Yian Kut-Ku blu: Gemma ×10<br>Minerale di machalite ×35 | 100.390 |
-| T5 | 536 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Stamina su](../abilita/stamina-su.md) 2 | Yian Kut-Ku blu: Scaglia ×300<br>Yian Kut-Ku blu: Becco ×180<br>Yian Kut-Ku blu: Gemma ×40<br>Minerale di machalite ×120 | 218.010 |
+| T4 | 437 | 2 | [Artiglieria](../abilita/artiglieria.md) 3 | Yian Kut-Ku blu: Scaglia ×103<br>Yian Kut-Ku blu: Becco ×53<br>Yian Kut-Ku blu: Gemma ×10<br>Minerale di machalite ×35 | 100.390 |
+| T5 | 563 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Stamina su](../abilita/stamina-su.md) 2 | Yian Kut-Ku blu: Scaglia ×300<br>Yian Kut-Ku blu: Becco ×180<br>Yian Kut-Ku blu: Gemma ×40<br>Minerale di machalite ×120 | 218.010 |
 
 ## Bracciali Yian Kut-Ku blu
 
@@ -46,8 +46,8 @@
 | T1 | 50 | — | [Cartucciera](../abilita/cartucciera.md) 1 | Yian Kut-Ku blu: Scaglia ×10 | 2.020 |
 | T2 | 214 | 1 | [Cartucciera](../abilita/cartucciera.md) 1 | Yian Kut-Ku blu: Scaglia ×18<br>Yian Kut-Ku blu: Becco ×4 | 20.080 |
 | T3 | 331 | 1 | [Cartucciera](../abilita/cartucciera.md) 2 | Yian Kut-Ku blu: Scaglia ×49<br>Yian Kut-Ku blu: Becco ×20<br>Minerale di machalite ×16 | 60.780 |
-| T4 | 416 | 1 | [Cartucciera](../abilita/cartucciera.md) 2 | Yian Kut-Ku blu: Scaglia ×103<br>Yian Kut-Ku blu: Becco ×53<br>Yian Kut-Ku blu: Gemma ×10<br>Minerale di machalite ×35 | 100.390 |
-| T5 | 536 | 2 | [Cartucciera](../abilita/cartucciera.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Yian Kut-Ku blu: Scaglia ×300<br>Yian Kut-Ku blu: Becco ×180<br>Yian Kut-Ku blu: Gemma ×40<br>Minerale di machalite ×120 | 218.010 |
+| T4 | 437 | 1 | [Cartucciera](../abilita/cartucciera.md) 2 | Yian Kut-Ku blu: Scaglia ×103<br>Yian Kut-Ku blu: Becco ×53<br>Yian Kut-Ku blu: Gemma ×10<br>Minerale di machalite ×35 | 100.390 |
+| T5 | 563 | 2 | [Cartucciera](../abilita/cartucciera.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Yian Kut-Ku blu: Scaglia ×300<br>Yian Kut-Ku blu: Becco ×180<br>Yian Kut-Ku blu: Gemma ×40<br>Minerale di machalite ×120 | 218.010 |
 
 ## Spira Yian Kut-Ku blu
 
@@ -56,8 +56,8 @@
 | T1 | 50 | — | [Ripresa](../abilita/ripresa.md) 1 | Yian Kut-Ku blu: Scaglia ×10 | 2.020 |
 | T2 | 214 | — | [Ripresa](../abilita/ripresa.md) 1 | Yian Kut-Ku blu: Scaglia ×18<br>Yian Kut-Ku blu: Becco ×4 | 20.080 |
 | T3 | 331 | 1 | [Ripresa](../abilita/ripresa.md) 2 | Yian Kut-Ku blu: Scaglia ×49<br>Yian Kut-Ku blu: Becco ×20<br>Minerale di machalite ×16 | 60.780 |
-| T4 | 416 | 1 | [Ripresa](../abilita/ripresa.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Yian Kut-Ku blu: Scaglia ×103<br>Yian Kut-Ku blu: Becco ×53<br>Yian Kut-Ku blu: Gemma ×10<br>Minerale di machalite ×35 | 100.390 |
-| T5 | 536 | 1 | [Ripresa](../abilita/ripresa.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Yian Kut-Ku blu: Scaglia ×300<br>Yian Kut-Ku blu: Becco ×180<br>Yian Kut-Ku blu: Gemma ×40<br>Minerale di machalite ×120 | 218.010 |
+| T4 | 437 | 1 | [Ripresa](../abilita/ripresa.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Yian Kut-Ku blu: Scaglia ×103<br>Yian Kut-Ku blu: Becco ×53<br>Yian Kut-Ku blu: Gemma ×10<br>Minerale di machalite ×35 | 100.390 |
+| T5 | 563 | 1 | [Ripresa](../abilita/ripresa.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Yian Kut-Ku blu: Scaglia ×300<br>Yian Kut-Ku blu: Becco ×180<br>Yian Kut-Ku blu: Gemma ×40<br>Minerale di machalite ×120 | 218.010 |
 
 ## Schinieri Yian Kut-Ku blu
 
@@ -66,8 +66,8 @@
 | T1 | 50 | — | [Opportunista](../abilita/opportunista.md) 1 | Yian Kut-Ku blu: Scaglia ×10 | 2.020 |
 | T2 | 214 | — | [Opportunista](../abilita/opportunista.md) 1 | Yian Kut-Ku blu: Scaglia ×18<br>Yian Kut-Ku blu: Becco ×4 | 20.080 |
 | T3 | 331 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Yian Kut-Ku blu: Scaglia ×49<br>Yian Kut-Ku blu: Becco ×20<br>Minerale di machalite ×16 | 60.780 |
-| T4 | 416 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Yian Kut-Ku blu: Scaglia ×103<br>Yian Kut-Ku blu: Becco ×53<br>Yian Kut-Ku blu: Gemma ×10<br>Minerale di machalite ×35 | 100.390 |
-| T5 | 536 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Yian Kut-Ku blu: Scaglia ×300<br>Yian Kut-Ku blu: Becco ×180<br>Yian Kut-Ku blu: Gemma ×40<br>Minerale di machalite ×120 | 218.010 |
+| T4 | 437 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Yian Kut-Ku blu: Scaglia ×103<br>Yian Kut-Ku blu: Becco ×53<br>Yian Kut-Ku blu: Gemma ×10<br>Minerale di machalite ×35 | 100.390 |
+| T5 | 563 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Yian Kut-Ku blu: Scaglia ×300<br>Yian Kut-Ku blu: Becco ×180<br>Yian Kut-Ku blu: Gemma ×40<br>Minerale di machalite ×120 | 218.010 |
 
 ## Vedi anche
 

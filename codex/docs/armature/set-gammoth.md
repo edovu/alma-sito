@@ -10,7 +10,7 @@
 | Tipo | mostro grande |
 | Mostro | [Gammoth](../mostri/056-gammoth.md) (grado 56) |
 | Pezzi | 5 |
-| Difesa al T5 | 2.690 |
+| Difesa al T5 | 2.825 |
 | Slot al T5 | 11 |
 
 </div>
@@ -26,8 +26,8 @@
 | T1 | 62 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Gammoth: Pelliccia ×10 | 2.780 |
 | T2 | 222 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Gammoth: Pelliccia ×18<br>Gammoth: Zanna ×4 | 21.420 |
 | T3 | 337 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | Gammoth: Pelliccia ×49<br>Gammoth: Zanna ×20<br>Minerale di dragonite ×16 | 63.010 |
-| T4 | 420 | 2 | [Difesa su](../abilita/difesa-su.md) 3 | Gammoth: Pelliccia ×103<br>Gammoth: Zanna ×53<br>Gammoth: Gemma ×10<br>Minerale di dragonite ×35 | 102.920 |
-| T5 | 538 | 2 | [Difesa su](../abilita/difesa-su.md) 3<br>[Adrenalina](../abilita/adrenalina.md) 1 | Gammoth: Pelliccia ×300<br>Gammoth: Zanna ×180<br>Gammoth: Gemma ×40<br>Minerale di dragonite ×120 | 221.100 |
+| T4 | 441 | 2 | [Difesa su](../abilita/difesa-su.md) 3 | Gammoth: Pelliccia ×103<br>Gammoth: Zanna ×53<br>Gammoth: Gemma ×10<br>Minerale di dragonite ×35 | 102.920 |
+| T5 | 565 | 2 | [Difesa su](../abilita/difesa-su.md) 3<br>[Adrenalina](../abilita/adrenalina.md) 1 | Gammoth: Pelliccia ×300<br>Gammoth: Zanna ×180<br>Gammoth: Gemma ×40<br>Minerale di dragonite ×120 | 221.100 |
 
 ## Cotta Gammoth
 
@@ -36,8 +36,8 @@
 | T1 | 62 | 1 | [Evasione](../abilita/evasione.md) 1 | Gammoth: Pelliccia ×10 | 2.780 |
 | T2 | 222 | 1 | [Evasione](../abilita/evasione.md) 1 | Gammoth: Pelliccia ×18<br>Gammoth: Zanna ×4 | 21.420 |
 | T3 | 337 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Gammoth: Pelliccia ×49<br>Gammoth: Zanna ×20<br>Minerale di dragonite ×16 | 63.010 |
-| T4 | 420 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Gammoth: Pelliccia ×103<br>Gammoth: Zanna ×53<br>Gammoth: Gemma ×10<br>Minerale di dragonite ×35 | 102.920 |
-| T5 | 538 | 3 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Gammoth: Pelliccia ×300<br>Gammoth: Zanna ×180<br>Gammoth: Gemma ×40<br>Minerale di dragonite ×120 | 221.100 |
+| T4 | 441 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Gammoth: Pelliccia ×103<br>Gammoth: Zanna ×53<br>Gammoth: Gemma ×10<br>Minerale di dragonite ×35 | 102.920 |
+| T5 | 565 | 3 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Gammoth: Pelliccia ×300<br>Gammoth: Zanna ×180<br>Gammoth: Gemma ×40<br>Minerale di dragonite ×120 | 221.100 |
 
 ## Bracciali Gammoth
 
@@ -46,8 +46,8 @@
 | T1 | 62 | 1 | [Recupero](../abilita/recupero.md) 1 | Gammoth: Pelliccia ×10 | 2.780 |
 | T2 | 222 | 1 | [Recupero](../abilita/recupero.md) 2 | Gammoth: Pelliccia ×18<br>Gammoth: Zanna ×4 | 21.420 |
 | T3 | 337 | 1 | [Recupero](../abilita/recupero.md) 2 | Gammoth: Pelliccia ×49<br>Gammoth: Zanna ×20<br>Minerale di dragonite ×16 | 63.010 |
-| T4 | 420 | 2 | [Recupero](../abilita/recupero.md) 2 | Gammoth: Pelliccia ×103<br>Gammoth: Zanna ×53<br>Gammoth: Gemma ×10<br>Minerale di dragonite ×35 | 102.920 |
-| T5 | 538 | 2 | [Recupero](../abilita/recupero.md) 3<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | Gammoth: Pelliccia ×300<br>Gammoth: Zanna ×180<br>Gammoth: Gemma ×40<br>Minerale di dragonite ×120 | 221.100 |
+| T4 | 441 | 2 | [Recupero](../abilita/recupero.md) 2 | Gammoth: Pelliccia ×103<br>Gammoth: Zanna ×53<br>Gammoth: Gemma ×10<br>Minerale di dragonite ×35 | 102.920 |
+| T5 | 565 | 2 | [Recupero](../abilita/recupero.md) 3<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | Gammoth: Pelliccia ×300<br>Gammoth: Zanna ×180<br>Gammoth: Gemma ×40<br>Minerale di dragonite ×120 | 221.100 |
 
 ## Spira Gammoth
 
@@ -56,8 +56,8 @@
 | T1 | 62 | — | [Attacco su](../abilita/attacco-su.md) 1 | Gammoth: Pelliccia ×10 | 2.780 |
 | T2 | 222 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Gammoth: Pelliccia ×18<br>Gammoth: Zanna ×4 | 21.420 |
 | T3 | 337 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Gammoth: Pelliccia ×49<br>Gammoth: Zanna ×20<br>Minerale di dragonite ×16 | 63.010 |
-| T4 | 420 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | Gammoth: Pelliccia ×103<br>Gammoth: Zanna ×53<br>Gammoth: Gemma ×10<br>Minerale di dragonite ×35 | 102.920 |
-| T5 | 538 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | Gammoth: Pelliccia ×300<br>Gammoth: Zanna ×180<br>Gammoth: Gemma ×40<br>Minerale di dragonite ×120 | 221.100 |
+| T4 | 441 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | Gammoth: Pelliccia ×103<br>Gammoth: Zanna ×53<br>Gammoth: Gemma ×10<br>Minerale di dragonite ×35 | 102.920 |
+| T5 | 565 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | Gammoth: Pelliccia ×300<br>Gammoth: Zanna ×180<br>Gammoth: Gemma ×40<br>Minerale di dragonite ×120 | 221.100 |
 
 ## Schinieri Gammoth
 
@@ -66,8 +66,8 @@
 | T1 | 62 | — | [Vita su](../abilita/vita-su.md) 1 | Gammoth: Pelliccia ×10 | 2.780 |
 | T2 | 222 | 1 | [Vita su](../abilita/vita-su.md) 2 | Gammoth: Pelliccia ×18<br>Gammoth: Zanna ×4 | 21.420 |
 | T3 | 337 | 1 | [Vita su](../abilita/vita-su.md) 2 | Gammoth: Pelliccia ×49<br>Gammoth: Zanna ×20<br>Minerale di dragonite ×16 | 63.010 |
-| T4 | 420 | 2 | [Vita su](../abilita/vita-su.md) 3 | Gammoth: Pelliccia ×103<br>Gammoth: Zanna ×53<br>Gammoth: Gemma ×10<br>Minerale di dragonite ×35 | 102.920 |
-| T5 | 538 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Gammoth: Pelliccia ×300<br>Gammoth: Zanna ×180<br>Gammoth: Gemma ×40<br>Minerale di dragonite ×120 | 221.100 |
+| T4 | 441 | 2 | [Vita su](../abilita/vita-su.md) 3 | Gammoth: Pelliccia ×103<br>Gammoth: Zanna ×53<br>Gammoth: Gemma ×10<br>Minerale di dragonite ×35 | 102.920 |
+| T5 | 565 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Gammoth: Pelliccia ×300<br>Gammoth: Zanna ×180<br>Gammoth: Gemma ×40<br>Minerale di dragonite ×120 | 221.100 |
 
 ## Vedi anche
 

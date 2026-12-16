@@ -10,7 +10,7 @@
 | Tipo | mostro grande |
 | Mostro | [Deviljho](../mostri/085-deviljho.md) (grado 85) |
 | Pezzi | 5 |
-| Difesa al T5 | 2.710 |
+| Difesa al T5 | 2.845 |
 | Slot al T5 | 13 |
 | Essenza | [Essenza del Deviljho](../abilita/essenza-del-deviljho.md) |
 
@@ -34,8 +34,8 @@
 | T1 | 88 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Deviljho: Scaglia ×10 | 4.860 |
 | T2 | 241 | 2 | [Furia](../abilita/furia.md) 1 | Deviljho: Scaglia ×18<br>Deviljho: Zanna ×4 | 24.760 |
 | T3 | 351 | 2 | [Furia](../abilita/furia.md) 1 | Deviljho: Scaglia ×49<br>Deviljho: Zanna ×20<br>Minerale di carbalite ×16 | 68.470 |
-| T4 | 430 | 2 | [Furia](../abilita/furia.md) 1<br>[Evasione](../abilita/evasione.md) 2 | Deviljho: Scaglia ×103<br>Deviljho: Zanna ×53<br>Deviljho: Gemma ×10<br>Minerale di carbalite ×35 | 109.110 |
-| T5 | 542 | 3 | [Furia](../abilita/furia.md) 1<br>[Evasione](../abilita/evasione.md) 2 | Deviljho: Scaglia ×300<br>Deviljho: Zanna ×180<br>Deviljho: Gemma ×40<br>Minerale di carbalite ×120 | 228.620 |
+| T4 | 452 | 2 | [Furia](../abilita/furia.md) 1<br>[Evasione](../abilita/evasione.md) 2 | Deviljho: Scaglia ×103<br>Deviljho: Zanna ×53<br>Deviljho: Gemma ×10<br>Minerale di carbalite ×35 | 109.110 |
+| T5 | 569 | 3 | [Furia](../abilita/furia.md) 1<br>[Evasione](../abilita/evasione.md) 2 | Deviljho: Scaglia ×300<br>Deviljho: Zanna ×180<br>Deviljho: Gemma ×40<br>Minerale di carbalite ×120 | 228.620 |
 
 ## Cotta Deviljho
 
@@ -44,8 +44,8 @@
 | T1 | 88 | 1 | [Vita su](../abilita/vita-su.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | Deviljho: Scaglia ×10 | 4.860 |
 | T2 | 241 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | Deviljho: Scaglia ×18<br>Deviljho: Zanna ×4 | 24.760 |
 | T3 | 351 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | Deviljho: Scaglia ×49<br>Deviljho: Zanna ×20<br>Minerale di carbalite ×16 | 68.470 |
-| T4 | 430 | 3 | [Vita su](../abilita/vita-su.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | Deviljho: Scaglia ×103<br>Deviljho: Zanna ×53<br>Deviljho: Gemma ×10<br>Minerale di carbalite ×35 | 109.110 |
-| T5 | 542 | 3 | [Fortezza](../abilita/fortezza.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | Deviljho: Scaglia ×300<br>Deviljho: Zanna ×180<br>Deviljho: Gemma ×40<br>Minerale di carbalite ×120 | 228.620 |
+| T4 | 452 | 3 | [Vita su](../abilita/vita-su.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | Deviljho: Scaglia ×103<br>Deviljho: Zanna ×53<br>Deviljho: Gemma ×10<br>Minerale di carbalite ×35 | 109.110 |
+| T5 | 569 | 3 | [Fortezza](../abilita/fortezza.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | Deviljho: Scaglia ×300<br>Deviljho: Zanna ×180<br>Deviljho: Gemma ×40<br>Minerale di carbalite ×120 | 228.620 |
 
 ## Bracciali Deviljho
 
@@ -54,8 +54,8 @@
 | T1 | 88 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Deviljho: Scaglia ×10 | 4.860 |
 | T2 | 241 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Deviljho: Scaglia ×18<br>Deviljho: Zanna ×4 | 24.760 |
 | T3 | 351 | 2 | [Opportunista](../abilita/opportunista.md) 2 | Deviljho: Scaglia ×49<br>Deviljho: Zanna ×20<br>Minerale di carbalite ×16 | 68.470 |
-| T4 | 430 | 2 | [Furia](../abilita/furia.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Deviljho: Scaglia ×103<br>Deviljho: Zanna ×53<br>Deviljho: Gemma ×10<br>Minerale di carbalite ×35 | 109.110 |
-| T5 | 542 | 3 | [Furia](../abilita/furia.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Deviljho: Scaglia ×300<br>Deviljho: Zanna ×180<br>Deviljho: Gemma ×40<br>Minerale di carbalite ×120 | 228.620 |
+| T4 | 452 | 2 | [Furia](../abilita/furia.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Deviljho: Scaglia ×103<br>Deviljho: Zanna ×53<br>Deviljho: Gemma ×10<br>Minerale di carbalite ×35 | 109.110 |
+| T5 | 569 | 3 | [Furia](../abilita/furia.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Deviljho: Scaglia ×300<br>Deviljho: Zanna ×180<br>Deviljho: Gemma ×40<br>Minerale di carbalite ×120 | 228.620 |
 
 ## Spira Deviljho
 
@@ -64,8 +64,8 @@
 | T1 | 88 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Deviljho: Scaglia ×10 | 4.860 |
 | T2 | 241 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Deviljho: Scaglia ×18<br>Deviljho: Zanna ×4 | 24.760 |
 | T3 | 351 | 1 | [Difesa su](../abilita/difesa-su.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Deviljho: Scaglia ×49<br>Deviljho: Zanna ×20<br>Minerale di carbalite ×16 | 68.470 |
-| T4 | 430 | 2 | [Difesa su](../abilita/difesa-su.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Deviljho: Scaglia ×103<br>Deviljho: Zanna ×53<br>Deviljho: Gemma ×10<br>Minerale di carbalite ×35 | 109.110 |
-| T5 | 542 | 2 | [Difesa su](../abilita/difesa-su.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | Deviljho: Scaglia ×300<br>Deviljho: Zanna ×180<br>Deviljho: Gemma ×40<br>Minerale di carbalite ×120 | 228.620 |
+| T4 | 452 | 2 | [Difesa su](../abilita/difesa-su.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Deviljho: Scaglia ×103<br>Deviljho: Zanna ×53<br>Deviljho: Gemma ×10<br>Minerale di carbalite ×35 | 109.110 |
+| T5 | 569 | 2 | [Difesa su](../abilita/difesa-su.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | Deviljho: Scaglia ×300<br>Deviljho: Zanna ×180<br>Deviljho: Gemma ×40<br>Minerale di carbalite ×120 | 228.620 |
 
 ## Schinieri Deviljho
 
@@ -74,8 +74,8 @@
 | T1 | 88 | 1 | [Guardia](../abilita/guardia.md) 1 | Deviljho: Scaglia ×10 | 4.860 |
 | T2 | 241 | 1 | [Guardia](../abilita/guardia.md) 2 | Deviljho: Scaglia ×18<br>Deviljho: Zanna ×4 | 24.760 |
 | T3 | 351 | 2 | [Guardia](../abilita/guardia.md) 2 | Deviljho: Scaglia ×49<br>Deviljho: Zanna ×20<br>Minerale di carbalite ×16 | 68.470 |
-| T4 | 430 | 2 | [Guardia](../abilita/guardia.md) 3 | Deviljho: Scaglia ×103<br>Deviljho: Zanna ×53<br>Deviljho: Gemma ×10<br>Minerale di carbalite ×35 | 109.110 |
-| T5 | 542 | 2 | [Guardia](../abilita/guardia.md) 3<br>[Medicina](../abilita/medicina.md) 1 | Deviljho: Scaglia ×300<br>Deviljho: Zanna ×180<br>Deviljho: Gemma ×40<br>Minerale di carbalite ×120 | 228.620 |
+| T4 | 452 | 2 | [Guardia](../abilita/guardia.md) 3 | Deviljho: Scaglia ×103<br>Deviljho: Zanna ×53<br>Deviljho: Gemma ×10<br>Minerale di carbalite ×35 | 109.110 |
+| T5 | 569 | 2 | [Guardia](../abilita/guardia.md) 3<br>[Medicina](../abilita/medicina.md) 1 | Deviljho: Scaglia ×300<br>Deviljho: Zanna ×180<br>Deviljho: Gemma ×40<br>Minerale di carbalite ×120 | 228.620 |
 
 ## Vedi anche
 

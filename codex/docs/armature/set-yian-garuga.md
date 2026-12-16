@@ -10,7 +10,7 @@
 | Tipo | mostro grande |
 | Mostro | [Yian Garuga](../mostri/038-yian-garuga.md) (grado 38) |
 | Pezzi | 5 |
-| Difesa al T5 | 2.675 |
+| Difesa al T5 | 2.810 |
 | Slot al T5 | 9 |
 | Essenza | [Essenza del Garuga](../abilita/essenza-del-garuga.md) |
 
@@ -36,8 +36,8 @@
 | T1 | 44 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Yian Garuga: Scaglia ×10 | 1.660 |
 | T2 | 210 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Yian Garuga: Scaglia ×18<br>Yian Garuga: Orecchio ×4 | 19.420 |
 | T3 | 328 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Yian Garuga: Scaglia ×49<br>Yian Garuga: Orecchio ×20<br>Minerale di machalite ×16 | 59.680 |
-| T4 | 413 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3 | Yian Garuga: Scaglia ×103<br>Yian Garuga: Orecchio ×53<br>Yian Garuga: Gemma ×10<br>Minerale di machalite ×35 | 99.130 |
-| T5 | 535 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Medicina](../abilita/medicina.md) 2 | Yian Garuga: Scaglia ×300<br>Yian Garuga: Orecchio ×180<br>Yian Garuga: Gemma ×40<br>Minerale di machalite ×120 | 216.470 |
+| T4 | 434 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3 | Yian Garuga: Scaglia ×103<br>Yian Garuga: Orecchio ×53<br>Yian Garuga: Gemma ×10<br>Minerale di machalite ×35 | 99.130 |
+| T5 | 562 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Medicina](../abilita/medicina.md) 2 | Yian Garuga: Scaglia ×300<br>Yian Garuga: Orecchio ×180<br>Yian Garuga: Gemma ×40<br>Minerale di machalite ×120 | 216.470 |
 
 ## Cotta Yian Garuga
 
@@ -46,8 +46,8 @@
 | T1 | 44 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Yian Garuga: Scaglia ×10 | 1.660 |
 | T2 | 210 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Yian Garuga: Scaglia ×18<br>Yian Garuga: Orecchio ×4 | 19.420 |
 | T3 | 328 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Indebolito](../abilita/indebolito.md) 1 | Yian Garuga: Scaglia ×49<br>Yian Garuga: Orecchio ×20<br>Minerale di machalite ×16 | 59.680 |
-| T4 | 413 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | Yian Garuga: Scaglia ×103<br>Yian Garuga: Orecchio ×53<br>Yian Garuga: Gemma ×10<br>Minerale di machalite ×35 | 99.130 |
-| T5 | 535 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | Yian Garuga: Scaglia ×300<br>Yian Garuga: Orecchio ×180<br>Yian Garuga: Gemma ×40<br>Minerale di machalite ×120 | 216.470 |
+| T4 | 434 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | Yian Garuga: Scaglia ×103<br>Yian Garuga: Orecchio ×53<br>Yian Garuga: Gemma ×10<br>Minerale di machalite ×35 | 99.130 |
+| T5 | 562 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | Yian Garuga: Scaglia ×300<br>Yian Garuga: Orecchio ×180<br>Yian Garuga: Gemma ×40<br>Minerale di machalite ×120 | 216.470 |
 
 ## Bracciali Yian Garuga
 
@@ -56,8 +56,8 @@
 | T1 | 44 | — | [Status up](../abilita/status-up.md) 1 | Yian Garuga: Scaglia ×10 | 1.660 |
 | T2 | 210 | 1 | [Status up](../abilita/status-up.md) 1 | Yian Garuga: Scaglia ×18<br>Yian Garuga: Orecchio ×4 | 19.420 |
 | T3 | 328 | 1 | [Status up](../abilita/status-up.md) 2 | Yian Garuga: Scaglia ×49<br>Yian Garuga: Orecchio ×20<br>Minerale di machalite ×16 | 59.680 |
-| T4 | 413 | 1 | [Status up](../abilita/status-up.md) 2<br>[Incessante](../abilita/incessante.md) 1 | Yian Garuga: Scaglia ×103<br>Yian Garuga: Orecchio ×53<br>Yian Garuga: Gemma ×10<br>Minerale di machalite ×35 | 99.130 |
-| T5 | 535 | 2 | [Status up](../abilita/status-up.md) 2<br>[Incessante](../abilita/incessante.md) 1 | Yian Garuga: Scaglia ×300<br>Yian Garuga: Orecchio ×180<br>Yian Garuga: Gemma ×40<br>Minerale di machalite ×120 | 216.470 |
+| T4 | 434 | 1 | [Status up](../abilita/status-up.md) 2<br>[Incessante](../abilita/incessante.md) 1 | Yian Garuga: Scaglia ×103<br>Yian Garuga: Orecchio ×53<br>Yian Garuga: Gemma ×10<br>Minerale di machalite ×35 | 99.130 |
+| T5 | 562 | 2 | [Status up](../abilita/status-up.md) 2<br>[Incessante](../abilita/incessante.md) 1 | Yian Garuga: Scaglia ×300<br>Yian Garuga: Orecchio ×180<br>Yian Garuga: Gemma ×40<br>Minerale di machalite ×120 | 216.470 |
 
 ## Spira Yian Garuga
 
@@ -66,8 +66,8 @@
 | T1 | 44 | — | [Punto debole](../abilita/punto-debole.md) 1 | Yian Garuga: Scaglia ×10 | 1.660 |
 | T2 | 210 | — | [Punto debole](../abilita/punto-debole.md) 1 | Yian Garuga: Scaglia ×18<br>Yian Garuga: Orecchio ×4 | 19.420 |
 | T3 | 328 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Yian Garuga: Scaglia ×49<br>Yian Garuga: Orecchio ×20<br>Minerale di machalite ×16 | 59.680 |
-| T4 | 413 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Yian Garuga: Scaglia ×103<br>Yian Garuga: Orecchio ×53<br>Yian Garuga: Gemma ×10<br>Minerale di machalite ×35 | 99.130 |
-| T5 | 535 | 1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Yian Garuga: Scaglia ×300<br>Yian Garuga: Orecchio ×180<br>Yian Garuga: Gemma ×40<br>Minerale di machalite ×120 | 216.470 |
+| T4 | 434 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Yian Garuga: Scaglia ×103<br>Yian Garuga: Orecchio ×53<br>Yian Garuga: Gemma ×10<br>Minerale di machalite ×35 | 99.130 |
+| T5 | 562 | 1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Yian Garuga: Scaglia ×300<br>Yian Garuga: Orecchio ×180<br>Yian Garuga: Gemma ×40<br>Minerale di machalite ×120 | 216.470 |
 
 ## Schinieri Yian Garuga
 
@@ -76,8 +76,8 @@
 | T1 | 44 | — | [Opportunista](../abilita/opportunista.md) 1 | Yian Garuga: Scaglia ×10 | 1.660 |
 | T2 | 210 | — | [Opportunista](../abilita/opportunista.md) 2 | Yian Garuga: Scaglia ×18<br>Yian Garuga: Orecchio ×4 | 19.420 |
 | T3 | 328 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Yian Garuga: Scaglia ×49<br>Yian Garuga: Orecchio ×20<br>Minerale di machalite ×16 | 59.680 |
-| T4 | 413 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Yian Garuga: Scaglia ×103<br>Yian Garuga: Orecchio ×53<br>Yian Garuga: Gemma ×10<br>Minerale di machalite ×35 | 99.130 |
-| T5 | 535 | 2 | [Opportunista](../abilita/opportunista.md) 3 | Yian Garuga: Scaglia ×300<br>Yian Garuga: Orecchio ×180<br>Yian Garuga: Gemma ×40<br>Minerale di machalite ×120 | 216.470 |
+| T4 | 434 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Yian Garuga: Scaglia ×103<br>Yian Garuga: Orecchio ×53<br>Yian Garuga: Gemma ×10<br>Minerale di machalite ×35 | 99.130 |
+| T5 | 562 | 2 | [Opportunista](../abilita/opportunista.md) 3 | Yian Garuga: Scaglia ×300<br>Yian Garuga: Orecchio ×180<br>Yian Garuga: Gemma ×40<br>Minerale di machalite ×120 | 216.470 |
 
 ## Vedi anche
 

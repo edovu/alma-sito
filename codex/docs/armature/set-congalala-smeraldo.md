@@ -10,7 +10,7 @@
 | Tipo | mostro grande |
 | Mostro | [Congalala smeraldo](../mostri/071-congalala-smeraldo.md) (grado 71) |
 | Pezzi | 5 |
-| Difesa al T5 | 2.700 |
+| Difesa al T5 | 2.835 |
 | Slot al T5 | 13 |
 
 </div>
@@ -26,8 +26,8 @@
 | T1 | 76 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 1 | Congalala smeraldo: Pelliccia ×10 | 3.820 |
 | T2 | 232 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | Congalala smeraldo: Pelliccia ×18<br>Congalala smeraldo: Artiglio ×4 | 23.130 |
 | T3 | 344 | 2 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Colpo disarmato](../abilita/colpo-disarmato.md) 1 | Congalala smeraldo: Pelliccia ×49<br>Congalala smeraldo: Artiglio ×20<br>Minerale di carbalite ×16 | 65.820 |
-| T4 | 425 | 2 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Congalala smeraldo: Pelliccia ×103<br>Congalala smeraldo: Artiglio ×53<br>Congalala smeraldo: Gemma ×10<br>Minerale di carbalite ×35 | 106.110 |
-| T5 | 540 | 3 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Congalala smeraldo: Pelliccia ×300<br>Congalala smeraldo: Artiglio ×180<br>Congalala smeraldo: Gemma ×40<br>Minerale di carbalite ×120 | 224.980 |
+| T4 | 446 | 2 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Congalala smeraldo: Pelliccia ×103<br>Congalala smeraldo: Artiglio ×53<br>Congalala smeraldo: Gemma ×10<br>Minerale di carbalite ×35 | 106.110 |
+| T5 | 567 | 3 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Congalala smeraldo: Pelliccia ×300<br>Congalala smeraldo: Artiglio ×180<br>Congalala smeraldo: Gemma ×40<br>Minerale di carbalite ×120 | 224.980 |
 
 ## Cotta Congalala smeraldo
 
@@ -36,8 +36,8 @@
 | T1 | 76 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Congalala smeraldo: Pelliccia ×10 | 3.820 |
 | T2 | 232 | 2 | [Opportunista](../abilita/opportunista.md) 2 | Congalala smeraldo: Pelliccia ×18<br>Congalala smeraldo: Artiglio ×4 | 23.130 |
 | T3 | 344 | 2 | [Opportunista](../abilita/opportunista.md) 2 | Congalala smeraldo: Pelliccia ×49<br>Congalala smeraldo: Artiglio ×20<br>Minerale di carbalite ×16 | 65.820 |
-| T4 | 425 | 3 | [Opportunista](../abilita/opportunista.md) 2<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Congalala smeraldo: Pelliccia ×103<br>Congalala smeraldo: Artiglio ×53<br>Congalala smeraldo: Gemma ×10<br>Minerale di carbalite ×35 | 106.110 |
-| T5 | 540 | 3 | [Opportunista](../abilita/opportunista.md) 3<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Congalala smeraldo: Pelliccia ×300<br>Congalala smeraldo: Artiglio ×180<br>Congalala smeraldo: Gemma ×40<br>Minerale di carbalite ×120 | 224.980 |
+| T4 | 446 | 3 | [Opportunista](../abilita/opportunista.md) 2<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Congalala smeraldo: Pelliccia ×103<br>Congalala smeraldo: Artiglio ×53<br>Congalala smeraldo: Gemma ×10<br>Minerale di carbalite ×35 | 106.110 |
+| T5 | 567 | 3 | [Opportunista](../abilita/opportunista.md) 3<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Congalala smeraldo: Pelliccia ×300<br>Congalala smeraldo: Artiglio ×180<br>Congalala smeraldo: Gemma ×40<br>Minerale di carbalite ×120 | 224.980 |
 
 ## Bracciali Congalala smeraldo
 
@@ -46,8 +46,8 @@
 | T1 | 76 | 1 | [Medicina](../abilita/medicina.md) 1 | Congalala smeraldo: Pelliccia ×10 | 3.820 |
 | T2 | 232 | 1 | [Medicina](../abilita/medicina.md) 1 | Congalala smeraldo: Pelliccia ×18<br>Congalala smeraldo: Artiglio ×4 | 23.130 |
 | T3 | 344 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Congalala smeraldo: Pelliccia ×49<br>Congalala smeraldo: Artiglio ×20<br>Minerale di carbalite ×16 | 65.820 |
-| T4 | 425 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Congalala smeraldo: Pelliccia ×103<br>Congalala smeraldo: Artiglio ×53<br>Congalala smeraldo: Gemma ×10<br>Minerale di carbalite ×35 | 106.110 |
-| T5 | 540 | 3 | [Medicina](../abilita/medicina.md) 2<br>[Evasione](../abilita/evasione.md) 2 | Congalala smeraldo: Pelliccia ×300<br>Congalala smeraldo: Artiglio ×180<br>Congalala smeraldo: Gemma ×40<br>Minerale di carbalite ×120 | 224.980 |
+| T4 | 446 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Congalala smeraldo: Pelliccia ×103<br>Congalala smeraldo: Artiglio ×53<br>Congalala smeraldo: Gemma ×10<br>Minerale di carbalite ×35 | 106.110 |
+| T5 | 567 | 3 | [Medicina](../abilita/medicina.md) 2<br>[Evasione](../abilita/evasione.md) 2 | Congalala smeraldo: Pelliccia ×300<br>Congalala smeraldo: Artiglio ×180<br>Congalala smeraldo: Gemma ×40<br>Minerale di carbalite ×120 | 224.980 |
 
 ## Spira Congalala smeraldo
 
@@ -56,8 +56,8 @@
 | T1 | 76 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 1 | Congalala smeraldo: Pelliccia ×10 | 3.820 |
 | T2 | 232 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | Congalala smeraldo: Pelliccia ×18<br>Congalala smeraldo: Artiglio ×4 | 23.130 |
 | T3 | 344 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Congalala smeraldo: Pelliccia ×49<br>Congalala smeraldo: Artiglio ×20<br>Minerale di carbalite ×16 | 65.820 |
-| T4 | 425 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Congalala smeraldo: Pelliccia ×103<br>Congalala smeraldo: Artiglio ×53<br>Congalala smeraldo: Gemma ×10<br>Minerale di carbalite ×35 | 106.110 |
-| T5 | 540 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 3<br>[Vita su](../abilita/vita-su.md) 2 | Congalala smeraldo: Pelliccia ×300<br>Congalala smeraldo: Artiglio ×180<br>Congalala smeraldo: Gemma ×40<br>Minerale di carbalite ×120 | 224.980 |
+| T4 | 446 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Congalala smeraldo: Pelliccia ×103<br>Congalala smeraldo: Artiglio ×53<br>Congalala smeraldo: Gemma ×10<br>Minerale di carbalite ×35 | 106.110 |
+| T5 | 567 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 3<br>[Vita su](../abilita/vita-su.md) 2 | Congalala smeraldo: Pelliccia ×300<br>Congalala smeraldo: Artiglio ×180<br>Congalala smeraldo: Gemma ×40<br>Minerale di carbalite ×120 | 224.980 |
 
 ## Schinieri Congalala smeraldo
 
@@ -66,8 +66,8 @@
 | T1 | 76 | 1 | [Status up](../abilita/status-up.md) 1 | Congalala smeraldo: Pelliccia ×10 | 3.820 |
 | T2 | 232 | 1 | [Status up](../abilita/status-up.md) 2 | Congalala smeraldo: Pelliccia ×18<br>Congalala smeraldo: Artiglio ×4 | 23.130 |
 | T3 | 344 | 2 | [Status up](../abilita/status-up.md) 2 | Congalala smeraldo: Pelliccia ×49<br>Congalala smeraldo: Artiglio ×20<br>Minerale di carbalite ×16 | 65.820 |
-| T4 | 425 | 2 | [Status up](../abilita/status-up.md) 3 | Congalala smeraldo: Pelliccia ×103<br>Congalala smeraldo: Artiglio ×53<br>Congalala smeraldo: Gemma ×10<br>Minerale di carbalite ×35 | 106.110 |
-| T5 | 540 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Congalala smeraldo: Pelliccia ×300<br>Congalala smeraldo: Artiglio ×180<br>Congalala smeraldo: Gemma ×40<br>Minerale di carbalite ×120 | 224.980 |
+| T4 | 446 | 2 | [Status up](../abilita/status-up.md) 3 | Congalala smeraldo: Pelliccia ×103<br>Congalala smeraldo: Artiglio ×53<br>Congalala smeraldo: Gemma ×10<br>Minerale di carbalite ×35 | 106.110 |
+| T5 | 567 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Congalala smeraldo: Pelliccia ×300<br>Congalala smeraldo: Artiglio ×180<br>Congalala smeraldo: Gemma ×40<br>Minerale di carbalite ×120 | 224.980 |
 
 ## Vedi anche
 

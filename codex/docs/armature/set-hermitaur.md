@@ -10,7 +10,7 @@
 | Tipo | mostro piccolo |
 | Mostro | [Hermitaur](../mostri/008-hermitaur.md) (grado 8) |
 | Pezzi | 5 |
-| Difesa al T5 | 2.650 |
+| Difesa al T5 | 2.780 |
 | Slot al T5 | 5 |
 
 </div>
@@ -26,8 +26,8 @@
 | T1 | 9 | — | [Vita su](../abilita/vita-su.md) 1 | Hermitaur: Corazza ×10 | 230 |
 | T2 | 188 | — | [Vita su](../abilita/vita-su.md) 2 | Hermitaur: Corazza ×18<br>Hermitaur: Artiglio ×4 | 16.190 |
 | T3 | 313 | 1 | [Vita su](../abilita/vita-su.md) 2 | Hermitaur: Corazza ×49<br>Hermitaur: Artiglio ×20<br>Minerale di ferro ×16 | 54.230 |
-| T4 | 402 | 1 | [Vita su](../abilita/vita-su.md) 3 | Hermitaur: Corazza ×103<br>Hermitaur: Artiglio ×53<br>Hermitaur: Chela ×10<br>Minerale di ferro ×35 | 92.890 |
-| T5 | 530 | 1 | [Vita su](../abilita/vita-su.md) 3 | Hermitaur: Corazza ×300<br>Hermitaur: Artiglio ×180<br>Hermitaur: Chela ×40<br>Minerale di ferro ×120 | 208.800 |
+| T4 | 422 | 1 | [Vita su](../abilita/vita-su.md) 3 | Hermitaur: Corazza ×103<br>Hermitaur: Artiglio ×53<br>Hermitaur: Chela ×10<br>Minerale di ferro ×35 | 92.890 |
+| T5 | 556 | 1 | [Vita su](../abilita/vita-su.md) 3 | Hermitaur: Corazza ×300<br>Hermitaur: Artiglio ×180<br>Hermitaur: Chela ×40<br>Minerale di ferro ×120 | 208.800 |
 
 ## Cotta Hermitaur
 
@@ -36,8 +36,8 @@
 | T1 | 9 | — | [Difesa su](../abilita/difesa-su.md) 1 | Hermitaur: Corazza ×10 | 230 |
 | T2 | 188 | — | [Difesa su](../abilita/difesa-su.md) 2 | Hermitaur: Corazza ×18<br>Hermitaur: Artiglio ×4 | 16.190 |
 | T3 | 313 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | Hermitaur: Corazza ×49<br>Hermitaur: Artiglio ×20<br>Minerale di ferro ×16 | 54.230 |
-| T4 | 402 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | Hermitaur: Corazza ×103<br>Hermitaur: Artiglio ×53<br>Hermitaur: Chela ×10<br>Minerale di ferro ×35 | 92.890 |
-| T5 | 530 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | Hermitaur: Corazza ×300<br>Hermitaur: Artiglio ×180<br>Hermitaur: Chela ×40<br>Minerale di ferro ×120 | 208.800 |
+| T4 | 422 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | Hermitaur: Corazza ×103<br>Hermitaur: Artiglio ×53<br>Hermitaur: Chela ×10<br>Minerale di ferro ×35 | 92.890 |
+| T5 | 556 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | Hermitaur: Corazza ×300<br>Hermitaur: Artiglio ×180<br>Hermitaur: Chela ×40<br>Minerale di ferro ×120 | 208.800 |
 
 ## Bracciali Hermitaur
 
@@ -46,8 +46,8 @@
 | T1 | 9 | — | [Guardia](../abilita/guardia.md) 1 | Hermitaur: Corazza ×10 | 230 |
 | T2 | 188 | — | [Guardia](../abilita/guardia.md) 2 | Hermitaur: Corazza ×18<br>Hermitaur: Artiglio ×4 | 16.190 |
 | T3 | 313 | 1 | [Guardia](../abilita/guardia.md) 2 | Hermitaur: Corazza ×49<br>Hermitaur: Artiglio ×20<br>Minerale di ferro ×16 | 54.230 |
-| T4 | 402 | 1 | [Guardia](../abilita/guardia.md) 3 | Hermitaur: Corazza ×103<br>Hermitaur: Artiglio ×53<br>Hermitaur: Chela ×10<br>Minerale di ferro ×35 | 92.890 |
-| T5 | 530 | 1 | [Guardia](../abilita/guardia.md) 3 | Hermitaur: Corazza ×300<br>Hermitaur: Artiglio ×180<br>Hermitaur: Chela ×40<br>Minerale di ferro ×120 | 208.800 |
+| T4 | 422 | 1 | [Guardia](../abilita/guardia.md) 3 | Hermitaur: Corazza ×103<br>Hermitaur: Artiglio ×53<br>Hermitaur: Chela ×10<br>Minerale di ferro ×35 | 92.890 |
+| T5 | 556 | 1 | [Guardia](../abilita/guardia.md) 3 | Hermitaur: Corazza ×300<br>Hermitaur: Artiglio ×180<br>Hermitaur: Chela ×40<br>Minerale di ferro ×120 | 208.800 |
 
 ## Spira Hermitaur
 
@@ -56,8 +56,8 @@
 | T1 | 9 | — | [Recupero](../abilita/recupero.md) 1 | Hermitaur: Corazza ×10 | 230 |
 | T2 | 188 | — | [Recupero](../abilita/recupero.md) 2 | Hermitaur: Corazza ×18<br>Hermitaur: Artiglio ×4 | 16.190 |
 | T3 | 313 | 1 | [Recupero](../abilita/recupero.md) 2 | Hermitaur: Corazza ×49<br>Hermitaur: Artiglio ×20<br>Minerale di ferro ×16 | 54.230 |
-| T4 | 402 | 1 | [Recupero](../abilita/recupero.md) 3 | Hermitaur: Corazza ×103<br>Hermitaur: Artiglio ×53<br>Hermitaur: Chela ×10<br>Minerale di ferro ×35 | 92.890 |
-| T5 | 530 | 1 | [Recupero](../abilita/recupero.md) 3 | Hermitaur: Corazza ×300<br>Hermitaur: Artiglio ×180<br>Hermitaur: Chela ×40<br>Minerale di ferro ×120 | 208.800 |
+| T4 | 422 | 1 | [Recupero](../abilita/recupero.md) 3 | Hermitaur: Corazza ×103<br>Hermitaur: Artiglio ×53<br>Hermitaur: Chela ×10<br>Minerale di ferro ×35 | 92.890 |
+| T5 | 556 | 1 | [Recupero](../abilita/recupero.md) 3 | Hermitaur: Corazza ×300<br>Hermitaur: Artiglio ×180<br>Hermitaur: Chela ×40<br>Minerale di ferro ×120 | 208.800 |
 
 ## Schinieri Hermitaur
 
@@ -66,8 +66,8 @@
 | T1 | 9 | — | [Adrenalina](../abilita/adrenalina.md) 1 | Hermitaur: Corazza ×10 | 230 |
 | T2 | 188 | — | [Adrenalina](../abilita/adrenalina.md) 2 | Hermitaur: Corazza ×18<br>Hermitaur: Artiglio ×4 | 16.190 |
 | T3 | 313 | 1 | [Adrenalina](../abilita/adrenalina.md) 2 | Hermitaur: Corazza ×49<br>Hermitaur: Artiglio ×20<br>Minerale di ferro ×16 | 54.230 |
-| T4 | 402 | 1 | [Adrenalina](../abilita/adrenalina.md) 3 | Hermitaur: Corazza ×103<br>Hermitaur: Artiglio ×53<br>Hermitaur: Chela ×10<br>Minerale di ferro ×35 | 92.890 |
-| T5 | 530 | 1 | [Adrenalina](../abilita/adrenalina.md) 3 | Hermitaur: Corazza ×300<br>Hermitaur: Artiglio ×180<br>Hermitaur: Chela ×40<br>Minerale di ferro ×120 | 208.800 |
+| T4 | 422 | 1 | [Adrenalina](../abilita/adrenalina.md) 3 | Hermitaur: Corazza ×103<br>Hermitaur: Artiglio ×53<br>Hermitaur: Chela ×10<br>Minerale di ferro ×35 | 92.890 |
+| T5 | 556 | 1 | [Adrenalina](../abilita/adrenalina.md) 3 | Hermitaur: Corazza ×300<br>Hermitaur: Artiglio ×180<br>Hermitaur: Chela ×40<br>Minerale di ferro ×120 | 208.800 |
 
 ## Vedi anche
 

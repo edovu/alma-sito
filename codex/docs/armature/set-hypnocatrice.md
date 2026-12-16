@@ -10,7 +10,7 @@
 | Tipo | mostro grande |
 | Mostro | [Hypnocatrice](../mostri/030-hypnocatrice.md) (grado 30) |
 | Pezzi | 5 |
-| Difesa al T5 | 2.670 |
+| Difesa al T5 | 2.805 |
 | Slot al T5 | 9 |
 
 </div>
@@ -26,8 +26,8 @@
 | T1 | 37 | — | [Guardia](../abilita/guardia.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
 | T2 | 204 | 1 | [Guardia](../abilita/guardia.md) 1 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
 | T3 | 324 | 1 | [Guardia](../abilita/guardia.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Hypnocatrice: Becco ×49<br>Hypnocatrice: Piuma ×20<br>Minerale di machalite ×16 | 58.210 |
-| T4 | 411 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Hypnocatrice: Becco ×103<br>Hypnocatrice: Piuma ×53<br>Hypnocatrice: Gemma ×10<br>Minerale di machalite ×35 | 97.460 |
-| T5 | 534 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Hypnocatrice: Becco ×300<br>Hypnocatrice: Piuma ×180<br>Hypnocatrice: Gemma ×40<br>Minerale di machalite ×120 | 214.410 |
+| T4 | 432 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Hypnocatrice: Becco ×103<br>Hypnocatrice: Piuma ×53<br>Hypnocatrice: Gemma ×10<br>Minerale di machalite ×35 | 97.460 |
+| T5 | 561 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Hypnocatrice: Becco ×300<br>Hypnocatrice: Piuma ×180<br>Hypnocatrice: Gemma ×40<br>Minerale di machalite ×120 | 214.410 |
 
 ## Cotta Hypnocatrice
 
@@ -36,8 +36,8 @@
 | T1 | 37 | 1 | [Evasione](../abilita/evasione.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
 | T2 | 204 | 1 | [Evasione](../abilita/evasione.md) 2 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
 | T3 | 324 | 1 | [Evasione](../abilita/evasione.md) 2 | Hypnocatrice: Becco ×49<br>Hypnocatrice: Piuma ×20<br>Minerale di machalite ×16 | 58.210 |
-| T4 | 411 | 2 | [Evasione](../abilita/evasione.md) 2 | Hypnocatrice: Becco ×103<br>Hypnocatrice: Piuma ×53<br>Hypnocatrice: Gemma ×10<br>Minerale di machalite ×35 | 97.460 |
-| T5 | 534 | 2 | [Evasione](../abilita/evasione.md) 3 | Hypnocatrice: Becco ×300<br>Hypnocatrice: Piuma ×180<br>Hypnocatrice: Gemma ×40<br>Minerale di machalite ×120 | 214.410 |
+| T4 | 432 | 2 | [Evasione](../abilita/evasione.md) 2 | Hypnocatrice: Becco ×103<br>Hypnocatrice: Piuma ×53<br>Hypnocatrice: Gemma ×10<br>Minerale di machalite ×35 | 97.460 |
+| T5 | 561 | 2 | [Evasione](../abilita/evasione.md) 3 | Hypnocatrice: Becco ×300<br>Hypnocatrice: Piuma ×180<br>Hypnocatrice: Gemma ×40<br>Minerale di machalite ×120 | 214.410 |
 
 ## Bracciali Hypnocatrice
 
@@ -46,8 +46,8 @@
 | T1 | 37 | — | [Medicina](../abilita/medicina.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
 | T2 | 204 | 1 | [Medicina](../abilita/medicina.md) 1 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
 | T3 | 324 | 1 | [Medicina](../abilita/medicina.md) 2 | Hypnocatrice: Becco ×49<br>Hypnocatrice: Piuma ×20<br>Minerale di machalite ×16 | 58.210 |
-| T4 | 411 | 1 | [Medicina](../abilita/medicina.md) 2 | Hypnocatrice: Becco ×103<br>Hypnocatrice: Piuma ×53<br>Hypnocatrice: Gemma ×10<br>Minerale di machalite ×35 | 97.460 |
-| T5 | 534 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Hypnocatrice: Becco ×300<br>Hypnocatrice: Piuma ×180<br>Hypnocatrice: Gemma ×40<br>Minerale di machalite ×120 | 214.410 |
+| T4 | 432 | 1 | [Medicina](../abilita/medicina.md) 2 | Hypnocatrice: Becco ×103<br>Hypnocatrice: Piuma ×53<br>Hypnocatrice: Gemma ×10<br>Minerale di machalite ×35 | 97.460 |
+| T5 | 561 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Hypnocatrice: Becco ×300<br>Hypnocatrice: Piuma ×180<br>Hypnocatrice: Gemma ×40<br>Minerale di machalite ×120 | 214.410 |
 
 ## Spira Hypnocatrice
 
@@ -56,8 +56,8 @@
 | T1 | 37 | — | [Schivata critica](../abilita/schivata-critica.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
 | T2 | 204 | — | [Schivata critica](../abilita/schivata-critica.md) 1 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
 | T3 | 324 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2 | Hypnocatrice: Becco ×49<br>Hypnocatrice: Piuma ×20<br>Minerale di machalite ×16 | 58.210 |
-| T4 | 411 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Hypnocatrice: Becco ×103<br>Hypnocatrice: Piuma ×53<br>Hypnocatrice: Gemma ×10<br>Minerale di machalite ×35 | 97.460 |
-| T5 | 534 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Hypnocatrice: Becco ×300<br>Hypnocatrice: Piuma ×180<br>Hypnocatrice: Gemma ×40<br>Minerale di machalite ×120 | 214.410 |
+| T4 | 432 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Hypnocatrice: Becco ×103<br>Hypnocatrice: Piuma ×53<br>Hypnocatrice: Gemma ×10<br>Minerale di machalite ×35 | 97.460 |
+| T5 | 561 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Hypnocatrice: Becco ×300<br>Hypnocatrice: Piuma ×180<br>Hypnocatrice: Gemma ×40<br>Minerale di machalite ×120 | 214.410 |
 
 ## Schinieri Hypnocatrice
 
@@ -66,8 +66,8 @@
 | T1 | 37 | — | [Status up](../abilita/status-up.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
 | T2 | 204 | — | [Status up](../abilita/status-up.md) 2 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
 | T3 | 324 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Hypnocatrice: Becco ×49<br>Hypnocatrice: Piuma ×20<br>Minerale di machalite ×16 | 58.210 |
-| T4 | 411 | 1 | [Status up](../abilita/status-up.md) 3 | Hypnocatrice: Becco ×103<br>Hypnocatrice: Piuma ×53<br>Hypnocatrice: Gemma ×10<br>Minerale di machalite ×35 | 97.460 |
-| T5 | 534 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Hypnocatrice: Becco ×300<br>Hypnocatrice: Piuma ×180<br>Hypnocatrice: Gemma ×40<br>Minerale di machalite ×120 | 214.410 |
+| T4 | 432 | 1 | [Status up](../abilita/status-up.md) 3 | Hypnocatrice: Becco ×103<br>Hypnocatrice: Piuma ×53<br>Hypnocatrice: Gemma ×10<br>Minerale di machalite ×35 | 97.460 |
+| T5 | 561 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Hypnocatrice: Becco ×300<br>Hypnocatrice: Piuma ×180<br>Hypnocatrice: Gemma ×40<br>Minerale di machalite ×120 | 214.410 |
 
 ## Vedi anche
 

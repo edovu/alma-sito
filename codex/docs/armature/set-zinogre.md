@@ -10,7 +10,7 @@
 | Tipo | mostro grande |
 | Mostro | [Zinogre](../mostri/063-zinogre.md) (grado 63) |
 | Pezzi | 5 |
-| Difesa al T5 | 2.695 |
+| Difesa al T5 | 2.830 |
 | Slot al T5 | 11 |
 | Essenza | [Essenza dello Zinogre](../abilita/essenza-dello-zinogre.md) |
 
@@ -34,8 +34,8 @@
 | T1 | 68 | 1 | [Ripresa](../abilita/ripresa.md) 1 | Zinogre: Artiglio ×10 | 3.250 |
 | T2 | 227 | 1 | [Ripresa](../abilita/ripresa.md) 1 | Zinogre: Artiglio ×18<br>Zinogre: Pelo ×4 | 22.220 |
 | T3 | 341 | 2 | [Ripresa](../abilita/ripresa.md) 2 | Zinogre: Artiglio ×49<br>Zinogre: Pelo ×20<br>Minerale di dragonite ×16 | 64.320 |
-| T4 | 422 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Zinogre: Artiglio ×103<br>Zinogre: Pelo ×53<br>Zinogre: Gemma ×10<br>Minerale di dragonite ×35 | 104.410 |
-| T5 | 539 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Zinogre: Artiglio ×300<br>Zinogre: Pelo ×180<br>Zinogre: Gemma ×40<br>Minerale di dragonite ×120 | 222.910 |
+| T4 | 443 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Zinogre: Artiglio ×103<br>Zinogre: Pelo ×53<br>Zinogre: Gemma ×10<br>Minerale di dragonite ×35 | 104.410 |
+| T5 | 566 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Zinogre: Artiglio ×300<br>Zinogre: Pelo ×180<br>Zinogre: Gemma ×40<br>Minerale di dragonite ×120 | 222.910 |
 
 ## Cotta Zinogre
 
@@ -44,8 +44,8 @@
 | T1 | 68 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Zinogre: Artiglio ×10 | 3.250 |
 | T2 | 227 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Zinogre: Artiglio ×18<br>Zinogre: Pelo ×4 | 22.220 |
 | T3 | 341 | 2 | [Opportunista](../abilita/opportunista.md) 2 | Zinogre: Artiglio ×49<br>Zinogre: Pelo ×20<br>Minerale di dragonite ×16 | 64.320 |
-| T4 | 422 | 2 | [Furia](../abilita/furia.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Zinogre: Artiglio ×103<br>Zinogre: Pelo ×53<br>Zinogre: Gemma ×10<br>Minerale di dragonite ×35 | 104.410 |
-| T5 | 539 | 3 | [Furia](../abilita/furia.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Zinogre: Artiglio ×300<br>Zinogre: Pelo ×180<br>Zinogre: Gemma ×40<br>Minerale di dragonite ×120 | 222.910 |
+| T4 | 443 | 2 | [Furia](../abilita/furia.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Zinogre: Artiglio ×103<br>Zinogre: Pelo ×53<br>Zinogre: Gemma ×10<br>Minerale di dragonite ×35 | 104.410 |
+| T5 | 566 | 3 | [Furia](../abilita/furia.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Zinogre: Artiglio ×300<br>Zinogre: Pelo ×180<br>Zinogre: Gemma ×40<br>Minerale di dragonite ×120 | 222.910 |
 
 ## Bracciali Zinogre
 
@@ -54,8 +54,8 @@
 | T1 | 68 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Zinogre: Artiglio ×10 | 3.250 |
 | T2 | 227 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Zinogre: Artiglio ×18<br>Zinogre: Pelo ×4 | 22.220 |
 | T3 | 341 | 1 | [Furia](../abilita/furia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Zinogre: Artiglio ×49<br>Zinogre: Pelo ×20<br>Minerale di dragonite ×16 | 64.320 |
-| T4 | 422 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Zinogre: Artiglio ×103<br>Zinogre: Pelo ×53<br>Zinogre: Gemma ×10<br>Minerale di dragonite ×35 | 104.410 |
-| T5 | 539 | 2 | [Furia](../abilita/furia.md) 1<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | Zinogre: Artiglio ×300<br>Zinogre: Pelo ×180<br>Zinogre: Gemma ×40<br>Minerale di dragonite ×120 | 222.910 |
+| T4 | 443 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Zinogre: Artiglio ×103<br>Zinogre: Pelo ×53<br>Zinogre: Gemma ×10<br>Minerale di dragonite ×35 | 104.410 |
+| T5 | 566 | 2 | [Furia](../abilita/furia.md) 1<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | Zinogre: Artiglio ×300<br>Zinogre: Pelo ×180<br>Zinogre: Gemma ×40<br>Minerale di dragonite ×120 | 222.910 |
 
 ## Spira Zinogre
 
@@ -64,8 +64,8 @@
 | T1 | 68 | — | [Incessante](../abilita/incessante.md) 1 | Zinogre: Artiglio ×10 | 3.250 |
 | T2 | 227 | 1 | [Incessante](../abilita/incessante.md) 2 | Zinogre: Artiglio ×18<br>Zinogre: Pelo ×4 | 22.220 |
 | T3 | 341 | 1 | [Incessante](../abilita/incessante.md) 2 | Zinogre: Artiglio ×49<br>Zinogre: Pelo ×20<br>Minerale di dragonite ×16 | 64.320 |
-| T4 | 422 | 1 | [Incessante](../abilita/incessante.md) 3 | Zinogre: Artiglio ×103<br>Zinogre: Pelo ×53<br>Zinogre: Gemma ×10<br>Minerale di dragonite ×35 | 104.410 |
-| T5 | 539 | 2 | [Incessante](../abilita/incessante.md) 3<br>[Stamina su](../abilita/stamina-su.md) 1 | Zinogre: Artiglio ×300<br>Zinogre: Pelo ×180<br>Zinogre: Gemma ×40<br>Minerale di dragonite ×120 | 222.910 |
+| T4 | 443 | 1 | [Incessante](../abilita/incessante.md) 3 | Zinogre: Artiglio ×103<br>Zinogre: Pelo ×53<br>Zinogre: Gemma ×10<br>Minerale di dragonite ×35 | 104.410 |
+| T5 | 566 | 2 | [Incessante](../abilita/incessante.md) 3<br>[Stamina su](../abilita/stamina-su.md) 1 | Zinogre: Artiglio ×300<br>Zinogre: Pelo ×180<br>Zinogre: Gemma ×40<br>Minerale di dragonite ×120 | 222.910 |
 
 ## Schinieri Zinogre
 
@@ -74,8 +74,8 @@
 | T1 | 68 | — | [Scherma](../abilita/scherma.md) 1 | Zinogre: Artiglio ×10 | 3.250 |
 | T2 | 227 | 1 | [Scherma](../abilita/scherma.md) 1 | Zinogre: Artiglio ×18<br>Zinogre: Pelo ×4 | 22.220 |
 | T3 | 341 | 1 | [Scherma](../abilita/scherma.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Zinogre: Artiglio ×49<br>Zinogre: Pelo ×20<br>Minerale di dragonite ×16 | 64.320 |
-| T4 | 422 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Zinogre: Artiglio ×103<br>Zinogre: Pelo ×53<br>Zinogre: Gemma ×10<br>Minerale di dragonite ×35 | 104.410 |
-| T5 | 539 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Zinogre: Artiglio ×300<br>Zinogre: Pelo ×180<br>Zinogre: Gemma ×40<br>Minerale di dragonite ×120 | 222.910 |
+| T4 | 443 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Zinogre: Artiglio ×103<br>Zinogre: Pelo ×53<br>Zinogre: Gemma ×10<br>Minerale di dragonite ×35 | 104.410 |
+| T5 | 566 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Zinogre: Artiglio ×300<br>Zinogre: Pelo ×180<br>Zinogre: Gemma ×40<br>Minerale di dragonite ×120 | 222.910 |
 
 ## Vedi anche
 

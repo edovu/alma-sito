@@ -10,7 +10,7 @@
 | Tipo | mostro grande |
 | Mostro | [Uragaan](../mostri/080-uragaan.md) (grado 80) |
 | Pezzi | 5 |
-| Difesa al T5 | 2.705 |
+| Difesa al T5 | 2.840 |
 | Slot al T5 | 13 |
 
 </div>
@@ -26,8 +26,8 @@
 | T1 | 84 | 1 | [Concentrazione](../abilita/concentrazione.md) 1 | Uragaan: Scaglia ×10 | 4.480 |
 | T2 | 238 | 2 | [Concentrazione](../abilita/concentrazione.md) 2 | Uragaan: Scaglia ×18<br>Uragaan: Mento ×4 | 24.180 |
 | T3 | 349 | 2 | [Concentrazione](../abilita/concentrazione.md) 2 | Uragaan: Scaglia ×49<br>Uragaan: Mento ×20<br>Minerale di carbalite ×16 | 67.520 |
-| T4 | 428 | 2 | [Concentrazione](../abilita/concentrazione.md) 2 | Uragaan: Scaglia ×103<br>Uragaan: Mento ×53<br>Uragaan: Gemma ×10<br>Minerale di carbalite ×35 | 108.040 |
-| T5 | 541 | 3 | [Allenato](../abilita/allenato.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Uragaan: Scaglia ×300<br>Uragaan: Mento ×180<br>Uragaan: Gemma ×40<br>Minerale di carbalite ×120 | 227.320 |
+| T4 | 449 | 2 | [Concentrazione](../abilita/concentrazione.md) 2 | Uragaan: Scaglia ×103<br>Uragaan: Mento ×53<br>Uragaan: Gemma ×10<br>Minerale di carbalite ×35 | 108.040 |
+| T5 | 568 | 3 | [Allenato](../abilita/allenato.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Uragaan: Scaglia ×300<br>Uragaan: Mento ×180<br>Uragaan: Gemma ×40<br>Minerale di carbalite ×120 | 227.320 |
 
 ## Cotta Uragaan
 
@@ -36,8 +36,8 @@
 | T1 | 84 | 1 | [Carica su](../abilita/carica-su.md) 1 | Uragaan: Scaglia ×10 | 4.480 |
 | T2 | 238 | 2 | [Carica su](../abilita/carica-su.md) 1 | Uragaan: Scaglia ×18<br>Uragaan: Mento ×4 | 24.180 |
 | T3 | 349 | 2 | [Carica su](../abilita/carica-su.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Uragaan: Scaglia ×49<br>Uragaan: Mento ×20<br>Minerale di carbalite ×16 | 67.520 |
-| T4 | 428 | 3 | [Carica su](../abilita/carica-su.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Uragaan: Scaglia ×103<br>Uragaan: Mento ×53<br>Uragaan: Gemma ×10<br>Minerale di carbalite ×35 | 108.040 |
-| T5 | 541 | 3 | [Carica su](../abilita/carica-su.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Uragaan: Scaglia ×300<br>Uragaan: Mento ×180<br>Uragaan: Gemma ×40<br>Minerale di carbalite ×120 | 227.320 |
+| T4 | 449 | 3 | [Carica su](../abilita/carica-su.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Uragaan: Scaglia ×103<br>Uragaan: Mento ×53<br>Uragaan: Gemma ×10<br>Minerale di carbalite ×35 | 108.040 |
+| T5 | 568 | 3 | [Carica su](../abilita/carica-su.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Uragaan: Scaglia ×300<br>Uragaan: Mento ×180<br>Uragaan: Gemma ×40<br>Minerale di carbalite ×120 | 227.320 |
 
 ## Bracciali Uragaan
 
@@ -46,8 +46,8 @@
 | T1 | 84 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Uragaan: Scaglia ×10 | 4.480 |
 | T2 | 238 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Uragaan: Scaglia ×18<br>Uragaan: Mento ×4 | 24.180 |
 | T3 | 349 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Uragaan: Scaglia ×49<br>Uragaan: Mento ×20<br>Minerale di carbalite ×16 | 67.520 |
-| T4 | 428 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Uragaan: Scaglia ×103<br>Uragaan: Mento ×53<br>Uragaan: Gemma ×10<br>Minerale di carbalite ×35 | 108.040 |
-| T5 | 541 | 3 | [Attacco perforante](../abilita/attacco-perforante.md) 3<br>[Guardia](../abilita/guardia.md) 2 | Uragaan: Scaglia ×300<br>Uragaan: Mento ×180<br>Uragaan: Gemma ×40<br>Minerale di carbalite ×120 | 227.320 |
+| T4 | 449 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Uragaan: Scaglia ×103<br>Uragaan: Mento ×53<br>Uragaan: Gemma ×10<br>Minerale di carbalite ×35 | 108.040 |
+| T5 | 568 | 3 | [Attacco perforante](../abilita/attacco-perforante.md) 3<br>[Guardia](../abilita/guardia.md) 2 | Uragaan: Scaglia ×300<br>Uragaan: Mento ×180<br>Uragaan: Gemma ×40<br>Minerale di carbalite ×120 | 227.320 |
 
 ## Spira Uragaan
 
@@ -56,8 +56,8 @@
 | T1 | 84 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1 | Uragaan: Scaglia ×10 | 4.480 |
 | T2 | 238 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1 | Uragaan: Scaglia ×18<br>Uragaan: Mento ×4 | 24.180 |
 | T3 | 349 | 1 | [Fomentare](../abilita/fomentare.md) 1<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Uragaan: Scaglia ×49<br>Uragaan: Mento ×20<br>Minerale di carbalite ×16 | 67.520 |
-| T4 | 428 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | Uragaan: Scaglia ×103<br>Uragaan: Mento ×53<br>Uragaan: Gemma ×10<br>Minerale di carbalite ×35 | 108.040 |
-| T5 | 541 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | Uragaan: Scaglia ×300<br>Uragaan: Mento ×180<br>Uragaan: Gemma ×40<br>Minerale di carbalite ×120 | 227.320 |
+| T4 | 449 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | Uragaan: Scaglia ×103<br>Uragaan: Mento ×53<br>Uragaan: Gemma ×10<br>Minerale di carbalite ×35 | 108.040 |
+| T5 | 568 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | Uragaan: Scaglia ×300<br>Uragaan: Mento ×180<br>Uragaan: Gemma ×40<br>Minerale di carbalite ×120 | 227.320 |
 
 ## Schinieri Uragaan
 
@@ -66,8 +66,8 @@
 | T1 | 84 | 1 | [Evasione](../abilita/evasione.md) 1 | Uragaan: Scaglia ×10 | 4.480 |
 | T2 | 238 | 1 | [Evasione](../abilita/evasione.md) 1 | Uragaan: Scaglia ×18<br>Uragaan: Mento ×4 | 24.180 |
 | T3 | 349 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Uragaan: Scaglia ×49<br>Uragaan: Mento ×20<br>Minerale di carbalite ×16 | 67.520 |
-| T4 | 428 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Uragaan: Scaglia ×103<br>Uragaan: Mento ×53<br>Uragaan: Gemma ×10<br>Minerale di carbalite ×35 | 108.040 |
-| T5 | 541 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 2 | Uragaan: Scaglia ×300<br>Uragaan: Mento ×180<br>Uragaan: Gemma ×40<br>Minerale di carbalite ×120 | 227.320 |
+| T4 | 449 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Uragaan: Scaglia ×103<br>Uragaan: Mento ×53<br>Uragaan: Gemma ×10<br>Minerale di carbalite ×35 | 108.040 |
+| T5 | 568 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 2 | Uragaan: Scaglia ×300<br>Uragaan: Mento ×180<br>Uragaan: Gemma ×40<br>Minerale di carbalite ×120 | 227.320 |
 
 ## Vedi anche
 
