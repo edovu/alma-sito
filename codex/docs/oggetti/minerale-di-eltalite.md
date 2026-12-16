@@ -1,0 +1,23 @@
+# Minerale di eltalite
+
+Minerale della **Miniera**, disponibile dal livello 270 del cacciatore.
+
+## Dove si ottiene
+
+- Consegne della [Miniera](../villaggio/miniera.md) del villaggio, dal livello 270 del cacciatore.
+- Spedizione [Santuario celeste](../spedizioni/santuario-celeste.md) (dal livello 280): 70% a viaggio, ×2–5.
+
+## A cosa serve
+
+- **Armi:** Brutale V (tutte le classi, ×70); Acqua II (tutte le classi, ×46); Fuoco II (tutte le classi, ×56)
+- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 4 ×125, [Barriere](../villaggio/barriere.md) livello 4 ×125, [Miniera](../villaggio/miniera.md) livello 4 ×125 (totale della gilda)
+
+## Mercato
+
+- **Vendi:** 780 zenny.
+
+---
+
+[Tutti gli oggetti](index.md)
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

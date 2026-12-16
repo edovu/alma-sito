@@ -1,57 +1,172 @@
 # Hornetaur
 
-<div class="infobox" markdown>
+Mostro di **grado 12** su 100. Livello consigliato: **20** al ciclo 1, **494** al ciclo 10.
 
-<p class="infobox-titolo">Hornetaur</p>
+## Drop
 
-| | |
-|---|---|
-| Grado | 12 su 100 |
-| Livello consigliato | 20 (ciclo 1) |
-| Vita al ciclo 1 | 358 |
-| Materiali | Carapace<br>Ala<br>Aculeo |
-| Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Set Hornetaur](../armature/set-hornetaur.md) |
+<p class="selettore"><label>Ciclo <select data-sel="ciclo"><option value="1" selected>Ciclo 1</option><option value="2">Ciclo 2</option><option value="3">Ciclo 3</option><option value="4">Ciclo 4</option><option value="5">Ciclo 5</option><option value="6">Ciclo 6</option><option value="7">Ciclo 7</option><option value="8">Ciclo 8</option><option value="9">Ciclo 9</option><option value="10">Ciclo 10</option></select></label></p>
+
+<div class="blocco" data-blocco="ciclo" data-v="1" markdown>
+
+<p class="blocco-titolo">Ciclo 1</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) | comune | 100% |
+| [Hornetaur: Ala](../oggetti/hornetaur-ala.md) | non comune | — |
+| [Hornetaur: Aculeo](../oggetti/hornetaur-aculeo.md) | raro | — |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (100%) | ticket sfida | 3% |
 
 </div>
 
-Il **Hornetaur** è il mostro di **grado 12** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 20; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+<div class="blocco" data-blocco="ciclo" data-v="2" markdown>
 
-## Materiali
+<p class="blocco-titolo">Ciclo 2</p>
 
-| Materiale | Rarità |
-|---|---|
-| Hornetaur: Carapace | comune |
-| Hornetaur: Ala | non comune |
-| Hornetaur: Aculeo | raro |
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) | comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Hornetaur: Ala](../oggetti/hornetaur-ala.md) | non comune | 30% |
+| [Hornetaur: Aculeo](../oggetti/hornetaur-aculeo.md) | raro | — |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 3% |
 
-## Armi che usano i suoi materiali
+</div>
 
-- **Ramo Iniziale:** [Spadone](../armi/spadone.md#iniziale), [Spada e scudo](../armi/spada-e-scudo.md#iniziale), [Duals (Doppie lame)](../armi/duals.md#iniziale), [Martello](../armi/martello.md#iniziale), [Corno da caccia](../armi/corno-da-caccia.md#iniziale), [Lancia](../armi/lancia.md#iniziale), [Spada lunga](../armi/spada-lunga.md#iniziale), [Falcione](../armi/falcione.md#iniziale), [Lama caricata](../armi/lama-caricata.md#iniziale), [Spadascia](../armi/spadascia.md#iniziale), [Lancia-fucile](../armi/lancia-fucile.md#iniziale), [Balestra leggera](../armi/balestra-leggera.md#iniziale), [Balestra pesante](../armi/balestra-pesante.md#iniziale), [Arco](../armi/arco.md#iniziale), [Tonfa](../armi/tonfa.md#iniziale)
+<div class="blocco" data-blocco="ciclo" data-v="3" markdown>
 
-## Armature
+<p class="blocco-titolo">Ciclo 3</p>
 
-[Set Hornetaur](../armature/set-hornetaur.md)
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) | comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Hornetaur: Ala](../oggetti/hornetaur-ala.md) | non comune | 60% |
+| [Hornetaur: Aculeo](../oggetti/hornetaur-aculeo.md) | raro | — |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 3% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="4" markdown>
+
+<p class="blocco-titolo">Ciclo 4</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) | comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Hornetaur: Ala](../oggetti/hornetaur-ala.md) | non comune | 100% |
+| [Hornetaur: Aculeo](../oggetti/hornetaur-aculeo.md) | raro | — |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 3% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="5" markdown>
+
+<p class="blocco-titolo">Ciclo 5</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) | comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Hornetaur: Ala](../oggetti/hornetaur-ala.md) | non comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Hornetaur: Aculeo](../oggetti/hornetaur-aculeo.md) | raro | 5% |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 3% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="6" markdown>
+
+<p class="blocco-titolo">Ciclo 6</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Hornetaur: Ala](../oggetti/hornetaur-ala.md) | non comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Hornetaur: Aculeo](../oggetti/hornetaur-aculeo.md) | raro | 30% |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 3% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="7" markdown>
+
+<p class="blocco-titolo">Ciclo 7</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Hornetaur: Ala](../oggetti/hornetaur-ala.md) | non comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Hornetaur: Aculeo](../oggetti/hornetaur-aculeo.md) | raro | 35% |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 3% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="8" markdown>
+
+<p class="blocco-titolo">Ciclo 8</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Hornetaur: Ala](../oggetti/hornetaur-ala.md) | non comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Hornetaur: Aculeo](../oggetti/hornetaur-aculeo.md) | raro | 60% |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 3% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="9" markdown>
+
+<p class="blocco-titolo">Ciclo 9</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Hornetaur: Ala](../oggetti/hornetaur-ala.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Hornetaur: Aculeo](../oggetti/hornetaur-aculeo.md) | raro | 65% |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 3% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="10" markdown>
+
+<p class="blocco-titolo">Ciclo 10</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Hornetaur: Ala](../oggetti/hornetaur-ala.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Hornetaur: Aculeo](../oggetti/hornetaur-aculeo.md) | raro | 100% |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 3% |
+
+</div>
+
+Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e regole: [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo). Chi colpisce il mostro può trovare anche un [Box di gilda](../spedizioni/index.md#box-di-gilda), in base al proprio livello.
 
 ## Statistiche per ciclo
 
-| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+| Ciclo | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|
-| 1 | 358 | 18 | 346 | 567 | 429 | 20 |
-| 2 | 13.567 | 250 | 1.463 | 10.937 | 8.894 | 161 |
-| 3 | 48.612 | 653 | 2.180 | 23.959 | 21.087 | 262 |
-| 4 | 142.301 | 1.501 | 2.662 | 37.075 | 35.554 | 335 |
-| 5 | 352.481 | 3.253 | 3.034 | 49.147 | 51.769 | 387 |
-| 6 | 673.629 | 5.852 | 3.335 | 59.509 | 69.526 | 424 |
-| 7 | 1.121.492 | 9.200 | 3.557 | 67.448 | 88.457 | 451 |
-| 8 | 1.611.575 | 13.221 | 3.756 | 72.597 | 108.505 | 470 |
-| 9 | 2.635.910 | 20.486 | 3.884 | 74.584 | 129.566 | 484 |
-| 10 | 9.067.042 | 29.946 | 4.014 | 74.596 | 151.558 | 494 |
+| 1 | 20 | 358 | 18 | 346 | 567 | 429 |
+| 2 | 161 | 13.567 | 250 | 1.463 | 10.937 | 8.894 |
+| 3 | 262 | 48.612 | 653 | 2.180 | 23.959 | 21.087 |
+| 4 | 335 | 142.301 | 1.501 | 2.662 | 37.075 | 35.554 |
+| 5 | 387 | 352.481 | 3.253 | 3.034 | 49.147 | 51.769 |
+| 6 | 424 | 673.629 | 5.852 | 3.335 | 59.509 | 69.526 |
+| 7 | 451 | 1.121.492 | 9.200 | 3.557 | 67.448 | 88.457 |
+| 8 | 470 | 1.611.575 | 13.221 | 3.756 | 72.597 | 108.505 |
+| 9 | 484 | 2.635.910 | 20.486 | 3.884 | 74.584 | 129.566 |
+| 10 | 494 | 9.067.042 | 29.946 | 4.014 | 74.596 | 151.558 |
 
-## Vedi anche
+## I suoi materiali servono per
 
-- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
-- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
+- **Armatura:** [Set Hornetaur](../armature/set-hornetaur.md)
+- **Armi, ramo Iniziale:** [Spadone](../armi/spadone.md), [Spada e scudo](../armi/spada-e-scudo.md), [Duals (Doppie lame)](../armi/duals.md), [Martello](../armi/martello.md), [Corno da caccia](../armi/corno-da-caccia.md), [Lancia](../armi/lancia.md), [Spada lunga](../armi/spada-lunga.md), [Falcione](../armi/falcione.md), [Lama caricata](../armi/lama-caricata.md), [Spadascia](../armi/spadascia.md), [Lancia-fucile](../armi/lancia-fucile.md), [Balestra leggera](../armi/balestra-leggera.md), [Balestra pesante](../armi/balestra-pesante.md), [Arco](../armi/arco.md), [Tonfa](../armi/tonfa.md)
 
 ---
 

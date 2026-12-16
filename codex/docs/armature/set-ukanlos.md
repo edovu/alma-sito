@@ -1,77 +1,88 @@
 # Set Ukanlos
 
-<div class="infobox" markdown>
+Armatura di **rango S**, con i materiali del [Ukanlos](../mostri/091-ukanlos.md) (grado 91), 5 pezzi.
 
-<p class="infobox-titolo">Set Ukanlos</p>
+## Pezzi
 
-| | |
-|---|---|
-| Rango | S |
-| Tipo | mostro grande |
-| Mostro | [Ukanlos](../mostri/091-ukanlos.md) (grado 91) |
-| Pezzi | 5 |
-| Difesa al T5 | 2.850 |
-| Slot al T5 | 15 |
+<p class="selettore"><label>Tier <select data-sel="tier"><option value="1" selected>T1</option><option value="2">T2</option><option value="3">T3</option><option value="4">T4</option><option value="5">T5</option></select></label></p>
+
+<div class="blocco" data-blocco="tier" data-v="1" markdown>
+
+<p class="blocco-titolo">Tier T1</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| Elmo Ukanlos | 94 | 2 | [Vita su](../abilita/vita-su.md) 1 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×10 | 5.330 |
+| Cotta Ukanlos | 94 | 2 | [Attacco su](../abilita/attacco-su.md) 1 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×10 | 5.330 |
+| Bracciali Ukanlos | 94 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×10 | 5.330 |
+| Spira Ukanlos | 94 | 1 | [Guardia](../abilita/guardia.md) 1 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×10 | 5.330 |
+| Schinieri Ukanlos | 94 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×10 | 5.330 |
+| **Totale** | **470** | **7** |  |  |  |
 
 </div>
 
-**Set Ukanlos** è un'armatura di **rango S**, fatta con i materiali del [Ukanlos](../mostri/091-ukanlos.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
+<div class="blocco" data-blocco="tier" data-v="2" markdown>
 
-**Abilità con tutti i pezzi al T5:** [Fortezza](../abilita/fortezza.md) 4, [Guardia](../abilita/guardia.md) 3, [Occhio critico](../abilita/occhio-critico.md) 3, [Furia](../abilita/furia.md) 2, [Recupero](../abilita/recupero.md) 2, [Evasione](../abilita/evasione.md) 2, [Stamina su](../abilita/stamina-su.md) 2, [Bonus critico](../abilita/bonus-critico.md) 1, [Carica su](../abilita/carica-su.md) 1
+<p class="blocco-titolo">Tier T2</p>
 
-## Elmo Ukanlos
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 94 | 2 | [Vita su](../abilita/vita-su.md) 1 | Ukanlos: Scaglia ×10 | 5.330 |
-| T2 | 245 | 2 | [Vita su](../abilita/vita-su.md) 2 | Ukanlos: Scaglia ×18<br>Ukanlos: Zanna ×4 | 25.470 |
-| T3 | 354 | 2 | [Vita su](../abilita/vita-su.md) 2 | Ukanlos: Scaglia ×49<br>Ukanlos: Zanna ×20<br>Minerale di meldspar ×16 | 69.620 |
-| T4 | 454 | 3 | [Vita su](../abilita/vita-su.md) 3<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Ukanlos: Scaglia ×103<br>Ukanlos: Zanna ×53<br>Ukanlos: Gemma ×10<br>Minerale di meldspar ×35 | 110.400 |
-| T5 | 570 | 3 | [Fortezza](../abilita/fortezza.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Ukanlos: Scaglia ×300<br>Ukanlos: Zanna ×180<br>Ukanlos: Gemma ×40<br>Minerale di meldspar ×120 | 230.180 |
+| Elmo Ukanlos | 245 | 2 | [Vita su](../abilita/vita-su.md) 2 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×18<br>[Ukanlos: Zanna](../oggetti/ukanlos-zanna.md) ×4 | 25.470 |
+| Cotta Ukanlos | 245 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×18<br>[Ukanlos: Zanna](../oggetti/ukanlos-zanna.md) ×4 | 25.470 |
+| Bracciali Ukanlos | 245 | 2 | [Fortezza](../abilita/fortezza.md) 1 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×18<br>[Ukanlos: Zanna](../oggetti/ukanlos-zanna.md) ×4 | 25.470 |
+| Spira Ukanlos | 245 | 1 | [Guardia](../abilita/guardia.md) 2 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×18<br>[Ukanlos: Zanna](../oggetti/ukanlos-zanna.md) ×4 | 25.470 |
+| Schinieri Ukanlos | 245 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×18<br>[Ukanlos: Zanna](../oggetti/ukanlos-zanna.md) ×4 | 25.470 |
+| **Totale** | **1.225** | **9** |  |  |  |
 
-## Cotta Ukanlos
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="3" markdown>
+
+<p class="blocco-titolo">Tier T3</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 94 | 2 | [Attacco su](../abilita/attacco-su.md) 1 | Ukanlos: Scaglia ×10 | 5.330 |
-| T2 | 245 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Ukanlos: Scaglia ×18<br>Ukanlos: Zanna ×4 | 25.470 |
-| T3 | 354 | 3 | [Attacco forte](../abilita/attacco-forte.md) 2 | Ukanlos: Scaglia ×49<br>Ukanlos: Zanna ×20<br>Minerale di meldspar ×16 | 69.620 |
-| T4 | 454 | 3 | [Furia](../abilita/furia.md) 1<br>[Recupero](../abilita/recupero.md) 2 | Ukanlos: Scaglia ×103<br>Ukanlos: Zanna ×53<br>Ukanlos: Gemma ×10<br>Minerale di meldspar ×35 | 110.400 |
-| T5 | 570 | 3 | [Furia](../abilita/furia.md) 2<br>[Recupero](../abilita/recupero.md) 2 | Ukanlos: Scaglia ×300<br>Ukanlos: Zanna ×180<br>Ukanlos: Gemma ×40<br>Minerale di meldspar ×120 | 230.180 |
+| Elmo Ukanlos | 354 | 2 | [Vita su](../abilita/vita-su.md) 2 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×49<br>[Ukanlos: Zanna](../oggetti/ukanlos-zanna.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 69.620 |
+| Cotta Ukanlos | 354 | 3 | [Attacco forte](../abilita/attacco-forte.md) 2 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×49<br>[Ukanlos: Zanna](../oggetti/ukanlos-zanna.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 69.620 |
+| Bracciali Ukanlos | 354 | 2 | [Fortezza](../abilita/fortezza.md) 1 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×49<br>[Ukanlos: Zanna](../oggetti/ukanlos-zanna.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 69.620 |
+| Spira Ukanlos | 354 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×49<br>[Ukanlos: Zanna](../oggetti/ukanlos-zanna.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 69.620 |
+| Schinieri Ukanlos | 354 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×49<br>[Ukanlos: Zanna](../oggetti/ukanlos-zanna.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 69.620 |
+| **Totale** | **1.770** | **11** |  |  |  |
 
-## Bracciali Ukanlos
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="4" markdown>
+
+<p class="blocco-titolo">Tier T4</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 94 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Ukanlos: Scaglia ×10 | 5.330 |
-| T2 | 245 | 2 | [Fortezza](../abilita/fortezza.md) 1 | Ukanlos: Scaglia ×18<br>Ukanlos: Zanna ×4 | 25.470 |
-| T3 | 354 | 2 | [Fortezza](../abilita/fortezza.md) 1 | Ukanlos: Scaglia ×49<br>Ukanlos: Zanna ×20<br>Minerale di meldspar ×16 | 69.620 |
-| T4 | 454 | 3 | [Fortezza](../abilita/fortezza.md) 1<br>[Evasione](../abilita/evasione.md) 2 | Ukanlos: Scaglia ×103<br>Ukanlos: Zanna ×53<br>Ukanlos: Gemma ×10<br>Minerale di meldspar ×35 | 110.400 |
-| T5 | 570 | 3 | [Fortezza](../abilita/fortezza.md) 2<br>[Evasione](../abilita/evasione.md) 2 | Ukanlos: Scaglia ×300<br>Ukanlos: Zanna ×180<br>Ukanlos: Gemma ×40<br>Minerale di meldspar ×120 | 230.180 |
+| Elmo Ukanlos | 454 | 3 | [Vita su](../abilita/vita-su.md) 3<br>[Bonus critico](../abilita/bonus-critico.md) 1 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×103<br>[Ukanlos: Zanna](../oggetti/ukanlos-zanna.md) ×53<br>[Ukanlos: Gemma](../oggetti/ukanlos-gemma.md) ×10<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×35 | 110.400 |
+| Cotta Ukanlos | 454 | 3 | [Furia](../abilita/furia.md) 1<br>[Recupero](../abilita/recupero.md) 2 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×103<br>[Ukanlos: Zanna](../oggetti/ukanlos-zanna.md) ×53<br>[Ukanlos: Gemma](../oggetti/ukanlos-gemma.md) ×10<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×35 | 110.400 |
+| Bracciali Ukanlos | 454 | 3 | [Fortezza](../abilita/fortezza.md) 1<br>[Evasione](../abilita/evasione.md) 2 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×103<br>[Ukanlos: Zanna](../oggetti/ukanlos-zanna.md) ×53<br>[Ukanlos: Gemma](../oggetti/ukanlos-gemma.md) ×10<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×35 | 110.400 |
+| Spira Ukanlos | 454 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×103<br>[Ukanlos: Zanna](../oggetti/ukanlos-zanna.md) ×53<br>[Ukanlos: Gemma](../oggetti/ukanlos-gemma.md) ×10<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×35 | 110.400 |
+| Schinieri Ukanlos | 454 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×103<br>[Ukanlos: Zanna](../oggetti/ukanlos-zanna.md) ×53<br>[Ukanlos: Gemma](../oggetti/ukanlos-gemma.md) ×10<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×35 | 110.400 |
+| **Totale** | **2.270** | **13** |  |  |  |
 
-## Spira Ukanlos
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="5" markdown>
+
+<p class="blocco-titolo">Tier T5</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 94 | 1 | [Guardia](../abilita/guardia.md) 1 | Ukanlos: Scaglia ×10 | 5.330 |
-| T2 | 245 | 1 | [Guardia](../abilita/guardia.md) 2 | Ukanlos: Scaglia ×18<br>Ukanlos: Zanna ×4 | 25.470 |
-| T3 | 354 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | Ukanlos: Scaglia ×49<br>Ukanlos: Zanna ×20<br>Minerale di meldspar ×16 | 69.620 |
-| T4 | 454 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | Ukanlos: Scaglia ×103<br>Ukanlos: Zanna ×53<br>Ukanlos: Gemma ×10<br>Minerale di meldspar ×35 | 110.400 |
-| T5 | 570 | 3 | [Guardia](../abilita/guardia.md) 3<br>[Carica su](../abilita/carica-su.md) 1 | Ukanlos: Scaglia ×300<br>Ukanlos: Zanna ×180<br>Ukanlos: Gemma ×40<br>Minerale di meldspar ×120 | 230.180 |
+| Elmo Ukanlos | 570 | 3 | [Fortezza](../abilita/fortezza.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×300<br>[Ukanlos: Zanna](../oggetti/ukanlos-zanna.md) ×180<br>[Ukanlos: Gemma](../oggetti/ukanlos-gemma.md) ×40<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×120 | 230.180 |
+| Cotta Ukanlos | 570 | 3 | [Furia](../abilita/furia.md) 2<br>[Recupero](../abilita/recupero.md) 2 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×300<br>[Ukanlos: Zanna](../oggetti/ukanlos-zanna.md) ×180<br>[Ukanlos: Gemma](../oggetti/ukanlos-gemma.md) ×40<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×120 | 230.180 |
+| Bracciali Ukanlos | 570 | 3 | [Fortezza](../abilita/fortezza.md) 2<br>[Evasione](../abilita/evasione.md) 2 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×300<br>[Ukanlos: Zanna](../oggetti/ukanlos-zanna.md) ×180<br>[Ukanlos: Gemma](../oggetti/ukanlos-gemma.md) ×40<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×120 | 230.180 |
+| Spira Ukanlos | 570 | 3 | [Guardia](../abilita/guardia.md) 3<br>[Carica su](../abilita/carica-su.md) 1 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×300<br>[Ukanlos: Zanna](../oggetti/ukanlos-zanna.md) ×180<br>[Ukanlos: Gemma](../oggetti/ukanlos-gemma.md) ×40<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×120 | 230.180 |
+| Schinieri Ukanlos | 570 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Ukanlos: Scaglia](../oggetti/ukanlos-scaglia.md) ×300<br>[Ukanlos: Zanna](../oggetti/ukanlos-zanna.md) ×180<br>[Ukanlos: Gemma](../oggetti/ukanlos-gemma.md) ×40<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×120 | 230.180 |
+| **Totale** | **2.850** | **15** |  |  |  |
 
-## Schinieri Ukanlos
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 94 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Ukanlos: Scaglia ×10 | 5.330 |
-| T2 | 245 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Ukanlos: Scaglia ×18<br>Ukanlos: Zanna ×4 | 25.470 |
-| T3 | 354 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Ukanlos: Scaglia ×49<br>Ukanlos: Zanna ×20<br>Minerale di meldspar ×16 | 69.620 |
-| T4 | 454 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Ukanlos: Scaglia ×103<br>Ukanlos: Zanna ×53<br>Ukanlos: Gemma ×10<br>Minerale di meldspar ×35 | 110.400 |
-| T5 | 570 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | Ukanlos: Scaglia ×300<br>Ukanlos: Zanna ×180<br>Ukanlos: Gemma ×40<br>Minerale di meldspar ×120 | 230.180 |
+Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
-## Vedi anche
-
-- [Elenco delle armature](index.md)
-- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
+[Elenco delle armature](index.md) · [Prova questo set nella Forgia di Gemma](/forgia/)
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

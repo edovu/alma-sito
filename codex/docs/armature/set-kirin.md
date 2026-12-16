@@ -1,85 +1,91 @@
 # Set Kirin
 
-<div class="infobox" markdown>
+Armatura di **rango C**, con i materiali del [Kirin](../mostri/050-kirin.md) (grado 50), 5 pezzi. Essenza: [Essenza del Kirin](../abilita/essenza-del-kirin.md).
 
-<p class="infobox-titolo">Set Kirin</p>
+!!! abstract "Essenza del Kirin"
+    Il tiro di Colpo doppio è Lucky (non aggiunge livelli). Livello 1 con 2 pezzi, 2 con 3-4, 3 con 5.
 
-| | |
-|---|---|
-| Rango | C |
-| Tipo | mostro grande |
-| Mostro | [Kirin](../mostri/050-kirin.md) (grado 50) |
-| Pezzi | 5 |
-| Difesa al T5 | 2.820 |
-| Slot al T5 | 9 |
-| Essenza | [Essenza del Kirin](../abilita/essenza-del-kirin.md) |
+## Pezzi
+
+<p class="selettore"><label>Tier <select data-sel="tier"><option value="1" selected>T1</option><option value="2">T2</option><option value="3">T3</option><option value="4">T4</option><option value="5">T5</option></select></label></p>
+
+<div class="blocco" data-blocco="tier" data-v="1" markdown>
+
+<p class="blocco-titolo">Tier T1</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| Elmo Kirin | 56 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×10 | 2.390 |
+| Cotta Kirin | 56 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×10 | 2.390 |
+| Bracciali Kirin | 56 | — | [Instancabile](../abilita/instancabile.md) 1 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×10 | 2.390 |
+| Spira Kirin | 56 | — | [Colpo doppio](../abilita/colpo-doppio.md) 1 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×10 | 2.390 |
+| Schinieri Kirin | 56 | — | [Colpo fortunato](../abilita/colpo-fortunato.md) 1 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×10 | 2.390 |
+| **Totale** | **280** | **1** |  |  |  |
 
 </div>
 
-**Set Kirin** è un'armatura di **rango C**, fatta con i materiali del [Kirin](../mostri/050-kirin.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
+<div class="blocco" data-blocco="tier" data-v="2" markdown>
 
-!!! abstract "Essenza del Kirin"
-    Si attiva indossando almeno 2 pezzi di questo set.
+<p class="blocco-titolo">Tier T2</p>
 
-    Il tiro di Colpo doppio è Lucky (non aggiunge livelli).
-
-    [Dettagli dell'abilità](../abilita/essenza-del-kirin.md)
-
-**Abilità con tutti i pezzi al T5:** [Colpo doppio](../abilita/colpo-doppio.md) 3, [Lampo](../abilita/lampo.md) 2, [Incessante](../abilita/incessante.md) 2, [Instancabile](../abilita/instancabile.md) 2, [Punto debole](../abilita/punto-debole.md) 2, [Indebolito](../abilita/indebolito.md) 1, [Attacco su](../abilita/attacco-su.md) 1, [Stamina su](../abilita/stamina-su.md) 1, [Colpo fortunato](../abilita/colpo-fortunato.md) 1
-
-## Elmo Kirin
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 56 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Kirin: Criniera ×10 | 2.390 |
-| T2 | 218 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Kirin: Criniera ×18<br>Kirin: Pelliccia ×4 | 20.750 |
-| T3 | 334 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Indebolito](../abilita/indebolito.md) 1 | Kirin: Criniera ×49<br>Kirin: Pelliccia ×20<br>Minerale di machalite ×16 | 61.890 |
-| T4 | 439 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Indebolito](../abilita/indebolito.md) 1 | Kirin: Criniera ×103<br>Kirin: Pelliccia ×53<br>Kirin: Gemma ×10<br>Minerale di machalite ×35 | 101.650 |
-| T5 | 564 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Indebolito](../abilita/indebolito.md) 1 | Kirin: Criniera ×300<br>Kirin: Pelliccia ×180<br>Kirin: Gemma ×40<br>Minerale di machalite ×120 | 219.550 |
+| Elmo Kirin | 218 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×18<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×4 | 20.750 |
+| Cotta Kirin | 218 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×18<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×4 | 20.750 |
+| Bracciali Kirin | 218 | 1 | [Instancabile](../abilita/instancabile.md) 2 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×18<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×4 | 20.750 |
+| Spira Kirin | 218 | — | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×18<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×4 | 20.750 |
+| Schinieri Kirin | 218 | — | [Colpo fortunato](../abilita/colpo-fortunato.md) 1 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×18<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×4 | 20.750 |
+| **Totale** | **1.090** | **3** |  |  |  |
 
-## Cotta Kirin
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="3" markdown>
+
+<p class="blocco-titolo">Tier T3</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 56 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Kirin: Criniera ×10 | 2.390 |
-| T2 | 218 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Kirin: Criniera ×18<br>Kirin: Pelliccia ×4 | 20.750 |
-| T3 | 334 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Kirin: Criniera ×49<br>Kirin: Pelliccia ×20<br>Minerale di machalite ×16 | 61.890 |
-| T4 | 439 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Kirin: Criniera ×103<br>Kirin: Pelliccia ×53<br>Kirin: Gemma ×10<br>Minerale di machalite ×35 | 101.650 |
-| T5 | 564 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Incessante](../abilita/incessante.md) 2 | Kirin: Criniera ×300<br>Kirin: Pelliccia ×180<br>Kirin: Gemma ×40<br>Minerale di machalite ×120 | 219.550 |
+| Elmo Kirin | 334 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Indebolito](../abilita/indebolito.md) 1 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×49<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.890 |
+| Cotta Kirin | 334 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×49<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.890 |
+| Bracciali Kirin | 334 | 1 | [Instancabile](../abilita/instancabile.md) 2 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×49<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.890 |
+| Spira Kirin | 334 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×49<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.890 |
+| Schinieri Kirin | 334 | 1 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Punto debole](../abilita/punto-debole.md) 1 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×49<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.890 |
+| **Totale** | **1.670** | **5** |  |  |  |
 
-## Bracciali Kirin
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="4" markdown>
+
+<p class="blocco-titolo">Tier T4</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 56 | — | [Instancabile](../abilita/instancabile.md) 1 | Kirin: Criniera ×10 | 2.390 |
-| T2 | 218 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Kirin: Criniera ×18<br>Kirin: Pelliccia ×4 | 20.750 |
-| T3 | 334 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Kirin: Criniera ×49<br>Kirin: Pelliccia ×20<br>Minerale di machalite ×16 | 61.890 |
-| T4 | 439 | 1 | [Instancabile](../abilita/instancabile.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Kirin: Criniera ×103<br>Kirin: Pelliccia ×53<br>Kirin: Gemma ×10<br>Minerale di machalite ×35 | 101.650 |
-| T5 | 564 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Kirin: Criniera ×300<br>Kirin: Pelliccia ×180<br>Kirin: Gemma ×40<br>Minerale di machalite ×120 | 219.550 |
+| Elmo Kirin | 439 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Indebolito](../abilita/indebolito.md) 1 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×103<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×53<br>[Kirin: Gemma](../oggetti/kirin-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 101.650 |
+| Cotta Kirin | 439 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×103<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×53<br>[Kirin: Gemma](../oggetti/kirin-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 101.650 |
+| Bracciali Kirin | 439 | 1 | [Instancabile](../abilita/instancabile.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×103<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×53<br>[Kirin: Gemma](../oggetti/kirin-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 101.650 |
+| Spira Kirin | 439 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 3 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×103<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×53<br>[Kirin: Gemma](../oggetti/kirin-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 101.650 |
+| Schinieri Kirin | 439 | 1 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×103<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×53<br>[Kirin: Gemma](../oggetti/kirin-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 101.650 |
+| **Totale** | **2.195** | **7** |  |  |  |
 
-## Spira Kirin
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="5" markdown>
+
+<p class="blocco-titolo">Tier T5</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 56 | — | [Colpo doppio](../abilita/colpo-doppio.md) 1 | Kirin: Criniera ×10 | 2.390 |
-| T2 | 218 | — | [Colpo doppio](../abilita/colpo-doppio.md) 2 | Kirin: Criniera ×18<br>Kirin: Pelliccia ×4 | 20.750 |
-| T3 | 334 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | Kirin: Criniera ×49<br>Kirin: Pelliccia ×20<br>Minerale di machalite ×16 | 61.890 |
-| T4 | 439 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 3 | Kirin: Criniera ×103<br>Kirin: Pelliccia ×53<br>Kirin: Gemma ×10<br>Minerale di machalite ×35 | 101.650 |
-| T5 | 564 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 3<br>[Stamina su](../abilita/stamina-su.md) 1 | Kirin: Criniera ×300<br>Kirin: Pelliccia ×180<br>Kirin: Gemma ×40<br>Minerale di machalite ×120 | 219.550 |
+| Elmo Kirin | 564 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Indebolito](../abilita/indebolito.md) 1 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×300<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×180<br>[Kirin: Gemma](../oggetti/kirin-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 219.550 |
+| Cotta Kirin | 564 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Incessante](../abilita/incessante.md) 2 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×300<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×180<br>[Kirin: Gemma](../oggetti/kirin-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 219.550 |
+| Bracciali Kirin | 564 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×300<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×180<br>[Kirin: Gemma](../oggetti/kirin-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 219.550 |
+| Spira Kirin | 564 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 3<br>[Stamina su](../abilita/stamina-su.md) 1 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×300<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×180<br>[Kirin: Gemma](../oggetti/kirin-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 219.550 |
+| Schinieri Kirin | 564 | 2 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×300<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×180<br>[Kirin: Gemma](../oggetti/kirin-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 219.550 |
+| **Totale** | **2.820** | **9** |  |  |  |
 
-## Schinieri Kirin
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 56 | — | [Colpo fortunato](../abilita/colpo-fortunato.md) 1 | Kirin: Criniera ×10 | 2.390 |
-| T2 | 218 | — | [Colpo fortunato](../abilita/colpo-fortunato.md) 1 | Kirin: Criniera ×18<br>Kirin: Pelliccia ×4 | 20.750 |
-| T3 | 334 | 1 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Punto debole](../abilita/punto-debole.md) 1 | Kirin: Criniera ×49<br>Kirin: Pelliccia ×20<br>Minerale di machalite ×16 | 61.890 |
-| T4 | 439 | 1 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Kirin: Criniera ×103<br>Kirin: Pelliccia ×53<br>Kirin: Gemma ×10<br>Minerale di machalite ×35 | 101.650 |
-| T5 | 564 | 2 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Kirin: Criniera ×300<br>Kirin: Pelliccia ×180<br>Kirin: Gemma ×40<br>Minerale di machalite ×120 | 219.550 |
+Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
-## Vedi anche
-
-- [Elenco delle armature](index.md)
-- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
+[Elenco delle armature](index.md) · [Prova questo set nella Forgia di Gemma](/forgia/)
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

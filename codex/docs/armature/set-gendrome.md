@@ -1,77 +1,88 @@
 # Set Gendrome
 
-<div class="infobox" markdown>
+Armatura di **rango D**, con i materiali del [Gendrome](../mostri/015-gendrome.md) (grado 15), 5 pezzi.
 
-<p class="infobox-titolo">Set Gendrome</p>
+## Pezzi
 
-| | |
-|---|---|
-| Rango | D |
-| Tipo | mostro grande |
-| Mostro | [Gendrome](../mostri/015-gendrome.md) (grado 15) |
-| Pezzi | 5 |
-| Difesa al T5 | 2.790 |
-| Slot al T5 | 8 |
+<p class="selettore"><label>Tier <select data-sel="tier"><option value="1" selected>T1</option><option value="2">T2</option><option value="3">T3</option><option value="4">T4</option><option value="5">T5</option></select></label></p>
+
+<div class="blocco" data-blocco="tier" data-v="1" markdown>
+
+<p class="blocco-titolo">Tier T1</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| Elmo Gendrome | 22 | — | [Ripresa](../abilita/ripresa.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×10<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×6 | 490 |
+| Cotta Gendrome | 22 | — | [Stamina su](../abilita/stamina-su.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×10<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×6 | 490 |
+| Bracciali Gendrome | 22 | — | [Status up](../abilita/status-up.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×10<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×6 | 490 |
+| Spira Gendrome | 22 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×10<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×6 | 490 |
+| Schinieri Gendrome | 22 | — | [Medicina](../abilita/medicina.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×10<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×6 | 490 |
+| **Totale** | **110** | **0** |  |  |  |
 
 </div>
 
-**Set Gendrome** è un'armatura di **rango D**, fatta con i materiali del [Gendrome](../mostri/015-gendrome.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
+<div class="blocco" data-blocco="tier" data-v="2" markdown>
 
-**Abilità con tutti i pezzi al T5:** [Ripresa](../abilita/ripresa.md) 2, [Stamina su](../abilita/stamina-su.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Medicina](../abilita/medicina.md) 2, [Anormalità](../abilita/anormalita.md) 1, [Attacco su](../abilita/attacco-su.md) 1, [Vita su](../abilita/vita-su.md) 1
+<p class="blocco-titolo">Tier T2</p>
 
-## Elmo Gendrome
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 22 | — | [Ripresa](../abilita/ripresa.md) 1 | Gendrome: Pelle ×10<br>Genprey: Scaglia ×6 | 490 |
-| T2 | 193 | 1 | [Ripresa](../abilita/ripresa.md) 2 | Gendrome: Pelle ×18<br>Gendrome: Scaglia ×4<br>Genprey: Scaglia ×10 | 16.930 |
-| T3 | 317 | 1 | [Ripresa](../abilita/ripresa.md) 2 | Gendrome: Pelle ×49<br>Gendrome: Scaglia ×20<br>Genprey: Scaglia ×30<br>Minerale di ferro ×16 | 55.490 |
-| T4 | 425 | 1 | [Ripresa](../abilita/ripresa.md) 2 | Gendrome: Pelle ×103<br>Gendrome: Scaglia ×53<br>Gendrome: Gemma ×10<br>Genprey: Scaglia ×73<br>Minerale di ferro ×35 | 94.340 |
-| T5 | 558 | 2 | [Ripresa](../abilita/ripresa.md) 2 | Gendrome: Pelle ×300<br>Gendrome: Scaglia ×180<br>Gendrome: Gemma ×40<br>Genprey: Scaglia ×240<br>Minerale di ferro ×120 | 210.580 |
+| Elmo Gendrome | 193 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×18<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×4<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×10 | 16.930 |
+| Cotta Gendrome | 193 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×18<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×4<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×10 | 16.930 |
+| Bracciali Gendrome | 193 | — | [Status up](../abilita/status-up.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×18<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×4<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×10 | 16.930 |
+| Spira Gendrome | 193 | — | [Occhio critico](../abilita/occhio-critico.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×18<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×4<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×10 | 16.930 |
+| Schinieri Gendrome | 193 | — | [Medicina](../abilita/medicina.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×18<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×4<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×10 | 16.930 |
+| **Totale** | **965** | **2** |  |  |  |
 
-## Cotta Gendrome
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="3" markdown>
+
+<p class="blocco-titolo">Tier T3</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 22 | — | [Stamina su](../abilita/stamina-su.md) 1 | Gendrome: Pelle ×10<br>Genprey: Scaglia ×6 | 490 |
-| T2 | 193 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | Gendrome: Pelle ×18<br>Gendrome: Scaglia ×4<br>Genprey: Scaglia ×10 | 16.930 |
-| T3 | 317 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | Gendrome: Pelle ×49<br>Gendrome: Scaglia ×20<br>Genprey: Scaglia ×30<br>Minerale di ferro ×16 | 55.490 |
-| T4 | 425 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | Gendrome: Pelle ×103<br>Gendrome: Scaglia ×53<br>Gendrome: Gemma ×10<br>Genprey: Scaglia ×73<br>Minerale di ferro ×35 | 94.340 |
-| T5 | 558 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | Gendrome: Pelle ×300<br>Gendrome: Scaglia ×180<br>Gendrome: Gemma ×40<br>Genprey: Scaglia ×240<br>Minerale di ferro ×120 | 210.580 |
+| Elmo Gendrome | 317 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×49<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×20<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.490 |
+| Cotta Gendrome | 317 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×49<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×20<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.490 |
+| Bracciali Gendrome | 317 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×49<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×20<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.490 |
+| Spira Gendrome | 317 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×49<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×20<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.490 |
+| Schinieri Gendrome | 317 | 1 | [Medicina](../abilita/medicina.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×49<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×20<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.490 |
+| **Totale** | **1.585** | **5** |  |  |  |
 
-## Bracciali Gendrome
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="4" markdown>
+
+<p class="blocco-titolo">Tier T4</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 22 | — | [Status up](../abilita/status-up.md) 1 | Gendrome: Pelle ×10<br>Genprey: Scaglia ×6 | 490 |
-| T2 | 193 | — | [Status up](../abilita/status-up.md) 2 | Gendrome: Pelle ×18<br>Gendrome: Scaglia ×4<br>Genprey: Scaglia ×10 | 16.930 |
-| T3 | 317 | 1 | [Anormalità](../abilita/anormalita.md) 1 | Gendrome: Pelle ×49<br>Gendrome: Scaglia ×20<br>Genprey: Scaglia ×30<br>Minerale di ferro ×16 | 55.490 |
-| T4 | 425 | 1 | [Anormalità](../abilita/anormalita.md) 1 | Gendrome: Pelle ×103<br>Gendrome: Scaglia ×53<br>Gendrome: Gemma ×10<br>Genprey: Scaglia ×73<br>Minerale di ferro ×35 | 94.340 |
-| T5 | 558 | 2 | [Anormalità](../abilita/anormalita.md) 1 | Gendrome: Pelle ×300<br>Gendrome: Scaglia ×180<br>Gendrome: Gemma ×40<br>Genprey: Scaglia ×240<br>Minerale di ferro ×120 | 210.580 |
+| Elmo Gendrome | 425 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×103<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×53<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×10<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×73<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×35 | 94.340 |
+| Cotta Gendrome | 425 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×103<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×53<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×10<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×73<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×35 | 94.340 |
+| Bracciali Gendrome | 425 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×103<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×53<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×10<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×73<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×35 | 94.340 |
+| Spira Gendrome | 425 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×103<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×53<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×10<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×73<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×35 | 94.340 |
+| Schinieri Gendrome | 425 | 1 | [Medicina](../abilita/medicina.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×103<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×53<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×10<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×73<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×35 | 94.340 |
+| **Totale** | **2.125** | **6** |  |  |  |
 
-## Spira Gendrome
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="5" markdown>
+
+<p class="blocco-titolo">Tier T5</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 22 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Gendrome: Pelle ×10<br>Genprey: Scaglia ×6 | 490 |
-| T2 | 193 | — | [Occhio critico](../abilita/occhio-critico.md) 2 | Gendrome: Pelle ×18<br>Gendrome: Scaglia ×4<br>Genprey: Scaglia ×10 | 16.930 |
-| T3 | 317 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Gendrome: Pelle ×49<br>Gendrome: Scaglia ×20<br>Genprey: Scaglia ×30<br>Minerale di ferro ×16 | 55.490 |
-| T4 | 425 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Gendrome: Pelle ×103<br>Gendrome: Scaglia ×53<br>Gendrome: Gemma ×10<br>Genprey: Scaglia ×73<br>Minerale di ferro ×35 | 94.340 |
-| T5 | 558 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Gendrome: Pelle ×300<br>Gendrome: Scaglia ×180<br>Gendrome: Gemma ×40<br>Genprey: Scaglia ×240<br>Minerale di ferro ×120 | 210.580 |
+| Elmo Gendrome | 558 | 2 | [Ripresa](../abilita/ripresa.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×300<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×180<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×40<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×240<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×120 | 210.580 |
+| Cotta Gendrome | 558 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×300<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×180<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×40<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×240<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×120 | 210.580 |
+| Bracciali Gendrome | 558 | 2 | [Anormalità](../abilita/anormalita.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×300<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×180<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×40<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×240<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×120 | 210.580 |
+| Spira Gendrome | 558 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×300<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×180<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×40<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×240<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×120 | 210.580 |
+| Schinieri Gendrome | 558 | 1 | [Medicina](../abilita/medicina.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×300<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×180<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×40<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×240<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×120 | 210.580 |
+| **Totale** | **2.790** | **8** |  |  |  |
 
-## Schinieri Gendrome
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 22 | — | [Medicina](../abilita/medicina.md) 1 | Gendrome: Pelle ×10<br>Genprey: Scaglia ×6 | 490 |
-| T2 | 193 | — | [Medicina](../abilita/medicina.md) 2 | Gendrome: Pelle ×18<br>Gendrome: Scaglia ×4<br>Genprey: Scaglia ×10 | 16.930 |
-| T3 | 317 | 1 | [Medicina](../abilita/medicina.md) 2 | Gendrome: Pelle ×49<br>Gendrome: Scaglia ×20<br>Genprey: Scaglia ×30<br>Minerale di ferro ×16 | 55.490 |
-| T4 | 425 | 1 | [Medicina](../abilita/medicina.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gendrome: Pelle ×103<br>Gendrome: Scaglia ×53<br>Gendrome: Gemma ×10<br>Genprey: Scaglia ×73<br>Minerale di ferro ×35 | 94.340 |
-| T5 | 558 | 1 | [Medicina](../abilita/medicina.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gendrome: Pelle ×300<br>Gendrome: Scaglia ×180<br>Gendrome: Gemma ×40<br>Genprey: Scaglia ×240<br>Minerale di ferro ×120 | 210.580 |
+Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
-## Vedi anche
-
-- [Elenco delle armature](index.md)
-- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
+[Elenco delle armature](index.md) · [Prova questo set nella Forgia di Gemma](/forgia/)
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

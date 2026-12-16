@@ -1,77 +1,88 @@
 # Set Lao-Shan Lung
 
-<div class="infobox" markdown>
+Armatura di **rango S**, con i materiali del [Lao-Shan Lung](../mostri/095-lao-shan-lung.md) (grado 95), 5 pezzi.
 
-<p class="infobox-titolo">Set Lao-Shan Lung</p>
+## Pezzi
 
-| | |
-|---|---|
-| Rango | S |
-| Tipo | mostro grande |
-| Mostro | [Lao-Shan Lung](../mostri/095-lao-shan-lung.md) (grado 95) |
-| Pezzi | 5 |
-| Difesa al T5 | 2.850 |
-| Slot al T5 | 15 |
+<p class="selettore"><label>Tier <select data-sel="tier"><option value="1" selected>T1</option><option value="2">T2</option><option value="3">T3</option><option value="4">T4</option><option value="5">T5</option></select></label></p>
+
+<div class="blocco" data-blocco="tier" data-v="1" markdown>
+
+<p class="blocco-titolo">Tier T1</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| Elmo Lao-Shan Lung | 97 | 2 | [Instancabile](../abilita/instancabile.md) 1 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×10 | 5.640 |
+| Cotta Lao-Shan Lung | 97 | 2 | [Guardia](../abilita/guardia.md) 1 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×10 | 5.640 |
+| Bracciali Lao-Shan Lung | 97 | 1 | [Tenacia](../abilita/tenacia.md) 1 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×10 | 5.640 |
+| Spira Lao-Shan Lung | 97 | 1 | [Vita su](../abilita/vita-su.md) 1 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×10 | 5.640 |
+| Schinieri Lao-Shan Lung | 97 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×10 | 5.640 |
+| **Totale** | **485** | **7** |  |  |  |
 
 </div>
 
-**Set Lao-Shan Lung** è un'armatura di **rango S**, fatta con i materiali del [Lao-Shan Lung](../mostri/095-lao-shan-lung.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
+<div class="blocco" data-blocco="tier" data-v="2" markdown>
 
-**Abilità con tutti i pezzi al T5:** [Instancabile](../abilita/instancabile.md) 3, [Guardia](../abilita/guardia.md) 3, [Difesa su](../abilita/difesa-su.md) 3, [Evasione](../abilita/evasione.md) 2, [Scherma](../abilita/scherma.md) 2, [Fortezza](../abilita/fortezza.md) 2, [Stamina su](../abilita/stamina-su.md) 2, [Colpo fortunato](../abilita/colpo-fortunato.md) 1, [Tenacia](../abilita/tenacia.md) 1, [Attacco su](../abilita/attacco-su.md) 1
+<p class="blocco-titolo">Tier T2</p>
 
-## Elmo Lao-Shan Lung
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 97 | 2 | [Instancabile](../abilita/instancabile.md) 1 | Lao-Shan Lung: Guscio ×10 | 5.640 |
-| T2 | 248 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Lao-Shan Lung: Guscio ×18<br>Lao-Shan Lung: Roccia ×4 | 25.940 |
-| T3 | 356 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Lao-Shan Lung: Guscio ×49<br>Lao-Shan Lung: Roccia ×20<br>Minerale di meldspar ×16 | 70.390 |
-| T4 | 455 | 3 | [Instancabile](../abilita/instancabile.md) 2 | Lao-Shan Lung: Guscio ×103<br>Lao-Shan Lung: Roccia ×53<br>Lao-Shan Lung: Gemma ×10<br>Minerale di meldspar ×35 | 111.260 |
-| T5 | 570 | 3 | [Instancabile](../abilita/instancabile.md) 3<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | Lao-Shan Lung: Guscio ×300<br>Lao-Shan Lung: Roccia ×180<br>Lao-Shan Lung: Gemma ×40<br>Minerale di meldspar ×120 | 231.230 |
+| Elmo Lao-Shan Lung | 248 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×18<br>[Lao-Shan Lung: Roccia](../oggetti/lao-shan-lung-roccia.md) ×4 | 25.940 |
+| Cotta Lao-Shan Lung | 248 | 2 | [Guardia](../abilita/guardia.md) 2 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×18<br>[Lao-Shan Lung: Roccia](../oggetti/lao-shan-lung-roccia.md) ×4 | 25.940 |
+| Bracciali Lao-Shan Lung | 248 | 2 | [Tenacia](../abilita/tenacia.md) 1 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×18<br>[Lao-Shan Lung: Roccia](../oggetti/lao-shan-lung-roccia.md) ×4 | 25.940 |
+| Spira Lao-Shan Lung | 248 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×18<br>[Lao-Shan Lung: Roccia](../oggetti/lao-shan-lung-roccia.md) ×4 | 25.940 |
+| Schinieri Lao-Shan Lung | 248 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×18<br>[Lao-Shan Lung: Roccia](../oggetti/lao-shan-lung-roccia.md) ×4 | 25.940 |
+| **Totale** | **1.240** | **9** |  |  |  |
 
-## Cotta Lao-Shan Lung
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="3" markdown>
+
+<p class="blocco-titolo">Tier T3</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 97 | 2 | [Guardia](../abilita/guardia.md) 1 | Lao-Shan Lung: Guscio ×10 | 5.640 |
-| T2 | 248 | 2 | [Guardia](../abilita/guardia.md) 2 | Lao-Shan Lung: Guscio ×18<br>Lao-Shan Lung: Roccia ×4 | 25.940 |
-| T3 | 356 | 3 | [Guardia](../abilita/guardia.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Lao-Shan Lung: Guscio ×49<br>Lao-Shan Lung: Roccia ×20<br>Minerale di meldspar ×16 | 70.390 |
-| T4 | 455 | 3 | [Guardia](../abilita/guardia.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Lao-Shan Lung: Guscio ×103<br>Lao-Shan Lung: Roccia ×53<br>Lao-Shan Lung: Gemma ×10<br>Minerale di meldspar ×35 | 111.260 |
-| T5 | 570 | 3 | [Guardia](../abilita/guardia.md) 3<br>[Evasione](../abilita/evasione.md) 2 | Lao-Shan Lung: Guscio ×300<br>Lao-Shan Lung: Roccia ×180<br>Lao-Shan Lung: Gemma ×40<br>Minerale di meldspar ×120 | 231.230 |
+| Elmo Lao-Shan Lung | 356 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×49<br>[Lao-Shan Lung: Roccia](../oggetti/lao-shan-lung-roccia.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.390 |
+| Cotta Lao-Shan Lung | 356 | 3 | [Guardia](../abilita/guardia.md) 2<br>[Evasione](../abilita/evasione.md) 1 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×49<br>[Lao-Shan Lung: Roccia](../oggetti/lao-shan-lung-roccia.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.390 |
+| Bracciali Lao-Shan Lung | 356 | 2 | [Tenacia](../abilita/tenacia.md) 1<br>[Scherma](../abilita/scherma.md) 1 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×49<br>[Lao-Shan Lung: Roccia](../oggetti/lao-shan-lung-roccia.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.390 |
+| Spira Lao-Shan Lung | 356 | 2 | [Fortezza](../abilita/fortezza.md) 2 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×49<br>[Lao-Shan Lung: Roccia](../oggetti/lao-shan-lung-roccia.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.390 |
+| Schinieri Lao-Shan Lung | 356 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×49<br>[Lao-Shan Lung: Roccia](../oggetti/lao-shan-lung-roccia.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.390 |
+| **Totale** | **1.780** | **11** |  |  |  |
 
-## Bracciali Lao-Shan Lung
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="4" markdown>
+
+<p class="blocco-titolo">Tier T4</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 97 | 1 | [Tenacia](../abilita/tenacia.md) 1 | Lao-Shan Lung: Guscio ×10 | 5.640 |
-| T2 | 248 | 2 | [Tenacia](../abilita/tenacia.md) 1 | Lao-Shan Lung: Guscio ×18<br>Lao-Shan Lung: Roccia ×4 | 25.940 |
-| T3 | 356 | 2 | [Tenacia](../abilita/tenacia.md) 1<br>[Scherma](../abilita/scherma.md) 1 | Lao-Shan Lung: Guscio ×49<br>Lao-Shan Lung: Roccia ×20<br>Minerale di meldspar ×16 | 70.390 |
-| T4 | 455 | 3 | [Tenacia](../abilita/tenacia.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Lao-Shan Lung: Guscio ×103<br>Lao-Shan Lung: Roccia ×53<br>Lao-Shan Lung: Gemma ×10<br>Minerale di meldspar ×35 | 111.260 |
-| T5 | 570 | 3 | [Tenacia](../abilita/tenacia.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Lao-Shan Lung: Guscio ×300<br>Lao-Shan Lung: Roccia ×180<br>Lao-Shan Lung: Gemma ×40<br>Minerale di meldspar ×120 | 231.230 |
+| Elmo Lao-Shan Lung | 455 | 3 | [Instancabile](../abilita/instancabile.md) 2 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×103<br>[Lao-Shan Lung: Roccia](../oggetti/lao-shan-lung-roccia.md) ×53<br>[Lao-Shan Lung: Gemma](../oggetti/lao-shan-lung-gemma.md) ×10<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×35 | 111.260 |
+| Cotta Lao-Shan Lung | 455 | 3 | [Guardia](../abilita/guardia.md) 2<br>[Evasione](../abilita/evasione.md) 1 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×103<br>[Lao-Shan Lung: Roccia](../oggetti/lao-shan-lung-roccia.md) ×53<br>[Lao-Shan Lung: Gemma](../oggetti/lao-shan-lung-gemma.md) ×10<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×35 | 111.260 |
+| Bracciali Lao-Shan Lung | 455 | 3 | [Tenacia](../abilita/tenacia.md) 1<br>[Scherma](../abilita/scherma.md) 2 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×103<br>[Lao-Shan Lung: Roccia](../oggetti/lao-shan-lung-roccia.md) ×53<br>[Lao-Shan Lung: Gemma](../oggetti/lao-shan-lung-gemma.md) ×10<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×35 | 111.260 |
+| Spira Lao-Shan Lung | 455 | 2 | [Fortezza](../abilita/fortezza.md) 2 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×103<br>[Lao-Shan Lung: Roccia](../oggetti/lao-shan-lung-roccia.md) ×53<br>[Lao-Shan Lung: Gemma](../oggetti/lao-shan-lung-gemma.md) ×10<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×35 | 111.260 |
+| Schinieri Lao-Shan Lung | 455 | 2 | [Difesa su](../abilita/difesa-su.md) 3 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×103<br>[Lao-Shan Lung: Roccia](../oggetti/lao-shan-lung-roccia.md) ×53<br>[Lao-Shan Lung: Gemma](../oggetti/lao-shan-lung-gemma.md) ×10<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×35 | 111.260 |
+| **Totale** | **2.275** | **13** |  |  |  |
 
-## Spira Lao-Shan Lung
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="5" markdown>
+
+<p class="blocco-titolo">Tier T5</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 97 | 1 | [Vita su](../abilita/vita-su.md) 1 | Lao-Shan Lung: Guscio ×10 | 5.640 |
-| T2 | 248 | 1 | [Fortezza](../abilita/fortezza.md) 1 | Lao-Shan Lung: Guscio ×18<br>Lao-Shan Lung: Roccia ×4 | 25.940 |
-| T3 | 356 | 2 | [Fortezza](../abilita/fortezza.md) 2 | Lao-Shan Lung: Guscio ×49<br>Lao-Shan Lung: Roccia ×20<br>Minerale di meldspar ×16 | 70.390 |
-| T4 | 455 | 2 | [Fortezza](../abilita/fortezza.md) 2 | Lao-Shan Lung: Guscio ×103<br>Lao-Shan Lung: Roccia ×53<br>Lao-Shan Lung: Gemma ×10<br>Minerale di meldspar ×35 | 111.260 |
-| T5 | 570 | 3 | [Fortezza](../abilita/fortezza.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Lao-Shan Lung: Guscio ×300<br>Lao-Shan Lung: Roccia ×180<br>Lao-Shan Lung: Gemma ×40<br>Minerale di meldspar ×120 | 231.230 |
+| Elmo Lao-Shan Lung | 570 | 3 | [Instancabile](../abilita/instancabile.md) 3<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×300<br>[Lao-Shan Lung: Roccia](../oggetti/lao-shan-lung-roccia.md) ×180<br>[Lao-Shan Lung: Gemma](../oggetti/lao-shan-lung-gemma.md) ×40<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×120 | 231.230 |
+| Cotta Lao-Shan Lung | 570 | 3 | [Guardia](../abilita/guardia.md) 3<br>[Evasione](../abilita/evasione.md) 2 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×300<br>[Lao-Shan Lung: Roccia](../oggetti/lao-shan-lung-roccia.md) ×180<br>[Lao-Shan Lung: Gemma](../oggetti/lao-shan-lung-gemma.md) ×40<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×120 | 231.230 |
+| Bracciali Lao-Shan Lung | 570 | 3 | [Tenacia](../abilita/tenacia.md) 1<br>[Scherma](../abilita/scherma.md) 2 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×300<br>[Lao-Shan Lung: Roccia](../oggetti/lao-shan-lung-roccia.md) ×180<br>[Lao-Shan Lung: Gemma](../oggetti/lao-shan-lung-gemma.md) ×40<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×120 | 231.230 |
+| Spira Lao-Shan Lung | 570 | 3 | [Fortezza](../abilita/fortezza.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×300<br>[Lao-Shan Lung: Roccia](../oggetti/lao-shan-lung-roccia.md) ×180<br>[Lao-Shan Lung: Gemma](../oggetti/lao-shan-lung-gemma.md) ×40<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×120 | 231.230 |
+| Schinieri Lao-Shan Lung | 570 | 3 | [Difesa su](../abilita/difesa-su.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Lao-Shan Lung: Guscio](../oggetti/lao-shan-lung-guscio.md) ×300<br>[Lao-Shan Lung: Roccia](../oggetti/lao-shan-lung-roccia.md) ×180<br>[Lao-Shan Lung: Gemma](../oggetti/lao-shan-lung-gemma.md) ×40<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×120 | 231.230 |
+| **Totale** | **2.850** | **15** |  |  |  |
 
-## Schinieri Lao-Shan Lung
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 97 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Lao-Shan Lung: Guscio ×10 | 5.640 |
-| T2 | 248 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Lao-Shan Lung: Guscio ×18<br>Lao-Shan Lung: Roccia ×4 | 25.940 |
-| T3 | 356 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Lao-Shan Lung: Guscio ×49<br>Lao-Shan Lung: Roccia ×20<br>Minerale di meldspar ×16 | 70.390 |
-| T4 | 455 | 2 | [Difesa su](../abilita/difesa-su.md) 3 | Lao-Shan Lung: Guscio ×103<br>Lao-Shan Lung: Roccia ×53<br>Lao-Shan Lung: Gemma ×10<br>Minerale di meldspar ×35 | 111.260 |
-| T5 | 570 | 3 | [Difesa su](../abilita/difesa-su.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | Lao-Shan Lung: Guscio ×300<br>Lao-Shan Lung: Roccia ×180<br>Lao-Shan Lung: Gemma ×40<br>Minerale di meldspar ×120 | 231.230 |
+Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
-## Vedi anche
-
-- [Elenco delle armature](index.md)
-- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
+[Elenco delle armature](index.md) · [Prova questo set nella Forgia di Gemma](/forgia/)
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

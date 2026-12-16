@@ -1,53 +1,171 @@
 # Agnaktor
 
-<div class="infobox" markdown>
+Mostro di **grado 54** su 100. Livello consigliato: **85** al ciclo 1, **497** al ciclo 10.
 
-<p class="infobox-titolo">Agnaktor</p>
+## Drop
 
-| | |
-|---|---|
-| Grado | 54 su 100 |
-| Livello consigliato | 85 (ciclo 1) |
-| Vita al ciclo 1 | 2.594 |
-| Materiali | Scaglia<br>Corazza<br>Gemma |
-| Ticket | [Ticket mostri 41-60](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Set Agnaktor](../armature/set-agnaktor.md) |
+<p class="selettore"><label>Ciclo <select data-sel="ciclo"><option value="1" selected>Ciclo 1</option><option value="2">Ciclo 2</option><option value="3">Ciclo 3</option><option value="4">Ciclo 4</option><option value="5">Ciclo 5</option><option value="6">Ciclo 6</option><option value="7">Ciclo 7</option><option value="8">Ciclo 8</option><option value="9">Ciclo 9</option><option value="10">Ciclo 10</option></select></label></p>
+
+<div class="blocco" data-blocco="ciclo" data-v="1" markdown>
+
+<p class="blocco-titolo">Ciclo 1</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) | comune | 100% |
+| [Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) | non comune | — |
+| [Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) | raro | — |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (100%) | ticket sfida | 14% |
 
 </div>
 
-Il **Agnaktor** è il mostro di **grado 54** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 85; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+<div class="blocco" data-blocco="ciclo" data-v="2" markdown>
 
-## Materiali
+<p class="blocco-titolo">Ciclo 2</p>
 
-| Materiale | Rarità |
-|---|---|
-| Agnaktor: Scaglia | comune |
-| Agnaktor: Corazza | non comune |
-| Agnaktor: Gemma | raro |
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) | comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) | non comune | 30% |
+| [Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) | raro | — |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 14% |
 
-## Armature
+</div>
 
-[Set Agnaktor](../armature/set-agnaktor.md)
+<div class="blocco" data-blocco="ciclo" data-v="3" markdown>
+
+<p class="blocco-titolo">Ciclo 3</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) | comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) | non comune | 60% |
+| [Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) | raro | — |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 14% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="4" markdown>
+
+<p class="blocco-titolo">Ciclo 4</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) | comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) | non comune | 100% |
+| [Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) | raro | — |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 14% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="5" markdown>
+
+<p class="blocco-titolo">Ciclo 5</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) | comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) | non comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) | raro | 5% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 14% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="6" markdown>
+
+<p class="blocco-titolo">Ciclo 6</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) | non comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) | raro | 30% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 14% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="7" markdown>
+
+<p class="blocco-titolo">Ciclo 7</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) | non comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) | raro | 35% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 14% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="8" markdown>
+
+<p class="blocco-titolo">Ciclo 8</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) | non comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) | raro | 60% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 14% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="9" markdown>
+
+<p class="blocco-titolo">Ciclo 9</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) | raro | 65% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 14% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="10" markdown>
+
+<p class="blocco-titolo">Ciclo 10</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) | raro | 100% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 14% |
+
+</div>
+
+Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e regole: [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo). Chi colpisce il mostro può trovare anche un [Box di gilda](../spedizioni/index.md#box-di-gilda), in base al proprio livello.
 
 ## Statistiche per ciclo
 
-| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+| Ciclo | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|
-| 1 | 2.594 | 80 | 945 | 4.249 | 3.310 | 85 |
-| 2 | 27.134 | 400 | 1.805 | 16.291 | 13.686 | 208 |
-| 3 | 80.911 | 919 | 2.405 | 29.536 | 26.925 | 296 |
-| 4 | 216.367 | 2.130 | 2.828 | 42.321 | 42.172 | 359 |
-| 5 | 459.418 | 4.240 | 3.186 | 53.719 | 59.024 | 404 |
-| 6 | 825.477 | 7.171 | 3.451 | 63.157 | 77.333 | 437 |
-| 7 | 1.317.957 | 10.812 | 3.647 | 69.973 | 96.747 | 460 |
-| 8 | 1.943.515 | 15.105 | 3.796 | 73.837 | 117.233 | 477 |
-| 9 | 3.310.345 | 25.489 | 3.942 | 74.596 | 138.694 | 488 |
-| 10 | 12.742.041 | 33.009 | 4.063 | 74.596 | 161.054 | 497 |
+| 1 | 85 | 2.594 | 80 | 945 | 4.249 | 3.310 |
+| 2 | 208 | 27.134 | 400 | 1.805 | 16.291 | 13.686 |
+| 3 | 296 | 80.911 | 919 | 2.405 | 29.536 | 26.925 |
+| 4 | 359 | 216.367 | 2.130 | 2.828 | 42.321 | 42.172 |
+| 5 | 404 | 459.418 | 4.240 | 3.186 | 53.719 | 59.024 |
+| 6 | 437 | 825.477 | 7.171 | 3.451 | 63.157 | 77.333 |
+| 7 | 460 | 1.317.957 | 10.812 | 3.647 | 69.973 | 96.747 |
+| 8 | 477 | 1.943.515 | 15.105 | 3.796 | 73.837 | 117.233 |
+| 9 | 488 | 3.310.345 | 25.489 | 3.942 | 74.596 | 138.694 |
+| 10 | 497 | 12.742.041 | 33.009 | 4.063 | 74.596 | 161.054 |
 
-## Vedi anche
+## I suoi materiali servono per
 
-- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
-- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
+- **Armatura:** [Set Agnaktor](../armature/set-agnaktor.md)
 
 ---
 

@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Categoria | [Set](index.md#set) |
+| Categoria | Set |
 | Livello massimo | 3 |
 | Armi | tutte |
 | Si trova su | armature |
@@ -33,8 +33,8 @@
 
 ## Vedi anche
 
-- [Tutte le abilità set](index.md#set)
-- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Tutte le abilità](index.md)
+- [Come funzionano i punti abilità](../armature/index.md)
 - [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

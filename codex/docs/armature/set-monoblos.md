@@ -1,77 +1,88 @@
 # Set Monoblos
 
-<div class="infobox" markdown>
+Armatura di **rango C**, con i materiali del [Monoblos](../mostri/041-monoblos.md) (grado 41), 5 pezzi.
 
-<p class="infobox-titolo">Set Monoblos</p>
+## Pezzi
 
-| | |
-|---|---|
-| Rango | C |
-| Tipo | mostro grande |
-| Mostro | [Monoblos](../mostri/041-monoblos.md) (grado 41) |
-| Pezzi | 5 |
-| Difesa al T5 | 2.810 |
-| Slot al T5 | 9 |
+<p class="selettore"><label>Tier <select data-sel="tier"><option value="1" selected>T1</option><option value="2">T2</option><option value="3">T3</option><option value="4">T4</option><option value="5">T5</option></select></label></p>
+
+<div class="blocco" data-blocco="tier" data-v="1" markdown>
+
+<p class="blocco-titolo">Tier T1</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| Elmo Monoblos | 47 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×10 | 1.830 |
+| Cotta Monoblos | 47 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 1 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×10 | 1.830 |
+| Bracciali Monoblos | 47 | — | [Concentrazione](../abilita/concentrazione.md) 1 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×10 | 1.830 |
+| Spira Monoblos | 47 | — | [Carica su](../abilita/carica-su.md) 1 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×10 | 1.830 |
+| Schinieri Monoblos | 47 | — | [Status up](../abilita/status-up.md) 1 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×10 | 1.830 |
+| **Totale** | **235** | **1** |  |  |  |
 
 </div>
 
-**Set Monoblos** è un'armatura di **rango C**, fatta con i materiali del [Monoblos](../mostri/041-monoblos.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
+<div class="blocco" data-blocco="tier" data-v="2" markdown>
 
-**Abilità con tutti i pezzi al T5:** [Attacco perforante](../abilita/attacco-perforante.md) 3, [Bonus critico](../abilita/bonus-critico.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Punto debole](../abilita/punto-debole.md) 2, [Status up](../abilita/status-up.md) 2, [Amicizia](../abilita/amicizia.md) 1, [Indebolito](../abilita/indebolito.md) 1, [Allenato](../abilita/allenato.md) 1, [Carica su](../abilita/carica-su.md) 1, [Occhio critico](../abilita/occhio-critico.md) 1
+<p class="blocco-titolo">Tier T2</p>
 
-## Elmo Monoblos
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 47 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Monoblos: Guscio ×10 | 1.830 |
-| T2 | 212 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Monoblos: Guscio ×18<br>Monoblos: Corno ×4 | 19.750 |
-| T3 | 330 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Monoblos: Guscio ×49<br>Monoblos: Corno ×20<br>Minerale di machalite ×16 | 60.230 |
-| T4 | 435 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Amicizia](../abilita/amicizia.md) 1 | Monoblos: Guscio ×103<br>Monoblos: Corno ×53<br>Monoblos: Gemma ×10<br>Minerale di machalite ×35 | 99.760 |
-| T5 | 562 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Amicizia](../abilita/amicizia.md) 1 | Monoblos: Guscio ×300<br>Monoblos: Corno ×180<br>Monoblos: Gemma ×40<br>Minerale di machalite ×120 | 217.240 |
+| Elmo Monoblos | 212 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×18<br>[Monoblos: Corno](../oggetti/monoblos-corno.md) ×4 | 19.750 |
+| Cotta Monoblos | 212 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×18<br>[Monoblos: Corno](../oggetti/monoblos-corno.md) ×4 | 19.750 |
+| Bracciali Monoblos | 212 | 1 | [Concentrazione](../abilita/concentrazione.md) 2 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×18<br>[Monoblos: Corno](../oggetti/monoblos-corno.md) ×4 | 19.750 |
+| Spira Monoblos | 212 | — | [Carica su](../abilita/carica-su.md) 1 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×18<br>[Monoblos: Corno](../oggetti/monoblos-corno.md) ×4 | 19.750 |
+| Schinieri Monoblos | 212 | — | [Status up](../abilita/status-up.md) 2 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×18<br>[Monoblos: Corno](../oggetti/monoblos-corno.md) ×4 | 19.750 |
+| **Totale** | **1.060** | **3** |  |  |  |
 
-## Cotta Monoblos
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="3" markdown>
+
+<p class="blocco-titolo">Tier T3</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 47 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Monoblos: Guscio ×10 | 1.830 |
-| T2 | 212 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Monoblos: Guscio ×18<br>Monoblos: Corno ×4 | 19.750 |
-| T3 | 330 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Monoblos: Guscio ×49<br>Monoblos: Corno ×20<br>Minerale di machalite ×16 | 60.230 |
-| T4 | 435 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Monoblos: Guscio ×103<br>Monoblos: Corno ×53<br>Monoblos: Gemma ×10<br>Minerale di machalite ×35 | 99.760 |
-| T5 | 562 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 3<br>[Indebolito](../abilita/indebolito.md) 1 | Monoblos: Guscio ×300<br>Monoblos: Corno ×180<br>Monoblos: Gemma ×40<br>Minerale di machalite ×120 | 217.240 |
+| Elmo Monoblos | 330 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×49<br>[Monoblos: Corno](../oggetti/monoblos-corno.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.230 |
+| Cotta Monoblos | 330 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×49<br>[Monoblos: Corno](../oggetti/monoblos-corno.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.230 |
+| Bracciali Monoblos | 330 | 1 | [Allenato](../abilita/allenato.md) 1 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×49<br>[Monoblos: Corno](../oggetti/monoblos-corno.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.230 |
+| Spira Monoblos | 330 | 1 | [Carica su](../abilita/carica-su.md) 1<br>[Punto debole](../abilita/punto-debole.md) 1 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×49<br>[Monoblos: Corno](../oggetti/monoblos-corno.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.230 |
+| Schinieri Monoblos | 330 | 1 | [Status up](../abilita/status-up.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×49<br>[Monoblos: Corno](../oggetti/monoblos-corno.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.230 |
+| **Totale** | **1.650** | **5** |  |  |  |
 
-## Bracciali Monoblos
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="4" markdown>
+
+<p class="blocco-titolo">Tier T4</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 47 | — | [Concentrazione](../abilita/concentrazione.md) 1 | Monoblos: Guscio ×10 | 1.830 |
-| T2 | 212 | 1 | [Concentrazione](../abilita/concentrazione.md) 2 | Monoblos: Guscio ×18<br>Monoblos: Corno ×4 | 19.750 |
-| T3 | 330 | 1 | [Allenato](../abilita/allenato.md) 1 | Monoblos: Guscio ×49<br>Monoblos: Corno ×20<br>Minerale di machalite ×16 | 60.230 |
-| T4 | 435 | 1 | [Allenato](../abilita/allenato.md) 1 | Monoblos: Guscio ×103<br>Monoblos: Corno ×53<br>Monoblos: Gemma ×10<br>Minerale di machalite ×35 | 99.760 |
-| T5 | 562 | 2 | [Allenato](../abilita/allenato.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Monoblos: Guscio ×300<br>Monoblos: Corno ×180<br>Monoblos: Gemma ×40<br>Minerale di machalite ×120 | 217.240 |
+| Elmo Monoblos | 435 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Amicizia](../abilita/amicizia.md) 1 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×103<br>[Monoblos: Corno](../oggetti/monoblos-corno.md) ×53<br>[Monoblos: Gemma](../oggetti/monoblos-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 99.760 |
+| Cotta Monoblos | 435 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×103<br>[Monoblos: Corno](../oggetti/monoblos-corno.md) ×53<br>[Monoblos: Gemma](../oggetti/monoblos-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 99.760 |
+| Bracciali Monoblos | 435 | 1 | [Allenato](../abilita/allenato.md) 1 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×103<br>[Monoblos: Corno](../oggetti/monoblos-corno.md) ×53<br>[Monoblos: Gemma](../oggetti/monoblos-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 99.760 |
+| Spira Monoblos | 435 | 1 | [Carica su](../abilita/carica-su.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×103<br>[Monoblos: Corno](../oggetti/monoblos-corno.md) ×53<br>[Monoblos: Gemma](../oggetti/monoblos-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 99.760 |
+| Schinieri Monoblos | 435 | 1 | [Status up](../abilita/status-up.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×103<br>[Monoblos: Corno](../oggetti/monoblos-corno.md) ×53<br>[Monoblos: Gemma](../oggetti/monoblos-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 99.760 |
+| **Totale** | **2.175** | **7** |  |  |  |
 
-## Spira Monoblos
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="5" markdown>
+
+<p class="blocco-titolo">Tier T5</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 47 | — | [Carica su](../abilita/carica-su.md) 1 | Monoblos: Guscio ×10 | 1.830 |
-| T2 | 212 | — | [Carica su](../abilita/carica-su.md) 1 | Monoblos: Guscio ×18<br>Monoblos: Corno ×4 | 19.750 |
-| T3 | 330 | 1 | [Carica su](../abilita/carica-su.md) 1<br>[Punto debole](../abilita/punto-debole.md) 1 | Monoblos: Guscio ×49<br>Monoblos: Corno ×20<br>Minerale di machalite ×16 | 60.230 |
-| T4 | 435 | 1 | [Carica su](../abilita/carica-su.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Monoblos: Guscio ×103<br>Monoblos: Corno ×53<br>Monoblos: Gemma ×10<br>Minerale di machalite ×35 | 99.760 |
-| T5 | 562 | 1 | [Carica su](../abilita/carica-su.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Monoblos: Guscio ×300<br>Monoblos: Corno ×180<br>Monoblos: Gemma ×40<br>Minerale di machalite ×120 | 217.240 |
+| Elmo Monoblos | 562 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Amicizia](../abilita/amicizia.md) 1 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×300<br>[Monoblos: Corno](../oggetti/monoblos-corno.md) ×180<br>[Monoblos: Gemma](../oggetti/monoblos-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 217.240 |
+| Cotta Monoblos | 562 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 3<br>[Indebolito](../abilita/indebolito.md) 1 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×300<br>[Monoblos: Corno](../oggetti/monoblos-corno.md) ×180<br>[Monoblos: Gemma](../oggetti/monoblos-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 217.240 |
+| Bracciali Monoblos | 562 | 2 | [Allenato](../abilita/allenato.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×300<br>[Monoblos: Corno](../oggetti/monoblos-corno.md) ×180<br>[Monoblos: Gemma](../oggetti/monoblos-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 217.240 |
+| Spira Monoblos | 562 | 1 | [Carica su](../abilita/carica-su.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×300<br>[Monoblos: Corno](../oggetti/monoblos-corno.md) ×180<br>[Monoblos: Gemma](../oggetti/monoblos-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 217.240 |
+| Schinieri Monoblos | 562 | 2 | [Status up](../abilita/status-up.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Monoblos: Guscio](../oggetti/monoblos-guscio.md) ×300<br>[Monoblos: Corno](../oggetti/monoblos-corno.md) ×180<br>[Monoblos: Gemma](../oggetti/monoblos-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 217.240 |
+| **Totale** | **2.810** | **9** |  |  |  |
 
-## Schinieri Monoblos
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 47 | — | [Status up](../abilita/status-up.md) 1 | Monoblos: Guscio ×10 | 1.830 |
-| T2 | 212 | — | [Status up](../abilita/status-up.md) 2 | Monoblos: Guscio ×18<br>Monoblos: Corno ×4 | 19.750 |
-| T3 | 330 | 1 | [Status up](../abilita/status-up.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Monoblos: Guscio ×49<br>Monoblos: Corno ×20<br>Minerale di machalite ×16 | 60.230 |
-| T4 | 435 | 1 | [Status up](../abilita/status-up.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Monoblos: Guscio ×103<br>Monoblos: Corno ×53<br>Monoblos: Gemma ×10<br>Minerale di machalite ×35 | 99.760 |
-| T5 | 562 | 2 | [Status up](../abilita/status-up.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Monoblos: Guscio ×300<br>Monoblos: Corno ×180<br>Monoblos: Gemma ×40<br>Minerale di machalite ×120 | 217.240 |
+Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
-## Vedi anche
-
-- [Elenco delle armature](index.md)
-- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
+[Elenco delle armature](index.md) · [Prova questo set nella Forgia di Gemma](/forgia/)
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

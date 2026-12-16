@@ -1,86 +1,92 @@
 # Set Qurupeco
 
-<div class="infobox" markdown>
-
-<p class="infobox-titolo">Set Qurupeco</p>
-
-| | |
-|---|---|
-| Rango | C |
-| Tipo | mostro grande |
-| Mostro | [Qurupeco](../mostri/034-qurupeco.md) (grado 34) |
-| Pezzi | 5 |
-| Difesa al T5 | 2.805 |
-| Slot al T5 | 9 |
-| Essenza | [Essenza del Qurupeco](../abilita/essenza-del-qurupeco.md) |
-
-</div>
-
-**Set Qurupeco** è un'armatura di **rango C**, fatta con i materiali del [Qurupeco](../mostri/034-qurupeco.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
+Armatura di **rango C**, con i materiali del [Qurupeco](../mostri/034-qurupeco.md) (grado 34), 5 pezzi. Essenza: [Essenza del Qurupeco](../abilita/essenza-del-qurupeco.md).
 
 !!! abstract "Essenza del Qurupeco"
-    Si attiva indossando almeno 2 pezzi di questo set.
-
     - **Livello 1** (2 pezzi): il bersaglio della missione dà +2 materiali
     - **Livello 2** (3-4 pezzi): il bersaglio della missione dà +3 materiali
 
-    [Dettagli dell'abilità](../abilita/essenza-del-qurupeco.md)
+## Pezzi
 
-**Abilità con tutti i pezzi al T5:** [Fomentare](../abilita/fomentare.md) 2, [Instancabile](../abilita/instancabile.md) 2, [Medicina](../abilita/medicina.md) 2, [Stamina su](../abilita/stamina-su.md) 2, [Status up](../abilita/status-up.md) 2, [Concentrazione](../abilita/concentrazione.md) 2, [Maestro del Ko](../abilita/maestro-del-ko.md) 1, [Carica su](../abilita/carica-su.md) 1, [Benedizione](../abilita/benedizione.md) 1
+<p class="selettore"><label>Tier <select data-sel="tier"><option value="1" selected>T1</option><option value="2">T2</option><option value="3">T3</option><option value="4">T4</option><option value="5">T5</option></select></label></p>
 
-## Elmo Qurupeco
+<div class="blocco" data-blocco="tier" data-v="1" markdown>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<p class="blocco-titolo">Tier T1</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 40 | — | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1 | Qurupeco: Piuma ×10 | 1.430 |
-| T2 | 207 | 1 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1 | Qurupeco: Piuma ×18<br>Qurupeco: Sacca ×4 | 18.980 |
-| T3 | 326 | 1 | [Fomentare](../abilita/fomentare.md) 1<br>[Instancabile](../abilita/instancabile.md) 1 | Qurupeco: Piuma ×49<br>Qurupeco: Sacca ×20<br>Minerale di machalite ×16 | 58.940 |
-| T4 | 433 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Qurupeco: Piuma ×103<br>Qurupeco: Sacca ×53<br>Qurupeco: Gemma ×10<br>Minerale di machalite ×35 | 98.290 |
-| T5 | 561 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Qurupeco: Piuma ×300<br>Qurupeco: Sacca ×180<br>Qurupeco: Gemma ×40<br>Minerale di machalite ×120 | 215.440 |
+| Elmo Qurupeco | 40 | — | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×10 | 1.430 |
+| Cotta Qurupeco | 40 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 1 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×10 | 1.430 |
+| Bracciali Qurupeco | 40 | — | [Maestro del Ko](../abilita/maestro-del-ko.md) 1 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×10 | 1.430 |
+| Spira Qurupeco | 40 | — | [Status up](../abilita/status-up.md) 1 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×10 | 1.430 |
+| Schinieri Qurupeco | 40 | — | [Benedizione](../abilita/benedizione.md) 1 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×10 | 1.430 |
+| **Totale** | **200** | **1** |  |  |  |
 
-## Cotta Qurupeco
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="2" markdown>
+
+<p class="blocco-titolo">Tier T2</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 40 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 1 | Qurupeco: Piuma ×10 | 1.430 |
-| T2 | 207 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 2 | Qurupeco: Piuma ×18<br>Qurupeco: Sacca ×4 | 18.980 |
-| T3 | 326 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 2 | Qurupeco: Piuma ×49<br>Qurupeco: Sacca ×20<br>Minerale di machalite ×16 | 58.940 |
-| T4 | 433 | 2 | [Incoraggiare](../abilita/incoraggiare.md) 2 | Qurupeco: Piuma ×103<br>Qurupeco: Sacca ×53<br>Qurupeco: Gemma ×10<br>Minerale di machalite ×35 | 98.290 |
-| T5 | 561 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Medicina](../abilita/medicina.md) 2 | Qurupeco: Piuma ×300<br>Qurupeco: Sacca ×180<br>Qurupeco: Gemma ×40<br>Minerale di machalite ×120 | 215.440 |
+| Elmo Qurupeco | 207 | 1 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×18<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×4 | 18.980 |
+| Cotta Qurupeco | 207 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 2 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×18<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×4 | 18.980 |
+| Bracciali Qurupeco | 207 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×18<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×4 | 18.980 |
+| Spira Qurupeco | 207 | — | [Status up](../abilita/status-up.md) 2 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×18<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×4 | 18.980 |
+| Schinieri Qurupeco | 207 | — | [Benedizione](../abilita/benedizione.md) 1 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×18<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×4 | 18.980 |
+| **Totale** | **1.035** | **3** |  |  |  |
 
-## Bracciali Qurupeco
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="3" markdown>
+
+<p class="blocco-titolo">Tier T3</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 40 | — | [Maestro del Ko](../abilita/maestro-del-ko.md) 1 | Qurupeco: Piuma ×10 | 1.430 |
-| T2 | 207 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1 | Qurupeco: Piuma ×18<br>Qurupeco: Sacca ×4 | 18.980 |
-| T3 | 326 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1<br>[Stamina su](../abilita/stamina-su.md) 1 | Qurupeco: Piuma ×49<br>Qurupeco: Sacca ×20<br>Minerale di machalite ×16 | 58.940 |
-| T4 | 433 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1<br>[Stamina su](../abilita/stamina-su.md) 2 | Qurupeco: Piuma ×103<br>Qurupeco: Sacca ×53<br>Qurupeco: Gemma ×10<br>Minerale di machalite ×35 | 98.290 |
-| T5 | 561 | 2 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1<br>[Stamina su](../abilita/stamina-su.md) 2 | Qurupeco: Piuma ×300<br>Qurupeco: Sacca ×180<br>Qurupeco: Gemma ×40<br>Minerale di machalite ×120 | 215.440 |
+| Elmo Qurupeco | 326 | 1 | [Fomentare](../abilita/fomentare.md) 1<br>[Instancabile](../abilita/instancabile.md) 1 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×49<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.940 |
+| Cotta Qurupeco | 326 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 2 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×49<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.940 |
+| Bracciali Qurupeco | 326 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1<br>[Stamina su](../abilita/stamina-su.md) 1 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×49<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.940 |
+| Spira Qurupeco | 326 | 1 | [Status up](../abilita/status-up.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×49<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.940 |
+| Schinieri Qurupeco | 326 | 1 | [Benedizione](../abilita/benedizione.md) 1<br>[Concentrazione](../abilita/concentrazione.md) 1 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×49<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.940 |
+| **Totale** | **1.630** | **5** |  |  |  |
 
-## Spira Qurupeco
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="4" markdown>
+
+<p class="blocco-titolo">Tier T4</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 40 | — | [Status up](../abilita/status-up.md) 1 | Qurupeco: Piuma ×10 | 1.430 |
-| T2 | 207 | — | [Status up](../abilita/status-up.md) 2 | Qurupeco: Piuma ×18<br>Qurupeco: Sacca ×4 | 18.980 |
-| T3 | 326 | 1 | [Status up](../abilita/status-up.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | Qurupeco: Piuma ×49<br>Qurupeco: Sacca ×20<br>Minerale di machalite ×16 | 58.940 |
-| T4 | 433 | 1 | [Status up](../abilita/status-up.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | Qurupeco: Piuma ×103<br>Qurupeco: Sacca ×53<br>Qurupeco: Gemma ×10<br>Minerale di machalite ×35 | 98.290 |
-| T5 | 561 | 1 | [Status up](../abilita/status-up.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | Qurupeco: Piuma ×300<br>Qurupeco: Sacca ×180<br>Qurupeco: Gemma ×40<br>Minerale di machalite ×120 | 215.440 |
+| Elmo Qurupeco | 433 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×103<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×53<br>[Qurupeco: Gemma](../oggetti/qurupeco-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 98.290 |
+| Cotta Qurupeco | 433 | 2 | [Incoraggiare](../abilita/incoraggiare.md) 2 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×103<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×53<br>[Qurupeco: Gemma](../oggetti/qurupeco-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 98.290 |
+| Bracciali Qurupeco | 433 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1<br>[Stamina su](../abilita/stamina-su.md) 2 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×103<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×53<br>[Qurupeco: Gemma](../oggetti/qurupeco-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 98.290 |
+| Spira Qurupeco | 433 | 1 | [Status up](../abilita/status-up.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×103<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×53<br>[Qurupeco: Gemma](../oggetti/qurupeco-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 98.290 |
+| Schinieri Qurupeco | 433 | 1 | [Benedizione](../abilita/benedizione.md) 1<br>[Concentrazione](../abilita/concentrazione.md) 2 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×103<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×53<br>[Qurupeco: Gemma](../oggetti/qurupeco-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 98.290 |
+| **Totale** | **2.165** | **7** |  |  |  |
 
-## Schinieri Qurupeco
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="5" markdown>
+
+<p class="blocco-titolo">Tier T5</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 40 | — | [Benedizione](../abilita/benedizione.md) 1 | Qurupeco: Piuma ×10 | 1.430 |
-| T2 | 207 | — | [Benedizione](../abilita/benedizione.md) 1 | Qurupeco: Piuma ×18<br>Qurupeco: Sacca ×4 | 18.980 |
-| T3 | 326 | 1 | [Benedizione](../abilita/benedizione.md) 1<br>[Concentrazione](../abilita/concentrazione.md) 1 | Qurupeco: Piuma ×49<br>Qurupeco: Sacca ×20<br>Minerale di machalite ×16 | 58.940 |
-| T4 | 433 | 1 | [Benedizione](../abilita/benedizione.md) 1<br>[Concentrazione](../abilita/concentrazione.md) 2 | Qurupeco: Piuma ×103<br>Qurupeco: Sacca ×53<br>Qurupeco: Gemma ×10<br>Minerale di machalite ×35 | 98.290 |
-| T5 | 561 | 2 | [Benedizione](../abilita/benedizione.md) 1<br>[Concentrazione](../abilita/concentrazione.md) 2 | Qurupeco: Piuma ×300<br>Qurupeco: Sacca ×180<br>Qurupeco: Gemma ×40<br>Minerale di machalite ×120 | 215.440 |
+| Elmo Qurupeco | 561 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×300<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×180<br>[Qurupeco: Gemma](../oggetti/qurupeco-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 215.440 |
+| Cotta Qurupeco | 561 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Medicina](../abilita/medicina.md) 2 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×300<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×180<br>[Qurupeco: Gemma](../oggetti/qurupeco-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 215.440 |
+| Bracciali Qurupeco | 561 | 2 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1<br>[Stamina su](../abilita/stamina-su.md) 2 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×300<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×180<br>[Qurupeco: Gemma](../oggetti/qurupeco-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 215.440 |
+| Spira Qurupeco | 561 | 1 | [Status up](../abilita/status-up.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×300<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×180<br>[Qurupeco: Gemma](../oggetti/qurupeco-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 215.440 |
+| Schinieri Qurupeco | 561 | 2 | [Benedizione](../abilita/benedizione.md) 1<br>[Concentrazione](../abilita/concentrazione.md) 2 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×300<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×180<br>[Qurupeco: Gemma](../oggetti/qurupeco-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 215.440 |
+| **Totale** | **2.805** | **9** |  |  |  |
 
-## Vedi anche
+</div>
 
-- [Elenco delle armature](index.md)
-- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
+Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
+
+[Elenco delle armature](index.md) · [Prova questo set nella Forgia di Gemma](/forgia/)
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

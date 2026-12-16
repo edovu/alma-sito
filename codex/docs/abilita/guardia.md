@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Categoria | [Statistica](index.md#statistica) |
+| Categoria | Statistica |
 | Livello massimo | 3 (fino a 5 con [Essenza del Tigrex](essenza-del-tigrex.md)) |
 | Armi | tutte |
 | Si trova su | armature, gemme |
@@ -81,8 +81,8 @@
 
 ## Vedi anche
 
-- [Tutte le abilità statistica](index.md#statistica)
-- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Tutte le abilità](index.md)
+- [Come funzionano i punti abilità](../armature/index.md)
 - [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -24,7 +24,7 @@ Le risposte del bot sono visibili **solo a te** e si cancellano da sole: dopo **
 - I mostri compaiono **uno alla volta**, in ordine dal [mostro](../mostri/index.md) 1 al 100. Dopo il 100 parte il **ciclo** successivo, con mostri più forti, fino al ciclo 10 (che poi si ripete). Il messaggio della caccia ha come titolo il nome del mostro e sotto, in corsivo, *Ciclo X · Mostro N*.
 - Sotto al mostro ci sono quattro bottoni:
     - **Attacca**: un clic è un attacco.
-    - **Oggetti**: usa i [consumabili](../oggetti/consumabili.md) comprati al Market.
+    - **Oggetti**: usa i [consumabili](../mercato/index.md#consumabili) comprati al Market.
     - **Segnala**: tagga il ruolo della caccia, una volta per mostro.
     - **Ricerca**: si attiva quando il mostro muore, **solo per chi non l'ha attaccato**. Dà l'esperienza dell'uccisione più quella di 2 colpi di stamina, zenny e qualche materiale, una volta per mostro.
 
@@ -70,7 +70,7 @@ Per provare un'arma senza rischi c'è il **Manichino** (`/dummy`).
 
 ### Consumabili
 
-I [consumabili](../oggetti/consumabili.md) si usano dal bottone **Oggetti**, solo **dopo aver attaccato** quel mostro e se sei ancora in piedi. Valgono solo per quel mostro.
+I [consumabili](../mercato/index.md#consumabili) si usano dal bottone **Oggetti**, solo **dopo aver attaccato** quel mostro e se sei ancora in piedi. Valgono solo per quel mostro.
 I buff dello stesso tipo non si sommano (conta il più forte); riusarne uno ne rinnova la durata.
 
 ## Le missioni
@@ -87,7 +87,7 @@ Dal bottone 🎟️ **Posta una missione** della Bacheca: scegli il ticket, poi 
 - Il ciclo si sceglie da 1 fino al record della Gilda per quel mostro: su un mostro mai raggiunto non si posta una missione. Per esempio, con il record al mostro 10 del ciclo 2, il mostro 10 si sceglie fino al ciclo 2 e il mostro 11 solo al ciclo 1.
 - Una missione alla volta; ogni giocatore può postarne **una ogni ora**.
 
-I ticket mostri si ottengono uccidendo i mostri della caccia (10%), aprendo i [Box di gilda](../oggetti/gioielli-box-ticket.md#box-di-gilda), che danno 2 ticket del loro grado (il leggendario 3), o al [Market](../mercato/index.md#ticket-mostri). I **vecchi ticket di un solo mostro** (fino alla 0.10.7) servono ancora per una missione su quel mostro, ma non si trovano più: al 🛒 Market il bottone 🔄 **Converti ticket** li cambia gratis, uno per uno, nel ticket del loro grado (Teostra, il mostro 55, diventa un Ticket mostri 41-60). Nello stesso pannello **Posta una missione** c'è il bottone 🎁 **Apri box** (col numero di box che hai), dove scegli il box, vedi cosa contiene e la probabilità di un talismano, e lo apri.
+I ticket mostri si ottengono uccidendo i mostri della caccia (10%), aprendo i [Box di gilda](../spedizioni/index.md#box-di-gilda), che danno 2 ticket del loro grado (il leggendario 3), o al [Market](../mercato/index.md#ticket-mostri). I **vecchi ticket di un solo mostro** (fino alla 0.10.7) servono ancora per una missione su quel mostro, ma non si trovano più: al 🛒 Market il bottone 🔄 **Converti ticket** li cambia gratis, uno per uno, nel ticket del loro grado (Teostra, il mostro 55, diventa un Ticket mostri 41-60). Nello stesso pannello **Posta una missione** c'è il bottone 🎁 **Apri box** (col numero di box che hai), dove scegli il box, vedi cosa contiene e la probabilità di un talismano, e lo apri.
 
 ## Il sacco abbandonato
 

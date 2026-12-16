@@ -1,57 +1,172 @@
 # Ceanataur
 
-<div class="infobox" markdown>
+Mostro di **grado 13** su 100. Livello consigliato: **21** al ciclo 1, **494** al ciclo 10.
 
-<p class="infobox-titolo">Ceanataur</p>
+## Drop
 
-| | |
-|---|---|
-| Grado | 13 su 100 |
-| Livello consigliato | 21 (ciclo 1) |
-| Vita al ciclo 1 | 379 |
-| Materiali | Corazza<br>Zampa<br>Artiglio |
-| Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Set Ceanataur](../armature/set-ceanataur.md) |
+<p class="selettore"><label>Ciclo <select data-sel="ciclo"><option value="1" selected>Ciclo 1</option><option value="2">Ciclo 2</option><option value="3">Ciclo 3</option><option value="4">Ciclo 4</option><option value="5">Ciclo 5</option><option value="6">Ciclo 6</option><option value="7">Ciclo 7</option><option value="8">Ciclo 8</option><option value="9">Ciclo 9</option><option value="10">Ciclo 10</option></select></label></p>
+
+<div class="blocco" data-blocco="ciclo" data-v="1" markdown>
+
+<p class="blocco-titolo">Ciclo 1</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) | comune | 100% |
+| [Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) | non comune | — |
+| [Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) | raro | — |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (100%) | ticket sfida | 4% |
 
 </div>
 
-Il **Ceanataur** è il mostro di **grado 13** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 21; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+<div class="blocco" data-blocco="ciclo" data-v="2" markdown>
 
-## Materiali
+<p class="blocco-titolo">Ciclo 2</p>
 
-| Materiale | Rarità |
-|---|---|
-| Ceanataur: Corazza | comune |
-| Ceanataur: Zampa | non comune |
-| Ceanataur: Artiglio | raro |
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) | comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) | non comune | 30% |
+| [Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) | raro | — |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 4% |
 
-## Armi che usano i suoi materiali
+</div>
 
-- **Ramo Acqua:** [Spadone](../armi/spadone.md#acqua), [Spada e scudo](../armi/spada-e-scudo.md#acqua), [Duals (Doppie lame)](../armi/duals.md#acqua), [Martello](../armi/martello.md#acqua), [Corno da caccia](../armi/corno-da-caccia.md#acqua), [Lancia](../armi/lancia.md#acqua), [Spada lunga](../armi/spada-lunga.md#acqua), [Falcione](../armi/falcione.md#acqua), [Lama caricata](../armi/lama-caricata.md#acqua), [Spadascia](../armi/spadascia.md#acqua), [Lancia-fucile](../armi/lancia-fucile.md#acqua), [Balestra leggera](../armi/balestra-leggera.md#acqua), [Balestra pesante](../armi/balestra-pesante.md#acqua), [Arco](../armi/arco.md#acqua), [Tonfa](../armi/tonfa.md#acqua)
+<div class="blocco" data-blocco="ciclo" data-v="3" markdown>
 
-## Armature
+<p class="blocco-titolo">Ciclo 3</p>
 
-[Set Ceanataur](../armature/set-ceanataur.md)
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) | comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) | non comune | 60% |
+| [Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) | raro | — |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 4% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="4" markdown>
+
+<p class="blocco-titolo">Ciclo 4</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) | comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) | non comune | 100% |
+| [Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) | raro | — |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 4% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="5" markdown>
+
+<p class="blocco-titolo">Ciclo 5</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) | comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) | non comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) | raro | 5% |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 4% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="6" markdown>
+
+<p class="blocco-titolo">Ciclo 6</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) | non comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) | raro | 30% |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 4% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="7" markdown>
+
+<p class="blocco-titolo">Ciclo 7</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) | non comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) | raro | 35% |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 4% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="8" markdown>
+
+<p class="blocco-titolo">Ciclo 8</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) | non comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) | raro | 60% |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 4% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="9" markdown>
+
+<p class="blocco-titolo">Ciclo 9</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) | raro | 65% |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 4% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="10" markdown>
+
+<p class="blocco-titolo">Ciclo 10</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) | raro | 100% |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 4% |
+
+</div>
+
+Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e regole: [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo). Chi colpisce il mostro può trovare anche un [Box di gilda](../spedizioni/index.md#box-di-gilda), in base al proprio livello.
 
 ## Statistiche per ciclo
 
-| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+| Ciclo | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|
-| 1 | 379 | 20 | 369 | 632 | 478 | 21 |
-| 2 | 13.743 | 253 | 1.473 | 11.060 | 9.002 | 162 |
-| 3 | 48.997 | 657 | 2.187 | 24.093 | 21.222 | 263 |
-| 4 | 143.512 | 1.513 | 2.667 | 37.202 | 35.709 | 336 |
-| 5 | 354.845 | 3.275 | 3.038 | 49.259 | 51.939 | 387 |
-| 6 | 677.066 | 5.881 | 3.337 | 59.601 | 69.710 | 425 |
-| 7 | 1.126.005 | 9.237 | 3.558 | 67.514 | 88.652 | 451 |
-| 8 | 1.616.856 | 13.264 | 3.758 | 72.634 | 108.711 | 470 |
-| 9 | 2.651.452 | 20.606 | 3.885 | 74.587 | 129.782 | 484 |
-| 10 | 9.197.267 | 30.017 | 4.016 | 74.596 | 151.782 | 494 |
+| 1 | 21 | 379 | 20 | 369 | 632 | 478 |
+| 2 | 162 | 13.743 | 253 | 1.473 | 11.060 | 9.002 |
+| 3 | 263 | 48.997 | 657 | 2.187 | 24.093 | 21.222 |
+| 4 | 336 | 143.512 | 1.513 | 2.667 | 37.202 | 35.709 |
+| 5 | 387 | 354.845 | 3.275 | 3.038 | 49.259 | 51.939 |
+| 6 | 425 | 677.066 | 5.881 | 3.337 | 59.601 | 69.710 |
+| 7 | 451 | 1.126.005 | 9.237 | 3.558 | 67.514 | 88.652 |
+| 8 | 470 | 1.616.856 | 13.264 | 3.758 | 72.634 | 108.711 |
+| 9 | 484 | 2.651.452 | 20.606 | 3.885 | 74.587 | 129.782 |
+| 10 | 494 | 9.197.267 | 30.017 | 4.016 | 74.596 | 151.782 |
 
-## Vedi anche
+## I suoi materiali servono per
 
-- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
-- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
+- **Armatura:** [Set Ceanataur](../armature/set-ceanataur.md)
+- **Armi, ramo Acqua:** [Spadone](../armi/spadone.md), [Spada e scudo](../armi/spada-e-scudo.md), [Duals (Doppie lame)](../armi/duals.md), [Martello](../armi/martello.md), [Corno da caccia](../armi/corno-da-caccia.md), [Lancia](../armi/lancia.md), [Spada lunga](../armi/spada-lunga.md), [Falcione](../armi/falcione.md), [Lama caricata](../armi/lama-caricata.md), [Spadascia](../armi/spadascia.md), [Lancia-fucile](../armi/lancia-fucile.md), [Balestra leggera](../armi/balestra-leggera.md), [Balestra pesante](../armi/balestra-pesante.md), [Arco](../armi/arco.md), [Tonfa](../armi/tonfa.md)
 
 ---
 

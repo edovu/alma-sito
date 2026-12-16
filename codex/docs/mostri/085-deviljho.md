@@ -1,57 +1,172 @@
 # Deviljho
 
-<div class="infobox" markdown>
+Mostro di **grado 85** su 100. Livello consigliato: **127** al ciclo 1, **499** al ciclo 10.
 
-<p class="infobox-titolo">Deviljho</p>
+## Drop
 
-| | |
-|---|---|
-| Grado | 85 su 100 |
-| Livello consigliato | 127 (ciclo 1) |
-| Vita al ciclo 1 | 6.628 |
-| Materiali | Scaglia<br>Zanna<br>Gemma |
-| Ticket | [Ticket mostri 81-100](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Set Deviljho](../armature/set-deviljho.md) |
+<p class="selettore"><label>Ciclo <select data-sel="ciclo"><option value="1" selected>Ciclo 1</option><option value="2">Ciclo 2</option><option value="3">Ciclo 3</option><option value="4">Ciclo 4</option><option value="5">Ciclo 5</option><option value="6">Ciclo 6</option><option value="7">Ciclo 7</option><option value="8">Ciclo 8</option><option value="9">Ciclo 9</option><option value="10">Ciclo 10</option></select></label></p>
+
+<div class="blocco" data-blocco="ciclo" data-v="1" markdown>
+
+<p class="blocco-titolo">Ciclo 1</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) | comune | 100% |
+| [Deviljho: Zanna](../oggetti/deviljho-zanna.md) | non comune | — |
+| [Deviljho: Gemma](../oggetti/deviljho-gemma.md) | raro | — |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (100%) | ticket sfida | 22% |
 
 </div>
 
-Il **Deviljho** è il mostro di **grado 85** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 127; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+<div class="blocco" data-blocco="ciclo" data-v="2" markdown>
 
-## Materiali
+<p class="blocco-titolo">Ciclo 2</p>
 
-| Materiale | Rarità |
-|---|---|
-| Deviljho: Scaglia | comune |
-| Deviljho: Zanna | non comune |
-| Deviljho: Gemma | raro |
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) | comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Deviljho: Zanna](../oggetti/deviljho-zanna.md) | non comune | 30% |
+| [Deviljho: Gemma](../oggetti/deviljho-gemma.md) | raro | — |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 22% |
 
-## Armi che usano i suoi materiali
+</div>
 
-- **Ramo Drago:** [Spadone](../armi/spadone.md#drago), [Spada e scudo](../armi/spada-e-scudo.md#drago), [Duals (Doppie lame)](../armi/duals.md#drago), [Martello](../armi/martello.md#drago), [Corno da caccia](../armi/corno-da-caccia.md#drago), [Lancia](../armi/lancia.md#drago), [Spada lunga](../armi/spada-lunga.md#drago), [Falcione](../armi/falcione.md#drago), [Lama caricata](../armi/lama-caricata.md#drago), [Spadascia](../armi/spadascia.md#drago), [Lancia-fucile](../armi/lancia-fucile.md#drago), [Balestra leggera](../armi/balestra-leggera.md#drago), [Balestra pesante](../armi/balestra-pesante.md#drago), [Arco](../armi/arco.md#drago), [Tonfa](../armi/tonfa.md#drago)
+<div class="blocco" data-blocco="ciclo" data-v="3" markdown>
 
-## Armature
+<p class="blocco-titolo">Ciclo 3</p>
 
-[Set Deviljho](../armature/set-deviljho.md)
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) | comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Deviljho: Zanna](../oggetti/deviljho-zanna.md) | non comune | 60% |
+| [Deviljho: Gemma](../oggetti/deviljho-gemma.md) | raro | — |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 22% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="4" markdown>
+
+<p class="blocco-titolo">Ciclo 4</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) | comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Deviljho: Zanna](../oggetti/deviljho-zanna.md) | non comune | 100% |
+| [Deviljho: Gemma](../oggetti/deviljho-gemma.md) | raro | — |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 22% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="5" markdown>
+
+<p class="blocco-titolo">Ciclo 5</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) | comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Deviljho: Zanna](../oggetti/deviljho-zanna.md) | non comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Deviljho: Gemma](../oggetti/deviljho-gemma.md) | raro | 5% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 22% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="6" markdown>
+
+<p class="blocco-titolo">Ciclo 6</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Deviljho: Zanna](../oggetti/deviljho-zanna.md) | non comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Deviljho: Gemma](../oggetti/deviljho-gemma.md) | raro | 30% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 22% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="7" markdown>
+
+<p class="blocco-titolo">Ciclo 7</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Deviljho: Zanna](../oggetti/deviljho-zanna.md) | non comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Deviljho: Gemma](../oggetti/deviljho-gemma.md) | raro | 35% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 22% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="8" markdown>
+
+<p class="blocco-titolo">Ciclo 8</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Deviljho: Zanna](../oggetti/deviljho-zanna.md) | non comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Deviljho: Gemma](../oggetti/deviljho-gemma.md) | raro | 60% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 22% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="9" markdown>
+
+<p class="blocco-titolo">Ciclo 9</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Deviljho: Zanna](../oggetti/deviljho-zanna.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Deviljho: Gemma](../oggetti/deviljho-gemma.md) | raro | 65% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 22% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="10" markdown>
+
+<p class="blocco-titolo">Ciclo 10</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Deviljho: Zanna](../oggetti/deviljho-zanna.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Deviljho: Gemma](../oggetti/deviljho-gemma.md) | raro | 100% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 22% |
+
+</div>
+
+Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e regole: [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo). Chi colpisce il mostro può trovare anche un [Box di gilda](../spedizioni/index.md#box-di-gilda), in base al proprio livello.
 
 ## Statistiche per ciclo
 
-| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+| Ciclo | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|
-| 1 | 6.628 | 146 | 1.217 | 7.682 | 6.122 | 127 |
-| 2 | 39.336 | 528 | 2.003 | 20.371 | 17.539 | 238 |
-| 3 | 105.078 | 1.194 | 2.557 | 33.600 | 31.460 | 318 |
-| 4 | 273.818 | 2.696 | 2.962 | 46.037 | 47.238 | 375 |
-| 5 | 582.561 | 5.061 | 3.256 | 56.864 | 64.534 | 415 |
-| 6 | 1.002.746 | 8.226 | 3.502 | 65.562 | 83.230 | 445 |
-| 7 | 1.471.762 | 12.073 | 3.707 | 71.504 | 102.988 | 466 |
-| 8 | 2.249.964 | 17.486 | 3.844 | 74.379 | 123.785 | 481 |
-| 9 | 5.642.908 | 28.049 | 3.982 | 74.596 | 145.532 | 491 |
-| 10 | 13.649.387 | 35.360 | 4.096 | 74.596 | 168.159 | 499 |
+| 1 | 127 | 6.628 | 146 | 1.217 | 7.682 | 6.122 |
+| 2 | 238 | 39.336 | 528 | 2.003 | 20.371 | 17.539 |
+| 3 | 318 | 105.078 | 1.194 | 2.557 | 33.600 | 31.460 |
+| 4 | 375 | 273.818 | 2.696 | 2.962 | 46.037 | 47.238 |
+| 5 | 415 | 582.561 | 5.061 | 3.256 | 56.864 | 64.534 |
+| 6 | 445 | 1.002.746 | 8.226 | 3.502 | 65.562 | 83.230 |
+| 7 | 466 | 1.471.762 | 12.073 | 3.707 | 71.504 | 102.988 |
+| 8 | 481 | 2.249.964 | 17.486 | 3.844 | 74.379 | 123.785 |
+| 9 | 491 | 5.642.908 | 28.049 | 3.982 | 74.596 | 145.532 |
+| 10 | 499 | 13.649.387 | 35.360 | 4.096 | 74.596 | 168.159 |
 
-## Vedi anche
+## I suoi materiali servono per
 
-- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
-- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
+- **Armatura:** [Set Deviljho](../armature/set-deviljho.md)
+- **Armi, ramo Drago:** [Spadone](../armi/spadone.md), [Spada e scudo](../armi/spada-e-scudo.md), [Duals (Doppie lame)](../armi/duals.md), [Martello](../armi/martello.md), [Corno da caccia](../armi/corno-da-caccia.md), [Lancia](../armi/lancia.md), [Spada lunga](../armi/spada-lunga.md), [Falcione](../armi/falcione.md), [Lama caricata](../armi/lama-caricata.md), [Spadascia](../armi/spadascia.md), [Lancia-fucile](../armi/lancia-fucile.md), [Balestra leggera](../armi/balestra-leggera.md), [Balestra pesante](../armi/balestra-pesante.md), [Arco](../armi/arco.md), [Tonfa](../armi/tonfa.md)
 
 ---
 

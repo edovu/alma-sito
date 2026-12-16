@@ -1,77 +1,88 @@
 # Set Gammoth
 
-<div class="infobox" markdown>
+Armatura di **rango B**, con i materiali del [Gammoth](../mostri/056-gammoth.md) (grado 56), 5 pezzi.
 
-<p class="infobox-titolo">Set Gammoth</p>
+## Pezzi
 
-| | |
-|---|---|
-| Rango | B |
-| Tipo | mostro grande |
-| Mostro | [Gammoth](../mostri/056-gammoth.md) (grado 56) |
-| Pezzi | 5 |
-| Difesa al T5 | 2.825 |
-| Slot al T5 | 11 |
+<p class="selettore"><label>Tier <select data-sel="tier"><option value="1" selected>T1</option><option value="2">T2</option><option value="3">T3</option><option value="4">T4</option><option value="5">T5</option></select></label></p>
+
+<div class="blocco" data-blocco="tier" data-v="1" markdown>
+
+<p class="blocco-titolo">Tier T1</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| Elmo Gammoth | 62 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×10 | 2.780 |
+| Cotta Gammoth | 62 | 1 | [Evasione](../abilita/evasione.md) 1 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×10 | 2.780 |
+| Bracciali Gammoth | 62 | 1 | [Recupero](../abilita/recupero.md) 1 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×10 | 2.780 |
+| Spira Gammoth | 62 | — | [Attacco su](../abilita/attacco-su.md) 1 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×10 | 2.780 |
+| Schinieri Gammoth | 62 | — | [Vita su](../abilita/vita-su.md) 1 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×10 | 2.780 |
+| **Totale** | **310** | **3** |  |  |  |
 
 </div>
 
-**Set Gammoth** è un'armatura di **rango B**, fatta con i materiali del [Gammoth](../mostri/056-gammoth.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
+<div class="blocco" data-blocco="tier" data-v="2" markdown>
 
-**Abilità con tutti i pezzi al T5:** [Recupero](../abilita/recupero.md) 3, [Fortezza](../abilita/fortezza.md) 2, [Evasione](../abilita/evasione.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Guardia](../abilita/guardia.md) 2, [Adrenalina](../abilita/adrenalina.md) 1, [Scherma](../abilita/scherma.md) 1, [Colpo fortunato](../abilita/colpo-fortunato.md) 1, [Ripresa](../abilita/ripresa.md) 1
+<p class="blocco-titolo">Tier T2</p>
 
-## Elmo Gammoth
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 62 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Gammoth: Pelliccia ×10 | 2.780 |
-| T2 | 222 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Gammoth: Pelliccia ×18<br>Gammoth: Zanna ×4 | 21.420 |
-| T3 | 337 | 2 | [Fortezza](../abilita/fortezza.md) 1 | Gammoth: Pelliccia ×49<br>Gammoth: Zanna ×20<br>Minerale di dragonite ×16 | 63.010 |
-| T4 | 441 | 2 | [Fortezza](../abilita/fortezza.md) 1 | Gammoth: Pelliccia ×103<br>Gammoth: Zanna ×53<br>Gammoth: Gemma ×10<br>Minerale di dragonite ×35 | 102.920 |
-| T5 | 565 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Adrenalina](../abilita/adrenalina.md) 1 | Gammoth: Pelliccia ×300<br>Gammoth: Zanna ×180<br>Gammoth: Gemma ×40<br>Minerale di dragonite ×120 | 221.100 |
+| Elmo Gammoth | 222 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×18<br>[Gammoth: Zanna](../oggetti/gammoth-zanna.md) ×4 | 21.420 |
+| Cotta Gammoth | 222 | 1 | [Evasione](../abilita/evasione.md) 2 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×18<br>[Gammoth: Zanna](../oggetti/gammoth-zanna.md) ×4 | 21.420 |
+| Bracciali Gammoth | 222 | 1 | [Recupero](../abilita/recupero.md) 2 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×18<br>[Gammoth: Zanna](../oggetti/gammoth-zanna.md) ×4 | 21.420 |
+| Spira Gammoth | 222 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×18<br>[Gammoth: Zanna](../oggetti/gammoth-zanna.md) ×4 | 21.420 |
+| Schinieri Gammoth | 222 | 1 | [Vita su](../abilita/vita-su.md) 2 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×18<br>[Gammoth: Zanna](../oggetti/gammoth-zanna.md) ×4 | 21.420 |
+| **Totale** | **1.110** | **5** |  |  |  |
 
-## Cotta Gammoth
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="3" markdown>
+
+<p class="blocco-titolo">Tier T3</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 62 | 1 | [Evasione](../abilita/evasione.md) 1 | Gammoth: Pelliccia ×10 | 2.780 |
-| T2 | 222 | 1 | [Evasione](../abilita/evasione.md) 2 | Gammoth: Pelliccia ×18<br>Gammoth: Zanna ×4 | 21.420 |
-| T3 | 337 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Gammoth: Pelliccia ×49<br>Gammoth: Zanna ×20<br>Minerale di dragonite ×16 | 63.010 |
-| T4 | 441 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Gammoth: Pelliccia ×103<br>Gammoth: Zanna ×53<br>Gammoth: Gemma ×10<br>Minerale di dragonite ×35 | 102.920 |
-| T5 | 565 | 3 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Gammoth: Pelliccia ×300<br>Gammoth: Zanna ×180<br>Gammoth: Gemma ×40<br>Minerale di dragonite ×120 | 221.100 |
+| Elmo Gammoth | 337 | 2 | [Fortezza](../abilita/fortezza.md) 1 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×49<br>[Gammoth: Zanna](../oggetti/gammoth-zanna.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.010 |
+| Cotta Gammoth | 337 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×49<br>[Gammoth: Zanna](../oggetti/gammoth-zanna.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.010 |
+| Bracciali Gammoth | 337 | 1 | [Recupero](../abilita/recupero.md) 2 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×49<br>[Gammoth: Zanna](../oggetti/gammoth-zanna.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.010 |
+| Spira Gammoth | 337 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×49<br>[Gammoth: Zanna](../oggetti/gammoth-zanna.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.010 |
+| Schinieri Gammoth | 337 | 1 | [Vita su](../abilita/vita-su.md) 2 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×49<br>[Gammoth: Zanna](../oggetti/gammoth-zanna.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.010 |
+| **Totale** | **1.685** | **7** |  |  |  |
 
-## Bracciali Gammoth
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="4" markdown>
+
+<p class="blocco-titolo">Tier T4</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 62 | 1 | [Recupero](../abilita/recupero.md) 1 | Gammoth: Pelliccia ×10 | 2.780 |
-| T2 | 222 | 1 | [Recupero](../abilita/recupero.md) 2 | Gammoth: Pelliccia ×18<br>Gammoth: Zanna ×4 | 21.420 |
-| T3 | 337 | 1 | [Recupero](../abilita/recupero.md) 2 | Gammoth: Pelliccia ×49<br>Gammoth: Zanna ×20<br>Minerale di dragonite ×16 | 63.010 |
-| T4 | 441 | 2 | [Recupero](../abilita/recupero.md) 2 | Gammoth: Pelliccia ×103<br>Gammoth: Zanna ×53<br>Gammoth: Gemma ×10<br>Minerale di dragonite ×35 | 102.920 |
-| T5 | 565 | 2 | [Recupero](../abilita/recupero.md) 3<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | Gammoth: Pelliccia ×300<br>Gammoth: Zanna ×180<br>Gammoth: Gemma ×40<br>Minerale di dragonite ×120 | 221.100 |
+| Elmo Gammoth | 441 | 2 | [Fortezza](../abilita/fortezza.md) 1 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×103<br>[Gammoth: Zanna](../oggetti/gammoth-zanna.md) ×53<br>[Gammoth: Gemma](../oggetti/gammoth-gemma.md) ×10<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×35 | 102.920 |
+| Cotta Gammoth | 441 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×103<br>[Gammoth: Zanna](../oggetti/gammoth-zanna.md) ×53<br>[Gammoth: Gemma](../oggetti/gammoth-gemma.md) ×10<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×35 | 102.920 |
+| Bracciali Gammoth | 441 | 2 | [Recupero](../abilita/recupero.md) 2 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×103<br>[Gammoth: Zanna](../oggetti/gammoth-zanna.md) ×53<br>[Gammoth: Gemma](../oggetti/gammoth-gemma.md) ×10<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×35 | 102.920 |
+| Spira Gammoth | 441 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×103<br>[Gammoth: Zanna](../oggetti/gammoth-zanna.md) ×53<br>[Gammoth: Gemma](../oggetti/gammoth-gemma.md) ×10<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×35 | 102.920 |
+| Schinieri Gammoth | 441 | 2 | [Vita su](../abilita/vita-su.md) 3 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×103<br>[Gammoth: Zanna](../oggetti/gammoth-zanna.md) ×53<br>[Gammoth: Gemma](../oggetti/gammoth-gemma.md) ×10<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×35 | 102.920 |
+| **Totale** | **2.205** | **9** |  |  |  |
 
-## Spira Gammoth
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="5" markdown>
+
+<p class="blocco-titolo">Tier T5</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 62 | — | [Attacco su](../abilita/attacco-su.md) 1 | Gammoth: Pelliccia ×10 | 2.780 |
-| T2 | 222 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Gammoth: Pelliccia ×18<br>Gammoth: Zanna ×4 | 21.420 |
-| T3 | 337 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Gammoth: Pelliccia ×49<br>Gammoth: Zanna ×20<br>Minerale di dragonite ×16 | 63.010 |
-| T4 | 441 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | Gammoth: Pelliccia ×103<br>Gammoth: Zanna ×53<br>Gammoth: Gemma ×10<br>Minerale di dragonite ×35 | 102.920 |
-| T5 | 565 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | Gammoth: Pelliccia ×300<br>Gammoth: Zanna ×180<br>Gammoth: Gemma ×40<br>Minerale di dragonite ×120 | 221.100 |
+| Elmo Gammoth | 565 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Adrenalina](../abilita/adrenalina.md) 1 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×300<br>[Gammoth: Zanna](../oggetti/gammoth-zanna.md) ×180<br>[Gammoth: Gemma](../oggetti/gammoth-gemma.md) ×40<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×120 | 221.100 |
+| Cotta Gammoth | 565 | 3 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×300<br>[Gammoth: Zanna](../oggetti/gammoth-zanna.md) ×180<br>[Gammoth: Gemma](../oggetti/gammoth-gemma.md) ×40<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×120 | 221.100 |
+| Bracciali Gammoth | 565 | 2 | [Recupero](../abilita/recupero.md) 3<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×300<br>[Gammoth: Zanna](../oggetti/gammoth-zanna.md) ×180<br>[Gammoth: Gemma](../oggetti/gammoth-gemma.md) ×40<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×120 | 221.100 |
+| Spira Gammoth | 565 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×300<br>[Gammoth: Zanna](../oggetti/gammoth-zanna.md) ×180<br>[Gammoth: Gemma](../oggetti/gammoth-gemma.md) ×40<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×120 | 221.100 |
+| Schinieri Gammoth | 565 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Guardia](../abilita/guardia.md) 2 | [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) ×300<br>[Gammoth: Zanna](../oggetti/gammoth-zanna.md) ×180<br>[Gammoth: Gemma](../oggetti/gammoth-gemma.md) ×40<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×120 | 221.100 |
+| **Totale** | **2.825** | **11** |  |  |  |
 
-## Schinieri Gammoth
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 62 | — | [Vita su](../abilita/vita-su.md) 1 | Gammoth: Pelliccia ×10 | 2.780 |
-| T2 | 222 | 1 | [Vita su](../abilita/vita-su.md) 2 | Gammoth: Pelliccia ×18<br>Gammoth: Zanna ×4 | 21.420 |
-| T3 | 337 | 1 | [Vita su](../abilita/vita-su.md) 2 | Gammoth: Pelliccia ×49<br>Gammoth: Zanna ×20<br>Minerale di dragonite ×16 | 63.010 |
-| T4 | 441 | 2 | [Vita su](../abilita/vita-su.md) 3 | Gammoth: Pelliccia ×103<br>Gammoth: Zanna ×53<br>Gammoth: Gemma ×10<br>Minerale di dragonite ×35 | 102.920 |
-| T5 | 565 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Gammoth: Pelliccia ×300<br>Gammoth: Zanna ×180<br>Gammoth: Gemma ×40<br>Minerale di dragonite ×120 | 221.100 |
+Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
-## Vedi anche
-
-- [Elenco delle armature](index.md)
-- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
+[Elenco delle armature](index.md) · [Prova questo set nella Forgia di Gemma](/forgia/)
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

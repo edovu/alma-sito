@@ -1,57 +1,172 @@
 # Khezu rosso
 
-<div class="infobox" markdown>
+Mostro di **grado 66** su 100. Livello consigliato: **102** al ciclo 1, **498** al ciclo 10.
 
-<p class="infobox-titolo">Khezu rosso</p>
+## Drop
 
-| | |
-|---|---|
-| Grado | 66 su 100 |
-| Livello consigliato | 102 (ciclo 1) |
-| Vita al ciclo 1 | 4.032 |
-| Materiali | Fluido<br>Pelle<br>Gemma |
-| Ticket | [Ticket mostri 61-80](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Set Khezu rosso](../armature/set-khezu-rosso.md) |
+<p class="selettore"><label>Ciclo <select data-sel="ciclo"><option value="1" selected>Ciclo 1</option><option value="2">Ciclo 2</option><option value="3">Ciclo 3</option><option value="4">Ciclo 4</option><option value="5">Ciclo 5</option><option value="6">Ciclo 6</option><option value="7">Ciclo 7</option><option value="8">Ciclo 8</option><option value="9">Ciclo 9</option><option value="10">Ciclo 10</option></select></label></p>
+
+<div class="blocco" data-blocco="ciclo" data-v="1" markdown>
+
+<p class="blocco-titolo">Ciclo 1</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) | comune | 100% |
+| [Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) | non comune | — |
+| [Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) | raro | — |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (100%) | ticket sfida | 17% |
 
 </div>
 
-Il **Khezu rosso** è il mostro di **grado 66** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 102; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+<div class="blocco" data-blocco="ciclo" data-v="2" markdown>
 
-## Materiali
+<p class="blocco-titolo">Ciclo 2</p>
 
-| Materiale | Rarità |
-|---|---|
-| Khezu rosso: Fluido | comune |
-| Khezu rosso: Pelle | non comune |
-| Khezu rosso: Gemma | raro |
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) | comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) | non comune | 30% |
+| [Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) | raro | — |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 17% |
 
-## Armi che usano i suoi materiali
+</div>
 
-- **Ramo Tuono:** [Spadone](../armi/spadone.md#tuono), [Spada e scudo](../armi/spada-e-scudo.md#tuono), [Duals (Doppie lame)](../armi/duals.md#tuono), [Martello](../armi/martello.md#tuono), [Corno da caccia](../armi/corno-da-caccia.md#tuono), [Lancia](../armi/lancia.md#tuono), [Spada lunga](../armi/spada-lunga.md#tuono), [Falcione](../armi/falcione.md#tuono), [Lama caricata](../armi/lama-caricata.md#tuono), [Spadascia](../armi/spadascia.md#tuono), [Lancia-fucile](../armi/lancia-fucile.md#tuono), [Balestra leggera](../armi/balestra-leggera.md#tuono), [Balestra pesante](../armi/balestra-pesante.md#tuono), [Arco](../armi/arco.md#tuono), [Tonfa](../armi/tonfa.md#tuono)
+<div class="blocco" data-blocco="ciclo" data-v="3" markdown>
 
-## Armature
+<p class="blocco-titolo">Ciclo 3</p>
 
-[Set Khezu rosso](../armature/set-khezu-rosso.md)
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) | comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) | non comune | 60% |
+| [Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) | raro | — |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 17% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="4" markdown>
+
+<p class="blocco-titolo">Ciclo 4</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) | comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) | non comune | 100% |
+| [Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) | raro | — |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 17% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="5" markdown>
+
+<p class="blocco-titolo">Ciclo 5</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) | comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) | non comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) | raro | 5% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 17% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="6" markdown>
+
+<p class="blocco-titolo">Ciclo 6</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) | non comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) | raro | 30% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 17% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="7" markdown>
+
+<p class="blocco-titolo">Ciclo 7</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) | non comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) | raro | 35% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 17% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="8" markdown>
+
+<p class="blocco-titolo">Ciclo 8</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) | non comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) | raro | 60% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 17% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="9" markdown>
+
+<p class="blocco-titolo">Ciclo 9</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) | raro | 65% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 17% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="10" markdown>
+
+<p class="blocco-titolo">Ciclo 10</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) | raro | 100% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 17% |
+
+</div>
+
+Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e regole: [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo). Chi colpisce il mostro può trovare anche un [Box di gilda](../spedizioni/index.md#box-di-gilda), in base al proprio livello.
 
 ## Statistiche per ciclo
 
-| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+| Ciclo | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|
-| 1 | 4.032 | 104 | 1.039 | 5.529 | 4.345 | 102 |
-| 2 | 30.369 | 449 | 1.868 | 17.862 | 15.148 | 220 |
-| 3 | 89.482 | 1.016 | 2.447 | 31.117 | 28.659 | 305 |
-| 4 | 237.649 | 2.339 | 2.882 | 43.776 | 44.115 | 365 |
-| 5 | 492.832 | 4.548 | 3.227 | 54.961 | 61.142 | 409 |
-| 6 | 871.601 | 7.571 | 3.481 | 64.117 | 79.602 | 440 |
-| 7 | 1.376.628 | 11.293 | 3.670 | 70.600 | 99.151 | 462 |
-| 8 | 2.040.102 | 15.855 | 3.814 | 74.084 | 119.758 | 478 |
-| 9 | 3.900.499 | 26.655 | 3.957 | 74.596 | 141.331 | 490 |
-| 10 | 13.089.711 | 33.909 | 4.076 | 74.596 | 163.795 | 498 |
+| 1 | 102 | 4.032 | 104 | 1.039 | 5.529 | 4.345 |
+| 2 | 220 | 30.369 | 449 | 1.868 | 17.862 | 15.148 |
+| 3 | 305 | 89.482 | 1.016 | 2.447 | 31.117 | 28.659 |
+| 4 | 365 | 237.649 | 2.339 | 2.882 | 43.776 | 44.115 |
+| 5 | 409 | 492.832 | 4.548 | 3.227 | 54.961 | 61.142 |
+| 6 | 440 | 871.601 | 7.571 | 3.481 | 64.117 | 79.602 |
+| 7 | 462 | 1.376.628 | 11.293 | 3.670 | 70.600 | 99.151 |
+| 8 | 478 | 2.040.102 | 15.855 | 3.814 | 74.084 | 119.758 |
+| 9 | 490 | 3.900.499 | 26.655 | 3.957 | 74.596 | 141.331 |
+| 10 | 498 | 13.089.711 | 33.909 | 4.076 | 74.596 | 163.795 |
 
-## Vedi anche
+## I suoi materiali servono per
 
-- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
-- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
+- **Armatura:** [Set Khezu rosso](../armature/set-khezu-rosso.md)
+- **Armi, ramo Tuono:** [Spadone](../armi/spadone.md), [Spada e scudo](../armi/spada-e-scudo.md), [Duals (Doppie lame)](../armi/duals.md), [Martello](../armi/martello.md), [Corno da caccia](../armi/corno-da-caccia.md), [Lancia](../armi/lancia.md), [Spada lunga](../armi/spada-lunga.md), [Falcione](../armi/falcione.md), [Lama caricata](../armi/lama-caricata.md), [Spadascia](../armi/spadascia.md), [Lancia-fucile](../armi/lancia-fucile.md), [Balestra leggera](../armi/balestra-leggera.md), [Balestra pesante](../armi/balestra-pesante.md), [Arco](../armi/arco.md), [Tonfa](../armi/tonfa.md)
 
 ---
 

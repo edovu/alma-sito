@@ -1,77 +1,88 @@
 # Set Hypnocatrice
 
-<div class="infobox" markdown>
+Armatura di **rango C**, con i materiali del [Hypnocatrice](../mostri/030-hypnocatrice.md) (grado 30), 5 pezzi.
 
-<p class="infobox-titolo">Set Hypnocatrice</p>
+## Pezzi
 
-| | |
-|---|---|
-| Rango | C |
-| Tipo | mostro grande |
-| Mostro | [Hypnocatrice](../mostri/030-hypnocatrice.md) (grado 30) |
-| Pezzi | 5 |
-| Difesa al T5 | 2.805 |
-| Slot al T5 | 9 |
+<p class="selettore"><label>Tier <select data-sel="tier"><option value="1" selected>T1</option><option value="2">T2</option><option value="3">T3</option><option value="4">T4</option><option value="5">T5</option></select></label></p>
+
+<div class="blocco" data-blocco="tier" data-v="1" markdown>
+
+<p class="blocco-titolo">Tier T1</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| Elmo Hypnocatrice | 37 | — | [Guardia](../abilita/guardia.md) 1 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×10 | 1.210 |
+| Cotta Hypnocatrice | 37 | 1 | [Evasione](../abilita/evasione.md) 1 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×10 | 1.210 |
+| Bracciali Hypnocatrice | 37 | — | [Medicina](../abilita/medicina.md) 1 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×10 | 1.210 |
+| Spira Hypnocatrice | 37 | — | [Schivata critica](../abilita/schivata-critica.md) 1 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×10 | 1.210 |
+| Schinieri Hypnocatrice | 37 | — | [Status up](../abilita/status-up.md) 1 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×10 | 1.210 |
+| **Totale** | **185** | **1** |  |  |  |
 
 </div>
 
-**Set Hypnocatrice** è un'armatura di **rango C**, fatta con i materiali del [Hypnocatrice](../mostri/030-hypnocatrice.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
+<div class="blocco" data-blocco="tier" data-v="2" markdown>
 
-**Abilità con tutti i pezzi al T5:** [Evasione](../abilita/evasione.md) 3, [Guardia](../abilita/guardia.md) 2, [Medicina](../abilita/medicina.md) 2, [Schivata critica](../abilita/schivata-critica.md) 2, [Attacco su](../abilita/attacco-su.md) 1, [Evasione assoluta](../abilita/evasione-assoluta.md) 1, [Difesa su](../abilita/difesa-su.md) 1, [Recupero](../abilita/recupero.md) 1, [Anormalità](../abilita/anormalita.md) 1, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1
+<p class="blocco-titolo">Tier T2</p>
 
-## Elmo Hypnocatrice
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 37 | — | [Guardia](../abilita/guardia.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
-| T2 | 204 | 1 | [Guardia](../abilita/guardia.md) 2 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
-| T3 | 324 | 1 | [Guardia](../abilita/guardia.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Hypnocatrice: Becco ×49<br>Hypnocatrice: Piuma ×20<br>Minerale di machalite ×16 | 58.210 |
-| T4 | 432 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Hypnocatrice: Becco ×103<br>Hypnocatrice: Piuma ×53<br>Hypnocatrice: Gemma ×10<br>Minerale di machalite ×35 | 97.460 |
-| T5 | 561 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Hypnocatrice: Becco ×300<br>Hypnocatrice: Piuma ×180<br>Hypnocatrice: Gemma ×40<br>Minerale di machalite ×120 | 214.410 |
+| Elmo Hypnocatrice | 204 | 1 | [Guardia](../abilita/guardia.md) 2 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×18<br>[Hypnocatrice: Piuma](../oggetti/hypnocatrice-piuma.md) ×4 | 18.540 |
+| Cotta Hypnocatrice | 204 | 1 | [Evasione](../abilita/evasione.md) 2 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×18<br>[Hypnocatrice: Piuma](../oggetti/hypnocatrice-piuma.md) ×4 | 18.540 |
+| Bracciali Hypnocatrice | 204 | 1 | [Medicina](../abilita/medicina.md) 2 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×18<br>[Hypnocatrice: Piuma](../oggetti/hypnocatrice-piuma.md) ×4 | 18.540 |
+| Spira Hypnocatrice | 204 | — | [Schivata critica](../abilita/schivata-critica.md) 2 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×18<br>[Hypnocatrice: Piuma](../oggetti/hypnocatrice-piuma.md) ×4 | 18.540 |
+| Schinieri Hypnocatrice | 204 | — | [Status up](../abilita/status-up.md) 2 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×18<br>[Hypnocatrice: Piuma](../oggetti/hypnocatrice-piuma.md) ×4 | 18.540 |
+| **Totale** | **1.020** | **3** |  |  |  |
 
-## Cotta Hypnocatrice
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="3" markdown>
+
+<p class="blocco-titolo">Tier T3</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 37 | 1 | [Evasione](../abilita/evasione.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
-| T2 | 204 | 1 | [Evasione](../abilita/evasione.md) 2 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
-| T3 | 324 | 1 | [Evasione](../abilita/evasione.md) 2<br>[Evasione potente](../abilita/evasione-potente.md) 1 | Hypnocatrice: Becco ×49<br>Hypnocatrice: Piuma ×20<br>Minerale di machalite ×16 | 58.210 |
-| T4 | 432 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Evasione assoluta](../abilita/evasione-assoluta.md) 1 | Hypnocatrice: Becco ×103<br>Hypnocatrice: Piuma ×53<br>Hypnocatrice: Gemma ×10<br>Minerale di machalite ×35 | 97.460 |
-| T5 | 561 | 2 | [Evasione](../abilita/evasione.md) 3<br>[Evasione assoluta](../abilita/evasione-assoluta.md) 1 | Hypnocatrice: Becco ×300<br>Hypnocatrice: Piuma ×180<br>Hypnocatrice: Gemma ×40<br>Minerale di machalite ×120 | 214.410 |
+| Elmo Hypnocatrice | 324 | 1 | [Guardia](../abilita/guardia.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×49<br>[Hypnocatrice: Piuma](../oggetti/hypnocatrice-piuma.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.210 |
+| Cotta Hypnocatrice | 324 | 1 | [Evasione](../abilita/evasione.md) 2<br>[Evasione potente](../abilita/evasione-potente.md) 1 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×49<br>[Hypnocatrice: Piuma](../oggetti/hypnocatrice-piuma.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.210 |
+| Bracciali Hypnocatrice | 324 | 1 | [Medicina](../abilita/medicina.md) 2 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×49<br>[Hypnocatrice: Piuma](../oggetti/hypnocatrice-piuma.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.210 |
+| Spira Hypnocatrice | 324 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×49<br>[Hypnocatrice: Piuma](../oggetti/hypnocatrice-piuma.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.210 |
+| Schinieri Hypnocatrice | 324 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×49<br>[Hypnocatrice: Piuma](../oggetti/hypnocatrice-piuma.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.210 |
+| **Totale** | **1.620** | **5** |  |  |  |
 
-## Bracciali Hypnocatrice
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="4" markdown>
+
+<p class="blocco-titolo">Tier T4</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 37 | — | [Medicina](../abilita/medicina.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
-| T2 | 204 | 1 | [Medicina](../abilita/medicina.md) 2 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
-| T3 | 324 | 1 | [Medicina](../abilita/medicina.md) 2 | Hypnocatrice: Becco ×49<br>Hypnocatrice: Piuma ×20<br>Minerale di machalite ×16 | 58.210 |
-| T4 | 432 | 1 | [Medicina](../abilita/medicina.md) 2 | Hypnocatrice: Becco ×103<br>Hypnocatrice: Piuma ×53<br>Hypnocatrice: Gemma ×10<br>Minerale di machalite ×35 | 97.460 |
-| T5 | 561 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Hypnocatrice: Becco ×300<br>Hypnocatrice: Piuma ×180<br>Hypnocatrice: Gemma ×40<br>Minerale di machalite ×120 | 214.410 |
+| Elmo Hypnocatrice | 432 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×103<br>[Hypnocatrice: Piuma](../oggetti/hypnocatrice-piuma.md) ×53<br>[Hypnocatrice: Gemma](../oggetti/hypnocatrice-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 97.460 |
+| Cotta Hypnocatrice | 432 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Evasione assoluta](../abilita/evasione-assoluta.md) 1 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×103<br>[Hypnocatrice: Piuma](../oggetti/hypnocatrice-piuma.md) ×53<br>[Hypnocatrice: Gemma](../oggetti/hypnocatrice-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 97.460 |
+| Bracciali Hypnocatrice | 432 | 1 | [Medicina](../abilita/medicina.md) 2 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×103<br>[Hypnocatrice: Piuma](../oggetti/hypnocatrice-piuma.md) ×53<br>[Hypnocatrice: Gemma](../oggetti/hypnocatrice-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 97.460 |
+| Spira Hypnocatrice | 432 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Recupero](../abilita/recupero.md) 1 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×103<br>[Hypnocatrice: Piuma](../oggetti/hypnocatrice-piuma.md) ×53<br>[Hypnocatrice: Gemma](../oggetti/hypnocatrice-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 97.460 |
+| Schinieri Hypnocatrice | 432 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×103<br>[Hypnocatrice: Piuma](../oggetti/hypnocatrice-piuma.md) ×53<br>[Hypnocatrice: Gemma](../oggetti/hypnocatrice-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 97.460 |
+| **Totale** | **2.160** | **7** |  |  |  |
 
-## Spira Hypnocatrice
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="5" markdown>
+
+<p class="blocco-titolo">Tier T5</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 37 | — | [Schivata critica](../abilita/schivata-critica.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
-| T2 | 204 | — | [Schivata critica](../abilita/schivata-critica.md) 2 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
-| T3 | 324 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2 | Hypnocatrice: Becco ×49<br>Hypnocatrice: Piuma ×20<br>Minerale di machalite ×16 | 58.210 |
-| T4 | 432 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Hypnocatrice: Becco ×103<br>Hypnocatrice: Piuma ×53<br>Hypnocatrice: Gemma ×10<br>Minerale di machalite ×35 | 97.460 |
-| T5 | 561 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Hypnocatrice: Becco ×300<br>Hypnocatrice: Piuma ×180<br>Hypnocatrice: Gemma ×40<br>Minerale di machalite ×120 | 214.410 |
+| Elmo Hypnocatrice | 561 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×300<br>[Hypnocatrice: Piuma](../oggetti/hypnocatrice-piuma.md) ×180<br>[Hypnocatrice: Gemma](../oggetti/hypnocatrice-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 214.410 |
+| Cotta Hypnocatrice | 561 | 2 | [Evasione](../abilita/evasione.md) 3<br>[Evasione assoluta](../abilita/evasione-assoluta.md) 1 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×300<br>[Hypnocatrice: Piuma](../oggetti/hypnocatrice-piuma.md) ×180<br>[Hypnocatrice: Gemma](../oggetti/hypnocatrice-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 214.410 |
+| Bracciali Hypnocatrice | 561 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×300<br>[Hypnocatrice: Piuma](../oggetti/hypnocatrice-piuma.md) ×180<br>[Hypnocatrice: Gemma](../oggetti/hypnocatrice-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 214.410 |
+| Spira Hypnocatrice | 561 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Recupero](../abilita/recupero.md) 1 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×300<br>[Hypnocatrice: Piuma](../oggetti/hypnocatrice-piuma.md) ×180<br>[Hypnocatrice: Gemma](../oggetti/hypnocatrice-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 214.410 |
+| Schinieri Hypnocatrice | 561 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Hypnocatrice: Becco](../oggetti/hypnocatrice-becco.md) ×300<br>[Hypnocatrice: Piuma](../oggetti/hypnocatrice-piuma.md) ×180<br>[Hypnocatrice: Gemma](../oggetti/hypnocatrice-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 214.410 |
+| **Totale** | **2.805** | **9** |  |  |  |
 
-## Schinieri Hypnocatrice
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 37 | — | [Status up](../abilita/status-up.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
-| T2 | 204 | — | [Status up](../abilita/status-up.md) 2 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
-| T3 | 324 | 1 | [Anormalità](../abilita/anormalita.md) 1 | Hypnocatrice: Becco ×49<br>Hypnocatrice: Piuma ×20<br>Minerale di machalite ×16 | 58.210 |
-| T4 | 432 | 1 | [Anormalità](../abilita/anormalita.md) 1 | Hypnocatrice: Becco ×103<br>Hypnocatrice: Piuma ×53<br>Hypnocatrice: Gemma ×10<br>Minerale di machalite ×35 | 97.460 |
-| T5 | 561 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Hypnocatrice: Becco ×300<br>Hypnocatrice: Piuma ×180<br>Hypnocatrice: Gemma ×40<br>Minerale di machalite ×120 | 214.410 |
+Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
-## Vedi anche
-
-- [Elenco delle armature](index.md)
-- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
+[Elenco delle armature](index.md) · [Prova questo set nella Forgia di Gemma](/forgia/)
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

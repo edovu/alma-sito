@@ -1,0 +1,30 @@
+# Gioiello scorrisangue
+
+Gioiello: serve al Fabbro per creare gemme e talismani.
+
+## Dove si ottiene
+
+- Spedizione [Crepaccio del drago](../spedizioni/crepaccio-del-drago.md) (dal livello 180): 30% a viaggio, ×1–2.
+- Spedizione [Foresta antica](../spedizioni/foresta-antica.md) (dal livello 200): 30% a viaggio, ×1–2.
+- Spedizione [Caverna di cristallo](../spedizioni/caverna-di-cristallo.md) (dal livello 240): 30% a viaggio, ×1–2.
+- Spedizione [Santuario celeste](../spedizioni/santuario-celeste.md) (dal livello 280): 30% a viaggio, ×1–2.
+- Si compra al [Mercato](../mercato/index.md).
+
+## A cosa serve
+
+- **Gemme:** [Gemma Concentrazione II](gemma-concentrazione-ii.md) ×14, [Gemma Colpo disarmato II](gemma-colpo-disarmato-ii.md) ×14, [Gemma Attacco perforante II](gemma-attacco-perforante-ii.md) ×14, [Gemma Artiglieria II](gemma-artiglieria-ii.md) ×14, [Gemma Status up II](gemma-status-up-ii.md) ×14, [Gemma Amicizia II](gemma-amicizia-ii.md) ×14, [Gemma Balistica II](gemma-balistica-ii.md) ×14, [Gemma Lupo solitario II](gemma-lupo-solitario-ii.md) ×14, [Gemma Opportunista II](gemma-opportunista-ii.md) ×14, [Gemma Incessante II](gemma-incessante-ii.md) ×14, [Gemma Cartucciera II](gemma-cartucciera-ii.md) ×14, [Gemma Indebolito II](gemma-indebolito-ii.md) ×14, [Gemma Medicina II](gemma-medicina-ii.md) ×14, [Gemma Scherma II](gemma-scherma-ii.md) ×14, [Gemma Incoraggiare II](gemma-incoraggiare-ii.md) ×14, [Gemma Vita su II](gemma-vita-su-ii.md) ×14, [Gemma Difesa su II](gemma-difesa-su-ii.md) ×14, [Gemma Instancabile II](gemma-instancabile-ii.md) ×14, [Gemma Recupero II](gemma-recupero-ii.md) ×14, [Gemma Evasione II](gemma-evasione-ii.md) ×14, [Gemma Guardia II](gemma-guardia-ii.md) ×14, [Gemma Adrenalina II](gemma-adrenalina-ii.md) ×14, [Gemma Ripresa II](gemma-ripresa-ii.md) ×14, [Gemma Schivata critica II](gemma-schivata-critica-ii.md) ×14, [Gemma Evasione potente II](gemma-evasione-potente-ii.md) ×14
+
+## Mercato
+
+- **Compra:** 150.000 zenny (prezzo fisso), dal livello 180.
+- **Vendi:** 3.700 zenny.
+
+## Limiti
+
+- Al Mercato se ne comprano al massimo **15 al giorno** per tipo.
+
+---
+
+[Tutti gli oggetti](index.md)
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

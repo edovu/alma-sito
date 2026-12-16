@@ -61,18 +61,38 @@ extra:
   homepage: /
 extra_css:
   - stile.css
+extra_javascript:
+  - js/selettore.js
 nav:
   - Home: index.md
   - Guida:
       - guida/index.md
       - "Come si gioca": guida/01-come-si-gioca.md
       - "Comandi": guida/02-comandi.md
-      - Profilo:
-          - profilo/index.md
-          - Tabella dei livelli: profilo/livelli.md
+      - Giocatori: profilo/index.md
       - "Stati e danni": guida/03-stati-e-danni.md
-      - Spedizioni: spedizioni/index.md
-      - Villaggio: villaggio/index.md
+      - Spedizioni:
+          - spedizioni/index.md
+          - "Foresta e Colline": spedizioni/foresta-e-colline.md
+          - "Palude": spedizioni/palude.md
+          - "Deserto": spedizioni/deserto.md
+          - "Giungla": spedizioni/giungla.md
+          - "Picchi innevati": spedizioni/picchi-innevati.md
+          - "Vulcano": spedizioni/vulcano.md
+          - "Torre antica": spedizioni/torre-antica.md
+          - "Crepaccio del drago": spedizioni/crepaccio-del-drago.md
+          - "Foresta antica": spedizioni/foresta-antica.md
+          - "Caverna di cristallo": spedizioni/caverna-di-cristallo.md
+          - "Santuario celeste": spedizioni/santuario-celeste.md
+      - Villaggio:
+          - villaggio/index.md
+          - "Capo": villaggio/capo.md
+          - "Fabbro": villaggio/fabbro.md
+          - "Barriere": villaggio/barriere.md
+          - "Miniera": villaggio/miniera.md
+          - "Fattoria": villaggio/fattoria.md
+          - "Calderone": villaggio/calderone.md
+          - "Esca": villaggio/esca.md
       - Mercato: mercato/index.md
       - Achievement: achievement/index.md
       - "Domande frequenti": guida/05-domande-frequenti.md
@@ -413,9 +433,9 @@ nav:
       - Talismani: talismani/index.md
   - Oggetti:
       - oggetti/index.md
-      - Materiali dei mostri: oggetti/materiali-mostri.md
-      - Risorse: oggetti/risorse.md
-      - Gioielli, box e ticket: oggetti/gioielli-box-ticket.md
-      - Consumabili: oggetti/consumabili.md
+      - Drop dei mostri: oggetti/dai-mostri.md
+      - Fattoria e Miniera: oggetti/fattoria-e-miniera.md
+      - Spedizioni: oggetti/spedizioni.md
+      - Gemme: oggetti/gemme.md
   - "Forgia ↗": /forgia/
   - "Homepage ↗": /

@@ -1,53 +1,171 @@
 # Kushala Daora
 
-<div class="infobox" markdown>
+Mostro di **grado 33** su 100. Livello consigliato: **53** al ciclo 1, **495** al ciclo 10.
 
-<p class="infobox-titolo">Kushala Daora</p>
+## Drop
 
-| | |
-|---|---|
-| Grado | 33 su 100 |
-| Livello consigliato | 53 (ciclo 1) |
-| Vita al ciclo 1 | 1.166 |
-| Materiali | Scaglia<br>Membrana<br>Gemma |
-| Ticket | [Ticket mostri 21-40](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Set Kushala Daora](../armature/set-kushala-daora.md) |
+<p class="selettore"><label>Ciclo <select data-sel="ciclo"><option value="1" selected>Ciclo 1</option><option value="2">Ciclo 2</option><option value="3">Ciclo 3</option><option value="4">Ciclo 4</option><option value="5">Ciclo 5</option><option value="6">Ciclo 6</option><option value="7">Ciclo 7</option><option value="8">Ciclo 8</option><option value="9">Ciclo 9</option><option value="10">Ciclo 10</option></select></label></p>
+
+<div class="blocco" data-blocco="ciclo" data-v="1" markdown>
+
+<p class="blocco-titolo">Ciclo 1</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) | comune | 100% |
+| [Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) | non comune | — |
+| [Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) | raro | — |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (100%) | ticket sfida | 9% |
 
 </div>
 
-Il **Kushala Daora** è il mostro di **grado 33** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 53; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+<div class="blocco" data-blocco="ciclo" data-v="2" markdown>
 
-## Materiali
+<p class="blocco-titolo">Ciclo 2</p>
 
-| Materiale | Rarità |
-|---|---|
-| Kushala Daora: Scaglia | comune |
-| Kushala Daora: Membrana | non comune |
-| Kushala Daora: Gemma | raro |
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) | comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) | non comune | 30% |
+| [Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) | raro | — |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 9% |
 
-## Armature
+</div>
 
-[Set Kushala Daora](../armature/set-kushala-daora.md)
+<div class="blocco" data-blocco="ciclo" data-v="3" markdown>
+
+<p class="blocco-titolo">Ciclo 3</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) | comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) | non comune | 60% |
+| [Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) | raro | — |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 9% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="4" markdown>
+
+<p class="blocco-titolo">Ciclo 4</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) | comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) | non comune | 100% |
+| [Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) | raro | — |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 9% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="5" markdown>
+
+<p class="blocco-titolo">Ciclo 5</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) | comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) | non comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) | raro | 5% |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 9% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="6" markdown>
+
+<p class="blocco-titolo">Ciclo 6</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) | non comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) | raro | 30% |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 9% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="7" markdown>
+
+<p class="blocco-titolo">Ciclo 7</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) | non comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) | raro | 35% |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 9% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="8" markdown>
+
+<p class="blocco-titolo">Ciclo 8</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) | non comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) | raro | 60% |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 9% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="9" markdown>
+
+<p class="blocco-titolo">Ciclo 9</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) | raro | 65% |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 9% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="10" markdown>
+
+<p class="blocco-titolo">Ciclo 10</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) | raro | 100% |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 9% |
+
+</div>
+
+Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e regole: [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo). Chi colpisce il mostro può trovare anche un [Box di gilda](../spedizioni/index.md#box-di-gilda), in base al proprio livello.
 
 ## Statistiche per ciclo
 
-| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+| Ciclo | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|
-| 1 | 1.166 | 45 | 687 | 2.210 | 1.696 | 53 |
-| 2 | 19.633 | 323 | 1.620 | 13.580 | 11.223 | 185 |
-| 3 | 62.783 | 772 | 2.280 | 26.754 | 23.960 | 280 |
-| 4 | 169.915 | 1.792 | 2.767 | 39.726 | 38.827 | 347 |
-| 5 | 403.989 | 3.728 | 3.113 | 51.475 | 55.366 | 396 |
-| 6 | 747.663 | 6.495 | 3.394 | 61.387 | 73.403 | 431 |
-| 7 | 1.217.974 | 9.992 | 3.602 | 68.774 | 92.578 | 456 |
-| 8 | 1.819.770 | 14.142 | 3.769 | 73.289 | 112.847 | 473 |
-| 9 | 2.967.310 | 23.061 | 3.912 | 74.596 | 134.110 | 486 |
-| 10 | 11.521.863 | 31.460 | 4.039 | 74.596 | 156.287 | 495 |
+| 1 | 53 | 1.166 | 45 | 687 | 2.210 | 1.696 |
+| 2 | 185 | 19.633 | 323 | 1.620 | 13.580 | 11.223 |
+| 3 | 280 | 62.783 | 772 | 2.280 | 26.754 | 23.960 |
+| 4 | 347 | 169.915 | 1.792 | 2.767 | 39.726 | 38.827 |
+| 5 | 396 | 403.989 | 3.728 | 3.113 | 51.475 | 55.366 |
+| 6 | 431 | 747.663 | 6.495 | 3.394 | 61.387 | 73.403 |
+| 7 | 456 | 1.217.974 | 9.992 | 3.602 | 68.774 | 92.578 |
+| 8 | 473 | 1.819.770 | 14.142 | 3.769 | 73.289 | 112.847 |
+| 9 | 486 | 2.967.310 | 23.061 | 3.912 | 74.596 | 134.110 |
+| 10 | 495 | 11.521.863 | 31.460 | 4.039 | 74.596 | 156.287 |
 
-## Vedi anche
+## I suoi materiali servono per
 
-- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
-- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
+- **Armatura:** [Set Kushala Daora](../armature/set-kushala-daora.md)
 
 ---
 

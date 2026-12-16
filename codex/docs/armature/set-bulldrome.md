@@ -1,77 +1,88 @@
 # Set Bulldrome
 
-<div class="infobox" markdown>
+Armatura di **rango D**, con i materiali del [Bulldrome](../mostri/018-bulldrome.md) (grado 18), 5 pezzi.
 
-<p class="infobox-titolo">Set Bulldrome</p>
+## Pezzi
 
-| | |
-|---|---|
-| Rango | D |
-| Tipo | mostro grande |
-| Mostro | [Bulldrome](../mostri/018-bulldrome.md) (grado 18) |
-| Pezzi | 5 |
-| Difesa al T5 | 2.795 |
-| Slot al T5 | 8 |
+<p class="selettore"><label>Tier <select data-sel="tier"><option value="1" selected>T1</option><option value="2">T2</option><option value="3">T3</option><option value="4">T4</option><option value="5">T5</option></select></label></p>
+
+<div class="blocco" data-blocco="tier" data-v="1" markdown>
+
+<p class="blocco-titolo">Tier T1</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| Elmo Bulldrome | 25 | — | [Difesa su](../abilita/difesa-su.md) 1 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×10<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×6 | 620 |
+| Cotta Bulldrome | 25 | — | [Schivata critica](../abilita/schivata-critica.md) 1 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×10<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×6 | 620 |
+| Bracciali Bulldrome | 25 | — | [Scherma](../abilita/scherma.md) 1 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×10<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×6 | 620 |
+| Spira Bulldrome | 25 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×10<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×6 | 620 |
+| Schinieri Bulldrome | 25 | — | [Attacco su](../abilita/attacco-su.md) 1 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×10<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×6 | 620 |
+| **Totale** | **125** | **0** |  |  |  |
 
 </div>
 
-**Set Bulldrome** è un'armatura di **rango D**, fatta con i materiali del [Bulldrome](../mostri/018-bulldrome.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
+<div class="blocco" data-blocco="tier" data-v="2" markdown>
 
-**Abilità con tutti i pezzi al T5:** [Difesa su](../abilita/difesa-su.md) 2, [Schivata critica](../abilita/schivata-critica.md) 2, [Scherma](../abilita/scherma.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Guardia](../abilita/guardia.md) 1, [Evasione](../abilita/evasione.md) 1, [Furia](../abilita/furia.md) 1
+<p class="blocco-titolo">Tier T2</p>
 
-## Elmo Bulldrome
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 25 | — | [Difesa su](../abilita/difesa-su.md) 1 | Bulldrome: Zanna ×10<br>Bullfango: Pelle ×6 | 620 |
-| T2 | 196 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Bulldrome: Zanna ×18<br>Bulldrome: Pelle ×4<br>Bullfango: Pelle ×10 | 17.250 |
-| T3 | 318 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Bulldrome: Zanna ×49<br>Bulldrome: Pelle ×20<br>Bullfango: Pelle ×30<br>Minerale di ferro ×16 | 56.030 |
-| T4 | 426 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Bulldrome: Zanna ×103<br>Bulldrome: Pelle ×53<br>Bulldrome: Gemma ×10<br>Bullfango: Pelle ×73<br>Minerale di ferro ×35 | 94.960 |
-| T5 | 559 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Bulldrome: Zanna ×300<br>Bulldrome: Pelle ×180<br>Bulldrome: Gemma ×40<br>Bullfango: Pelle ×240<br>Minerale di ferro ×120 | 211.350 |
+| Elmo Bulldrome | 196 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×18<br>[Bulldrome: Pelle](../oggetti/bulldrome-pelle.md) ×4<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×10 | 17.250 |
+| Cotta Bulldrome | 196 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×18<br>[Bulldrome: Pelle](../oggetti/bulldrome-pelle.md) ×4<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×10 | 17.250 |
+| Bracciali Bulldrome | 196 | — | [Scherma](../abilita/scherma.md) 2 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×18<br>[Bulldrome: Pelle](../oggetti/bulldrome-pelle.md) ×4<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×10 | 17.250 |
+| Spira Bulldrome | 196 | — | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×18<br>[Bulldrome: Pelle](../oggetti/bulldrome-pelle.md) ×4<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×10 | 17.250 |
+| Schinieri Bulldrome | 196 | — | [Attacco su](../abilita/attacco-su.md) 2 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×18<br>[Bulldrome: Pelle](../oggetti/bulldrome-pelle.md) ×4<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×10 | 17.250 |
+| **Totale** | **980** | **2** |  |  |  |
 
-## Cotta Bulldrome
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="3" markdown>
+
+<p class="blocco-titolo">Tier T3</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 25 | — | [Schivata critica](../abilita/schivata-critica.md) 1 | Bulldrome: Zanna ×10<br>Bullfango: Pelle ×6 | 620 |
-| T2 | 196 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2 | Bulldrome: Zanna ×18<br>Bulldrome: Pelle ×4<br>Bullfango: Pelle ×10 | 17.250 |
-| T3 | 318 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2 | Bulldrome: Zanna ×49<br>Bulldrome: Pelle ×20<br>Bullfango: Pelle ×30<br>Minerale di ferro ×16 | 56.030 |
-| T4 | 426 | 2 | [Schivata critica](../abilita/schivata-critica.md) 2 | Bulldrome: Zanna ×103<br>Bulldrome: Pelle ×53<br>Bulldrome: Gemma ×10<br>Bullfango: Pelle ×73<br>Minerale di ferro ×35 | 94.960 |
-| T5 | 559 | 2 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Bulldrome: Zanna ×300<br>Bulldrome: Pelle ×180<br>Bulldrome: Gemma ×40<br>Bullfango: Pelle ×240<br>Minerale di ferro ×120 | 211.350 |
+| Elmo Bulldrome | 318 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×49<br>[Bulldrome: Pelle](../oggetti/bulldrome-pelle.md) ×20<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.030 |
+| Cotta Bulldrome | 318 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×49<br>[Bulldrome: Pelle](../oggetti/bulldrome-pelle.md) ×20<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.030 |
+| Bracciali Bulldrome | 318 | 1 | [Scherma](../abilita/scherma.md) 2 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×49<br>[Bulldrome: Pelle](../oggetti/bulldrome-pelle.md) ×20<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.030 |
+| Spira Bulldrome | 318 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×49<br>[Bulldrome: Pelle](../oggetti/bulldrome-pelle.md) ×20<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.030 |
+| Schinieri Bulldrome | 318 | 1 | [Furia](../abilita/furia.md) 1 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×49<br>[Bulldrome: Pelle](../oggetti/bulldrome-pelle.md) ×20<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.030 |
+| **Totale** | **1.590** | **5** |  |  |  |
 
-## Bracciali Bulldrome
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="4" markdown>
+
+<p class="blocco-titolo">Tier T4</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 25 | — | [Scherma](../abilita/scherma.md) 1 | Bulldrome: Zanna ×10<br>Bullfango: Pelle ×6 | 620 |
-| T2 | 196 | — | [Scherma](../abilita/scherma.md) 2 | Bulldrome: Zanna ×18<br>Bulldrome: Pelle ×4<br>Bullfango: Pelle ×10 | 17.250 |
-| T3 | 318 | 1 | [Scherma](../abilita/scherma.md) 2 | Bulldrome: Zanna ×49<br>Bulldrome: Pelle ×20<br>Bullfango: Pelle ×30<br>Minerale di ferro ×16 | 56.030 |
-| T4 | 426 | 1 | [Scherma](../abilita/scherma.md) 2 | Bulldrome: Zanna ×103<br>Bulldrome: Pelle ×53<br>Bulldrome: Gemma ×10<br>Bullfango: Pelle ×73<br>Minerale di ferro ×35 | 94.960 |
-| T5 | 559 | 2 | [Scherma](../abilita/scherma.md) 2 | Bulldrome: Zanna ×300<br>Bulldrome: Pelle ×180<br>Bulldrome: Gemma ×40<br>Bullfango: Pelle ×240<br>Minerale di ferro ×120 | 211.350 |
+| Elmo Bulldrome | 426 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×103<br>[Bulldrome: Pelle](../oggetti/bulldrome-pelle.md) ×53<br>[Bulldrome: Gemma](../oggetti/bulldrome-gemma.md) ×10<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×73<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×35 | 94.960 |
+| Cotta Bulldrome | 426 | 2 | [Schivata critica](../abilita/schivata-critica.md) 2 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×103<br>[Bulldrome: Pelle](../oggetti/bulldrome-pelle.md) ×53<br>[Bulldrome: Gemma](../oggetti/bulldrome-gemma.md) ×10<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×73<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×35 | 94.960 |
+| Bracciali Bulldrome | 426 | 1 | [Scherma](../abilita/scherma.md) 2 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×103<br>[Bulldrome: Pelle](../oggetti/bulldrome-pelle.md) ×53<br>[Bulldrome: Gemma](../oggetti/bulldrome-gemma.md) ×10<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×73<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×35 | 94.960 |
+| Spira Bulldrome | 426 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Evasione](../abilita/evasione.md) 1 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×103<br>[Bulldrome: Pelle](../oggetti/bulldrome-pelle.md) ×53<br>[Bulldrome: Gemma](../oggetti/bulldrome-gemma.md) ×10<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×73<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×35 | 94.960 |
+| Schinieri Bulldrome | 426 | 1 | [Furia](../abilita/furia.md) 1 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×103<br>[Bulldrome: Pelle](../oggetti/bulldrome-pelle.md) ×53<br>[Bulldrome: Gemma](../oggetti/bulldrome-gemma.md) ×10<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×73<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×35 | 94.960 |
+| **Totale** | **2.130** | **6** |  |  |  |
 
-## Spira Bulldrome
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="5" markdown>
+
+<p class="blocco-titolo">Tier T5</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 25 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Bulldrome: Zanna ×10<br>Bullfango: Pelle ×6 | 620 |
-| T2 | 196 | — | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Bulldrome: Zanna ×18<br>Bulldrome: Pelle ×4<br>Bullfango: Pelle ×10 | 17.250 |
-| T3 | 318 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Bulldrome: Zanna ×49<br>Bulldrome: Pelle ×20<br>Bullfango: Pelle ×30<br>Minerale di ferro ×16 | 56.030 |
-| T4 | 426 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Bulldrome: Zanna ×103<br>Bulldrome: Pelle ×53<br>Bulldrome: Gemma ×10<br>Bullfango: Pelle ×73<br>Minerale di ferro ×35 | 94.960 |
-| T5 | 559 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Bulldrome: Zanna ×300<br>Bulldrome: Pelle ×180<br>Bulldrome: Gemma ×40<br>Bullfango: Pelle ×240<br>Minerale di ferro ×120 | 211.350 |
+| Elmo Bulldrome | 559 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×300<br>[Bulldrome: Pelle](../oggetti/bulldrome-pelle.md) ×180<br>[Bulldrome: Gemma](../oggetti/bulldrome-gemma.md) ×40<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×240<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×120 | 211.350 |
+| Cotta Bulldrome | 559 | 2 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Guardia](../abilita/guardia.md) 1 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×300<br>[Bulldrome: Pelle](../oggetti/bulldrome-pelle.md) ×180<br>[Bulldrome: Gemma](../oggetti/bulldrome-gemma.md) ×40<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×240<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×120 | 211.350 |
+| Bracciali Bulldrome | 559 | 2 | [Scherma](../abilita/scherma.md) 2 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×300<br>[Bulldrome: Pelle](../oggetti/bulldrome-pelle.md) ×180<br>[Bulldrome: Gemma](../oggetti/bulldrome-gemma.md) ×40<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×240<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×120 | 211.350 |
+| Spira Bulldrome | 559 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Evasione](../abilita/evasione.md) 1 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×300<br>[Bulldrome: Pelle](../oggetti/bulldrome-pelle.md) ×180<br>[Bulldrome: Gemma](../oggetti/bulldrome-gemma.md) ×40<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×240<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×120 | 211.350 |
+| Schinieri Bulldrome | 559 | 1 | [Furia](../abilita/furia.md) 1 | [Bulldrome: Zanna](../oggetti/bulldrome-zanna.md) ×300<br>[Bulldrome: Pelle](../oggetti/bulldrome-pelle.md) ×180<br>[Bulldrome: Gemma](../oggetti/bulldrome-gemma.md) ×40<br>[Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×240<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×120 | 211.350 |
+| **Totale** | **2.795** | **8** |  |  |  |
 
-## Schinieri Bulldrome
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 25 | — | [Attacco su](../abilita/attacco-su.md) 1 | Bulldrome: Zanna ×10<br>Bullfango: Pelle ×6 | 620 |
-| T2 | 196 | — | [Attacco su](../abilita/attacco-su.md) 2 | Bulldrome: Zanna ×18<br>Bulldrome: Pelle ×4<br>Bullfango: Pelle ×10 | 17.250 |
-| T3 | 318 | 1 | [Furia](../abilita/furia.md) 1 | Bulldrome: Zanna ×49<br>Bulldrome: Pelle ×20<br>Bullfango: Pelle ×30<br>Minerale di ferro ×16 | 56.030 |
-| T4 | 426 | 1 | [Furia](../abilita/furia.md) 1 | Bulldrome: Zanna ×103<br>Bulldrome: Pelle ×53<br>Bulldrome: Gemma ×10<br>Bullfango: Pelle ×73<br>Minerale di ferro ×35 | 94.960 |
-| T5 | 559 | 1 | [Furia](../abilita/furia.md) 1 | Bulldrome: Zanna ×300<br>Bulldrome: Pelle ×180<br>Bulldrome: Gemma ×40<br>Bullfango: Pelle ×240<br>Minerale di ferro ×120 | 211.350 |
+Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
-## Vedi anche
-
-- [Elenco delle armature](index.md)
-- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
+[Elenco delle armature](index.md) · [Prova questo set nella Forgia di Gemma](/forgia/)
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,77 +1,88 @@
 # Set Remobra
 
-<div class="infobox" markdown>
+Armatura di **rango D**, con i materiali del [Remobra](../mostri/010-remobra.md) (grado 10), 5 pezzi.
 
-<p class="infobox-titolo">Set Remobra</p>
+## Pezzi
 
-| | |
-|---|---|
-| Rango | D |
-| Tipo | iniziale |
-| Mostro | [Remobra](../mostri/010-remobra.md) (grado 10) |
-| Pezzi | 5 |
-| Difesa al T5 | 2.780 |
-| Slot al T5 | 8 |
+<p class="selettore"><label>Tier <select data-sel="tier"><option value="1" selected>T1</option><option value="2">T2</option><option value="3">T3</option><option value="4">T4</option><option value="5">T5</option></select></label></p>
+
+<div class="blocco" data-blocco="tier" data-v="1" markdown>
+
+<p class="blocco-titolo">Tier T1</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| Elmo Remobra | 16 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×10<br>[Erba](../oggetti/erba.md) ×6<br>[Pietra](../oggetti/pietra.md) ×6 | 300 |
+| Cotta Remobra | 16 | — | [Status up](../abilita/status-up.md) 1 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×10<br>[Erba](../oggetti/erba.md) ×6<br>[Pietra](../oggetti/pietra.md) ×6 | 300 |
+| Bracciali Remobra | 16 | — | [Pazienza](../abilita/pazienza.md) 1 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×10<br>[Erba](../oggetti/erba.md) ×6<br>[Pietra](../oggetti/pietra.md) ×6 | 300 |
+| Spira Remobra | 16 | — | [Medicina](../abilita/medicina.md) 1 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×10<br>[Erba](../oggetti/erba.md) ×6<br>[Pietra](../oggetti/pietra.md) ×6 | 300 |
+| Schinieri Remobra | 16 | — | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×10<br>[Erba](../oggetti/erba.md) ×6<br>[Pietra](../oggetti/pietra.md) ×6 | 300 |
+| **Totale** | **80** | **0** |  |  |  |
 
 </div>
 
-**Set Remobra** è un'armatura di **rango D**, fatta con i materiali del [Remobra](../mostri/010-remobra.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
+<div class="blocco" data-blocco="tier" data-v="2" markdown>
 
-**Abilità con tutti i pezzi al T5:** [Lupo solitario](../abilita/lupo-solitario.md) 3, [Status up](../abilita/status-up.md) 3, [Medicina](../abilita/medicina.md) 2, [Pazienza](../abilita/pazienza.md) 1, [Guardia](../abilita/guardia.md) 1, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1
+<p class="blocco-titolo">Tier T2</p>
 
-## Elmo Remobra
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 16 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Remobra: Pelle ×10<br>Erba ×6<br>Pietra ×6 | 300 |
-| T2 | 190 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Remobra: Pelle ×18<br>Remobra: Zanna ×4<br>Erba ×10<br>Pietra ×10 | 16.400 |
-| T3 | 314 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Remobra: Pelle ×49<br>Remobra: Zanna ×20<br>Erba ×30<br>Pietra ×30 | 54.590 |
-| T4 | 423 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Remobra: Pelle ×103<br>Remobra: Zanna ×53<br>Remobra: Sacca velenosa ×10<br>Erba ×58<br>Pietra ×58 | 93.300 |
-| T5 | 556 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 3 | Remobra: Pelle ×300<br>Remobra: Zanna ×180<br>Remobra: Sacca velenosa ×40<br>Erba ×180<br>Pietra ×180 | 209.310 |
+| Elmo Remobra | 190 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×18<br>[Remobra: Zanna](../oggetti/remobra-zanna.md) ×4<br>[Erba](../oggetti/erba.md) ×10<br>[Pietra](../oggetti/pietra.md) ×10 | 16.400 |
+| Cotta Remobra | 190 | 1 | [Status up](../abilita/status-up.md) 2 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×18<br>[Remobra: Zanna](../oggetti/remobra-zanna.md) ×4<br>[Erba](../oggetti/erba.md) ×10<br>[Pietra](../oggetti/pietra.md) ×10 | 16.400 |
+| Bracciali Remobra | 190 | — | [Pazienza](../abilita/pazienza.md) 1 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×18<br>[Remobra: Zanna](../oggetti/remobra-zanna.md) ×4<br>[Erba](../oggetti/erba.md) ×10<br>[Pietra](../oggetti/pietra.md) ×10 | 16.400 |
+| Spira Remobra | 190 | — | [Medicina](../abilita/medicina.md) 1 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×18<br>[Remobra: Zanna](../oggetti/remobra-zanna.md) ×4<br>[Erba](../oggetti/erba.md) ×10<br>[Pietra](../oggetti/pietra.md) ×10 | 16.400 |
+| Schinieri Remobra | 190 | — | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×18<br>[Remobra: Zanna](../oggetti/remobra-zanna.md) ×4<br>[Erba](../oggetti/erba.md) ×10<br>[Pietra](../oggetti/pietra.md) ×10 | 16.400 |
+| **Totale** | **950** | **2** |  |  |  |
 
-## Cotta Remobra
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="3" markdown>
+
+<p class="blocco-titolo">Tier T3</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 16 | — | [Status up](../abilita/status-up.md) 1 | Remobra: Pelle ×10<br>Erba ×6<br>Pietra ×6 | 300 |
-| T2 | 190 | 1 | [Status up](../abilita/status-up.md) 2 | Remobra: Pelle ×18<br>Remobra: Zanna ×4<br>Erba ×10<br>Pietra ×10 | 16.400 |
-| T3 | 314 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Remobra: Pelle ×49<br>Remobra: Zanna ×20<br>Erba ×30<br>Pietra ×30 | 54.590 |
-| T4 | 423 | 2 | [Status up](../abilita/status-up.md) 2 | Remobra: Pelle ×103<br>Remobra: Zanna ×53<br>Remobra: Sacca velenosa ×10<br>Erba ×58<br>Pietra ×58 | 93.300 |
-| T5 | 556 | 2 | [Status up](../abilita/status-up.md) 3 | Remobra: Pelle ×300<br>Remobra: Zanna ×180<br>Remobra: Sacca velenosa ×40<br>Erba ×180<br>Pietra ×180 | 209.310 |
+| Elmo Remobra | 314 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×49<br>[Remobra: Zanna](../oggetti/remobra-zanna.md) ×20<br>[Erba](../oggetti/erba.md) ×30<br>[Pietra](../oggetti/pietra.md) ×30 | 54.590 |
+| Cotta Remobra | 314 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×49<br>[Remobra: Zanna](../oggetti/remobra-zanna.md) ×20<br>[Erba](../oggetti/erba.md) ×30<br>[Pietra](../oggetti/pietra.md) ×30 | 54.590 |
+| Bracciali Remobra | 314 | 1 | [Pazienza](../abilita/pazienza.md) 1<br>[Guardia](../abilita/guardia.md) 1 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×49<br>[Remobra: Zanna](../oggetti/remobra-zanna.md) ×20<br>[Erba](../oggetti/erba.md) ×30<br>[Pietra](../oggetti/pietra.md) ×30 | 54.590 |
+| Spira Remobra | 314 | — | [Medicina](../abilita/medicina.md) 1 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×49<br>[Remobra: Zanna](../oggetti/remobra-zanna.md) ×20<br>[Erba](../oggetti/erba.md) ×30<br>[Pietra](../oggetti/pietra.md) ×30 | 54.590 |
+| Schinieri Remobra | 314 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×49<br>[Remobra: Zanna](../oggetti/remobra-zanna.md) ×20<br>[Erba](../oggetti/erba.md) ×30<br>[Pietra](../oggetti/pietra.md) ×30 | 54.590 |
+| **Totale** | **1.570** | **4** |  |  |  |
 
-## Bracciali Remobra
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="4" markdown>
+
+<p class="blocco-titolo">Tier T4</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 16 | — | [Pazienza](../abilita/pazienza.md) 1 | Remobra: Pelle ×10<br>Erba ×6<br>Pietra ×6 | 300 |
-| T2 | 190 | — | [Pazienza](../abilita/pazienza.md) 1 | Remobra: Pelle ×18<br>Remobra: Zanna ×4<br>Erba ×10<br>Pietra ×10 | 16.400 |
-| T3 | 314 | 1 | [Pazienza](../abilita/pazienza.md) 1<br>[Guardia](../abilita/guardia.md) 1 | Remobra: Pelle ×49<br>Remobra: Zanna ×20<br>Erba ×30<br>Pietra ×30 | 54.590 |
-| T4 | 423 | 1 | [Pazienza](../abilita/pazienza.md) 1<br>[Guardia](../abilita/guardia.md) 1 | Remobra: Pelle ×103<br>Remobra: Zanna ×53<br>Remobra: Sacca velenosa ×10<br>Erba ×58<br>Pietra ×58 | 93.300 |
-| T5 | 556 | 2 | [Pazienza](../abilita/pazienza.md) 1<br>[Guardia](../abilita/guardia.md) 1 | Remobra: Pelle ×300<br>Remobra: Zanna ×180<br>Remobra: Sacca velenosa ×40<br>Erba ×180<br>Pietra ×180 | 209.310 |
+| Elmo Remobra | 423 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×103<br>[Remobra: Zanna](../oggetti/remobra-zanna.md) ×53<br>[Remobra: Sacca velenosa](../oggetti/remobra-sacca-velenosa.md) ×10<br>[Erba](../oggetti/erba.md) ×58<br>[Pietra](../oggetti/pietra.md) ×58 | 93.300 |
+| Cotta Remobra | 423 | 2 | [Status up](../abilita/status-up.md) 2 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×103<br>[Remobra: Zanna](../oggetti/remobra-zanna.md) ×53<br>[Remobra: Sacca velenosa](../oggetti/remobra-sacca-velenosa.md) ×10<br>[Erba](../oggetti/erba.md) ×58<br>[Pietra](../oggetti/pietra.md) ×58 | 93.300 |
+| Bracciali Remobra | 423 | 1 | [Pazienza](../abilita/pazienza.md) 1<br>[Guardia](../abilita/guardia.md) 1 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×103<br>[Remobra: Zanna](../oggetti/remobra-zanna.md) ×53<br>[Remobra: Sacca velenosa](../oggetti/remobra-sacca-velenosa.md) ×10<br>[Erba](../oggetti/erba.md) ×58<br>[Pietra](../oggetti/pietra.md) ×58 | 93.300 |
+| Spira Remobra | 423 | 1 | [Medicina](../abilita/medicina.md) 2 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×103<br>[Remobra: Zanna](../oggetti/remobra-zanna.md) ×53<br>[Remobra: Sacca velenosa](../oggetti/remobra-sacca-velenosa.md) ×10<br>[Erba](../oggetti/erba.md) ×58<br>[Pietra](../oggetti/pietra.md) ×58 | 93.300 |
+| Schinieri Remobra | 423 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×103<br>[Remobra: Zanna](../oggetti/remobra-zanna.md) ×53<br>[Remobra: Sacca velenosa](../oggetti/remobra-sacca-velenosa.md) ×10<br>[Erba](../oggetti/erba.md) ×58<br>[Pietra](../oggetti/pietra.md) ×58 | 93.300 |
+| **Totale** | **2.115** | **6** |  |  |  |
 
-## Spira Remobra
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="5" markdown>
+
+<p class="blocco-titolo">Tier T5</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 16 | — | [Medicina](../abilita/medicina.md) 1 | Remobra: Pelle ×10<br>Erba ×6<br>Pietra ×6 | 300 |
-| T2 | 190 | — | [Medicina](../abilita/medicina.md) 1 | Remobra: Pelle ×18<br>Remobra: Zanna ×4<br>Erba ×10<br>Pietra ×10 | 16.400 |
-| T3 | 314 | — | [Medicina](../abilita/medicina.md) 1 | Remobra: Pelle ×49<br>Remobra: Zanna ×20<br>Erba ×30<br>Pietra ×30 | 54.590 |
-| T4 | 423 | 1 | [Medicina](../abilita/medicina.md) 2 | Remobra: Pelle ×103<br>Remobra: Zanna ×53<br>Remobra: Sacca velenosa ×10<br>Erba ×58<br>Pietra ×58 | 93.300 |
-| T5 | 556 | 1 | [Medicina](../abilita/medicina.md) 2 | Remobra: Pelle ×300<br>Remobra: Zanna ×180<br>Remobra: Sacca velenosa ×40<br>Erba ×180<br>Pietra ×180 | 209.310 |
+| Elmo Remobra | 556 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 3 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×300<br>[Remobra: Zanna](../oggetti/remobra-zanna.md) ×180<br>[Remobra: Sacca velenosa](../oggetti/remobra-sacca-velenosa.md) ×40<br>[Erba](../oggetti/erba.md) ×180<br>[Pietra](../oggetti/pietra.md) ×180 | 209.310 |
+| Cotta Remobra | 556 | 2 | [Status up](../abilita/status-up.md) 3 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×300<br>[Remobra: Zanna](../oggetti/remobra-zanna.md) ×180<br>[Remobra: Sacca velenosa](../oggetti/remobra-sacca-velenosa.md) ×40<br>[Erba](../oggetti/erba.md) ×180<br>[Pietra](../oggetti/pietra.md) ×180 | 209.310 |
+| Bracciali Remobra | 556 | 2 | [Pazienza](../abilita/pazienza.md) 1<br>[Guardia](../abilita/guardia.md) 1 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×300<br>[Remobra: Zanna](../oggetti/remobra-zanna.md) ×180<br>[Remobra: Sacca velenosa](../oggetti/remobra-sacca-velenosa.md) ×40<br>[Erba](../oggetti/erba.md) ×180<br>[Pietra](../oggetti/pietra.md) ×180 | 209.310 |
+| Spira Remobra | 556 | 1 | [Medicina](../abilita/medicina.md) 2 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×300<br>[Remobra: Zanna](../oggetti/remobra-zanna.md) ×180<br>[Remobra: Sacca velenosa](../oggetti/remobra-sacca-velenosa.md) ×40<br>[Erba](../oggetti/erba.md) ×180<br>[Pietra](../oggetti/pietra.md) ×180 | 209.310 |
+| Schinieri Remobra | 556 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Remobra: Pelle](../oggetti/remobra-pelle.md) ×300<br>[Remobra: Zanna](../oggetti/remobra-zanna.md) ×180<br>[Remobra: Sacca velenosa](../oggetti/remobra-sacca-velenosa.md) ×40<br>[Erba](../oggetti/erba.md) ×180<br>[Pietra](../oggetti/pietra.md) ×180 | 209.310 |
+| **Totale** | **2.780** | **8** |  |  |  |
 
-## Schinieri Remobra
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 16 | — | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Remobra: Pelle ×10<br>Erba ×6<br>Pietra ×6 | 300 |
-| T2 | 190 | — | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Remobra: Pelle ×18<br>Remobra: Zanna ×4<br>Erba ×10<br>Pietra ×10 | 16.400 |
-| T3 | 314 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Remobra: Pelle ×49<br>Remobra: Zanna ×20<br>Erba ×30<br>Pietra ×30 | 54.590 |
-| T4 | 423 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Remobra: Pelle ×103<br>Remobra: Zanna ×53<br>Remobra: Sacca velenosa ×10<br>Erba ×58<br>Pietra ×58 | 93.300 |
-| T5 | 556 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Remobra: Pelle ×300<br>Remobra: Zanna ×180<br>Remobra: Sacca velenosa ×40<br>Erba ×180<br>Pietra ×180 | 209.310 |
+Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
-## Vedi anche
-
-- [Elenco delle armature](index.md)
-- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
+[Elenco delle armature](index.md) · [Prova questo set nella Forgia di Gemma](/forgia/)
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

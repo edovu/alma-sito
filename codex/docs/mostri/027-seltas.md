@@ -1,53 +1,171 @@
 # Seltas
 
-<div class="infobox" markdown>
+Mostro di **grado 27** su 100. Livello consigliato: **44** al ciclo 1, **495** al ciclo 10.
 
-<p class="infobox-titolo">Seltas</p>
+## Drop
 
-| | |
-|---|---|
-| Grado | 27 su 100 |
-| Livello consigliato | 44 (ciclo 1) |
-| Vita al ciclo 1 | 946 |
-| Materiali | Carapace<br>Mandibola<br>Gemma |
-| Ticket | [Ticket mostri 21-40](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Set Seltas](../armature/set-seltas.md) |
+<p class="selettore"><label>Ciclo <select data-sel="ciclo"><option value="1" selected>Ciclo 1</option><option value="2">Ciclo 2</option><option value="3">Ciclo 3</option><option value="4">Ciclo 4</option><option value="5">Ciclo 5</option><option value="6">Ciclo 6</option><option value="7">Ciclo 7</option><option value="8">Ciclo 8</option><option value="9">Ciclo 9</option><option value="10">Ciclo 10</option></select></label></p>
+
+<div class="blocco" data-blocco="ciclo" data-v="1" markdown>
+
+<p class="blocco-titolo">Ciclo 1</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Seltas: Carapace](../oggetti/seltas-carapace.md) | comune | 100% |
+| [Seltas: Mandibola](../oggetti/seltas-mandibola.md) | non comune | — |
+| [Seltas: Gemma](../oggetti/seltas-gemma.md) | raro | — |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (100%) | ticket sfida | 7% |
 
 </div>
 
-Il **Seltas** è il mostro di **grado 27** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 44; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+<div class="blocco" data-blocco="ciclo" data-v="2" markdown>
 
-## Materiali
+<p class="blocco-titolo">Ciclo 2</p>
 
-| Materiale | Rarità |
-|---|---|
-| Seltas: Carapace | comune |
-| Seltas: Mandibola | non comune |
-| Seltas: Gemma | raro |
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Seltas: Carapace](../oggetti/seltas-carapace.md) | comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Seltas: Mandibola](../oggetti/seltas-mandibola.md) | non comune | 30% |
+| [Seltas: Gemma](../oggetti/seltas-gemma.md) | raro | — |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 7% |
 
-## Armature
+</div>
 
-[Set Seltas](../armature/set-seltas.md)
+<div class="blocco" data-blocco="ciclo" data-v="3" markdown>
+
+<p class="blocco-titolo">Ciclo 3</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Seltas: Carapace](../oggetti/seltas-carapace.md) | comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Seltas: Mandibola](../oggetti/seltas-mandibola.md) | non comune | 60% |
+| [Seltas: Gemma](../oggetti/seltas-gemma.md) | raro | — |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 7% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="4" markdown>
+
+<p class="blocco-titolo">Ciclo 4</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Seltas: Carapace](../oggetti/seltas-carapace.md) | comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Seltas: Mandibola](../oggetti/seltas-mandibola.md) | non comune | 100% |
+| [Seltas: Gemma](../oggetti/seltas-gemma.md) | raro | — |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 7% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="5" markdown>
+
+<p class="blocco-titolo">Ciclo 5</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Seltas: Carapace](../oggetti/seltas-carapace.md) | comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Seltas: Mandibola](../oggetti/seltas-mandibola.md) | non comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Seltas: Gemma](../oggetti/seltas-gemma.md) | raro | 5% |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 7% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="6" markdown>
+
+<p class="blocco-titolo">Ciclo 6</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Seltas: Carapace](../oggetti/seltas-carapace.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Seltas: Mandibola](../oggetti/seltas-mandibola.md) | non comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Seltas: Gemma](../oggetti/seltas-gemma.md) | raro | 30% |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 7% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="7" markdown>
+
+<p class="blocco-titolo">Ciclo 7</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Seltas: Carapace](../oggetti/seltas-carapace.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Seltas: Mandibola](../oggetti/seltas-mandibola.md) | non comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Seltas: Gemma](../oggetti/seltas-gemma.md) | raro | 35% |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 7% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="8" markdown>
+
+<p class="blocco-titolo">Ciclo 8</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Seltas: Carapace](../oggetti/seltas-carapace.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Seltas: Mandibola](../oggetti/seltas-mandibola.md) | non comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Seltas: Gemma](../oggetti/seltas-gemma.md) | raro | 60% |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 7% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="9" markdown>
+
+<p class="blocco-titolo">Ciclo 9</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Seltas: Carapace](../oggetti/seltas-carapace.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Seltas: Mandibola](../oggetti/seltas-mandibola.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Seltas: Gemma](../oggetti/seltas-gemma.md) | raro | 65% |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 7% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="10" markdown>
+
+<p class="blocco-titolo">Ciclo 10</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Seltas: Carapace](../oggetti/seltas-carapace.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Seltas: Mandibola](../oggetti/seltas-mandibola.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Seltas: Gemma](../oggetti/seltas-gemma.md) | raro | 100% |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 7% |
+
+</div>
+
+Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e regole: [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo). Chi colpisce il mostro può trovare anche un [Box di gilda](../spedizioni/index.md#box-di-gilda), in base al proprio livello.
 
 ## Statistiche per ciclo
 
-| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+| Ciclo | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|
-| 1 | 946 | 37 | 576 | 1.691 | 1.291 | 44 |
-| 2 | 18.340 | 301 | 1.610 | 12.817 | 10.543 | 178 |
-| 3 | 59.793 | 736 | 2.240 | 25.955 | 23.129 | 275 |
-| 4 | 161.543 | 1.704 | 2.738 | 38.974 | 37.884 | 344 |
-| 5 | 388.871 | 3.589 | 3.091 | 50.818 | 54.332 | 393 |
-| 6 | 726.120 | 6.307 | 3.377 | 60.861 | 72.290 | 429 |
-| 7 | 1.190.046 | 9.762 | 3.589 | 68.407 | 91.395 | 454 |
-| 8 | 1.785.524 | 13.877 | 3.766 | 73.106 | 111.602 | 473 |
-| 9 | 2.872.511 | 22.325 | 3.905 | 74.596 | 132.808 | 486 |
-| 10 | 10.903.135 | 31.025 | 4.032 | 74.596 | 154.932 | 495 |
+| 1 | 44 | 946 | 37 | 576 | 1.691 | 1.291 |
+| 2 | 178 | 18.340 | 301 | 1.610 | 12.817 | 10.543 |
+| 3 | 275 | 59.793 | 736 | 2.240 | 25.955 | 23.129 |
+| 4 | 344 | 161.543 | 1.704 | 2.738 | 38.974 | 37.884 |
+| 5 | 393 | 388.871 | 3.589 | 3.091 | 50.818 | 54.332 |
+| 6 | 429 | 726.120 | 6.307 | 3.377 | 60.861 | 72.290 |
+| 7 | 454 | 1.190.046 | 9.762 | 3.589 | 68.407 | 91.395 |
+| 8 | 473 | 1.785.524 | 13.877 | 3.766 | 73.106 | 111.602 |
+| 9 | 486 | 2.872.511 | 22.325 | 3.905 | 74.596 | 132.808 |
+| 10 | 495 | 10.903.135 | 31.025 | 4.032 | 74.596 | 154.932 |
 
-## Vedi anche
+## I suoi materiali servono per
 
-- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
-- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
+- **Armatura:** [Set Seltas](../armature/set-seltas.md)
 
 ---
 

@@ -1,57 +1,172 @@
 # Grande Insetto Tuono
 
-<div class="infobox" markdown>
+Mostro di **grado 16** su 100. Livello consigliato: **26** al ciclo 1, **494** al ciclo 10.
 
-<p class="infobox-titolo">Grande Insetto Tuono</p>
+## Drop
 
-| | |
-|---|---|
-| Grado | 16 su 100 |
-| Livello consigliato | 26 (ciclo 1) |
-| Vita al ciclo 1 | 443 |
-| Materiali | Ala<br>Fluido<br>Nucleo tonante |
-| Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Set Insetto Tuono](../armature/set-insetto-tuono.md) |
+<p class="selettore"><label>Ciclo <select data-sel="ciclo"><option value="1" selected>Ciclo 1</option><option value="2">Ciclo 2</option><option value="3">Ciclo 3</option><option value="4">Ciclo 4</option><option value="5">Ciclo 5</option><option value="6">Ciclo 6</option><option value="7">Ciclo 7</option><option value="8">Ciclo 8</option><option value="9">Ciclo 9</option><option value="10">Ciclo 10</option></select></label></p>
+
+<div class="blocco" data-blocco="ciclo" data-v="1" markdown>
+
+<p class="blocco-titolo">Ciclo 1</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) | comune | 100% |
+| [Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) | non comune | — |
+| [Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) | raro | — |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (100%) | ticket sfida | 4% |
 
 </div>
 
-Il **Grande Insetto Tuono** è il mostro di **grado 16** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 26; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+<div class="blocco" data-blocco="ciclo" data-v="2" markdown>
 
-## Materiali
+<p class="blocco-titolo">Ciclo 2</p>
 
-| Materiale | Rarità |
-|---|---|
-| Grande Insetto Tuono: Ala | comune |
-| Grande Insetto Tuono: Fluido | non comune |
-| Grande Insetto Tuono: Nucleo tonante | raro |
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) | comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) | non comune | 30% |
+| [Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) | raro | — |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 4% |
 
-## Armi che usano i suoi materiali
+</div>
 
-- **Ramo Tuono:** [Spadone](../armi/spadone.md#tuono), [Spada e scudo](../armi/spada-e-scudo.md#tuono), [Duals (Doppie lame)](../armi/duals.md#tuono), [Martello](../armi/martello.md#tuono), [Corno da caccia](../armi/corno-da-caccia.md#tuono), [Lancia](../armi/lancia.md#tuono), [Spada lunga](../armi/spada-lunga.md#tuono), [Falcione](../armi/falcione.md#tuono), [Lama caricata](../armi/lama-caricata.md#tuono), [Spadascia](../armi/spadascia.md#tuono), [Lancia-fucile](../armi/lancia-fucile.md#tuono), [Balestra leggera](../armi/balestra-leggera.md#tuono), [Balestra pesante](../armi/balestra-pesante.md#tuono), [Arco](../armi/arco.md#tuono), [Tonfa](../armi/tonfa.md#tuono)
+<div class="blocco" data-blocco="ciclo" data-v="3" markdown>
 
-## Armature
+<p class="blocco-titolo">Ciclo 3</p>
 
-[Set Insetto Tuono](../armature/set-insetto-tuono.md)
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) | comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) | non comune | 60% |
+| [Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) | raro | — |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 4% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="4" markdown>
+
+<p class="blocco-titolo">Ciclo 4</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) | comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) | non comune | 100% |
+| [Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) | raro | — |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 4% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="5" markdown>
+
+<p class="blocco-titolo">Ciclo 5</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) | comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) | non comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) | raro | 5% |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 4% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="6" markdown>
+
+<p class="blocco-titolo">Ciclo 6</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) | non comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) | raro | 30% |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 4% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="7" markdown>
+
+<p class="blocco-titolo">Ciclo 7</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) | non comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) | raro | 35% |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 4% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="8" markdown>
+
+<p class="blocco-titolo">Ciclo 8</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) | non comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) | raro | 60% |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 4% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="9" markdown>
+
+<p class="blocco-titolo">Ciclo 9</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) | raro | 65% |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 4% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="10" markdown>
+
+<p class="blocco-titolo">Ciclo 10</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) | raro | 100% |
+| [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 4% |
+
+</div>
+
+Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e regole: [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo). Chi colpisce il mostro può trovare anche un [Box di gilda](../spedizioni/index.md#box-di-gilda), in base al proprio livello.
 
 ## Statistiche per ciclo
 
-| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+| Ciclo | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|
-| 1 | 443 | 23 | 438 | 836 | 634 | 26 |
-| 2 | 14.277 | 263 | 1.506 | 11.434 | 9.327 | 166 |
-| 3 | 54.738 | 674 | 2.206 | 24.492 | 21.627 | 266 |
-| 4 | 147.205 | 1.553 | 2.683 | 37.584 | 36.172 | 337 |
-| 5 | 361.988 | 3.341 | 3.049 | 49.596 | 52.449 | 389 |
-| 6 | 687.434 | 5.971 | 3.346 | 59.875 | 70.261 | 426 |
-| 7 | 1.139.595 | 9.349 | 3.565 | 67.710 | 89.238 | 452 |
-| 8 | 1.723.450 | 13.394 | 3.761 | 72.740 | 109.329 | 471 |
-| 9 | 2.698.374 | 20.971 | 3.889 | 74.593 | 130.429 | 484 |
-| 10 | 9.583.528 | 30.233 | 4.020 | 74.596 | 152.456 | 494 |
+| 1 | 26 | 443 | 23 | 438 | 836 | 634 |
+| 2 | 166 | 14.277 | 263 | 1.506 | 11.434 | 9.327 |
+| 3 | 266 | 54.738 | 674 | 2.206 | 24.492 | 21.627 |
+| 4 | 337 | 147.205 | 1.553 | 2.683 | 37.584 | 36.172 |
+| 5 | 389 | 361.988 | 3.341 | 3.049 | 49.596 | 52.449 |
+| 6 | 426 | 687.434 | 5.971 | 3.346 | 59.875 | 70.261 |
+| 7 | 452 | 1.139.595 | 9.349 | 3.565 | 67.710 | 89.238 |
+| 8 | 471 | 1.723.450 | 13.394 | 3.761 | 72.740 | 109.329 |
+| 9 | 484 | 2.698.374 | 20.971 | 3.889 | 74.593 | 130.429 |
+| 10 | 494 | 9.583.528 | 30.233 | 4.020 | 74.596 | 152.456 |
 
-## Vedi anche
+## I suoi materiali servono per
 
-- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
-- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
+- **Armatura:** [Set Insetto Tuono](../armature/set-insetto-tuono.md)
+- **Armi, ramo Tuono:** [Spadone](../armi/spadone.md), [Spada e scudo](../armi/spada-e-scudo.md), [Duals (Doppie lame)](../armi/duals.md), [Martello](../armi/martello.md), [Corno da caccia](../armi/corno-da-caccia.md), [Lancia](../armi/lancia.md), [Spada lunga](../armi/spada-lunga.md), [Falcione](../armi/falcione.md), [Lama caricata](../armi/lama-caricata.md), [Spadascia](../armi/spadascia.md), [Lancia-fucile](../armi/lancia-fucile.md), [Balestra leggera](../armi/balestra-leggera.md), [Balestra pesante](../armi/balestra-pesante.md), [Arco](../armi/arco.md), [Tonfa](../armi/tonfa.md)
 
 ---
 

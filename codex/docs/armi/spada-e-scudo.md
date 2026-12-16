@@ -1,19 +1,18 @@
 # Spada e scudo
 
-<div class="infobox" markdown>
+Arma da taglio. Combo di tre colpi sempre più forti con oli che applicano stati; i critici fanno più danni che con le altre armi.
 
-<p class="infobox-titolo">Spada e scudo</p>
+## Come si calcola il danno
 
-| | |
-|---|---|
-| Tipo | da taglio |
-| Armi | 60 |
-| Rami | Iniziale, Fattoria, Brutale, Tuono, Status, Acqua, Fuoco, Ghiaccio, Drago, Finale |
-| Combo | [vedi sotto](#combo) |
+1. **Attacco del cacciatore**: l'attacco del tuo livello (vedi [Giocatori](../profilo/index.md#statistiche-per-livello)), aumentato dalle abilità d'attacco.
+2. **× attacco dell'arma**: la colonna *Attacco* delle [armi](#armi) qui sotto (+35% = ×1,35).
+3. **× la combo**: il moltiplicatore del colpo della combo (vedi [Combo](#combo)).
+4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,5** (la Spada e scudo ha il critico più forte) più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
+5. **− difesa del mostro**, poi i bonus finali (stati, veleno, essenze di squadra…).
 
-</div>
+**Esempio:** al livello 100 (attacco 115) con **Spada e scudo Osso VI** (attacco ×1,287), il primo colpo della combo (×1,3) vale 115 × 1,287 × 1,3 ≈ **192**, prima di critico e difesa del mostro.
 
-**Spada e scudo** è una delle 15 classi d'arma. Combo di tre colpi sempre più forti con oli che applicano stati; i critici fanno più danni che con le altre armi.
+Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
 ## Combo
 
@@ -28,7 +27,13 @@ Giro di **3 colpi** sempre più forti, con gli **oli**.
 - A ogni colpo 1 del giro la Spada e scudo prende un **olio nuovo** a caso (diverso dal precedente) tra **fatica, paralisi, sonno, esplosione e veleno**, e **ogni colpo** prova ad applicarlo (vedi [stati](../guida/03-stati-e-danni.md)).
 - **Critico**: vale ×1,5 di base invece di ×1,2 e applica anche un **secondo olio** a caso.
 
-## Iniziale
+## Armi
+
+<p class="selettore"><label>Ramo <select data-sel="ramo"><option value="iniziale" selected>Iniziale</option><option value="fattoria">Fattoria</option><option value="brutale">Brutale</option><option value="tuono">Tuono</option><option value="status">Status</option><option value="acqua">Acqua</option><option value="fuoco">Fuoco</option><option value="ghiaccio">Ghiaccio</option><option value="drago">Drago</option><option value="finale">Finale</option></select></label></p>
+
+<div class="blocco" data-blocco="ramo" data-v="iniziale" markdown>
+
+<p class="blocco-titolo">Ramo Iniziale</p>
 
 *Base, materiali facili (mostri piccoli).*
 
@@ -41,7 +46,11 @@ Giro di **3 colpi** sempre più forti, con gli **oli**.
 | Spada e scudo Osso V | +23% | — | — | — | — | Hornetaur: Carapace ×21<br>Cristallo terra ×14 | 3.818 | Spada e scudo Osso IV |
 | Spada e scudo Osso VI | +29% | — | — | — | — | Cephalos: Scaglia ×26<br>Cristallo terra ×16<br>Ticket sfida I ×1 | 5.091 | Spada e scudo Osso V |
 
-## Fattoria
+</div>
+
+<div class="blocco" data-blocco="ramo" data-v="fattoria" markdown>
+
+<p class="blocco-titolo">Ramo Fattoria</p>
 
 *Materiali di fattoria, più forte dell'iniziale.* Si sblocca dal ramo Iniziale.
 
@@ -54,7 +63,11 @@ Giro di **3 colpi** sempre più forti, con gli **oli**.
 | Spada e scudo Ferro V | +42% | — | — | — | — | Tarassaco prismatico ×70<br>Insetto drago ×70<br>Minerale di carbalite ×36 | 47.423 | Spada e scudo Ferro IV |
 | Spada e scudo Ferro VI | +48% | — | — | — | — | Erba lunare ×85<br>Insetto drago ×85<br>Ticket sfida II ×1 | 60.344 | Spada e scudo Ferro V |
 
-## Brutale
+</div>
+
+<div class="blocco" data-blocco="ramo" data-v="brutale" markdown>
+
+<p class="blocco-titolo">Ramo Brutale</p>
 
 *Mostri senza elemento: tanto attacco, critico negativo.* Si sblocca dal ramo Iniziale.
 
@@ -67,7 +80,11 @@ Giro di **3 colpi** sempre più forti, con gli **oli**.
 | Spada e scudo Brutale V | +92% | -20% | — | — | — | Diablos nera: Corno ×123<br>Diablos nera: Guscio ×245<br>Minerale di eltalite ×70 | 111.442 | Spada e scudo Brutale IV |
 | Spada e scudo Brutale VI | +128% | -20% | — | — | — | Monoblos bianco: Gemma ×55<br>Monoblos bianco: Corno ×179<br>Ticket sfida III ×1 | 141.294 | Spada e scudo Brutale V |
 
-## Tuono
+</div>
+
+<div class="blocco" data-blocco="ramo" data-v="tuono" markdown>
+
+<p class="blocco-titolo">Ramo Tuono</p>
 
 *Elementale: più affinità (+5) e critico (+0,1).* Si sblocca dal ramo Fattoria.
 
@@ -80,7 +97,11 @@ Giro di **3 colpi** sempre più forti, con gli **oli**.
 | Spada e scudo Fulmine V | +221% | +20% | +30% | — | — | Khezu rosso: Gemma ×557<br>Khezu rosso: Pelle ×1.110<br>Minerale di ultimas ×263 | 298.827 | Spada e scudo Fulmine IV |
 | Spada e scudo Fulmine VI | +302% | +20% | +30% | — | — | Rajang furioso: Gemma ×798<br>Rajang furioso: Pelle ×1.593<br>Ticket sfida IV ×1 | 383.798 | Spada e scudo Fulmine V |
 
-## Status
+</div>
+
+<div class="blocco" data-blocco="ramo" data-v="status" markdown>
+
+<p class="blocco-titolo">Ramo Status</p>
 
 *Attacco più basso; avvelena sempre il mostro al primo colpo del giocatore, poi la % (10-20) vale per paralisi e sonno.* Si sblocca dal ramo Iniziale.
 
@@ -93,7 +114,11 @@ Giro di **3 colpi** sempre più forti, con gli **oli**.
 | Spada e scudo Status V | +166% | — | — | — | 18% | Chameleos: Gemma ×144<br>Chameleos: Coda ×288<br>Minerale di ultimas ×75 | 291.383 | Spada e scudo Status IV |
 | Spada e scudo Status VI | +232% | — | — | — | 20% | Najarala: Gemma ×228<br>Najarala: Scaglia ×455<br>Ticket sfida IV ×1 | 375.850 | Spada e scudo Status V |
 
-## Acqua
+</div>
+
+<div class="blocco" data-blocco="ramo" data-v="acqua" markdown>
+
+<p class="blocco-titolo">Ramo Acqua</p>
 
 *Elementale: critico più alto (+0,2).* Si sblocca dal ramo Fattoria.
 
@@ -106,7 +131,11 @@ Giro di **3 colpi** sempre più forti, con gli **oli**.
 | Spada e scudo Marea V | +254% | +5% | +60% | — | — | Plesioth verde: Gemma ×557<br>Plesioth verde: Squama ×1.110<br>Cristallo dell'aurora ×287 | 332.920 | Spada e scudo Marea IV |
 | Spada e scudo Marea VI | +345% | +5% | +60% | — | — | Amatsu: Gemma ×858<br>Amatsu: Pleura ×1.715<br>Ticket sfida IV ×1 | 424.175 | Spada e scudo Marea V |
 
-## Fuoco
+</div>
+
+<div class="blocco" data-blocco="ramo" data-v="fuoco" markdown>
+
+<p class="blocco-titolo">Ramo Fuoco</p>
 
 *Elementale: attacco più alto (+20% sugli altri rami elementali).* Si sblocca dal ramo Brutale.
 
@@ -119,7 +148,11 @@ Giro di **3 colpi** sempre più forti, con gli **oli**.
 | Spada e scudo Fiamma V | +505% | — | — | — | — | Akantor: Gemma ×606<br>Akantor: Mascella ×1.211<br>Cristallo dell'aurora ×312 | 352.266 | Spada e scudo Fiamma IV |
 | Spada e scudo Fiamma VI | +662% | — | — | — | — | Lunastra: Gemma ×858<br>Lunastra: Criniera ×1.715<br>Ticket sfida V ×1 | 444.751 | Spada e scudo Fiamma V |
 
-## Ghiaccio
+</div>
+
+<div class="blocco" data-blocco="ramo" data-v="ghiaccio" markdown>
+
+<p class="blocco-titolo">Ramo Ghiaccio</p>
 
 *Elementale: affinità più alta (+10).* Si sblocca dal ramo Brutale.
 
@@ -132,7 +165,11 @@ Giro di **3 colpi** sempre più forti, con gli **oli**.
 | Spada e scudo Gelo V | +390% | +40% | — | — | — | Ukanlos: Gemma ×606<br>Ukanlos: Zanna ×1.211<br>Cristallo dell'aurora ×312 | 375.850 | Spada e scudo Gelo IV |
 | Spada e scudo Gelo VI | +512% | +40% | — | — | — | Shagaru Magala: Gemma ×921<br>Shagaru Magala: Mantello ×1.838<br>Ticket sfida V ×1 | 465.576 | Spada e scudo Gelo V |
 
-## Drago
+</div>
+
+<div class="blocco" data-blocco="ramo" data-v="drago" markdown>
+
+<p class="blocco-titolo">Ramo Drago</p>
 
 *Elementale: attacco e affinità più bassi, slot gemma 1-3.* Si sblocca dal ramo Iniziale.
 
@@ -145,7 +182,11 @@ Giro di **3 colpi** sempre più forti, con gli **oli**.
 | Spada e scudo Drago V | +290% | -15% | — | 3 | — | Lao-Shan Lung: Gemma ×707<br>Lao-Shan Lung: Roccia ×1.414<br>Cristallo dell'aurora ×357 | 432.375 | Spada e scudo Drago IV |
 | Spada e scudo Drago VI | +383% | -15% | — | 3 | — | Shen Gaoren: Gemma ×980<br>Shen Gaoren: Corazza ×1.960<br>Ticket sfida V ×1 | 518.697 | Spada e scudo Drago V |
 
-## Finale
+</div>
+
+<div class="blocco" data-blocco="ramo" data-v="finale" markdown>
+
+<p class="blocco-titolo">Ramo Finale</p>
 
 *Fatalis: la più forte, molto costosa; si crea da un qualunque VI elementale; il grado I fa almeno il 5% in più del VI elementale più forte.* Si sblocca dal ramo Drago VI (o Tuono, Acqua, Fuoco, Ghiaccio VI).
 
@@ -157,5 +198,7 @@ Giro di **3 colpi** sempre più forti, con gli **oli**.
 | Spada e scudo Fatalis IV | +812% | +20% | +10% | — | — | Fatalis cremisi: Gemma ×1.242<br>Fatalis cremisi: Corno ×2.484<br>Cristallo eterno ×618 | 626.959 | Spada e scudo Fatalis III |
 | Spada e scudo Fatalis V | +853% | +20% | +10% | — | — | Fatalis bianco: Gemma ×1.644<br>Fatalis bianco: Mantello ×3.288<br>Cristallo eterno ×816 | 654.265 | Spada e scudo Fatalis IV |
 | Spada e scudo Fatalis VI | +895% | +20% | +10% | — | — | Fatalis bianco: Gemma ×1.998<br>Fatalis bianco: Mantello ×3.990<br>Ticket sfida V ×1 | 681.869 | Spada e scudo Fatalis V |
+
+</div>
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

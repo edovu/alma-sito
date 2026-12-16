@@ -1,53 +1,171 @@
 # Regina Vespoid
 
-<div class="infobox" markdown>
+Mostro di **grado 24** su 100. Livello consigliato: **39** al ciclo 1, **495** al ciclo 10.
 
-<p class="infobox-titolo">Regina Vespoid</p>
+## Drop
 
-| | |
-|---|---|
-| Grado | 24 su 100 |
-| Livello consigliato | 39 (ciclo 1) |
-| Vita al ciclo 1 | 843 |
-| Materiali | Carapace<br>Aculeo<br>Gemma |
-| Ticket | [Ticket mostri 21-40](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Set Regina Vespoid](../armature/set-regina-vespoid.md) |
+<p class="selettore"><label>Ciclo <select data-sel="ciclo"><option value="1" selected>Ciclo 1</option><option value="2">Ciclo 2</option><option value="3">Ciclo 3</option><option value="4">Ciclo 4</option><option value="5">Ciclo 5</option><option value="6">Ciclo 6</option><option value="7">Ciclo 7</option><option value="8">Ciclo 8</option><option value="9">Ciclo 9</option><option value="10">Ciclo 10</option></select></label></p>
+
+<div class="blocco" data-blocco="ciclo" data-v="1" markdown>
+
+<p class="blocco-titolo">Ciclo 1</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) | comune | 100% |
+| [Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) | non comune | — |
+| [Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) | raro | — |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (100%) | ticket sfida | 6% |
 
 </div>
 
-Il **Regina Vespoid** è il mostro di **grado 24** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 39; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+<div class="blocco" data-blocco="ciclo" data-v="2" markdown>
 
-## Materiali
+<p class="blocco-titolo">Ciclo 2</p>
 
-| Materiale | Rarità |
-|---|---|
-| Regina Vespoid: Carapace | comune |
-| Regina Vespoid: Aculeo | non comune |
-| Regina Vespoid: Gemma | raro |
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) | comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) | non comune | 30% |
+| [Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) | raro | — |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 6% |
 
-## Armature
+</div>
 
-[Set Regina Vespoid](../armature/set-regina-vespoid.md)
+<div class="blocco" data-blocco="ciclo" data-v="3" markdown>
+
+<p class="blocco-titolo">Ciclo 3</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) | comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) | non comune | 60% |
+| [Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) | raro | — |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 6% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="4" markdown>
+
+<p class="blocco-titolo">Ciclo 4</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) | comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) | non comune | 100% |
+| [Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) | raro | — |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 6% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="5" markdown>
+
+<p class="blocco-titolo">Ciclo 5</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) | comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) | non comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) | raro | 5% |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 6% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="6" markdown>
+
+<p class="blocco-titolo">Ciclo 6</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) | non comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) | raro | 30% |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 6% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="7" markdown>
+
+<p class="blocco-titolo">Ciclo 7</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) | non comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) | raro | 35% |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 6% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="8" markdown>
+
+<p class="blocco-titolo">Ciclo 8</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) | non comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) | raro | 60% |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 6% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="9" markdown>
+
+<p class="blocco-titolo">Ciclo 9</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) | raro | 65% |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 6% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="10" markdown>
+
+<p class="blocco-titolo">Ciclo 10</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) | raro | 100% |
+| [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 6% |
+
+</div>
+
+Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e regole: [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo). Chi colpisce il mostro può trovare anche un [Box di gilda](../spedizioni/index.md#box-di-gilda), in base al proprio livello.
 
 ## Statistiche per ciclo
 
-| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+| Ciclo | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|
-| 1 | 843 | 32 | 520 | 1.443 | 1.100 | 39 |
-| 2 | 15.740 | 291 | 1.590 | 12.437 | 10.208 | 175 |
-| 3 | 58.361 | 718 | 2.219 | 25.556 | 22.717 | 272 |
-| 4 | 157.506 | 1.661 | 2.723 | 38.596 | 37.415 | 342 |
-| 5 | 381.432 | 3.520 | 3.079 | 50.487 | 53.816 | 392 |
-| 6 | 715.465 | 6.215 | 3.369 | 60.595 | 71.735 | 428 |
-| 7 | 1.176.190 | 9.649 | 3.584 | 68.221 | 90.806 | 454 |
-| 8 | 1.768.503 | 13.744 | 3.765 | 73.009 | 110.981 | 472 |
-| 9 | 2.824.891 | 21.954 | 3.900 | 74.596 | 132.158 | 485 |
-| 10 | 10.563.008 | 30.807 | 4.028 | 74.596 | 154.256 | 495 |
+| 1 | 39 | 843 | 32 | 520 | 1.443 | 1.100 |
+| 2 | 175 | 15.740 | 291 | 1.590 | 12.437 | 10.208 |
+| 3 | 272 | 58.361 | 718 | 2.219 | 25.556 | 22.717 |
+| 4 | 342 | 157.506 | 1.661 | 2.723 | 38.596 | 37.415 |
+| 5 | 392 | 381.432 | 3.520 | 3.079 | 50.487 | 53.816 |
+| 6 | 428 | 715.465 | 6.215 | 3.369 | 60.595 | 71.735 |
+| 7 | 454 | 1.176.190 | 9.649 | 3.584 | 68.221 | 90.806 |
+| 8 | 472 | 1.768.503 | 13.744 | 3.765 | 73.009 | 110.981 |
+| 9 | 485 | 2.824.891 | 21.954 | 3.900 | 74.596 | 132.158 |
+| 10 | 495 | 10.563.008 | 30.807 | 4.028 | 74.596 | 154.256 |
 
-## Vedi anche
+## I suoi materiali servono per
 
-- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
-- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
+- **Armatura:** [Set Regina Vespoid](../armature/set-regina-vespoid.md)
 
 ---
 

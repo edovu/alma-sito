@@ -6,7 +6,7 @@ Il manuale del cacciatore: le regole del gioco, dalla prima caccia alla gestione
 |---|---|
 | [Come si gioca](01-come-si-gioca.md) | la Bacheca, la caccia, stamina e vita, fughe, ricompense, missioni |
 | [Comandi](02-comandi.md) | tutti i comandi del bot |
-| [Profilo](../profilo/index.md) | livello, esperienza, statistiche e la tabella dei livelli |
+| [Giocatori](../profilo/index.md) | statistiche per livello, sblocchi, esperienza e profilo |
 | [Stati e danni](03-stati-e-danni.md) | il calcolo dei danni, gli stati del mostro, le parti rotte, il contrattacco |
 | [Spedizioni](../spedizioni/index.md) | il Palico, i luoghi e cosa si trova |
 | [Villaggio](../villaggio/index.md) | gli edifici della Gilda, le esche e i raid |

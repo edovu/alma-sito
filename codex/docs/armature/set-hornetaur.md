@@ -1,77 +1,88 @@
 # Set Hornetaur
 
-<div class="infobox" markdown>
+Armatura di **rango D**, con i materiali del [Hornetaur](../mostri/012-hornetaur.md) (grado 12), 5 pezzi.
 
-<p class="infobox-titolo">Set Hornetaur</p>
+## Pezzi
 
-| | |
-|---|---|
-| Rango | D |
-| Tipo | iniziale |
-| Mostro | [Hornetaur](../mostri/012-hornetaur.md) (grado 12) |
-| Pezzi | 5 |
-| Difesa al T5 | 2.790 |
-| Slot al T5 | 8 |
+<p class="selettore"><label>Tier <select data-sel="tier"><option value="1" selected>T1</option><option value="2">T2</option><option value="3">T3</option><option value="4">T4</option><option value="5">T5</option></select></label></p>
+
+<div class="blocco" data-blocco="tier" data-v="1" markdown>
+
+<p class="blocco-titolo">Tier T1</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| Elmo Hornetaur | 18 | — | [Difesa su](../abilita/difesa-su.md) 1 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×10<br>[Insettamaro](../oggetti/insettamaro.md) ×6<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×6 | 370 |
+| Cotta Hornetaur | 18 | — | [Attacco su](../abilita/attacco-su.md) 1 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×10<br>[Insettamaro](../oggetti/insettamaro.md) ×6<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×6 | 370 |
+| Bracciali Hornetaur | 18 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×10<br>[Insettamaro](../oggetti/insettamaro.md) ×6<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×6 | 370 |
+| Spira Hornetaur | 18 | — | [Evasione](../abilita/evasione.md) 1 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×10<br>[Insettamaro](../oggetti/insettamaro.md) ×6<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×6 | 370 |
+| Schinieri Hornetaur | 18 | — | [Guardia](../abilita/guardia.md) 1 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×10<br>[Insettamaro](../oggetti/insettamaro.md) ×6<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×6 | 370 |
+| **Totale** | **90** | **0** |  |  |  |
 
 </div>
 
-**Set Hornetaur** è un'armatura di **rango D**, fatta con i materiali del [Hornetaur](../mostri/012-hornetaur.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
+<div class="blocco" data-blocco="tier" data-v="2" markdown>
 
-**Abilità con tutti i pezzi al T5:** [Attacco su](../abilita/attacco-su.md) 3, [Difesa su](../abilita/difesa-su.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Evasione](../abilita/evasione.md) 2, [Guardia](../abilita/guardia.md) 2
+<p class="blocco-titolo">Tier T2</p>
 
-## Elmo Hornetaur
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 18 | — | [Difesa su](../abilita/difesa-su.md) 1 | Hornetaur: Carapace ×10<br>Insettamaro ×6<br>Minerale di ferro ×6 | 370 |
-| T2 | 191 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Hornetaur: Carapace ×18<br>Hornetaur: Ala ×4<br>Insettamaro ×10<br>Minerale di ferro ×10 | 16.620 |
-| T3 | 315 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Hornetaur: Carapace ×49<br>Hornetaur: Ala ×20<br>Insettamaro ×30<br>Minerale di ferro ×30 | 54.950 |
-| T4 | 424 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Hornetaur: Carapace ×103<br>Hornetaur: Ala ×53<br>Hornetaur: Aculeo ×10<br>Insettamaro ×58<br>Minerale di ferro ×58 | 93.720 |
-| T5 | 558 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Hornetaur: Carapace ×300<br>Hornetaur: Ala ×180<br>Hornetaur: Aculeo ×40<br>Insettamaro ×180<br>Minerale di ferro ×180 | 209.820 |
+| Elmo Hornetaur | 191 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×18<br>[Hornetaur: Ala](../oggetti/hornetaur-ala.md) ×4<br>[Insettamaro](../oggetti/insettamaro.md) ×10<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×10 | 16.620 |
+| Cotta Hornetaur | 191 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×18<br>[Hornetaur: Ala](../oggetti/hornetaur-ala.md) ×4<br>[Insettamaro](../oggetti/insettamaro.md) ×10<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×10 | 16.620 |
+| Bracciali Hornetaur | 191 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×18<br>[Hornetaur: Ala](../oggetti/hornetaur-ala.md) ×4<br>[Insettamaro](../oggetti/insettamaro.md) ×10<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×10 | 16.620 |
+| Spira Hornetaur | 191 | — | [Evasione](../abilita/evasione.md) 1 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×18<br>[Hornetaur: Ala](../oggetti/hornetaur-ala.md) ×4<br>[Insettamaro](../oggetti/insettamaro.md) ×10<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×10 | 16.620 |
+| Schinieri Hornetaur | 191 | — | [Guardia](../abilita/guardia.md) 1 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×18<br>[Hornetaur: Ala](../oggetti/hornetaur-ala.md) ×4<br>[Insettamaro](../oggetti/insettamaro.md) ×10<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×10 | 16.620 |
+| **Totale** | **955** | **2** |  |  |  |
 
-## Cotta Hornetaur
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="3" markdown>
+
+<p class="blocco-titolo">Tier T3</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 18 | — | [Attacco su](../abilita/attacco-su.md) 1 | Hornetaur: Carapace ×10<br>Insettamaro ×6<br>Minerale di ferro ×6 | 370 |
-| T2 | 191 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Hornetaur: Carapace ×18<br>Hornetaur: Ala ×4<br>Insettamaro ×10<br>Minerale di ferro ×10 | 16.620 |
-| T3 | 315 | 1 | [Furia](../abilita/furia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Hornetaur: Carapace ×49<br>Hornetaur: Ala ×20<br>Insettamaro ×30<br>Minerale di ferro ×30 | 54.950 |
-| T4 | 424 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Hornetaur: Carapace ×103<br>Hornetaur: Ala ×53<br>Hornetaur: Aculeo ×10<br>Insettamaro ×58<br>Minerale di ferro ×58 | 93.720 |
-| T5 | 558 | 2 | [Attacco su](../abilita/attacco-su.md) 3 | Hornetaur: Carapace ×300<br>Hornetaur: Ala ×180<br>Hornetaur: Aculeo ×40<br>Insettamaro ×180<br>Minerale di ferro ×180 | 209.820 |
+| Elmo Hornetaur | 315 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×49<br>[Hornetaur: Ala](../oggetti/hornetaur-ala.md) ×20<br>[Insettamaro](../oggetti/insettamaro.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×30 | 54.950 |
+| Cotta Hornetaur | 315 | 1 | [Furia](../abilita/furia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×49<br>[Hornetaur: Ala](../oggetti/hornetaur-ala.md) ×20<br>[Insettamaro](../oggetti/insettamaro.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×30 | 54.950 |
+| Bracciali Hornetaur | 315 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×49<br>[Hornetaur: Ala](../oggetti/hornetaur-ala.md) ×20<br>[Insettamaro](../oggetti/insettamaro.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×30 | 54.950 |
+| Spira Hornetaur | 315 | — | [Evasione](../abilita/evasione.md) 1 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×49<br>[Hornetaur: Ala](../oggetti/hornetaur-ala.md) ×20<br>[Insettamaro](../oggetti/insettamaro.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×30 | 54.950 |
+| Schinieri Hornetaur | 315 | 1 | [Guardia](../abilita/guardia.md) 1 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×49<br>[Hornetaur: Ala](../oggetti/hornetaur-ala.md) ×20<br>[Insettamaro](../oggetti/insettamaro.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×30 | 54.950 |
+| **Totale** | **1.575** | **4** |  |  |  |
 
-## Bracciali Hornetaur
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="4" markdown>
+
+<p class="blocco-titolo">Tier T4</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 18 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Hornetaur: Carapace ×10<br>Insettamaro ×6<br>Minerale di ferro ×6 | 370 |
-| T2 | 191 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Hornetaur: Carapace ×18<br>Hornetaur: Ala ×4<br>Insettamaro ×10<br>Minerale di ferro ×10 | 16.620 |
-| T3 | 315 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Hornetaur: Carapace ×49<br>Hornetaur: Ala ×20<br>Insettamaro ×30<br>Minerale di ferro ×30 | 54.950 |
-| T4 | 424 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Hornetaur: Carapace ×103<br>Hornetaur: Ala ×53<br>Hornetaur: Aculeo ×10<br>Insettamaro ×58<br>Minerale di ferro ×58 | 93.720 |
-| T5 | 558 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Hornetaur: Carapace ×300<br>Hornetaur: Ala ×180<br>Hornetaur: Aculeo ×40<br>Insettamaro ×180<br>Minerale di ferro ×180 | 209.820 |
+| Elmo Hornetaur | 424 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×103<br>[Hornetaur: Ala](../oggetti/hornetaur-ala.md) ×53<br>[Hornetaur: Aculeo](../oggetti/hornetaur-aculeo.md) ×10<br>[Insettamaro](../oggetti/insettamaro.md) ×58<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×58 | 93.720 |
+| Cotta Hornetaur | 424 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×103<br>[Hornetaur: Ala](../oggetti/hornetaur-ala.md) ×53<br>[Hornetaur: Aculeo](../oggetti/hornetaur-aculeo.md) ×10<br>[Insettamaro](../oggetti/insettamaro.md) ×58<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×58 | 93.720 |
+| Bracciali Hornetaur | 424 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×103<br>[Hornetaur: Ala](../oggetti/hornetaur-ala.md) ×53<br>[Hornetaur: Aculeo](../oggetti/hornetaur-aculeo.md) ×10<br>[Insettamaro](../oggetti/insettamaro.md) ×58<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×58 | 93.720 |
+| Spira Hornetaur | 424 | 1 | [Evasione](../abilita/evasione.md) 1 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×103<br>[Hornetaur: Ala](../oggetti/hornetaur-ala.md) ×53<br>[Hornetaur: Aculeo](../oggetti/hornetaur-aculeo.md) ×10<br>[Insettamaro](../oggetti/insettamaro.md) ×58<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×58 | 93.720 |
+| Schinieri Hornetaur | 424 | 1 | [Guardia](../abilita/guardia.md) 2 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×103<br>[Hornetaur: Ala](../oggetti/hornetaur-ala.md) ×53<br>[Hornetaur: Aculeo](../oggetti/hornetaur-aculeo.md) ×10<br>[Insettamaro](../oggetti/insettamaro.md) ×58<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×58 | 93.720 |
+| **Totale** | **2.120** | **6** |  |  |  |
 
-## Spira Hornetaur
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="5" markdown>
+
+<p class="blocco-titolo">Tier T5</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 18 | — | [Evasione](../abilita/evasione.md) 1 | Hornetaur: Carapace ×10<br>Insettamaro ×6<br>Minerale di ferro ×6 | 370 |
-| T2 | 191 | — | [Evasione](../abilita/evasione.md) 1 | Hornetaur: Carapace ×18<br>Hornetaur: Ala ×4<br>Insettamaro ×10<br>Minerale di ferro ×10 | 16.620 |
-| T3 | 315 | — | [Evasione](../abilita/evasione.md) 1 | Hornetaur: Carapace ×49<br>Hornetaur: Ala ×20<br>Insettamaro ×30<br>Minerale di ferro ×30 | 54.950 |
-| T4 | 424 | 1 | [Evasione](../abilita/evasione.md) 1 | Hornetaur: Carapace ×103<br>Hornetaur: Ala ×53<br>Hornetaur: Aculeo ×10<br>Insettamaro ×58<br>Minerale di ferro ×58 | 93.720 |
-| T5 | 558 | 1 | [Evasione](../abilita/evasione.md) 2 | Hornetaur: Carapace ×300<br>Hornetaur: Ala ×180<br>Hornetaur: Aculeo ×40<br>Insettamaro ×180<br>Minerale di ferro ×180 | 209.820 |
+| Elmo Hornetaur | 558 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×300<br>[Hornetaur: Ala](../oggetti/hornetaur-ala.md) ×180<br>[Hornetaur: Aculeo](../oggetti/hornetaur-aculeo.md) ×40<br>[Insettamaro](../oggetti/insettamaro.md) ×180<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 209.820 |
+| Cotta Hornetaur | 558 | 2 | [Attacco su](../abilita/attacco-su.md) 3 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×300<br>[Hornetaur: Ala](../oggetti/hornetaur-ala.md) ×180<br>[Hornetaur: Aculeo](../oggetti/hornetaur-aculeo.md) ×40<br>[Insettamaro](../oggetti/insettamaro.md) ×180<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 209.820 |
+| Bracciali Hornetaur | 558 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×300<br>[Hornetaur: Ala](../oggetti/hornetaur-ala.md) ×180<br>[Hornetaur: Aculeo](../oggetti/hornetaur-aculeo.md) ×40<br>[Insettamaro](../oggetti/insettamaro.md) ×180<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 209.820 |
+| Spira Hornetaur | 558 | 1 | [Evasione](../abilita/evasione.md) 2 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×300<br>[Hornetaur: Ala](../oggetti/hornetaur-ala.md) ×180<br>[Hornetaur: Aculeo](../oggetti/hornetaur-aculeo.md) ×40<br>[Insettamaro](../oggetti/insettamaro.md) ×180<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 209.820 |
+| Schinieri Hornetaur | 558 | 1 | [Guardia](../abilita/guardia.md) 2 | [Hornetaur: Carapace](../oggetti/hornetaur-carapace.md) ×300<br>[Hornetaur: Ala](../oggetti/hornetaur-ala.md) ×180<br>[Hornetaur: Aculeo](../oggetti/hornetaur-aculeo.md) ×40<br>[Insettamaro](../oggetti/insettamaro.md) ×180<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 209.820 |
+| **Totale** | **2.790** | **8** |  |  |  |
 
-## Schinieri Hornetaur
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 18 | — | [Guardia](../abilita/guardia.md) 1 | Hornetaur: Carapace ×10<br>Insettamaro ×6<br>Minerale di ferro ×6 | 370 |
-| T2 | 191 | — | [Guardia](../abilita/guardia.md) 1 | Hornetaur: Carapace ×18<br>Hornetaur: Ala ×4<br>Insettamaro ×10<br>Minerale di ferro ×10 | 16.620 |
-| T3 | 315 | 1 | [Guardia](../abilita/guardia.md) 1 | Hornetaur: Carapace ×49<br>Hornetaur: Ala ×20<br>Insettamaro ×30<br>Minerale di ferro ×30 | 54.950 |
-| T4 | 424 | 1 | [Guardia](../abilita/guardia.md) 2 | Hornetaur: Carapace ×103<br>Hornetaur: Ala ×53<br>Hornetaur: Aculeo ×10<br>Insettamaro ×58<br>Minerale di ferro ×58 | 93.720 |
-| T5 | 558 | 1 | [Guardia](../abilita/guardia.md) 2 | Hornetaur: Carapace ×300<br>Hornetaur: Ala ×180<br>Hornetaur: Aculeo ×40<br>Insettamaro ×180<br>Minerale di ferro ×180 | 209.820 |
+Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
-## Vedi anche
-
-- [Elenco delle armature](index.md)
-- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
+[Elenco delle armature](index.md) · [Prova questo set nella Forgia di Gemma](/forgia/)
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

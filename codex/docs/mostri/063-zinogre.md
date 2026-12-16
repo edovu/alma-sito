@@ -1,57 +1,172 @@
 # Zinogre
 
-<div class="infobox" markdown>
+Mostro di **grado 63** su 100. Livello consigliato: **98** al ciclo 1, **498** al ciclo 10.
 
-<p class="infobox-titolo">Zinogre</p>
+## Drop
 
-| | |
-|---|---|
-| Grado | 63 su 100 |
-| Livello consigliato | 98 (ciclo 1) |
-| Vita al ciclo 1 | 3.793 |
-| Materiali | Artiglio<br>Pelo<br>Gemma |
-| Ticket | [Ticket mostri 61-80](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Set Zinogre](../armature/set-zinogre.md) |
+<p class="selettore"><label>Ciclo <select data-sel="ciclo"><option value="1" selected>Ciclo 1</option><option value="2">Ciclo 2</option><option value="3">Ciclo 3</option><option value="4">Ciclo 4</option><option value="5">Ciclo 5</option><option value="6">Ciclo 6</option><option value="7">Ciclo 7</option><option value="8">Ciclo 8</option><option value="9">Ciclo 9</option><option value="10">Ciclo 10</option></select></label></p>
+
+<div class="blocco" data-blocco="ciclo" data-v="1" markdown>
+
+<p class="blocco-titolo">Ciclo 1</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) | comune | 100% |
+| [Zinogre: Pelo](../oggetti/zinogre-pelo.md) | non comune | — |
+| [Zinogre: Gemma](../oggetti/zinogre-gemma.md) | raro | — |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (100%) | ticket sfida | 16% |
 
 </div>
 
-Il **Zinogre** è il mostro di **grado 63** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 98; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+<div class="blocco" data-blocco="ciclo" data-v="2" markdown>
 
-## Materiali
+<p class="blocco-titolo">Ciclo 2</p>
 
-| Materiale | Rarità |
-|---|---|
-| Zinogre: Artiglio | comune |
-| Zinogre: Pelo | non comune |
-| Zinogre: Gemma | raro |
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) | comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Zinogre: Pelo](../oggetti/zinogre-pelo.md) | non comune | 30% |
+| [Zinogre: Gemma](../oggetti/zinogre-gemma.md) | raro | — |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 16% |
 
-## Armi che usano i suoi materiali
+</div>
 
-- **Ramo Tuono:** [Spadone](../armi/spadone.md#tuono), [Spada e scudo](../armi/spada-e-scudo.md#tuono), [Duals (Doppie lame)](../armi/duals.md#tuono), [Martello](../armi/martello.md#tuono), [Corno da caccia](../armi/corno-da-caccia.md#tuono), [Lancia](../armi/lancia.md#tuono), [Spada lunga](../armi/spada-lunga.md#tuono), [Falcione](../armi/falcione.md#tuono), [Lama caricata](../armi/lama-caricata.md#tuono), [Spadascia](../armi/spadascia.md#tuono), [Lancia-fucile](../armi/lancia-fucile.md#tuono), [Balestra leggera](../armi/balestra-leggera.md#tuono), [Balestra pesante](../armi/balestra-pesante.md#tuono), [Arco](../armi/arco.md#tuono), [Tonfa](../armi/tonfa.md#tuono)
+<div class="blocco" data-blocco="ciclo" data-v="3" markdown>
 
-## Armature
+<p class="blocco-titolo">Ciclo 3</p>
 
-[Set Zinogre](../armature/set-zinogre.md)
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) | comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Zinogre: Pelo](../oggetti/zinogre-pelo.md) | non comune | 60% |
+| [Zinogre: Gemma](../oggetti/zinogre-gemma.md) | raro | — |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 16% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="4" markdown>
+
+<p class="blocco-titolo">Ciclo 4</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) | comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Zinogre: Pelo](../oggetti/zinogre-pelo.md) | non comune | 100% |
+| [Zinogre: Gemma](../oggetti/zinogre-gemma.md) | raro | — |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 16% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="5" markdown>
+
+<p class="blocco-titolo">Ciclo 5</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) | comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Zinogre: Pelo](../oggetti/zinogre-pelo.md) | non comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Zinogre: Gemma](../oggetti/zinogre-gemma.md) | raro | 5% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 16% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="6" markdown>
+
+<p class="blocco-titolo">Ciclo 6</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Zinogre: Pelo](../oggetti/zinogre-pelo.md) | non comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Zinogre: Gemma](../oggetti/zinogre-gemma.md) | raro | 30% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 16% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="7" markdown>
+
+<p class="blocco-titolo">Ciclo 7</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Zinogre: Pelo](../oggetti/zinogre-pelo.md) | non comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Zinogre: Gemma](../oggetti/zinogre-gemma.md) | raro | 35% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 16% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="8" markdown>
+
+<p class="blocco-titolo">Ciclo 8</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Zinogre: Pelo](../oggetti/zinogre-pelo.md) | non comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Zinogre: Gemma](../oggetti/zinogre-gemma.md) | raro | 60% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 16% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="9" markdown>
+
+<p class="blocco-titolo">Ciclo 9</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Zinogre: Pelo](../oggetti/zinogre-pelo.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Zinogre: Gemma](../oggetti/zinogre-gemma.md) | raro | 65% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 16% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="10" markdown>
+
+<p class="blocco-titolo">Ciclo 10</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Zinogre: Pelo](../oggetti/zinogre-pelo.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Zinogre: Gemma](../oggetti/zinogre-gemma.md) | raro | 100% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 16% |
+
+</div>
+
+Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e regole: [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo). Chi colpisce il mostro può trovare anche un [Box di gilda](../spedizioni/index.md#box-di-gilda), in base al proprio livello.
 
 ## Statistiche per ciclo
 
-| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+| Ciclo | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|
-| 1 | 3.793 | 98 | 998 | 5.203 | 4.079 | 98 |
-| 2 | 29.547 | 437 | 1.843 | 17.468 | 14.779 | 217 |
-| 3 | 87.251 | 991 | 2.428 | 30.722 | 28.223 | 302 |
-| 4 | 232.216 | 2.286 | 2.868 | 43.415 | 43.627 | 364 |
-| 5 | 484.361 | 4.470 | 3.217 | 54.653 | 60.611 | 408 |
-| 6 | 859.958 | 7.470 | 3.473 | 63.881 | 79.033 | 439 |
-| 7 | 1.361.856 | 11.172 | 3.664 | 70.447 | 98.549 | 462 |
-| 8 | 2.013.130 | 15.646 | 3.809 | 74.027 | 119.125 | 478 |
-| 9 | 3.709.522 | 26.386 | 3.953 | 74.596 | 140.670 | 489 |
-| 10 | 13.002.374 | 33.683 | 4.073 | 74.596 | 163.109 | 498 |
+| 1 | 98 | 3.793 | 98 | 998 | 5.203 | 4.079 |
+| 2 | 217 | 29.547 | 437 | 1.843 | 17.468 | 14.779 |
+| 3 | 302 | 87.251 | 991 | 2.428 | 30.722 | 28.223 |
+| 4 | 364 | 232.216 | 2.286 | 2.868 | 43.415 | 43.627 |
+| 5 | 408 | 484.361 | 4.470 | 3.217 | 54.653 | 60.611 |
+| 6 | 439 | 859.958 | 7.470 | 3.473 | 63.881 | 79.033 |
+| 7 | 462 | 1.361.856 | 11.172 | 3.664 | 70.447 | 98.549 |
+| 8 | 478 | 2.013.130 | 15.646 | 3.809 | 74.027 | 119.125 |
+| 9 | 489 | 3.709.522 | 26.386 | 3.953 | 74.596 | 140.670 |
+| 10 | 498 | 13.002.374 | 33.683 | 4.073 | 74.596 | 163.109 |
 
-## Vedi anche
+## I suoi materiali servono per
 
-- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
-- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
+- **Armatura:** [Set Zinogre](../armature/set-zinogre.md)
+- **Armi, ramo Tuono:** [Spadone](../armi/spadone.md), [Spada e scudo](../armi/spada-e-scudo.md), [Duals (Doppie lame)](../armi/duals.md), [Martello](../armi/martello.md), [Corno da caccia](../armi/corno-da-caccia.md), [Lancia](../armi/lancia.md), [Spada lunga](../armi/spada-lunga.md), [Falcione](../armi/falcione.md), [Lama caricata](../armi/lama-caricata.md), [Spadascia](../armi/spadascia.md), [Lancia-fucile](../armi/lancia-fucile.md), [Balestra leggera](../armi/balestra-leggera.md), [Balestra pesante](../armi/balestra-pesante.md), [Arco](../armi/arco.md), [Tonfa](../armi/tonfa.md)
 
 ---
 

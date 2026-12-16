@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Categoria | [Arma](index.md#arma) |
+| Categoria | Arma |
 | Livello massimo | 1 |
 | Armi | Spadone, Martello, Lama caricata, Spadascia |
 | Si trova su | armature, gemme, abilità combinate |
@@ -52,8 +52,8 @@ Spadone e Martello: cariche/colpi ×1,1; Lama caricata: scarica +0,25; Spadascia
 
 ## Vedi anche
 
-- [Tutte le abilità arma](index.md#arma)
-- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Tutte le abilità](index.md)
+- [Come funzionano i punti abilità](../armature/index.md)
 - [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,57 +1,172 @@
 # Brachydios
 
-<div class="infobox" markdown>
+Mostro di **grado 82** su 100. Livello consigliato: **123** al ciclo 1, **499** al ciclo 10.
 
-<p class="infobox-titolo">Brachydios</p>
+## Drop
 
-| | |
-|---|---|
-| Grado | 82 su 100 |
-| Livello consigliato | 123 (ciclo 1) |
-| Vita al ciclo 1 | 6.307 |
-| Materiali | Scaglia<br>Melma<br>Gemma |
-| Ticket | [Ticket mostri 81-100](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Set Brachydios](../armature/set-brachydios.md) |
+<p class="selettore"><label>Ciclo <select data-sel="ciclo"><option value="1" selected>Ciclo 1</option><option value="2">Ciclo 2</option><option value="3">Ciclo 3</option><option value="4">Ciclo 4</option><option value="5">Ciclo 5</option><option value="6">Ciclo 6</option><option value="7">Ciclo 7</option><option value="8">Ciclo 8</option><option value="9">Ciclo 9</option><option value="10">Ciclo 10</option></select></label></p>
+
+<div class="blocco" data-blocco="ciclo" data-v="1" markdown>
+
+<p class="blocco-titolo">Ciclo 1</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) | comune | 100% |
+| [Brachydios: Melma](../oggetti/brachydios-melma.md) | non comune | — |
+| [Brachydios: Gemma](../oggetti/brachydios-gemma.md) | raro | — |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (100%) | ticket sfida | 21% |
 
 </div>
 
-Il **Brachydios** è il mostro di **grado 82** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 123; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+<div class="blocco" data-blocco="ciclo" data-v="2" markdown>
 
-## Materiali
+<p class="blocco-titolo">Ciclo 2</p>
 
-| Materiale | Rarità |
-|---|---|
-| Brachydios: Scaglia | comune |
-| Brachydios: Melma | non comune |
-| Brachydios: Gemma | raro |
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) | comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Brachydios: Melma](../oggetti/brachydios-melma.md) | non comune | 30% |
+| [Brachydios: Gemma](../oggetti/brachydios-gemma.md) | raro | — |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 21% |
 
-## Armi che usano i suoi materiali
+</div>
 
-- **Ramo Fuoco:** [Spadone](../armi/spadone.md#fuoco), [Spada e scudo](../armi/spada-e-scudo.md#fuoco), [Duals (Doppie lame)](../armi/duals.md#fuoco), [Martello](../armi/martello.md#fuoco), [Corno da caccia](../armi/corno-da-caccia.md#fuoco), [Lancia](../armi/lancia.md#fuoco), [Spada lunga](../armi/spada-lunga.md#fuoco), [Falcione](../armi/falcione.md#fuoco), [Lama caricata](../armi/lama-caricata.md#fuoco), [Spadascia](../armi/spadascia.md#fuoco), [Lancia-fucile](../armi/lancia-fucile.md#fuoco), [Balestra leggera](../armi/balestra-leggera.md#fuoco), [Balestra pesante](../armi/balestra-pesante.md#fuoco), [Arco](../armi/arco.md#fuoco), [Tonfa](../armi/tonfa.md#fuoco)
+<div class="blocco" data-blocco="ciclo" data-v="3" markdown>
 
-## Armature
+<p class="blocco-titolo">Ciclo 3</p>
 
-[Set Brachydios](../armature/set-brachydios.md)
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) | comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Brachydios: Melma](../oggetti/brachydios-melma.md) | non comune | 60% |
+| [Brachydios: Gemma](../oggetti/brachydios-gemma.md) | raro | — |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 21% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="4" markdown>
+
+<p class="blocco-titolo">Ciclo 4</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) | comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Brachydios: Melma](../oggetti/brachydios-melma.md) | non comune | 100% |
+| [Brachydios: Gemma](../oggetti/brachydios-gemma.md) | raro | — |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 21% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="5" markdown>
+
+<p class="blocco-titolo">Ciclo 5</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) | comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Brachydios: Melma](../oggetti/brachydios-melma.md) | non comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Brachydios: Gemma](../oggetti/brachydios-gemma.md) | raro | 5% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 21% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="6" markdown>
+
+<p class="blocco-titolo">Ciclo 6</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Brachydios: Melma](../oggetti/brachydios-melma.md) | non comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Brachydios: Gemma](../oggetti/brachydios-gemma.md) | raro | 30% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 21% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="7" markdown>
+
+<p class="blocco-titolo">Ciclo 7</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Brachydios: Melma](../oggetti/brachydios-melma.md) | non comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Brachydios: Gemma](../oggetti/brachydios-gemma.md) | raro | 35% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 21% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="8" markdown>
+
+<p class="blocco-titolo">Ciclo 8</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Brachydios: Melma](../oggetti/brachydios-melma.md) | non comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Brachydios: Gemma](../oggetti/brachydios-gemma.md) | raro | 60% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 21% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="9" markdown>
+
+<p class="blocco-titolo">Ciclo 9</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Brachydios: Melma](../oggetti/brachydios-melma.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Brachydios: Gemma](../oggetti/brachydios-gemma.md) | raro | 65% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 21% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="10" markdown>
+
+<p class="blocco-titolo">Ciclo 10</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Brachydios: Melma](../oggetti/brachydios-melma.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Brachydios: Gemma](../oggetti/brachydios-gemma.md) | raro | 100% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 21% |
+
+</div>
+
+Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e regole: [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo). Chi colpisce il mostro può trovare anche un [Box di gilda](../spedizioni/index.md#box-di-gilda), in base al proprio livello.
 
 ## Statistiche per ciclo
 
-| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+| Ciclo | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|
-| 1 | 6.307 | 140 | 1.201 | 7.333 | 5.831 | 123 |
-| 2 | 34.888 | 515 | 2.002 | 19.973 | 17.156 | 235 |
-| 3 | 102.439 | 1.163 | 2.540 | 33.209 | 31.013 | 316 |
-| 4 | 267.905 | 2.638 | 2.951 | 45.683 | 46.741 | 373 |
-| 5 | 573.037 | 4.977 | 3.254 | 56.569 | 63.995 | 414 |
-| 6 | 989.929 | 8.121 | 3.501 | 65.340 | 82.655 | 444 |
-| 7 | 1.456.559 | 11.949 | 3.701 | 71.368 | 102.380 | 465 |
-| 8 | 2.212.721 | 17.196 | 3.839 | 74.340 | 123.147 | 480 |
-| 9 | 5.313.975 | 27.842 | 3.978 | 74.596 | 144.867 | 491 |
-| 10 | 13.560.259 | 35.128 | 4.094 | 74.596 | 167.468 | 499 |
+| 1 | 123 | 6.307 | 140 | 1.201 | 7.333 | 5.831 |
+| 2 | 235 | 34.888 | 515 | 2.002 | 19.973 | 17.156 |
+| 3 | 316 | 102.439 | 1.163 | 2.540 | 33.209 | 31.013 |
+| 4 | 373 | 267.905 | 2.638 | 2.951 | 45.683 | 46.741 |
+| 5 | 414 | 573.037 | 4.977 | 3.254 | 56.569 | 63.995 |
+| 6 | 444 | 989.929 | 8.121 | 3.501 | 65.340 | 82.655 |
+| 7 | 465 | 1.456.559 | 11.949 | 3.701 | 71.368 | 102.380 |
+| 8 | 480 | 2.212.721 | 17.196 | 3.839 | 74.340 | 123.147 |
+| 9 | 491 | 5.313.975 | 27.842 | 3.978 | 74.596 | 144.867 |
+| 10 | 499 | 13.560.259 | 35.128 | 4.094 | 74.596 | 167.468 |
 
-## Vedi anche
+## I suoi materiali servono per
 
-- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
-- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
+- **Armatura:** [Set Brachydios](../armature/set-brachydios.md)
+- **Armi, ramo Fuoco:** [Spadone](../armi/spadone.md), [Spada e scudo](../armi/spada-e-scudo.md), [Duals (Doppie lame)](../armi/duals.md), [Martello](../armi/martello.md), [Corno da caccia](../armi/corno-da-caccia.md), [Lancia](../armi/lancia.md), [Spada lunga](../armi/spada-lunga.md), [Falcione](../armi/falcione.md), [Lama caricata](../armi/lama-caricata.md), [Spadascia](../armi/spadascia.md), [Lancia-fucile](../armi/lancia-fucile.md), [Balestra leggera](../armi/balestra-leggera.md), [Balestra pesante](../armi/balestra-pesante.md), [Arco](../armi/arco.md), [Tonfa](../armi/tonfa.md)
 
 ---
 

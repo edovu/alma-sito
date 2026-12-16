@@ -1,57 +1,172 @@
 # Plesioth verde
 
-<div class="infobox" markdown>
+Mostro di **grado 72** su 100. Livello consigliato: **110** al ciclo 1, **498** al ciclo 10.
 
-<p class="infobox-titolo">Plesioth verde</p>
+## Drop
 
-| | |
-|---|---|
-| Grado | 72 su 100 |
-| Livello consigliato | 110 (ciclo 1) |
-| Vita al ciclo 1 | 4.527 |
-| Materiali | Scaglia<br>Squama<br>Gemma |
-| Ticket | [Ticket mostri 61-80](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Set Plesioth verde](../armature/set-plesioth-verde.md) |
+<p class="selettore"><label>Ciclo <select data-sel="ciclo"><option value="1" selected>Ciclo 1</option><option value="2">Ciclo 2</option><option value="3">Ciclo 3</option><option value="4">Ciclo 4</option><option value="5">Ciclo 5</option><option value="6">Ciclo 6</option><option value="7">Ciclo 7</option><option value="8">Ciclo 8</option><option value="9">Ciclo 9</option><option value="10">Ciclo 10</option></select></label></p>
+
+<div class="blocco" data-blocco="ciclo" data-v="1" markdown>
+
+<p class="blocco-titolo">Ciclo 1</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) | comune | 100% |
+| [Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) | non comune | — |
+| [Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) | raro | — |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (100%) | ticket sfida | 18% |
 
 </div>
 
-Il **Plesioth verde** è il mostro di **grado 72** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 110; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+<div class="blocco" data-blocco="ciclo" data-v="2" markdown>
 
-## Materiali
+<p class="blocco-titolo">Ciclo 2</p>
 
-| Materiale | Rarità |
-|---|---|
-| Plesioth verde: Scaglia | comune |
-| Plesioth verde: Squama | non comune |
-| Plesioth verde: Gemma | raro |
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) | comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) | non comune | 30% |
+| [Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) | raro | — |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 18% |
 
-## Armi che usano i suoi materiali
+</div>
 
-- **Ramo Acqua:** [Spadone](../armi/spadone.md#acqua), [Spada e scudo](../armi/spada-e-scudo.md#acqua), [Duals (Doppie lame)](../armi/duals.md#acqua), [Martello](../armi/martello.md#acqua), [Corno da caccia](../armi/corno-da-caccia.md#acqua), [Lancia](../armi/lancia.md#acqua), [Spada lunga](../armi/spada-lunga.md#acqua), [Falcione](../armi/falcione.md#acqua), [Lama caricata](../armi/lama-caricata.md#acqua), [Spadascia](../armi/spadascia.md#acqua), [Lancia-fucile](../armi/lancia-fucile.md#acqua), [Balestra leggera](../armi/balestra-leggera.md#acqua), [Balestra pesante](../armi/balestra-pesante.md#acqua), [Arco](../armi/arco.md#acqua), [Tonfa](../armi/tonfa.md#acqua)
+<div class="blocco" data-blocco="ciclo" data-v="3" markdown>
 
-## Armature
+<p class="blocco-titolo">Ciclo 3</p>
 
-[Set Plesioth verde](../armature/set-plesioth-verde.md)
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) | comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) | non comune | 60% |
+| [Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) | raro | — |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 18% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="4" markdown>
+
+<p class="blocco-titolo">Ciclo 4</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) | comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) | non comune | 100% |
+| [Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) | raro | — |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 18% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="5" markdown>
+
+<p class="blocco-titolo">Ciclo 5</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) | comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) | non comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) | raro | 5% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 18% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="6" markdown>
+
+<p class="blocco-titolo">Ciclo 6</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) | non comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) | raro | 30% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 18% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="7" markdown>
+
+<p class="blocco-titolo">Ciclo 7</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) | non comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) | raro | 35% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 18% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="8" markdown>
+
+<p class="blocco-titolo">Ciclo 8</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) | non comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) | raro | 60% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 18% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="9" markdown>
+
+<p class="blocco-titolo">Ciclo 9</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) | raro | 65% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 18% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="10" markdown>
+
+<p class="blocco-titolo">Ciclo 10</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) | raro | 100% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 18% |
+
+</div>
+
+Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e regole: [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo). Chi colpisce il mostro può trovare anche un [Box di gilda](../spedizioni/index.md#box-di-gilda), in base al proprio livello.
 
 ## Statistiche per ciclo
 
-| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+| Ciclo | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|
-| 1 | 4.527 | 117 | 1.121 | 6.194 | 4.889 | 110 |
-| 2 | 32.036 | 473 | 1.919 | 18.652 | 15.893 | 226 |
-| 3 | 94.127 | 1.069 | 2.482 | 31.903 | 29.536 | 309 |
-| 4 | 248.742 | 2.449 | 2.907 | 44.496 | 45.095 | 368 |
-| 5 | 510.009 | 4.707 | 3.246 | 55.570 | 62.208 | 411 |
-| 6 | 895.106 | 7.775 | 3.496 | 64.584 | 80.743 | 441 |
-| 7 | 1.406.376 | 11.538 | 3.682 | 70.898 | 100.359 | 463 |
-| 8 | 2.099.368 | 16.316 | 3.824 | 74.191 | 121.026 | 479 |
-| 9 | 4.358.320 | 27.145 | 3.965 | 74.596 | 142.654 | 490 |
-| 10 | 13.265.224 | 34.365 | 4.082 | 74.596 | 165.170 | 498 |
+| 1 | 110 | 4.527 | 117 | 1.121 | 6.194 | 4.889 |
+| 2 | 226 | 32.036 | 473 | 1.919 | 18.652 | 15.893 |
+| 3 | 309 | 94.127 | 1.069 | 2.482 | 31.903 | 29.536 |
+| 4 | 368 | 248.742 | 2.449 | 2.907 | 44.496 | 45.095 |
+| 5 | 411 | 510.009 | 4.707 | 3.246 | 55.570 | 62.208 |
+| 6 | 441 | 895.106 | 7.775 | 3.496 | 64.584 | 80.743 |
+| 7 | 463 | 1.406.376 | 11.538 | 3.682 | 70.898 | 100.359 |
+| 8 | 479 | 2.099.368 | 16.316 | 3.824 | 74.191 | 121.026 |
+| 9 | 490 | 4.358.320 | 27.145 | 3.965 | 74.596 | 142.654 |
+| 10 | 498 | 13.265.224 | 34.365 | 4.082 | 74.596 | 165.170 |
 
-## Vedi anche
+## I suoi materiali servono per
 
-- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
-- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
+- **Armatura:** [Set Plesioth verde](../armature/set-plesioth-verde.md)
+- **Armi, ramo Acqua:** [Spadone](../armi/spadone.md), [Spada e scudo](../armi/spada-e-scudo.md), [Duals (Doppie lame)](../armi/duals.md), [Martello](../armi/martello.md), [Corno da caccia](../armi/corno-da-caccia.md), [Lancia](../armi/lancia.md), [Spada lunga](../armi/spada-lunga.md), [Falcione](../armi/falcione.md), [Lama caricata](../armi/lama-caricata.md), [Spadascia](../armi/spadascia.md), [Lancia-fucile](../armi/lancia-fucile.md), [Balestra leggera](../armi/balestra-leggera.md), [Balestra pesante](../armi/balestra-pesante.md), [Arco](../armi/arco.md), [Tonfa](../armi/tonfa.md)
 
 ---
 

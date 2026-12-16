@@ -1,57 +1,172 @@
 # Fatalis cremisi
 
-<div class="infobox" markdown>
+Mostro di **grado 99** su 100. Livello consigliato: **145** al ciclo 1, **500** al ciclo 10.
 
-<p class="infobox-titolo">Fatalis cremisi</p>
+## Drop
 
-| | |
-|---|---|
-| Grado | 99 su 100 |
-| Livello consigliato | 145 (ciclo 1) |
-| Vita al ciclo 1 | 8.216 |
-| Materiali | Scaglia<br>Corno<br>Gemma |
-| Ticket | [Ticket mostri 81-100](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) |
+<p class="selettore"><label>Ciclo <select data-sel="ciclo"><option value="1" selected>Ciclo 1</option><option value="2">Ciclo 2</option><option value="3">Ciclo 3</option><option value="4">Ciclo 4</option><option value="5">Ciclo 5</option><option value="6">Ciclo 6</option><option value="7">Ciclo 7</option><option value="8">Ciclo 8</option><option value="9">Ciclo 9</option><option value="10">Ciclo 10</option></select></label></p>
+
+<div class="blocco" data-blocco="ciclo" data-v="1" markdown>
+
+<p class="blocco-titolo">Ciclo 1</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) | comune | 100% |
+| [Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) | non comune | — |
+| [Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) | raro | — |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (100%) | ticket sfida | 25% |
 
 </div>
 
-Il **Fatalis cremisi** è il mostro di **grado 99** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 145; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+<div class="blocco" data-blocco="ciclo" data-v="2" markdown>
 
-## Materiali
+<p class="blocco-titolo">Ciclo 2</p>
 
-| Materiale | Rarità |
-|---|---|
-| Fatalis cremisi: Scaglia | comune |
-| Fatalis cremisi: Corno | non comune |
-| Fatalis cremisi: Gemma | raro |
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) | comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) | non comune | 30% |
+| [Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) | raro | — |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 25% |
 
-## Armi che usano i suoi materiali
+</div>
 
-- **Ramo Finale:** [Spadone](../armi/spadone.md#finale), [Spada e scudo](../armi/spada-e-scudo.md#finale), [Duals (Doppie lame)](../armi/duals.md#finale), [Martello](../armi/martello.md#finale), [Corno da caccia](../armi/corno-da-caccia.md#finale), [Lancia](../armi/lancia.md#finale), [Spada lunga](../armi/spada-lunga.md#finale), [Falcione](../armi/falcione.md#finale), [Lama caricata](../armi/lama-caricata.md#finale), [Spadascia](../armi/spadascia.md#finale), [Lancia-fucile](../armi/lancia-fucile.md#finale), [Balestra leggera](../armi/balestra-leggera.md#finale), [Balestra pesante](../armi/balestra-pesante.md#finale), [Arco](../armi/arco.md#finale), [Tonfa](../armi/tonfa.md#finale)
+<div class="blocco" data-blocco="ciclo" data-v="3" markdown>
 
-## Armature
+<p class="blocco-titolo">Ciclo 3</p>
 
-[Set Fatalis cremisi](../armature/set-fatalis-cremisi.md)
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) | comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) | non comune | 60% |
+| [Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) | raro | — |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 25% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="4" markdown>
+
+<p class="blocco-titolo">Ciclo 4</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) | comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) | non comune | 100% |
+| [Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) | raro | — |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 25% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="5" markdown>
+
+<p class="blocco-titolo">Ciclo 5</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) | comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) | non comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) | raro | 5% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 25% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="6" markdown>
+
+<p class="blocco-titolo">Ciclo 6</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) | non comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) | raro | 30% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 25% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="7" markdown>
+
+<p class="blocco-titolo">Ciclo 7</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) | non comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) | raro | 35% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 25% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="8" markdown>
+
+<p class="blocco-titolo">Ciclo 8</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) | non comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) | raro | 60% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 25% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="9" markdown>
+
+<p class="blocco-titolo">Ciclo 9</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) | raro | 65% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 25% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="10" markdown>
+
+<p class="blocco-titolo">Ciclo 10</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) | raro | 100% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 25% |
+
+</div>
+
+Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e regole: [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo). Chi colpisce il mostro può trovare anche un [Box di gilda](../spedizioni/index.md#box-di-gilda), in base al proprio livello.
 
 ## Statistiche per ciclo
 
-| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+| Ciclo | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|
-| 1 | 8.216 | 181 | 1.383 | 9.345 | 7.526 | 145 |
-| 2 | 43.930 | 589 | 2.084 | 22.229 | 19.358 | 251 |
-| 3 | 127.440 | 1.344 | 2.607 | 35.411 | 33.567 | 327 |
-| 4 | 302.417 | 2.977 | 3.020 | 47.665 | 49.574 | 381 |
-| 5 | 628.077 | 5.456 | 3.295 | 58.216 | 67.064 | 420 |
-| 6 | 1.063.562 | 8.725 | 3.527 | 66.565 | 85.930 | 448 |
-| 7 | 1.543.587 | 12.662 | 3.733 | 72.099 | 105.839 | 468 |
-| 8 | 2.440.404 | 18.966 | 3.864 | 74.516 | 126.774 | 482 |
-| 9 | 7.357.632 | 29.026 | 3.999 | 74.596 | 148.649 | 493 |
-| 10 | 14.809.599 | 36.447 | 4.107 | 74.596 | 171.393 | 500 |
+| 1 | 145 | 8.216 | 181 | 1.383 | 9.345 | 7.526 |
+| 2 | 251 | 43.930 | 589 | 2.084 | 22.229 | 19.358 |
+| 3 | 327 | 127.440 | 1.344 | 2.607 | 35.411 | 33.567 |
+| 4 | 381 | 302.417 | 2.977 | 3.020 | 47.665 | 49.574 |
+| 5 | 420 | 628.077 | 5.456 | 3.295 | 58.216 | 67.064 |
+| 6 | 448 | 1.063.562 | 8.725 | 3.527 | 66.565 | 85.930 |
+| 7 | 468 | 1.543.587 | 12.662 | 3.733 | 72.099 | 105.839 |
+| 8 | 482 | 2.440.404 | 18.966 | 3.864 | 74.516 | 126.774 |
+| 9 | 493 | 7.357.632 | 29.026 | 3.999 | 74.596 | 148.649 |
+| 10 | 500 | 14.809.599 | 36.447 | 4.107 | 74.596 | 171.393 |
 
-## Vedi anche
+## I suoi materiali servono per
 
-- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
-- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
+- **Armatura:** [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md)
+- **Armi, ramo Finale:** [Spadone](../armi/spadone.md), [Spada e scudo](../armi/spada-e-scudo.md), [Duals (Doppie lame)](../armi/duals.md), [Martello](../armi/martello.md), [Corno da caccia](../armi/corno-da-caccia.md), [Lancia](../armi/lancia.md), [Spada lunga](../armi/spada-lunga.md), [Falcione](../armi/falcione.md), [Lama caricata](../armi/lama-caricata.md), [Spadascia](../armi/spadascia.md), [Lancia-fucile](../armi/lancia-fucile.md), [Balestra leggera](../armi/balestra-leggera.md), [Balestra pesante](../armi/balestra-pesante.md), [Arco](../armi/arco.md), [Tonfa](../armi/tonfa.md)
 
 ---
 

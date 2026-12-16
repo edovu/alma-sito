@@ -1,77 +1,88 @@
 # Set Blangonga
 
-<div class="infobox" markdown>
+Armatura di **rango C**, con i materiali del [Blangonga](../mostri/035-blangonga.md) (grado 35), 5 pezzi.
 
-<p class="infobox-titolo">Set Blangonga</p>
+## Pezzi
 
-| | |
-|---|---|
-| Rango | C |
-| Tipo | mostro grande |
-| Mostro | [Blangonga](../mostri/035-blangonga.md) (grado 35) |
-| Pezzi | 5 |
-| Difesa al T5 | 2.805 |
-| Slot al T5 | 9 |
+<p class="selettore"><label>Tier <select data-sel="tier"><option value="1" selected>T1</option><option value="2">T2</option><option value="3">T3</option><option value="4">T4</option><option value="5">T5</option></select></label></p>
+
+<div class="blocco" data-blocco="tier" data-v="1" markdown>
+
+<p class="blocco-titolo">Tier T1</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| Elmo Blangonga | 41 | — | [Opportunista](../abilita/opportunista.md) 1 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×10<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×6 | 1.490 |
+| Cotta Blangonga | 41 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×10<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×6 | 1.490 |
+| Bracciali Blangonga | 41 | — | [Colpo disarmato](../abilita/colpo-disarmato.md) 1 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×10<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×6 | 1.490 |
+| Spira Blangonga | 41 | — | [Attacco perforante](../abilita/attacco-perforante.md) 1 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×10<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×6 | 1.490 |
+| Schinieri Blangonga | 41 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×10<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×6 | 1.490 |
+| **Totale** | **205** | **1** |  |  |  |
 
 </div>
 
-**Set Blangonga** è un'armatura di **rango C**, fatta con i materiali del [Blangonga](../mostri/035-blangonga.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
+<div class="blocco" data-blocco="tier" data-v="2" markdown>
 
-**Abilità con tutti i pezzi al T5:** [Colpo disarmato](../abilita/colpo-disarmato.md) 3, [Furia](../abilita/furia.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Attacco perforante](../abilita/attacco-perforante.md) 2, [Bonus critico](../abilita/bonus-critico.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 1, [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1, [Vita su](../abilita/vita-su.md) 1, [Indebolito](../abilita/indebolito.md) 1
+<p class="blocco-titolo">Tier T2</p>
 
-## Elmo Blangonga
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 41 | — | [Opportunista](../abilita/opportunista.md) 1 | Blangonga: Artiglio ×10<br>Blango: Pelliccia ×6 | 1.490 |
-| T2 | 208 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Blangonga: Artiglio ×18<br>Blangonga: Pelliccia ×4<br>Blango: Pelliccia ×10 | 19.090 |
-| T3 | 327 | 1 | [Furia](../abilita/furia.md) 1 | Blangonga: Artiglio ×49<br>Blangonga: Pelliccia ×20<br>Blango: Pelliccia ×30<br>Minerale di machalite ×16 | 59.130 |
-| T4 | 433 | 2 | [Furia](../abilita/furia.md) 1 | Blangonga: Artiglio ×103<br>Blangonga: Pelliccia ×53<br>Blangonga: Gemma ×10<br>Blango: Pelliccia ×73<br>Minerale di machalite ×35 | 98.500 |
-| T5 | 561 | 2 | [Furia](../abilita/furia.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Blangonga: Artiglio ×300<br>Blangonga: Pelliccia ×180<br>Blangonga: Gemma ×40<br>Blango: Pelliccia ×240<br>Minerale di machalite ×120 | 215.700 |
+| Elmo Blangonga | 208 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×18<br>[Blangonga: Pelliccia](../oggetti/blangonga-pelliccia.md) ×4<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×10 | 19.090 |
+| Cotta Blangonga | 208 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×18<br>[Blangonga: Pelliccia](../oggetti/blangonga-pelliccia.md) ×4<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×10 | 19.090 |
+| Bracciali Blangonga | 208 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×18<br>[Blangonga: Pelliccia](../oggetti/blangonga-pelliccia.md) ×4<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×10 | 19.090 |
+| Spira Blangonga | 208 | — | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×18<br>[Blangonga: Pelliccia](../oggetti/blangonga-pelliccia.md) ×4<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×10 | 19.090 |
+| Schinieri Blangonga | 208 | — | [Bonus critico](../abilita/bonus-critico.md) 2 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×18<br>[Blangonga: Pelliccia](../oggetti/blangonga-pelliccia.md) ×4<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×10 | 19.090 |
+| **Totale** | **1.040** | **3** |  |  |  |
 
-## Cotta Blangonga
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="3" markdown>
+
+<p class="blocco-titolo">Tier T3</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 41 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Blangonga: Artiglio ×10<br>Blango: Pelliccia ×6 | 1.490 |
-| T2 | 208 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Blangonga: Artiglio ×18<br>Blangonga: Pelliccia ×4<br>Blango: Pelliccia ×10 | 19.090 |
-| T3 | 327 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Blangonga: Artiglio ×49<br>Blangonga: Pelliccia ×20<br>Blango: Pelliccia ×30<br>Minerale di machalite ×16 | 59.130 |
-| T4 | 433 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Blangonga: Artiglio ×103<br>Blangonga: Pelliccia ×53<br>Blangonga: Gemma ×10<br>Blango: Pelliccia ×73<br>Minerale di machalite ×35 | 98.500 |
-| T5 | 561 | 2 | [Furia](../abilita/furia.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Blangonga: Artiglio ×300<br>Blangonga: Pelliccia ×180<br>Blangonga: Gemma ×40<br>Blango: Pelliccia ×240<br>Minerale di machalite ×120 | 215.700 |
+| Elmo Blangonga | 327 | 1 | [Furia](../abilita/furia.md) 1 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×49<br>[Blangonga: Pelliccia](../oggetti/blangonga-pelliccia.md) ×20<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.130 |
+| Cotta Blangonga | 327 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×49<br>[Blangonga: Pelliccia](../oggetti/blangonga-pelliccia.md) ×20<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.130 |
+| Bracciali Blangonga | 327 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2<br>[Kickboxer](../abilita/kickboxer.md) 1 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×49<br>[Blangonga: Pelliccia](../oggetti/blangonga-pelliccia.md) ×20<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.130 |
+| Spira Blangonga | 327 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×49<br>[Blangonga: Pelliccia](../oggetti/blangonga-pelliccia.md) ×20<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.130 |
+| Schinieri Blangonga | 327 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×49<br>[Blangonga: Pelliccia](../oggetti/blangonga-pelliccia.md) ×20<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.130 |
+| **Totale** | **1.635** | **5** |  |  |  |
 
-## Bracciali Blangonga
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="4" markdown>
+
+<p class="blocco-titolo">Tier T4</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 41 | — | [Colpo disarmato](../abilita/colpo-disarmato.md) 1 | Blangonga: Artiglio ×10<br>Blango: Pelliccia ×6 | 1.490 |
-| T2 | 208 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | Blangonga: Artiglio ×18<br>Blangonga: Pelliccia ×4<br>Blango: Pelliccia ×10 | 19.090 |
-| T3 | 327 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2<br>[Kickboxer](../abilita/kickboxer.md) 1 | Blangonga: Artiglio ×49<br>Blangonga: Pelliccia ×20<br>Blango: Pelliccia ×30<br>Minerale di machalite ×16 | 59.130 |
-| T4 | 433 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 3<br>[Re del Kickboxing](../abilita/re-del-kickboxing.md) 1 | Blangonga: Artiglio ×103<br>Blangonga: Pelliccia ×53<br>Blangonga: Gemma ×10<br>Blango: Pelliccia ×73<br>Minerale di machalite ×35 | 98.500 |
-| T5 | 561 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 3<br>[Re del Kickboxing](../abilita/re-del-kickboxing.md) 1 | Blangonga: Artiglio ×300<br>Blangonga: Pelliccia ×180<br>Blangonga: Gemma ×40<br>Blango: Pelliccia ×240<br>Minerale di machalite ×120 | 215.700 |
+| Elmo Blangonga | 433 | 2 | [Furia](../abilita/furia.md) 1 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×103<br>[Blangonga: Pelliccia](../oggetti/blangonga-pelliccia.md) ×53<br>[Blangonga: Gemma](../oggetti/blangonga-gemma.md) ×10<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×73<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 98.500 |
+| Cotta Blangonga | 433 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×103<br>[Blangonga: Pelliccia](../oggetti/blangonga-pelliccia.md) ×53<br>[Blangonga: Gemma](../oggetti/blangonga-gemma.md) ×10<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×73<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 98.500 |
+| Bracciali Blangonga | 433 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 3<br>[Re del Kickboxing](../abilita/re-del-kickboxing.md) 1 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×103<br>[Blangonga: Pelliccia](../oggetti/blangonga-pelliccia.md) ×53<br>[Blangonga: Gemma](../oggetti/blangonga-gemma.md) ×10<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×73<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 98.500 |
+| Spira Blangonga | 433 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×103<br>[Blangonga: Pelliccia](../oggetti/blangonga-pelliccia.md) ×53<br>[Blangonga: Gemma](../oggetti/blangonga-gemma.md) ×10<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×73<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 98.500 |
+| Schinieri Blangonga | 433 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×103<br>[Blangonga: Pelliccia](../oggetti/blangonga-pelliccia.md) ×53<br>[Blangonga: Gemma](../oggetti/blangonga-gemma.md) ×10<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×73<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 98.500 |
+| **Totale** | **2.165** | **7** |  |  |  |
 
-## Spira Blangonga
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="5" markdown>
+
+<p class="blocco-titolo">Tier T5</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 41 | — | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Blangonga: Artiglio ×10<br>Blango: Pelliccia ×6 | 1.490 |
-| T2 | 208 | — | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Blangonga: Artiglio ×18<br>Blangonga: Pelliccia ×4<br>Blango: Pelliccia ×10 | 19.090 |
-| T3 | 327 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Blangonga: Artiglio ×49<br>Blangonga: Pelliccia ×20<br>Blango: Pelliccia ×30<br>Minerale di machalite ×16 | 59.130 |
-| T4 | 433 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Blangonga: Artiglio ×103<br>Blangonga: Pelliccia ×53<br>Blangonga: Gemma ×10<br>Blango: Pelliccia ×73<br>Minerale di machalite ×35 | 98.500 |
-| T5 | 561 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Blangonga: Artiglio ×300<br>Blangonga: Pelliccia ×180<br>Blangonga: Gemma ×40<br>Blango: Pelliccia ×240<br>Minerale di machalite ×120 | 215.700 |
+| Elmo Blangonga | 561 | 2 | [Furia](../abilita/furia.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×300<br>[Blangonga: Pelliccia](../oggetti/blangonga-pelliccia.md) ×180<br>[Blangonga: Gemma](../oggetti/blangonga-gemma.md) ×40<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×240<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 215.700 |
+| Cotta Blangonga | 561 | 2 | [Furia](../abilita/furia.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×300<br>[Blangonga: Pelliccia](../oggetti/blangonga-pelliccia.md) ×180<br>[Blangonga: Gemma](../oggetti/blangonga-gemma.md) ×40<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×240<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 215.700 |
+| Bracciali Blangonga | 561 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 3<br>[Re del Kickboxing](../abilita/re-del-kickboxing.md) 1 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×300<br>[Blangonga: Pelliccia](../oggetti/blangonga-pelliccia.md) ×180<br>[Blangonga: Gemma](../oggetti/blangonga-gemma.md) ×40<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×240<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 215.700 |
+| Spira Blangonga | 561 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×300<br>[Blangonga: Pelliccia](../oggetti/blangonga-pelliccia.md) ×180<br>[Blangonga: Gemma](../oggetti/blangonga-gemma.md) ×40<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×240<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 215.700 |
+| Schinieri Blangonga | 561 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Blangonga: Artiglio](../oggetti/blangonga-artiglio.md) ×300<br>[Blangonga: Pelliccia](../oggetti/blangonga-pelliccia.md) ×180<br>[Blangonga: Gemma](../oggetti/blangonga-gemma.md) ×40<br>[Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×240<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 215.700 |
+| **Totale** | **2.805** | **9** |  |  |  |
 
-## Schinieri Blangonga
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 41 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Blangonga: Artiglio ×10<br>Blango: Pelliccia ×6 | 1.490 |
-| T2 | 208 | — | [Bonus critico](../abilita/bonus-critico.md) 2 | Blangonga: Artiglio ×18<br>Blangonga: Pelliccia ×4<br>Blango: Pelliccia ×10 | 19.090 |
-| T3 | 327 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Blangonga: Artiglio ×49<br>Blangonga: Pelliccia ×20<br>Blango: Pelliccia ×30<br>Minerale di machalite ×16 | 59.130 |
-| T4 | 433 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Blangonga: Artiglio ×103<br>Blangonga: Pelliccia ×53<br>Blangonga: Gemma ×10<br>Blango: Pelliccia ×73<br>Minerale di machalite ×35 | 98.500 |
-| T5 | 561 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Blangonga: Artiglio ×300<br>Blangonga: Pelliccia ×180<br>Blangonga: Gemma ×40<br>Blango: Pelliccia ×240<br>Minerale di machalite ×120 | 215.700 |
+Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
-## Vedi anche
-
-- [Elenco delle armature](index.md)
-- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
+[Elenco delle armature](index.md) · [Prova questo set nella Forgia di Gemma](/forgia/)
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

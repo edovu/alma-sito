@@ -1,53 +1,171 @@
 # Seregios
 
-<div class="infobox" markdown>
+Mostro di **grado 75** su 100. Livello consigliato: **114** al ciclo 1, **498** al ciclo 10.
 
-<p class="infobox-titolo">Seregios</p>
+## Drop
 
-| | |
-|---|---|
-| Grado | 75 su 100 |
-| Livello consigliato | 114 (ciclo 1) |
-| Vita al ciclo 1 | 4.784 |
-| Materiali | Piuma<br>Scaglia<br>Gemma |
-| Ticket | [Ticket mostri 61-80](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Set Seregios](../armature/set-seregios.md) |
+<p class="selettore"><label>Ciclo <select data-sel="ciclo"><option value="1" selected>Ciclo 1</option><option value="2">Ciclo 2</option><option value="3">Ciclo 3</option><option value="4">Ciclo 4</option><option value="5">Ciclo 5</option><option value="6">Ciclo 6</option><option value="7">Ciclo 7</option><option value="8">Ciclo 8</option><option value="9">Ciclo 9</option><option value="10">Ciclo 10</option></select></label></p>
+
+<div class="blocco" data-blocco="ciclo" data-v="1" markdown>
+
+<p class="blocco-titolo">Ciclo 1</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Seregios: Piuma](../oggetti/seregios-piuma.md) | comune | 100% |
+| [Seregios: Scaglia](../oggetti/seregios-scaglia.md) | non comune | — |
+| [Seregios: Gemma](../oggetti/seregios-gemma.md) | raro | — |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (100%) | ticket sfida | 19% |
 
 </div>
 
-Il **Seregios** è il mostro di **grado 75** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 114; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+<div class="blocco" data-blocco="ciclo" data-v="2" markdown>
 
-## Materiali
+<p class="blocco-titolo">Ciclo 2</p>
 
-| Materiale | Rarità |
-|---|---|
-| Seregios: Piuma | comune |
-| Seregios: Scaglia | non comune |
-| Seregios: Gemma | raro |
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Seregios: Piuma](../oggetti/seregios-piuma.md) | comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Seregios: Scaglia](../oggetti/seregios-scaglia.md) | non comune | 30% |
+| [Seregios: Gemma](../oggetti/seregios-gemma.md) | raro | — |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 19% |
 
-## Armature
+</div>
 
-[Set Seregios](../armature/set-seregios.md)
+<div class="blocco" data-blocco="ciclo" data-v="3" markdown>
+
+<p class="blocco-titolo">Ciclo 3</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Seregios: Piuma](../oggetti/seregios-piuma.md) | comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Seregios: Scaglia](../oggetti/seregios-scaglia.md) | non comune | 60% |
+| [Seregios: Gemma](../oggetti/seregios-gemma.md) | raro | — |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 19% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="4" markdown>
+
+<p class="blocco-titolo">Ciclo 4</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Seregios: Piuma](../oggetti/seregios-piuma.md) | comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Seregios: Scaglia](../oggetti/seregios-scaglia.md) | non comune | 100% |
+| [Seregios: Gemma](../oggetti/seregios-gemma.md) | raro | — |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 19% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="5" markdown>
+
+<p class="blocco-titolo">Ciclo 5</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Seregios: Piuma](../oggetti/seregios-piuma.md) | comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Seregios: Scaglia](../oggetti/seregios-scaglia.md) | non comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Seregios: Gemma](../oggetti/seregios-gemma.md) | raro | 5% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 19% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="6" markdown>
+
+<p class="blocco-titolo">Ciclo 6</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Seregios: Piuma](../oggetti/seregios-piuma.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Seregios: Scaglia](../oggetti/seregios-scaglia.md) | non comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Seregios: Gemma](../oggetti/seregios-gemma.md) | raro | 30% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 19% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="7" markdown>
+
+<p class="blocco-titolo">Ciclo 7</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Seregios: Piuma](../oggetti/seregios-piuma.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Seregios: Scaglia](../oggetti/seregios-scaglia.md) | non comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Seregios: Gemma](../oggetti/seregios-gemma.md) | raro | 35% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 19% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="8" markdown>
+
+<p class="blocco-titolo">Ciclo 8</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Seregios: Piuma](../oggetti/seregios-piuma.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Seregios: Scaglia](../oggetti/seregios-scaglia.md) | non comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Seregios: Gemma](../oggetti/seregios-gemma.md) | raro | 60% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 19% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="9" markdown>
+
+<p class="blocco-titolo">Ciclo 9</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Seregios: Piuma](../oggetti/seregios-piuma.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Seregios: Scaglia](../oggetti/seregios-scaglia.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Seregios: Gemma](../oggetti/seregios-gemma.md) | raro | 65% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 19% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="10" markdown>
+
+<p class="blocco-titolo">Ciclo 10</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Seregios: Piuma](../oggetti/seregios-piuma.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Seregios: Scaglia](../oggetti/seregios-scaglia.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Seregios: Gemma](../oggetti/seregios-gemma.md) | raro | 100% |
+| [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 19% |
+
+</div>
+
+Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e regole: [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo). Chi colpisce il mostro può trovare anche un [Box di gilda](../spedizioni/index.md#box-di-gilda), in base al proprio livello.
 
 ## Statistiche per ciclo
 
-| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+| Ciclo | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|
-| 1 | 4.784 | 124 | 1.161 | 6.532 | 5.167 | 114 |
-| 2 | 32.882 | 486 | 1.945 | 19.047 | 16.269 | 229 |
-| 3 | 96.543 | 1.096 | 2.500 | 32.296 | 29.977 | 311 |
-| 4 | 254.403 | 2.504 | 2.920 | 44.854 | 45.587 | 370 |
-| 5 | 551.134 | 4.787 | 3.251 | 55.872 | 62.743 | 412 |
-| 6 | 960.320 | 7.878 | 3.498 | 64.814 | 81.316 | 442 |
-| 7 | 1.421.352 | 11.660 | 3.688 | 71.042 | 100.964 | 464 |
-| 8 | 2.131.537 | 16.565 | 3.829 | 74.239 | 121.661 | 479 |
-| 9 | 4.620.715 | 27.361 | 3.968 | 74.596 | 143.317 | 490 |
-| 10 | 13.353.404 | 34.593 | 4.086 | 74.596 | 165.858 | 498 |
+| 1 | 114 | 4.784 | 124 | 1.161 | 6.532 | 5.167 |
+| 2 | 229 | 32.882 | 486 | 1.945 | 19.047 | 16.269 |
+| 3 | 311 | 96.543 | 1.096 | 2.500 | 32.296 | 29.977 |
+| 4 | 370 | 254.403 | 2.504 | 2.920 | 44.854 | 45.587 |
+| 5 | 412 | 551.134 | 4.787 | 3.251 | 55.872 | 62.743 |
+| 6 | 442 | 960.320 | 7.878 | 3.498 | 64.814 | 81.316 |
+| 7 | 464 | 1.421.352 | 11.660 | 3.688 | 71.042 | 100.964 |
+| 8 | 479 | 2.131.537 | 16.565 | 3.829 | 74.239 | 121.661 |
+| 9 | 490 | 4.620.715 | 27.361 | 3.968 | 74.596 | 143.317 |
+| 10 | 498 | 13.353.404 | 34.593 | 4.086 | 74.596 | 165.858 |
 
-## Vedi anche
+## I suoi materiali servono per
 
-- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
-- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
+- **Armatura:** [Set Seregios](../armature/set-seregios.md)
 
 ---
 

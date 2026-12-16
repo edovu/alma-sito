@@ -1,53 +1,171 @@
 # Lavasioth
 
-<div class="infobox" markdown>
+Mostro di **grado 48** su 100. Livello consigliato: **76** al ciclo 1, **497** al ciclo 10.
 
-<p class="infobox-titolo">Lavasioth</p>
+## Drop
 
-| | |
-|---|---|
-| Grado | 48 su 100 |
-| Livello consigliato | 76 (ciclo 1) |
-| Vita al ciclo 1 | 2.242 |
-| Materiali | Scaglia<br>Corazza<br>Gemma |
-| Ticket | [Ticket mostri 41-60](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Set Lavasioth](../armature/set-lavasioth.md) |
+<p class="selettore"><label>Ciclo <select data-sel="ciclo"><option value="1" selected>Ciclo 1</option><option value="2">Ciclo 2</option><option value="3">Ciclo 3</option><option value="4">Ciclo 4</option><option value="5">Ciclo 5</option><option value="6">Ciclo 6</option><option value="7">Ciclo 7</option><option value="8">Ciclo 8</option><option value="9">Ciclo 9</option><option value="10">Ciclo 10</option></select></label></p>
+
+<div class="blocco" data-blocco="ciclo" data-v="1" markdown>
+
+<p class="blocco-titolo">Ciclo 1</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) | comune | 100% |
+| [Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) | non comune | — |
+| [Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) | raro | — |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (100%) | ticket sfida | 12% |
 
 </div>
 
-Il **Lavasioth** è il mostro di **grado 48** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 76; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+<div class="blocco" data-blocco="ciclo" data-v="2" markdown>
 
-## Materiali
+<p class="blocco-titolo">Ciclo 2</p>
 
-| Materiale | Rarità |
-|---|---|
-| Lavasioth: Scaglia | comune |
-| Lavasioth: Corazza | non comune |
-| Lavasioth: Gemma | raro |
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) | comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) | non comune | 30% |
+| [Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) | raro | — |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 12% |
 
-## Armature
+</div>
 
-[Set Lavasioth](../armature/set-lavasioth.md)
+<div class="blocco" data-blocco="ciclo" data-v="3" markdown>
+
+<p class="blocco-titolo">Ciclo 3</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) | comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) | non comune | 60% |
+| [Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) | raro | — |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 12% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="4" markdown>
+
+<p class="blocco-titolo">Ciclo 4</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) | comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) | non comune | 100% |
+| [Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) | raro | — |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 12% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="5" markdown>
+
+<p class="blocco-titolo">Ciclo 5</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) | comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) | non comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) | raro | 5% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 12% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="6" markdown>
+
+<p class="blocco-titolo">Ciclo 6</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) | non comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) | raro | 30% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 12% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="7" markdown>
+
+<p class="blocco-titolo">Ciclo 7</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) | non comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) | raro | 35% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 12% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="8" markdown>
+
+<p class="blocco-titolo">Ciclo 8</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) | non comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) | raro | 60% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 12% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="9" markdown>
+
+<p class="blocco-titolo">Ciclo 9</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) | raro | 65% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 12% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="10" markdown>
+
+<p class="blocco-titolo">Ciclo 10</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) | raro | 100% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 12% |
+
+</div>
+
+Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e regole: [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo). Chi colpisce il mostro può trovare anche un [Box di gilda](../spedizioni/index.md#box-di-gilda), in base al proprio livello.
 
 ## Statistiche per ciclo
 
-| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+| Ciclo | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|
-| 1 | 2.242 | 69 | 852 | 3.637 | 2.821 | 76 |
-| 2 | 23.012 | 377 | 1.763 | 15.511 | 12.969 | 201 |
-| 3 | 71.046 | 875 | 2.378 | 28.742 | 26.069 | 291 |
-| 4 | 206.178 | 2.030 | 2.820 | 41.586 | 41.209 | 356 |
-| 5 | 443.183 | 4.091 | 3.165 | 53.087 | 57.973 | 402 |
-| 6 | 802.864 | 6.974 | 3.435 | 62.662 | 76.205 | 435 |
-| 7 | 1.289.038 | 10.574 | 3.634 | 69.644 | 95.551 | 459 |
-| 8 | 1.906.572 | 14.817 | 3.786 | 73.695 | 115.975 | 476 |
-| 9 | 3.195.263 | 24.833 | 3.934 | 74.596 | 137.380 | 488 |
-| 10 | 12.559.949 | 32.563 | 4.056 | 74.596 | 159.689 | 497 |
+| 1 | 76 | 2.242 | 69 | 852 | 3.637 | 2.821 |
+| 2 | 201 | 23.012 | 377 | 1.763 | 15.511 | 12.969 |
+| 3 | 291 | 71.046 | 875 | 2.378 | 28.742 | 26.069 |
+| 4 | 356 | 206.178 | 2.030 | 2.820 | 41.586 | 41.209 |
+| 5 | 402 | 443.183 | 4.091 | 3.165 | 53.087 | 57.973 |
+| 6 | 435 | 802.864 | 6.974 | 3.435 | 62.662 | 76.205 |
+| 7 | 459 | 1.289.038 | 10.574 | 3.634 | 69.644 | 95.551 |
+| 8 | 476 | 1.906.572 | 14.817 | 3.786 | 73.695 | 115.975 |
+| 9 | 488 | 3.195.263 | 24.833 | 3.934 | 74.596 | 137.380 |
+| 10 | 497 | 12.559.949 | 32.563 | 4.056 | 74.596 | 159.689 |
 
-## Vedi anche
+## I suoi materiali servono per
 
-- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
-- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
+- **Armatura:** [Set Lavasioth](../armature/set-lavasioth.md)
 
 ---
 

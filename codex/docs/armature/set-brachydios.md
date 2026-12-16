@@ -1,77 +1,88 @@
 # Set Brachydios
 
-<div class="infobox" markdown>
+Armatura di **rango A**, con i materiali del [Brachydios](../mostri/082-brachydios.md) (grado 82), 5 pezzi.
 
-<p class="infobox-titolo">Set Brachydios</p>
+## Pezzi
 
-| | |
-|---|---|
-| Rango | A |
-| Tipo | mostro grande |
-| Mostro | [Brachydios](../mostri/082-brachydios.md) (grado 82) |
-| Pezzi | 5 |
-| Difesa al T5 | 2.840 |
-| Slot al T5 | 13 |
+<p class="selettore"><label>Tier <select data-sel="tier"><option value="1" selected>T1</option><option value="2">T2</option><option value="3">T3</option><option value="4">T4</option><option value="5">T5</option></select></label></p>
+
+<div class="blocco" data-blocco="tier" data-v="1" markdown>
+
+<p class="blocco-titolo">Tier T1</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| Elmo Brachydios | 86 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×10 | 4.630 |
+| Cotta Brachydios | 86 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×10 | 4.630 |
+| Bracciali Brachydios | 86 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×10 | 4.630 |
+| Spira Brachydios | 86 | 1 | [Amicizia](../abilita/amicizia.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×10 | 4.630 |
+| Schinieri Brachydios | 86 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×10 | 4.630 |
+| **Totale** | **430** | **5** |  |  |  |
 
 </div>
 
-**Set Brachydios** è un'armatura di **rango A**, fatta con i materiali del [Brachydios](../mostri/082-brachydios.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
+<div class="blocco" data-blocco="tier" data-v="2" markdown>
 
-**Abilità con tutti i pezzi al T5:** [Amicizia](../abilita/amicizia.md) 3, [Ripresa](../abilita/ripresa.md) 2, [Difesa su](../abilita/difesa-su.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Stamina su](../abilita/stamina-su.md) 2, [Bonus critico](../abilita/bonus-critico.md) 2, [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1, [Lampo](../abilita/lampo.md) 1, [Vita su](../abilita/vita-su.md) 1, [Furia](../abilita/furia.md) 1
+<p class="blocco-titolo">Tier T2</p>
 
-## Elmo Brachydios
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 86 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 1 | Brachydios: Scaglia ×10 | 4.630 |
-| T2 | 239 | 2 | [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1 | Brachydios: Scaglia ×18<br>Brachydios: Melma ×4 | 24.410 |
-| T3 | 350 | 2 | [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1 | Brachydios: Scaglia ×49<br>Brachydios: Melma ×20<br>Minerale di carbalite ×16 | 67.900 |
-| T4 | 450 | 2 | [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
-| T5 | 568 | 3 | [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | Brachydios: Scaglia ×300<br>Brachydios: Melma ×180<br>Brachydios: Gemma ×40<br>Minerale di carbalite ×120 | 227.840 |
+| Elmo Brachydios | 239 | 2 | [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×18<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×4 | 24.410 |
+| Cotta Brachydios | 239 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×18<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×4 | 24.410 |
+| Bracciali Brachydios | 239 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×18<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×4 | 24.410 |
+| Spira Brachydios | 239 | 1 | [Amicizia](../abilita/amicizia.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×18<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×4 | 24.410 |
+| Schinieri Brachydios | 239 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×18<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×4 | 24.410 |
+| **Totale** | **1.195** | **7** |  |  |  |
 
-## Cotta Brachydios
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="3" markdown>
+
+<p class="blocco-titolo">Tier T3</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 86 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Brachydios: Scaglia ×10 | 4.630 |
-| T2 | 239 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Brachydios: Scaglia ×18<br>Brachydios: Melma ×4 | 24.410 |
-| T3 | 350 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Brachydios: Scaglia ×49<br>Brachydios: Melma ×20<br>Minerale di carbalite ×16 | 67.900 |
-| T4 | 450 | 3 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
-| T5 | 568 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | Brachydios: Scaglia ×300<br>Brachydios: Melma ×180<br>Brachydios: Gemma ×40<br>Minerale di carbalite ×120 | 227.840 |
+| Elmo Brachydios | 350 | 2 | [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×49<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.900 |
+| Cotta Brachydios | 350 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×49<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.900 |
+| Bracciali Brachydios | 350 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×49<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.900 |
+| Spira Brachydios | 350 | 1 | [Amicizia](../abilita/amicizia.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×49<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.900 |
+| Schinieri Brachydios | 350 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×49<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.900 |
+| **Totale** | **1.750** | **9** |  |  |  |
 
-## Bracciali Brachydios
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="4" markdown>
+
+<p class="blocco-titolo">Tier T4</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 86 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Brachydios: Scaglia ×10 | 4.630 |
-| T2 | 239 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Brachydios: Scaglia ×18<br>Brachydios: Melma ×4 | 24.410 |
-| T3 | 350 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Brachydios: Scaglia ×49<br>Brachydios: Melma ×20<br>Minerale di carbalite ×16 | 67.900 |
-| T4 | 450 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
-| T5 | 568 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | Brachydios: Scaglia ×300<br>Brachydios: Melma ×180<br>Brachydios: Gemma ×40<br>Minerale di carbalite ×120 | 227.840 |
+| Elmo Brachydios | 450 | 2 | [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×103<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×53<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×10<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×35 | 108.460 |
+| Cotta Brachydios | 450 | 3 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×103<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×53<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×10<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×35 | 108.460 |
+| Bracciali Brachydios | 450 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×103<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×53<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×10<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×35 | 108.460 |
+| Spira Brachydios | 450 | 2 | [Amicizia](../abilita/amicizia.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×103<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×53<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×10<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×35 | 108.460 |
+| Schinieri Brachydios | 450 | 2 | [Furia](../abilita/furia.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×103<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×53<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×10<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×35 | 108.460 |
+| **Totale** | **2.250** | **11** |  |  |  |
 
-## Spira Brachydios
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="5" markdown>
+
+<p class="blocco-titolo">Tier T5</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 86 | 1 | [Amicizia](../abilita/amicizia.md) 1 | Brachydios: Scaglia ×10 | 4.630 |
-| T2 | 239 | 1 | [Amicizia](../abilita/amicizia.md) 2 | Brachydios: Scaglia ×18<br>Brachydios: Melma ×4 | 24.410 |
-| T3 | 350 | 1 | [Amicizia](../abilita/amicizia.md) 2 | Brachydios: Scaglia ×49<br>Brachydios: Melma ×20<br>Minerale di carbalite ×16 | 67.900 |
-| T4 | 450 | 2 | [Amicizia](../abilita/amicizia.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
-| T5 | 568 | 2 | [Amicizia](../abilita/amicizia.md) 3<br>[Vita su](../abilita/vita-su.md) 1 | Brachydios: Scaglia ×300<br>Brachydios: Melma ×180<br>Brachydios: Gemma ×40<br>Minerale di carbalite ×120 | 227.840 |
+| Elmo Brachydios | 568 | 3 | [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×300<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×180<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×40<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×120 | 227.840 |
+| Cotta Brachydios | 568 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×300<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×180<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×40<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×120 | 227.840 |
+| Bracciali Brachydios | 568 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×300<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×180<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×40<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×120 | 227.840 |
+| Spira Brachydios | 568 | 2 | [Amicizia](../abilita/amicizia.md) 3<br>[Vita su](../abilita/vita-su.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×300<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×180<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×40<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×120 | 227.840 |
+| Schinieri Brachydios | 568 | 2 | [Furia](../abilita/furia.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×300<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×180<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×40<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×120 | 227.840 |
+| **Totale** | **2.840** | **13** |  |  |  |
 
-## Schinieri Brachydios
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 86 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Brachydios: Scaglia ×10 | 4.630 |
-| T2 | 239 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Brachydios: Scaglia ×18<br>Brachydios: Melma ×4 | 24.410 |
-| T3 | 350 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Brachydios: Scaglia ×49<br>Brachydios: Melma ×20<br>Minerale di carbalite ×16 | 67.900 |
-| T4 | 450 | 2 | [Furia](../abilita/furia.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
-| T5 | 568 | 2 | [Furia](../abilita/furia.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Brachydios: Scaglia ×300<br>Brachydios: Melma ×180<br>Brachydios: Gemma ×40<br>Minerale di carbalite ×120 | 227.840 |
+Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
-## Vedi anche
-
-- [Elenco delle armature](index.md)
-- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
+[Elenco delle armature](index.md) · [Prova questo set nella Forgia di Gemma](/forgia/)
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

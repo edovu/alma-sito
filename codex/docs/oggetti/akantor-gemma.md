@@ -1,0 +1,27 @@
+# Akantor: Gemma
+
+Materiale **raro** del [Akantor](../mostri/089-akantor.md), il mostro di grado 89.
+
+## Dove si ottiene
+
+- Dal [Akantor](../mostri/089-akantor.md) (materiale raro): la probabilità dipende dal ciclo, vedi la sua pagina.
+- Sacco abbandonato, parti recise e Ricerca del mostro.
+- [Calderone](../villaggio/calderone.md) del villaggio: consegne e scambio di materiali (mostri 1-100 dal livello 5 del Calderone).
+
+## A cosa serve
+
+- **Armi:** Fuoco V (tutte le classi, ×606)
+- **Armature:** [Set Akantor](../armature/set-akantor.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Gemme:** [Gemma Bonus critico III](gemma-bonus-critico-iii.md) ×161
+- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 9 ×1.445, [Miniera](../villaggio/miniera.md) livello 9 ×1.445 (totale della gilda)
+- Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
+
+## Mercato
+
+- **Vendi:** 600 zenny.
+
+---
+
+[Tutti gli oggetti](index.md)
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

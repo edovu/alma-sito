@@ -1,77 +1,88 @@
 # Set Khezu
 
-<div class="infobox" markdown>
+Armatura di **rango C**, con i materiali del [Khezu](../mostri/029-khezu.md) (grado 29), 5 pezzi.
 
-<p class="infobox-titolo">Set Khezu</p>
+## Pezzi
 
-| | |
-|---|---|
-| Rango | C |
-| Tipo | mostro grande |
-| Mostro | [Khezu](../mostri/029-khezu.md) (grado 29) |
-| Pezzi | 5 |
-| Difesa al T5 | 2.800 |
-| Slot al T5 | 9 |
+<p class="selettore"><label>Tier <select data-sel="tier"><option value="1" selected>T1</option><option value="2">T2</option><option value="3">T3</option><option value="4">T4</option><option value="5">T5</option></select></label></p>
+
+<div class="blocco" data-blocco="tier" data-v="1" markdown>
+
+<p class="blocco-titolo">Tier T1</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| Elmo Khezu | 36 | — | [Vita su](../abilita/vita-su.md) 1 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×10 | 1.160 |
+| Cotta Khezu | 36 | 1 | [Status up](../abilita/status-up.md) 1 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×10 | 1.160 |
+| Bracciali Khezu | 36 | — | [Guardia](../abilita/guardia.md) 1 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×10 | 1.160 |
+| Spira Khezu | 36 | — | [Recupero](../abilita/recupero.md) 1 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×10 | 1.160 |
+| Schinieri Khezu | 36 | — | [Adrenalina](../abilita/adrenalina.md) 1 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×10 | 1.160 |
+| **Totale** | **180** | **1** |  |  |  |
 
 </div>
 
-**Set Khezu** è un'armatura di **rango C**, fatta con i materiali del [Khezu](../mostri/029-khezu.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
+<div class="blocco" data-blocco="tier" data-v="2" markdown>
 
-**Abilità con tutti i pezzi al T5:** [Status up](../abilita/status-up.md) 3, [Difesa su](../abilita/difesa-su.md) 2, [Guardia](../abilita/guardia.md) 2, [Recupero](../abilita/recupero.md) 2, [Adrenalina](../abilita/adrenalina.md) 2, [Fortezza](../abilita/fortezza.md) 1, [Conversione critica](../abilita/conversione-critica.md) 1, [Ripresa](../abilita/ripresa.md) 1, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1, [Occhio critico](../abilita/occhio-critico.md) 1
+<p class="blocco-titolo">Tier T2</p>
 
-## Elmo Khezu
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 36 | — | [Vita su](../abilita/vita-su.md) 1 | Khezu: Fluido ×10 | 1.160 |
-| T2 | 204 | 1 | [Vita su](../abilita/vita-su.md) 2 | Khezu: Fluido ×18<br>Khezu: Pelle ×4 | 18.440 |
-| T3 | 324 | 1 | [Fortezza](../abilita/fortezza.md) 1 | Khezu: Fluido ×49<br>Khezu: Pelle ×20<br>Minerale di machalite ×16 | 58.030 |
-| T4 | 430 | 2 | [Fortezza](../abilita/fortezza.md) 1 | Khezu: Fluido ×103<br>Khezu: Pelle ×53<br>Khezu: Gemma ×10<br>Minerale di machalite ×35 | 97.250 |
-| T5 | 560 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | Khezu: Fluido ×300<br>Khezu: Pelle ×180<br>Khezu: Gemma ×40<br>Minerale di machalite ×120 | 214.160 |
+| Elmo Khezu | 204 | 1 | [Vita su](../abilita/vita-su.md) 2 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×18<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×4 | 18.440 |
+| Cotta Khezu | 204 | 1 | [Status up](../abilita/status-up.md) 2 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×18<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×4 | 18.440 |
+| Bracciali Khezu | 204 | 1 | [Guardia](../abilita/guardia.md) 2 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×18<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×4 | 18.440 |
+| Spira Khezu | 204 | — | [Recupero](../abilita/recupero.md) 2 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×18<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×4 | 18.440 |
+| Schinieri Khezu | 204 | — | [Adrenalina](../abilita/adrenalina.md) 2 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×18<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×4 | 18.440 |
+| **Totale** | **1.020** | **3** |  |  |  |
 
-## Cotta Khezu
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="3" markdown>
+
+<p class="blocco-titolo">Tier T3</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 36 | 1 | [Status up](../abilita/status-up.md) 1 | Khezu: Fluido ×10 | 1.160 |
-| T2 | 204 | 1 | [Status up](../abilita/status-up.md) 2 | Khezu: Fluido ×18<br>Khezu: Pelle ×4 | 18.440 |
-| T3 | 324 | 1 | [Status up](../abilita/status-up.md) 2<br>[Conversione critica](../abilita/conversione-critica.md) 1 | Khezu: Fluido ×49<br>Khezu: Pelle ×20<br>Minerale di machalite ×16 | 58.030 |
-| T4 | 430 | 2 | [Status up](../abilita/status-up.md) 2<br>[Conversione critica](../abilita/conversione-critica.md) 1 | Khezu: Fluido ×103<br>Khezu: Pelle ×53<br>Khezu: Gemma ×10<br>Minerale di machalite ×35 | 97.250 |
-| T5 | 560 | 2 | [Status up](../abilita/status-up.md) 3<br>[Conversione critica](../abilita/conversione-critica.md) 1 | Khezu: Fluido ×300<br>Khezu: Pelle ×180<br>Khezu: Gemma ×40<br>Minerale di machalite ×120 | 214.160 |
+| Elmo Khezu | 324 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×49<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.030 |
+| Cotta Khezu | 324 | 1 | [Status up](../abilita/status-up.md) 2<br>[Conversione critica](../abilita/conversione-critica.md) 1 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×49<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.030 |
+| Bracciali Khezu | 324 | 1 | [Guardia](../abilita/guardia.md) 2 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×49<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.030 |
+| Spira Khezu | 324 | 1 | [Recupero](../abilita/recupero.md) 2 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×49<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.030 |
+| Schinieri Khezu | 324 | 1 | [Adrenalina](../abilita/adrenalina.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×49<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.030 |
+| **Totale** | **1.620** | **5** |  |  |  |
 
-## Bracciali Khezu
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="4" markdown>
+
+<p class="blocco-titolo">Tier T4</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 36 | — | [Guardia](../abilita/guardia.md) 1 | Khezu: Fluido ×10 | 1.160 |
-| T2 | 204 | 1 | [Guardia](../abilita/guardia.md) 2 | Khezu: Fluido ×18<br>Khezu: Pelle ×4 | 18.440 |
-| T3 | 324 | 1 | [Guardia](../abilita/guardia.md) 2 | Khezu: Fluido ×49<br>Khezu: Pelle ×20<br>Minerale di machalite ×16 | 58.030 |
-| T4 | 430 | 1 | [Guardia](../abilita/guardia.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | Khezu: Fluido ×103<br>Khezu: Pelle ×53<br>Khezu: Gemma ×10<br>Minerale di machalite ×35 | 97.250 |
-| T5 | 560 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | Khezu: Fluido ×300<br>Khezu: Pelle ×180<br>Khezu: Gemma ×40<br>Minerale di machalite ×120 | 214.160 |
+| Elmo Khezu | 430 | 2 | [Fortezza](../abilita/fortezza.md) 1 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×103<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×53<br>[Khezu: Gemma](../oggetti/khezu-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 97.250 |
+| Cotta Khezu | 430 | 2 | [Status up](../abilita/status-up.md) 2<br>[Conversione critica](../abilita/conversione-critica.md) 1 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×103<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×53<br>[Khezu: Gemma](../oggetti/khezu-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 97.250 |
+| Bracciali Khezu | 430 | 1 | [Guardia](../abilita/guardia.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×103<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×53<br>[Khezu: Gemma](../oggetti/khezu-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 97.250 |
+| Spira Khezu | 430 | 1 | [Recupero](../abilita/recupero.md) 2 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×103<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×53<br>[Khezu: Gemma](../oggetti/khezu-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 97.250 |
+| Schinieri Khezu | 430 | 1 | [Adrenalina](../abilita/adrenalina.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×103<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×53<br>[Khezu: Gemma](../oggetti/khezu-gemma.md) ×10<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×35 | 97.250 |
+| **Totale** | **2.150** | **7** |  |  |  |
 
-## Spira Khezu
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="5" markdown>
+
+<p class="blocco-titolo">Tier T5</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 36 | — | [Recupero](../abilita/recupero.md) 1 | Khezu: Fluido ×10 | 1.160 |
-| T2 | 204 | — | [Recupero](../abilita/recupero.md) 2 | Khezu: Fluido ×18<br>Khezu: Pelle ×4 | 18.440 |
-| T3 | 324 | 1 | [Recupero](../abilita/recupero.md) 2 | Khezu: Fluido ×49<br>Khezu: Pelle ×20<br>Minerale di machalite ×16 | 58.030 |
-| T4 | 430 | 1 | [Recupero](../abilita/recupero.md) 2 | Khezu: Fluido ×103<br>Khezu: Pelle ×53<br>Khezu: Gemma ×10<br>Minerale di machalite ×35 | 97.250 |
-| T5 | 560 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Khezu: Fluido ×300<br>Khezu: Pelle ×180<br>Khezu: Gemma ×40<br>Minerale di machalite ×120 | 214.160 |
+| Elmo Khezu | 560 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×300<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×180<br>[Khezu: Gemma](../oggetti/khezu-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 214.160 |
+| Cotta Khezu | 560 | 2 | [Status up](../abilita/status-up.md) 3<br>[Conversione critica](../abilita/conversione-critica.md) 1 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×300<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×180<br>[Khezu: Gemma](../oggetti/khezu-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 214.160 |
+| Bracciali Khezu | 560 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×300<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×180<br>[Khezu: Gemma](../oggetti/khezu-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 214.160 |
+| Spira Khezu | 560 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×300<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×180<br>[Khezu: Gemma](../oggetti/khezu-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 214.160 |
+| Schinieri Khezu | 560 | 2 | [Adrenalina](../abilita/adrenalina.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×300<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×180<br>[Khezu: Gemma](../oggetti/khezu-gemma.md) ×40<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×120 | 214.160 |
+| **Totale** | **2.800** | **9** |  |  |  |
 
-## Schinieri Khezu
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 36 | — | [Adrenalina](../abilita/adrenalina.md) 1 | Khezu: Fluido ×10 | 1.160 |
-| T2 | 204 | — | [Adrenalina](../abilita/adrenalina.md) 2 | Khezu: Fluido ×18<br>Khezu: Pelle ×4 | 18.440 |
-| T3 | 324 | 1 | [Adrenalina](../abilita/adrenalina.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Khezu: Fluido ×49<br>Khezu: Pelle ×20<br>Minerale di machalite ×16 | 58.030 |
-| T4 | 430 | 1 | [Adrenalina](../abilita/adrenalina.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Khezu: Fluido ×103<br>Khezu: Pelle ×53<br>Khezu: Gemma ×10<br>Minerale di machalite ×35 | 97.250 |
-| T5 | 560 | 2 | [Adrenalina](../abilita/adrenalina.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Khezu: Fluido ×300<br>Khezu: Pelle ×180<br>Khezu: Gemma ×40<br>Minerale di machalite ×120 | 214.160 |
+Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
-## Vedi anche
-
-- [Elenco delle armature](index.md)
-- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
+[Elenco delle armature](index.md) · [Prova questo set nella Forgia di Gemma](/forgia/)
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

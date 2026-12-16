@@ -1,57 +1,172 @@
 # Rathian dorata
 
-<div class="infobox" markdown>
+Mostro di **grado 84** su 100. Livello consigliato: **126** al ciclo 1, **499** al ciclo 10.
 
-<p class="infobox-titolo">Rathian dorata</p>
+## Drop
 
-| | |
-|---|---|
-| Grado | 84 su 100 |
-| Livello consigliato | 126 (ciclo 1) |
-| Vita al ciclo 1 | 6.520 |
-| Materiali | Scaglia<br>Ala<br>Gemma |
-| Ticket | [Ticket mostri 81-100](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Set Rathian dorata](../armature/set-rathian-dorata.md) |
+<p class="selettore"><label>Ciclo <select data-sel="ciclo"><option value="1" selected>Ciclo 1</option><option value="2">Ciclo 2</option><option value="3">Ciclo 3</option><option value="4">Ciclo 4</option><option value="5">Ciclo 5</option><option value="6">Ciclo 6</option><option value="7">Ciclo 7</option><option value="8">Ciclo 8</option><option value="9">Ciclo 9</option><option value="10">Ciclo 10</option></select></label></p>
+
+<div class="blocco" data-blocco="ciclo" data-v="1" markdown>
+
+<p class="blocco-titolo">Ciclo 1</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Rathian dorata: Scaglia](../oggetti/rathian-dorata-scaglia.md) | comune | 100% |
+| [Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) | non comune | — |
+| [Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) | raro | — |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (100%) | ticket sfida | 21% |
 
 </div>
 
-Il **Rathian dorata** è il mostro di **grado 84** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 126; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+<div class="blocco" data-blocco="ciclo" data-v="2" markdown>
 
-## Materiali
+<p class="blocco-titolo">Ciclo 2</p>
 
-| Materiale | Rarità |
-|---|---|
-| Rathian dorata: Scaglia | comune |
-| Rathian dorata: Ala | non comune |
-| Rathian dorata: Gemma | raro |
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Rathian dorata: Scaglia](../oggetti/rathian-dorata-scaglia.md) | comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) | non comune | 30% |
+| [Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) | raro | — |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 21% |
 
-## Armi che usano i suoi materiali
+</div>
 
-- **Ramo Fuoco:** [Spadone](../armi/spadone.md#fuoco), [Spada e scudo](../armi/spada-e-scudo.md#fuoco), [Duals (Doppie lame)](../armi/duals.md#fuoco), [Martello](../armi/martello.md#fuoco), [Corno da caccia](../armi/corno-da-caccia.md#fuoco), [Lancia](../armi/lancia.md#fuoco), [Spada lunga](../armi/spada-lunga.md#fuoco), [Falcione](../armi/falcione.md#fuoco), [Lama caricata](../armi/lama-caricata.md#fuoco), [Spadascia](../armi/spadascia.md#fuoco), [Lancia-fucile](../armi/lancia-fucile.md#fuoco), [Balestra leggera](../armi/balestra-leggera.md#fuoco), [Balestra pesante](../armi/balestra-pesante.md#fuoco), [Arco](../armi/arco.md#fuoco), [Tonfa](../armi/tonfa.md#fuoco)
+<div class="blocco" data-blocco="ciclo" data-v="3" markdown>
 
-## Armature
+<p class="blocco-titolo">Ciclo 3</p>
 
-[Set Rathian dorata](../armature/set-rathian-dorata.md)
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Rathian dorata: Scaglia](../oggetti/rathian-dorata-scaglia.md) | comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) | non comune | 60% |
+| [Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) | raro | — |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 21% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="4" markdown>
+
+<p class="blocco-titolo">Ciclo 4</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Rathian dorata: Scaglia](../oggetti/rathian-dorata-scaglia.md) | comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) | non comune | 100% |
+| [Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) | raro | — |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 21% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="5" markdown>
+
+<p class="blocco-titolo">Ciclo 5</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Rathian dorata: Scaglia](../oggetti/rathian-dorata-scaglia.md) | comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) | non comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) | raro | 5% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 21% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="6" markdown>
+
+<p class="blocco-titolo">Ciclo 6</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Rathian dorata: Scaglia](../oggetti/rathian-dorata-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) | non comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) | raro | 30% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 21% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="7" markdown>
+
+<p class="blocco-titolo">Ciclo 7</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Rathian dorata: Scaglia](../oggetti/rathian-dorata-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) | non comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) | raro | 35% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 21% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="8" markdown>
+
+<p class="blocco-titolo">Ciclo 8</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Rathian dorata: Scaglia](../oggetti/rathian-dorata-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) | non comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) | raro | 60% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 21% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="9" markdown>
+
+<p class="blocco-titolo">Ciclo 9</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Rathian dorata: Scaglia](../oggetti/rathian-dorata-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) | raro | 65% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 21% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="10" markdown>
+
+<p class="blocco-titolo">Ciclo 10</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Rathian dorata: Scaglia](../oggetti/rathian-dorata-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) | raro | 100% |
+| [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 21% |
+
+</div>
+
+Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e regole: [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo). Chi colpisce il mostro può trovare anche un [Box di gilda](../spedizioni/index.md#box-di-gilda), in base al proprio livello.
 
 ## Statistiche per ciclo
 
-| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+| Ciclo | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|
-| 1 | 6.520 | 144 | 1.205 | 7.565 | 6.024 | 126 |
-| 2 | 39.015 | 523 | 2.003 | 20.238 | 17.411 | 237 |
-| 3 | 104.191 | 1.184 | 2.551 | 33.469 | 31.311 | 317 |
-| 4 | 271.839 | 2.676 | 2.959 | 45.919 | 47.072 | 374 |
-| 5 | 579.377 | 5.032 | 3.255 | 56.766 | 64.354 | 415 |
-| 6 | 998.465 | 8.191 | 3.502 | 65.489 | 83.038 | 444 |
-| 7 | 1.466.687 | 12.031 | 3.706 | 71.459 | 102.785 | 465 |
-| 8 | 2.237.394 | 17.388 | 3.842 | 74.366 | 123.572 | 481 |
-| 9 | 5.531.363 | 27.980 | 3.980 | 74.596 | 145.311 | 491 |
-| 10 | 13.619.646 | 35.282 | 4.096 | 74.596 | 167.928 | 499 |
+| 1 | 126 | 6.520 | 144 | 1.205 | 7.565 | 6.024 |
+| 2 | 237 | 39.015 | 523 | 2.003 | 20.238 | 17.411 |
+| 3 | 317 | 104.191 | 1.184 | 2.551 | 33.469 | 31.311 |
+| 4 | 374 | 271.839 | 2.676 | 2.959 | 45.919 | 47.072 |
+| 5 | 415 | 579.377 | 5.032 | 3.255 | 56.766 | 64.354 |
+| 6 | 444 | 998.465 | 8.191 | 3.502 | 65.489 | 83.038 |
+| 7 | 465 | 1.466.687 | 12.031 | 3.706 | 71.459 | 102.785 |
+| 8 | 481 | 2.237.394 | 17.388 | 3.842 | 74.366 | 123.572 |
+| 9 | 491 | 5.531.363 | 27.980 | 3.980 | 74.596 | 145.311 |
+| 10 | 499 | 13.619.646 | 35.282 | 4.096 | 74.596 | 167.928 |
 
-## Vedi anche
+## I suoi materiali servono per
 
-- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
-- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
+- **Armatura:** [Set Rathian dorata](../armature/set-rathian-dorata.md)
+- **Armi, ramo Fuoco:** [Spadone](../armi/spadone.md), [Spada e scudo](../armi/spada-e-scudo.md), [Duals (Doppie lame)](../armi/duals.md), [Martello](../armi/martello.md), [Corno da caccia](../armi/corno-da-caccia.md), [Lancia](../armi/lancia.md), [Spada lunga](../armi/spada-lunga.md), [Falcione](../armi/falcione.md), [Lama caricata](../armi/lama-caricata.md), [Spadascia](../armi/spadascia.md), [Lancia-fucile](../armi/lancia-fucile.md), [Balestra leggera](../armi/balestra-leggera.md), [Balestra pesante](../armi/balestra-pesante.md), [Arco](../armi/arco.md), [Tonfa](../armi/tonfa.md)
 
 ---
 

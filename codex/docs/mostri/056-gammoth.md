@@ -1,57 +1,172 @@
 # Gammoth
 
-<div class="infobox" markdown>
+Mostro di **grado 56** su 100. Livello consigliato: **88** al ciclo 1, **497** al ciclo 10.
 
-<p class="infobox-titolo">Gammoth</p>
+## Drop
 
-| | |
-|---|---|
-| Grado | 56 su 100 |
-| Livello consigliato | 88 (ciclo 1) |
-| Vita al ciclo 1 | 2.716 |
-| Materiali | Pelliccia<br>Zanna<br>Gemma |
-| Ticket | [Ticket mostri 41-60](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Set Gammoth](../armature/set-gammoth.md) |
+<p class="selettore"><label>Ciclo <select data-sel="ciclo"><option value="1" selected>Ciclo 1</option><option value="2">Ciclo 2</option><option value="3">Ciclo 3</option><option value="4">Ciclo 4</option><option value="5">Ciclo 5</option><option value="6">Ciclo 6</option><option value="7">Ciclo 7</option><option value="8">Ciclo 8</option><option value="9">Ciclo 9</option><option value="10">Ciclo 10</option></select></label></p>
+
+<div class="blocco" data-blocco="ciclo" data-v="1" markdown>
+
+<p class="blocco-titolo">Ciclo 1</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) | comune | 100% |
+| [Gammoth: Zanna](../oggetti/gammoth-zanna.md) | non comune | — |
+| [Gammoth: Gemma](../oggetti/gammoth-gemma.md) | raro | — |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (100%) | ticket sfida | 14% |
 
 </div>
 
-Il **Gammoth** è il mostro di **grado 56** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 88; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+<div class="blocco" data-blocco="ciclo" data-v="2" markdown>
 
-## Materiali
+<p class="blocco-titolo">Ciclo 2</p>
 
-| Materiale | Rarità |
-|---|---|
-| Gammoth: Pelliccia | comune |
-| Gammoth: Zanna | non comune |
-| Gammoth: Gemma | raro |
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) | comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Gammoth: Zanna](../oggetti/gammoth-zanna.md) | non comune | 30% |
+| [Gammoth: Gemma](../oggetti/gammoth-gemma.md) | raro | — |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 14% |
 
-## Armi che usano i suoi materiali
+</div>
 
-- **Ramo Ghiaccio:** [Spadone](../armi/spadone.md#ghiaccio), [Spada e scudo](../armi/spada-e-scudo.md#ghiaccio), [Duals (Doppie lame)](../armi/duals.md#ghiaccio), [Martello](../armi/martello.md#ghiaccio), [Corno da caccia](../armi/corno-da-caccia.md#ghiaccio), [Lancia](../armi/lancia.md#ghiaccio), [Spada lunga](../armi/spada-lunga.md#ghiaccio), [Falcione](../armi/falcione.md#ghiaccio), [Lama caricata](../armi/lama-caricata.md#ghiaccio), [Spadascia](../armi/spadascia.md#ghiaccio), [Lancia-fucile](../armi/lancia-fucile.md#ghiaccio), [Balestra leggera](../armi/balestra-leggera.md#ghiaccio), [Balestra pesante](../armi/balestra-pesante.md#ghiaccio), [Arco](../armi/arco.md#ghiaccio), [Tonfa](../armi/tonfa.md#ghiaccio)
+<div class="blocco" data-blocco="ciclo" data-v="3" markdown>
 
-## Armature
+<p class="blocco-titolo">Ciclo 3</p>
 
-[Set Gammoth](../armature/set-gammoth.md)
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) | comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Gammoth: Zanna](../oggetti/gammoth-zanna.md) | non comune | 60% |
+| [Gammoth: Gemma](../oggetti/gammoth-gemma.md) | raro | — |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 14% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="4" markdown>
+
+<p class="blocco-titolo">Ciclo 4</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) | comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Gammoth: Zanna](../oggetti/gammoth-zanna.md) | non comune | 100% |
+| [Gammoth: Gemma](../oggetti/gammoth-gemma.md) | raro | — |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 14% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="5" markdown>
+
+<p class="blocco-titolo">Ciclo 5</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) | comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Gammoth: Zanna](../oggetti/gammoth-zanna.md) | non comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Gammoth: Gemma](../oggetti/gammoth-gemma.md) | raro | 5% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 14% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="6" markdown>
+
+<p class="blocco-titolo">Ciclo 6</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Gammoth: Zanna](../oggetti/gammoth-zanna.md) | non comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Gammoth: Gemma](../oggetti/gammoth-gemma.md) | raro | 30% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 14% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="7" markdown>
+
+<p class="blocco-titolo">Ciclo 7</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Gammoth: Zanna](../oggetti/gammoth-zanna.md) | non comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Gammoth: Gemma](../oggetti/gammoth-gemma.md) | raro | 35% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 14% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="8" markdown>
+
+<p class="blocco-titolo">Ciclo 8</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Gammoth: Zanna](../oggetti/gammoth-zanna.md) | non comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Gammoth: Gemma](../oggetti/gammoth-gemma.md) | raro | 60% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 14% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="9" markdown>
+
+<p class="blocco-titolo">Ciclo 9</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Gammoth: Zanna](../oggetti/gammoth-zanna.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Gammoth: Gemma](../oggetti/gammoth-gemma.md) | raro | 65% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 14% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="10" markdown>
+
+<p class="blocco-titolo">Ciclo 10</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Gammoth: Pelliccia](../oggetti/gammoth-pelliccia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Gammoth: Zanna](../oggetti/gammoth-zanna.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Gammoth: Gemma](../oggetti/gammoth-gemma.md) | raro | 100% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 14% |
+
+</div>
+
+Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e regole: [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo). Chi colpisce il mostro può trovare anche un [Box di gilda](../spedizioni/index.md#box-di-gilda), in base al proprio livello.
 
 ## Statistiche per ciclo
 
-| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+| Ciclo | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|
-| 1 | 2.716 | 84 | 976 | 4.457 | 3.477 | 88 |
-| 2 | 27.663 | 408 | 1.805 | 16.552 | 13.927 | 210 |
-| 3 | 82.276 | 935 | 2.406 | 29.800 | 27.212 | 297 |
-| 4 | 219.830 | 2.164 | 2.837 | 42.565 | 42.494 | 360 |
-| 5 | 464.899 | 4.290 | 3.193 | 53.928 | 59.376 | 405 |
-| 6 | 833.081 | 7.236 | 3.456 | 63.319 | 77.710 | 437 |
-| 7 | 1.327.659 | 10.891 | 3.650 | 70.081 | 97.147 | 460 |
-| 8 | 1.957.476 | 15.213 | 3.799 | 73.881 | 117.653 | 477 |
-| 9 | 3.375.193 | 25.698 | 3.944 | 74.596 | 139.132 | 489 |
-| 10 | 12.799.676 | 33.158 | 4.065 | 74.596 | 161.510 | 497 |
+| 1 | 88 | 2.716 | 84 | 976 | 4.457 | 3.477 |
+| 2 | 210 | 27.663 | 408 | 1.805 | 16.552 | 13.927 |
+| 3 | 297 | 82.276 | 935 | 2.406 | 29.800 | 27.212 |
+| 4 | 360 | 219.830 | 2.164 | 2.837 | 42.565 | 42.494 |
+| 5 | 405 | 464.899 | 4.290 | 3.193 | 53.928 | 59.376 |
+| 6 | 437 | 833.081 | 7.236 | 3.456 | 63.319 | 77.710 |
+| 7 | 460 | 1.327.659 | 10.891 | 3.650 | 70.081 | 97.147 |
+| 8 | 477 | 1.957.476 | 15.213 | 3.799 | 73.881 | 117.653 |
+| 9 | 489 | 3.375.193 | 25.698 | 3.944 | 74.596 | 139.132 |
+| 10 | 497 | 12.799.676 | 33.158 | 4.065 | 74.596 | 161.510 |
 
-## Vedi anche
+## I suoi materiali servono per
 
-- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
-- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
+- **Armatura:** [Set Gammoth](../armature/set-gammoth.md)
+- **Armi, ramo Ghiaccio:** [Spadone](../armi/spadone.md), [Spada e scudo](../armi/spada-e-scudo.md), [Duals (Doppie lame)](../armi/duals.md), [Martello](../armi/martello.md), [Corno da caccia](../armi/corno-da-caccia.md), [Lancia](../armi/lancia.md), [Spada lunga](../armi/spada-lunga.md), [Falcione](../armi/falcione.md), [Lama caricata](../armi/lama-caricata.md), [Spadascia](../armi/spadascia.md), [Lancia-fucile](../armi/lancia-fucile.md), [Balestra leggera](../armi/balestra-leggera.md), [Balestra pesante](../armi/balestra-pesante.md), [Arco](../armi/arco.md), [Tonfa](../armi/tonfa.md)
 
 ---
 

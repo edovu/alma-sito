@@ -27,10 +27,10 @@ Il **Codex** è il manuale di **Alma**, il bot di caccia della Gilda su Discord:
     ---
     Tutti i comandi del bot e a cosa servono.
 
--   :material-account-circle: **[Profilo e livelli](profilo/index.md)**
+-   :material-account-circle: **[Giocatori](profilo/index.md)**
 
     ---
-    Livello, esperienza, vita, stamina, attacco e difesa.
+    Statistiche per livello, sblocchi, esperienza e profilo.
 
 -   :material-sword-cross: **[Stati e danni](guida/03-stati-e-danni.md)**
 

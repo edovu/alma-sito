@@ -1,57 +1,172 @@
 # Astalos
 
-<div class="infobox" markdown>
+Mostro di **grado 57** su 100. Livello consigliato: **89** al ciclo 1, **497** al ciclo 10.
 
-<p class="infobox-titolo">Astalos</p>
+## Drop
 
-| | |
-|---|---|
-| Grado | 57 su 100 |
-| Livello consigliato | 89 (ciclo 1) |
-| Vita al ciclo 1 | 2.778 |
-| Materiali | Scaglia<br>Membrana<br>Gemma |
-| Ticket | [Ticket mostri 41-60](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Set Astalos](../armature/set-astalos.md) |
+<p class="selettore"><label>Ciclo <select data-sel="ciclo"><option value="1" selected>Ciclo 1</option><option value="2">Ciclo 2</option><option value="3">Ciclo 3</option><option value="4">Ciclo 4</option><option value="5">Ciclo 5</option><option value="6">Ciclo 6</option><option value="7">Ciclo 7</option><option value="8">Ciclo 8</option><option value="9">Ciclo 9</option><option value="10">Ciclo 10</option></select></label></p>
+
+<div class="blocco" data-blocco="ciclo" data-v="1" markdown>
+
+<p class="blocco-titolo">Ciclo 1</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Astalos: Scaglia](../oggetti/astalos-scaglia.md) | comune | 100% |
+| [Astalos: Membrana](../oggetti/astalos-membrana.md) | non comune | — |
+| [Astalos: Gemma](../oggetti/astalos-gemma.md) | raro | — |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (100%) | ticket sfida | 15% |
 
 </div>
 
-Il **Astalos** è il mostro di **grado 57** su 100 della caccia. Al primo ciclo è adatto a cacciatori intorno al livello 89; a ogni ciclo vita, difesa e attacco crescono (vedi [statistiche](#statistiche-per-ciclo)).
+<div class="blocco" data-blocco="ciclo" data-v="2" markdown>
 
-## Materiali
+<p class="blocco-titolo">Ciclo 2</p>
 
-| Materiale | Rarità |
-|---|---|
-| Astalos: Scaglia | comune |
-| Astalos: Membrana | non comune |
-| Astalos: Gemma | raro |
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Astalos: Scaglia](../oggetti/astalos-scaglia.md) | comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Astalos: Membrana](../oggetti/astalos-membrana.md) | non comune | 30% |
+| [Astalos: Gemma](../oggetti/astalos-gemma.md) | raro | — |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 15% |
 
-## Armi che usano i suoi materiali
+</div>
 
-- **Ramo Tuono:** [Spadone](../armi/spadone.md#tuono), [Spada e scudo](../armi/spada-e-scudo.md#tuono), [Duals (Doppie lame)](../armi/duals.md#tuono), [Martello](../armi/martello.md#tuono), [Corno da caccia](../armi/corno-da-caccia.md#tuono), [Lancia](../armi/lancia.md#tuono), [Spada lunga](../armi/spada-lunga.md#tuono), [Falcione](../armi/falcione.md#tuono), [Lama caricata](../armi/lama-caricata.md#tuono), [Spadascia](../armi/spadascia.md#tuono), [Lancia-fucile](../armi/lancia-fucile.md#tuono), [Balestra leggera](../armi/balestra-leggera.md#tuono), [Balestra pesante](../armi/balestra-pesante.md#tuono), [Arco](../armi/arco.md#tuono), [Tonfa](../armi/tonfa.md#tuono)
+<div class="blocco" data-blocco="ciclo" data-v="3" markdown>
 
-## Armature
+<p class="blocco-titolo">Ciclo 3</p>
 
-[Set Astalos](../armature/set-astalos.md)
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Astalos: Scaglia](../oggetti/astalos-scaglia.md) | comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Astalos: Membrana](../oggetti/astalos-membrana.md) | non comune | 60% |
+| [Astalos: Gemma](../oggetti/astalos-gemma.md) | raro | — |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) | ticket sfida | 15% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="4" markdown>
+
+<p class="blocco-titolo">Ciclo 4</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Astalos: Scaglia](../oggetti/astalos-scaglia.md) | comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Astalos: Membrana](../oggetti/astalos-membrana.md) | non comune | 100% |
+| [Astalos: Gemma](../oggetti/astalos-gemma.md) | raro | — |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 15% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="5" markdown>
+
+<p class="blocco-titolo">Ciclo 5</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Astalos: Scaglia](../oggetti/astalos-scaglia.md) | comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Astalos: Membrana](../oggetti/astalos-membrana.md) | non comune | 120% (sicuro + 20% di 2 pezzi in più) |
+| [Astalos: Gemma](../oggetti/astalos-gemma.md) | raro | 5% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) | ticket sfida | 15% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="6" markdown>
+
+<p class="blocco-titolo">Ciclo 6</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Astalos: Scaglia](../oggetti/astalos-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Astalos: Membrana](../oggetti/astalos-membrana.md) | non comune | 140% (sicuro + 40% di 2 pezzi in più) |
+| [Astalos: Gemma](../oggetti/astalos-gemma.md) | raro | 30% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 15% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="7" markdown>
+
+<p class="blocco-titolo">Ciclo 7</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Astalos: Scaglia](../oggetti/astalos-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Astalos: Membrana](../oggetti/astalos-membrana.md) | non comune | 160% (sicuro + 60% di 2 pezzi in più) |
+| [Astalos: Gemma](../oggetti/astalos-gemma.md) | raro | 35% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) | ticket sfida | 15% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="8" markdown>
+
+<p class="blocco-titolo">Ciclo 8</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Astalos: Scaglia](../oggetti/astalos-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Astalos: Membrana](../oggetti/astalos-membrana.md) | non comune | 180% (sicuro + 80% di 2 pezzi in più) |
+| [Astalos: Gemma](../oggetti/astalos-gemma.md) | raro | 60% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 15% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="9" markdown>
+
+<p class="blocco-titolo">Ciclo 9</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Astalos: Scaglia](../oggetti/astalos-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Astalos: Membrana](../oggetti/astalos-membrana.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Astalos: Gemma](../oggetti/astalos-gemma.md) | raro | 65% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 15% |
+
+</div>
+
+<div class="blocco" data-blocco="ciclo" data-v="10" markdown>
+
+<p class="blocco-titolo">Ciclo 10</p>
+
+| Oggetto | Tipo | Probabilità |
+|---|---|---|
+| [Astalos: Scaglia](../oggetti/astalos-scaglia.md) | comune | 200% (sicuro + 2 pezzi in più) |
+| [Astalos: Membrana](../oggetti/astalos-membrana.md) | non comune | 200% (sicuro + 2 pezzi in più) |
+| [Astalos: Gemma](../oggetti/astalos-gemma.md) | raro | 100% |
+| [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 15% |
+
+</div>
+
+Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e regole: [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo). Chi colpisce il mostro può trovare anche un [Box di gilda](../spedizioni/index.md#box-di-gilda), in base al proprio livello.
 
 ## Statistiche per ciclo
 
-| Ciclo | Vita | Difesa | Attacco | Esperienza | Zenny | Livello consigliato |
+| Ciclo | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|
-| 1 | 2.778 | 86 | 991 | 4.563 | 3.562 | 89 |
-| 2 | 27.929 | 413 | 1.805 | 16.683 | 14.048 | 211 |
-| 3 | 82.967 | 943 | 2.406 | 29.931 | 27.356 | 298 |
-| 4 | 221.575 | 2.181 | 2.841 | 42.687 | 42.655 | 361 |
-| 5 | 467.653 | 4.315 | 3.196 | 54.032 | 59.552 | 405 |
-| 6 | 836.897 | 7.269 | 3.458 | 63.400 | 77.899 | 438 |
-| 7 | 1.332.521 | 10.931 | 3.653 | 70.134 | 97.347 | 460 |
-| 8 | 1.964.786 | 15.269 | 3.800 | 73.903 | 117.863 | 477 |
-| 9 | 3.412.884 | 25.801 | 3.945 | 74.596 | 139.352 | 489 |
-| 10 | 12.828.541 | 33.234 | 4.066 | 74.596 | 161.738 | 497 |
+| 1 | 89 | 2.778 | 86 | 991 | 4.563 | 3.562 |
+| 2 | 211 | 27.929 | 413 | 1.805 | 16.683 | 14.048 |
+| 3 | 298 | 82.967 | 943 | 2.406 | 29.931 | 27.356 |
+| 4 | 361 | 221.575 | 2.181 | 2.841 | 42.687 | 42.655 |
+| 5 | 405 | 467.653 | 4.315 | 3.196 | 54.032 | 59.552 |
+| 6 | 438 | 836.897 | 7.269 | 3.458 | 63.400 | 77.899 |
+| 7 | 460 | 1.332.521 | 10.931 | 3.653 | 70.134 | 97.347 |
+| 8 | 477 | 1.964.786 | 15.269 | 3.800 | 73.903 | 117.863 |
+| 9 | 489 | 3.412.884 | 25.801 | 3.945 | 74.596 | 139.352 |
+| 10 | 497 | 12.828.541 | 33.234 | 4.066 | 74.596 | 161.738 |
 
-## Vedi anche
+## I suoi materiali servono per
 
-- [Elenco dei mostri](index.md) e [rarità dei materiali per ciclo](index.md#rarita-dei-materiali-per-ciclo)
-- [Materiali dei mostri](../oggetti/materiali-mostri.md): prezzi di vendita e a cosa servono
+- **Armatura:** [Set Astalos](../armature/set-astalos.md)
+- **Armi, ramo Tuono:** [Spadone](../armi/spadone.md), [Spada e scudo](../armi/spada-e-scudo.md), [Duals (Doppie lame)](../armi/duals.md), [Martello](../armi/martello.md), [Corno da caccia](../armi/corno-da-caccia.md), [Lancia](../armi/lancia.md), [Spada lunga](../armi/spada-lunga.md), [Falcione](../armi/falcione.md), [Lama caricata](../armi/lama-caricata.md), [Spadascia](../armi/spadascia.md), [Lancia-fucile](../armi/lancia-fucile.md), [Balestra leggera](../armi/balestra-leggera.md), [Balestra pesante](../armi/balestra-pesante.md), [Arco](../armi/arco.md), [Tonfa](../armi/tonfa.md)
 
 ---
 

@@ -5,15 +5,15 @@ I termini del gioco in ordine alfabetico: clicca un termine per la pagina che lo
 | Termine | Significato |
 |---|---|
 | [**Affinità**](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo) | Probabilità in % che un colpo sia critico; se è negativa è la probabilità di un colpo debole (×0,8). |
-| [**Box di gilda**](../oggetti/gioielli-box-ticket.md#box-di-gilda) | Scatola con ticket mostri, oggetti delle spedizioni e a volte un talismano; si apre con `/apri box`. |
+| [**Box di gilda**](../spedizioni/index.md#box-di-gilda) | Scatola con ticket mostri, oggetti delle spedizioni e a volte un talismano; si apre con `/apri box`. |
 | [**Caccia**](../guida/01-come-si-gioca.md) | Il mostro di turno nel canale: tutti lo attaccano insieme finché muore o scappa. |
 | [**Ciclo**](../mostri/index.md) | Dopo il mostro 100 la caccia passa al ciclo successivo e riparte dal mostro 1, più forte e con bottino migliore (fino al ciclo 10, che poi si ripete). |
 | [**Combinata**](../abilita/index.md) | Abilità che dà livelli di altre abilità; si sommano a quelli posseduti, fino al max di ciascuna. |
 | [**Combo**](../armi/index.md) | La sequenza di colpi propria di ogni classe d'arma, con moltiplicatori ed effetti. |
 | [**Contrattacco**](../guida/03-stati-e-danni.md#il-contrattacco) | Il danno che il mostro ti fa dopo ogni tuo attacco. |
 | [**Critico**](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo) | Colpo che fa più danni del normale; la probabilità è l'affinità. |
-| [**Esca**](../villaggio/index.md#esca) | Protezione del villaggio: para un raid perso e viene distrutta. |
-| [**Essenza**](../abilita/index.md#set) | Abilità di set: si attiva indossando 2, 3 o 5 pezzi dello stesso set. |
+| [**Esca**](../villaggio/esca.md) | Protezione del villaggio: para un raid perso e viene distrutta. |
+| [**Essenza**](../abilita/index.md#essenze) | Abilità di set: si attiva indossando 2, 3 o 5 pezzi dello stesso set. |
 | [**Gemma**](../gemme/index.md) | Pietra che dà punti abilità; si incastona negli slot. |
 | [**Grado**](../mostri/index.md) | La posizione del mostro nella sequenza della caccia, da 1 a 100. |
 | [**Lucky**](../abilita/index.md) | Si tira la probabilità due volte e si tiene il risultato migliore. |
@@ -29,7 +29,7 @@ I termini del gioco in ordine alfabetico: clicca un termine per la pagina che lo
 | [**Stato**](../guida/03-stati-e-danni.md#gli-stati-del-mostro) | Effetto sul mostro: veleno, sanguinamento, paralisi, sonno, KO…. |
 | [**Talismano**](../talismani/index.md) | Accessorio con slot per le gemme; si crea dal Fabbro o si trova nei Box di gilda. |
 | [**Ticket mostri**](../guida/01-come-si-gioca.md#le-missioni) | Serve a postare una missione su un mostro a scelta del suo gruppo (1-20, 21-40, 41-60, 61-80, 81-100). |
-| [**Ticket sfida**](../oggetti/gioielli-box-ticket.md#ticket-sfida) | Serve per sbloccare i potenziamenti delle armi. |
+| [**Ticket sfida**](../mostri/index.md#ticket) | Serve per sbloccare i potenziamenti delle armi. |
 | [**Tier**](../armature/index.md) | Livello di potenziamento di un pezzo di armatura, da T1 a T5. |
 | [**Unlucky**](../abilita/index.md) | Si tira la probabilità due volte e si tiene il risultato peggiore. |
 | [**Zenny**](../mercato/index.md) | La moneta del gioco. |

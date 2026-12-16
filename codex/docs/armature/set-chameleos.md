@@ -1,77 +1,88 @@
 # Set Chameleos
 
-<div class="infobox" markdown>
+Armatura di **rango B**, con i materiali del [Chameleos](../mostri/065-chameleos.md) (grado 65), 5 pezzi.
 
-<p class="infobox-titolo">Set Chameleos</p>
+## Pezzi
 
-| | |
-|---|---|
-| Rango | B |
-| Tipo | mostro grande |
-| Mostro | [Chameleos](../mostri/065-chameleos.md) (grado 65) |
-| Pezzi | 5 |
-| Difesa al T5 | 2.830 |
-| Slot al T5 | 11 |
+<p class="selettore"><label>Tier <select data-sel="tier"><option value="1" selected>T1</option><option value="2">T2</option><option value="3">T3</option><option value="4">T4</option><option value="5">T5</option></select></label></p>
+
+<div class="blocco" data-blocco="tier" data-v="1" markdown>
+
+<p class="blocco-titolo">Tier T1</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| Elmo Chameleos | 70 | 1 | [Status up](../abilita/status-up.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×10 | 3.390 |
+| Cotta Chameleos | 70 | 1 | [Medicina](../abilita/medicina.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×10 | 3.390 |
+| Bracciali Chameleos | 70 | 1 | [Instancabile](../abilita/instancabile.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×10 | 3.390 |
+| Spira Chameleos | 70 | — | [Evasione potente](../abilita/evasione-potente.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×10 | 3.390 |
+| Schinieri Chameleos | 70 | — | [Evasione](../abilita/evasione.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×10 | 3.390 |
+| **Totale** | **350** | **3** |  |  |  |
 
 </div>
 
-**Set Chameleos** è un'armatura di **rango B**, fatta con i materiali del [Chameleos](../mostri/065-chameleos.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
+<div class="blocco" data-blocco="tier" data-v="2" markdown>
 
-**Abilità con tutti i pezzi al T5:** [Evasione](../abilita/evasione.md) 3, [Anormalità](../abilita/anormalita.md) 2, [Guardia](../abilita/guardia.md) 2, [Instancabile](../abilita/instancabile.md) 2, [Evasione potente](../abilita/evasione-potente.md) 2, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1, [Recupero](../abilita/recupero.md) 1, [Pazienza](../abilita/pazienza.md) 1, [Occhio critico](../abilita/occhio-critico.md) 1
+<p class="blocco-titolo">Tier T2</p>
 
-## Elmo Chameleos
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 70 | 1 | [Status up](../abilita/status-up.md) 1 | Chameleos: Pelle ×10 | 3.390 |
-| T2 | 228 | 1 | [Status up](../abilita/status-up.md) 2 | Chameleos: Pelle ×18<br>Chameleos: Coda ×4 | 22.450 |
-| T3 | 342 | 2 | [Anormalità](../abilita/anormalita.md) 1 | Chameleos: Pelle ×49<br>Chameleos: Coda ×20<br>Minerale di dragonite ×16 | 64.690 |
-| T4 | 444 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Chameleos: Pelle ×103<br>Chameleos: Coda ×53<br>Chameleos: Gemma ×10<br>Minerale di dragonite ×35 | 104.830 |
-| T5 | 566 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Chameleos: Pelle ×300<br>Chameleos: Coda ×180<br>Chameleos: Gemma ×40<br>Minerale di dragonite ×120 | 223.430 |
+| Elmo Chameleos | 228 | 1 | [Status up](../abilita/status-up.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×18<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×4 | 22.450 |
+| Cotta Chameleos | 228 | 1 | [Medicina](../abilita/medicina.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×18<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×4 | 22.450 |
+| Bracciali Chameleos | 228 | 1 | [Instancabile](../abilita/instancabile.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×18<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×4 | 22.450 |
+| Spira Chameleos | 228 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×18<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×4 | 22.450 |
+| Schinieri Chameleos | 228 | 1 | [Evasione](../abilita/evasione.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×18<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×4 | 22.450 |
+| **Totale** | **1.140** | **5** |  |  |  |
 
-## Cotta Chameleos
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="3" markdown>
+
+<p class="blocco-titolo">Tier T3</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 70 | 1 | [Medicina](../abilita/medicina.md) 1 | Chameleos: Pelle ×10 | 3.390 |
-| T2 | 228 | 1 | [Medicina](../abilita/medicina.md) 2 | Chameleos: Pelle ×18<br>Chameleos: Coda ×4 | 22.450 |
-| T3 | 342 | 2 | [Medicina](../abilita/medicina.md) 2 | Chameleos: Pelle ×49<br>Chameleos: Coda ×20<br>Minerale di dragonite ×16 | 64.690 |
-| T4 | 444 | 2 | [Medicina](../abilita/medicina.md) 2 | Chameleos: Pelle ×103<br>Chameleos: Coda ×53<br>Chameleos: Gemma ×10<br>Minerale di dragonite ×35 | 104.830 |
-| T5 | 566 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Chameleos: Pelle ×300<br>Chameleos: Coda ×180<br>Chameleos: Gemma ×40<br>Minerale di dragonite ×120 | 223.430 |
+| Elmo Chameleos | 342 | 2 | [Anormalità](../abilita/anormalita.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×49<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.690 |
+| Cotta Chameleos | 342 | 2 | [Medicina](../abilita/medicina.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×49<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.690 |
+| Bracciali Chameleos | 342 | 1 | [Instancabile](../abilita/instancabile.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×49<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.690 |
+| Spira Chameleos | 342 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×49<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.690 |
+| Schinieri Chameleos | 342 | 1 | [Evasione](../abilita/evasione.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×49<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.690 |
+| **Totale** | **1.710** | **7** |  |  |  |
 
-## Bracciali Chameleos
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="4" markdown>
+
+<p class="blocco-titolo">Tier T4</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 70 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Chameleos: Pelle ×10 | 3.390 |
-| T2 | 228 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Chameleos: Pelle ×18<br>Chameleos: Coda ×4 | 22.450 |
-| T3 | 342 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Chameleos: Pelle ×49<br>Chameleos: Coda ×20<br>Minerale di dragonite ×16 | 64.690 |
-| T4 | 444 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Chameleos: Pelle ×103<br>Chameleos: Coda ×53<br>Chameleos: Gemma ×10<br>Minerale di dragonite ×35 | 104.830 |
-| T5 | 566 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Chameleos: Pelle ×300<br>Chameleos: Coda ×180<br>Chameleos: Gemma ×40<br>Minerale di dragonite ×120 | 223.430 |
+| Elmo Chameleos | 444 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×103<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×53<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×10<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×35 | 104.830 |
+| Cotta Chameleos | 444 | 2 | [Medicina](../abilita/medicina.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×103<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×53<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×10<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×35 | 104.830 |
+| Bracciali Chameleos | 444 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Recupero](../abilita/recupero.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×103<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×53<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×10<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×35 | 104.830 |
+| Spira Chameleos | 444 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×103<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×53<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×10<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×35 | 104.830 |
+| Schinieri Chameleos | 444 | 2 | [Evasione](../abilita/evasione.md) 3 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×103<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×53<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×10<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×35 | 104.830 |
+| **Totale** | **2.220** | **9** |  |  |  |
 
-## Spira Chameleos
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="5" markdown>
+
+<p class="blocco-titolo">Tier T5</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 70 | — | [Evasione potente](../abilita/evasione-potente.md) 1 | Chameleos: Pelle ×10 | 3.390 |
-| T2 | 228 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2 | Chameleos: Pelle ×18<br>Chameleos: Coda ×4 | 22.450 |
-| T3 | 342 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | Chameleos: Pelle ×49<br>Chameleos: Coda ×20<br>Minerale di dragonite ×16 | 64.690 |
-| T4 | 444 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | Chameleos: Pelle ×103<br>Chameleos: Coda ×53<br>Chameleos: Gemma ×10<br>Minerale di dragonite ×35 | 104.830 |
-| T5 | 566 | 2 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | Chameleos: Pelle ×300<br>Chameleos: Coda ×180<br>Chameleos: Gemma ×40<br>Minerale di dragonite ×120 | 223.430 |
+| Elmo Chameleos | 566 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×300<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×180<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×40<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×120 | 223.430 |
+| Cotta Chameleos | 566 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Guardia](../abilita/guardia.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×300<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×180<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×40<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×120 | 223.430 |
+| Bracciali Chameleos | 566 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Recupero](../abilita/recupero.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×300<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×180<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×40<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×120 | 223.430 |
+| Spira Chameleos | 566 | 2 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×300<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×180<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×40<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×120 | 223.430 |
+| Schinieri Chameleos | 566 | 2 | [Evasione](../abilita/evasione.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×300<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×180<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×40<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×120 | 223.430 |
+| **Totale** | **2.830** | **11** |  |  |  |
 
-## Schinieri Chameleos
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 70 | — | [Evasione](../abilita/evasione.md) 1 | Chameleos: Pelle ×10 | 3.390 |
-| T2 | 228 | 1 | [Evasione](../abilita/evasione.md) 2 | Chameleos: Pelle ×18<br>Chameleos: Coda ×4 | 22.450 |
-| T3 | 342 | 1 | [Evasione](../abilita/evasione.md) 2 | Chameleos: Pelle ×49<br>Chameleos: Coda ×20<br>Minerale di dragonite ×16 | 64.690 |
-| T4 | 444 | 2 | [Evasione](../abilita/evasione.md) 3 | Chameleos: Pelle ×103<br>Chameleos: Coda ×53<br>Chameleos: Gemma ×10<br>Minerale di dragonite ×35 | 104.830 |
-| T5 | 566 | 2 | [Evasione](../abilita/evasione.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Chameleos: Pelle ×300<br>Chameleos: Coda ×180<br>Chameleos: Gemma ×40<br>Minerale di dragonite ×120 | 223.430 |
+Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
-## Vedi anche
-
-- [Elenco delle armature](index.md)
-- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
+[Elenco delle armature](index.md) · [Prova questo set nella Forgia di Gemma](/forgia/)
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

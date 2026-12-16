@@ -1,77 +1,88 @@
 # Set Genprey
 
-<div class="infobox" markdown>
+Armatura di **rango D**, con i materiali del [Genprey](../mostri/004-genprey.md) (grado 4), 5 pezzi.
 
-<p class="infobox-titolo">Set Genprey</p>
+## Pezzi
 
-| | |
-|---|---|
-| Rango | D |
-| Tipo | mostro piccolo |
-| Mostro | [Genprey](../mostri/004-genprey.md) (grado 4) |
-| Pezzi | 5 |
-| Difesa al T5 | 2.775 |
-| Slot al T5 | 5 |
+<p class="selettore"><label>Tier <select data-sel="tier"><option value="1" selected>T1</option><option value="2">T2</option><option value="3">T3</option><option value="4">T4</option><option value="5">T5</option></select></label></p>
+
+<div class="blocco" data-blocco="tier" data-v="1" markdown>
+
+<p class="blocco-titolo">Tier T1</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+|---|---|---|---|---|---|
+| Elmo Genprey | 1 | — | [Medicina](../abilita/medicina.md) 1 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×10 | 110 |
+| Cotta Genprey | 1 | — | [Instancabile](../abilita/instancabile.md) 1 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×10 | 110 |
+| Bracciali Genprey | 1 | — | [Amicizia](../abilita/amicizia.md) 1 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×10 | 110 |
+| Spira Genprey | 1 | — | [Status up](../abilita/status-up.md) 1 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×10 | 110 |
+| Schinieri Genprey | 1 | — | [Evasione](../abilita/evasione.md) 1 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×10 | 110 |
+| **Totale** | **5** | **0** |  |  |  |
 
 </div>
 
-**Set Genprey** è un'armatura di **rango D**, fatta con i materiali del [Genprey](../mostri/004-genprey.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
+<div class="blocco" data-blocco="tier" data-v="2" markdown>
 
-**Abilità con tutti i pezzi al T5:** [Medicina](../abilita/medicina.md) 3, [Instancabile](../abilita/instancabile.md) 3, [Amicizia](../abilita/amicizia.md) 3, [Evasione](../abilita/evasione.md) 3, [Anormalità](../abilita/anormalita.md) 1
+<p class="blocco-titolo">Tier T2</p>
 
-## Elmo Genprey
-
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 1 | — | [Medicina](../abilita/medicina.md) 1 | Genprey: Scaglia ×10 | 110 |
-| T2 | 185 | — | [Medicina](../abilita/medicina.md) 2 | Genprey: Scaglia ×18<br>Genprey: Zanna ×4 | 15.780 |
-| T3 | 311 | 1 | [Medicina](../abilita/medicina.md) 2 | Genprey: Scaglia ×49<br>Genprey: Zanna ×20<br>Minerale di ferro ×16 | 53.510 |
-| T4 | 421 | 1 | [Medicina](../abilita/medicina.md) 3 | Genprey: Scaglia ×103<br>Genprey: Zanna ×53<br>Genprey: Sacca paralitica ×10<br>Minerale di ferro ×35 | 92.070 |
-| T5 | 555 | 1 | [Medicina](../abilita/medicina.md) 3 | Genprey: Scaglia ×300<br>Genprey: Zanna ×180<br>Genprey: Sacca paralitica ×40<br>Minerale di ferro ×120 | 207.780 |
+| Elmo Genprey | 185 | — | [Medicina](../abilita/medicina.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×18<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×4 | 15.780 |
+| Cotta Genprey | 185 | — | [Instancabile](../abilita/instancabile.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×18<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×4 | 15.780 |
+| Bracciali Genprey | 185 | — | [Amicizia](../abilita/amicizia.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×18<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×4 | 15.780 |
+| Spira Genprey | 185 | — | [Status up](../abilita/status-up.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×18<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×4 | 15.780 |
+| Schinieri Genprey | 185 | — | [Evasione](../abilita/evasione.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×18<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×4 | 15.780 |
+| **Totale** | **925** | **0** |  |  |  |
 
-## Cotta Genprey
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="3" markdown>
+
+<p class="blocco-titolo">Tier T3</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 1 | — | [Instancabile](../abilita/instancabile.md) 1 | Genprey: Scaglia ×10 | 110 |
-| T2 | 185 | — | [Instancabile](../abilita/instancabile.md) 2 | Genprey: Scaglia ×18<br>Genprey: Zanna ×4 | 15.780 |
-| T3 | 311 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Genprey: Scaglia ×49<br>Genprey: Zanna ×20<br>Minerale di ferro ×16 | 53.510 |
-| T4 | 421 | 1 | [Instancabile](../abilita/instancabile.md) 3 | Genprey: Scaglia ×103<br>Genprey: Zanna ×53<br>Genprey: Sacca paralitica ×10<br>Minerale di ferro ×35 | 92.070 |
-| T5 | 555 | 1 | [Instancabile](../abilita/instancabile.md) 3 | Genprey: Scaglia ×300<br>Genprey: Zanna ×180<br>Genprey: Sacca paralitica ×40<br>Minerale di ferro ×120 | 207.780 |
+| Elmo Genprey | 311 | 1 | [Medicina](../abilita/medicina.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×49<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.510 |
+| Cotta Genprey | 311 | 1 | [Instancabile](../abilita/instancabile.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×49<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.510 |
+| Bracciali Genprey | 311 | 1 | [Amicizia](../abilita/amicizia.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×49<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.510 |
+| Spira Genprey | 311 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×49<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.510 |
+| Schinieri Genprey | 311 | 1 | [Evasione](../abilita/evasione.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×49<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.510 |
+| **Totale** | **1.555** | **5** |  |  |  |
 
-## Bracciali Genprey
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="4" markdown>
+
+<p class="blocco-titolo">Tier T4</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 1 | — | [Amicizia](../abilita/amicizia.md) 1 | Genprey: Scaglia ×10 | 110 |
-| T2 | 185 | — | [Amicizia](../abilita/amicizia.md) 2 | Genprey: Scaglia ×18<br>Genprey: Zanna ×4 | 15.780 |
-| T3 | 311 | 1 | [Amicizia](../abilita/amicizia.md) 2 | Genprey: Scaglia ×49<br>Genprey: Zanna ×20<br>Minerale di ferro ×16 | 53.510 |
-| T4 | 421 | 1 | [Amicizia](../abilita/amicizia.md) 3 | Genprey: Scaglia ×103<br>Genprey: Zanna ×53<br>Genprey: Sacca paralitica ×10<br>Minerale di ferro ×35 | 92.070 |
-| T5 | 555 | 1 | [Amicizia](../abilita/amicizia.md) 3 | Genprey: Scaglia ×300<br>Genprey: Zanna ×180<br>Genprey: Sacca paralitica ×40<br>Minerale di ferro ×120 | 207.780 |
+| Elmo Genprey | 421 | 1 | [Medicina](../abilita/medicina.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×103<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×53<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×10<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×35 | 92.070 |
+| Cotta Genprey | 421 | 1 | [Instancabile](../abilita/instancabile.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×103<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×53<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×10<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×35 | 92.070 |
+| Bracciali Genprey | 421 | 1 | [Amicizia](../abilita/amicizia.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×103<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×53<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×10<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×35 | 92.070 |
+| Spira Genprey | 421 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×103<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×53<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×10<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×35 | 92.070 |
+| Schinieri Genprey | 421 | 1 | [Evasione](../abilita/evasione.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×103<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×53<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×10<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×35 | 92.070 |
+| **Totale** | **2.105** | **5** |  |  |  |
 
-## Spira Genprey
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
+<div class="blocco" data-blocco="tier" data-v="5" markdown>
+
+<p class="blocco-titolo">Tier T5</p>
+
+| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 1 | — | [Status up](../abilita/status-up.md) 1 | Genprey: Scaglia ×10 | 110 |
-| T2 | 185 | — | [Status up](../abilita/status-up.md) 2 | Genprey: Scaglia ×18<br>Genprey: Zanna ×4 | 15.780 |
-| T3 | 311 | 1 | [Anormalità](../abilita/anormalita.md) 1 | Genprey: Scaglia ×49<br>Genprey: Zanna ×20<br>Minerale di ferro ×16 | 53.510 |
-| T4 | 421 | 1 | [Anormalità](../abilita/anormalita.md) 1 | Genprey: Scaglia ×103<br>Genprey: Zanna ×53<br>Genprey: Sacca paralitica ×10<br>Minerale di ferro ×35 | 92.070 |
-| T5 | 555 | 1 | [Anormalità](../abilita/anormalita.md) 1 | Genprey: Scaglia ×300<br>Genprey: Zanna ×180<br>Genprey: Sacca paralitica ×40<br>Minerale di ferro ×120 | 207.780 |
+| Elmo Genprey | 555 | 1 | [Medicina](../abilita/medicina.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×300<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×180<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×40<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×120 | 207.780 |
+| Cotta Genprey | 555 | 1 | [Instancabile](../abilita/instancabile.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×300<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×180<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×40<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×120 | 207.780 |
+| Bracciali Genprey | 555 | 1 | [Amicizia](../abilita/amicizia.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×300<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×180<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×40<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×120 | 207.780 |
+| Spira Genprey | 555 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×300<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×180<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×40<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×120 | 207.780 |
+| Schinieri Genprey | 555 | 1 | [Evasione](../abilita/evasione.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×300<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×180<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×40<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×120 | 207.780 |
+| **Totale** | **2.775** | **5** |  |  |  |
 
-## Schinieri Genprey
+</div>
 
-| Tier | Difesa | Slot | Abilità | Materiali | Zenny |
-|---|---|---|---|---|---|
-| T1 | 1 | — | [Evasione](../abilita/evasione.md) 1 | Genprey: Scaglia ×10 | 110 |
-| T2 | 185 | — | [Evasione](../abilita/evasione.md) 2 | Genprey: Scaglia ×18<br>Genprey: Zanna ×4 | 15.780 |
-| T3 | 311 | 1 | [Evasione](../abilita/evasione.md) 2 | Genprey: Scaglia ×49<br>Genprey: Zanna ×20<br>Minerale di ferro ×16 | 53.510 |
-| T4 | 421 | 1 | [Evasione](../abilita/evasione.md) 3 | Genprey: Scaglia ×103<br>Genprey: Zanna ×53<br>Genprey: Sacca paralitica ×10<br>Minerale di ferro ×35 | 92.070 |
-| T5 | 555 | 1 | [Evasione](../abilita/evasione.md) 3 | Genprey: Scaglia ×300<br>Genprey: Zanna ×180<br>Genprey: Sacca paralitica ×40<br>Minerale di ferro ×120 | 207.780 |
+Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
-## Vedi anche
-
-- [Elenco delle armature](index.md)
-- [Forgia di Gemma](/forgia/): prova questo set con arma, gemme e talismano
+[Elenco delle armature](index.md) · [Prova questo set nella Forgia di Gemma](/forgia/)
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

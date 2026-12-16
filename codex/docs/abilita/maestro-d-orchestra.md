@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Categoria | [Arma](index.md#arma) |
+| Categoria | Arma |
 | Livello massimo | 1 |
 | Armi | Corno da caccia |
 | Si trova su | armature, gemme, abilità combinate |
@@ -44,8 +44,8 @@ Il corno attiva la melodia potenziata (boost) invece di quella normale.
 
 ## Vedi anche
 
-- [Tutte le abilità arma](index.md#arma)
-- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Tutte le abilità](index.md)
+- [Come funzionano i punti abilità](../armature/index.md)
 - [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->
