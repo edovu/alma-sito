@@ -157,6 +157,9 @@ for a in armi:
             USO_ARMI[a[f"mat{k}_id"]].add((a["classe"], a["ramo"]))
 
 ARMI_ID = {a["id"]: a for a in armi}
+EXTRA_DA = collections.defaultdict(list)   # 0.11: armi di partenza in più (weapon_extra_upgrades)
+for _e in sheet("armi_extra"):
+    EXTRA_DA[_e["weapon_id"]].append(_e["from_id"])
 CSLUG = {c: slug(n) for c, n in classi.items()}
 # nomi alternativi delle classi (nel bot resta il nome del database)
 ALIAS_CLASSE = {"Duals": "Doppie lame"}
@@ -248,6 +251,8 @@ s = ["# Spedizioni", "",
      "- **Un viaggio alla volta**: prima di ripartire va riscattato il bottino. Puoi richiamarlo durante il viaggio, ma il viaggio va perso.",
      "- Al ritorno il tuo nome compare nella **Cassetta delle lettere** sotto la Bacheca: **Riscatta** (lì o nel menu Spedizione) consegna il bottino.",
      "- Ogni oggetto del luogo viene tirato **uno per uno** con la sua probabilità, quindi da un viaggio tornano più oggetti, in quantità variabili.",
+     "- Il Palico **non torna mai senza materiali**: se non ha trovato niente, porta l'oggetto più comune del luogo.",
+     "- Quando trova un **Box di gilda**, ne porta **1** (94%), **2** (5%) o **3** (1%).",
      "- **Bonus del livello:** ogni 50 livelli del cacciatore, ogni oggetto trovato è **+2** (livello 150: +6). Conta il livello al momento del ritiro; i Box di gilda non hanno bonus. La scheda del luogo mostra le quantità con il bonus.",
      "- Puoi dare un nome al Palico con `/rinomina`.", "",
      "## Luoghi", "",
@@ -386,7 +391,10 @@ s = ["# Armi", "",
      table(["Classe", "Come funziona"], [(f"[{classi[c]}]({CSLUG[c]}.md)", DESC_CLASSE[c]) for c in sorted(classi)]),
      "",
      "## I rami", "",
-     "Tutte le classi hanno gli stessi rami. Si parte dal ramo Iniziale e, arrivati a una certa versione, si può passare a un ramo nuovo.", "",
+     "Tutte le classi hanno gli stessi rami. Si parte dal ramo Iniziale e, arrivati a una certa versione, si può passare a un ramo nuovo: "
+     "dall'Iniziale VI si va a Status e Drago, dalla Fattoria VI a Tuono (Fulmine) e Acqua (Marea), dal Brutale VI a Fuoco (Fiamma) e Ghiaccio (Gelo); "
+     "il ramo Finale (Fatalis) si crea da un **qualunque VI elementale** (Fulmine, Marea, Fiamma, Gelo o Drago). "
+     "La prima versione di un ramo elementale chiede 3 materiali di mostri diversi di quell'elemento ed è almeno il 5% più forte del VI da cui parte.", "",
      table(["Ramo", "Nome nell'arma", "Caratteristica", "Status", "Si sblocca da", "Mostri"],
            [(r["ramo"], r["nome nell'arma"], r["caratteristica"],
              " / ".join(x + "%" for x in str(r["status % I-VI"]).split("/")) if r["status % I-VI"] else "—",
@@ -589,9 +597,10 @@ for c in sorted(classi):
                     mats.append(f"{a[f'mat{k}']} ×{num(a[f'qta{k}'])}")
             da = ARMI_ID.get(a["upgrades_from"])
             stat = f"{num(a['status_%'])}%" if a["status_%"] else "—"
+            altre = [ARMI_ID[x]["nome"] for x in EXTRA_DA.get(a["id"], []) if x in ARMI_ID]
             righe.append((a["nome"], piu_pct(a["attack"]), f"{a['affinity']:+d}%" if a["affinity"] else "—",
                           piu_pct(a["crit"]), a["slot"] or "—", stat, "<br>".join(mats), num(a["prezzo"]),
-                          da["nome"] if da else "—"))
+                          "<br>o ".join(([da["nome"]] if da else []) + altre) or "—"))
         p += [table(["Arma", "Attacco", "Affinità", "Critico", "Slot", "Status", "Materiali", "Zenny", "Deriva da"], righe), ""]
     write(f"armi/{CSLUG[c]}.md", "\n".join(p))
 
@@ -949,12 +958,12 @@ write("gemme/index.md", "\n".join(s))
 # --- talismani
 BOX = ["bronzo", "argento", "oro", "platino", "diamante", "leggendario"]
 CHANCE_AMU = [2, 4, 6, 8, 10, 25]  # probabilità che un box contenga un amuleto (solo per le parole)
-SLOT_TXT = {"Comune": "1", "Raro": "1 (50%) o 2 (50%)", "Epico": "2", "Leggendario": "3"}
+SLOT_TXT = {"Comune": "1", "Raro": "1", "Epico": "2", "Leggendario": "2 (50%) o 3 (50%)"}
 AB_TXT = {"Comune": "1 abilità da 1 punto",
           "Raro": "1 abilità da 1 punto (70%) o 2 punti (30%)",
           "Epico": "2 abilità: una da 2 punti e una da 1",
           "Leggendario": "2 abilità: una da 2 punti (60%) o 3 (40%), e una da 1 punto (60%) o 2 (40%)"}
-FASCIA_TXT = {"base": "solo fascia base", "base, medio": "fascia base e media", "tutte": "tutte le fasce"}
+FASCIA_TXT = {"base": "solo fascia base", "base, medio": "fascia base e media", "tutte": "tutte le fasce", "tutte, anche le combinate": "tutte le fasce, anche le abilità combinate"}
 pool = sorted({g["id_abilita"] for g in gemme if g["fascia"] in ("base", "medio", "alto")}, key=lambda i: AB[i]["nome"])
 fascia_ab = {}
 for g in gemme:
@@ -981,17 +990,18 @@ s = ["# Talismani", "",
      "Quelli che vuoi conservare si possono **bloccare**: un talismano bloccato non si vende e non si smonta. "
      "Smontando un talismano casuale si ottengono gioielli.", "",
      "### Dai Box di gilda", "",
-     "Ogni Box di gilda può contenere anche un talismano casuale. I box migliori ne danno più spesso e di rarità più alta.", "",
-     table(["Box", "Contiene un talismano"] + [a["rarità"] for a in amu_cas],
-           [(f"Box di gilda {b}", pct(CHANCE_AMU[i]),
-             *[pct(float(str(a["% per box bronzo/argento/oro/platino/diamante/leggendario"]).split("/")[i])) for a in amu_cas])
-            for i, b in enumerate(BOX)]),
+     "Ogni Box di gilda ha il **5%** di contenere anche un talismano casuale, ma solo i box di **livello 120 o più** "
+     "(il livello di un box è quello del luogo di spedizione più avanzato dove si trova). La rarità dipende dal livello del box: "
+     "fino al 200 **Raro**, fino al 300 **Epico**, oltre **Leggendario**.", "",
+     table(["Box", "Livello", "Contiene un talismano", "Rarità"],
+           [(f"Box di gilda {b}", lv, "5%" if lv >= 120 else "—", "Raro" if 120 <= lv <= 200 else "Epico" if 200 < lv <= 300 else "Leggendario" if lv > 300 else "—")
+            for b, lv in zip(BOX, [10, 60, 120, 150, 180, 280])]),
      "",
-     "*Le colonne delle rarità dicono, quando esce un talismano, con che probabilità è di quella rarità.*", "",
+     "*Per ora nessun box dà talismani Comuni o Leggendari.*", "",
      "### Abilità che possono uscire", "",
      "Solo le abilità che hanno una gemma di fascia base, media o alta. "
      "Ogni abilità ha un peso in base alla fascia della sua gemma: **base 3, media 2, alta 1** (un'abilità di fascia base esce tre volte più spesso di una di fascia alta). "
-     "Essenze e abilità combinate non escono mai sui talismani.", "",
+     "Le essenze non escono mai; le abilità combinate (che hanno una gemma) solo sui talismani Leggendari.", "",
      table(["Abilità", "Fascia", "Livello max"],
            [(f"[{AB[i]['nome']}](../abilita/{ABSLUG[i]}.md)", {"base": "base", "medio": "media", "alto": "alta"}[fascia_ab[i]], AB[i]["max"]) for i in pool])]
 write("talismani/index.md", "\n".join(s))
@@ -1141,7 +1151,7 @@ s += [table(["Ticket", "Mostri", "Nei box", "Market"], righe), "",
       "## Ticket sfida", "",
       f"Ogni mostro della caccia sconfitto può dare un ticket sfida a chi l'ha colpito ({TS_PCT}). Servono a **sbloccare i potenziamenti delle armi** e, quelli del ciclo in corso, per la [Mensa e l'Elezione](../villaggio/index.md#mensa-ed-elezione) del Villaggio. "
       "I ticket di livello più alto escono solo dai cicli più avanzati (vedi [Mostri](../mostri/index.md#ticket-sfida)).", "",
-      table(["Ticket", "Da quale ciclo"], [(o["nome"], re.search(r"dai cicli ([^·]+)", o["fonte"]).group(1).strip()) for o in tsf])]
+      table(["Ticket", "Da quale ciclo"], [(o["nome"], "dal ciclo " + re.search(r"dal ciclo ([^·]+)", o["fonte"]).group(1).strip()) for o in tsf])]
 write("oggetti/gioielli-box-ticket.md", "\n".join(s))
 
 # --- consumabili
@@ -1174,8 +1184,12 @@ s = ["# Mercato", "",
            [(r[1], r[2], r[5], r[6], num(r[8]) + " zenny") for r in GIOI_MKT.values()]), "",
      "### Ticket mostri", "",
      "Con i [ticket mostri](../oggetti/gioielli-box-ticket.md#ticket-mostri) si posta una missione su un mostro a scelta del loro gruppo di 20, fino al record della Gilda. "
-     "Prezzo fisso, dal livello 1, al massimo **3 al giorno per tipo** e solo se ne hai **meno di 5** (non si supera quota 5).", "",
+     "Prezzo fisso, dal livello 1, al massimo **2 al giorno per tipo** e solo se ne hai **meno di 5** (non si supera quota 5).", "",
      table(["Ticket", "Al giorno", "Prezzo"], [(r[1], r[6], num(r[8]) + " zenny") for r in TICK_MKT.values()]), "",
+     "### Ticket esperienza", "",
+     "Il **Ticket esperienza** costa **200.000 zenny**, se ne compra **uno al giorno** e solo **sotto il livello 120**. "
+     "Si usa appena comprato: dà subito **+20.000 esperienza**, senza i limiti dell'esperienza dei mostri (serve a chi è rimasto indietro), "
+     "e lo annuncia in chat a tutti.", "",
      "## Vendere", "",
      "- **Si vendono:** materiali dei mostri, risorse, gioielli e oggetti rari, [gemme](../gemme/index.md) e [talismani](../talismani/index.md).",
      "- **Non si vendono:** armi, armature (ma si [riciclano](#riciclare-armi-e-armature)), ticket mostri, ticket sfida, Box di gilda e consumabili.",
@@ -1208,8 +1222,8 @@ EFFETTI_EDIFICI = {  # dal codice del bot 0.10.8
     "Capo": "Nessun altro edificio può superare il suo livello. Dal livello 1 attiva i **raid** al villaggio; più è alto, più vita ha il mostro del raid.",
     "Fabbro": "Ogni livello aumenta di 1 il danno che ogni difensore fa al mostro del raid.",
     "Barriere": "Ogni livello allunga il raid di 2 minuti (la base è 1 ora), così c'è più tempo per difendersi.",
-    "Miniera": "Ogni **25 mostri** uccisi dalla Gilda consegna a ogni cacciatore registrato (anche se non è presente) **3 minerali o oggetti gacha diversi** a caso tra quelli sbloccati dal suo livello: da **L a L+1** pezzi ciascuno, con L il livello della Miniera (livello 1: 1-2, livello 3: 3-4). Al livello 0 non consegna niente.",
-    "Fattoria": "Ogni **15 mostri** uccisi dalla Gilda consegna a ogni cacciatore registrato (anche se non è presente) **3 oggetti diversi** tra piante, semi e insetti, a caso tra quelli sbloccati dal suo livello: da **L a L+1** pezzi ciascuno, con L il livello della Fattoria (livello 1: 1-2, livello 3: 3-4). Al livello 0 non consegna niente.",
+    "Miniera": "Ogni **22 mostri** uccisi dalla Gilda consegna a ogni cacciatore registrato (anche se non è presente) **3 minerali o oggetti gacha diversi** a caso tra quelli sbloccati dal suo livello: da **L+1 a L+2** pezzi ciascuno, con L il livello della Miniera (livello 1: 2-3, livello 3: 4-5). Al livello 0 non consegna niente.",
+    "Fattoria": "Ogni **11 mostri** uccisi dalla Gilda consegna a ogni cacciatore registrato (anche se non è presente) **3 oggetti diversi** tra piante, semi e insetti, a caso tra quelli sbloccati dal suo livello: da **L+1 a L+2** pezzi ciascuno, con L il livello della Fattoria (livello 1: 2-3, livello 3: 4-5). Al livello 0 non consegna niente.",
     "Calderone": "Livelli da 1 a **5**. Ogni **33 mostri** uccisi dalla Gilda consegna a ogni cacciatore **1 materiale di mostro** a caso per livello del Calderone (×1-2 ciascuno; comune 60%, non comune 30%, raro 10%), dei mostri 1-20 al livello 1, 1-40 al 2 e così via. Permette anche di **scambiare materiali**: vedi [Calderone](#scambiare-materiali-al-calderone).",
     "Esca": "Non ha livelli: si costruiscono **esche**, fino a **10 pronte**. Se un raid non viene respinto, il mostro si avventa su un'esca: l'attacco è parato del tutto e l'esca viene distrutta.",
 }
@@ -1244,8 +1258,8 @@ s = ["# Villaggio", "",
      "- L'**Esca** fa eccezione: costo fisso e basso, pronta subito, senza limite per giocatore (basta uno), anche mentre un altro edificio è in costruzione e qualunque sia il livello del Capo.",
      "- I materiali richiesti seguono la crescita della gilda: i primi livelli chiedono materiali comuni dei primi cicli, gli ultimi materiali rari dei cicli avanzati.",
      "", "## Consegne di Miniera, Fattoria e Calderone", "",
-     "- La **Fattoria** consegna ogni **15** mostri uccisi dalla Gilda, la **Miniera** ogni **25**, il [Calderone](#calderone) ogni **33**. Se cadono sulla stessa uccisione arrivano in **un'unica consegna**.",
-     "- Ogni cacciatore registrato riceve **3 oggetti diversi** a caso tra quelli raccolti **sbloccati dal suo livello**, anche se non è presente: da **L a L+1** pezzi ciascuno, dove L è il livello dell'edificio (livello 1: 1-2, livello 2: 2-3, livello 3: 3-4). Al livello 0 l'edificio non consegna niente.",
+     "- La **Fattoria** consegna ogni **11** mostri uccisi dalla Gilda, la **Miniera** ogni **22**, il [Calderone](#calderone) ogni **33**. Se cadono sulla stessa uccisione arrivano in **un'unica consegna**.",
+     "- Ogni cacciatore registrato riceve **3 oggetti diversi** a caso tra quelli raccolti **sbloccati dal suo livello**, anche se non è presente: da **L+1 a L+2** pezzi ciascuno, dove L è il livello dell'edificio (livello 1: 2-3, livello 2: 3-4, livello 3: 4-5). Al livello 0 l'edificio non consegna niente.",
      "- I materiali vanno **da soli nell'inventario**: non c'è niente da riscattare.",
      "- Nella **Cassetta delle lettere** la consegna è una riga sola (es. «🌾 Fattoria (livello 2) del Villaggio — Consegna 3 minuti fa a 12 cacciatori») e resta finché non arriva la consegna successiva. Il bottone 📦 **La mia consegna** mostra solo a te cosa hai ricevuto.", "",
      "## Scambiare materiali al Calderone", "",

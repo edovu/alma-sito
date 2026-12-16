@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 78 | 1 | [Indebolito](../abilita/indebolito.md) 1 | Gore Magala: Scaglia ×10 | 4.040 |
 | T2 | 234 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Gore Magala: Scaglia ×18<br>Gore Magala: Corno ×4 | 23.480 |
-| T3 | 346 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Gore Magala: Scaglia ×28<br>Gore Magala: Corno ×11<br>Minerale di carbalite ×9 | 66.390 |
-| T4 | 426 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Gore Magala: Scaglia ×41<br>Gore Magala: Corno ×21<br>Gore Magala: Gemma ×4<br>Minerale di carbalite ×14 | 106.750 |
-| T5 | 540 | 3 | [Indebolito](../abilita/indebolito.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Gore Magala: Scaglia ×60<br>Gore Magala: Corno ×36<br>Gore Magala: Gemma ×8<br>Minerale di carbalite ×24 | 225.760 |
+| T3 | 346 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Gore Magala: Scaglia ×49<br>Gore Magala: Corno ×20<br>Minerale di carbalite ×16 | 66.390 |
+| T4 | 426 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Gore Magala: Scaglia ×103<br>Gore Magala: Corno ×53<br>Gore Magala: Gemma ×10<br>Minerale di carbalite ×35 | 106.750 |
+| T5 | 540 | 3 | [Indebolito](../abilita/indebolito.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Gore Magala: Scaglia ×300<br>Gore Magala: Corno ×180<br>Gore Magala: Gemma ×40<br>Minerale di carbalite ×120 | 225.760 |
 
 ## Cotta Gore Magala
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 78 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Gore Magala: Scaglia ×10 | 4.040 |
 | T2 | 234 | 2 | [Opportunista](../abilita/opportunista.md) 2 | Gore Magala: Scaglia ×18<br>Gore Magala: Corno ×4 | 23.480 |
-| T3 | 346 | 2 | [Furia](../abilita/furia.md) 1<br>[Opportunista](../abilita/opportunista.md) 1 | Gore Magala: Scaglia ×28<br>Gore Magala: Corno ×11<br>Minerale di carbalite ×9 | 66.390 |
-| T4 | 426 | 3 | [Furia](../abilita/furia.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Gore Magala: Scaglia ×41<br>Gore Magala: Corno ×21<br>Gore Magala: Gemma ×4<br>Minerale di carbalite ×14 | 106.750 |
-| T5 | 540 | 3 | [Furia](../abilita/furia.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Gore Magala: Scaglia ×60<br>Gore Magala: Corno ×36<br>Gore Magala: Gemma ×8<br>Minerale di carbalite ×24 | 225.760 |
+| T3 | 346 | 2 | [Furia](../abilita/furia.md) 1<br>[Opportunista](../abilita/opportunista.md) 1 | Gore Magala: Scaglia ×49<br>Gore Magala: Corno ×20<br>Minerale di carbalite ×16 | 66.390 |
+| T4 | 426 | 3 | [Furia](../abilita/furia.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Gore Magala: Scaglia ×103<br>Gore Magala: Corno ×53<br>Gore Magala: Gemma ×10<br>Minerale di carbalite ×35 | 106.750 |
+| T5 | 540 | 3 | [Furia](../abilita/furia.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Gore Magala: Scaglia ×300<br>Gore Magala: Corno ×180<br>Gore Magala: Gemma ×40<br>Minerale di carbalite ×120 | 225.760 |
 
 ## Bracciali Gore Magala
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 78 | 1 | [Vita su](../abilita/vita-su.md) 1 | Gore Magala: Scaglia ×10 | 4.040 |
 | T2 | 234 | 1 | [Vita su](../abilita/vita-su.md) 1 | Gore Magala: Scaglia ×18<br>Gore Magala: Corno ×4 | 23.480 |
-| T3 | 346 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Gore Magala: Scaglia ×28<br>Gore Magala: Corno ×11<br>Minerale di carbalite ×9 | 66.390 |
-| T4 | 426 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Gore Magala: Scaglia ×41<br>Gore Magala: Corno ×21<br>Gore Magala: Gemma ×4<br>Minerale di carbalite ×14 | 106.750 |
-| T5 | 540 | 3 | [Vita su](../abilita/vita-su.md) 2<br>[Punto debole](../abilita/punto-debole.md) 2 | Gore Magala: Scaglia ×60<br>Gore Magala: Corno ×36<br>Gore Magala: Gemma ×8<br>Minerale di carbalite ×24 | 225.760 |
+| T3 | 346 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Gore Magala: Scaglia ×49<br>Gore Magala: Corno ×20<br>Minerale di carbalite ×16 | 66.390 |
+| T4 | 426 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Gore Magala: Scaglia ×103<br>Gore Magala: Corno ×53<br>Gore Magala: Gemma ×10<br>Minerale di carbalite ×35 | 106.750 |
+| T5 | 540 | 3 | [Vita su](../abilita/vita-su.md) 2<br>[Punto debole](../abilita/punto-debole.md) 2 | Gore Magala: Scaglia ×300<br>Gore Magala: Corno ×180<br>Gore Magala: Gemma ×40<br>Minerale di carbalite ×120 | 225.760 |
 
 ## Spira Gore Magala
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 78 | 1 | [Adrenalina](../abilita/adrenalina.md) 1 | Gore Magala: Scaglia ×10 | 4.040 |
 | T2 | 234 | 1 | [Adrenalina](../abilita/adrenalina.md) 2 | Gore Magala: Scaglia ×18<br>Gore Magala: Corno ×4 | 23.480 |
-| T3 | 346 | 1 | [Adrenalina](../abilita/adrenalina.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Gore Magala: Scaglia ×28<br>Gore Magala: Corno ×11<br>Minerale di carbalite ×9 | 66.390 |
-| T4 | 426 | 2 | [Adrenalina](../abilita/adrenalina.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Gore Magala: Scaglia ×41<br>Gore Magala: Corno ×21<br>Gore Magala: Gemma ×4<br>Minerale di carbalite ×14 | 106.750 |
-| T5 | 540 | 2 | [Adrenalina](../abilita/adrenalina.md) 3<br>[Scherma](../abilita/scherma.md) 2 | Gore Magala: Scaglia ×60<br>Gore Magala: Corno ×36<br>Gore Magala: Gemma ×8<br>Minerale di carbalite ×24 | 225.760 |
+| T3 | 346 | 1 | [Adrenalina](../abilita/adrenalina.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Gore Magala: Scaglia ×49<br>Gore Magala: Corno ×20<br>Minerale di carbalite ×16 | 66.390 |
+| T4 | 426 | 2 | [Adrenalina](../abilita/adrenalina.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Gore Magala: Scaglia ×103<br>Gore Magala: Corno ×53<br>Gore Magala: Gemma ×10<br>Minerale di carbalite ×35 | 106.750 |
+| T5 | 540 | 2 | [Adrenalina](../abilita/adrenalina.md) 3<br>[Scherma](../abilita/scherma.md) 2 | Gore Magala: Scaglia ×300<br>Gore Magala: Corno ×180<br>Gore Magala: Gemma ×40<br>Minerale di carbalite ×120 | 225.760 |
 
 ## Schinieri Gore Magala
 
@@ -75,9 +75,9 @@
 |---|---|---|---|---|---|
 | T1 | 78 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Gore Magala: Scaglia ×10 | 4.040 |
 | T2 | 234 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Gore Magala: Scaglia ×18<br>Gore Magala: Corno ×4 | 23.480 |
-| T3 | 346 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Gore Magala: Scaglia ×28<br>Gore Magala: Corno ×11<br>Minerale di carbalite ×9 | 66.390 |
-| T4 | 426 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | Gore Magala: Scaglia ×41<br>Gore Magala: Corno ×21<br>Gore Magala: Gemma ×4<br>Minerale di carbalite ×14 | 106.750 |
-| T5 | 540 | 2 | [Oscurità](../abilita/oscurita.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Gore Magala: Scaglia ×60<br>Gore Magala: Corno ×36<br>Gore Magala: Gemma ×8<br>Minerale di carbalite ×24 | 225.760 |
+| T3 | 346 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Gore Magala: Scaglia ×49<br>Gore Magala: Corno ×20<br>Minerale di carbalite ×16 | 66.390 |
+| T4 | 426 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | Gore Magala: Scaglia ×103<br>Gore Magala: Corno ×53<br>Gore Magala: Gemma ×10<br>Minerale di carbalite ×35 | 106.750 |
+| T5 | 540 | 2 | [Oscurità](../abilita/oscurita.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Gore Magala: Scaglia ×300<br>Gore Magala: Corno ×180<br>Gore Magala: Gemma ×40<br>Minerale di carbalite ×120 | 225.760 |
 
 ## Vedi anche
 

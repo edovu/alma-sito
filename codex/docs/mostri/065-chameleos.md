@@ -27,6 +27,7 @@ Il **Chameleos** è il mostro di **grado 65** su 100 della caccia. Al primo cicl
 
 ## Armi che usano i suoi materiali
 
+- **Ramo Drago:** [Spadone](../armi/spadone.md#drago), [Spada e scudo](../armi/spada-e-scudo.md#drago), [Duals (Doppie lame)](../armi/duals.md#drago), [Martello](../armi/martello.md#drago), [Corno da caccia](../armi/corno-da-caccia.md#drago), [Lancia](../armi/lancia.md#drago), [Spada lunga](../armi/spada-lunga.md#drago), [Falcione](../armi/falcione.md#drago), [Lama caricata](../armi/lama-caricata.md#drago), [Spadascia](../armi/spadascia.md#drago), [Lancia-fucile](../armi/lancia-fucile.md#drago), [Balestra leggera](../armi/balestra-leggera.md#drago), [Balestra pesante](../armi/balestra-pesante.md#drago), [Arco](../armi/arco.md#drago), [Tonfa](../armi/tonfa.md#drago)
 - **Ramo Status:** [Spadone](../armi/spadone.md#status), [Spada e scudo](../armi/spada-e-scudo.md#status), [Duals (Doppie lame)](../armi/duals.md#status), [Martello](../armi/martello.md#status), [Corno da caccia](../armi/corno-da-caccia.md#status), [Lancia](../armi/lancia.md#status), [Spada lunga](../armi/spada-lunga.md#status), [Falcione](../armi/falcione.md#status), [Lama caricata](../armi/lama-caricata.md#status), [Spadascia](../armi/spadascia.md#status), [Lancia-fucile](../armi/lancia-fucile.md#status), [Balestra leggera](../armi/balestra-leggera.md#status), [Balestra pesante](../armi/balestra-pesante.md#status), [Arco](../armi/arco.md#status), [Tonfa](../armi/tonfa.md#status)
 
 ## Armature

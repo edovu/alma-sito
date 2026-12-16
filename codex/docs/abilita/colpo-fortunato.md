@@ -34,7 +34,7 @@ Il tiro del critico è Lucky.
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Colpo fortunato I | 1 | 120 | Gioiello akito ×3<br>Kirin: Criniera ×30<br>Kirin: Pelliccia ×10 | 128.500 |
+| Gemma Colpo fortunato I | 1 | 120 | Gioiello akito ×4<br>Kirin: Criniera ×33<br>Kirin: Pelliccia ×11 | 128.500 |
 
 
 ## Vedi anche

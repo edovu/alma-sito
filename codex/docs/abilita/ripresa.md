@@ -37,9 +37,9 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Ripresa I | 1 | 60 | Gioiello suiko ×3<br>Nerscylla: Carapace ×15 | 20.200 |
-| Gemma Ripresa II | 2 | 200 | Gioiello scorrisangue ×6<br>Lagiacrus: Artiglio ×22<br>Lagiacrus: Gemma ×6 | 833.600 |
-| Gemma Ripresa III | 3 | 300 | Gioiello lapislazuli ×10<br>Lagiacrus: Artiglio ×46<br>Lagiacrus: Gemma ×18 | 2.500.000 |
+| Gemma Ripresa I | 1 | 60 | Gioiello suiko ×4<br>Nerscylla: Carapace ×17 | 20.200 |
+| Gemma Ripresa II | 2 | 200 | Gioiello scorrisangue ×14<br>Lagiacrus: Artiglio ×50<br>Zinogre: Pelo ×14 | 833.600 |
+| Gemma Ripresa III | 3 | 300 | Gioiello lapislazuli ×35<br>Lagiacrus: Gemma ×161<br>Zinogre: Gemma ×63 | 2.500.000 |
 
 
 ## Vedi anche

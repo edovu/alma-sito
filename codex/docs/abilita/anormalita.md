@@ -57,9 +57,9 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Anormalità I | 1 | 120 | Gioiello akito ×3<br>Chameleos: Pelle ×25 | 42.600 |
-| Gemma Anormalità II | 2 | 250 | Gioiello lucedisol ×6<br>Lunastra: Criniera ×22<br>Lunastra: Gemma ×6 | 385.500 |
-| Gemma Anormalità III | 3 | 350 | Gioiello lapislazuli ×10<br>Lunastra: Criniera ×46<br>Lunastra: Gemma ×18 | 3.500.000 |
+| Gemma Anormalità I | 1 | 120 | Gioiello akito ×4<br>Chameleos: Pelle ×28 | 42.600 |
+| Gemma Anormalità II | 2 | 250 | Gioiello lucedisol ×14<br>Lunastra: Criniera ×50<br>Ukanlos: Zanna ×14 | 385.500 |
+| Gemma Anormalità III | 3 | 350 | Gioiello lapislazuli ×35<br>Lunastra: Gemma ×161<br>Ukanlos: Gemma ×63 | 3.500.000 |
 
 
 ## Vedi anche

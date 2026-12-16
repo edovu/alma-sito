@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 51 | — | [Recupero](../abilita/recupero.md) 1 | Basarios: Guscio ×10 | 2.080 |
 | T2 | 215 | 1 | [Recupero](../abilita/recupero.md) 1 | Basarios: Guscio ×18<br>Basarios: Carapace ×4 | 20.190 |
-| T3 | 332 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Basarios: Guscio ×28<br>Basarios: Carapace ×11<br>Minerale di machalite ×9 | 60.970 |
-| T4 | 416 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Basarios: Guscio ×41<br>Basarios: Carapace ×21<br>Basarios: Gemma ×4<br>Minerale di machalite ×14 | 100.600 |
-| T5 | 536 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Basarios: Guscio ×60<br>Basarios: Carapace ×36<br>Basarios: Gemma ×8<br>Minerale di machalite ×24 | 218.260 |
+| T3 | 332 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Basarios: Guscio ×49<br>Basarios: Carapace ×20<br>Minerale di machalite ×16 | 60.970 |
+| T4 | 416 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Basarios: Guscio ×103<br>Basarios: Carapace ×53<br>Basarios: Gemma ×10<br>Minerale di machalite ×35 | 100.600 |
+| T5 | 536 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Basarios: Guscio ×300<br>Basarios: Carapace ×180<br>Basarios: Gemma ×40<br>Minerale di machalite ×120 | 218.260 |
 
 ## Cotta Basarios
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 51 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Basarios: Guscio ×10 | 2.080 |
 | T2 | 215 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Basarios: Guscio ×18<br>Basarios: Carapace ×4 | 20.190 |
-| T3 | 332 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | Basarios: Guscio ×28<br>Basarios: Carapace ×11<br>Minerale di machalite ×9 | 60.970 |
-| T4 | 416 | 2 | [Difesa su](../abilita/difesa-su.md) 3 | Basarios: Guscio ×41<br>Basarios: Carapace ×21<br>Basarios: Gemma ×4<br>Minerale di machalite ×14 | 100.600 |
-| T5 | 536 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Basarios: Guscio ×60<br>Basarios: Carapace ×36<br>Basarios: Gemma ×8<br>Minerale di machalite ×24 | 218.260 |
+| T3 | 332 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | Basarios: Guscio ×49<br>Basarios: Carapace ×20<br>Minerale di machalite ×16 | 60.970 |
+| T4 | 416 | 2 | [Difesa su](../abilita/difesa-su.md) 3 | Basarios: Guscio ×103<br>Basarios: Carapace ×53<br>Basarios: Gemma ×10<br>Minerale di machalite ×35 | 100.600 |
+| T5 | 536 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Basarios: Guscio ×300<br>Basarios: Carapace ×180<br>Basarios: Gemma ×40<br>Minerale di machalite ×120 | 218.260 |
 
 ## Bracciali Basarios
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 51 | — | [Guardia](../abilita/guardia.md) 1 | Basarios: Guscio ×10 | 2.080 |
 | T2 | 215 | 1 | [Guardia](../abilita/guardia.md) 2 | Basarios: Guscio ×18<br>Basarios: Carapace ×4 | 20.190 |
-| T3 | 332 | 1 | [Guardia](../abilita/guardia.md) 2 | Basarios: Guscio ×28<br>Basarios: Carapace ×11<br>Minerale di machalite ×9 | 60.970 |
-| T4 | 416 | 1 | [Guardia](../abilita/guardia.md) 2 | Basarios: Guscio ×41<br>Basarios: Carapace ×21<br>Basarios: Gemma ×4<br>Minerale di machalite ×14 | 100.600 |
-| T5 | 536 | 2 | [Guardia](../abilita/guardia.md) 3<br>[Adrenalina](../abilita/adrenalina.md) 1 | Basarios: Guscio ×60<br>Basarios: Carapace ×36<br>Basarios: Gemma ×8<br>Minerale di machalite ×24 | 218.260 |
+| T3 | 332 | 1 | [Guardia](../abilita/guardia.md) 2 | Basarios: Guscio ×49<br>Basarios: Carapace ×20<br>Minerale di machalite ×16 | 60.970 |
+| T4 | 416 | 1 | [Guardia](../abilita/guardia.md) 2 | Basarios: Guscio ×103<br>Basarios: Carapace ×53<br>Basarios: Gemma ×10<br>Minerale di machalite ×35 | 100.600 |
+| T5 | 536 | 2 | [Guardia](../abilita/guardia.md) 3<br>[Adrenalina](../abilita/adrenalina.md) 1 | Basarios: Guscio ×300<br>Basarios: Carapace ×180<br>Basarios: Gemma ×40<br>Minerale di machalite ×120 | 218.260 |
 
 ## Spira Basarios
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 51 | — | [Tenacia](../abilita/tenacia.md) 1 | Basarios: Guscio ×10 | 2.080 |
 | T2 | 215 | — | [Tenacia](../abilita/tenacia.md) 1 | Basarios: Guscio ×18<br>Basarios: Carapace ×4 | 20.190 |
-| T3 | 332 | 1 | [Tenacia](../abilita/tenacia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Basarios: Guscio ×28<br>Basarios: Carapace ×11<br>Minerale di machalite ×9 | 60.970 |
-| T4 | 416 | 1 | [Tenacia](../abilita/tenacia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Basarios: Guscio ×41<br>Basarios: Carapace ×21<br>Basarios: Gemma ×4<br>Minerale di machalite ×14 | 100.600 |
-| T5 | 536 | 1 | [Tenacia](../abilita/tenacia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Basarios: Guscio ×60<br>Basarios: Carapace ×36<br>Basarios: Gemma ×8<br>Minerale di machalite ×24 | 218.260 |
+| T3 | 332 | 1 | [Tenacia](../abilita/tenacia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Basarios: Guscio ×49<br>Basarios: Carapace ×20<br>Minerale di machalite ×16 | 60.970 |
+| T4 | 416 | 1 | [Tenacia](../abilita/tenacia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Basarios: Guscio ×103<br>Basarios: Carapace ×53<br>Basarios: Gemma ×10<br>Minerale di machalite ×35 | 100.600 |
+| T5 | 536 | 1 | [Tenacia](../abilita/tenacia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Basarios: Guscio ×300<br>Basarios: Carapace ×180<br>Basarios: Gemma ×40<br>Minerale di machalite ×120 | 218.260 |
 
 ## Schinieri Basarios
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 51 | — | [Evasione](../abilita/evasione.md) 1 | Basarios: Guscio ×10 | 2.080 |
 | T2 | 215 | — | [Evasione](../abilita/evasione.md) 1 | Basarios: Guscio ×18<br>Basarios: Carapace ×4 | 20.190 |
-| T3 | 332 | 1 | [Evasione](../abilita/evasione.md) 2 | Basarios: Guscio ×28<br>Basarios: Carapace ×11<br>Minerale di machalite ×9 | 60.970 |
-| T4 | 416 | 1 | [Evasione](../abilita/evasione.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Basarios: Guscio ×41<br>Basarios: Carapace ×21<br>Basarios: Gemma ×4<br>Minerale di machalite ×14 | 100.600 |
-| T5 | 536 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Basarios: Guscio ×60<br>Basarios: Carapace ×36<br>Basarios: Gemma ×8<br>Minerale di machalite ×24 | 218.260 |
+| T3 | 332 | 1 | [Evasione](../abilita/evasione.md) 2 | Basarios: Guscio ×49<br>Basarios: Carapace ×20<br>Minerale di machalite ×16 | 60.970 |
+| T4 | 416 | 1 | [Evasione](../abilita/evasione.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Basarios: Guscio ×103<br>Basarios: Carapace ×53<br>Basarios: Gemma ×10<br>Minerale di machalite ×35 | 100.600 |
+| T5 | 536 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Basarios: Guscio ×300<br>Basarios: Carapace ×180<br>Basarios: Gemma ×40<br>Minerale di machalite ×120 | 218.260 |
 
 ## Vedi anche
 

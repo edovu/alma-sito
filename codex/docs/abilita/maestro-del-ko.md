@@ -34,7 +34,7 @@ Martello: probabilità di KO +15% a ogni colpo; Corno: il recital manda il mostr
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Maestro del Ko I | 1 | 60 | Gioiello suiko ×3<br>Gendrome: Pelle ×15 | 20.200 |
+| Gemma Maestro del Ko I | 1 | 60 | Gioiello suiko ×4<br>Gendrome: Pelle ×17 | 20.200 |
 
 ### Abilità combinate
 

@@ -89,9 +89,9 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Scherma I | 1 | 120 | Gioiello akito ×3<br>Yian Kut-Ku blu: Scaglia ×25 | 55.900 |
-| Gemma Scherma II | 2 | 250 | Gioiello scorrisangue ×6<br>Seregios: Scaglia ×22<br>Seregios: Gemma ×6 | 833.600 |
-| Gemma Scherma III | 3 | 350 | Gioiello lapislazuli ×10<br>Seregios: Scaglia ×46<br>Seregios: Gemma ×18 | 3.500.000 |
+| Gemma Scherma I | 1 | 120 | Gioiello akito ×4<br>Yian Kut-Ku blu: Scaglia ×28 | 55.900 |
+| Gemma Scherma II | 2 | 250 | Gioiello scorrisangue ×14<br>Seregios: Scaglia ×50<br>Diablos nera: Corno ×14 | 833.600 |
+| Gemma Scherma III | 3 | 350 | Gioiello lapislazuli ×35<br>Seregios: Gemma ×161<br>Diablos nera: Gemma ×63 | 3.500.000 |
 
 
 ## Vedi anche

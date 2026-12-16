@@ -33,9 +33,9 @@
 |---|---|---|---|---|---|
 | T1 | 79 | 1 | [Incessante](../abilita/incessante.md) 1 | Seregios: Piuma ×10 | 4.110 |
 | T2 | 235 | 2 | [Incessante](../abilita/incessante.md) 2 | Seregios: Piuma ×18<br>Seregios: Scaglia ×4 | 23.600 |
-| T3 | 346 | 2 | [Incessante](../abilita/incessante.md) 2 | Seregios: Piuma ×28<br>Seregios: Scaglia ×11<br>Minerale di carbalite ×9 | 66.580 |
-| T4 | 426 | 2 | [Incessante](../abilita/incessante.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Seregios: Piuma ×41<br>Seregios: Scaglia ×21<br>Seregios: Gemma ×4<br>Minerale di carbalite ×14 | 106.960 |
-| T5 | 540 | 3 | [Incessante](../abilita/incessante.md) 3<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Seregios: Piuma ×60<br>Seregios: Scaglia ×36<br>Seregios: Gemma ×8<br>Minerale di carbalite ×24 | 226.020 |
+| T3 | 346 | 2 | [Incessante](../abilita/incessante.md) 2 | Seregios: Piuma ×49<br>Seregios: Scaglia ×20<br>Minerale di carbalite ×16 | 66.580 |
+| T4 | 426 | 2 | [Incessante](../abilita/incessante.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Seregios: Piuma ×103<br>Seregios: Scaglia ×53<br>Seregios: Gemma ×10<br>Minerale di carbalite ×35 | 106.960 |
+| T5 | 540 | 3 | [Incessante](../abilita/incessante.md) 3<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Seregios: Piuma ×300<br>Seregios: Scaglia ×180<br>Seregios: Gemma ×40<br>Minerale di carbalite ×120 | 226.020 |
 
 ## Cotta Seregios
 
@@ -43,9 +43,9 @@
 |---|---|---|---|---|---|
 | T1 | 79 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Seregios: Piuma ×10 | 4.110 |
 | T2 | 235 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Seregios: Piuma ×18<br>Seregios: Scaglia ×4 | 23.600 |
-| T3 | 346 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Seregios: Piuma ×28<br>Seregios: Scaglia ×11<br>Minerale di carbalite ×9 | 66.580 |
-| T4 | 426 | 3 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Seregios: Piuma ×41<br>Seregios: Scaglia ×21<br>Seregios: Gemma ×4<br>Minerale di carbalite ×14 | 106.960 |
-| T5 | 540 | 3 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Seregios: Piuma ×60<br>Seregios: Scaglia ×36<br>Seregios: Gemma ×8<br>Minerale di carbalite ×24 | 226.020 |
+| T3 | 346 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Seregios: Piuma ×49<br>Seregios: Scaglia ×20<br>Minerale di carbalite ×16 | 66.580 |
+| T4 | 426 | 3 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Seregios: Piuma ×103<br>Seregios: Scaglia ×53<br>Seregios: Gemma ×10<br>Minerale di carbalite ×35 | 106.960 |
+| T5 | 540 | 3 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Seregios: Piuma ×300<br>Seregios: Scaglia ×180<br>Seregios: Gemma ×40<br>Minerale di carbalite ×120 | 226.020 |
 
 ## Bracciali Seregios
 
@@ -53,9 +53,9 @@
 |---|---|---|---|---|---|
 | T1 | 79 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Seregios: Piuma ×10 | 4.110 |
 | T2 | 235 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Seregios: Piuma ×18<br>Seregios: Scaglia ×4 | 23.600 |
-| T3 | 346 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Seregios: Piuma ×28<br>Seregios: Scaglia ×11<br>Minerale di carbalite ×9 | 66.580 |
-| T4 | 426 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3 | Seregios: Piuma ×41<br>Seregios: Scaglia ×21<br>Seregios: Gemma ×4<br>Minerale di carbalite ×14 | 106.960 |
-| T5 | 540 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Seregios: Piuma ×60<br>Seregios: Scaglia ×36<br>Seregios: Gemma ×8<br>Minerale di carbalite ×24 | 226.020 |
+| T3 | 346 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Seregios: Piuma ×49<br>Seregios: Scaglia ×20<br>Minerale di carbalite ×16 | 66.580 |
+| T4 | 426 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3 | Seregios: Piuma ×103<br>Seregios: Scaglia ×53<br>Seregios: Gemma ×10<br>Minerale di carbalite ×35 | 106.960 |
+| T5 | 540 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Seregios: Piuma ×300<br>Seregios: Scaglia ×180<br>Seregios: Gemma ×40<br>Minerale di carbalite ×120 | 226.020 |
 
 ## Spira Seregios
 
@@ -63,9 +63,9 @@
 |---|---|---|---|---|---|
 | T1 | 79 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Seregios: Piuma ×10 | 4.110 |
 | T2 | 235 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Seregios: Piuma ×18<br>Seregios: Scaglia ×4 | 23.600 |
-| T3 | 346 | 1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Seregios: Piuma ×28<br>Seregios: Scaglia ×11<br>Minerale di carbalite ×9 | 66.580 |
-| T4 | 426 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Seregios: Piuma ×41<br>Seregios: Scaglia ×21<br>Seregios: Gemma ×4<br>Minerale di carbalite ×14 | 106.960 |
-| T5 | 540 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Indebolito](../abilita/indebolito.md) 2 | Seregios: Piuma ×60<br>Seregios: Scaglia ×36<br>Seregios: Gemma ×8<br>Minerale di carbalite ×24 | 226.020 |
+| T3 | 346 | 1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Seregios: Piuma ×49<br>Seregios: Scaglia ×20<br>Minerale di carbalite ×16 | 66.580 |
+| T4 | 426 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Seregios: Piuma ×103<br>Seregios: Scaglia ×53<br>Seregios: Gemma ×10<br>Minerale di carbalite ×35 | 106.960 |
+| T5 | 540 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Indebolito](../abilita/indebolito.md) 2 | Seregios: Piuma ×300<br>Seregios: Scaglia ×180<br>Seregios: Gemma ×40<br>Minerale di carbalite ×120 | 226.020 |
 
 ## Schinieri Seregios
 
@@ -73,9 +73,9 @@
 |---|---|---|---|---|---|
 | T1 | 79 | 1 | [Status up](../abilita/status-up.md) 1 | Seregios: Piuma ×10 | 4.110 |
 | T2 | 235 | 1 | [Status up](../abilita/status-up.md) 2 | Seregios: Piuma ×18<br>Seregios: Scaglia ×4 | 23.600 |
-| T3 | 346 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Seregios: Piuma ×28<br>Seregios: Scaglia ×11<br>Minerale di carbalite ×9 | 66.580 |
-| T4 | 426 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Medicina](../abilita/medicina.md) 2 | Seregios: Piuma ×41<br>Seregios: Scaglia ×21<br>Seregios: Gemma ×4<br>Minerale di carbalite ×14 | 106.960 |
-| T5 | 540 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Medicina](../abilita/medicina.md) 2 | Seregios: Piuma ×60<br>Seregios: Scaglia ×36<br>Seregios: Gemma ×8<br>Minerale di carbalite ×24 | 226.020 |
+| T3 | 346 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Seregios: Piuma ×49<br>Seregios: Scaglia ×20<br>Minerale di carbalite ×16 | 66.580 |
+| T4 | 426 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Medicina](../abilita/medicina.md) 2 | Seregios: Piuma ×103<br>Seregios: Scaglia ×53<br>Seregios: Gemma ×10<br>Minerale di carbalite ×35 | 106.960 |
+| T5 | 540 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Medicina](../abilita/medicina.md) 2 | Seregios: Piuma ×300<br>Seregios: Scaglia ×180<br>Seregios: Gemma ×40<br>Minerale di carbalite ×120 | 226.020 |
 
 ## Vedi anche
 

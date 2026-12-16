@@ -34,9 +34,9 @@
 |---|---|---|---|---|---|
 | T1 | 37 | — | [Recupero](../abilita/recupero.md) 1 | Dosbiscus ×12<br>Granzucca ×12 | 1.210 |
 | T2 | 204 | 1 | [Recupero](../abilita/recupero.md) 1 | Grancorno ×18<br>Mosca corno ×18 | 18.540 |
-| T3 | 324 | 1 | [Recupero](../abilita/recupero.md) 1 | Trassaco prismatico ×28<br>Insetto drago ×28 | 58.210 |
-| T4 | 411 | 1 | [Recupero](../abilita/recupero.md) 2 | Erba lunare ×41<br>Fungo dorato ×41<br>Seme armatura ×12 | 97.460 |
-| T5 | 534 | 2 | [Recupero](../abilita/recupero.md) 2 | Foglia di cristallo ×60<br>Fiore del drago ×60<br>Seme armatura ×18 | 214.410 |
+| T3 | 324 | 1 | [Recupero](../abilita/recupero.md) 1 | Tarassaco prismatico ×49<br>Insetto drago ×49 | 58.210 |
+| T4 | 411 | 1 | [Recupero](../abilita/recupero.md) 2 | Erba lunare ×103<br>Fungo dorato ×103<br>Seme armatura ×30 | 97.460 |
+| T5 | 534 | 2 | [Recupero](../abilita/recupero.md) 2 | Foglia di cristallo ×300<br>Fiore del drago ×300<br>Seme armatura ×90 | 214.410 |
 
 ## Cotta Avidità
 
@@ -44,9 +44,9 @@
 |---|---|---|---|---|---|
 | T1 | 37 | — | [Instancabile](../abilita/instancabile.md) 1 | Dosbiscus ×12<br>Granzucca ×12 | 1.210 |
 | T2 | 204 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Grancorno ×18<br>Mosca corno ×18 | 18.540 |
-| T3 | 324 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Trassaco prismatico ×28<br>Insetto drago ×28 | 58.210 |
-| T4 | 411 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Erba lunare ×41<br>Fungo dorato ×41<br>Seme armatura ×12 | 97.460 |
-| T5 | 534 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Foglia di cristallo ×60<br>Fiore del drago ×60<br>Seme armatura ×18 | 214.410 |
+| T3 | 324 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Tarassaco prismatico ×49<br>Insetto drago ×49 | 58.210 |
+| T4 | 411 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Erba lunare ×103<br>Fungo dorato ×103<br>Seme armatura ×30 | 97.460 |
+| T5 | 534 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Foglia di cristallo ×300<br>Fiore del drago ×300<br>Seme armatura ×90 | 214.410 |
 
 ## Bracciali Avidità
 
@@ -54,9 +54,9 @@
 |---|---|---|---|---|---|
 | T1 | 37 | — | [Difesa su](../abilita/difesa-su.md) 1 | Dosbiscus ×12<br>Granzucca ×12 | 1.210 |
 | T2 | 204 | — | [Difesa su](../abilita/difesa-su.md) 1 | Grancorno ×18<br>Mosca corno ×18 | 18.540 |
-| T3 | 324 | 1 | [Fortezza](../abilita/fortezza.md) 1 | Trassaco prismatico ×28<br>Insetto drago ×28 | 58.210 |
-| T4 | 411 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Erba lunare ×41<br>Fungo dorato ×41<br>Seme armatura ×12 | 97.460 |
-| T5 | 534 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | Foglia di cristallo ×60<br>Fiore del drago ×60<br>Seme armatura ×18 | 214.410 |
+| T3 | 324 | 1 | [Fortezza](../abilita/fortezza.md) 1 | Tarassaco prismatico ×49<br>Insetto drago ×49 | 58.210 |
+| T4 | 411 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Erba lunare ×103<br>Fungo dorato ×103<br>Seme armatura ×30 | 97.460 |
+| T5 | 534 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | Foglia di cristallo ×300<br>Fiore del drago ×300<br>Seme armatura ×90 | 214.410 |
 
 ## Spira Avidità
 
@@ -64,9 +64,9 @@
 |---|---|---|---|---|---|
 | T1 | 37 | — | [Vita su](../abilita/vita-su.md) 1 | Dosbiscus ×12<br>Granzucca ×12 | 1.210 |
 | T2 | 204 | — | [Vita su](../abilita/vita-su.md) 1 | Grancorno ×18<br>Mosca corno ×18 | 18.540 |
-| T3 | 324 | — | [Vita su](../abilita/vita-su.md) 1 | Trassaco prismatico ×28<br>Insetto drago ×28 | 58.210 |
-| T4 | 411 | 1 | [Vita su](../abilita/vita-su.md) 1 | Erba lunare ×41<br>Fungo dorato ×41<br>Seme armatura ×12 | 97.460 |
-| T5 | 534 | 1 | [Vita su](../abilita/vita-su.md) 1 | Foglia di cristallo ×60<br>Fiore del drago ×60<br>Seme armatura ×18 | 214.410 |
+| T3 | 324 | — | [Vita su](../abilita/vita-su.md) 1 | Tarassaco prismatico ×49<br>Insetto drago ×49 | 58.210 |
+| T4 | 411 | 1 | [Vita su](../abilita/vita-su.md) 1 | Erba lunare ×103<br>Fungo dorato ×103<br>Seme armatura ×30 | 97.460 |
+| T5 | 534 | 1 | [Vita su](../abilita/vita-su.md) 1 | Foglia di cristallo ×300<br>Fiore del drago ×300<br>Seme armatura ×90 | 214.410 |
 
 ## Schinieri Avidità
 
@@ -74,9 +74,9 @@
 |---|---|---|---|---|---|
 | T1 | 37 | — | [Guardia](../abilita/guardia.md) 1 | Dosbiscus ×12<br>Granzucca ×12 | 1.210 |
 | T2 | 204 | — | [Guardia](../abilita/guardia.md) 1 | Grancorno ×18<br>Mosca corno ×18 | 18.540 |
-| T3 | 324 | 1 | [Guardia](../abilita/guardia.md) 1 | Trassaco prismatico ×28<br>Insetto drago ×28 | 58.210 |
-| T4 | 411 | 1 | [Guardia](../abilita/guardia.md) 1 | Erba lunare ×41<br>Fungo dorato ×41<br>Seme armatura ×12 | 97.460 |
-| T5 | 534 | 1 | [Guardia](../abilita/guardia.md) 1 | Foglia di cristallo ×60<br>Fiore del drago ×60<br>Seme armatura ×18 | 214.410 |
+| T3 | 324 | 1 | [Guardia](../abilita/guardia.md) 1 | Tarassaco prismatico ×49<br>Insetto drago ×49 | 58.210 |
+| T4 | 411 | 1 | [Guardia](../abilita/guardia.md) 1 | Erba lunare ×103<br>Fungo dorato ×103<br>Seme armatura ×30 | 97.460 |
+| T5 | 534 | 1 | [Guardia](../abilita/guardia.md) 1 | Foglia di cristallo ×300<br>Fiore del drago ×300<br>Seme armatura ×90 | 214.410 |
 
 ## Vedi anche
 

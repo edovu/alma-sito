@@ -67,8 +67,8 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Indebolito I | 1 | 120 | Gioiello akito ×3<br>Seltas Regina: Carapace ×25 | 55.900 |
-| Gemma Indebolito II | 2 | 250 | Gioiello scorrisangue ×6<br>Gore Magala: Corno ×22<br>Gore Magala: Gemma ×6 | 833.600 |
+| Gemma Indebolito I | 1 | 120 | Gioiello akito ×4<br>Seltas Regina: Carapace ×28 | 55.900 |
+| Gemma Indebolito II | 2 | 250 | Gioiello scorrisangue ×14<br>Gore Magala: Corno ×50<br>Seregios: Scaglia ×14 | 833.600 |
 
 ### Abilità combinate
 

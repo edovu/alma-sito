@@ -36,7 +36,7 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Giocoliere I | 1 | 120 | Gioiello akito ×3<br>Kirin: Criniera ×25 | 55.900 |
+| Gemma Giocoliere I | 1 | 120 | Gioiello akito ×4<br>Kirin: Criniera ×28 | 55.900 |
 
 
 ## Vedi anche

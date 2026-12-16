@@ -63,9 +63,9 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Furia I | 1 | 120 | Gioiello akito ×3<br>Zinogre: Artiglio ×25 | 42.600 |
-| Gemma Furia II | 2 | 250 | Gioiello lucedisol ×6<br>Deviljho: Zanna ×22<br>Deviljho: Gemma ×6 | 385.500 |
-| Gemma Furia III | 3 | 350 | Gioiello lapislazuli ×10<br>Deviljho: Zanna ×46<br>Deviljho: Gemma ×18 | 3.500.000 |
+| Gemma Furia I | 1 | 120 | Gioiello akito ×4<br>Zinogre: Artiglio ×28 | 42.600 |
+| Gemma Furia II | 2 | 250 | Gioiello lucedisol ×14<br>Deviljho: Zanna ×50<br>Amatsu: Pleura ×14 | 385.500 |
+| Gemma Furia III | 3 | 350 | Gioiello lapislazuli ×35<br>Deviljho: Gemma ×161<br>Amatsu: Gemma ×63 | 3.500.000 |
 
 
 ## Vedi anche

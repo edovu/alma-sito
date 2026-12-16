@@ -33,9 +33,9 @@
 |---|---|---|---|---|---|
 | T1 | 49 | — | [Difesa su](../abilita/difesa-su.md) 1 | Tigrex: Scaglia ×10 | 1.950 |
 | T2 | 213 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Tigrex: Scaglia ×18<br>Tigrex: Zanna ×4 | 19.970 |
-| T3 | 331 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Tigrex: Scaglia ×28<br>Tigrex: Zanna ×11<br>Minerale di machalite ×9 | 60.600 |
-| T4 | 415 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Tigrex: Scaglia ×41<br>Tigrex: Zanna ×21<br>Tigrex: Gemma ×4<br>Minerale di machalite ×14 | 100.180 |
-| T5 | 536 | 2 | [Difesa su](../abilita/difesa-su.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Tigrex: Scaglia ×60<br>Tigrex: Zanna ×36<br>Tigrex: Gemma ×8<br>Minerale di machalite ×24 | 217.750 |
+| T3 | 331 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Tigrex: Scaglia ×49<br>Tigrex: Zanna ×20<br>Minerale di machalite ×16 | 60.600 |
+| T4 | 415 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Tigrex: Scaglia ×103<br>Tigrex: Zanna ×53<br>Tigrex: Gemma ×10<br>Minerale di machalite ×35 | 100.180 |
+| T5 | 536 | 2 | [Difesa su](../abilita/difesa-su.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Tigrex: Scaglia ×300<br>Tigrex: Zanna ×180<br>Tigrex: Gemma ×40<br>Minerale di machalite ×120 | 217.750 |
 
 ## Cotta Tigrex
 
@@ -43,9 +43,9 @@
 |---|---|---|---|---|---|
 | T1 | 49 | 1 | [Tenacia](../abilita/tenacia.md) 1 | Tigrex: Scaglia ×10 | 1.950 |
 | T2 | 213 | 1 | [Tenacia](../abilita/tenacia.md) 1 | Tigrex: Scaglia ×18<br>Tigrex: Zanna ×4 | 19.970 |
-| T3 | 331 | 1 | [Tenacia](../abilita/tenacia.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Tigrex: Scaglia ×28<br>Tigrex: Zanna ×11<br>Minerale di machalite ×9 | 60.600 |
-| T4 | 415 | 2 | [Tenacia](../abilita/tenacia.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | Tigrex: Scaglia ×41<br>Tigrex: Zanna ×21<br>Tigrex: Gemma ×4<br>Minerale di machalite ×14 | 100.180 |
-| T5 | 536 | 2 | [Tenacia](../abilita/tenacia.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | Tigrex: Scaglia ×60<br>Tigrex: Zanna ×36<br>Tigrex: Gemma ×8<br>Minerale di machalite ×24 | 217.750 |
+| T3 | 331 | 1 | [Tenacia](../abilita/tenacia.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Tigrex: Scaglia ×49<br>Tigrex: Zanna ×20<br>Minerale di machalite ×16 | 60.600 |
+| T4 | 415 | 2 | [Tenacia](../abilita/tenacia.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | Tigrex: Scaglia ×103<br>Tigrex: Zanna ×53<br>Tigrex: Gemma ×10<br>Minerale di machalite ×35 | 100.180 |
+| T5 | 536 | 2 | [Tenacia](../abilita/tenacia.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | Tigrex: Scaglia ×300<br>Tigrex: Zanna ×180<br>Tigrex: Gemma ×40<br>Minerale di machalite ×120 | 217.750 |
 
 ## Bracciali Tigrex
 
@@ -53,9 +53,9 @@
 |---|---|---|---|---|---|
 | T1 | 49 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Tigrex: Scaglia ×10 | 1.950 |
 | T2 | 213 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Tigrex: Scaglia ×18<br>Tigrex: Zanna ×4 | 19.970 |
-| T3 | 331 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Tigrex: Scaglia ×28<br>Tigrex: Zanna ×11<br>Minerale di machalite ×9 | 60.600 |
-| T4 | 415 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Tigrex: Scaglia ×41<br>Tigrex: Zanna ×21<br>Tigrex: Gemma ×4<br>Minerale di machalite ×14 | 100.180 |
-| T5 | 536 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Tigrex: Scaglia ×60<br>Tigrex: Zanna ×36<br>Tigrex: Gemma ×8<br>Minerale di machalite ×24 | 217.750 |
+| T3 | 331 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Tigrex: Scaglia ×49<br>Tigrex: Zanna ×20<br>Minerale di machalite ×16 | 60.600 |
+| T4 | 415 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Tigrex: Scaglia ×103<br>Tigrex: Zanna ×53<br>Tigrex: Gemma ×10<br>Minerale di machalite ×35 | 100.180 |
+| T5 | 536 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Tigrex: Scaglia ×300<br>Tigrex: Zanna ×180<br>Tigrex: Gemma ×40<br>Minerale di machalite ×120 | 217.750 |
 
 ## Spira Tigrex
 
@@ -63,9 +63,9 @@
 |---|---|---|---|---|---|
 | T1 | 49 | — | [Attacco su](../abilita/attacco-su.md) 1 | Tigrex: Scaglia ×10 | 1.950 |
 | T2 | 213 | — | [Attacco su](../abilita/attacco-su.md) 2 | Tigrex: Scaglia ×18<br>Tigrex: Zanna ×4 | 19.970 |
-| T3 | 331 | 1 | [Furia](../abilita/furia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Tigrex: Scaglia ×28<br>Tigrex: Zanna ×11<br>Minerale di machalite ×9 | 60.600 |
-| T4 | 415 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Tigrex: Scaglia ×41<br>Tigrex: Zanna ×21<br>Tigrex: Gemma ×4<br>Minerale di machalite ×14 | 100.180 |
-| T5 | 536 | 1 | [Furia](../abilita/furia.md) 1<br>[Evasione](../abilita/evasione.md) 2 | Tigrex: Scaglia ×60<br>Tigrex: Zanna ×36<br>Tigrex: Gemma ×8<br>Minerale di machalite ×24 | 217.750 |
+| T3 | 331 | 1 | [Furia](../abilita/furia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Tigrex: Scaglia ×49<br>Tigrex: Zanna ×20<br>Minerale di machalite ×16 | 60.600 |
+| T4 | 415 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Tigrex: Scaglia ×103<br>Tigrex: Zanna ×53<br>Tigrex: Gemma ×10<br>Minerale di machalite ×35 | 100.180 |
+| T5 | 536 | 1 | [Furia](../abilita/furia.md) 1<br>[Evasione](../abilita/evasione.md) 2 | Tigrex: Scaglia ×300<br>Tigrex: Zanna ×180<br>Tigrex: Gemma ×40<br>Minerale di machalite ×120 | 217.750 |
 
 ## Schinieri Tigrex
 
@@ -73,9 +73,9 @@
 |---|---|---|---|---|---|
 | T1 | 49 | — | [Guardia](../abilita/guardia.md) 1 | Tigrex: Scaglia ×10 | 1.950 |
 | T2 | 213 | — | [Guardia](../abilita/guardia.md) 2 | Tigrex: Scaglia ×18<br>Tigrex: Zanna ×4 | 19.970 |
-| T3 | 331 | 1 | [Guardia](../abilita/guardia.md) 2 | Tigrex: Scaglia ×28<br>Tigrex: Zanna ×11<br>Minerale di machalite ×9 | 60.600 |
-| T4 | 415 | 1 | [Guardia](../abilita/guardia.md) 3 | Tigrex: Scaglia ×41<br>Tigrex: Zanna ×21<br>Tigrex: Gemma ×4<br>Minerale di machalite ×14 | 100.180 |
-| T5 | 536 | 2 | [Guardia](../abilita/guardia.md) 3<br>[Vita su](../abilita/vita-su.md) 1 | Tigrex: Scaglia ×60<br>Tigrex: Zanna ×36<br>Tigrex: Gemma ×8<br>Minerale di machalite ×24 | 217.750 |
+| T3 | 331 | 1 | [Guardia](../abilita/guardia.md) 2 | Tigrex: Scaglia ×49<br>Tigrex: Zanna ×20<br>Minerale di machalite ×16 | 60.600 |
+| T4 | 415 | 1 | [Guardia](../abilita/guardia.md) 3 | Tigrex: Scaglia ×103<br>Tigrex: Zanna ×53<br>Tigrex: Gemma ×10<br>Minerale di machalite ×35 | 100.180 |
+| T5 | 536 | 2 | [Guardia](../abilita/guardia.md) 3<br>[Vita su](../abilita/vita-su.md) 1 | Tigrex: Scaglia ×300<br>Tigrex: Zanna ×180<br>Tigrex: Gemma ×40<br>Minerale di machalite ×120 | 217.750 |
 
 ## Vedi anche
 

@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 19 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Ceanataur: Corazza ×10 | 410 |
 | T2 | 192 | — | [Bonus critico](../abilita/bonus-critico.md) 2 | Ceanataur: Corazza ×18<br>Ceanataur: Zampa ×4 | 16.720 |
-| T3 | 316 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Ceanataur: Corazza ×28<br>Ceanataur: Zampa ×11<br>Minerale di ferro ×9 | 55.130 |
-| T4 | 404 | 1 | [Bonus critico](../abilita/bonus-critico.md) 3 | Ceanataur: Corazza ×41<br>Ceanataur: Zampa ×21<br>Ceanataur: Artiglio ×4<br>Minerale di ferro ×14 | 93.920 |
-| T5 | 531 | 1 | [Bonus critico](../abilita/bonus-critico.md) 3 | Ceanataur: Corazza ×60<br>Ceanataur: Zampa ×36<br>Ceanataur: Artiglio ×8<br>Minerale di ferro ×24 | 210.070 |
+| T3 | 316 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Ceanataur: Corazza ×49<br>Ceanataur: Zampa ×20<br>Minerale di ferro ×16 | 55.130 |
+| T4 | 404 | 1 | [Bonus critico](../abilita/bonus-critico.md) 3 | Ceanataur: Corazza ×103<br>Ceanataur: Zampa ×53<br>Ceanataur: Artiglio ×10<br>Minerale di ferro ×35 | 93.920 |
+| T5 | 531 | 1 | [Bonus critico](../abilita/bonus-critico.md) 3 | Ceanataur: Corazza ×300<br>Ceanataur: Zampa ×180<br>Ceanataur: Artiglio ×40<br>Minerale di ferro ×120 | 210.070 |
 
 ## Spira Ceanataur
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 19 | — | [Scherma](../abilita/scherma.md) 1 | Ceanataur: Corazza ×10 | 410 |
 | T2 | 192 | — | [Scherma](../abilita/scherma.md) 2 | Ceanataur: Corazza ×18<br>Ceanataur: Zampa ×4 | 16.720 |
-| T3 | 316 | 1 | [Scherma](../abilita/scherma.md) 2 | Ceanataur: Corazza ×28<br>Ceanataur: Zampa ×11<br>Minerale di ferro ×9 | 55.130 |
-| T4 | 404 | 1 | [Scherma](../abilita/scherma.md) 3 | Ceanataur: Corazza ×41<br>Ceanataur: Zampa ×21<br>Ceanataur: Artiglio ×4<br>Minerale di ferro ×14 | 93.920 |
-| T5 | 531 | 1 | [Scherma](../abilita/scherma.md) 3 | Ceanataur: Corazza ×60<br>Ceanataur: Zampa ×36<br>Ceanataur: Artiglio ×8<br>Minerale di ferro ×24 | 210.070 |
+| T3 | 316 | 1 | [Scherma](../abilita/scherma.md) 2 | Ceanataur: Corazza ×49<br>Ceanataur: Zampa ×20<br>Minerale di ferro ×16 | 55.130 |
+| T4 | 404 | 1 | [Scherma](../abilita/scherma.md) 3 | Ceanataur: Corazza ×103<br>Ceanataur: Zampa ×53<br>Ceanataur: Artiglio ×10<br>Minerale di ferro ×35 | 93.920 |
+| T5 | 531 | 1 | [Scherma](../abilita/scherma.md) 3 | Ceanataur: Corazza ×300<br>Ceanataur: Zampa ×180<br>Ceanataur: Artiglio ×40<br>Minerale di ferro ×120 | 210.070 |
 
 ## Vedi anche
 

@@ -69,9 +69,9 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Status up I | 1 | 60 | Gioiello suiko ×3<br>Gypceros: Pelle ×15 | 20.200 |
-| Gemma Status up II | 2 | 200 | Gioiello scorrisangue ×6<br>Brachydios: Melma ×22<br>Brachydios: Gemma ×6 | 833.600 |
-| Gemma Status up III | 3 | 300 | Gioiello lapislazuli ×10<br>Brachydios: Melma ×46<br>Brachydios: Gemma ×18 | 2.500.000 |
+| Gemma Status up I | 1 | 60 | Gioiello suiko ×4<br>Gypceros: Pelle ×17 | 20.200 |
+| Gemma Status up II | 2 | 200 | Gioiello scorrisangue ×14<br>Brachydios: Melma ×50<br>Yama Tsukami: Radice ×14 | 833.600 |
+| Gemma Status up III | 3 | 300 | Gioiello lapislazuli ×35<br>Brachydios: Gemma ×161<br>Yama Tsukami: Gemma ×63 | 2.500.000 |
 
 ### Abilità combinate
 

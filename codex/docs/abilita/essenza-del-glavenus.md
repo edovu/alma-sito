@@ -27,7 +27,7 @@ Potenzia Attacco perforante: +1 livello (2 pezzi) / +1 (3 pezzi) / +2 (5 pezzi);
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Essenza del Glavenus | 1 | 300 | Gioiello lapislazuli ×5<br>Glavenus: Coda ×25<br>Glavenus: Gemma ×8 | 833.600 |
+| Gemma Essenza del Glavenus | 1 | 300 | Gioiello lapislazuli ×6<br>Glavenus: Coda ×28<br>Glavenus: Gemma ×9 | 833.600 |
 
 La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati.
 

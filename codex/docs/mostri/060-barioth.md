@@ -25,10 +25,6 @@ Il **Barioth** è il mostro di **grado 60** su 100 della caccia. Al primo ciclo 
 | Barioth: Zanna | non comune |
 | Barioth: Gemma | raro |
 
-## Armi che usano i suoi materiali
-
-- **Ramo Ghiaccio:** [Spadone](../armi/spadone.md#ghiaccio), [Spada e scudo](../armi/spada-e-scudo.md#ghiaccio), [Duals (Doppie lame)](../armi/duals.md#ghiaccio), [Martello](../armi/martello.md#ghiaccio), [Corno da caccia](../armi/corno-da-caccia.md#ghiaccio), [Lancia](../armi/lancia.md#ghiaccio), [Spada lunga](../armi/spada-lunga.md#ghiaccio), [Falcione](../armi/falcione.md#ghiaccio), [Lama caricata](../armi/lama-caricata.md#ghiaccio), [Spadascia](../armi/spadascia.md#ghiaccio), [Lancia-fucile](../armi/lancia-fucile.md#ghiaccio), [Balestra leggera](../armi/balestra-leggera.md#ghiaccio), [Balestra pesante](../armi/balestra-pesante.md#ghiaccio), [Arco](../armi/arco.md#ghiaccio), [Tonfa](../armi/tonfa.md#ghiaccio)
-
 ## Armature
 
 [Set Barioth](../armature/set-barioth.md)

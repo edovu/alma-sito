@@ -43,8 +43,8 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Oscurità I | 1 | 120 | Gioiello akito ×3<br>Gore Magala: Scaglia ×25 | 42.600 |
-| Gemma Oscurità II | 2 | 250 | Gioiello lucedisol ×6<br>Shagaru Magala: Mantello ×22<br>Shagaru Magala: Gemma ×6 | 385.500 |
+| Gemma Oscurità I | 1 | 120 | Gioiello akito ×4<br>Gore Magala: Scaglia ×28 | 42.600 |
+| Gemma Oscurità II | 2 | 250 | Gioiello lucedisol ×14<br>Shagaru Magala: Mantello ×50<br>Rajang furioso: Pelle ×14 | 385.500 |
 
 
 ## Vedi anche

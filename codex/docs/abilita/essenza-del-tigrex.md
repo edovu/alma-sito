@@ -27,7 +27,7 @@ Potenzia Guardia: +1 livello (2 pezzi) / +1 (3 pezzi) / +2 (5 pezzi); i livelli 
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Essenza del Tigrex | 1 | 300 | Gioiello lapislazuli ×5<br>Tigrex: Zanna ×25<br>Tigrex: Gemma ×8 | 833.600 |
+| Gemma Essenza del Tigrex | 1 | 300 | Gioiello lapislazuli ×6<br>Tigrex: Zanna ×28<br>Tigrex: Gemma ×9 | 833.600 |
 
 La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati.
 

@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 37 | — | [Scherma](../abilita/scherma.md) 1 | Shogun Ceanataur: Guscio ×10<br>Ceanataur: Corazza ×6 | 1.270 |
 | T2 | 205 | 1 | [Scherma](../abilita/scherma.md) 1 | Shogun Ceanataur: Guscio ×18<br>Shogun Ceanataur: Lama ×4<br>Ceanataur: Corazza ×10 | 18.650 |
-| T3 | 325 | 1 | [Scherma](../abilita/scherma.md) 2 | Shogun Ceanataur: Guscio ×28<br>Shogun Ceanataur: Lama ×11<br>Ceanataur: Corazza ×17<br>Minerale di machalite ×9 | 58.390 |
-| T4 | 411 | 2 | [Scherma](../abilita/scherma.md) 2 | Shogun Ceanataur: Guscio ×41<br>Shogun Ceanataur: Lama ×21<br>Shogun Ceanataur: Gemma ×4<br>Ceanataur: Corazza ×29<br>Minerale di machalite ×14 | 97.660 |
-| T5 | 534 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Shogun Ceanataur: Guscio ×60<br>Shogun Ceanataur: Lama ×36<br>Shogun Ceanataur: Gemma ×8<br>Ceanataur: Corazza ×48<br>Minerale di machalite ×24 | 214.670 |
+| T3 | 325 | 1 | [Scherma](../abilita/scherma.md) 2 | Shogun Ceanataur: Guscio ×49<br>Shogun Ceanataur: Lama ×20<br>Ceanataur: Corazza ×30<br>Minerale di machalite ×16 | 58.390 |
+| T4 | 411 | 2 | [Scherma](../abilita/scherma.md) 2 | Shogun Ceanataur: Guscio ×103<br>Shogun Ceanataur: Lama ×53<br>Shogun Ceanataur: Gemma ×10<br>Ceanataur: Corazza ×73<br>Minerale di machalite ×35 | 97.660 |
+| T5 | 534 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Shogun Ceanataur: Guscio ×300<br>Shogun Ceanataur: Lama ×180<br>Shogun Ceanataur: Gemma ×40<br>Ceanataur: Corazza ×240<br>Minerale di machalite ×120 | 214.670 |
 
 ## Cotta Shogun Ceanataur
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 37 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Shogun Ceanataur: Guscio ×10<br>Ceanataur: Corazza ×6 | 1.270 |
 | T2 | 205 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Shogun Ceanataur: Guscio ×18<br>Shogun Ceanataur: Lama ×4<br>Ceanataur: Corazza ×10 | 18.650 |
-| T3 | 325 | 1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | Shogun Ceanataur: Guscio ×28<br>Shogun Ceanataur: Lama ×11<br>Ceanataur: Corazza ×17<br>Minerale di machalite ×9 | 58.390 |
-| T4 | 411 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | Shogun Ceanataur: Guscio ×41<br>Shogun Ceanataur: Lama ×21<br>Shogun Ceanataur: Gemma ×4<br>Ceanataur: Corazza ×29<br>Minerale di machalite ×14 | 97.660 |
-| T5 | 534 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | Shogun Ceanataur: Guscio ×60<br>Shogun Ceanataur: Lama ×36<br>Shogun Ceanataur: Gemma ×8<br>Ceanataur: Corazza ×48<br>Minerale di machalite ×24 | 214.670 |
+| T3 | 325 | 1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | Shogun Ceanataur: Guscio ×49<br>Shogun Ceanataur: Lama ×20<br>Ceanataur: Corazza ×30<br>Minerale di machalite ×16 | 58.390 |
+| T4 | 411 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | Shogun Ceanataur: Guscio ×103<br>Shogun Ceanataur: Lama ×53<br>Shogun Ceanataur: Gemma ×10<br>Ceanataur: Corazza ×73<br>Minerale di machalite ×35 | 97.660 |
+| T5 | 534 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | Shogun Ceanataur: Guscio ×300<br>Shogun Ceanataur: Lama ×180<br>Shogun Ceanataur: Gemma ×40<br>Ceanataur: Corazza ×240<br>Minerale di machalite ×120 | 214.670 |
 
 ## Bracciali Shogun Ceanataur
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 37 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Shogun Ceanataur: Guscio ×10<br>Ceanataur: Corazza ×6 | 1.270 |
 | T2 | 205 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Shogun Ceanataur: Guscio ×18<br>Shogun Ceanataur: Lama ×4<br>Ceanataur: Corazza ×10 | 18.650 |
-| T3 | 325 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Shogun Ceanataur: Guscio ×28<br>Shogun Ceanataur: Lama ×11<br>Ceanataur: Corazza ×17<br>Minerale di machalite ×9 | 58.390 |
-| T4 | 411 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Shogun Ceanataur: Guscio ×41<br>Shogun Ceanataur: Lama ×21<br>Shogun Ceanataur: Gemma ×4<br>Ceanataur: Corazza ×29<br>Minerale di machalite ×14 | 97.660 |
-| T5 | 534 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Shogun Ceanataur: Guscio ×60<br>Shogun Ceanataur: Lama ×36<br>Shogun Ceanataur: Gemma ×8<br>Ceanataur: Corazza ×48<br>Minerale di machalite ×24 | 214.670 |
+| T3 | 325 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Shogun Ceanataur: Guscio ×49<br>Shogun Ceanataur: Lama ×20<br>Ceanataur: Corazza ×30<br>Minerale di machalite ×16 | 58.390 |
+| T4 | 411 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Shogun Ceanataur: Guscio ×103<br>Shogun Ceanataur: Lama ×53<br>Shogun Ceanataur: Gemma ×10<br>Ceanataur: Corazza ×73<br>Minerale di machalite ×35 | 97.660 |
+| T5 | 534 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Shogun Ceanataur: Guscio ×300<br>Shogun Ceanataur: Lama ×180<br>Shogun Ceanataur: Gemma ×40<br>Ceanataur: Corazza ×240<br>Minerale di machalite ×120 | 214.670 |
 
 ## Spira Shogun Ceanataur
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 37 | — | [Amicizia](../abilita/amicizia.md) 1 | Shogun Ceanataur: Guscio ×10<br>Ceanataur: Corazza ×6 | 1.270 |
 | T2 | 205 | — | [Amicizia](../abilita/amicizia.md) 2 | Shogun Ceanataur: Guscio ×18<br>Shogun Ceanataur: Lama ×4<br>Ceanataur: Corazza ×10 | 18.650 |
-| T3 | 325 | 1 | [Amicizia](../abilita/amicizia.md) 2 | Shogun Ceanataur: Guscio ×28<br>Shogun Ceanataur: Lama ×11<br>Ceanataur: Corazza ×17<br>Minerale di machalite ×9 | 58.390 |
-| T4 | 411 | 1 | [Amicizia](../abilita/amicizia.md) 3 | Shogun Ceanataur: Guscio ×41<br>Shogun Ceanataur: Lama ×21<br>Shogun Ceanataur: Gemma ×4<br>Ceanataur: Corazza ×29<br>Minerale di machalite ×14 | 97.660 |
-| T5 | 534 | 1 | [Amicizia](../abilita/amicizia.md) 3 | Shogun Ceanataur: Guscio ×60<br>Shogun Ceanataur: Lama ×36<br>Shogun Ceanataur: Gemma ×8<br>Ceanataur: Corazza ×48<br>Minerale di machalite ×24 | 214.670 |
+| T3 | 325 | 1 | [Amicizia](../abilita/amicizia.md) 2 | Shogun Ceanataur: Guscio ×49<br>Shogun Ceanataur: Lama ×20<br>Ceanataur: Corazza ×30<br>Minerale di machalite ×16 | 58.390 |
+| T4 | 411 | 1 | [Amicizia](../abilita/amicizia.md) 3 | Shogun Ceanataur: Guscio ×103<br>Shogun Ceanataur: Lama ×53<br>Shogun Ceanataur: Gemma ×10<br>Ceanataur: Corazza ×73<br>Minerale di machalite ×35 | 97.660 |
+| T5 | 534 | 1 | [Amicizia](../abilita/amicizia.md) 3 | Shogun Ceanataur: Guscio ×300<br>Shogun Ceanataur: Lama ×180<br>Shogun Ceanataur: Gemma ×40<br>Ceanataur: Corazza ×240<br>Minerale di machalite ×120 | 214.670 |
 
 ## Schinieri Shogun Ceanataur
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 37 | — | [Incessante](../abilita/incessante.md) 1 | Shogun Ceanataur: Guscio ×10<br>Ceanataur: Corazza ×6 | 1.270 |
 | T2 | 205 | — | [Incessante](../abilita/incessante.md) 1 | Shogun Ceanataur: Guscio ×18<br>Shogun Ceanataur: Lama ×4<br>Ceanataur: Corazza ×10 | 18.650 |
-| T3 | 325 | 1 | [Incessante](../abilita/incessante.md) 2 | Shogun Ceanataur: Guscio ×28<br>Shogun Ceanataur: Lama ×11<br>Ceanataur: Corazza ×17<br>Minerale di machalite ×9 | 58.390 |
-| T4 | 411 | 1 | [Incessante](../abilita/incessante.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Shogun Ceanataur: Guscio ×41<br>Shogun Ceanataur: Lama ×21<br>Shogun Ceanataur: Gemma ×4<br>Ceanataur: Corazza ×29<br>Minerale di machalite ×14 | 97.660 |
-| T5 | 534 | 2 | [Incessante](../abilita/incessante.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Shogun Ceanataur: Guscio ×60<br>Shogun Ceanataur: Lama ×36<br>Shogun Ceanataur: Gemma ×8<br>Ceanataur: Corazza ×48<br>Minerale di machalite ×24 | 214.670 |
+| T3 | 325 | 1 | [Incessante](../abilita/incessante.md) 2 | Shogun Ceanataur: Guscio ×49<br>Shogun Ceanataur: Lama ×20<br>Ceanataur: Corazza ×30<br>Minerale di machalite ×16 | 58.390 |
+| T4 | 411 | 1 | [Incessante](../abilita/incessante.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Shogun Ceanataur: Guscio ×103<br>Shogun Ceanataur: Lama ×53<br>Shogun Ceanataur: Gemma ×10<br>Ceanataur: Corazza ×73<br>Minerale di machalite ×35 | 97.660 |
+| T5 | 534 | 2 | [Incessante](../abilita/incessante.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Shogun Ceanataur: Guscio ×300<br>Shogun Ceanataur: Lama ×180<br>Shogun Ceanataur: Gemma ×40<br>Ceanataur: Corazza ×240<br>Minerale di machalite ×120 | 214.670 |
 
 ## Vedi anche
 

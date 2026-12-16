@@ -68,10 +68,10 @@ Ogni mostro della caccia sconfitto può dare un ticket sfida a chi l'ha colpito 
 
 | Ticket | Da quale ciclo |
 |---|---|
-| Ticket sfida I | 1-2 |
-| Ticket sfida II | 3-5 |
-| Ticket sfida III | 6-9 |
-| Ticket sfida IV | 10-14 |
-| Ticket sfida V | 15+ |
+| Ticket sfida I | dal ciclo 1 |
+| Ticket sfida II | dal ciclo 2 |
+| Ticket sfida III | dal ciclo 4 |
+| Ticket sfida IV | dal ciclo 6 |
+| Ticket sfida V | dal ciclo 8 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -25,6 +25,10 @@ Il **Rathian dorata** è il mostro di **grado 84** su 100 della caccia. Al primo
 | Rathian dorata: Ala | non comune |
 | Rathian dorata: Gemma | raro |
 
+## Armi che usano i suoi materiali
+
+- **Ramo Fuoco:** [Spadone](../armi/spadone.md#fuoco), [Spada e scudo](../armi/spada-e-scudo.md#fuoco), [Duals (Doppie lame)](../armi/duals.md#fuoco), [Martello](../armi/martello.md#fuoco), [Corno da caccia](../armi/corno-da-caccia.md#fuoco), [Lancia](../armi/lancia.md#fuoco), [Spada lunga](../armi/spada-lunga.md#fuoco), [Falcione](../armi/falcione.md#fuoco), [Lama caricata](../armi/lama-caricata.md#fuoco), [Spadascia](../armi/spadascia.md#fuoco), [Lancia-fucile](../armi/lancia-fucile.md#fuoco), [Balestra leggera](../armi/balestra-leggera.md#fuoco), [Balestra pesante](../armi/balestra-pesante.md#fuoco), [Arco](../armi/arco.md#fuoco), [Tonfa](../armi/tonfa.md#fuoco)
+
 ## Armature
 
 [Set Rathian dorata](../armature/set-rathian-dorata.md)

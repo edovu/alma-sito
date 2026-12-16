@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 52 | — | [Indebolito](../abilita/indebolito.md) 1 | Seltas Regina: Carapace ×10 | 2.140 |
 | T2 | 215 | 1 | [Indebolito](../abilita/indebolito.md) 2 | Seltas Regina: Carapace ×18<br>Seltas Regina: Mandibola ×4 | 20.300 |
-| T3 | 332 | 1 | [Indebolito](../abilita/indebolito.md) 2 | Seltas Regina: Carapace ×28<br>Seltas Regina: Mandibola ×11<br>Minerale di machalite ×9 | 61.150 |
-| T4 | 416 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Seltas Regina: Carapace ×41<br>Seltas Regina: Mandibola ×21<br>Seltas Regina: Gemma ×4<br>Minerale di machalite ×14 | 100.810 |
-| T5 | 536 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Status up](../abilita/status-up.md) 1 | Seltas Regina: Carapace ×60<br>Seltas Regina: Mandibola ×36<br>Seltas Regina: Gemma ×8<br>Minerale di machalite ×24 | 218.520 |
+| T3 | 332 | 1 | [Indebolito](../abilita/indebolito.md) 2 | Seltas Regina: Carapace ×49<br>Seltas Regina: Mandibola ×20<br>Minerale di machalite ×16 | 61.150 |
+| T4 | 416 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Seltas Regina: Carapace ×103<br>Seltas Regina: Mandibola ×53<br>Seltas Regina: Gemma ×10<br>Minerale di machalite ×35 | 100.810 |
+| T5 | 536 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Status up](../abilita/status-up.md) 1 | Seltas Regina: Carapace ×300<br>Seltas Regina: Mandibola ×180<br>Seltas Regina: Gemma ×40<br>Minerale di machalite ×120 | 218.520 |
 
 ## Cotta Seltas Regina
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 52 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Seltas Regina: Carapace ×10 | 2.140 |
 | T2 | 215 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Seltas Regina: Carapace ×18<br>Seltas Regina: Mandibola ×4 | 20.300 |
-| T3 | 332 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Seltas Regina: Carapace ×28<br>Seltas Regina: Mandibola ×11<br>Minerale di machalite ×9 | 61.150 |
-| T4 | 416 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Seltas Regina: Carapace ×41<br>Seltas Regina: Mandibola ×21<br>Seltas Regina: Gemma ×4<br>Minerale di machalite ×14 | 100.810 |
-| T5 | 536 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Seltas Regina: Carapace ×60<br>Seltas Regina: Mandibola ×36<br>Seltas Regina: Gemma ×8<br>Minerale di machalite ×24 | 218.520 |
+| T3 | 332 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Seltas Regina: Carapace ×49<br>Seltas Regina: Mandibola ×20<br>Minerale di machalite ×16 | 61.150 |
+| T4 | 416 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Seltas Regina: Carapace ×103<br>Seltas Regina: Mandibola ×53<br>Seltas Regina: Gemma ×10<br>Minerale di machalite ×35 | 100.810 |
+| T5 | 536 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Seltas Regina: Carapace ×300<br>Seltas Regina: Mandibola ×180<br>Seltas Regina: Gemma ×40<br>Minerale di machalite ×120 | 218.520 |
 
 ## Bracciali Seltas Regina
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 52 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Seltas Regina: Carapace ×10 | 2.140 |
 | T2 | 215 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Seltas Regina: Carapace ×18<br>Seltas Regina: Mandibola ×4 | 20.300 |
-| T3 | 332 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Seltas Regina: Carapace ×28<br>Seltas Regina: Mandibola ×11<br>Minerale di machalite ×9 | 61.150 |
-| T4 | 416 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Seltas Regina: Carapace ×41<br>Seltas Regina: Mandibola ×21<br>Seltas Regina: Gemma ×4<br>Minerale di machalite ×14 | 100.810 |
-| T5 | 536 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Seltas Regina: Carapace ×60<br>Seltas Regina: Mandibola ×36<br>Seltas Regina: Gemma ×8<br>Minerale di machalite ×24 | 218.520 |
+| T3 | 332 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Seltas Regina: Carapace ×49<br>Seltas Regina: Mandibola ×20<br>Minerale di machalite ×16 | 61.150 |
+| T4 | 416 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Seltas Regina: Carapace ×103<br>Seltas Regina: Mandibola ×53<br>Seltas Regina: Gemma ×10<br>Minerale di machalite ×35 | 100.810 |
+| T5 | 536 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Seltas Regina: Carapace ×300<br>Seltas Regina: Mandibola ×180<br>Seltas Regina: Gemma ×40<br>Minerale di machalite ×120 | 218.520 |
 
 ## Spira Seltas Regina
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 52 | — | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Seltas Regina: Carapace ×10 | 2.140 |
 | T2 | 215 | — | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Seltas Regina: Carapace ×18<br>Seltas Regina: Mandibola ×4 | 20.300 |
-| T3 | 332 | 1 | [Oscurità](../abilita/oscurita.md) 1<br>[Attacco perforante](../abilita/attacco-perforante.md) 1 | Seltas Regina: Carapace ×28<br>Seltas Regina: Mandibola ×11<br>Minerale di machalite ×9 | 61.150 |
-| T4 | 416 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | Seltas Regina: Carapace ×41<br>Seltas Regina: Mandibola ×21<br>Seltas Regina: Gemma ×4<br>Minerale di machalite ×14 | 100.810 |
-| T5 | 536 | 1 | [Oscurità](../abilita/oscurita.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Seltas Regina: Carapace ×60<br>Seltas Regina: Mandibola ×36<br>Seltas Regina: Gemma ×8<br>Minerale di machalite ×24 | 218.520 |
+| T3 | 332 | 1 | [Oscurità](../abilita/oscurita.md) 1<br>[Attacco perforante](../abilita/attacco-perforante.md) 1 | Seltas Regina: Carapace ×49<br>Seltas Regina: Mandibola ×20<br>Minerale di machalite ×16 | 61.150 |
+| T4 | 416 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | Seltas Regina: Carapace ×103<br>Seltas Regina: Mandibola ×53<br>Seltas Regina: Gemma ×10<br>Minerale di machalite ×35 | 100.810 |
+| T5 | 536 | 1 | [Oscurità](../abilita/oscurita.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Seltas Regina: Carapace ×300<br>Seltas Regina: Mandibola ×180<br>Seltas Regina: Gemma ×40<br>Minerale di machalite ×120 | 218.520 |
 
 ## Schinieri Seltas Regina
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 52 | — | [Scherma](../abilita/scherma.md) 1 | Seltas Regina: Carapace ×10 | 2.140 |
 | T2 | 215 | — | [Scherma](../abilita/scherma.md) 1 | Seltas Regina: Carapace ×18<br>Seltas Regina: Mandibola ×4 | 20.300 |
-| T3 | 332 | 1 | [Scherma](../abilita/scherma.md) 2 | Seltas Regina: Carapace ×28<br>Seltas Regina: Mandibola ×11<br>Minerale di machalite ×9 | 61.150 |
-| T4 | 416 | 1 | [Scherma](../abilita/scherma.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Seltas Regina: Carapace ×41<br>Seltas Regina: Mandibola ×21<br>Seltas Regina: Gemma ×4<br>Minerale di machalite ×14 | 100.810 |
-| T5 | 536 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Seltas Regina: Carapace ×60<br>Seltas Regina: Mandibola ×36<br>Seltas Regina: Gemma ×8<br>Minerale di machalite ×24 | 218.520 |
+| T3 | 332 | 1 | [Scherma](../abilita/scherma.md) 2 | Seltas Regina: Carapace ×49<br>Seltas Regina: Mandibola ×20<br>Minerale di machalite ×16 | 61.150 |
+| T4 | 416 | 1 | [Scherma](../abilita/scherma.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Seltas Regina: Carapace ×103<br>Seltas Regina: Mandibola ×53<br>Seltas Regina: Gemma ×10<br>Minerale di machalite ×35 | 100.810 |
+| T5 | 536 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Seltas Regina: Carapace ×300<br>Seltas Regina: Mandibola ×180<br>Seltas Regina: Gemma ×40<br>Minerale di machalite ×120 | 218.520 |
 
 ## Vedi anche
 

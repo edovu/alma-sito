@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 58 | 1 | [Evasione](../abilita/evasione.md) 1 | Daimyo Hermitaur prugna: Guscio ×10 | 2.520 |
 | T2 | 219 | 1 | [Evasione](../abilita/evasione.md) 1 | Daimyo Hermitaur prugna: Guscio ×18<br>Daimyo Hermitaur prugna: Corazza ×4 | 20.970 |
-| T3 | 335 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Daimyo Hermitaur prugna: Guscio ×28<br>Daimyo Hermitaur prugna: Corazza ×11<br>Minerale di dragonite ×9 | 62.260 |
-| T4 | 418 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Daimyo Hermitaur prugna: Guscio ×41<br>Daimyo Hermitaur prugna: Corazza ×21<br>Daimyo Hermitaur prugna: Gemma ×4<br>Minerale di dragonite ×14 | 102.080 |
-| T5 | 537 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Daimyo Hermitaur prugna: Guscio ×60<br>Daimyo Hermitaur prugna: Corazza ×36<br>Daimyo Hermitaur prugna: Gemma ×8<br>Minerale di dragonite ×24 | 220.070 |
+| T3 | 335 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Daimyo Hermitaur prugna: Guscio ×49<br>Daimyo Hermitaur prugna: Corazza ×20<br>Minerale di dragonite ×16 | 62.260 |
+| T4 | 418 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Daimyo Hermitaur prugna: Guscio ×103<br>Daimyo Hermitaur prugna: Corazza ×53<br>Daimyo Hermitaur prugna: Gemma ×10<br>Minerale di dragonite ×35 | 102.080 |
+| T5 | 537 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Daimyo Hermitaur prugna: Guscio ×300<br>Daimyo Hermitaur prugna: Corazza ×180<br>Daimyo Hermitaur prugna: Gemma ×40<br>Minerale di dragonite ×120 | 220.070 |
 
 ## Cotta Daimyo Hermitaur prugna
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 58 | 1 | [Vita su](../abilita/vita-su.md) 1 | Daimyo Hermitaur prugna: Guscio ×10 | 2.520 |
 | T2 | 219 | 1 | [Vita su](../abilita/vita-su.md) 1 | Daimyo Hermitaur prugna: Guscio ×18<br>Daimyo Hermitaur prugna: Corazza ×4 | 20.970 |
-| T3 | 335 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | Daimyo Hermitaur prugna: Guscio ×28<br>Daimyo Hermitaur prugna: Corazza ×11<br>Minerale di dragonite ×9 | 62.260 |
-| T4 | 418 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Status up](../abilita/status-up.md) 1 | Daimyo Hermitaur prugna: Guscio ×41<br>Daimyo Hermitaur prugna: Corazza ×21<br>Daimyo Hermitaur prugna: Gemma ×4<br>Minerale di dragonite ×14 | 102.080 |
-| T5 | 537 | 3 | [Vita su](../abilita/vita-su.md) 2<br>[Status up](../abilita/status-up.md) 1 | Daimyo Hermitaur prugna: Guscio ×60<br>Daimyo Hermitaur prugna: Corazza ×36<br>Daimyo Hermitaur prugna: Gemma ×8<br>Minerale di dragonite ×24 | 220.070 |
+| T3 | 335 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | Daimyo Hermitaur prugna: Guscio ×49<br>Daimyo Hermitaur prugna: Corazza ×20<br>Minerale di dragonite ×16 | 62.260 |
+| T4 | 418 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Status up](../abilita/status-up.md) 1 | Daimyo Hermitaur prugna: Guscio ×103<br>Daimyo Hermitaur prugna: Corazza ×53<br>Daimyo Hermitaur prugna: Gemma ×10<br>Minerale di dragonite ×35 | 102.080 |
+| T5 | 537 | 3 | [Vita su](../abilita/vita-su.md) 2<br>[Status up](../abilita/status-up.md) 1 | Daimyo Hermitaur prugna: Guscio ×300<br>Daimyo Hermitaur prugna: Corazza ×180<br>Daimyo Hermitaur prugna: Gemma ×40<br>Minerale di dragonite ×120 | 220.070 |
 
 ## Bracciali Daimyo Hermitaur prugna
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 58 | 1 | [Indebolito](../abilita/indebolito.md) 1 | Daimyo Hermitaur prugna: Guscio ×10 | 2.520 |
 | T2 | 219 | 1 | [Indebolito](../abilita/indebolito.md) 2 | Daimyo Hermitaur prugna: Guscio ×18<br>Daimyo Hermitaur prugna: Corazza ×4 | 20.970 |
-| T3 | 335 | 1 | [Indebolito](../abilita/indebolito.md) 2 | Daimyo Hermitaur prugna: Guscio ×28<br>Daimyo Hermitaur prugna: Corazza ×11<br>Minerale di dragonite ×9 | 62.260 |
-| T4 | 418 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Daimyo Hermitaur prugna: Guscio ×41<br>Daimyo Hermitaur prugna: Corazza ×21<br>Daimyo Hermitaur prugna: Gemma ×4<br>Minerale di dragonite ×14 | 102.080 |
-| T5 | 537 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Daimyo Hermitaur prugna: Guscio ×60<br>Daimyo Hermitaur prugna: Corazza ×36<br>Daimyo Hermitaur prugna: Gemma ×8<br>Minerale di dragonite ×24 | 220.070 |
+| T3 | 335 | 1 | [Indebolito](../abilita/indebolito.md) 2 | Daimyo Hermitaur prugna: Guscio ×49<br>Daimyo Hermitaur prugna: Corazza ×20<br>Minerale di dragonite ×16 | 62.260 |
+| T4 | 418 | 2 | [Indebolito](../abilita/indebolito.md) 2 | Daimyo Hermitaur prugna: Guscio ×103<br>Daimyo Hermitaur prugna: Corazza ×53<br>Daimyo Hermitaur prugna: Gemma ×10<br>Minerale di dragonite ×35 | 102.080 |
+| T5 | 537 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Daimyo Hermitaur prugna: Guscio ×300<br>Daimyo Hermitaur prugna: Corazza ×180<br>Daimyo Hermitaur prugna: Gemma ×40<br>Minerale di dragonite ×120 | 220.070 |
 
 ## Spira Daimyo Hermitaur prugna
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 58 | — | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Daimyo Hermitaur prugna: Guscio ×10 | 2.520 |
 | T2 | 219 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Daimyo Hermitaur prugna: Guscio ×18<br>Daimyo Hermitaur prugna: Corazza ×4 | 20.970 |
-| T3 | 335 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Daimyo Hermitaur prugna: Guscio ×28<br>Daimyo Hermitaur prugna: Corazza ×11<br>Minerale di dragonite ×9 | 62.260 |
-| T4 | 418 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | Daimyo Hermitaur prugna: Guscio ×41<br>Daimyo Hermitaur prugna: Corazza ×21<br>Daimyo Hermitaur prugna: Gemma ×4<br>Minerale di dragonite ×14 | 102.080 |
-| T5 | 537 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 3<br>[Recupero](../abilita/recupero.md) 1 | Daimyo Hermitaur prugna: Guscio ×60<br>Daimyo Hermitaur prugna: Corazza ×36<br>Daimyo Hermitaur prugna: Gemma ×8<br>Minerale di dragonite ×24 | 220.070 |
+| T3 | 335 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Daimyo Hermitaur prugna: Guscio ×49<br>Daimyo Hermitaur prugna: Corazza ×20<br>Minerale di dragonite ×16 | 62.260 |
+| T4 | 418 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | Daimyo Hermitaur prugna: Guscio ×103<br>Daimyo Hermitaur prugna: Corazza ×53<br>Daimyo Hermitaur prugna: Gemma ×10<br>Minerale di dragonite ×35 | 102.080 |
+| T5 | 537 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 3<br>[Recupero](../abilita/recupero.md) 1 | Daimyo Hermitaur prugna: Guscio ×300<br>Daimyo Hermitaur prugna: Corazza ×180<br>Daimyo Hermitaur prugna: Gemma ×40<br>Minerale di dragonite ×120 | 220.070 |
 
 ## Schinieri Daimyo Hermitaur prugna
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 58 | — | [Difesa su](../abilita/difesa-su.md) 1 | Daimyo Hermitaur prugna: Guscio ×10 | 2.520 |
 | T2 | 219 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Daimyo Hermitaur prugna: Guscio ×18<br>Daimyo Hermitaur prugna: Corazza ×4 | 20.970 |
-| T3 | 335 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Daimyo Hermitaur prugna: Guscio ×28<br>Daimyo Hermitaur prugna: Corazza ×11<br>Minerale di dragonite ×9 | 62.260 |
-| T4 | 418 | 2 | [Difesa su](../abilita/difesa-su.md) 3 | Daimyo Hermitaur prugna: Guscio ×41<br>Daimyo Hermitaur prugna: Corazza ×21<br>Daimyo Hermitaur prugna: Gemma ×4<br>Minerale di dragonite ×14 | 102.080 |
-| T5 | 537 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Daimyo Hermitaur prugna: Guscio ×60<br>Daimyo Hermitaur prugna: Corazza ×36<br>Daimyo Hermitaur prugna: Gemma ×8<br>Minerale di dragonite ×24 | 220.070 |
+| T3 | 335 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Daimyo Hermitaur prugna: Guscio ×49<br>Daimyo Hermitaur prugna: Corazza ×20<br>Minerale di dragonite ×16 | 62.260 |
+| T4 | 418 | 2 | [Difesa su](../abilita/difesa-su.md) 3 | Daimyo Hermitaur prugna: Guscio ×103<br>Daimyo Hermitaur prugna: Corazza ×53<br>Daimyo Hermitaur prugna: Gemma ×10<br>Minerale di dragonite ×35 | 102.080 |
+| T5 | 537 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Daimyo Hermitaur prugna: Guscio ×300<br>Daimyo Hermitaur prugna: Corazza ×180<br>Daimyo Hermitaur prugna: Gemma ×40<br>Minerale di dragonite ×120 | 220.070 |
 
 ## Vedi anche
 

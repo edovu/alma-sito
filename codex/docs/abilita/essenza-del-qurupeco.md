@@ -30,7 +30,7 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Essenza del Qurupeco | 1 | 300 | Gioiello lapislazuli ×5<br>Qurupeco: Sacca ×25<br>Qurupeco: Gemma ×8 | 833.600 |
+| Gemma Essenza del Qurupeco | 1 | 300 | Gioiello lapislazuli ×6<br>Qurupeco: Sacca ×28<br>Qurupeco: Gemma ×9 | 833.600 |
 
 La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati.
 

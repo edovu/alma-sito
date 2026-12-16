@@ -33,20 +33,20 @@ Un colpo può essere **critico**: la probabilità è l'**affinità** dell'arma p
 
 ## I rami
 
-Tutte le classi hanno gli stessi rami. Si parte dal ramo Iniziale e, arrivati a una certa versione, si può passare a un ramo nuovo.
+Tutte le classi hanno gli stessi rami. Si parte dal ramo Iniziale e, arrivati a una certa versione, si può passare a un ramo nuovo: dall'Iniziale VI si va a Status e Drago, dalla Fattoria VI a Tuono (Fulmine) e Acqua (Marea), dal Brutale VI a Fuoco (Fiamma) e Ghiaccio (Gelo); il ramo Finale (Fatalis) si crea da un **qualunque VI elementale** (Fulmine, Marea, Fiamma, Gelo o Drago). La prima versione di un ramo elementale chiede 3 materiali di mostri diversi di quell'elemento ed è almeno il 5% più forte del VI da cui parte.
 
 | Ramo | Nome nell'arma | Caratteristica | Status | Si sblocca da | Mostri |
 |---|---|---|---|---|---|
 | Iniziale | Osso | base, materiali facili (mostri piccoli) | — | — | mostri piccoli |
 | Fattoria | Ferro | materiali di fattoria, più forte dell'iniziale | — | Iniziale | fattoria |
 | Brutale | Brutale | mostri senza elemento: tanto attacco, critico negativo | — | Iniziale | Barroth, Tetsucabra, Monoblos, Tigrex, Nargacuga, Diablos, Diablos nera, Monoblos bianco |
-| Tuono | Fulmine | un po' di tutto sul critico (affinità + danno critico) | — | Iniziale | Grande Insetto Tuono, Khezu, Kirin, Astalos, Lagiacrus, Zinogre, Khezu rosso, Rajang, Rajang furioso |
-| Status | Status | attacco più basso; avvelena sempre il mostro al primo colpo del giocatore, poi la % (10-20) vale per paralisi e sonno | 10% / 12% / 14% / 16% / 18% / 20% | Fattoria | Iodrome, Gypceros, Hypnocatrice, Nerscylla, Malfestio, Gypceros porpora, Chameleos, Najarala |
-| Acqua | Marea | danno critico alto: premia chi ha affinità dalle abilità | — | Fattoria | Daimyo Hermitaur, Shogun Ceanataur, Ludroth Reale, Plesioth, Gobul, Mizutsune, Shogun Ceanataur terra, Plesioth verde, Yama Tsukami, Amatsu |
-| Fuoco | Fiamma | attacco più alto | — | Brutale | Yian Kut-Ku, Rathian, Lavasioth, Rathalos, Agnaktor, Teostra, Gravios, Uragaan, Brachydios, Rathalos argentato, Akantor, Lunastra |
-| Ghiaccio | Gelo | affinità alta | — | Fattoria | Blango, Kushala Daora, Blangonga, Gammoth, Barioth, Blangonga rame, Kushala Daora ruggine, Ukanlos |
-| Drago | Drago | attacco e affinità più bassi, slot gemma 1-3 | — | Brutale | Gore Magala, Valstrax, Deviljho, Shagaru Magala, Alatreon, Lao-Shan Lung, Shen Gaoren |
-| Finale | Fatalis | Fatalis: attacco e affinità alti, molto costosa, perde gli slot del Drago | — | Drago | Fatalis, Fatalis cremisi, Fatalis bianco |
+| Tuono | Fulmine | elementale: più affinità (+5) e critico (+0,1) | — | Fattoria | Grande Insetto Tuono, Khezu, Kirin, Astalos, Zinogre, Khezu rosso, Rajang furioso |
+| Status | Status | attacco più basso; avvelena sempre il mostro al primo colpo del giocatore, poi la % (10-20) vale per paralisi e sonno | 10% / 12% / 14% / 16% / 18% / 20% | Iniziale | Iodrome, Gypceros, Nerscylla, Malfestio, Chameleos, Najarala |
+| Acqua | Marea | elementale: critico più alto (+0,2) | — | Fattoria | Ceanataur, Daimyo Hermitaur, Ludroth Reale, Gobul, Mizutsune, Plesioth verde, Amatsu |
+| Fuoco | Fiamma | elementale: attacco più alto (×1,10) | — | Brutale | Rathalos azzurro, Uragaan, Gravios nero, Brachydios, Rathian dorata, Rathalos argentato, Akantor, Lunastra |
+| Ghiaccio | Gelo | elementale: affinità più alta (+10) | — | Brutale | Gammoth, Blangonga rame, Kushala Daora ruggine, Akantor, Lunastra, Ukanlos, Shagaru Magala |
+| Drago | Drago | elementale: attacco e affinità più bassi, slot gemma 1-3 | — | Iniziale | Chameleos, Gore Magala, Valstrax, Deviljho, Alatreon, Lao-Shan Lung, Shen Gaoren |
+| Finale | Fatalis | Fatalis: la più forte, molto costosa; si crea da un qualunque VI elementale | — | Drago VI (o Tuono, Acqua, Fuoco, Ghiaccio VI) | Fatalis, Fatalis cremisi, Fatalis bianco |
 
 ## Le voci di un'arma
 

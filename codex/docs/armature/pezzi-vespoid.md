@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 5 | — | [Medicina](../abilita/medicina.md) 1 | Vespoid: Ala ×10 | 200 |
 | T2 | 188 | — | [Medicina](../abilita/medicina.md) 2 | Vespoid: Ala ×18<br>Vespoid: Fluido ×4 | 16.090 |
-| T3 | 313 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Medicina](../abilita/medicina.md) 1 | Vespoid: Ala ×28<br>Vespoid: Fluido ×11<br>Minerale di ferro ×9 | 54.050 |
-| T4 | 402 | 1 | [Medicina](../abilita/medicina.md) 3 | Vespoid: Ala ×41<br>Vespoid: Fluido ×21<br>Vespoid: Pungiglione ×4<br>Minerale di ferro ×14 | 92.690 |
-| T5 | 530 | 1 | [Medicina](../abilita/medicina.md) 3 | Vespoid: Ala ×60<br>Vespoid: Fluido ×36<br>Vespoid: Pungiglione ×8<br>Minerale di ferro ×24 | 208.540 |
+| T3 | 313 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Medicina](../abilita/medicina.md) 1 | Vespoid: Ala ×49<br>Vespoid: Fluido ×20<br>Minerale di ferro ×16 | 54.050 |
+| T4 | 402 | 1 | [Medicina](../abilita/medicina.md) 3 | Vespoid: Ala ×103<br>Vespoid: Fluido ×53<br>Vespoid: Pungiglione ×10<br>Minerale di ferro ×35 | 92.690 |
+| T5 | 530 | 1 | [Medicina](../abilita/medicina.md) 3 | Vespoid: Ala ×300<br>Vespoid: Fluido ×180<br>Vespoid: Pungiglione ×40<br>Minerale di ferro ×120 | 208.540 |
 
 ## Vedi anche
 

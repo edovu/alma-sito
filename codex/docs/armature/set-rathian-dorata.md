@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 87 | 1 | [Medicina](../abilita/medicina.md) 1 | Rathian dorata: Scaglia ×10 | 4.780 |
 | T2 | 241 | 2 | [Medicina](../abilita/medicina.md) 2 | Rathian dorata: Scaglia ×18<br>Rathian dorata: Ala ×4 | 24.640 |
-| T3 | 351 | 2 | [Medicina](../abilita/medicina.md) 2 | Rathian dorata: Scaglia ×28<br>Rathian dorata: Ala ×11<br>Minerale di carbalite ×9 | 68.280 |
-| T4 | 429 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Rathian dorata: Scaglia ×41<br>Rathian dorata: Ala ×21<br>Rathian dorata: Gemma ×4<br>Minerale di carbalite ×14 | 108.890 |
-| T5 | 542 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Rathian dorata: Scaglia ×60<br>Rathian dorata: Ala ×36<br>Rathian dorata: Gemma ×8<br>Minerale di carbalite ×24 | 228.360 |
+| T3 | 351 | 2 | [Medicina](../abilita/medicina.md) 2 | Rathian dorata: Scaglia ×49<br>Rathian dorata: Ala ×20<br>Minerale di carbalite ×16 | 68.280 |
+| T4 | 429 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Rathian dorata: Scaglia ×103<br>Rathian dorata: Ala ×53<br>Rathian dorata: Gemma ×10<br>Minerale di carbalite ×35 | 108.890 |
+| T5 | 542 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Rathian dorata: Scaglia ×300<br>Rathian dorata: Ala ×180<br>Rathian dorata: Gemma ×40<br>Minerale di carbalite ×120 | 228.360 |
 
 ## Cotta Rathian dorata
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 87 | 1 | [Status up](../abilita/status-up.md) 1 | Rathian dorata: Scaglia ×10 | 4.780 |
 | T2 | 241 | 2 | [Anormalità](../abilita/anormalita.md) 1 | Rathian dorata: Scaglia ×18<br>Rathian dorata: Ala ×4 | 24.640 |
-| T3 | 351 | 2 | [Anormalità](../abilita/anormalita.md) 1 | Rathian dorata: Scaglia ×28<br>Rathian dorata: Ala ×11<br>Minerale di carbalite ×9 | 68.280 |
-| T4 | 429 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Rathian dorata: Scaglia ×41<br>Rathian dorata: Ala ×21<br>Rathian dorata: Gemma ×4<br>Minerale di carbalite ×14 | 108.890 |
-| T5 | 542 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Rathian dorata: Scaglia ×60<br>Rathian dorata: Ala ×36<br>Rathian dorata: Gemma ×8<br>Minerale di carbalite ×24 | 228.360 |
+| T3 | 351 | 2 | [Anormalità](../abilita/anormalita.md) 1 | Rathian dorata: Scaglia ×49<br>Rathian dorata: Ala ×20<br>Minerale di carbalite ×16 | 68.280 |
+| T4 | 429 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Rathian dorata: Scaglia ×103<br>Rathian dorata: Ala ×53<br>Rathian dorata: Gemma ×10<br>Minerale di carbalite ×35 | 108.890 |
+| T5 | 542 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Rathian dorata: Scaglia ×300<br>Rathian dorata: Ala ×180<br>Rathian dorata: Gemma ×40<br>Minerale di carbalite ×120 | 228.360 |
 
 ## Bracciali Rathian dorata
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 87 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Rathian dorata: Scaglia ×10 | 4.780 |
 | T2 | 241 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Rathian dorata: Scaglia ×18<br>Rathian dorata: Ala ×4 | 24.640 |
-| T3 | 351 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Rathian dorata: Scaglia ×28<br>Rathian dorata: Ala ×11<br>Minerale di carbalite ×9 | 68.280 |
-| T4 | 429 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Rathian dorata: Scaglia ×41<br>Rathian dorata: Ala ×21<br>Rathian dorata: Gemma ×4<br>Minerale di carbalite ×14 | 108.890 |
-| T5 | 542 | 3 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | Rathian dorata: Scaglia ×60<br>Rathian dorata: Ala ×36<br>Rathian dorata: Gemma ×8<br>Minerale di carbalite ×24 | 228.360 |
+| T3 | 351 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Rathian dorata: Scaglia ×49<br>Rathian dorata: Ala ×20<br>Minerale di carbalite ×16 | 68.280 |
+| T4 | 429 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Rathian dorata: Scaglia ×103<br>Rathian dorata: Ala ×53<br>Rathian dorata: Gemma ×10<br>Minerale di carbalite ×35 | 108.890 |
+| T5 | 542 | 3 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | Rathian dorata: Scaglia ×300<br>Rathian dorata: Ala ×180<br>Rathian dorata: Gemma ×40<br>Minerale di carbalite ×120 | 228.360 |
 
 ## Spira Rathian dorata
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 87 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Rathian dorata: Scaglia ×10 | 4.780 |
 | T2 | 241 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Rathian dorata: Scaglia ×18<br>Rathian dorata: Ala ×4 | 24.640 |
-| T3 | 351 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Rathian dorata: Scaglia ×28<br>Rathian dorata: Ala ×11<br>Minerale di carbalite ×9 | 68.280 |
-| T4 | 429 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Rathian dorata: Scaglia ×41<br>Rathian dorata: Ala ×21<br>Rathian dorata: Gemma ×4<br>Minerale di carbalite ×14 | 108.890 |
-| T5 | 542 | 2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | Rathian dorata: Scaglia ×60<br>Rathian dorata: Ala ×36<br>Rathian dorata: Gemma ×8<br>Minerale di carbalite ×24 | 228.360 |
+| T3 | 351 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Rathian dorata: Scaglia ×49<br>Rathian dorata: Ala ×20<br>Minerale di carbalite ×16 | 68.280 |
+| T4 | 429 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Rathian dorata: Scaglia ×103<br>Rathian dorata: Ala ×53<br>Rathian dorata: Gemma ×10<br>Minerale di carbalite ×35 | 108.890 |
+| T5 | 542 | 2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | Rathian dorata: Scaglia ×300<br>Rathian dorata: Ala ×180<br>Rathian dorata: Gemma ×40<br>Minerale di carbalite ×120 | 228.360 |
 
 ## Schinieri Rathian dorata
 
@@ -75,9 +75,9 @@
 |---|---|---|---|---|---|
 | T1 | 87 | 1 | [Vita su](../abilita/vita-su.md) 1 | Rathian dorata: Scaglia ×10 | 4.780 |
 | T2 | 241 | 1 | [Vita su](../abilita/vita-su.md) 2 | Rathian dorata: Scaglia ×18<br>Rathian dorata: Ala ×4 | 24.640 |
-| T3 | 351 | 2 | [Vita su](../abilita/vita-su.md) 2 | Rathian dorata: Scaglia ×28<br>Rathian dorata: Ala ×11<br>Minerale di carbalite ×9 | 68.280 |
-| T4 | 429 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Rathian dorata: Scaglia ×41<br>Rathian dorata: Ala ×21<br>Rathian dorata: Gemma ×4<br>Minerale di carbalite ×14 | 108.890 |
-| T5 | 542 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Rathian dorata: Scaglia ×60<br>Rathian dorata: Ala ×36<br>Rathian dorata: Gemma ×8<br>Minerale di carbalite ×24 | 228.360 |
+| T3 | 351 | 2 | [Vita su](../abilita/vita-su.md) 2 | Rathian dorata: Scaglia ×49<br>Rathian dorata: Ala ×20<br>Minerale di carbalite ×16 | 68.280 |
+| T4 | 429 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Rathian dorata: Scaglia ×103<br>Rathian dorata: Ala ×53<br>Rathian dorata: Gemma ×10<br>Minerale di carbalite ×35 | 108.890 |
+| T5 | 542 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Rathian dorata: Scaglia ×300<br>Rathian dorata: Ala ×180<br>Rathian dorata: Gemma ×40<br>Minerale di carbalite ×120 | 228.360 |
 
 ## Vedi anche
 

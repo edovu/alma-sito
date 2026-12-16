@@ -35,7 +35,7 @@ Negli ultimi 5 minuti della caccia l'attacco sale da ×1 a ×2.
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Pazienza I | 1 | 60 | Gioiello suiko ×3<br>Tetsucabra: Pelle ×15 | 20.200 |
+| Gemma Pazienza I | 1 | 60 | Gioiello suiko ×4<br>Tetsucabra: Pelle ×17 | 20.200 |
 
 
 ## Vedi anche

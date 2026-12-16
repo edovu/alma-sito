@@ -64,9 +64,9 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Fortezza I | 1 | 120 | Gioiello akito ×3<br>Gammoth: Pelliccia ×25 | 42.600 |
-| Gemma Fortezza II | 2 | 250 | Gioiello lucedisol ×6<br>Ukanlos: Zanna ×22<br>Ukanlos: Gemma ×6 | 385.500 |
-| Gemma Fortezza III | 3 | 350 | Gioiello lapislazuli ×10<br>Ukanlos: Zanna ×46<br>Ukanlos: Gemma ×18 | 3.500.000 |
+| Gemma Fortezza I | 1 | 120 | Gioiello akito ×4<br>Gammoth: Pelliccia ×28 | 42.600 |
+| Gemma Fortezza II | 2 | 250 | Gioiello lucedisol ×14<br>Ukanlos: Zanna ×50<br>Shagaru Magala: Mantello ×14 | 385.500 |
+| Gemma Fortezza III | 3 | 350 | Gioiello lapislazuli ×35<br>Ukanlos: Gemma ×161<br>Shagaru Magala: Gemma ×63 | 3.500.000 |
 
 
 ## Vedi anche

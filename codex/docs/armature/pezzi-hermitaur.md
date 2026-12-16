@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 9 | — | [Difesa su](../abilita/difesa-su.md) 1 | Hermitaur: Corazza ×10 | 230 |
 | T2 | 188 | — | [Difesa su](../abilita/difesa-su.md) 2 | Hermitaur: Corazza ×18<br>Hermitaur: Artiglio ×4 | 16.190 |
-| T3 | 313 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | Hermitaur: Corazza ×28<br>Hermitaur: Artiglio ×11<br>Minerale di ferro ×9 | 54.230 |
-| T4 | 402 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | Hermitaur: Corazza ×41<br>Hermitaur: Artiglio ×21<br>Hermitaur: Chela ×4<br>Minerale di ferro ×14 | 92.890 |
-| T5 | 530 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | Hermitaur: Corazza ×60<br>Hermitaur: Artiglio ×36<br>Hermitaur: Chela ×8<br>Minerale di ferro ×24 | 208.800 |
+| T3 | 313 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | Hermitaur: Corazza ×49<br>Hermitaur: Artiglio ×20<br>Minerale di ferro ×16 | 54.230 |
+| T4 | 402 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | Hermitaur: Corazza ×103<br>Hermitaur: Artiglio ×53<br>Hermitaur: Chela ×10<br>Minerale di ferro ×35 | 92.890 |
+| T5 | 530 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | Hermitaur: Corazza ×300<br>Hermitaur: Artiglio ×180<br>Hermitaur: Chela ×40<br>Minerale di ferro ×120 | 208.800 |
 
 ## Vedi anche
 

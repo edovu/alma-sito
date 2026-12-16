@@ -95,9 +95,9 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Vita su I | 1 | 60 | Gioiello suiko ×3<br>Bulldrome: Zanna ×15 | 20.200 |
-| Gemma Vita su II | 2 | 200 | Gioiello scorrisangue ×6<br>Gammoth: Zanna ×22<br>Gammoth: Gemma ×6 | 833.600 |
-| Gemma Vita su III | 3 | 300 | Gioiello lapislazuli ×10<br>Gammoth: Zanna ×46<br>Gammoth: Gemma ×18 | 2.500.000 |
+| Gemma Vita su I | 1 | 60 | Gioiello suiko ×4<br>Bulldrome: Zanna ×17 | 20.200 |
+| Gemma Vita su II | 2 | 200 | Gioiello scorrisangue ×14<br>Gammoth: Zanna ×50<br>Astalos: Membrana ×14 | 833.600 |
+| Gemma Vita su III | 3 | 300 | Gioiello lapislazuli ×35<br>Gammoth: Gemma ×161<br>Astalos: Gemma ×63 | 2.500.000 |
 
 ### Abilità combinate
 

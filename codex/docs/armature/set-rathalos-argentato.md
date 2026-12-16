@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 90 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Rathalos argentato: Scaglia ×10 | 5.010 |
 | T2 | 243 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Rathalos argentato: Scaglia ×18<br>Rathalos argentato: Corazza ×4 | 24.990 |
-| T3 | 352 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Rathalos argentato: Scaglia ×28<br>Rathalos argentato: Corazza ×11<br>Minerale di carbalite ×9 | 68.850 |
-| T4 | 430 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Incessante](../abilita/incessante.md) 2 | Rathalos argentato: Scaglia ×41<br>Rathalos argentato: Corazza ×21<br>Rathalos argentato: Gemma ×4<br>Minerale di carbalite ×14 | 109.540 |
-| T5 | 542 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Incessante](../abilita/incessante.md) 2 | Rathalos argentato: Scaglia ×60<br>Rathalos argentato: Corazza ×36<br>Rathalos argentato: Gemma ×8<br>Minerale di carbalite ×24 | 229.140 |
+| T3 | 352 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Rathalos argentato: Scaglia ×49<br>Rathalos argentato: Corazza ×20<br>Minerale di carbalite ×16 | 68.850 |
+| T4 | 430 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Incessante](../abilita/incessante.md) 2 | Rathalos argentato: Scaglia ×103<br>Rathalos argentato: Corazza ×53<br>Rathalos argentato: Gemma ×10<br>Minerale di carbalite ×35 | 109.540 |
+| T5 | 542 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Incessante](../abilita/incessante.md) 2 | Rathalos argentato: Scaglia ×300<br>Rathalos argentato: Corazza ×180<br>Rathalos argentato: Gemma ×40<br>Minerale di carbalite ×120 | 229.140 |
 
 ## Cotta Rathalos argentato
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 90 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Rathalos argentato: Scaglia ×10 | 5.010 |
 | T2 | 243 | 2 | [Lampo](../abilita/lampo.md) 1 | Rathalos argentato: Scaglia ×18<br>Rathalos argentato: Corazza ×4 | 24.990 |
-| T3 | 352 | 2 | [Lampo](../abilita/lampo.md) 1 | Rathalos argentato: Scaglia ×28<br>Rathalos argentato: Corazza ×11<br>Minerale di carbalite ×9 | 68.850 |
-| T4 | 430 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Rathalos argentato: Scaglia ×41<br>Rathalos argentato: Corazza ×21<br>Rathalos argentato: Gemma ×4<br>Minerale di carbalite ×14 | 109.540 |
-| T5 | 542 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Rathalos argentato: Scaglia ×60<br>Rathalos argentato: Corazza ×36<br>Rathalos argentato: Gemma ×8<br>Minerale di carbalite ×24 | 229.140 |
+| T3 | 352 | 2 | [Lampo](../abilita/lampo.md) 1 | Rathalos argentato: Scaglia ×49<br>Rathalos argentato: Corazza ×20<br>Minerale di carbalite ×16 | 68.850 |
+| T4 | 430 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Rathalos argentato: Scaglia ×103<br>Rathalos argentato: Corazza ×53<br>Rathalos argentato: Gemma ×10<br>Minerale di carbalite ×35 | 109.540 |
+| T5 | 542 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Rathalos argentato: Scaglia ×300<br>Rathalos argentato: Corazza ×180<br>Rathalos argentato: Gemma ×40<br>Minerale di carbalite ×120 | 229.140 |
 
 ## Bracciali Rathalos argentato
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 90 | 1 | [Scherma](../abilita/scherma.md) 1 | Rathalos argentato: Scaglia ×10 | 5.010 |
 | T2 | 243 | 1 | [Scherma](../abilita/scherma.md) 2 | Rathalos argentato: Scaglia ×18<br>Rathalos argentato: Corazza ×4 | 24.990 |
-| T3 | 352 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Rathalos argentato: Scaglia ×28<br>Rathalos argentato: Corazza ×11<br>Minerale di carbalite ×9 | 68.850 |
-| T4 | 430 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Rathalos argentato: Scaglia ×41<br>Rathalos argentato: Corazza ×21<br>Rathalos argentato: Gemma ×4<br>Minerale di carbalite ×14 | 109.540 |
-| T5 | 542 | 3 | [Scherma](../abilita/scherma.md) 3<br>[Difesa su](../abilita/difesa-su.md) 2 | Rathalos argentato: Scaglia ×60<br>Rathalos argentato: Corazza ×36<br>Rathalos argentato: Gemma ×8<br>Minerale di carbalite ×24 | 229.140 |
+| T3 | 352 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Rathalos argentato: Scaglia ×49<br>Rathalos argentato: Corazza ×20<br>Minerale di carbalite ×16 | 68.850 |
+| T4 | 430 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Rathalos argentato: Scaglia ×103<br>Rathalos argentato: Corazza ×53<br>Rathalos argentato: Gemma ×10<br>Minerale di carbalite ×35 | 109.540 |
+| T5 | 542 | 3 | [Scherma](../abilita/scherma.md) 3<br>[Difesa su](../abilita/difesa-su.md) 2 | Rathalos argentato: Scaglia ×300<br>Rathalos argentato: Corazza ×180<br>Rathalos argentato: Gemma ×40<br>Minerale di carbalite ×120 | 229.140 |
 
 ## Spira Rathalos argentato
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 90 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Rathalos argentato: Scaglia ×10 | 5.010 |
 | T2 | 243 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Rathalos argentato: Scaglia ×18<br>Rathalos argentato: Corazza ×4 | 24.990 |
-| T3 | 352 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Rathalos argentato: Scaglia ×28<br>Rathalos argentato: Corazza ×11<br>Minerale di carbalite ×9 | 68.850 |
-| T4 | 430 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Rathalos argentato: Scaglia ×41<br>Rathalos argentato: Corazza ×21<br>Rathalos argentato: Gemma ×4<br>Minerale di carbalite ×14 | 109.540 |
-| T5 | 542 | 2 | [Furia](../abilita/furia.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Rathalos argentato: Scaglia ×60<br>Rathalos argentato: Corazza ×36<br>Rathalos argentato: Gemma ×8<br>Minerale di carbalite ×24 | 229.140 |
+| T3 | 352 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Rathalos argentato: Scaglia ×49<br>Rathalos argentato: Corazza ×20<br>Minerale di carbalite ×16 | 68.850 |
+| T4 | 430 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Rathalos argentato: Scaglia ×103<br>Rathalos argentato: Corazza ×53<br>Rathalos argentato: Gemma ×10<br>Minerale di carbalite ×35 | 109.540 |
+| T5 | 542 | 2 | [Furia](../abilita/furia.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Rathalos argentato: Scaglia ×300<br>Rathalos argentato: Corazza ×180<br>Rathalos argentato: Gemma ×40<br>Minerale di carbalite ×120 | 229.140 |
 
 ## Schinieri Rathalos argentato
 
@@ -75,9 +75,9 @@
 |---|---|---|---|---|---|
 | T1 | 90 | 1 | [Indebolito](../abilita/indebolito.md) 1 | Rathalos argentato: Scaglia ×10 | 5.010 |
 | T2 | 243 | 1 | [Indebolito](../abilita/indebolito.md) 1 | Rathalos argentato: Scaglia ×18<br>Rathalos argentato: Corazza ×4 | 24.990 |
-| T3 | 352 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Rathalos argentato: Scaglia ×28<br>Rathalos argentato: Corazza ×11<br>Minerale di carbalite ×9 | 68.850 |
-| T4 | 430 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Rathalos argentato: Scaglia ×41<br>Rathalos argentato: Corazza ×21<br>Rathalos argentato: Gemma ×4<br>Minerale di carbalite ×14 | 109.540 |
-| T5 | 542 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Instancabile](../abilita/instancabile.md) 2 | Rathalos argentato: Scaglia ×60<br>Rathalos argentato: Corazza ×36<br>Rathalos argentato: Gemma ×8<br>Minerale di carbalite ×24 | 229.140 |
+| T3 | 352 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Rathalos argentato: Scaglia ×49<br>Rathalos argentato: Corazza ×20<br>Minerale di carbalite ×16 | 68.850 |
+| T4 | 430 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Rathalos argentato: Scaglia ×103<br>Rathalos argentato: Corazza ×53<br>Rathalos argentato: Gemma ×10<br>Minerale di carbalite ×35 | 109.540 |
+| T5 | 542 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Instancabile](../abilita/instancabile.md) 2 | Rathalos argentato: Scaglia ×300<br>Rathalos argentato: Corazza ×180<br>Rathalos argentato: Gemma ×40<br>Minerale di carbalite ×120 | 229.140 |
 
 ## Vedi anche
 

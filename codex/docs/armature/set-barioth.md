@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 65 | 1 | [Giocoliere](../abilita/giocoliere.md) 1 | Barioth: Pelliccia ×10 | 3.050 |
 | T2 | 225 | 1 | [Giocoliere](../abilita/giocoliere.md) 1 | Barioth: Pelliccia ×18<br>Barioth: Zanna ×4 | 21.880 |
-| T3 | 339 | 2 | [Giocoliere](../abilita/giocoliere.md) 1<br>[Indebolito](../abilita/indebolito.md) 1 | Barioth: Pelliccia ×28<br>Barioth: Zanna ×11<br>Minerale di dragonite ×9 | 63.750 |
-| T4 | 421 | 2 | [Giocoliere](../abilita/giocoliere.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | Barioth: Pelliccia ×41<br>Barioth: Zanna ×21<br>Barioth: Gemma ×4<br>Minerale di dragonite ×14 | 103.770 |
-| T5 | 538 | 2 | [Giocoliere](../abilita/giocoliere.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | Barioth: Pelliccia ×60<br>Barioth: Zanna ×36<br>Barioth: Gemma ×8<br>Minerale di dragonite ×24 | 222.130 |
+| T3 | 339 | 2 | [Giocoliere](../abilita/giocoliere.md) 1<br>[Indebolito](../abilita/indebolito.md) 1 | Barioth: Pelliccia ×49<br>Barioth: Zanna ×20<br>Minerale di dragonite ×16 | 63.750 |
+| T4 | 421 | 2 | [Giocoliere](../abilita/giocoliere.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | Barioth: Pelliccia ×103<br>Barioth: Zanna ×53<br>Barioth: Gemma ×10<br>Minerale di dragonite ×35 | 103.770 |
+| T5 | 538 | 2 | [Giocoliere](../abilita/giocoliere.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | Barioth: Pelliccia ×300<br>Barioth: Zanna ×180<br>Barioth: Gemma ×40<br>Minerale di dragonite ×120 | 222.130 |
 
 ## Cotta Barioth
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 65 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Barioth: Pelliccia ×10 | 3.050 |
 | T2 | 225 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Barioth: Pelliccia ×18<br>Barioth: Zanna ×4 | 21.880 |
-| T3 | 339 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Barioth: Pelliccia ×28<br>Barioth: Zanna ×11<br>Minerale di dragonite ×9 | 63.750 |
-| T4 | 421 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Barioth: Pelliccia ×41<br>Barioth: Zanna ×21<br>Barioth: Gemma ×4<br>Minerale di dragonite ×14 | 103.770 |
-| T5 | 538 | 3 | [Attacco su](../abilita/attacco-su.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Barioth: Pelliccia ×60<br>Barioth: Zanna ×36<br>Barioth: Gemma ×8<br>Minerale di dragonite ×24 | 222.130 |
+| T3 | 339 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Barioth: Pelliccia ×49<br>Barioth: Zanna ×20<br>Minerale di dragonite ×16 | 63.750 |
+| T4 | 421 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Barioth: Pelliccia ×103<br>Barioth: Zanna ×53<br>Barioth: Gemma ×10<br>Minerale di dragonite ×35 | 103.770 |
+| T5 | 538 | 3 | [Attacco su](../abilita/attacco-su.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Barioth: Pelliccia ×300<br>Barioth: Zanna ×180<br>Barioth: Gemma ×40<br>Minerale di dragonite ×120 | 222.130 |
 
 ## Bracciali Barioth
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 65 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Barioth: Pelliccia ×10 | 3.050 |
 | T2 | 225 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Barioth: Pelliccia ×18<br>Barioth: Zanna ×4 | 21.880 |
-| T3 | 339 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Barioth: Pelliccia ×28<br>Barioth: Zanna ×11<br>Minerale di dragonite ×9 | 63.750 |
-| T4 | 421 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Barioth: Pelliccia ×41<br>Barioth: Zanna ×21<br>Barioth: Gemma ×4<br>Minerale di dragonite ×14 | 103.770 |
-| T5 | 538 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Barioth: Pelliccia ×60<br>Barioth: Zanna ×36<br>Barioth: Gemma ×8<br>Minerale di dragonite ×24 | 222.130 |
+| T3 | 339 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Barioth: Pelliccia ×49<br>Barioth: Zanna ×20<br>Minerale di dragonite ×16 | 63.750 |
+| T4 | 421 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Barioth: Pelliccia ×103<br>Barioth: Zanna ×53<br>Barioth: Gemma ×10<br>Minerale di dragonite ×35 | 103.770 |
+| T5 | 538 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Barioth: Pelliccia ×300<br>Barioth: Zanna ×180<br>Barioth: Gemma ×40<br>Minerale di dragonite ×120 | 222.130 |
 
 ## Spira Barioth
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 65 | — | [Stamina su](../abilita/stamina-su.md) 1 | Barioth: Pelliccia ×10 | 3.050 |
 | T2 | 225 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | Barioth: Pelliccia ×18<br>Barioth: Zanna ×4 | 21.880 |
-| T3 | 339 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | Barioth: Pelliccia ×28<br>Barioth: Zanna ×11<br>Minerale di dragonite ×9 | 63.750 |
-| T4 | 421 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | Barioth: Pelliccia ×41<br>Barioth: Zanna ×21<br>Barioth: Gemma ×4<br>Minerale di dragonite ×14 | 103.770 |
-| T5 | 538 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Incessante](../abilita/incessante.md) 1 | Barioth: Pelliccia ×60<br>Barioth: Zanna ×36<br>Barioth: Gemma ×8<br>Minerale di dragonite ×24 | 222.130 |
+| T3 | 339 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | Barioth: Pelliccia ×49<br>Barioth: Zanna ×20<br>Minerale di dragonite ×16 | 63.750 |
+| T4 | 421 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | Barioth: Pelliccia ×103<br>Barioth: Zanna ×53<br>Barioth: Gemma ×10<br>Minerale di dragonite ×35 | 103.770 |
+| T5 | 538 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Incessante](../abilita/incessante.md) 1 | Barioth: Pelliccia ×300<br>Barioth: Zanna ×180<br>Barioth: Gemma ×40<br>Minerale di dragonite ×120 | 222.130 |
 
 ## Schinieri Barioth
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 65 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Barioth: Pelliccia ×10 | 3.050 |
 | T2 | 225 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Barioth: Pelliccia ×18<br>Barioth: Zanna ×4 | 21.880 |
-| T3 | 339 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Barioth: Pelliccia ×28<br>Barioth: Zanna ×11<br>Minerale di dragonite ×9 | 63.750 |
-| T4 | 421 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3 | Barioth: Pelliccia ×41<br>Barioth: Zanna ×21<br>Barioth: Gemma ×4<br>Minerale di dragonite ×14 | 103.770 |
-| T5 | 538 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Barioth: Pelliccia ×60<br>Barioth: Zanna ×36<br>Barioth: Gemma ×8<br>Minerale di dragonite ×24 | 222.130 |
+| T3 | 339 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Barioth: Pelliccia ×49<br>Barioth: Zanna ×20<br>Minerale di dragonite ×16 | 63.750 |
+| T4 | 421 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3 | Barioth: Pelliccia ×103<br>Barioth: Zanna ×53<br>Barioth: Gemma ×10<br>Minerale di dragonite ×35 | 103.770 |
+| T5 | 538 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Barioth: Pelliccia ×300<br>Barioth: Zanna ×180<br>Barioth: Gemma ×40<br>Minerale di dragonite ×120 | 222.130 |
 
 ## Vedi anche
 

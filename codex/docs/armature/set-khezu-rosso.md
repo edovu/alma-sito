@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 71 | 1 | [Evasione](../abilita/evasione.md) 1 | Khezu rosso: Fluido ×10 | 3.460 |
 | T2 | 229 | 1 | [Evasione](../abilita/evasione.md) 1 | Khezu rosso: Fluido ×18<br>Khezu rosso: Pelle ×4 | 22.560 |
-| T3 | 342 | 2 | [Evasione](../abilita/evasione.md) 2 | Khezu rosso: Fluido ×28<br>Khezu rosso: Pelle ×11<br>Minerale di dragonite ×9 | 64.880 |
-| T4 | 423 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Khezu rosso: Fluido ×41<br>Khezu rosso: Pelle ×21<br>Khezu rosso: Gemma ×4<br>Minerale di dragonite ×14 | 105.040 |
-| T5 | 539 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Khezu rosso: Fluido ×60<br>Khezu rosso: Pelle ×36<br>Khezu rosso: Gemma ×8<br>Minerale di dragonite ×24 | 223.680 |
+| T3 | 342 | 2 | [Evasione](../abilita/evasione.md) 2 | Khezu rosso: Fluido ×49<br>Khezu rosso: Pelle ×20<br>Minerale di dragonite ×16 | 64.880 |
+| T4 | 423 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Khezu rosso: Fluido ×103<br>Khezu rosso: Pelle ×53<br>Khezu rosso: Gemma ×10<br>Minerale di dragonite ×35 | 105.040 |
+| T5 | 539 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Khezu rosso: Fluido ×300<br>Khezu rosso: Pelle ×180<br>Khezu rosso: Gemma ×40<br>Minerale di dragonite ×120 | 223.680 |
 
 ## Cotta Khezu rosso
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 71 | 1 | [Adrenalina](../abilita/adrenalina.md) 1 | Khezu rosso: Fluido ×10 | 3.460 |
 | T2 | 229 | 1 | [Adrenalina](../abilita/adrenalina.md) 2 | Khezu rosso: Fluido ×18<br>Khezu rosso: Pelle ×4 | 22.560 |
-| T3 | 342 | 2 | [Adrenalina](../abilita/adrenalina.md) 2 | Khezu rosso: Fluido ×28<br>Khezu rosso: Pelle ×11<br>Minerale di dragonite ×9 | 64.880 |
-| T4 | 423 | 2 | [Adrenalina](../abilita/adrenalina.md) 2 | Khezu rosso: Fluido ×41<br>Khezu rosso: Pelle ×21<br>Khezu rosso: Gemma ×4<br>Minerale di dragonite ×14 | 105.040 |
-| T5 | 539 | 3 | [Adrenalina](../abilita/adrenalina.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | Khezu rosso: Fluido ×60<br>Khezu rosso: Pelle ×36<br>Khezu rosso: Gemma ×8<br>Minerale di dragonite ×24 | 223.680 |
+| T3 | 342 | 2 | [Adrenalina](../abilita/adrenalina.md) 2 | Khezu rosso: Fluido ×49<br>Khezu rosso: Pelle ×20<br>Minerale di dragonite ×16 | 64.880 |
+| T4 | 423 | 2 | [Adrenalina](../abilita/adrenalina.md) 2 | Khezu rosso: Fluido ×103<br>Khezu rosso: Pelle ×53<br>Khezu rosso: Gemma ×10<br>Minerale di dragonite ×35 | 105.040 |
+| T5 | 539 | 3 | [Adrenalina](../abilita/adrenalina.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | Khezu rosso: Fluido ×300<br>Khezu rosso: Pelle ×180<br>Khezu rosso: Gemma ×40<br>Minerale di dragonite ×120 | 223.680 |
 
 ## Bracciali Khezu rosso
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 71 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Khezu rosso: Fluido ×10 | 3.460 |
 | T2 | 229 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Khezu rosso: Fluido ×18<br>Khezu rosso: Pelle ×4 | 22.560 |
-| T3 | 342 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Khezu rosso: Fluido ×28<br>Khezu rosso: Pelle ×11<br>Minerale di dragonite ×9 | 64.880 |
-| T4 | 423 | 2 | [Difesa su](../abilita/difesa-su.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Khezu rosso: Fluido ×41<br>Khezu rosso: Pelle ×21<br>Khezu rosso: Gemma ×4<br>Minerale di dragonite ×14 | 105.040 |
-| T5 | 539 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Khezu rosso: Fluido ×60<br>Khezu rosso: Pelle ×36<br>Khezu rosso: Gemma ×8<br>Minerale di dragonite ×24 | 223.680 |
+| T3 | 342 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Khezu rosso: Fluido ×49<br>Khezu rosso: Pelle ×20<br>Minerale di dragonite ×16 | 64.880 |
+| T4 | 423 | 2 | [Difesa su](../abilita/difesa-su.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Khezu rosso: Fluido ×103<br>Khezu rosso: Pelle ×53<br>Khezu rosso: Gemma ×10<br>Minerale di dragonite ×35 | 105.040 |
+| T5 | 539 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Khezu rosso: Fluido ×300<br>Khezu rosso: Pelle ×180<br>Khezu rosso: Gemma ×40<br>Minerale di dragonite ×120 | 223.680 |
 
 ## Spira Khezu rosso
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 71 | — | [Vita su](../abilita/vita-su.md) 1 | Khezu rosso: Fluido ×10 | 3.460 |
 | T2 | 229 | 1 | [Vita su](../abilita/vita-su.md) 2 | Khezu rosso: Fluido ×18<br>Khezu rosso: Pelle ×4 | 22.560 |
-| T3 | 342 | 1 | [Vita su](../abilita/vita-su.md) 2 | Khezu rosso: Fluido ×28<br>Khezu rosso: Pelle ×11<br>Minerale di dragonite ×9 | 64.880 |
-| T4 | 423 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Khezu rosso: Fluido ×41<br>Khezu rosso: Pelle ×21<br>Khezu rosso: Gemma ×4<br>Minerale di dragonite ×14 | 105.040 |
-| T5 | 539 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Khezu rosso: Fluido ×60<br>Khezu rosso: Pelle ×36<br>Khezu rosso: Gemma ×8<br>Minerale di dragonite ×24 | 223.680 |
+| T3 | 342 | 1 | [Vita su](../abilita/vita-su.md) 2 | Khezu rosso: Fluido ×49<br>Khezu rosso: Pelle ×20<br>Minerale di dragonite ×16 | 64.880 |
+| T4 | 423 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Khezu rosso: Fluido ×103<br>Khezu rosso: Pelle ×53<br>Khezu rosso: Gemma ×10<br>Minerale di dragonite ×35 | 105.040 |
+| T5 | 539 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Khezu rosso: Fluido ×300<br>Khezu rosso: Pelle ×180<br>Khezu rosso: Gemma ×40<br>Minerale di dragonite ×120 | 223.680 |
 
 ## Schinieri Khezu rosso
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 71 | — | [Recupero](../abilita/recupero.md) 1 | Khezu rosso: Fluido ×10 | 3.460 |
 | T2 | 229 | 1 | [Recupero](../abilita/recupero.md) 2 | Khezu rosso: Fluido ×18<br>Khezu rosso: Pelle ×4 | 22.560 |
-| T3 | 342 | 1 | [Recupero](../abilita/recupero.md) 2 | Khezu rosso: Fluido ×28<br>Khezu rosso: Pelle ×11<br>Minerale di dragonite ×9 | 64.880 |
-| T4 | 423 | 2 | [Recupero](../abilita/recupero.md) 3 | Khezu rosso: Fluido ×41<br>Khezu rosso: Pelle ×21<br>Khezu rosso: Gemma ×4<br>Minerale di dragonite ×14 | 105.040 |
-| T5 | 539 | 2 | [Recupero](../abilita/recupero.md) 3<br>[Medicina](../abilita/medicina.md) 1 | Khezu rosso: Fluido ×60<br>Khezu rosso: Pelle ×36<br>Khezu rosso: Gemma ×8<br>Minerale di dragonite ×24 | 223.680 |
+| T3 | 342 | 1 | [Recupero](../abilita/recupero.md) 2 | Khezu rosso: Fluido ×49<br>Khezu rosso: Pelle ×20<br>Minerale di dragonite ×16 | 64.880 |
+| T4 | 423 | 2 | [Recupero](../abilita/recupero.md) 3 | Khezu rosso: Fluido ×103<br>Khezu rosso: Pelle ×53<br>Khezu rosso: Gemma ×10<br>Minerale di dragonite ×35 | 105.040 |
+| T5 | 539 | 2 | [Recupero](../abilita/recupero.md) 3<br>[Medicina](../abilita/medicina.md) 1 | Khezu rosso: Fluido ×300<br>Khezu rosso: Pelle ×180<br>Khezu rosso: Gemma ×40<br>Minerale di dragonite ×120 | 223.680 |
 
 ## Vedi anche
 

@@ -31,7 +31,7 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Essenza del Diablos | 1 | 300 | Gioiello lapislazuli ×5<br>Diablos: Coda ×25<br>Diablos: Gemma ×8 | 833.600 |
+| Gemma Essenza del Diablos | 1 | 300 | Gioiello lapislazuli ×6<br>Diablos: Coda ×28<br>Diablos: Gemma ×9 | 833.600 |
 
 La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati.
 

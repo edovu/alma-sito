@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 17 | — | [Recupero](../abilita/recupero.md) 1 | Ioprey: Scaglia ×10 | 340 |
 | T2 | 191 | — | [Recupero](../abilita/recupero.md) 2 | Ioprey: Scaglia ×18<br>Ioprey: Pelle ×4 | 16.510 |
-| T3 | 315 | 1 | [Recupero](../abilita/recupero.md) 2 | Ioprey: Scaglia ×28<br>Ioprey: Pelle ×11<br>Minerale di ferro ×9 | 54.770 |
-| T4 | 404 | 1 | [Recupero](../abilita/recupero.md) 3 | Ioprey: Scaglia ×41<br>Ioprey: Pelle ×21<br>Ioprey: Sacca velenosa ×4<br>Minerale di ferro ×14 | 93.510 |
-| T5 | 531 | 1 | [Recupero](../abilita/recupero.md) 3 | Ioprey: Scaglia ×60<br>Ioprey: Pelle ×36<br>Ioprey: Sacca velenosa ×8<br>Minerale di ferro ×24 | 209.560 |
+| T3 | 315 | 1 | [Recupero](../abilita/recupero.md) 2 | Ioprey: Scaglia ×49<br>Ioprey: Pelle ×20<br>Minerale di ferro ×16 | 54.770 |
+| T4 | 404 | 1 | [Recupero](../abilita/recupero.md) 3 | Ioprey: Scaglia ×103<br>Ioprey: Pelle ×53<br>Ioprey: Sacca velenosa ×10<br>Minerale di ferro ×35 | 93.510 |
+| T5 | 531 | 1 | [Recupero](../abilita/recupero.md) 3 | Ioprey: Scaglia ×300<br>Ioprey: Pelle ×180<br>Ioprey: Sacca velenosa ×40<br>Minerale di ferro ×120 | 209.560 |
 
 ## Vedi anche
 

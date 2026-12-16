@@ -28,6 +28,7 @@ Il **Lunastra** è il mostro di **grado 90** su 100 della caccia. Al primo ciclo
 ## Armi che usano i suoi materiali
 
 - **Ramo Fuoco:** [Spadone](../armi/spadone.md#fuoco), [Spada e scudo](../armi/spada-e-scudo.md#fuoco), [Duals (Doppie lame)](../armi/duals.md#fuoco), [Martello](../armi/martello.md#fuoco), [Corno da caccia](../armi/corno-da-caccia.md#fuoco), [Lancia](../armi/lancia.md#fuoco), [Spada lunga](../armi/spada-lunga.md#fuoco), [Falcione](../armi/falcione.md#fuoco), [Lama caricata](../armi/lama-caricata.md#fuoco), [Spadascia](../armi/spadascia.md#fuoco), [Lancia-fucile](../armi/lancia-fucile.md#fuoco), [Balestra leggera](../armi/balestra-leggera.md#fuoco), [Balestra pesante](../armi/balestra-pesante.md#fuoco), [Arco](../armi/arco.md#fuoco), [Tonfa](../armi/tonfa.md#fuoco)
+- **Ramo Ghiaccio:** [Spadone](../armi/spadone.md#ghiaccio), [Spada e scudo](../armi/spada-e-scudo.md#ghiaccio), [Duals (Doppie lame)](../armi/duals.md#ghiaccio), [Martello](../armi/martello.md#ghiaccio), [Corno da caccia](../armi/corno-da-caccia.md#ghiaccio), [Lancia](../armi/lancia.md#ghiaccio), [Spada lunga](../armi/spada-lunga.md#ghiaccio), [Falcione](../armi/falcione.md#ghiaccio), [Lama caricata](../armi/lama-caricata.md#ghiaccio), [Spadascia](../armi/spadascia.md#ghiaccio), [Lancia-fucile](../armi/lancia-fucile.md#ghiaccio), [Balestra leggera](../armi/balestra-leggera.md#ghiaccio), [Balestra pesante](../armi/balestra-pesante.md#ghiaccio), [Arco](../armi/arco.md#ghiaccio), [Tonfa](../armi/tonfa.md#ghiaccio)
 
 ## Armature
 

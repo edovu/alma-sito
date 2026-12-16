@@ -52,7 +52,7 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Ricerca dello status I | 1 | 60 | Gioiello suiko ×3<br>Khezu: Fluido ×15 | 20.200 |
+| Gemma Ricerca dello status I | 1 | 60 | Gioiello suiko ×4<br>Khezu: Fluido ×17 | 20.200 |
 
 ### Abilità combinate
 

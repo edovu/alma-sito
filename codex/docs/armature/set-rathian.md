@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 45 | — | [Medicina](../abilita/medicina.md) 1 | Rathian: Scaglia ×10 | 1.720 |
 | T2 | 211 | 1 | [Medicina](../abilita/medicina.md) 1 | Rathian: Scaglia ×18<br>Rathian: Punta ×4 | 19.530 |
-| T3 | 329 | 1 | [Medicina](../abilita/medicina.md) 2 | Rathian: Scaglia ×28<br>Rathian: Punta ×11<br>Minerale di machalite ×9 | 59.860 |
-| T4 | 414 | 2 | [Medicina](../abilita/medicina.md) 2 | Rathian: Scaglia ×41<br>Rathian: Punta ×21<br>Rathian: Gemma ×4<br>Minerale di machalite ×14 | 99.340 |
-| T5 | 535 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Rathian: Scaglia ×60<br>Rathian: Punta ×36<br>Rathian: Gemma ×8<br>Minerale di machalite ×24 | 216.720 |
+| T3 | 329 | 1 | [Medicina](../abilita/medicina.md) 2 | Rathian: Scaglia ×49<br>Rathian: Punta ×20<br>Minerale di machalite ×16 | 59.860 |
+| T4 | 414 | 2 | [Medicina](../abilita/medicina.md) 2 | Rathian: Scaglia ×103<br>Rathian: Punta ×53<br>Rathian: Gemma ×10<br>Minerale di machalite ×35 | 99.340 |
+| T5 | 535 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Rathian: Scaglia ×300<br>Rathian: Punta ×180<br>Rathian: Gemma ×40<br>Minerale di machalite ×120 | 216.720 |
 
 ## Cotta Rathian
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 45 | 1 | [Vita su](../abilita/vita-su.md) 1 | Rathian: Scaglia ×10 | 1.720 |
 | T2 | 211 | 1 | [Vita su](../abilita/vita-su.md) 2 | Rathian: Scaglia ×18<br>Rathian: Punta ×4 | 19.530 |
-| T3 | 329 | 1 | [Vita su](../abilita/vita-su.md) 2 | Rathian: Scaglia ×28<br>Rathian: Punta ×11<br>Minerale di machalite ×9 | 59.860 |
-| T4 | 414 | 2 | [Vita su](../abilita/vita-su.md) 2 | Rathian: Scaglia ×41<br>Rathian: Punta ×21<br>Rathian: Gemma ×4<br>Minerale di machalite ×14 | 99.340 |
-| T5 | 535 | 2 | [Vita su](../abilita/vita-su.md) 3 | Rathian: Scaglia ×60<br>Rathian: Punta ×36<br>Rathian: Gemma ×8<br>Minerale di machalite ×24 | 216.720 |
+| T3 | 329 | 1 | [Vita su](../abilita/vita-su.md) 2 | Rathian: Scaglia ×49<br>Rathian: Punta ×20<br>Minerale di machalite ×16 | 59.860 |
+| T4 | 414 | 2 | [Vita su](../abilita/vita-su.md) 2 | Rathian: Scaglia ×103<br>Rathian: Punta ×53<br>Rathian: Gemma ×10<br>Minerale di machalite ×35 | 99.340 |
+| T5 | 535 | 2 | [Vita su](../abilita/vita-su.md) 3 | Rathian: Scaglia ×300<br>Rathian: Punta ×180<br>Rathian: Gemma ×40<br>Minerale di machalite ×120 | 216.720 |
 
 ## Bracciali Rathian
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 45 | — | [Difesa su](../abilita/difesa-su.md) 1 | Rathian: Scaglia ×10 | 1.720 |
 | T2 | 211 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Rathian: Scaglia ×18<br>Rathian: Punta ×4 | 19.530 |
-| T3 | 329 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Rathian: Scaglia ×28<br>Rathian: Punta ×11<br>Minerale di machalite ×9 | 59.860 |
-| T4 | 414 | 1 | [Difesa su](../abilita/difesa-su.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Rathian: Scaglia ×41<br>Rathian: Punta ×21<br>Rathian: Gemma ×4<br>Minerale di machalite ×14 | 99.340 |
-| T5 | 535 | 2 | [Difesa su](../abilita/difesa-su.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Rathian: Scaglia ×60<br>Rathian: Punta ×36<br>Rathian: Gemma ×8<br>Minerale di machalite ×24 | 216.720 |
+| T3 | 329 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Rathian: Scaglia ×49<br>Rathian: Punta ×20<br>Minerale di machalite ×16 | 59.860 |
+| T4 | 414 | 1 | [Difesa su](../abilita/difesa-su.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Rathian: Scaglia ×103<br>Rathian: Punta ×53<br>Rathian: Gemma ×10<br>Minerale di machalite ×35 | 99.340 |
+| T5 | 535 | 2 | [Difesa su](../abilita/difesa-su.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Rathian: Scaglia ×300<br>Rathian: Punta ×180<br>Rathian: Gemma ×40<br>Minerale di machalite ×120 | 216.720 |
 
 ## Spira Rathian
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 45 | — | [Status up](../abilita/status-up.md) 1 | Rathian: Scaglia ×10 | 1.720 |
 | T2 | 211 | — | [Status up](../abilita/status-up.md) 2 | Rathian: Scaglia ×18<br>Rathian: Punta ×4 | 19.530 |
-| T3 | 329 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Rathian: Scaglia ×28<br>Rathian: Punta ×11<br>Minerale di machalite ×9 | 59.860 |
-| T4 | 414 | 1 | [Status up](../abilita/status-up.md) 3 | Rathian: Scaglia ×41<br>Rathian: Punta ×21<br>Rathian: Gemma ×4<br>Minerale di machalite ×14 | 99.340 |
-| T5 | 535 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Rathian: Scaglia ×60<br>Rathian: Punta ×36<br>Rathian: Gemma ×8<br>Minerale di machalite ×24 | 216.720 |
+| T3 | 329 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Rathian: Scaglia ×49<br>Rathian: Punta ×20<br>Minerale di machalite ×16 | 59.860 |
+| T4 | 414 | 1 | [Status up](../abilita/status-up.md) 3 | Rathian: Scaglia ×103<br>Rathian: Punta ×53<br>Rathian: Gemma ×10<br>Minerale di machalite ×35 | 99.340 |
+| T5 | 535 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Rathian: Scaglia ×300<br>Rathian: Punta ×180<br>Rathian: Gemma ×40<br>Minerale di machalite ×120 | 216.720 |
 
 ## Schinieri Rathian
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 45 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Rathian: Scaglia ×10 | 1.720 |
 | T2 | 211 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Rathian: Scaglia ×18<br>Rathian: Punta ×4 | 19.530 |
-| T3 | 329 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Adrenalina](../abilita/adrenalina.md) 1 | Rathian: Scaglia ×28<br>Rathian: Punta ×11<br>Minerale di machalite ×9 | 59.860 |
-| T4 | 414 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Adrenalina](../abilita/adrenalina.md) 1 | Rathian: Scaglia ×41<br>Rathian: Punta ×21<br>Rathian: Gemma ×4<br>Minerale di machalite ×14 | 99.340 |
-| T5 | 535 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Adrenalina](../abilita/adrenalina.md) 1 | Rathian: Scaglia ×60<br>Rathian: Punta ×36<br>Rathian: Gemma ×8<br>Minerale di machalite ×24 | 216.720 |
+| T3 | 329 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Adrenalina](../abilita/adrenalina.md) 1 | Rathian: Scaglia ×49<br>Rathian: Punta ×20<br>Minerale di machalite ×16 | 59.860 |
+| T4 | 414 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Adrenalina](../abilita/adrenalina.md) 1 | Rathian: Scaglia ×103<br>Rathian: Punta ×53<br>Rathian: Gemma ×10<br>Minerale di machalite ×35 | 99.340 |
+| T5 | 535 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Adrenalina](../abilita/adrenalina.md) 1 | Rathian: Scaglia ×300<br>Rathian: Punta ×180<br>Rathian: Gemma ×40<br>Minerale di machalite ×120 | 216.720 |
 
 ## Vedi anche
 

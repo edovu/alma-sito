@@ -31,7 +31,7 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Essenza del Mizutsune | 1 | 300 | Gioiello lapislazuli ×5<br>Mizutsune: Scaglia ×25<br>Mizutsune: Gemma ×8 | 833.600 |
+| Gemma Essenza del Mizutsune | 1 | 300 | Gioiello lapislazuli ×6<br>Mizutsune: Scaglia ×28<br>Mizutsune: Gemma ×9 | 833.600 |
 
 La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati.
 

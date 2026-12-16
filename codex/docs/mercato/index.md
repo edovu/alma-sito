@@ -36,7 +36,7 @@ I gioielli servono al Fabbro per [gemme](../gemme/index.md) e [talismani](../tal
 
 ### Ticket mostri
 
-Con i [ticket mostri](../oggetti/gioielli-box-ticket.md#ticket-mostri) si posta una missione su un mostro a scelta del loro gruppo di 20, fino al record della Gilda. Prezzo fisso, dal livello 1, al massimo **3 al giorno per tipo** e solo se ne hai **meno di 5** (non si supera quota 5).
+Con i [ticket mostri](../oggetti/gioielli-box-ticket.md#ticket-mostri) si posta una missione su un mostro a scelta del loro gruppo di 20, fino al record della Gilda. Prezzo fisso, dal livello 1, al massimo **2 al giorno per tipo** e solo se ne hai **meno di 5** (non si supera quota 5).
 
 | Ticket | Al giorno | Prezzo |
 |---|---|---|
@@ -45,6 +45,10 @@ Con i [ticket mostri](../oggetti/gioielli-box-ticket.md#ticket-mostri) si posta 
 | Ticket mostri 41-60 | 2 | 50.000 zenny |
 | Ticket mostri 61-80 | 2 | 75.000 zenny |
 | Ticket mostri 81-100 | 2 | 100.000 zenny |
+
+### Ticket esperienza
+
+Il **Ticket esperienza** costa **200.000 zenny**, se ne compra **uno al giorno** e solo **sotto il livello 120**. Si usa appena comprato: dà subito **+20.000 esperienza**, senza i limiti dell'esperienza dei mostri (serve a chi è rimasto indietro), e lo annuncia in chat a tutti.
 
 ## Vendere
 
