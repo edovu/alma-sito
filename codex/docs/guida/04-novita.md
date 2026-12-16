@@ -18,7 +18,7 @@ Le note delle ultime versioni del bot, dalla più recente.
 ### Armi
 
 - Ogni classe ha un **effetto sul critico** e combo nuove
-- Danno: Osso/Ferro/Brutale **+10%**, Status **+20%**, elementali **+40%**
+- Danno: Osso/Ferro/Brutale **+10%**, Status **+20%**, elementali **+40%**, Fiamma un altro **+20%**
 - **Fulmine/Marea** da Ferro VI, **Fiamma/Gelo** da Brutale VI, **Status/Drago** da Osso VI; **Fatalis** da ogni VI elementale
 - Armi, armature e gemme alte chiedono **più materiali**
 
@@ -26,6 +26,8 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 - Nuove **Schivata critica**, **Evasione potente**, **Evasione assoluta**
 - Rivisti Compensazione, Incessante, Attacco forte, Furia, Rajang, Fatalis
+- **Affinità negativa**: può fare un **colpo debole** (x0,8)
+- **Peso piuma** +20% per slot vuoto; rimosso l'olio resistenza dal manichino
 
 ### Oggetti
 

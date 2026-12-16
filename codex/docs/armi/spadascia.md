@@ -109,16 +109,16 @@ Giro di **6 colpi**, ognuno ×1,4: applica una fiala, poi si trasforma in spada.
 
 ## Fuoco
 
-*Elementale: attacco più alto (×1,10).* Si sblocca dal ramo Brutale.
+*Elementale: attacco più alto (+20% sugli altri rami elementali).* Si sblocca dal ramo Brutale.
 
 | Arma | Attacco | Affinità | Critico | Slot | Status | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|
-| Spadascia Fiamma I | +139% | — | — | — | — | Rathalos azzurro: Gemma ×21<br>Uragaan: Mento ×42<br>Gravios nero: Midollo ×42 | 53.066 | Spadascia Brutale VI |
-| Spadascia Fiamma II | +183% | — | — | — | — | Brachydios: Melma ×105<br>Brachydios: Scaglia ×210<br>Minerale di eltalite ×56 | 114.344 | Spadascia Fiamma I |
-| Spadascia Fiamma III | +234% | — | — | — | — | Rathian dorata: Ala ×249<br>Rathian dorata: Scaglia ×494<br>Minerale di allfire ×112 | 185.973 | Spadascia Fiamma II |
-| Spadascia Fiamma IV | +295% | — | — | — | — | Rathalos argentato: Corazza ×403<br>Rathalos argentato: Scaglia ×805<br>Minerale di ultimas ×193 | 265.715 | Spadascia Fiamma III |
-| Spadascia Fiamma V | +404% | — | — | — | — | Akantor: Gemma ×606<br>Akantor: Mascella ×1.211<br>Cristallo dell'aurora ×312 | 352.266 | Spadascia Fiamma IV |
-| Spadascia Fiamma VI | +535% | — | — | — | — | Lunastra: Gemma ×858<br>Lunastra: Criniera ×1.715<br>Ticket sfida V ×1 | 444.751 | Spadascia Fiamma V |
+| Spadascia Fiamma I | +187% | — | — | — | — | Rathalos azzurro: Gemma ×21<br>Uragaan: Mento ×42<br>Gravios nero: Midollo ×42 | 53.066 | Spadascia Brutale VI |
+| Spadascia Fiamma II | +239% | — | — | — | — | Brachydios: Melma ×105<br>Brachydios: Scaglia ×210<br>Minerale di eltalite ×56 | 114.344 | Spadascia Fiamma I |
+| Spadascia Fiamma III | +301% | — | — | — | — | Rathian dorata: Ala ×249<br>Rathian dorata: Scaglia ×494<br>Minerale di allfire ×112 | 185.973 | Spadascia Fiamma II |
+| Spadascia Fiamma IV | +374% | — | — | — | — | Rathalos argentato: Corazza ×403<br>Rathalos argentato: Scaglia ×805<br>Minerale di ultimas ×193 | 265.715 | Spadascia Fiamma III |
+| Spadascia Fiamma V | +505% | — | — | — | — | Akantor: Gemma ×606<br>Akantor: Mascella ×1.211<br>Cristallo dell'aurora ×312 | 352.266 | Spadascia Fiamma IV |
+| Spadascia Fiamma VI | +662% | — | — | — | — | Lunastra: Gemma ×858<br>Lunastra: Criniera ×1.715<br>Ticket sfida V ×1 | 444.751 | Spadascia Fiamma V |
 
 ## Ghiaccio
 
@@ -148,15 +148,15 @@ Giro di **6 colpi**, ognuno ×1,4: applica una fiala, poi si trasforma in spada.
 
 ## Finale
 
-*Fatalis: la più forte, molto costosa; si crea da un qualunque VI elementale.* Si sblocca dal ramo Drago VI (o Tuono, Acqua, Fuoco, Ghiaccio VI).
+*Fatalis: la più forte, molto costosa; si crea da un qualunque VI elementale; il grado I fa almeno il 5% in più del VI elementale più forte.* Si sblocca dal ramo Drago VI (o Tuono, Acqua, Fuoco, Ghiaccio VI).
 
 | Arma | Attacco | Affinità | Critico | Slot | Status | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|
-| Spadascia Fatalis I | +567% | +20% | +10% | — | — | Fatalis: Gemma ×384<br>Fatalis: Occhio ×768<br>Cristallo dell'aurora ×168 | 546.898 | Spadascia Drago VI<br>o Spadascia Fulmine VI<br>o Spadascia Marea VI<br>o Spadascia Fiamma VI<br>o Spadascia Gelo VI |
-| Spadascia Fatalis II | +596% | +20% | +10% | — | — | Fatalis: Gemma ×612<br>Fatalis: Occhio ×1.224<br>Cristallo eterno ×288 | 573.268 | Spadascia Fatalis I |
-| Spadascia Fatalis III | +628% | +20% | +10% | — | — | Fatalis cremisi: Gemma ×954<br>Fatalis cremisi: Corno ×1.902<br>Cristallo eterno ×462 | 599.958 | Spadascia Fatalis II |
-| Spadascia Fatalis IV | +660% | +20% | +10% | — | — | Fatalis cremisi: Gemma ×1.242<br>Fatalis cremisi: Corno ×2.484<br>Cristallo eterno ×618 | 626.959 | Spadascia Fatalis III |
-| Spadascia Fatalis V | +694% | +20% | +10% | — | — | Fatalis bianco: Gemma ×1.644<br>Fatalis bianco: Mantello ×3.288<br>Cristallo eterno ×816 | 654.265 | Spadascia Fatalis IV |
-| Spadascia Fatalis VI | +730% | +20% | +10% | — | — | Fatalis bianco: Gemma ×1.998<br>Fatalis bianco: Mantello ×3.990<br>Ticket sfida V ×1 | 681.869 | Spadascia Fatalis V |
+| Spadascia Fatalis I | +700% | +20% | +10% | — | — | Fatalis: Gemma ×384<br>Fatalis: Occhio ×768<br>Cristallo dell'aurora ×168 | 546.898 | Spadascia Drago VI<br>o Spadascia Fulmine VI<br>o Spadascia Marea VI<br>o Spadascia Fiamma VI<br>o Spadascia Gelo VI |
+| Spadascia Fatalis II | +736% | +20% | +10% | — | — | Fatalis: Gemma ×612<br>Fatalis: Occhio ×1.224<br>Cristallo eterno ×288 | 573.268 | Spadascia Fatalis I |
+| Spadascia Fatalis III | +773% | +20% | +10% | — | — | Fatalis cremisi: Gemma ×954<br>Fatalis cremisi: Corno ×1.902<br>Cristallo eterno ×462 | 599.958 | Spadascia Fatalis II |
+| Spadascia Fatalis IV | +812% | +20% | +10% | — | — | Fatalis cremisi: Gemma ×1.242<br>Fatalis cremisi: Corno ×2.484<br>Cristallo eterno ×618 | 626.959 | Spadascia Fatalis III |
+| Spadascia Fatalis V | +853% | +20% | +10% | — | — | Fatalis bianco: Gemma ×1.644<br>Fatalis bianco: Mantello ×3.288<br>Cristallo eterno ×816 | 654.265 | Spadascia Fatalis IV |
+| Spadascia Fatalis VI | +895% | +20% | +10% | — | — | Fatalis bianco: Gemma ×1.998<br>Fatalis bianco: Mantello ×3.990<br>Ticket sfida V ×1 | 681.869 | Spadascia Fatalis V |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -43,10 +43,10 @@ Tutte le classi hanno gli stessi rami. Si parte dal ramo Iniziale e, arrivati a 
 | Tuono | Fulmine | elementale: più affinità (+5) e critico (+0,1) | — | Fattoria | Grande Insetto Tuono, Khezu, Kirin, Astalos, Zinogre, Khezu rosso, Rajang furioso |
 | Status | Status | attacco più basso; avvelena sempre il mostro al primo colpo del giocatore, poi la % (10-20) vale per paralisi e sonno | 10% / 12% / 14% / 16% / 18% / 20% | Iniziale | Iodrome, Gypceros, Nerscylla, Malfestio, Chameleos, Najarala |
 | Acqua | Marea | elementale: critico più alto (+0,2) | — | Fattoria | Ceanataur, Daimyo Hermitaur, Ludroth Reale, Gobul, Mizutsune, Plesioth verde, Amatsu |
-| Fuoco | Fiamma | elementale: attacco più alto (×1,10) | — | Brutale | Rathalos azzurro, Uragaan, Gravios nero, Brachydios, Rathian dorata, Rathalos argentato, Akantor, Lunastra |
+| Fuoco | Fiamma | elementale: attacco più alto (+20% sugli altri rami elementali) | — | Brutale | Rathalos azzurro, Uragaan, Gravios nero, Brachydios, Rathian dorata, Rathalos argentato, Akantor, Lunastra |
 | Ghiaccio | Gelo | elementale: affinità più alta (+10) | — | Brutale | Gammoth, Blangonga rame, Kushala Daora ruggine, Akantor, Lunastra, Ukanlos, Shagaru Magala |
 | Drago | Drago | elementale: attacco e affinità più bassi, slot gemma 1-3 | — | Iniziale | Chameleos, Gore Magala, Valstrax, Deviljho, Alatreon, Lao-Shan Lung, Shen Gaoren |
-| Finale | Fatalis | Fatalis: la più forte, molto costosa; si crea da un qualunque VI elementale | — | Drago VI (o Tuono, Acqua, Fuoco, Ghiaccio VI) | Fatalis, Fatalis cremisi, Fatalis bianco |
+| Finale | Fatalis | Fatalis: la più forte, molto costosa; si crea da un qualunque VI elementale; il grado I fa almeno il 5% in più del VI elementale più forte | — | Drago VI (o Tuono, Acqua, Fuoco, Ghiaccio VI) | Fatalis, Fatalis cremisi, Fatalis bianco |
 
 ## Le voci di un'arma
 

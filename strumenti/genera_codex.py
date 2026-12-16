@@ -1369,7 +1369,7 @@ Dal profilo, il bottone **Gestisci equipaggiamento** apre il menu per cambiare a
 |---|---|
 | **Attacco** | dal livello (vedi la [tabella dei livelli](livelli.md)); in caccia si moltiplica per l'[arma](../armi/index.md) e per le abilità d'attacco |
 | **Affinità** | probabilità di colpo critico: affinità dell'arma più abilità come {ab_link(3)} |
-| **Critico** | quanto vale un colpo critico: ×1,2 con le armi base, di più con le armi che hanno un critico migliore e con {ab_link(2)}; con affinità negativa i colpi \"critici\" diventano più deboli |
+| **Critico** | quanto vale un colpo critico: ×1,2 con le armi base, di più con le armi che hanno un critico migliore e con {ab_link(2)}; con affinità negativa non ci sono critici ma *colpi deboli* (×0,8) |
 | **Vita** | 100 + 20 × livello, aumentata da {ab_link(46)} |
 | **Stamina** | il numero di attacchi per ogni mostro: 3 al livello 1, poi sale fino a 20 al livello {MAXLV}; aumentata da {ab_link(62)} (sempre almeno +1) |
 | **Difesa** | la somma della difesa dei pezzi di [armatura](../armature/index.md), aumentata da {ab_link(47)}; si sottrae all'attacco del mostro quando contrattacca |
@@ -1445,7 +1445,7 @@ write("equipaggiamento/index.md", "\n".join([
 
 # ---------------------------------------------------------------- glossario + tooltip
 GLOSSARIO = {  # termine: (definizione, link dalla cartella docs)
-    "Affinità": ("probabilità in % che un colpo sia critico; può essere negativa (vedi Critico)", "guida/03-stati-e-danni.md#come-si-calcola-un-colpo"),
+    "Affinità": ("probabilità in % che un colpo sia critico; se è negativa è la probabilità di un colpo debole (×0,8)", "guida/03-stati-e-danni.md#come-si-calcola-un-colpo"),
     "Box di gilda": ("scatola con ticket mostri, oggetti delle spedizioni e a volte un talismano; si apre con `/apri box`", "oggetti/gioielli-box-ticket.md#box-di-gilda"),
     "Caccia": ("il mostro di turno nel canale: tutti lo attaccano insieme finché muore o scappa", "guida/01-come-si-gioca.md"),
     "Ciclo": ("dopo il mostro 100 la caccia passa al ciclo successivo e riparte dal mostro 1, più forte e con bottino migliore (fino al ciclo 10, che poi si ripete)", "mostri/index.md"),

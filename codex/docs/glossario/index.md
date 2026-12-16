@@ -4,7 +4,7 @@ I termini del gioco in ordine alfabetico: clicca un termine per la pagina che lo
 
 | Termine | Significato |
 |---|---|
-| [**Affinità**](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo) | Probabilità in % che un colpo sia critico; può essere negativa (vedi Critico). |
+| [**Affinità**](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo) | Probabilità in % che un colpo sia critico; se è negativa è la probabilità di un colpo debole (×0,8). |
 | [**Box di gilda**](../oggetti/gioielli-box-ticket.md#box-di-gilda) | Scatola con ticket mostri, oggetti delle spedizioni e a volte un talismano; si apre con `/apri box`. |
 | [**Caccia**](../guida/01-come-si-gioca.md) | Il mostro di turno nel canale: tutti lo attaccano insieme finché muore o scappa. |
 | [**Ciclo**](../mostri/index.md) | Dopo il mostro 100 la caccia passa al ciclo successivo e riparte dal mostro 1, più forte e con bottino migliore (fino al ciclo 10, che poi si ripete). |

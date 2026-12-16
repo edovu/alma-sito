@@ -20,7 +20,7 @@ Dal profilo, il bottone **Gestisci equipaggiamento** apre il menu per cambiare a
 |---|---|
 | **Attacco** | dal livello (vedi la [tabella dei livelli](livelli.md)); in caccia si moltiplica per l'[arma](../armi/index.md) e per le abilità d'attacco |
 | **Affinità** | probabilità di colpo critico: affinità dell'arma più abilità come [Occhio critico](../abilita/occhio-critico.md) |
-| **Critico** | quanto vale un colpo critico: ×1,2 con le armi base, di più con le armi che hanno un critico migliore e con [Bonus critico](../abilita/bonus-critico.md); con affinità negativa i colpi "critici" diventano più deboli |
+| **Critico** | quanto vale un colpo critico: ×1,2 con le armi base, di più con le armi che hanno un critico migliore e con [Bonus critico](../abilita/bonus-critico.md); con affinità negativa non ci sono critici ma *colpi deboli* (×0,8) |
 | **Vita** | 100 + 20 × livello, aumentata da [Vita su](../abilita/vita-su.md) |
 | **Stamina** | il numero di attacchi per ogni mostro: 3 al livello 1, poi sale fino a 20 al livello 500; aumentata da [Stamina su](../abilita/stamina-su.md) (sempre almeno +1) |
 | **Difesa** | la somma della difesa dei pezzi di [armatura](../armature/index.md), aumentata da [Difesa su](../abilita/difesa-su.md); si sottrae all'attacco del mostro quando contrattacca |

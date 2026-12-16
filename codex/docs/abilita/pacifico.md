@@ -18,11 +18,11 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | chance di critico −10 |
-| 2 | chance di critico −15 |
-| 3 | chance di critico −20 |
-| 4 | chance di critico −25 |
-| 5 | chance di critico −30 |
+| 1 | affinità −10 (se diventa negativa: colpo debole ×0,8, con probabilità pari all'affinità senza segno) |
+| 2 | affinità −15 (se diventa negativa: colpo debole ×0,8, con probabilità pari all'affinità senza segno) |
+| 3 | affinità −20 (se diventa negativa: colpo debole ×0,8, con probabilità pari all'affinità senza segno) |
+| 4 | affinità −25 (se diventa negativa: colpo debole ×0,8, con probabilità pari all'affinità senza segno) |
+| 5 | affinità −30 (se diventa negativa: colpo debole ×0,8, con probabilità pari all'affinità senza segno) |
 
 ## Dove si trova
 

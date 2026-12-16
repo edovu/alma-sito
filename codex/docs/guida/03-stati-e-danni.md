@@ -14,9 +14,9 @@ Ogni attacco passa da questi passaggi, in quest'ordine:
    Attacco forte aggiunge 100 × il suo valore (1,30 / 1,35 / 1,50) per ogni 100 livelli completi: al livello 190 con Attacco forte 3, 286 + 150 = 436.
 2. **× l'arma**: il moltiplicatore d'attacco dell'[arma](../armi/index.md). Con [Compensazione](../abilita/compensazione.md) questo danno base si moltiplica per ×1,7. Dopo una schivata, [Evasione potente](../abilita/evasione-potente.md) aggiunge +5/10%.
 3. **× la combo dell'arma**: ogni classe ha la sua sequenza di colpi (vedi la pagina di ogni arma), più [Giocoliere](../abilita/giocoliere.md).
-4. **Difesa del mostro**: viene ridotta dagli stati (fatica, olio resistenza, ryuki), dalla Lancia e da [Attacco perforante](../abilita/attacco-perforante.md). Se la difesa è ridotta, valgono anche [Indebolito](../abilita/indebolito.md) e [Punto debole](../abilita/punto-debole.md).
+4. **Difesa del mostro**: viene ridotta dagli stati (fatica, ryuki), dalla Lancia e da [Attacco perforante](../abilita/attacco-perforante.md). Se la difesa è ridotta, valgono anche [Indebolito](../abilita/indebolito.md) e [Punto debole](../abilita/punto-debole.md).
 5. **[Incessante](../abilita/incessante.md)**: bonus che cresce con i colpi sul mostro attuale.
-6. **Critico**: la probabilità è l'affinità (arma + abilità + bonus). Se esce, il danno si moltiplica per il **moltiplicatore del critico**: ×1,2 di base (×1,5 con la Spada e scudo), più quello dell'arma, di [Bonus critico](../abilita/bonus-critico.md) e, dopo una schivata, di [Schivata critica](../abilita/schivata-critica.md) (+0,1). Ogni classe d'arma ha anche un **effetto sul critico** (vedi la pagina di ogni arma: KO, status, cariche, difesa ignorata...). Con [Compensazione](../abilita/compensazione.md) il moltiplicatore è sempre ×1: il critico esce, ma non fa danni in più. Con affinità negativa il "critico" vale ×0,8, cioè indebolisce il colpo.
+6. **Critico**: la probabilità è l'affinità (arma + abilità + bonus). Se esce, il danno si moltiplica per il **moltiplicatore del critico**: ×1,2 di base (×1,5 con la Spada e scudo), più quello dell'arma, di [Bonus critico](../abilita/bonus-critico.md) e, dopo una schivata, di [Schivata critica](../abilita/schivata-critica.md) (+0,1). Ogni classe d'arma ha anche un **effetto sul critico** (vedi la pagina di ogni arma: KO, status, cariche, difesa ignorata...). Con [Compensazione](../abilita/compensazione.md) il moltiplicatore è sempre ×1: il critico esce, ma non fa danni in più. Con **affinità negativa** non ci sono critici: con probabilità pari all'affinità (senza segno, per esempio −20% → 20%) il colpo è un **colpo debole** e il danno fa ×0,8. Non succede con Compensazione né con [Conversione critica](../abilita/conversione-critica.md); [Colpo fortunato](../abilita/colpo-fortunato.md) ne fa uscire meno, [Maledizione](../abilita/maledizione.md) di più.
 7. **− difesa del mostro** (il colpo fa sempre almeno 1 danno).
 8. **[Scherma](../abilita/scherma.md)**: +% sul danno rimasto. Poi ogni danno varia un poco a caso, da ×0,98 a ×1,02.
 9. **Bonus della squadra e stati**: il bonus d'attacco del Corno da caccia, il KO e il sonno (vedi sotto).
@@ -42,7 +42,6 @@ Uno stato già attivo non si riapplica (il sanguinamento invece si accumula).
 | **Sonno** | il prossimo colpo fa danno **×2**, poi il mostro si sveglia; non contrattacca | 1 attacco |
 | **Esplosione** | ogni **3 colpi d'esplosione** scatta un'esplosione: **3%** della vita massima del mostro come danno fisso (niente difesa né critico) | subito |
 | **Ryuki** (Tonfa) | difesa del mostro −10% | fino alla fine del mostro |
-| **Olio resistenza** | difesa del mostro −10% (solo sul [Manichino](02-comandi.md)) | 3 attacchi |
 
 - Gli attacchi che contano sono quelli di **tutti** i cacciatori, non solo di chi ha applicato lo stato.
 - **Soglia di tolleranza** (paralisi, KO, fatica, sonno, esplosione): la prima volta lo stato entra subito; dopo, il mostro resiste: per riapplicarlo servono **3 colpi** che lo infliggono, poi **6**, poi **12**, e così via (il doppio ogni volta). Nel registro compare "Il mostro resiste: paralisi 1/3". I colpi mentre lo stato è attivo non contano.
@@ -64,7 +63,6 @@ Sotto la barra della vita del mostro compaiono gli stati attivi, in breve:
 | Stn N | affaticato, per altri N attacchi |
 | Vln | avvelenato |
 | Bld N | sanguina, con N stack |
-| Res | olio resistenza |
 | Ryu | ryuki |
 | Svr | parte recisa |
 | Brk | testa rotta |

@@ -19,7 +19,7 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | attacco ×(1 + 0,3 per ogni pezzo di armatura mancante) |
+| 1 | attacco ×(1 + 0,2 per ogni pezzo di armatura mancante) |
 
 ## Dove si trova
 

@@ -34,7 +34,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 |---|---|
 | `/missione ticket [mostro] [ciclo]` | Anche dal bottone 🎟️ **Posta una missione** della Bacheca. Usa un ticket mostri per postare una missione su un mostro del suo grado (**mostro** = il numero del mostro), accanto alla caccia normale (vedi [Le missioni](01-come-si-gioca.md#le-missioni)). |
 | `/avvisa azione [mostro]` | Ricevi un ping quando compare il mostro che scegli. Azioni: `Aggiungi`, `Rimuovi`, `Lista`. |
-| `/dummy` | Il **Manichino**: allenamento con lo stesso calcolo dei danni della caccia, ma senza esperienza, zenny, materiali né statistiche. Puoi impostare difesa, vita, minuti alla fuga e stati (Paralisi, Sonno, Fiala Fatica, Olio Resistenza, KO, Buff del Corno). Mostra ultimo colpo, numero di colpi, danno totale e medio. |
+| `/dummy` | Il **Manichino**: allenamento con lo stesso calcolo dei danni della caccia, ma senza esperienza, zenny, materiali né statistiche. Puoi impostare difesa, vita, minuti alla fuga e stati (Paralisi, Sonno, Fiala Fatica, KO, Buff del Corno). Mostra ultimo colpo, numero di colpi, danno totale e medio. |
 | `/record` | Il mostro più avanti (ciclo e numero) mai raggiunto dalla Gilda. |
 
 ## Spedizioni
