@@ -14,6 +14,7 @@ Le note delle ultime versioni del bot, dalla più recente.
 - **Compensazione**: danno base ×1,5 (prima ×1,7)
 - **Attacco forte**: +35 all'attacco base ogni 100 livelli (prima +50)
 - **Scherma**: +3 / 5 / 10% del danno finale (prima 5 / 8 / 15%)
+- **Incessante**: ciclo di 5 colpi che riparte sempre, senza limiti: +3 / 5 / 10 / 12 / 15% di danno, poi di nuovo +3% (prima +2 / 3 / 5% per colpo, fino a 15 colpi)
 
 ### Admin
 
