@@ -27,6 +27,7 @@ Le note delle ultime versioni del bot, dalla più recente.
 - Nuove **Schivata critica**, **Evasione potente**, **Evasione assoluta**
 - Rivisti Compensazione, Incessante, Attacco forte, Furia, Rajang, Fatalis
 - **Affinità negativa**: può fare un **colpo debole** (x0,8)
+- **Concentrazione** e **Carica su** (x1,1) per Spadone e Martello; **Punto debole** al massimo solo su mostro reciso o con la testa rotta
 - **Peso piuma** +20% per slot vuoto; rimosso l'olio resistenza dal manichino
 
 ### Oggetti
