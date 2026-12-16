@@ -25,7 +25,7 @@
 |---|---|---|---|---|---|
 | T1 | 76 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 1 | Congalala smeraldo: Pelliccia ×10 | 3.820 |
 | T2 | 232 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | Congalala smeraldo: Pelliccia ×18<br>Congalala smeraldo: Artiglio ×4 | 23.130 |
-| T3 | 344 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | Congalala smeraldo: Pelliccia ×28<br>Congalala smeraldo: Artiglio ×11<br>Minerale di carbalite ×9 | 65.820 |
+| T3 | 344 | 2 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Colpo disarmato](../abilita/colpo-disarmato.md) 1 | Congalala smeraldo: Pelliccia ×28<br>Congalala smeraldo: Artiglio ×11<br>Minerale di carbalite ×9 | 65.820 |
 | T4 | 425 | 2 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Congalala smeraldo: Pelliccia ×41<br>Congalala smeraldo: Artiglio ×21<br>Congalala smeraldo: Gemma ×4<br>Minerale di carbalite ×14 | 106.110 |
 | T5 | 540 | 3 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Congalala smeraldo: Pelliccia ×60<br>Congalala smeraldo: Artiglio ×36<br>Congalala smeraldo: Gemma ×8<br>Minerale di carbalite ×24 | 224.980 |
 

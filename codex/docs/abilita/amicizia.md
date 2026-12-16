@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | contatore della spada lunga +1 (ogni punto = +6% danni) |
-| 2 | contatore della spada lunga +2 (ogni punto = +6% danni) |
-| 3 | contatore della spada lunga +4 (ogni punto = +6% danni) |
+| 1 | la Spada lunga conta 1 attacchi in più sul mostro (+0,05 ciascuno) |
+| 2 | la Spada lunga conta 2 attacchi in più sul mostro (+0,05 ciascuno) |
+| 3 | la Spada lunga conta 4 attacchi in più sul mostro (+0,05 ciascuno) |
 
 ## Dove si trova
 

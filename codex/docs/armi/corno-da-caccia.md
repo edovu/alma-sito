@@ -36,7 +36,8 @@
 
 - L'ordine delle note non conta.
 - I bonus **non si sommano**: per ogni tipo (attacco, affinità, difesa) resta il più forte fino alla fine del mostro; tipi diversi convivono.
-- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) raddoppia i bonus (+20%, o +30% con due note uguali); con [Maestro del Ko](../abilita/maestro-del-ko.md) il recital manda il mostro KO (con la stessa resistenza al KO del Martello: dopo ogni KO il mostro resiste ai 2 KO successivi).
+- **Critico**: manda il mostro KO (con la soglia di tolleranza, vedi [stati](../guida/03-stati-e-danni.md)).
+- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) raddoppia i bonus (+20%, o +30% con due note uguali); con [Maestro del Ko](../abilita/maestro-del-ko.md) anche il recital manda il mostro KO.
 - [Incoraggiare](../abilita/incoraggiare.md) aumenta il danno del Corno quando un bonus è attivo.
 
 ## Iniziale

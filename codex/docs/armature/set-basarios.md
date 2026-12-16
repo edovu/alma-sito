@@ -35,7 +35,7 @@
 |---|---|---|---|---|---|
 | T1 | 51 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Basarios: Guscio ×10 | 2.080 |
 | T2 | 215 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Basarios: Guscio ×18<br>Basarios: Carapace ×4 | 20.190 |
-| T3 | 332 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Basarios: Guscio ×28<br>Basarios: Carapace ×11<br>Minerale di machalite ×9 | 60.970 |
+| T3 | 332 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | Basarios: Guscio ×28<br>Basarios: Carapace ×11<br>Minerale di machalite ×9 | 60.970 |
 | T4 | 416 | 2 | [Difesa su](../abilita/difesa-su.md) 3 | Basarios: Guscio ×41<br>Basarios: Carapace ×21<br>Basarios: Gemma ×4<br>Minerale di machalite ×14 | 100.600 |
 | T5 | 536 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Basarios: Guscio ×60<br>Basarios: Carapace ×36<br>Basarios: Gemma ×8<br>Minerale di machalite ×24 | 218.260 |
 

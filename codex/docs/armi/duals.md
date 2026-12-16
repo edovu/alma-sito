@@ -16,7 +16,7 @@
 !!! note ""
     Nel bot questa classe si chiama **Duals**: è la stessa cosa delle **Doppie lame**.
 
-**Duals (Doppie lame)** è una delle 15 classi d'arma. Catene di colpi multipli che fanno sanguinare il mostro.
+**Duals (Doppie lame)** è una delle 15 classi d'arma. Catene di colpi multipli che fanno sanguinare ed esplodere il mostro.
 
 ## Combo
 
@@ -30,11 +30,11 @@ Ogni attacco è una **catena da 1 a 5 colpi**; ogni colpo tira il critico per co
 | 4 | ×2,7 |
 | 5 | ×2,9 |
 
-- **Prossimo attacco**: con almeno un critico, +2 colpi; altrimenti 30% di probabilità di +1 colpo; se no torna a 1 colpo.
-- Ogni colpo ha il 25% di aggiungere 1 stack di **sanguinamento**.
+- **Prossimo attacco**: 30% di probabilità di un colpo in più (+10% se l'attacco ha fatto almeno un critico); se no si torna a 1 colpo.
+- Ogni colpo ha il 25% di aggiungere 1 stack di **sanguinamento** e il 25% di un colpo d'**esplosione**.
 - Con le Doppie lame del ramo **Status** la probabilità di paralisi o sonno si tira **per ogni colpo** dell'attacco (3 colpi = 3 tiri); il veleno al primo colpo resta sicuro.
 - La difesa del mostro si toglie una volta sola da tutto l'attacco.
-- [Concentrazione](../abilita/concentrazione.md) porta la probabilità di allungare la catena a 40%/50%.
+- [Concentrazione](../abilita/concentrazione.md) +10%/+20% alla probabilità di allungare la catena.
 - Con [Tutto per tutto](../abilita/tutto-per-tutto.md) l'attacco è sempre di 1 colpo.
 
 ## Iniziale

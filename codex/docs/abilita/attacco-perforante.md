@@ -43,6 +43,7 @@
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Torso (1 → 2) |
 | [Set Akantor](../armature/set-akantor.md) | A | Stivali (1 → 2) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Guanti (1 → 2) |
+| [Set Nakarkos](../armature/set-nakarkos.md) | S | Cinta (2) |
 
 ### Gemme
 

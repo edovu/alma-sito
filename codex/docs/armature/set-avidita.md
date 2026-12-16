@@ -54,7 +54,7 @@
 |---|---|---|---|---|---|
 | T1 | 37 | — | [Difesa su](../abilita/difesa-su.md) 1 | Dosbiscus ×12<br>Granzucca ×12 | 1.210 |
 | T2 | 204 | — | [Difesa su](../abilita/difesa-su.md) 1 | Grancorno ×18<br>Mosca corno ×18 | 18.540 |
-| T3 | 324 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Trassaco prismatico ×28<br>Insetto drago ×28 | 58.210 |
+| T3 | 324 | 1 | [Fortezza](../abilita/fortezza.md) 1 | Trassaco prismatico ×28<br>Insetto drago ×28 | 58.210 |
 | T4 | 411 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Erba lunare ×41<br>Fungo dorato ×41<br>Seme armatura ×12 | 97.460 |
 | T5 | 534 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | Foglia di cristallo ×60<br>Fiore del drago ×60<br>Seme armatura ×18 | 214.410 |
 

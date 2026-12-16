@@ -25,7 +25,7 @@
 |---|---|---|---|---|---|
 | T1 | 75 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Shogun Ceanataur terra: Guscio ×10 | 3.750 |
 | T2 | 232 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Shogun Ceanataur terra: Guscio ×18<br>Shogun Ceanataur terra: Corazza ×4 | 23.020 |
-| T3 | 344 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Shogun Ceanataur terra: Guscio ×28<br>Shogun Ceanataur terra: Corazza ×11<br>Minerale di dragonite ×9 | 65.630 |
+| T3 | 344 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Shogun Ceanataur terra: Guscio ×28<br>Shogun Ceanataur terra: Corazza ×11<br>Minerale di dragonite ×9 | 65.630 |
 | T4 | 425 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Shogun Ceanataur terra: Guscio ×41<br>Shogun Ceanataur terra: Corazza ×21<br>Shogun Ceanataur terra: Gemma ×4<br>Minerale di dragonite ×14 | 105.900 |
 | T5 | 540 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Shogun Ceanataur terra: Guscio ×60<br>Shogun Ceanataur terra: Corazza ×36<br>Shogun Ceanataur terra: Gemma ×8<br>Minerale di dragonite ×24 | 224.720 |
 

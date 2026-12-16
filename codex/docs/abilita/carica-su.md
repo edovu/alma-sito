@@ -8,7 +8,7 @@
 |---|---|
 | Categoria | [Arma](index.md#arma) |
 | Livello massimo | 1 |
-| Armi | Spadone, Martello |
+| Armi | Spadone, Martello, Lama caricata, Spadascia |
 | Si trova su | armature, gemme, abilità combinate |
 
 </div>
@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Moltiplicatori dei roll +0.2 (Spadone) / +0.15 (Martello).
+Spadone: cariche +0,2; Martello: colpi +0,15; Lama caricata: scarica +0,25; Spadascia: trasformazione +0,2.
 
 ## Dove si trova
 

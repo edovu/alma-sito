@@ -28,11 +28,14 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Pezzi Giaprey](../armature/pezzi-giaprey.md) | D | Elmo (1) |
+| [Pezzi Ceanataur](../armature/pezzi-ceanataur.md) | D | Guanti (1) |
+| [Set Velocidrome](../armature/set-velocidrome.md) | D | Guanti (1) |
 | [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Guanti (1) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Elmo (1) |
-| [Set Kirin](../armature/set-kirin.md) | C | Torso (1) |
-| [Set Nargacuga](../armature/set-nargacuga.md) | B | Elmo (1) |
-| [Set Astalos](../armature/set-astalos.md) | B | Cinta (1) |
+| [Set Kirin](../armature/set-kirin.md) | C | Elmo (1), Torso (1) |
+| [Set Nargacuga](../armature/set-nargacuga.md) | B | Elmo (1), Cinta (1) |
+| [Set Astalos](../armature/set-astalos.md) | B | Torso (1), Cinta (1) |
 | [Set Barioth](../armature/set-barioth.md) | B | Stivali (1) |
 | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Cinta (1), Stivali (1) |
 | [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Elmo (1) |

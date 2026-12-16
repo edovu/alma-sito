@@ -45,7 +45,7 @@
 |---|---|---|---|---|---|
 | T1 | 78 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Gore Magala: Scaglia ×10 | 4.040 |
 | T2 | 234 | 2 | [Opportunista](../abilita/opportunista.md) 2 | Gore Magala: Scaglia ×18<br>Gore Magala: Corno ×4 | 23.480 |
-| T3 | 346 | 2 | [Opportunista](../abilita/opportunista.md) 2 | Gore Magala: Scaglia ×28<br>Gore Magala: Corno ×11<br>Minerale di carbalite ×9 | 66.390 |
+| T3 | 346 | 2 | [Furia](../abilita/furia.md) 1<br>[Opportunista](../abilita/opportunista.md) 1 | Gore Magala: Scaglia ×28<br>Gore Magala: Corno ×11<br>Minerale di carbalite ×9 | 66.390 |
 | T4 | 426 | 3 | [Furia](../abilita/furia.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Gore Magala: Scaglia ×41<br>Gore Magala: Corno ×21<br>Gore Magala: Gemma ×4<br>Minerale di carbalite ×14 | 106.750 |
 | T5 | 540 | 3 | [Furia](../abilita/furia.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Gore Magala: Scaglia ×60<br>Gore Magala: Corno ×36<br>Gore Magala: Gemma ×8<br>Minerale di carbalite ×24 | 225.760 |
 

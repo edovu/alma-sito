@@ -20,7 +20,8 @@
 Ogni colpo vale **×1,4** e può **sparare**; giro di 6 colpi.
 
 - A ogni attacco, 50% di probabilità di uno **sparo**: +30% del colpo, ignora la difesa e aggiunge 1 stack di **sanguinamento**.
-- Dal colpo 4 al 6 c'è l'**esplosivo** sul mostro: gli spari possibili sono 2 per attacco.
+- Al colpo 4 piazza l'**esplosivo** sul mostro: dal colpo 4 al 6 gli spari possibili sono 2 per attacco.
+- **Critico**: spara sempre almeno una volta e mette a segno un colpo d'**esplosione**.
 - [Artiglieria](../abilita/artiglieria.md) potenzia gli spari, [Cartucciera](../abilita/cartucciera.md) +10%/+20% di probabilità di sparare.
 - Con [Tutto per tutto](../abilita/tutto-per-tutto.md) non spara.
 

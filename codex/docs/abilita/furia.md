@@ -20,8 +20,8 @@
 | Livello | Abilità ottenute |
 |---|---|
 | 1 | [Attacco su](attacco-su.md) +3, [Opportunista](opportunista.md) +2 |
-| 2 | [Attacco su](attacco-su.md) +5, [Opportunista](opportunista.md) +3, [Bonus critico](bonus-critico.md) +1 |
-| 3 | [Attacco forte](attacco-forte.md) +1, [Opportunista](opportunista.md) +5, [Bonus critico](bonus-critico.md) +2 |
+| 2 | [Attacco su](attacco-su.md) +5, [Opportunista](opportunista.md) +3, [Incessante](incessante.md) +1 |
+| 3 | [Attacco su](attacco-su.md) +5, [Opportunista](opportunista.md) +5, [Incessante](incessante.md) +3 |
 
 ## Dove si trova
 
@@ -29,9 +29,11 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Hornetaur](../armature/set-hornetaur.md) | D | Torso (1) |
+| [Set Bulldrome](../armature/set-bulldrome.md) | D | Stivali (1) |
 | [Set Congalala](../armature/set-congalala.md) | C | Elmo (1) |
 | [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Elmo (1) |
-| [Set Blangonga](../armature/set-blangonga.md) | C | Torso (1) |
+| [Set Blangonga](../armature/set-blangonga.md) | C | Elmo (1), Torso (1) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Cinta (1) |
 | [Set Rathalos](../armature/set-rathalos.md) | C | Guanti (1) |
 | [Set Teostra](../armature/set-teostra.md) | B | Torso (1) |

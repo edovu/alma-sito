@@ -35,7 +35,7 @@
 |---|---|---|---|---|---|
 | T1 | 43 | 1 | [Status up](../abilita/status-up.md) 1 | Nerscylla: Carapace ×10 | 1.600 |
 | T2 | 209 | 1 | [Status up](../abilita/status-up.md) 2 | Nerscylla: Carapace ×18<br>Nerscylla: Seta ×4 | 19.310 |
-| T3 | 328 | 1 | [Status up](../abilita/status-up.md) 2 | Nerscylla: Carapace ×28<br>Nerscylla: Seta ×11<br>Minerale di machalite ×9 | 59.490 |
+| T3 | 328 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Nerscylla: Carapace ×28<br>Nerscylla: Seta ×11<br>Minerale di machalite ×9 | 59.490 |
 | T4 | 413 | 2 | [Status up](../abilita/status-up.md) 3 | Nerscylla: Carapace ×41<br>Nerscylla: Seta ×21<br>Nerscylla: Gemma ×4<br>Minerale di machalite ×14 | 98.920 |
 | T5 | 535 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Nerscylla: Carapace ×60<br>Nerscylla: Seta ×36<br>Nerscylla: Gemma ×8<br>Minerale di machalite ×24 | 216.210 |
 

@@ -35,7 +35,7 @@
 |---|---|---|---|---|---|
 | T1 | 57 | 1 | [Status up](../abilita/status-up.md) 1 | Gypceros porpora: Pelle ×10 | 2.450 |
 | T2 | 219 | 1 | [Status up](../abilita/status-up.md) 2 | Gypceros porpora: Pelle ×18<br>Gypceros porpora: Cresta ×4 | 20.860 |
-| T3 | 335 | 2 | [Status up](../abilita/status-up.md) 2 | Gypceros porpora: Pelle ×28<br>Gypceros porpora: Cresta ×11<br>Minerale di dragonite ×9 | 62.080 |
+| T3 | 335 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Gypceros porpora: Pelle ×28<br>Gypceros porpora: Cresta ×11<br>Minerale di dragonite ×9 | 62.080 |
 | T4 | 418 | 2 | [Status up](../abilita/status-up.md) 3 | Gypceros porpora: Pelle ×41<br>Gypceros porpora: Cresta ×21<br>Gypceros porpora: Gemma ×4<br>Minerale di dragonite ×14 | 101.860 |
 | T5 | 537 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Gypceros porpora: Pelle ×60<br>Gypceros porpora: Cresta ×36<br>Gypceros porpora: Gemma ×8<br>Minerale di dragonite ×24 | 219.810 |
 

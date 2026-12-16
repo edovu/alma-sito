@@ -55,7 +55,7 @@
 |---|---|---|---|---|---|
 | T1 | 30 | — | [Difesa su](../abilita/difesa-su.md) 1 | Barroth: Guscio ×10 | 860 |
 | T2 | 199 | — | [Difesa su](../abilita/difesa-su.md) 2 | Barroth: Guscio ×18<br>Barroth: Pelle ×4 | 17.790 |
-| T3 | 321 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Barroth: Guscio ×28<br>Barroth: Pelle ×11<br>Minerale di machalite ×9 | 56.940 |
+| T3 | 321 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | Barroth: Guscio ×28<br>Barroth: Pelle ×11<br>Minerale di machalite ×9 | 56.940 |
 | T4 | 408 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | Barroth: Guscio ×41<br>Barroth: Pelle ×21<br>Barroth: Gemma ×4<br>Minerale di machalite ×14 | 96.000 |
 | T5 | 532 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Barroth: Guscio ×60<br>Barroth: Pelle ×36<br>Barroth: Gemma ×8<br>Minerale di machalite ×24 | 212.620 |
 

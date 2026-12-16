@@ -43,7 +43,7 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 92 | 1 | [Attacco forte](../abilita/attacco-forte.md) 1 | Akantor: Scaglia ×10 | 5.170 |
+| T1 | 92 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Akantor: Scaglia ×10 | 5.170 |
 | T2 | 244 | 1 | [Furia](../abilita/furia.md) 1 | Akantor: Scaglia ×18<br>Akantor: Mascella ×4 | 25.230 |
 | T3 | 353 | 2 | [Furia](../abilita/furia.md) 1 | Akantor: Scaglia ×28<br>Akantor: Mascella ×11<br>Minerale di carbalite ×9 | 69.240 |
 | T4 | 431 | 2 | [Furia](../abilita/furia.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Akantor: Scaglia ×41<br>Akantor: Mascella ×21<br>Akantor: Gemma ×4<br>Minerale di carbalite ×14 | 109.970 |

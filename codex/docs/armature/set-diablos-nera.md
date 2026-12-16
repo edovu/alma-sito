@@ -55,7 +55,7 @@
 |---|---|---|---|---|---|
 | T1 | 80 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Diablos nera: Guscio ×10 | 4.180 |
 | T2 | 236 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Diablos nera: Guscio ×18<br>Diablos nera: Corno ×4 | 23.710 |
-| T3 | 347 | 2 | [Opportunista](../abilita/opportunista.md) 2 | Diablos nera: Guscio ×28<br>Diablos nera: Corno ×11<br>Minerale di carbalite ×9 | 66.760 |
+| T3 | 347 | 2 | [Furia](../abilita/furia.md) 1<br>[Opportunista](../abilita/opportunista.md) 1 | Diablos nera: Guscio ×28<br>Diablos nera: Corno ×11<br>Minerale di carbalite ×9 | 66.760 |
 | T4 | 427 | 2 | [Opportunista](../abilita/opportunista.md) 3 | Diablos nera: Guscio ×41<br>Diablos nera: Corno ×21<br>Diablos nera: Gemma ×4<br>Minerale di carbalite ×14 | 107.180 |
 | T5 | 541 | 3 | [Furia](../abilita/furia.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | Diablos nera: Guscio ×60<br>Diablos nera: Corno ×36<br>Diablos nera: Gemma ×8<br>Minerale di carbalite ×24 | 226.280 |
 
@@ -63,8 +63,8 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 80 | 1 | [Attacco forte](../abilita/attacco-forte.md) 1 | Diablos nera: Guscio ×10 | 4.180 |
-| T2 | 236 | 1 | [Attacco forte](../abilita/attacco-forte.md) 2 | Diablos nera: Guscio ×18<br>Diablos nera: Corno ×4 | 23.710 |
+| T1 | 80 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Diablos nera: Guscio ×10 | 4.180 |
+| T2 | 236 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Diablos nera: Guscio ×18<br>Diablos nera: Corno ×4 | 23.710 |
 | T3 | 347 | 1 | [Attacco forte](../abilita/attacco-forte.md) 2 | Diablos nera: Guscio ×28<br>Diablos nera: Corno ×11<br>Minerale di carbalite ×9 | 66.760 |
 | T4 | 427 | 2 | [Furia](../abilita/furia.md) 1<br>[Carica su](../abilita/carica-su.md) 1 | Diablos nera: Guscio ×41<br>Diablos nera: Corno ×21<br>Diablos nera: Gemma ×4<br>Minerale di carbalite ×14 | 107.180 |
 | T5 | 541 | 2 | [Furia](../abilita/furia.md) 1<br>[Carica su](../abilita/carica-su.md) 1 | Diablos nera: Guscio ×60<br>Diablos nera: Corno ×36<br>Diablos nera: Gemma ×8<br>Minerale di carbalite ×24 | 226.280 |

@@ -45,7 +45,7 @@
 |---|---|---|---|---|---|
 | T1 | 23 | — | [Medicina](../abilita/medicina.md) 1 | Grande Insetto Tuono: Ala ×10<br>Pianta da linfa ×6<br>Cristallo di luce ×6 | 540 |
 | T2 | 194 | — | [Medicina](../abilita/medicina.md) 1 | Grande Insetto Tuono: Ala ×18<br>Grande Insetto Tuono: Fluido ×4<br>Pianta da linfa ×10<br>Cristallo di luce ×10 | 17.040 |
-| T3 | 317 | 1 | [Medicina](../abilita/medicina.md) 2 | Grande Insetto Tuono: Ala ×28<br>Grande Insetto Tuono: Fluido ×11<br>Pianta da linfa ×17<br>Cristallo di luce ×17 | 55.670 |
+| T3 | 317 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Medicina](../abilita/medicina.md) 1 | Grande Insetto Tuono: Ala ×28<br>Grande Insetto Tuono: Fluido ×11<br>Pianta da linfa ×17<br>Cristallo di luce ×17 | 55.670 |
 | T4 | 405 | 1 | [Medicina](../abilita/medicina.md) 2 | Grande Insetto Tuono: Ala ×41<br>Grande Insetto Tuono: Fluido ×21<br>Grande Insetto Tuono: Nucleo tonante ×4<br>Pianta da linfa ×23<br>Cristallo di luce ×23 | 94.540 |
 | T5 | 531 | 2 | [Medicina](../abilita/medicina.md) 2 | Grande Insetto Tuono: Ala ×60<br>Grande Insetto Tuono: Fluido ×36<br>Grande Insetto Tuono: Nucleo tonante ×8<br>Pianta da linfa ×36<br>Cristallo di luce ×36 | 210.840 |
 

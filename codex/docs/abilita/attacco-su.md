@@ -75,10 +75,13 @@
 | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Elmo (1 → 3) |
 | [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Guanti (1) |
 | [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Elmo (2) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Elmo (1 → 2) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Stivali (2) |
 | [Set Seregios](../armature/set-seregios.md) | A | Torso (1 → 2) |
+| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Cinta (1 → 2) |
 | [Set Rajang](../armature/set-rajang.md) | A | Cinta (1 → 2) |
 | [Set Valstrax](../armature/set-valstrax.md) | A | Torso (1 → 2) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Stivali (1 → 2) |
 | [Set Uragaan](../armature/set-uragaan.md) | A | Guanti (1 → 3) |
 | [Set Brachydios](../armature/set-brachydios.md) | A | Stivali (1 → 2) |
 | [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Torso (1 → 2) |
@@ -87,14 +90,17 @@
 | [Set Amatsu](../armature/set-amatsu.md) | A | Cinta (1 → 2) |
 | [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Cinta (1 → 2) |
 | [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Guanti (2) |
+| [Set Akantor](../armature/set-akantor.md) | A | Guanti (1) |
 | [Set Lunastra](../armature/set-lunastra.md) | A | Stivali (1 → 2) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Torso (1 → 2) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Guanti (1 → 2) |
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Elmo (1) |
 | [Set Alatreon](../armature/set-alatreon.md) | S | Torso (1) |
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Cinta (1) |
-| [Set Nakarkos](../armature/set-nakarkos.md) | S | Stivali (1) |
+| [Set Nakarkos](../armature/set-nakarkos.md) | S | Stivali (1 → 2) |
 | [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Elmo (1) |
 | [Set Fatalis](../armature/set-fatalis.md) | S | Guanti (2) |
+| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Torso (2), Stivali (2) |
 | [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Cinta (1 → 2) |
 
 ### Gemme
@@ -109,7 +115,7 @@
 
 | Combinata | Livelli dati |
 |---|---|
-| [Furia](furia.md) | liv 1: +3, liv 2: +5 |
+| [Furia](furia.md) | liv 1: +3, liv 2: +5, liv 3: +5 |
 | [Kickboxer](kickboxer.md) | liv 1: +3, liv 2: +5 |
 
 

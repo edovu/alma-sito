@@ -35,7 +35,7 @@
 |---|---|---|---|---|---|
 | T1 | 83 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Monoblos bianco: Guscio ×10 | 4.400 |
 | T2 | 237 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Monoblos bianco: Guscio ×18<br>Monoblos bianco: Corno ×4 | 24.060 |
-| T3 | 348 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Monoblos bianco: Guscio ×28<br>Monoblos bianco: Corno ×11<br>Minerale di carbalite ×9 | 67.330 |
+| T3 | 348 | 2 | [Oscurità](../abilita/oscurita.md) 1<br>[Attacco perforante](../abilita/attacco-perforante.md) 1 | Monoblos bianco: Guscio ×28<br>Monoblos bianco: Corno ×11<br>Minerale di carbalite ×9 | 67.330 |
 | T4 | 428 | 3 | [Oscurità](../abilita/oscurita.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Monoblos bianco: Guscio ×41<br>Monoblos bianco: Corno ×21<br>Monoblos bianco: Gemma ×4<br>Minerale di carbalite ×14 | 107.820 |
 | T5 | 541 | 3 | [Oscurità](../abilita/oscurita.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Monoblos bianco: Guscio ×60<br>Monoblos bianco: Corno ×36<br>Monoblos bianco: Gemma ×8<br>Minerale di carbalite ×24 | 227.060 |
 
@@ -63,8 +63,8 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 83 | 1 | [Attacco forte](../abilita/attacco-forte.md) 1 | Monoblos bianco: Guscio ×10 | 4.400 |
-| T2 | 237 | 1 | [Attacco forte](../abilita/attacco-forte.md) 2 | Monoblos bianco: Guscio ×18<br>Monoblos bianco: Corno ×4 | 24.060 |
+| T1 | 83 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Monoblos bianco: Guscio ×10 | 4.400 |
+| T2 | 237 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Monoblos bianco: Guscio ×18<br>Monoblos bianco: Corno ×4 | 24.060 |
 | T3 | 348 | 2 | [Attacco forte](../abilita/attacco-forte.md) 2 | Monoblos bianco: Guscio ×28<br>Monoblos bianco: Corno ×11<br>Minerale di carbalite ×9 | 67.330 |
 | T4 | 428 | 2 | [Attacco forte](../abilita/attacco-forte.md) 3 | Monoblos bianco: Guscio ×41<br>Monoblos bianco: Corno ×21<br>Monoblos bianco: Gemma ×4<br>Minerale di carbalite ×14 | 107.820 |
 | T5 | 541 | 2 | [Furia](../abilita/furia.md) 1<br>[Status up](../abilita/status-up.md) 2 | Monoblos bianco: Guscio ×60<br>Monoblos bianco: Corno ×36<br>Monoblos bianco: Gemma ×8<br>Minerale di carbalite ×24 | 227.060 |

@@ -13,22 +13,20 @@
 
 </div>
 
-**Spada e scudo** è una delle 15 classi d'arma. Combo di tre colpi sempre più forti; i colpi critici fanno più danni che con le altre armi.
+**Spada e scudo** è una delle 15 classi d'arma. Combo di tre colpi sempre più forti con oli che applicano stati; i critici fanno più danni che con le altre armi.
 
 ## Combo
 
-Giro di **3 colpi**: il primo applica un olio, gli altri due lo sfruttano.
+Giro di **3 colpi** sempre più forti, con gli **oli**.
 
-| Colpo | Danno | Effetto |
-|---|---|---|
-| 1 | ×1,3 | applica un olio a caso (vedi sotto) |
-| 2 | ×1,6 | usa l'olio |
-| 3 | ×1,8 | usa l'olio |
+| Colpo | Danno |
+|---|---|
+| 1 | ×1,3 |
+| 2 | ×1,6 |
+| 3 | ×1,8 |
 
-- **Olio attacco**: colpi 2 e 3 +15% di danno.
-- **Olio critico**: colpi 2 e 3 +40 di affinità.
-- **Olio debuff**: subito sul mostro uno tra olio resistenza, paralisi e sonno (uno non già attivo). Vedi [stati](../guida/03-stati-e-danni.md).
-- Il critico della Spada e scudo vale sempre +0,3 in più; ogni critico ha il 50% di far sanguinare o avvelenare il mostro.
+- A ogni colpo 1 del giro la Spada e scudo prende un **olio nuovo** a caso (diverso dal precedente) tra **fatica, paralisi, sonno, esplosione e veleno**, e **ogni colpo** prova ad applicarlo (vedi [stati](../guida/03-stati-e-danni.md)).
+- **Critico**: vale ×1,5 di base invece di ×1,2 e applica anche un **secondo olio** a caso.
 
 ## Iniziale
 

@@ -53,7 +53,7 @@
 |---|---|---|---|---|---|
 | T1 | 73 | 1 | [Status up](../abilita/status-up.md) 1 | Rathian rosa: Scaglia ×10 | 3.600 |
 | T2 | 230 | 1 | [Status up](../abilita/status-up.md) 2 | Rathian rosa: Scaglia ×18<br>Rathian rosa: Punta ×4 | 22.790 |
-| T3 | 343 | 1 | [Status up](../abilita/status-up.md) 2 | Rathian rosa: Scaglia ×28<br>Rathian rosa: Punta ×11<br>Minerale di dragonite ×9 | 65.260 |
+| T3 | 343 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Rathian rosa: Scaglia ×28<br>Rathian rosa: Punta ×11<br>Minerale di dragonite ×9 | 65.260 |
 | T4 | 424 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Rathian rosa: Scaglia ×41<br>Rathian rosa: Punta ×21<br>Rathian rosa: Gemma ×4<br>Minerale di dragonite ×14 | 105.470 |
 | T5 | 539 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Rathian rosa: Scaglia ×60<br>Rathian rosa: Punta ×36<br>Rathian rosa: Gemma ×8<br>Minerale di dragonite ×24 | 224.200 |
 

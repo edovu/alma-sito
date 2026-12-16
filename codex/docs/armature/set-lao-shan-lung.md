@@ -53,7 +53,7 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 97 | 1 | [Fortezza](../abilita/fortezza.md) 1 | Lao-Shan Lung: Guscio ×10 | 5.640 |
+| T1 | 97 | 1 | [Vita su](../abilita/vita-su.md) 2 | Lao-Shan Lung: Guscio ×10 | 5.640 |
 | T2 | 248 | 1 | [Fortezza](../abilita/fortezza.md) 1 | Lao-Shan Lung: Guscio ×18<br>Lao-Shan Lung: Roccia ×4 | 25.940 |
 | T3 | 356 | 2 | [Fortezza](../abilita/fortezza.md) 2 | Lao-Shan Lung: Guscio ×28<br>Lao-Shan Lung: Roccia ×11<br>Minerale di meldspar ×9 | 70.390 |
 | T4 | 433 | 2 | [Fortezza](../abilita/fortezza.md) 2 | Lao-Shan Lung: Guscio ×41<br>Lao-Shan Lung: Roccia ×21<br>Lao-Shan Lung: Gemma ×4<br>Minerale di meldspar ×14 | 111.260 |

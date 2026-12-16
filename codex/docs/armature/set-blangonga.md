@@ -25,7 +25,7 @@
 |---|---|---|---|---|---|
 | T1 | 41 | — | [Opportunista](../abilita/opportunista.md) 1 | Blangonga: Artiglio ×10<br>Blango: Pelliccia ×6 | 1.490 |
 | T2 | 208 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Blangonga: Artiglio ×18<br>Blangonga: Pelliccia ×4<br>Blango: Pelliccia ×10 | 19.090 |
-| T3 | 327 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Blangonga: Artiglio ×28<br>Blangonga: Pelliccia ×11<br>Blango: Pelliccia ×17<br>Minerale di machalite ×9 | 59.130 |
+| T3 | 327 | 1 | [Furia](../abilita/furia.md) 1<br>[Opportunista](../abilita/opportunista.md) 1 | Blangonga: Artiglio ×28<br>Blangonga: Pelliccia ×11<br>Blango: Pelliccia ×17<br>Minerale di machalite ×9 | 59.130 |
 | T4 | 412 | 2 | [Opportunista](../abilita/opportunista.md) 2 | Blangonga: Artiglio ×41<br>Blangonga: Pelliccia ×21<br>Blangonga: Gemma ×4<br>Blango: Pelliccia ×29<br>Minerale di machalite ×14 | 98.500 |
 | T5 | 534 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Blangonga: Artiglio ×60<br>Blangonga: Pelliccia ×36<br>Blangonga: Gemma ×8<br>Blango: Pelliccia ×48<br>Minerale di machalite ×24 | 215.700 |
 

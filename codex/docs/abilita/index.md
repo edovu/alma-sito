@@ -1,6 +1,6 @@
 # Abilità
 
-Ci sono **80 abilità**. Si ottengono con i pezzi di armatura, le gemme e i talismani: i punti si sommano fino al livello massimo di ogni abilità.
+Ci sono **83 abilità**. Si ottengono con i pezzi di armatura, le gemme e i talismani: i punti si sommano fino al livello massimo di ogni abilità.
 
 | Termine | Significato |
 |---|---|
@@ -42,13 +42,15 @@ Ci sono **80 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 |---|---|---|---|
 | [Adrenalina](adrenalina.md) | 3 | tutte | armature, gemme |
 | [Compensazione](compensazione.md) | 1 | tutte | armature |
+| [Evasione potente](evasione-potente.md) | 2 | tutte | gemme, combinate |
 | [Giocoliere](giocoliere.md) | 1 | tutte | armature, gemme |
-| [Incessante](incessante.md) | 3 | tutte | armature, gemme |
+| [Incessante](incessante.md) | 3 | tutte | armature, gemme, combinate |
 | [Indebolito](indebolito.md) | 2 | tutte | armature, gemme, combinate |
 | [Lupo solitario](lupo-solitario.md) | 3 | tutte | armature, gemme |
 | [Opportunista](opportunista.md) | 5 | tutte | armature, gemme, combinate |
 | [Pazienza](pazienza.md) | 1 | tutte | armature, gemme |
 | [Peso piuma](peso-piuma.md) | 1 | tutte | armature, gemme |
+| [Schivata critica](schivata-critica.md) | 3 | tutte | gemme, combinate |
 
 ## Statistica
 
@@ -58,7 +60,7 @@ Ci sono **80 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 |---|---|---|---|
 | [Colpo doppio](colpo-doppio.md) | 3 | tutte | armature, gemme |
 | [Difesa su](difesa-su.md) | 5 | tutte | armature, gemme, combinate |
-| [Evasione](evasione.md) | 3 | tutte | armature, gemme |
+| [Evasione](evasione.md) | 3 | tutte | armature, gemme, combinate |
 | [Guardia](guardia.md) | 3 | tutte | armature, gemme |
 | [Instancabile](instancabile.md) | 5 | tutte | armature, gemme |
 | [Recupero](recupero.md) | 3 | tutte | armature, gemme |
@@ -87,8 +89,8 @@ Ci sono **80 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 | [Artiglieria](artiglieria.md) | 3 | Lancia-fucile, Balestra pesante | armature, gemme, combinate |
 | [Attacco perforante](attacco-perforante.md) | 3 | Lancia, Tonfa, Spadascia (e olio resistenza, ryuki) | armature, gemme, combinate |
 | [Balistica](balistica.md) | 2 | Balestra pesante, Arco | armature, gemme, combinate |
-| [Carica su](carica-su.md) | 1 | Spadone, Martello | armature, gemme, combinate |
-| [Cartucciera](cartucciera.md) | 2 | Lama caricata, Lancia-fucile, Balestra pesante, Arco | armature, gemme, combinate |
+| [Carica su](carica-su.md) | 1 | Spadone, Martello, Lama caricata, Spadascia | armature, gemme, combinate |
+| [Cartucciera](cartucciera.md) | 2 | Lama caricata, Lancia-fucile, Balestra pesante, Balestra leggera, Arco | armature, gemme, combinate |
 | [Concentrazione](concentrazione.md) | 2 | Spadone, Martello, Duals | armature, gemme, combinate |
 | [Incoraggiare](incoraggiare.md) | 2 | Corno da caccia | armature, gemme, combinate |
 | [Maestro d'orchestra](maestro-d-orchestra.md) | 1 | Corno da caccia | armature, gemme, combinate |
@@ -102,6 +104,7 @@ Ci sono **80 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 |---|---|---|---|
 | [Allenato](allenato.md) | 2 | Spadone, Martello, Duals | armature, gemme |
 | [Anormalità](anormalita.md) | 3 | tutte | armature, gemme |
+| [Evasione assoluta](evasione-assoluta.md) | 3 | tutte | armature |
 | [Fomentare](fomentare.md) | 2 | Corno da caccia, Martello | armature, gemme |
 | [Fortezza](fortezza.md) | 3 | tutte | armature, gemme |
 | [Furia](furia.md) | 3 | tutte | armature, gemme |

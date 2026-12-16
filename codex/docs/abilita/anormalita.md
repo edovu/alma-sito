@@ -29,12 +29,18 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Elmo (1) |
-| [Set Gypceros](../armature/set-gypceros.md) | C | Cinta (1) |
+| [Pezzi Genprey](../armature/pezzi-genprey.md) | D | Cinta (1) |
+| [Pezzi Vespoid](../armature/pezzi-vespoid.md) | D | Elmo (1) |
+| [Set Remobra](../armature/set-remobra.md) | D | Torso (1) |
+| [Set Gendrome](../armature/set-gendrome.md) | D | Guanti (1) |
+| [Set Insetto Tuono](../armature/set-insetto-tuono.md) | D | Guanti (1) |
+| [Set Iodrome](../armature/set-iodrome.md) | D | Stivali (1) |
+| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Elmo (1), Cinta (1) |
+| [Set Gypceros](../armature/set-gypceros.md) | C | Guanti (1), Cinta (1) |
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Stivali (1) |
 | [Set Nerscylla](../armature/set-nerscylla.md) | C | Torso (1) |
 | [Set Rathian](../armature/set-rathian.md) | C | Cinta (1) |
-| [Set Plesioth](../armature/set-plesioth.md) | C | Guanti (1) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Guanti (1), Stivali (1) |
 | [Set Malfestio](../armature/set-malfestio.md) | C | Elmo (1) |
 | [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Torso (1) |
 | [Set Chameleos](../armature/set-chameleos.md) | B | Elmo (1), Torso (1) |

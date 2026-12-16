@@ -25,7 +25,7 @@
 |---|---|---|---|---|---|
 | T1 | 70 | 1 | [Status up](../abilita/status-up.md) 1 | Chameleos: Pelle ×10 | 3.390 |
 | T2 | 228 | 1 | [Status up](../abilita/status-up.md) 2 | Chameleos: Pelle ×18<br>Chameleos: Coda ×4 | 22.450 |
-| T3 | 342 | 2 | [Status up](../abilita/status-up.md) 2 | Chameleos: Pelle ×28<br>Chameleos: Coda ×11<br>Minerale di dragonite ×9 | 64.690 |
+| T3 | 342 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Chameleos: Pelle ×28<br>Chameleos: Coda ×11<br>Minerale di dragonite ×9 | 64.690 |
 | T4 | 423 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Chameleos: Pelle ×41<br>Chameleos: Coda ×21<br>Chameleos: Gemma ×4<br>Minerale di dragonite ×14 | 104.830 |
 | T5 | 539 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Chameleos: Pelle ×60<br>Chameleos: Coda ×36<br>Chameleos: Gemma ×8<br>Minerale di dragonite ×24 | 223.430 |
 

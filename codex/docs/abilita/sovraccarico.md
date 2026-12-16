@@ -19,9 +19,9 @@
 
 | Livello | Abilità ottenute |
 |---|---|
-| 1 | [Artiglieria](artiglieria.md) +2, [Cartucciera](cartucciera.md) +1, [Balistica](balistica.md) +1 |
-| 2 | [Artiglieria](artiglieria.md) +3, [Cartucciera](cartucciera.md) +1, [Balistica](balistica.md) +2 |
-| 3 | [Artiglieria](artiglieria.md) +3, [Cartucciera](cartucciera.md) +2, [Balistica](balistica.md) +2 |
+| 1 | [Artiglieria](artiglieria.md) +2, [Balistica](balistica.md) +1, [Cartucciera](cartucciera.md) +1 |
+| 2 | [Artiglieria](artiglieria.md) +3, [Balistica](balistica.md) +2, [Cartucciera](cartucciera.md) +1 |
+| 3 | [Artiglieria](artiglieria.md) +3, [Balistica](balistica.md) +2, [Cartucciera](cartucciera.md) +2 |
 
 ## Dove si trova
 
@@ -30,11 +30,11 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Torso (1) |
-| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Torso (1) |
+| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Elmo (1), Torso (1) |
 | [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Guanti (1), Cinta (1) |
 | [Set Gravios](../armature/set-gravios.md) | B | Stivali (1) |
 | [Set Gravios nero](../armature/set-gravios-nero.md) | A | Elmo (1), Torso (1) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Guanti (1 → 2) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Guanti (2) |
 
 ### Gemme
 

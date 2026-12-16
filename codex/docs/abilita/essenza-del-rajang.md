@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Potenzia Adrenalina: +1 livello (2 pezzi) / +1 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2.
+Potenzia Furia: +1 livello (fino al 3°, anche senza Furia) e Attacco forte +1 / +2 / +3 (essenza al livello 1 / 2 / 3).
 
 ## Dove si trova
 

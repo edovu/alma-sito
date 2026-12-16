@@ -13,20 +13,20 @@
 
 </div>
 
-**Spadascia** è una delle 15 classi d'arma. Combo: il terzo colpo è molto forte e i colpi successivi restano potenziati.
+**Spadascia** è una delle 15 classi d'arma. Applica una fiala, poi si trasforma in spada: il terzo colpo è molto forte e i successivi restano potenziati.
 
 ## Combo
 
-Giro di **6 colpi**, ognuno ×1,4: indebolisce il mostro, poi si trasforma in spada.
+Giro di **6 colpi**, ognuno ×1,4: applica una fiala, poi si trasforma in spada.
 
 | Colpo | Effetto |
 |---|---|
-| 1 | **fiala fatica**: la difesa del mostro scende (−7%) fino alla fine del mostro |
+| 1 | **fiala** a caso: esplosione, paralisi, fatica o veleno, applicata al mostro |
 | 2 | carica la spada |
 | 3 – trasformazione | +60% |
 | 4, 5, 6 | +25% |
 
-- **Critico**: paralizza il mostro (se non lo è già).
+- **Critico**: riapplica la fiala del giro.
 - [Carica su](../abilita/carica-su.md) +20% alla trasformazione.
 
 ## Iniziale

@@ -87,7 +87,6 @@
 | Combinata | Livelli dati |
 |---|---|
 | [Lampo](lampo.md) | liv 1: +2, liv 2: +3 |
-| [Furia](furia.md) | liv 2: +1, liv 3: +2 |
 
 
 ## Vedi anche

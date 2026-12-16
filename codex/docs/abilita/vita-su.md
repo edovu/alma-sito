@@ -85,9 +85,9 @@
 | [Set Ukanlos](../armature/set-ukanlos.md) | S | Elmo (1 → 3) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Stivali (1 → 2) |
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Guanti (1 → 2) |
-| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Torso (1 → 3) |
+| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Torso (1 → 3), Cinta (2) |
 | [Set Nakarkos](../armature/set-nakarkos.md) | S | Stivali (1 → 2) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Cinta (1) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Elmo (2), Cinta (1) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Cinta (1 → 2) |
 | [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Cinta (1 → 2) |
 

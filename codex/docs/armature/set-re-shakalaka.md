@@ -65,7 +65,7 @@
 |---|---|---|---|---|---|
 | T1 | 26 | — | [Evasione](../abilita/evasione.md) 1 | Re Shakalaka: Piuma ×10 | 670 |
 | T2 | 196 | — | [Evasione](../abilita/evasione.md) 1 | Re Shakalaka: Piuma ×18<br>Re Shakalaka: Maschera ×4 | 17.360 |
-| T3 | 319 | 1 | [Evasione](../abilita/evasione.md) 2 | Re Shakalaka: Piuma ×28<br>Re Shakalaka: Maschera ×11<br>Minerale di ferro ×9 | 56.210 |
+| T3 | 319 | 1 | [Evasione assoluta](../abilita/evasione-assoluta.md) 1<br>[Evasione](../abilita/evasione.md) 1 | Re Shakalaka: Piuma ×28<br>Re Shakalaka: Maschera ×11<br>Minerale di ferro ×9 | 56.210 |
 | T4 | 406 | 1 | [Evasione](../abilita/evasione.md) 2 | Re Shakalaka: Piuma ×41<br>Re Shakalaka: Maschera ×21<br>Re Shakalaka: Gemma ×4<br>Minerale di ferro ×14 | 95.170 |
 | T5 | 532 | 1 | [Evasione](../abilita/evasione.md) 2 | Re Shakalaka: Piuma ×60<br>Re Shakalaka: Maschera ×36<br>Re Shakalaka: Gemma ×8<br>Minerale di ferro ×24 | 211.600 |
 

@@ -55,7 +55,7 @@
 |---|---|---|---|---|---|
 | T1 | 31 | — | [Medicina](../abilita/medicina.md) 1 | Regina Vespoid: Carapace ×10<br>Vespoid: Ala ×6 | 910 |
 | T2 | 200 | — | [Medicina](../abilita/medicina.md) 2 | Regina Vespoid: Carapace ×18<br>Regina Vespoid: Aculeo ×4<br>Vespoid: Ala ×10 | 17.900 |
-| T3 | 321 | 1 | [Medicina](../abilita/medicina.md) 2 | Regina Vespoid: Carapace ×28<br>Regina Vespoid: Aculeo ×11<br>Vespoid: Ala ×17<br>Minerale di machalite ×9 | 57.120 |
+| T3 | 321 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Medicina](../abilita/medicina.md) 1 | Regina Vespoid: Carapace ×28<br>Regina Vespoid: Aculeo ×11<br>Vespoid: Ala ×17<br>Minerale di machalite ×9 | 57.120 |
 | T4 | 408 | 1 | [Medicina](../abilita/medicina.md) 2 | Regina Vespoid: Carapace ×41<br>Regina Vespoid: Aculeo ×21<br>Regina Vespoid: Gemma ×4<br>Vespoid: Ala ×29<br>Minerale di machalite ×14 | 96.200 |
 | T5 | 533 | 1 | [Medicina](../abilita/medicina.md) 3 | Regina Vespoid: Carapace ×60<br>Regina Vespoid: Aculeo ×36<br>Regina Vespoid: Gemma ×8<br>Vespoid: Ala ×48<br>Minerale di machalite ×24 | 212.880 |
 

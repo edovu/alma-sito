@@ -13,7 +13,7 @@
 
 </div>
 
-**Tonfa** è una delle 15 classi d'arma. Danno costante a ogni colpo.
+**Tonfa** è una delle 15 classi d'arma. Ryuki che abbassa la difesa e lo fa esplodere al quinto colpo.
 
 ## Combo
 
@@ -23,9 +23,9 @@ Giro di **5 colpi**, ognuno ×1,45, con il **ryuki**.
 |---|---|
 | 1 | applica il **ryuki** sul mostro: difesa −10% fino alla fine del mostro |
 | 2, 3, 4 | normali |
-| 5 | **esplosione del ryuki**: +100% (il ryuki resta) |
+| 5 | **esplosione del ryuki**: ×2 (il ryuki resta); un altro +10% se sul mostro c'è un'esplosione in carica |
 
-- Solo i **critici** fanno sanguinare il mostro (+1 stack).
+- **Critico**: sanguinamento (+1 stack) e un colpo d'**esplosione**.
 
 ## Iniziale
 

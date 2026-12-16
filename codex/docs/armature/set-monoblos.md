@@ -45,7 +45,7 @@
 |---|---|---|---|---|---|
 | T1 | 47 | — | [Concentrazione](../abilita/concentrazione.md) 1 | Monoblos: Guscio ×10 | 1.830 |
 | T2 | 212 | 1 | [Concentrazione](../abilita/concentrazione.md) 2 | Monoblos: Guscio ×18<br>Monoblos: Corno ×4 | 19.750 |
-| T3 | 330 | 1 | [Concentrazione](../abilita/concentrazione.md) 2 | Monoblos: Guscio ×28<br>Monoblos: Corno ×11<br>Minerale di machalite ×9 | 60.230 |
+| T3 | 330 | 1 | [Allenato](../abilita/allenato.md) 1<br>[Concentrazione](../abilita/concentrazione.md) 1 | Monoblos: Guscio ×28<br>Monoblos: Corno ×11<br>Minerale di machalite ×9 | 60.230 |
 | T4 | 414 | 1 | [Concentrazione](../abilita/concentrazione.md) 2 | Monoblos: Guscio ×41<br>Monoblos: Corno ×21<br>Monoblos: Gemma ×4<br>Minerale di machalite ×14 | 99.760 |
 | T5 | 535 | 2 | [Allenato](../abilita/allenato.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Monoblos: Guscio ×60<br>Monoblos: Corno ×36<br>Monoblos: Gemma ×8<br>Minerale di machalite ×24 | 217.240 |
 

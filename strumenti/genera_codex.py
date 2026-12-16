@@ -164,14 +164,14 @@ for _c, _n in list(classi.items()):
     if _n in ALIAS_CLASSE:
         classi[_c] = f"{_n} ({ALIAS_CLASSE[_n]})"
 
-# moltiplicatori di classe (motore del bot 0.10)
-CLASSE = {1: (1.5, 3.0, "cariche 1,5 / 1,7 / 2,2; supercarica 3,0 senza critico"),
-          2: (1.3, 1.8, "1,3 / 1,6 / 1,8; +0,3 al moltiplicatore critico"),
+# moltiplicatori di classe (motore del bot 0.11)
+CLASSE = {1: (1.3, 2.5, "cariche 1,3 / 1,6 / 2,0; supercarica 2,5 senza critico"),
+          2: (1.3, 1.8, "1,3 / 1,6 / 1,8; critico di base ×1,5"),
           3: (1.5, 2.9, "totale per n colpi 1,5 / 2,0 / 2,4 / 2,7 / 2,9"),
-          4: (1.4, 2.4, "1,4 / 1,6 / 2,4"), 5: (1.4, 2.2, "note 1,4; recital 2,2"), 6: (1.5, 2.0, "1,5 / 1,5 / 2,0"),
-          7: (1.5, 1.95, "×(1 + 0,10 per stack, max 3)"), 8: (1.65, 1.65, ""), 9: (1.3, 2.6, "scarica 2,6"),
-          10: (1.4, 2.24, "+60% al 3° colpo, +25% dal 4° al 6°"), 11: (1.4, 1.4, "più colpi che ignorano la difesa"),
-          12: (1.4, 1.4, "×(1 + 0,08 per status)"), 13: (1.15, 1.55, "+0,04 al minuto (max 10)"),
+          4: (1.4, 2.0, "1,4 / 1,4 / 2,0"), 5: (1.4, 2.2, "note 1,4; recital 2,2"), 6: (1.4, 2.0, "1,4 / 1,4 / 2,0"),
+          7: (1.4, 2.4, "+0,05 per ogni attacco già fatto sul mostro (max 20)"), 8: (1.65, 1.65, ""), 9: (1.3, 2.6, "scarica 2,6"),
+          10: (1.4, 2.24, "+60% al 3° colpo, +25% dal 4° al 6°"), 11: (1.4, 1.4, "più spari che ignorano la difesa"),
+          12: (1.3, 1.3, "+0,1 per ogni stato sul mostro"), 13: (1.15, 1.55, "+0,04 al minuto (max 10)"),
           14: (1.15, 2.5, "da 1,15 (vita piena) a 2,5 (vita 0)"), 15: (1.45, 1.45, "")}
 
 # ---------------------------------------------------------------- pulizia
@@ -351,23 +351,22 @@ for g, n in sorted(MOSTRI.items()):
 
 # ---------------------------------------------------------------- armi
 DESC_CLASSE = {
-    1: "Colpi lenti e potenti: si carica e il colpo caricato fa molti più danni.",
-    2: "Combo di tre colpi sempre più forti; i colpi critici fanno più danni che con le altre armi.",
-    3: "Catene di colpi multipli che fanno sanguinare il mostro.",
+    1: "Colpi lenti e potenti: le cariche crescono, e i critici fanno arrivare prima la carica più forte.",
+    2: "Combo di tre colpi sempre più forti con oli che applicano stati; i critici fanno più danni che con le altre armi.",
+    3: "Catene di colpi multipli che fanno sanguinare ed esplodere il mostro.",
     4: "Combo di colpi sempre più forti che mandano il mostro KO.",
     5: "Due note e poi un recital: il recital è il colpo più forte e dà un buff a tutta la squadra (attacco, critico o difesa secondo le note).",
     6: "Perfora la difesa del mostro e ne riduce i colpi.",
-    7: "Più colpi metti a segno, più il contatore della spada sale e più fai danni.",
-    8: "Danno costante e alto a ogni colpo.",
-    9: "Carica le fiale e poi le scarica in un colpo potentissimo.",
-    10: "Combo: il terzo colpo è molto forte e i colpi successivi restano potenziati.",
+    7: "Più attacchi metti a segno sul mostro, più fai danni.",
+    8: "Danno costante e alto a ogni colpo, con gli estratti che potenziano attacco, difesa e critico.",
+    9: "Carica scudo e lama e poi scarica; un critico sulla scarica la trasforma in ascia.",
+    10: "Applica una fiala, poi si trasforma in spada: il terzo colpo è molto forte e i successivi restano potenziati.",
     11: "Oltre ai colpi normali spara colpi che ignorano la difesa del mostro.",
-    12: "Più stati ha il mostro (veleno, paralisi, sonno...), più fa danni.",
+    12: "Proiettili con stati a caso; più stati ha il mostro, più fa danni.",
     13: "Più dura la caccia, più diventa forte.",
-    14: "Più il mostro ha poca vita, più fa danni; a volte schiva il contrattacco.",
-    15: "Danno costante a ogni colpo.",
+    14: "Più il mostro ha poca vita, più fa danni; schiva i contrattacchi e carica fiale di stato.",
+    15: "Ryuki che abbassa la difesa e lo fa esplodere al quinto colpo.",
 }
-
 
 def ramo_base(v):
     """'Iniziale III' -> 'Iniziale'"""
@@ -403,35 +402,32 @@ s = ["# Armi", "",
      "| Deriva da | l'arma da potenziare per ottenerla |"]
 write("armi/index.md", "\n".join(s))
 
-# combo delle armi (dal codice del bot 0.10.3: alma/combos.py e alma/combat.py). I moltiplicatori si applicano
+# combo delle armi (dal codice del bot 0.11: alma/combos.py, alma/combat.py e alma/status.py). I moltiplicatori si applicano
 # sopra l'attacco del livello × l'attacco dell'arma. La combo è per giocatore e per classe d'arma, e finisce col mostro.
 COMBO = {
  1: """Lo Spadone carica i colpi: **carica 1 → 2 → 3**, poi si ricomincia.
 
 | Colpo | Danno |
 |---|---|
-| Carica 1 | ×1,5 |
-| Carica 2 | ×1,7 |
-| Carica 3 | ×2,2 |
-| Supercarica | ×3,0 (non può essere critico) |
+| Carica 1 | ×1,3 |
+| Carica 2 | ×1,6 |
+| Carica 3 | ×2,0 |
+| Supercarica | ×2,5 (non può essere critico) |
 
-- **Critico sulla carica 1**: il prossimo colpo è subito una carica 3.
-- **Critico sulla carica 2**: +10% di danno e il prossimo colpo è una carica 3.
+- **Critico sulla carica 1 o 2**: il prossimo colpo è subito una carica 3.
 - **Critico sulla carica 3**: il prossimo colpo è una **supercarica**, poi si torna alla carica 1.
-- Contro un mostro addormentato fa ×2,3 invece di ×2.
+- Senza critici il giro è sempre 1 → 2 → 3.
 - [Carica su](../abilita/carica-su.md) aggiunge +0,2 a ogni carica; [Concentrazione](../abilita/concentrazione.md) dà +10/+20 di affinità sulle cariche 1-3.""",
- 2: """Giro di **3 colpi**: il primo applica un olio, gli altri due lo sfruttano.
+ 2: """Giro di **3 colpi** sempre più forti, con gli **oli**.
 
-| Colpo | Danno | Effetto |
-|---|---|---|
-| 1 | ×1,3 | applica un olio a caso (vedi sotto) |
-| 2 | ×1,6 | usa l'olio |
-| 3 | ×1,8 | usa l'olio |
+| Colpo | Danno |
+|---|---|
+| 1 | ×1,3 |
+| 2 | ×1,6 |
+| 3 | ×1,8 |
 
-- **Olio attacco**: colpi 2 e 3 +15% di danno.
-- **Olio critico**: colpi 2 e 3 +40 di affinità.
-- **Olio debuff**: subito sul mostro uno tra olio resistenza, paralisi e sonno (uno non già attivo). Vedi [stati](../guida/03-stati-e-danni.md).
-- Il critico della Spada e scudo vale sempre +0,3 in più; ogni critico ha il 50% di far sanguinare o avvelenare il mostro.""",
+- A ogni colpo 1 del giro la Spada e scudo prende un **olio nuovo** a caso (diverso dal precedente) tra **fatica, paralisi, sonno, esplosione e veleno**, e **ogni colpo** prova ad applicarlo (vedi [stati](../guida/03-stati-e-danni.md)).
+- **Critico**: vale ×1,5 di base invece di ×1,2 e applica anche un **secondo olio** a caso.""",
  3: """Ogni attacco è una **catena da 1 a 5 colpi**; ogni colpo tira il critico per conto suo.
 
 | Colpi nell'attacco | Danno totale dell'attacco |
@@ -442,23 +438,22 @@ COMBO = {
 | 4 | ×2,7 |
 | 5 | ×2,9 |
 
-- **Prossimo attacco**: con almeno un critico, +2 colpi; altrimenti 30% di probabilità di +1 colpo; se no torna a 1 colpo.
-- Ogni colpo ha il 25% di aggiungere 1 stack di **sanguinamento**.
+- **Prossimo attacco**: 30% di probabilità di un colpo in più (+10% se l'attacco ha fatto almeno un critico); se no si torna a 1 colpo.
+- Ogni colpo ha il 25% di aggiungere 1 stack di **sanguinamento** e il 25% di un colpo d'**esplosione**.
 - Con le Doppie lame del ramo **Status** la probabilità di paralisi o sonno si tira **per ogni colpo** dell'attacco (3 colpi = 3 tiri); il veleno al primo colpo resta sicuro.
 - La difesa del mostro si toglie una volta sola da tutto l'attacco.
-- [Concentrazione](../abilita/concentrazione.md) porta la probabilità di allungare la catena a 40%/50%.
+- [Concentrazione](../abilita/concentrazione.md) +10%/+20% alla probabilità di allungare la catena.
 - Con [Tutto per tutto](../abilita/tutto-per-tutto.md) l'attacco è sempre di 1 colpo.""",
  4: """Giro di **3 colpi** che mandano il mostro **KO**.
 
 | Colpo | Danno | KO |
 |---|---|---|
 | 1 | ×1,4 | 15% di probabilità; se va a segno, +1 minuto prima della fuga |
-| 2 | ×1,6 | 15% di probabilità; se va a segno, +1 minuto prima della fuga |
-| 3 | ×2,4 | sempre |
+| 2 | ×1,4 | 15% di probabilità; se va a segno, +1 minuto prima della fuga |
+| 3 | ×2,0 | sempre |
 
-- **Critico**: onda d'urto, +30% di danno.
-- Il KO fa più male al colpo successivo (vedi [stati](../guida/03-stati-e-danni.md)).
-- **Resistenza al KO:** l'attacco che fa uscire il mostro dal KO non può rimandarlo KO, e dopo ogni KO il mostro resiste ai **2 colpi da KO** successivi ("Il mostro resiste al KO! (ancora N)").
+- **Critico**: manda il mostro KO e fa +5% di danno.
+- Il KO vale la **soglia di tolleranza**: dopo il primo, il mostro resiste ai colpi da KO finché non ne riceve 3, poi 6, 12… (vedi [stati](../guida/03-stati-e-danni.md)).
 - [Maestro del Ko](../abilita/maestro-del-ko.md) +15% di probabilità di KO, [Concentrazione](../abilita/concentrazione.md) +10%/+20%, [Carica su](../abilita/carica-su.md) +0,15 a ogni colpo.""",
  5: """**Due note e poi un recital**, che dà un bonus a tutta la squadra.
 
@@ -479,30 +474,26 @@ COMBO = {
 
 - L'ordine delle note non conta.
 - I bonus **non si sommano**: per ogni tipo (attacco, affinità, difesa) resta il più forte fino alla fine del mostro; tipi diversi convivono.
-- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) raddoppia i bonus (+20%, o +30% con due note uguali); con [Maestro del Ko](../abilita/maestro-del-ko.md) il recital manda il mostro KO (con la stessa resistenza al KO del Martello: dopo ogni KO il mostro resiste ai 2 KO successivi).
+- **Critico**: manda il mostro KO (con la soglia di tolleranza, vedi [stati](../guida/03-stati-e-danni.md)).
+- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) raddoppia i bonus (+20%, o +30% con due note uguali); con [Maestro del Ko](../abilita/maestro-del-ko.md) anche il recital manda il mostro KO.
 - [Incoraggiare](../abilita/incoraggiare.md) aumenta il danno del Corno quando un bonus è attivo.""",
  6: """Giro di **3 colpi** che passano la difesa del mostro.
 
 | Colpo | Danno | Difesa del mostro |
 |---|---|---|
-| 1 | ×1,5 | conta al 20% |
-| 2 | ×1,5 | conta al 70% |
+| 1 | ×1,4 | conta al 20% |
+| 2 | ×1,4 | conta al 70% |
 | 3 – carica potenziata | ×2,0 | conta al 70% |
 
 - **Sorpresa**: il primo colpo in assoluto che il mostro riceve fa +30% di danno (non cambia la difesa).
+- **Critico**: ignora un altro 30% della difesa che resta.
 - La difesa del mostro non scende mai sotto zero: con [Attacco perforante](../abilita/attacco-perforante.md) al livello 3 o più il 1° colpo può ignorarla del tutto.
-- Finché usi la Lancia, i contrattacchi del mostro fanno il 7% di danni in meno.
-""",
- 7: """Ogni colpo vale **×1,5**; lo **spirito** cresce durante la caccia e il terzo colpo sfrutta la squadra.
+- Finché usi la Lancia, i contrattacchi del mostro fanno il 7% di danni in meno.""",
+ 7: """Ogni colpo vale **×1,4, più 0,05 per ogni attacco** che hai già fatto con la Spada lunga su quel mostro, fino a 20 attacchi (×2,4).
 
-| Colpo del giro | Effetto |
-|---|---|
-| 1 | normale |
-| 2 | spirito +10% di attacco, fino a +30% (resta fino alla fine del mostro) |
-| 3 – fendente dello spirito | +12% per ogni altro cacciatore che ha già colpito il mostro |
-
-- Contro un mostro KO: +10%; il colpo sul mostro KO vale ×1,15 invece di ×1,10. La paralisi non dà più questo bonus.
-- [Amicizia](../abilita/amicizia.md) conta come alleati in più sul fendente.""",
+- **Critico**: conta come **2 attacchi**.
+- Contro un mostro KO: un altro +10%.
+- [Amicizia](../abilita/amicizia.md) conta come attacchi in più (+1/+2/+4).""",
  8: """Il Falcione raccoglie **estratti**: ogni colpo vale **×1,65**.
 
 - A ogni attacco ottieni un estratto, che dura 5 attacchi. Un estratto che **non hai** è **5 volte** più probabile di uno già attivo: con un estratto attivo, riprendere lo stesso capita 1 volta su 11; senza estratti, ogni colore è 1 su 3.
@@ -513,53 +504,54 @@ COMBO = {
 | giallo | difesa +10% contro i contrattacchi |
 | bianco | affinità +10 |
 
-- **Tutti e tre insieme**: diventano +15% ciascuno e durano 10 attacchi; in più, a ogni attacco, 25% di probabilità di un **estratto verde** che cura il **5%** della vita massima.
+- **Tutti e tre insieme**: diventano +15% ciascuno e durano 10 attacchi, e finché durano non arrivano estratti nuovi; in più, a ogni attacco, 33% di probabilità di un **estratto verde** che cura il **5%** della vita massima.
 - **Critico**: avvelena il mostro (se non lo è già).""",
- 9: """Giro di **6 colpi**: carica la lama, carica le fiale, scarica.
+ 9: """Giro di **3 colpi**: carica lo scudo, carica la lama, scarica.
 
 | Colpo | Danno | Effetto |
 |---|---|---|
-| 1 | ×1,3 | **lama carica**: +5% a tutti i colpi fino alla fine del giro |
-| 2 | ×1,3 | fiale |
+| 1 | ×1,3 | **scudo carico**: difesa +10% |
+| 2 | ×1,3 | **lama carica**: da qui +5% a tutti i colpi |
 | 3 – scarica | ×2,6 | |
-| 4 | ×1,3 | **scudo carico** (se la lama è carica): difesa +10% |
-| 5 | ×1,3 | fiale |
-| 6 – scarica finale | ×2,6 | con lama e scudo carichi: **scarica suprema**, +15% |
 
-- Dopo il colpo 6 lama e scudo si scaricano e il giro ricomincia.
-- [Carica su](../abilita/carica-su.md) +0,25 alle scariche; [Cartucciera](../abilita/cartucciera.md) +0,25/+0,5 alle scariche.""",
- 10: """Giro di **6 colpi**, ognuno ×1,4: indebolisce il mostro, poi si trasforma in spada.
+- **Critico sulla scarica**: la lama diventa un'**ascia caricata** per 3 colpi, ognuno ×1,8 con 3-5 fiale (+2% ciascuna); il 3° colpo dell'ascia fa +15%. Poi lama e scudo si scaricano e si riparte dal colpo 1.
+- [Carica su](../abilita/carica-su.md) +0,25 alla scarica; [Cartucciera](../abilita/cartucciera.md) +0,25/+0,5 alla scarica.""",
+ 10: """Giro di **6 colpi**, ognuno ×1,4: applica una fiala, poi si trasforma in spada.
 
 | Colpo | Effetto |
 |---|---|
-| 1 | **fiala fatica**: la difesa del mostro scende (−7%) fino alla fine del mostro |
+| 1 | **fiala** a caso: esplosione, paralisi, fatica o veleno, applicata al mostro |
 | 2 | carica la spada |
 | 3 – trasformazione | +60% |
 | 4, 5, 6 | +25% |
 
-- **Critico**: paralizza il mostro (se non lo è già).
+- **Critico**: riapplica la fiala del giro.
 - [Carica su](../abilita/carica-su.md) +20% alla trasformazione.""",
  11: """Ogni colpo vale **×1,4** e può **sparare**; giro di 6 colpi.
 
 - A ogni attacco, 50% di probabilità di uno **sparo**: +30% del colpo, ignora la difesa e aggiunge 1 stack di **sanguinamento**.
-- Dal colpo 4 al 6 c'è l'**esplosivo** sul mostro: gli spari possibili sono 2 per attacco.
+- Al colpo 4 piazza l'**esplosivo** sul mostro: dal colpo 4 al 6 gli spari possibili sono 2 per attacco.
+- **Critico**: spara sempre almeno una volta e mette a segno un colpo d'**esplosione**.
 - [Artiglieria](../abilita/artiglieria.md) potenzia gli spari, [Cartucciera](../abilita/cartucciera.md) +10%/+20% di probabilità di sparare.
 - Con [Tutto per tutto](../abilita/tutto-per-tutto.md) non spara.""",
- 12: """Ogni colpo vale **×1,4**, più **+8% per ogni stato** attivo sul mostro.
+ 12: """Ogni colpo vale **×1,3**, più **+0,1 per ogni stato** attivo sul mostro.
 
-- A ogni attacco, 50% di probabilità di un **proiettile speciale** a caso tra paralisi, sonno, fatica, sanguinamento e veleno (uno non ancora attivo; il sanguinamento si accumula).
+- A ogni attacco, 50% di probabilità di un **proiettile speciale** a caso tra paralisi, sonno, fatica, sanguinamento, veleno ed esplosione.
+- **Critico**: applica **2 stati** a caso.
 - [Cartucciera](../abilita/cartucciera.md) +10%/+20% di probabilità del proiettile.""",
- 13: """**Ignora la difesa del mostro** e diventa più forte più dura la caccia.
+ 13: """Diventa più forte più dura la caccia.
 
 - Danno ×1,15, più +0,04 per ogni minuto da quando il mostro è comparso, fino a 10 minuti (×1,55).
 - 10% di probabilità di un **colpo potenziato** che fa danno doppio.
-- **Critico**: addormenta il mostro (se non lo è già).
+- **Critico**: della difesa del mostro conta solo il **60%**.
 - [Balistica](../abilita/balistica.md) conta 1,5/3 minuti in più; [Artiglieria](../abilita/artiglieria.md) e [Cartucciera](../abilita/cartucciera.md) aumentano il danno.
 - Con [Tutto per tutto](../abilita/tutto-per-tutto.md) niente colpo potenziato.""",
  14: """Più **forte quando il mostro ha poca vita**, e schiva i contrattacchi.
 
 - Danno da ×1,15 (mostro a vita piena) a ×2,5 (mostro quasi morto), in proporzione alla vita che gli manca.
-- Finché usi l'Arco, 30% di probabilità di **schivare** il contrattacco.
+- Finché usi l'Arco, 30% di probabilità di **schivare** il contrattacco. Dopo una schivata (anche con [Evasione](../abilita/evasione.md)) il colpo successivo fa **×1,3**.
+- A ogni colpo, 10% di probabilità di **caricare una fiala** per il colpo dopo: esplosione, paralisi, fatica, sonno o veleno.
+- **Critico**: carica sempre una fiala (se non ce n'è già una).
 - [Balistica](../abilita/balistica.md) alza il massimo; [Cartucciera](../abilita/cartucciera.md) +10%/+20% di danno.""",
  15: """Giro di **5 colpi**, ognuno ×1,45, con il **ryuki**.
 
@@ -567,9 +559,9 @@ COMBO = {
 |---|---|
 | 1 | applica il **ryuki** sul mostro: difesa −10% fino alla fine del mostro |
 | 2, 3, 4 | normali |
-| 5 | **esplosione del ryuki**: +100% (il ryuki resta) |
+| 5 | **esplosione del ryuki**: ×2 (il ryuki resta); un altro +10% se sul mostro c'è un'esplosione in carica |
 
-- Solo i **critici** fanno sanguinare il mostro (+1 stack).""",
+- **Critico**: sanguinamento (+1 stack) e un colpo d'**esplosione**.""",
 }
 
 for c in sorted(classi):
@@ -718,7 +710,10 @@ s = ["# Armature", "",
      "- Ogni pezzo dà dei **punti** in una o più abilità. I punti di tutti i pezzi, delle gemme e del talismano si **sommano**.",
      "- Ogni abilità ha un **livello massimo**: i punti oltre il massimo non servono.",
      "- Non serve indossare pezzi dello stesso set: puoi **mischiare** pezzi di armature diverse per avere le abilità che preferisci.",
-     "- Alcuni pezzi hanno un'abilità **negativa** (per esempio Pacifico o Maledizione): è il prezzo da pagare per pezzi molto forti.", "",
+     "- Alcuni pezzi hanno un'abilità **negativa** (per esempio Pacifico o Maledizione): è il prezzo da pagare per pezzi molto forti.",
+     "- Le [abilità combinate](../abilita/index.md#combinata) (come Furia o Lampo) crescono con i tier: **al T1 non ci sono** (al loro posto 2 punti dell'abilità base); "
+     "al T2 solo nei set dall'81 al 100, al massimo 1 punto per set; dal T3 un punto anche in quasi tutti gli altri set. "
+     "[Attacco forte](../abilita/attacco-forte.md) c'è solo dal T3.", "",
      "## Essenze", "",
      "Alcuni set di mostri iconici hanno un'**essenza**: un'abilità speciale che si attiva indossando più pezzi dello **stesso set**.", "",
      "| Pezzi dello stesso set | Livello dell'essenza |", "|---|---|",
@@ -863,10 +858,10 @@ for a in abil:
               "(vedi le [combo delle armi](../armi/index.md)):", "",
               "- **Arco**: da ×1,15 fino a ×2,5 sul mostro quasi morto;",
               "- **Falcione** ×1,65;",
-              "- **Balestra pesante**: da ×1,15 fino a ×1,55 a caccia avanzata, e ignora la difesa;",
-              "- **Spadone**, **Doppie lame** e **Spada lunga** ×1,5; **Tonfa** ×1,45;",
-              "- ×1,4: Lancia, Spadascia, Martello, Balestra leggera, Lancia-fucile, Corno;",
-              "- ×1,3: Spada e scudo, Lama caricata.", "",
+              "- **Balestra pesante**: da ×1,15 fino a ×1,55 a caccia avanzata;",
+              "- **Doppie lame** ×1,5; **Tonfa** ×1,45;",
+              "- ×1,4: Lancia (+30% se è il primo colpo sul mostro), Spada lunga, Spadascia, Martello, Lancia-fucile, Corno;",
+              "- ×1,3: Spadone, Spada e scudo, Lama caricata, Balestra leggera.", "",
               "Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×1,35–1,65."]
     p += ["", "## Dove si trova", ""]
     trovato = False

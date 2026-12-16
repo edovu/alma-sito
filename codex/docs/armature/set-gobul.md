@@ -55,7 +55,7 @@
 |---|---|---|---|---|---|
 | T1 | 48 | — | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1 | Gobul: Pelle ×10 | 1.890 |
 | T2 | 213 | — | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1 | Gobul: Pelle ×18<br>Gobul: Esca ×4 | 19.860 |
-| T3 | 330 | 1 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Gobul: Pelle ×28<br>Gobul: Esca ×11<br>Minerale di machalite ×9 | 60.410 |
+| T3 | 330 | 1 | [Fomentare](../abilita/fomentare.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Gobul: Pelle ×28<br>Gobul: Esca ×11<br>Minerale di machalite ×9 | 60.410 |
 | T4 | 415 | 1 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Gobul: Pelle ×41<br>Gobul: Esca ×21<br>Gobul: Gemma ×4<br>Minerale di machalite ×14 | 99.970 |
 | T5 | 535 | 1 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Gobul: Pelle ×60<br>Gobul: Esca ×36<br>Gobul: Gemma ×8<br>Minerale di machalite ×24 | 217.490 |
 

@@ -65,7 +65,7 @@
 |---|---|---|---|---|---|
 | T1 | 25 | — | [Attacco su](../abilita/attacco-su.md) 1 | Bulldrome: Zanna ×10<br>Bullfango: Pelle ×6 | 620 |
 | T2 | 196 | — | [Attacco su](../abilita/attacco-su.md) 2 | Bulldrome: Zanna ×18<br>Bulldrome: Pelle ×4<br>Bullfango: Pelle ×10 | 17.250 |
-| T3 | 318 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Bulldrome: Zanna ×28<br>Bulldrome: Pelle ×11<br>Bullfango: Pelle ×17<br>Minerale di ferro ×9 | 56.030 |
+| T3 | 318 | 1 | [Furia](../abilita/furia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Bulldrome: Zanna ×28<br>Bulldrome: Pelle ×11<br>Bullfango: Pelle ×17<br>Minerale di ferro ×9 | 56.030 |
 | T4 | 406 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Bulldrome: Zanna ×41<br>Bulldrome: Pelle ×21<br>Bulldrome: Gemma ×4<br>Bullfango: Pelle ×29<br>Minerale di ferro ×14 | 94.960 |
 | T5 | 532 | 1 | [Attacco su](../abilita/attacco-su.md) 3 | Bulldrome: Zanna ×60<br>Bulldrome: Pelle ×36<br>Bulldrome: Gemma ×8<br>Bullfango: Pelle ×48<br>Minerale di ferro ×24 | 211.350 |
 

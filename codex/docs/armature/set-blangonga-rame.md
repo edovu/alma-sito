@@ -23,8 +23,8 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 77 | 1 | [Attacco forte](../abilita/attacco-forte.md) 1 | Blangonga rame: Pelliccia ×10 | 3.960 |
-| T2 | 234 | 2 | [Attacco forte](../abilita/attacco-forte.md) 2 | Blangonga rame: Pelliccia ×18<br>Blangonga rame: Pelle ×4 | 23.360 |
+| T1 | 77 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Blangonga rame: Pelliccia ×10 | 3.960 |
+| T2 | 234 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Blangonga rame: Pelliccia ×18<br>Blangonga rame: Pelle ×4 | 23.360 |
 | T3 | 345 | 2 | [Attacco forte](../abilita/attacco-forte.md) 2 | Blangonga rame: Pelliccia ×28<br>Blangonga rame: Pelle ×11<br>Minerale di carbalite ×9 | 66.200 |
 | T4 | 426 | 2 | [Attacco forte](../abilita/attacco-forte.md) 3 | Blangonga rame: Pelliccia ×41<br>Blangonga rame: Pelle ×21<br>Blangonga rame: Gemma ×4<br>Minerale di carbalite ×14 | 106.540 |
 | T5 | 540 | 3 | [Furia](../abilita/furia.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Blangonga rame: Pelliccia ×60<br>Blangonga rame: Pelle ×36<br>Blangonga rame: Gemma ×8<br>Minerale di carbalite ×24 | 225.500 |
@@ -55,7 +55,7 @@
 |---|---|---|---|---|---|
 | T1 | 77 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 1 | Blangonga rame: Pelliccia ×10 | 3.960 |
 | T2 | 234 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | Blangonga rame: Pelliccia ×18<br>Blangonga rame: Pelle ×4 | 23.360 |
-| T3 | 345 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | Blangonga rame: Pelliccia ×28<br>Blangonga rame: Pelle ×11<br>Minerale di carbalite ×9 | 66.200 |
+| T3 | 345 | 1 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Colpo disarmato](../abilita/colpo-disarmato.md) 1 | Blangonga rame: Pelliccia ×28<br>Blangonga rame: Pelle ×11<br>Minerale di carbalite ×9 | 66.200 |
 | T4 | 426 | 2 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Blangonga rame: Pelliccia ×41<br>Blangonga rame: Pelle ×21<br>Blangonga rame: Gemma ×4<br>Minerale di carbalite ×14 | 106.540 |
 | T5 | 540 | 2 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Blangonga rame: Pelliccia ×60<br>Blangonga rame: Pelle ×36<br>Blangonga rame: Gemma ×8<br>Minerale di carbalite ×24 | 225.500 |
 

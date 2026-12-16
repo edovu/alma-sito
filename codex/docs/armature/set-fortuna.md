@@ -63,7 +63,7 @@
 |---|---|---|---|---|---|
 | T1 | 16 | — | [Vita su](../abilita/vita-su.md) 1 | Erba ×12<br>Insettamaro ×12 | 300 |
 | T2 | 190 | — | [Vita su](../abilita/vita-su.md) 1 | Pianta da linfa ×18<br>Larva serpente ×18 | 16.400 |
-| T3 | 314 | — | [Vita su](../abilita/vita-su.md) 1 | Dosbiscus ×28<br>Insetto ercole ×28 | 54.590 |
+| T3 | 314 | — | [Fortezza](../abilita/fortezza.md) 1 | Dosbiscus ×28<br>Insetto ercole ×28 | 54.590 |
 | T4 | 403 | 1 | [Vita su](../abilita/vita-su.md) 1 | Grancorno ×41<br>Mosca corno ×41<br>Seme armatura ×12 | 93.300 |
 | T5 | 530 | 1 | [Vita su](../abilita/vita-su.md) 1 | Fiore mirastelle ×60<br>Scarabeo farfalla ×60<br>Seme armatura ×18 | 209.310 |
 

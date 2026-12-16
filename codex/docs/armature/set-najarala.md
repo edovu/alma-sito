@@ -35,7 +35,7 @@
 |---|---|---|---|---|---|
 | T1 | 72 | 1 | [Status up](../abilita/status-up.md) 1 | Najarala: Pelle ×10 | 3.530 |
 | T2 | 230 | 1 | [Status up](../abilita/status-up.md) 2 | Najarala: Pelle ×18<br>Najarala: Scaglia ×4 | 22.670 |
-| T3 | 343 | 2 | [Status up](../abilita/status-up.md) 2 | Najarala: Pelle ×28<br>Najarala: Scaglia ×11<br>Minerale di dragonite ×9 | 65.070 |
+| T3 | 343 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Najarala: Pelle ×28<br>Najarala: Scaglia ×11<br>Minerale di dragonite ×9 | 65.070 |
 | T4 | 424 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Najarala: Pelle ×41<br>Najarala: Scaglia ×21<br>Najarala: Gemma ×4<br>Minerale di dragonite ×14 | 105.260 |
 | T5 | 539 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Najarala: Pelle ×60<br>Najarala: Scaglia ×36<br>Najarala: Gemma ×8<br>Minerale di dragonite ×24 | 223.940 |
 

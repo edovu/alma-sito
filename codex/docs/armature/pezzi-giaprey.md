@@ -25,7 +25,7 @@
 |---|---|---|---|---|---|
 | T1 | 1 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Giaprey: Scaglia ×10 | 40 |
 | T2 | 183 | — | [Occhio critico](../abilita/occhio-critico.md) 2 | Giaprey: Scaglia ×18<br>Giaprey: Pelle ×4 | 15.460 |
-| T3 | 309 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Giaprey: Scaglia ×28<br>Giaprey: Pelle ×11<br>Minerale di ferro ×9 | 52.980 |
+| T3 | 309 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Giaprey: Scaglia ×28<br>Giaprey: Pelle ×11<br>Minerale di ferro ×9 | 52.980 |
 | T4 | 400 | 1 | [Occhio critico](../abilita/occhio-critico.md) 3 | Giaprey: Scaglia ×41<br>Giaprey: Pelle ×21<br>Giaprey: Artiglio affilato ×4<br>Minerale di ferro ×14 | 91.450 |
 | T5 | 529 | 1 | [Occhio critico](../abilita/occhio-critico.md) 3 | Giaprey: Scaglia ×60<br>Giaprey: Pelle ×36<br>Giaprey: Artiglio affilato ×8<br>Minerale di ferro ×24 | 207.020 |
 

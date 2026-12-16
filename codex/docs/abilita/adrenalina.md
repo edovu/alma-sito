@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Categoria | [Condizionale](index.md#condizionale) |
-| Livello massimo | 3 (fino a 5 con [Essenza del Rajang](essenza-del-rajang.md)) |
+| Livello massimo | 3 |
 | Armi | tutte |
 | Si trova su | armature, gemme |
 
@@ -22,8 +22,6 @@
 | 1 | sotto il 50% della propria vita: danni +5% |
 | 2 | sotto il 50% della propria vita: danni +10% |
 | 3 | sotto il 50% della propria vita: danni +15% |
-| 4 *(con essenza)* | sotto il 50% della propria vita: danni +25% |
-| 5 *(con essenza)* | sotto il 50% della propria vita: danni +35% |
 
 ## Dove si trova
 

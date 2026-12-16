@@ -25,7 +25,7 @@
 |---|---|---|---|---|---|
 | T1 | 62 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Gammoth: Pelliccia ×10 | 2.780 |
 | T2 | 222 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Gammoth: Pelliccia ×18<br>Gammoth: Zanna ×4 | 21.420 |
-| T3 | 337 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Gammoth: Pelliccia ×28<br>Gammoth: Zanna ×11<br>Minerale di dragonite ×9 | 63.010 |
+| T3 | 337 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | Gammoth: Pelliccia ×28<br>Gammoth: Zanna ×11<br>Minerale di dragonite ×9 | 63.010 |
 | T4 | 420 | 2 | [Difesa su](../abilita/difesa-su.md) 3 | Gammoth: Pelliccia ×41<br>Gammoth: Zanna ×21<br>Gammoth: Gemma ×4<br>Minerale di dragonite ×14 | 102.920 |
 | T5 | 538 | 2 | [Difesa su](../abilita/difesa-su.md) 3<br>[Adrenalina](../abilita/adrenalina.md) 1 | Gammoth: Pelliccia ×60<br>Gammoth: Zanna ×36<br>Gammoth: Gemma ×8<br>Minerale di dragonite ×24 | 221.100 |
 

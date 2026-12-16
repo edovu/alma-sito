@@ -1,0 +1,47 @@
+# Evasione potente
+
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Evasione potente</p>
+
+| | |
+|---|---|
+| Categoria | [Condizionale](index.md#condizionale) |
+| Livello massimo | 2 |
+| Armi | tutte |
+| Si trova su | gemme, abilità combinate |
+
+</div>
+
+**Evasione potente** è un'abilità della categoria *Condizionale* (si attivano solo in certe situazioni).
+
+## Effetto
+
+| Livello | Effetto |
+|---|---|
+| 1 | dopo una schivata (Evasione o Arco), l'attacco successivo fa +5% di danno |
+| 2 | dopo una schivata (Evasione o Arco), l'attacco successivo fa +10% di danno |
+
+## Dove si trova
+
+### Gemme
+
+| Gemma | Punti | Livello richiesto | Materiali | Zenny |
+|---|---|---|---|---|
+| Gemma Evasione potente I | 1 | 60 | Gioiello suiko ×3<br>Yian Kut-Ku: Scaglia ×15 | 20.200 |
+| Gemma Evasione potente II | 2 | 200 | Gioiello scorrisangue ×6<br>Nargacuga: Pelle ×22<br>Nargacuga: Gemma ×6 | 833.600 |
+
+### Abilità combinate
+
+| Combinata | Livelli dati |
+|---|---|
+| [Evasione assoluta](evasione-assoluta.md) | liv 1: +1, liv 2: +1, liv 3: +2 |
+
+
+## Vedi anche
+
+- [Tutte le abilità condizionale](index.md#condizionale)
+- [Come funzionano i punti abilità](../armature/index.md#come-funzionano-le-abilita)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

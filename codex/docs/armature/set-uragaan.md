@@ -55,7 +55,7 @@
 |---|---|---|---|---|---|
 | T1 | 84 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1 | Uragaan: Scaglia ×10 | 4.480 |
 | T2 | 238 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1 | Uragaan: Scaglia ×18<br>Uragaan: Mento ×4 | 24.180 |
-| T3 | 349 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1<br>[Instancabile](../abilita/instancabile.md) 1 | Uragaan: Scaglia ×28<br>Uragaan: Mento ×11<br>Minerale di carbalite ×9 | 67.520 |
+| T3 | 349 | 1 | [Fomentare](../abilita/fomentare.md) 1<br>[Instancabile](../abilita/instancabile.md) 1 | Uragaan: Scaglia ×28<br>Uragaan: Mento ×11<br>Minerale di carbalite ×9 | 67.520 |
 | T4 | 428 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Uragaan: Scaglia ×41<br>Uragaan: Mento ×21<br>Uragaan: Gemma ×4<br>Minerale di carbalite ×14 | 108.040 |
 | T5 | 541 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Uragaan: Scaglia ×60<br>Uragaan: Mento ×36<br>Uragaan: Gemma ×8<br>Minerale di carbalite ×24 | 227.320 |
 

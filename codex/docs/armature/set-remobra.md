@@ -35,7 +35,7 @@
 |---|---|---|---|---|---|
 | T1 | 16 | — | [Status up](../abilita/status-up.md) 1 | Remobra: Pelle ×10<br>Erba ×6<br>Pietra ×6 | 300 |
 | T2 | 190 | 1 | [Status up](../abilita/status-up.md) 2 | Remobra: Pelle ×18<br>Remobra: Zanna ×4<br>Erba ×10<br>Pietra ×10 | 16.400 |
-| T3 | 314 | 1 | [Status up](../abilita/status-up.md) 2 | Remobra: Pelle ×28<br>Remobra: Zanna ×11<br>Erba ×17<br>Pietra ×17 | 54.590 |
+| T3 | 314 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Remobra: Pelle ×28<br>Remobra: Zanna ×11<br>Erba ×17<br>Pietra ×17 | 54.590 |
 | T4 | 403 | 2 | [Status up](../abilita/status-up.md) 2 | Remobra: Pelle ×41<br>Remobra: Zanna ×21<br>Remobra: Sacca velenosa ×4<br>Erba ×23<br>Pietra ×23 | 93.300 |
 | T5 | 530 | 2 | [Status up](../abilita/status-up.md) 3 | Remobra: Pelle ×60<br>Remobra: Zanna ×36<br>Remobra: Sacca velenosa ×8<br>Erba ×36<br>Pietra ×36 | 209.310 |
 

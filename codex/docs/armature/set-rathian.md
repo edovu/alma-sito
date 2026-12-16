@@ -55,7 +55,7 @@
 |---|---|---|---|---|---|
 | T1 | 45 | — | [Status up](../abilita/status-up.md) 1 | Rathian: Scaglia ×10 | 1.720 |
 | T2 | 211 | — | [Status up](../abilita/status-up.md) 2 | Rathian: Scaglia ×18<br>Rathian: Punta ×4 | 19.530 |
-| T3 | 329 | 1 | [Status up](../abilita/status-up.md) 2 | Rathian: Scaglia ×28<br>Rathian: Punta ×11<br>Minerale di machalite ×9 | 59.860 |
+| T3 | 329 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Rathian: Scaglia ×28<br>Rathian: Punta ×11<br>Minerale di machalite ×9 | 59.860 |
 | T4 | 414 | 1 | [Status up](../abilita/status-up.md) 3 | Rathian: Scaglia ×41<br>Rathian: Punta ×21<br>Rathian: Gemma ×4<br>Minerale di machalite ×14 | 99.340 |
 | T5 | 535 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Rathian: Scaglia ×60<br>Rathian: Punta ×36<br>Rathian: Gemma ×8<br>Minerale di machalite ×24 | 216.720 |
 

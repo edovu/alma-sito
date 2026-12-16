@@ -28,8 +28,8 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Qurupeco](../armature/set-qurupeco.md) | C | Torso (1) |
-| [Set Gobul](../armature/set-gobul.md) | C | Elmo (1) |
+| [Set Qurupeco](../armature/set-qurupeco.md) | C | Elmo (1), Torso (1) |
+| [Set Gobul](../armature/set-gobul.md) | C | Elmo (1), Cinta (1) |
 | [Set Mizutsune](../armature/set-mizutsune.md) | B | Guanti (1) |
 | [Set Uragaan](../armature/set-uragaan.md) | A | Cinta (1) |
 

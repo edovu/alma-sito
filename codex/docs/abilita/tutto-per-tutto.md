@@ -39,10 +39,10 @@ Con Tutto per tutto ogni attacco usa **tutta la stamina**, che torna piena al mo
 
 - **Arco**: da ×1,15 fino a ×2,5 sul mostro quasi morto;
 - **Falcione** ×1,65;
-- **Balestra pesante**: da ×1,15 fino a ×1,55 a caccia avanzata, e ignora la difesa;
-- **Spadone**, **Doppie lame** e **Spada lunga** ×1,5; **Tonfa** ×1,45;
-- ×1,4: Lancia, Spadascia, Martello, Balestra leggera, Lancia-fucile, Corno;
-- ×1,3: Spada e scudo, Lama caricata.
+- **Balestra pesante**: da ×1,15 fino a ×1,55 a caccia avanzata;
+- **Doppie lame** ×1,5; **Tonfa** ×1,45;
+- ×1,4: Lancia (+30% se è il primo colpo sul mostro), Spada lunga, Spadascia, Martello, Lancia-fucile, Corno;
+- ×1,3: Spadone, Spada e scudo, Lama caricata, Balestra leggera.
 
 Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×1,35–1,65.
 

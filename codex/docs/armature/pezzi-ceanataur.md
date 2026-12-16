@@ -25,7 +25,7 @@
 |---|---|---|---|---|---|
 | T1 | 19 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Ceanataur: Corazza ×10 | 410 |
 | T2 | 192 | — | [Bonus critico](../abilita/bonus-critico.md) 2 | Ceanataur: Corazza ×18<br>Ceanataur: Zampa ×4 | 16.720 |
-| T3 | 316 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Ceanataur: Corazza ×28<br>Ceanataur: Zampa ×11<br>Minerale di ferro ×9 | 55.130 |
+| T3 | 316 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Ceanataur: Corazza ×28<br>Ceanataur: Zampa ×11<br>Minerale di ferro ×9 | 55.130 |
 | T4 | 404 | 1 | [Bonus critico](../abilita/bonus-critico.md) 3 | Ceanataur: Corazza ×41<br>Ceanataur: Zampa ×21<br>Ceanataur: Artiglio ×4<br>Minerale di ferro ×14 | 93.920 |
 | T5 | 531 | 1 | [Bonus critico](../abilita/bonus-critico.md) 3 | Ceanataur: Corazza ×60<br>Ceanataur: Zampa ×36<br>Ceanataur: Artiglio ×8<br>Minerale di ferro ×24 | 210.070 |
 

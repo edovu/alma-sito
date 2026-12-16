@@ -35,7 +35,7 @@
 |---|---|---|---|---|---|
 | T1 | 1 | — | [Vita su](../abilita/vita-su.md) 1 | Blango: Pelliccia ×10 | 140 |
 | T2 | 186 | — | [Vita su](../abilita/vita-su.md) 2 | Blango: Pelliccia ×18<br>Blango: Zanna ×4 | 15.880 |
-| T3 | 311 | 1 | [Vita su](../abilita/vita-su.md) 2 | Blango: Pelliccia ×28<br>Blango: Zanna ×11<br>Minerale di ferro ×9 | 53.690 |
+| T3 | 311 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | Blango: Pelliccia ×28<br>Blango: Zanna ×11<br>Minerale di ferro ×9 | 53.690 |
 | T4 | 401 | 1 | [Vita su](../abilita/vita-su.md) 3 | Blango: Pelliccia ×41<br>Blango: Zanna ×21<br>Blango: Artiglio gelido ×4<br>Minerale di ferro ×14 | 92.270 |
 | T5 | 530 | 1 | [Vita su](../abilita/vita-su.md) 3 | Blango: Pelliccia ×60<br>Blango: Zanna ×36<br>Blango: Artiglio gelido ×8<br>Minerale di ferro ×24 | 208.040 |
 

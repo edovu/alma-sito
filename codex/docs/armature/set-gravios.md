@@ -25,7 +25,7 @@
 |---|---|---|---|---|---|
 | T1 | 69 | 1 | [Vita su](../abilita/vita-su.md) 1 | Gravios: Guscio ×10 | 3.320 |
 | T2 | 228 | 1 | [Vita su](../abilita/vita-su.md) 2 | Gravios: Guscio ×18<br>Gravios: Carapace ×4 | 22.330 |
-| T3 | 341 | 2 | [Vita su](../abilita/vita-su.md) 2 | Gravios: Guscio ×28<br>Gravios: Carapace ×11<br>Minerale di dragonite ×9 | 64.500 |
+| T3 | 341 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | Gravios: Guscio ×28<br>Gravios: Carapace ×11<br>Minerale di dragonite ×9 | 64.500 |
 | T4 | 423 | 2 | [Vita su](../abilita/vita-su.md) 2 | Gravios: Guscio ×41<br>Gravios: Carapace ×21<br>Gravios: Gemma ×4<br>Minerale di dragonite ×14 | 104.620 |
 | T5 | 539 | 2 | [Vita su](../abilita/vita-su.md) 3<br>[Cartucciera](../abilita/cartucciera.md) 1 | Gravios: Guscio ×60<br>Gravios: Carapace ×36<br>Gravios: Gemma ×8<br>Minerale di dragonite ×24 | 223.170 |
 

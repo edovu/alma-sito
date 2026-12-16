@@ -35,7 +35,7 @@
 |---|---|---|---|---|---|
 | T1 | 29 | 1 | [Artiglieria](../abilita/artiglieria.md) 1 | Yian Kut-Ku: Scaglia ×10 | 810 |
 | T2 | 199 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | Yian Kut-Ku: Scaglia ×18<br>Yian Kut-Ku: Becco ×4 | 17.680 |
-| T3 | 320 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | Yian Kut-Ku: Scaglia ×28<br>Yian Kut-Ku: Becco ×11<br>Minerale di machalite ×9 | 56.750 |
+| T3 | 320 | 1 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Artiglieria](../abilita/artiglieria.md) 1 | Yian Kut-Ku: Scaglia ×28<br>Yian Kut-Ku: Becco ×11<br>Minerale di machalite ×9 | 56.750 |
 | T4 | 408 | 2 | [Artiglieria](../abilita/artiglieria.md) 3 | Yian Kut-Ku: Scaglia ×41<br>Yian Kut-Ku: Becco ×21<br>Yian Kut-Ku: Gemma ×4<br>Minerale di machalite ×14 | 95.790 |
 | T5 | 532 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Cartucciera](../abilita/cartucciera.md) 2 | Yian Kut-Ku: Scaglia ×60<br>Yian Kut-Ku: Becco ×36<br>Yian Kut-Ku: Gemma ×8<br>Minerale di machalite ×24 | 212.370 |
 

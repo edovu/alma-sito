@@ -103,9 +103,9 @@
 | [Set Alatreon](../armature/set-alatreon.md) | S | Guanti (1 → 2) |
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Stivali (1) |
 | [Set Nakarkos](../armature/set-nakarkos.md) | S | Elmo (1 → 2) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Stivali (1) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Stivali (1 → 2) |
 | [Set Fatalis](../armature/set-fatalis.md) | S | Elmo (1 → 2) |
-| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Cinta (1 → 2) |
+| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Guanti (2), Cinta (1 → 2) |
 | [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Torso (2) |
 
 ### Gemme

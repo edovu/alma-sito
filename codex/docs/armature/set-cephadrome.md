@@ -45,7 +45,7 @@
 |---|---|---|---|---|---|
 | T1 | 28 | — | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Cephadrome: Scaglia ×10<br>Cephalos: Scaglia ×6 | 760 |
 | T2 | 198 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Cephadrome: Scaglia ×18<br>Cephadrome: Pinna ×4<br>Cephalos: Scaglia ×10 | 17.570 |
-| T3 | 320 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Cephadrome: Scaglia ×28<br>Cephadrome: Pinna ×11<br>Cephalos: Scaglia ×17<br>Minerale di machalite ×9 | 56.570 |
+| T3 | 320 | 1 | [Oscurità](../abilita/oscurita.md) 1<br>[Attacco perforante](../abilita/attacco-perforante.md) 1 | Cephadrome: Scaglia ×28<br>Cephadrome: Pinna ×11<br>Cephalos: Scaglia ×17<br>Minerale di machalite ×9 | 56.570 |
 | T4 | 407 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | Cephadrome: Scaglia ×41<br>Cephadrome: Pinna ×21<br>Cephadrome: Gemma ×4<br>Cephalos: Scaglia ×29<br>Minerale di machalite ×14 | 95.580 |
 | T5 | 532 | 2 | [Oscurità](../abilita/oscurita.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | Cephadrome: Scaglia ×60<br>Cephadrome: Pinna ×36<br>Cephadrome: Gemma ×8<br>Cephalos: Scaglia ×48<br>Minerale di machalite ×24 | 212.110 |
 

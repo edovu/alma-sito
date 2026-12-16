@@ -12,7 +12,7 @@
 
 </div>
 
-**Falcione** è una delle 15 classi d'arma. Danno costante e alto a ogni colpo.
+**Falcione** è una delle 15 classi d'arma. Danno costante e alto a ogni colpo, con gli estratti che potenziano attacco, difesa e critico.
 
 ## Combo
 
@@ -26,7 +26,7 @@ Il Falcione raccoglie **estratti**: ogni colpo vale **×1,65**.
 | giallo | difesa +10% contro i contrattacchi |
 | bianco | affinità +10 |
 
-- **Tutti e tre insieme**: diventano +15% ciascuno e durano 10 attacchi; in più, a ogni attacco, 25% di probabilità di un **estratto verde** che cura il **5%** della vita massima.
+- **Tutti e tre insieme**: diventano +15% ciascuno e durano 10 attacchi, e finché durano non arrivano estratti nuovi; in più, a ogni attacco, 33% di probabilità di un **estratto verde** che cura il **5%** della vita massima.
 - **Critico**: avvelena il mostro (se non lo è già).
 
 ## Iniziale

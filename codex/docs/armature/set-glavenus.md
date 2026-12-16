@@ -73,7 +73,7 @@
 |---|---|---|---|---|---|
 | T1 | 64 | — | [Punto debole](../abilita/punto-debole.md) 1 | Glavenus: Scaglia ×10 | 2.980 |
 | T2 | 224 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Glavenus: Scaglia ×18<br>Glavenus: Coda ×4 | 21.760 |
-| T3 | 339 | 1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Glavenus: Scaglia ×28<br>Glavenus: Coda ×11<br>Minerale di dragonite ×9 | 63.570 |
+| T3 | 339 | 1 | [Oscurità](../abilita/oscurita.md) 1<br>[Punto debole](../abilita/punto-debole.md) 1<br>[Instancabile](../abilita/instancabile.md) 1 | Glavenus: Scaglia ×28<br>Glavenus: Coda ×11<br>Minerale di dragonite ×9 | 63.570 |
 | T4 | 421 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Glavenus: Scaglia ×41<br>Glavenus: Coda ×21<br>Glavenus: Gemma ×4<br>Minerale di dragonite ×14 | 103.560 |
 | T5 | 538 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Glavenus: Scaglia ×60<br>Glavenus: Coda ×36<br>Glavenus: Gemma ×8<br>Minerale di dragonite ×24 | 221.870 |
 

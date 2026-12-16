@@ -25,7 +25,7 @@
 |---|---|---|---|---|---|
 | T1 | 36 | — | [Vita su](../abilita/vita-su.md) 1 | Khezu: Fluido ×10 | 1.160 |
 | T2 | 204 | 1 | [Vita su](../abilita/vita-su.md) 2 | Khezu: Fluido ×18<br>Khezu: Pelle ×4 | 18.440 |
-| T3 | 324 | 1 | [Vita su](../abilita/vita-su.md) 2 | Khezu: Fluido ×28<br>Khezu: Pelle ×11<br>Minerale di machalite ×9 | 58.030 |
+| T3 | 324 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | Khezu: Fluido ×28<br>Khezu: Pelle ×11<br>Minerale di machalite ×9 | 58.030 |
 | T4 | 410 | 2 | [Vita su](../abilita/vita-su.md) 3 | Khezu: Fluido ×41<br>Khezu: Pelle ×21<br>Khezu: Gemma ×4<br>Minerale di machalite ×14 | 97.250 |
 | T5 | 533 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | Khezu: Fluido ×60<br>Khezu: Pelle ×36<br>Khezu: Gemma ×8<br>Minerale di machalite ×24 | 214.160 |
 

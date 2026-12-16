@@ -81,12 +81,12 @@ Il **Codex** è il manuale di **Alma**, il bot di caccia della Gilda su Discord:
 -   :material-star-four-points: **[Abilità](abilita/index.md)**
 
     ---
-    Le 80 abilità e dove trovarle.
+    Le 83 abilità e dove trovarle.
 
 -   :material-diamond-stone: **[Gemme](gemme/index.md)**
 
     ---
-    Le 139 gemme da incastonare.
+    Le 144 gemme da incastonare.
 
 -   :material-necklace: **[Talismani](talismani/index.md)**
 

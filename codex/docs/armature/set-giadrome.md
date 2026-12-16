@@ -55,7 +55,7 @@
 |---|---|---|---|---|---|
 | T1 | 14 | — | [Vita su](../abilita/vita-su.md) 1 | Giadrome: Pelle ×10<br>Giaprey: Scaglia ×6 | 260 |
 | T2 | 189 | — | [Vita su](../abilita/vita-su.md) 1 | Giadrome: Pelle ×18<br>Giadrome: Scaglia ×4<br>Giaprey: Scaglia ×10 | 16.300 |
-| T3 | 314 | 1 | [Vita su](../abilita/vita-su.md) 2 | Giadrome: Pelle ×28<br>Giadrome: Scaglia ×11<br>Giaprey: Scaglia ×17<br>Minerale di ferro ×9 | 54.410 |
+| T3 | 314 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | Giadrome: Pelle ×28<br>Giadrome: Scaglia ×11<br>Giaprey: Scaglia ×17<br>Minerale di ferro ×9 | 54.410 |
 | T4 | 403 | 1 | [Vita su](../abilita/vita-su.md) 2 | Giadrome: Pelle ×41<br>Giadrome: Scaglia ×21<br>Giadrome: Gemma ×4<br>Giaprey: Scaglia ×29<br>Minerale di ferro ×14 | 93.100 |
 | T5 | 530 | 1 | [Vita su](../abilita/vita-su.md) 2 | Giadrome: Pelle ×60<br>Giadrome: Scaglia ×36<br>Giadrome: Gemma ×8<br>Giaprey: Scaglia ×48<br>Minerale di ferro ×24 | 209.050 |
 

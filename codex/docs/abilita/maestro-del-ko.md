@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Martello: contatore ko −2 in più a ogni colpo; Corno: i colpi possono mandare KO.
+Martello: probabilità di KO +15% a ogni colpo; Corno: il recital manda il mostro KO.
 
 ## Dove si trova
 

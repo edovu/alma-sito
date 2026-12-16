@@ -35,7 +35,7 @@
 |---|---|---|---|---|---|
 | T1 | 44 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Yian Garuga: Scaglia ×10 | 1.660 |
 | T2 | 210 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Yian Garuga: Scaglia ×18<br>Yian Garuga: Orecchio ×4 | 19.420 |
-| T3 | 328 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Yian Garuga: Scaglia ×28<br>Yian Garuga: Orecchio ×11<br>Minerale di machalite ×9 | 59.680 |
+| T3 | 328 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Yian Garuga: Scaglia ×28<br>Yian Garuga: Orecchio ×11<br>Minerale di machalite ×9 | 59.680 |
 | T4 | 413 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3 | Yian Garuga: Scaglia ×41<br>Yian Garuga: Orecchio ×21<br>Yian Garuga: Gemma ×4<br>Minerale di machalite ×14 | 99.130 |
 | T5 | 535 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Medicina](../abilita/medicina.md) 2 | Yian Garuga: Scaglia ×60<br>Yian Garuga: Orecchio ×36<br>Yian Garuga: Gemma ×8<br>Minerale di machalite ×24 | 216.470 |
 

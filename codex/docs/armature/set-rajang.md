@@ -21,7 +21,7 @@
 !!! abstract "Essenza del Rajang"
     Si attiva indossando almeno 2 pezzi di questo set.
 
-    Potenzia Adrenalina: +1 livello (2 pezzi) / +1 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2.
+    Potenzia Furia: +1 livello (fino al 3°, anche senza Furia) e Attacco forte +1 / +2 / +3 (essenza al livello 1 / 2 / 3).
 
     [Dettagli dell'abilità](../abilita/essenza-del-rajang.md)
 
@@ -63,7 +63,7 @@
 |---|---|---|---|---|---|
 | T1 | 81 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Rajang: Artiglio ×10 | 4.260 |
 | T2 | 236 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Rajang: Artiglio ×18<br>Rajang: Pelliccia ×4 | 23.830 |
-| T3 | 347 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Rajang: Artiglio ×28<br>Rajang: Pelliccia ×11<br>Minerale di carbalite ×9 | 66.950 |
+| T3 | 347 | 1 | [Furia](../abilita/furia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Rajang: Artiglio ×28<br>Rajang: Pelliccia ×11<br>Minerale di carbalite ×9 | 66.950 |
 | T4 | 427 | 2 | [Furia](../abilita/furia.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Rajang: Artiglio ×41<br>Rajang: Pelliccia ×21<br>Rajang: Gemma ×4<br>Minerale di carbalite ×14 | 107.390 |
 | T5 | 541 | 2 | [Furia](../abilita/furia.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Rajang: Artiglio ×60<br>Rajang: Pelliccia ×36<br>Rajang: Gemma ×8<br>Minerale di carbalite ×24 | 226.540 |
 

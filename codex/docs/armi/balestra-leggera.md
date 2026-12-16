@@ -13,13 +13,14 @@
 
 </div>
 
-**Balestra leggera** è una delle 15 classi d'arma. Più stati ha il mostro (veleno, paralisi, sonno...), più fa danni.
+**Balestra leggera** è una delle 15 classi d'arma. Proiettili con stati a caso; più stati ha il mostro, più fa danni.
 
 ## Combo
 
-Ogni colpo vale **×1,4**, più **+8% per ogni stato** attivo sul mostro.
+Ogni colpo vale **×1,3**, più **+0,1 per ogni stato** attivo sul mostro.
 
-- A ogni attacco, 50% di probabilità di un **proiettile speciale** a caso tra paralisi, sonno, fatica, sanguinamento e veleno (uno non ancora attivo; il sanguinamento si accumula).
+- A ogni attacco, 50% di probabilità di un **proiettile speciale** a caso tra paralisi, sonno, fatica, sanguinamento, veleno ed esplosione.
+- **Critico**: applica **2 stati** a caso.
 - [Cartucciera](../abilita/cartucciera.md) +10%/+20% di probabilità del proiettile.
 
 ## Iniziale

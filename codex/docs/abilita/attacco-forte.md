@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | attacco +100 × 1,2 per ogni 100 livelli completi (niente sotto il livello 100); sostituisce Attacco su |
-| 2 | attacco +100 × 1,25 per ogni 100 livelli completi (niente sotto il livello 100); sostituisce Attacco su |
-| 3 | attacco +100 × 1,35 per ogni 100 livelli completi (niente sotto il livello 100); sostituisce Attacco su |
+| 1 | attacco +100 × 1,3 per ogni 100 livelli completi (niente sotto il livello 100); sostituisce Attacco su |
+| 2 | attacco +100 × 1,35 per ogni 100 livelli completi (niente sotto il livello 100); sostituisce Attacco su |
+| 3 | attacco +100 × 1,5 per ogni 100 livelli completi (niente sotto il livello 100); sostituisce Attacco su |
 
 ## Dove si trova
 
@@ -29,11 +29,10 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Elmo (1 → 3) |
-| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Cinta (1 → 2) |
-| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Stivali (1 → 3) |
-| [Set Akantor](../armature/set-akantor.md) | A | Guanti (1) |
-| [Set Ukanlos](../armature/set-ukanlos.md) | S | Torso (1 → 2) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Elmo (2 → 3) |
+| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Cinta (2) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Stivali (2 → 3) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Torso (2) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Stivali (2 → 3) |
 
 ### Gemme
@@ -48,7 +47,6 @@
 
 | Combinata | Livelli dati |
 |---|---|
-| [Furia](furia.md) | liv 3: +1 |
 | [Re del Kickboxing](re-del-kickboxing.md) | liv 1: +2 |
 
 

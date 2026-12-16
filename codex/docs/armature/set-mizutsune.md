@@ -55,7 +55,7 @@
 |---|---|---|---|---|---|
 | T1 | 63 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 1 | Mizutsune: Pinna ×10 | 2.910 |
 | T2 | 224 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 1 | Mizutsune: Pinna ×18<br>Mizutsune: Scaglia ×4 | 21.650 |
-| T3 | 338 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 2 | Mizutsune: Pinna ×28<br>Mizutsune: Scaglia ×11<br>Minerale di dragonite ×9 | 63.380 |
+| T3 | 338 | 1 | [Fomentare](../abilita/fomentare.md) 1<br>[Incoraggiare](../abilita/incoraggiare.md) 1 | Mizutsune: Pinna ×28<br>Mizutsune: Scaglia ×11<br>Minerale di dragonite ×9 | 63.380 |
 | T4 | 420 | 2 | [Incoraggiare](../abilita/incoraggiare.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Mizutsune: Pinna ×41<br>Mizutsune: Scaglia ×21<br>Mizutsune: Gemma ×4<br>Minerale di dragonite ×14 | 103.350 |
 | T5 | 538 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Mizutsune: Pinna ×60<br>Mizutsune: Scaglia ×36<br>Mizutsune: Gemma ×8<br>Minerale di dragonite ×24 | 221.620 |
 

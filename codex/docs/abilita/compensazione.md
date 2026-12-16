@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Danno base (attacco × arma, prima della difesa del mostro) × un valore casuale tra 0.5 e 1.7 (in media ×1,1); i critici non fanno danni in più (moltiplicatore del critico sempre ×1).
+Danno base (attacco × arma, prima della difesa del mostro) ×1,7; i critici non fanno danni in più (moltiplicatore del critico sempre ×1).
 
 ## Dove si trova
 

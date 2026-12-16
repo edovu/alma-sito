@@ -67,7 +67,7 @@ Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **rar
 | Cephadrome: Scaglia | [Cephadrome](../mostri/021-cephadrome.md) | comune | pezzi di armatura (25), gemme (1) | 72 |
 | Cephadrome: Pinna | [Cephadrome](../mostri/021-cephadrome.md) | non comune | pezzi di armatura (20) | 120 |
 | Cephadrome: Gemma | [Cephadrome](../mostri/021-cephadrome.md) | raro | pezzi di armatura (10) | 230 |
-| Yian Kut-Ku: Scaglia | [Yian Kut-Ku](../mostri/022-yian-kut-ku.md) | comune | pezzi di armatura (25), armi (15), edifici del villaggio (2), gemme (1), talismani (1) | 74 |
+| Yian Kut-Ku: Scaglia | [Yian Kut-Ku](../mostri/022-yian-kut-ku.md) | comune | pezzi di armatura (25), armi (15), gemme (3), edifici del villaggio (2), talismani (1) | 74 |
 | Yian Kut-Ku: Becco | [Yian Kut-Ku](../mostri/022-yian-kut-ku.md) | non comune | pezzi di armatura (20) | 130 |
 | Yian Kut-Ku: Gemma | [Yian Kut-Ku](../mostri/022-yian-kut-ku.md) | raro | pezzi di armatura (10) | 230 |
 | Barroth: Guscio | [Barroth](../mostri/023-barroth.md) | comune | pezzi di armatura (25), armi (15), edifici del villaggio (3), gemme (1) | 77 |
@@ -161,8 +161,8 @@ Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **rar
 | Daimyo Hermitaur prugna: Corazza | [Daimyo Hermitaur prugna](../mostri/052-daimyo-hermitaur-prugna.md) | non comune | pezzi di armatura (20), edifici del villaggio (2) | 230 |
 | Daimyo Hermitaur prugna: Gemma | [Daimyo Hermitaur prugna](../mostri/052-daimyo-hermitaur-prugna.md) | raro | pezzi di armatura (10) | 420 |
 | Nargacuga: Zanna | [Nargacuga](../mostri/053-nargacuga.md) | comune | pezzi di armatura (25), armi (15), edifici del villaggio (1) | 130 |
-| Nargacuga: Pelle | [Nargacuga](../mostri/053-nargacuga.md) | non comune | pezzi di armatura (20), armi (15), gemme (3) | 230 |
-| Nargacuga: Gemma | [Nargacuga](../mostri/053-nargacuga.md) | raro | pezzi di armatura (10), gemme (3) | 420 |
+| Nargacuga: Pelle | [Nargacuga](../mostri/053-nargacuga.md) | non comune | pezzi di armatura (20), armi (15), gemme (6) | 230 |
+| Nargacuga: Gemma | [Nargacuga](../mostri/053-nargacuga.md) | raro | pezzi di armatura (10), gemme (6) | 420 |
 | Agnaktor: Scaglia | [Agnaktor](../mostri/054-agnaktor.md) | comune | pezzi di armatura (25), armi (15) | 130 |
 | Agnaktor: Corazza | [Agnaktor](../mostri/054-agnaktor.md) | non comune | pezzi di armatura (20), armi (15), gemme (2), edifici del villaggio (1) | 230 |
 | Agnaktor: Gemma | [Agnaktor](../mostri/054-agnaktor.md) | raro | pezzi di armatura (10), gemme (2) | 420 |

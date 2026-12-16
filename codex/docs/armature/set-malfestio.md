@@ -25,7 +25,7 @@
 |---|---|---|---|---|---|
 | T1 | 53 | — | [Status up](../abilita/status-up.md) 1 | Malfestio: Becco ×10 | 2.200 |
 | T2 | 216 | 1 | [Status up](../abilita/status-up.md) 2 | Malfestio: Becco ×18<br>Malfestio: Piuma ×4 | 20.420 |
-| T3 | 333 | 1 | [Status up](../abilita/status-up.md) 2 | Malfestio: Becco ×28<br>Malfestio: Piuma ×11<br>Minerale di machalite ×9 | 61.340 |
+| T3 | 333 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Malfestio: Becco ×28<br>Malfestio: Piuma ×11<br>Minerale di machalite ×9 | 61.340 |
 | T4 | 417 | 2 | [Status up](../abilita/status-up.md) 3 | Malfestio: Becco ×41<br>Malfestio: Piuma ×21<br>Malfestio: Gemma ×4<br>Minerale di machalite ×14 | 101.020 |
 | T5 | 536 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Medicina](../abilita/medicina.md) 2 | Malfestio: Becco ×60<br>Malfestio: Piuma ×36<br>Malfestio: Gemma ×8<br>Minerale di machalite ×24 | 218.780 |
 

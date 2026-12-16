@@ -63,6 +63,7 @@ Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità
 | [Conversione critica](../abilita/conversione-critica.md) | media | 1 |
 | [Difesa su](../abilita/difesa-su.md) | base | 5 |
 | [Evasione](../abilita/evasione.md) | base | 3 |
+| [Evasione potente](../abilita/evasione-potente.md) | base | 2 |
 | [Giocoliere](../abilita/giocoliere.md) | media | 1 |
 | [Guardia](../abilita/guardia.md) | base | 3 |
 | [Incessante](../abilita/incessante.md) | media | 3 |
@@ -82,6 +83,7 @@ Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità
 | [Ricerca dello status](../abilita/ricerca-dello-status.md) | base | 1 |
 | [Ripresa](../abilita/ripresa.md) | base | 3 |
 | [Scherma](../abilita/scherma.md) | media | 3 |
+| [Schivata critica](../abilita/schivata-critica.md) | base | 3 |
 | [Stamina su](../abilita/stamina-su.md) | alta | 2 |
 | [Status up](../abilita/status-up.md) | base | 3 |
 | [Tutto per tutto](../abilita/tutto-per-tutto.md) | alta | 3 |

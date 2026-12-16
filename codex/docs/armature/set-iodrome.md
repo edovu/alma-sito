@@ -65,7 +65,7 @@
 |---|---|---|---|---|---|
 | T1 | 27 | — | [Status up](../abilita/status-up.md) 1 | Iodrome: Pelle ×10<br>Ioprey: Scaglia ×6 | 710 |
 | T2 | 197 | — | [Status up](../abilita/status-up.md) 2 | Iodrome: Pelle ×18<br>Iodrome: Scaglia ×4<br>Ioprey: Scaglia ×10 | 17.470 |
-| T3 | 319 | 1 | [Status up](../abilita/status-up.md) 2 | Iodrome: Pelle ×28<br>Iodrome: Scaglia ×11<br>Ioprey: Scaglia ×17<br>Minerale di ferro ×9 | 56.390 |
+| T3 | 319 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Iodrome: Pelle ×28<br>Iodrome: Scaglia ×11<br>Ioprey: Scaglia ×17<br>Minerale di ferro ×9 | 56.390 |
 | T4 | 407 | 1 | [Status up](../abilita/status-up.md) 2 | Iodrome: Pelle ×41<br>Iodrome: Scaglia ×21<br>Iodrome: Gemma ×4<br>Ioprey: Scaglia ×29<br>Minerale di ferro ×14 | 95.370 |
 | T5 | 532 | 1 | [Status up](../abilita/status-up.md) 3 | Iodrome: Pelle ×60<br>Iodrome: Scaglia ×36<br>Iodrome: Gemma ×8<br>Ioprey: Scaglia ×48<br>Minerale di ferro ×24 | 211.860 |
 

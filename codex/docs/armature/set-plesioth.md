@@ -65,7 +65,7 @@
 |---|---|---|---|---|---|
 | T1 | 46 | — | [Medicina](../abilita/medicina.md) 1 | Plesioth: Scaglia ×10 | 1.780 |
 | T2 | 211 | — | [Medicina](../abilita/medicina.md) 1 | Plesioth: Scaglia ×18<br>Plesioth: Pinna ×4 | 19.640 |
-| T3 | 329 | 1 | [Medicina](../abilita/medicina.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Plesioth: Scaglia ×28<br>Plesioth: Pinna ×11<br>Minerale di machalite ×9 | 60.040 |
+| T3 | 329 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Medicina](../abilita/medicina.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Plesioth: Scaglia ×28<br>Plesioth: Pinna ×11<br>Minerale di machalite ×9 | 60.040 |
 | T4 | 414 | 1 | [Medicina](../abilita/medicina.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Plesioth: Scaglia ×41<br>Plesioth: Pinna ×21<br>Plesioth: Gemma ×4<br>Minerale di machalite ×14 | 99.550 |
 | T5 | 535 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Plesioth: Scaglia ×60<br>Plesioth: Pinna ×36<br>Plesioth: Gemma ×8<br>Minerale di machalite ×24 | 216.980 |
 

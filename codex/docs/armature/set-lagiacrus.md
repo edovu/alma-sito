@@ -53,7 +53,7 @@
 |---|---|---|---|---|---|
 | T1 | 67 | 1 | [Artiglieria](../abilita/artiglieria.md) 1 | Lagiacrus: Scaglia ×10 | 3.180 |
 | T2 | 226 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | Lagiacrus: Scaglia ×18<br>Lagiacrus: Artiglio ×4 | 22.100 |
-| T3 | 340 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | Lagiacrus: Scaglia ×28<br>Lagiacrus: Artiglio ×11<br>Minerale di dragonite ×9 | 64.130 |
+| T3 | 340 | 1 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Artiglieria](../abilita/artiglieria.md) 1 | Lagiacrus: Scaglia ×28<br>Lagiacrus: Artiglio ×11<br>Minerale di dragonite ×9 | 64.130 |
 | T4 | 422 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Lagiacrus: Scaglia ×41<br>Lagiacrus: Artiglio ×21<br>Lagiacrus: Gemma ×4<br>Minerale di dragonite ×14 | 104.190 |
 | T5 | 539 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Lagiacrus: Scaglia ×60<br>Lagiacrus: Artiglio ×36<br>Lagiacrus: Gemma ×8<br>Minerale di dragonite ×24 | 222.650 |
 

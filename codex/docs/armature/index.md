@@ -8,6 +8,7 @@ Ci sono **103 armature**. Ognuna ha fino a **5 pezzi**: Elmo, Torso, Guanti, Cin
 - Ogni abilità ha un **livello massimo**: i punti oltre il massimo non servono.
 - Non serve indossare pezzi dello stesso set: puoi **mischiare** pezzi di armature diverse per avere le abilità che preferisci.
 - Alcuni pezzi hanno un'abilità **negativa** (per esempio Pacifico o Maledizione): è il prezzo da pagare per pezzi molto forti.
+- Le [abilità combinate](../abilita/index.md#combinata) (come Furia o Lampo) crescono con i tier: **al T1 non ci sono** (al loro posto 2 punti dell'abilità base); al T2 solo nei set dall'81 al 100, al massimo 1 punto per set; dal T3 un punto anche in quasi tutti gli altri set. [Attacco forte](../abilita/attacco-forte.md) c'è solo dal T3.
 
 ## Essenze
 

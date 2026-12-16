@@ -35,7 +35,7 @@
 |---|---|---|---|---|---|
 | T1 | 63 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Astalos: Scaglia ×10 | 2.850 |
 | T2 | 223 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Astalos: Scaglia ×18<br>Astalos: Membrana ×4 | 21.540 |
-| T3 | 338 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Astalos: Scaglia ×28<br>Astalos: Membrana ×11<br>Minerale di dragonite ×9 | 63.190 |
+| T3 | 338 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Astalos: Scaglia ×28<br>Astalos: Membrana ×11<br>Minerale di dragonite ×9 | 63.190 |
 | T4 | 420 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Astalos: Scaglia ×41<br>Astalos: Membrana ×21<br>Astalos: Gemma ×4<br>Minerale di dragonite ×14 | 103.130 |
 | T5 | 538 | 3 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Punto debole](../abilita/punto-debole.md) 1 | Astalos: Scaglia ×60<br>Astalos: Membrana ×36<br>Astalos: Gemma ×8<br>Minerale di dragonite ×24 | 221.360 |
 

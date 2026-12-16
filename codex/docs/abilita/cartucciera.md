@@ -8,7 +8,7 @@
 |---|---|
 | Categoria | [Arma](index.md#arma) |
 | Livello massimo | 2 |
-| Armi | Lama caricata, Lancia-fucile, Balestra pesante, Arco |
+| Armi | Lama caricata, Lancia-fucile, Balestra pesante, Balestra leggera, Arco |
 | Si trova su | armature, gemme, abilità combinate |
 
 </div>
@@ -19,8 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | Lama caricata: terza fiala +0.25·1; Lancia-fucile: +1 spari; Balestra pesante e Arco: danni +10%·1 |
-| 2 | Lama caricata: terza fiala +0.25·2; Lancia-fucile: +2 spari; Balestra pesante e Arco: danni +10%·2 |
+| 1 | Lama caricata: scarica +0,25·1; Lancia-fucile: probabilità di sparo +10·1%; Balestra leggera: probabilità del proiettile +10·1%; Balestra pesante e Arco: danni +10%·1 |
+| 2 | Lama caricata: scarica +0,25·2; Lancia-fucile: probabilità di sparo +10·2%; Balestra leggera: probabilità del proiettile +10·2%; Balestra pesante e Arco: danni +10%·2 |
 
 ## Dove si trova
 

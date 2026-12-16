@@ -9,7 +9,7 @@
 | Categoria | [Condizionale](index.md#condizionale) |
 | Livello massimo | 3 (fino a 5 con [Essenza dello Zinogre](essenza-dello-zinogre.md)) |
 | Armi | tutte |
-| Si trova su | armature, gemme |
+| Si trova su | armature, gemme, abilità combinate |
 
 </div>
 
@@ -19,11 +19,11 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | ogni colpo accumulato (max 15, si azzera ogni 5 attacchi): danni +0,02 e critico +1/2/4 |
-| 2 | ogni colpo accumulato (max 15, si azzera ogni 5 attacchi): danni +0,03 e critico +1/2/4 |
-| 3 | ogni colpo accumulato (max 15, si azzera ogni 5 attacchi): danni +0,05 e critico +1/2/4 |
-| 4 *(con essenza)* | ogni colpo accumulato (max 15, si azzera ogni 5 attacchi): danni +0,07 e critico +1/2/4 |
-| 5 *(con essenza)* | ogni colpo accumulato (max 15, si azzera ogni 5 attacchi): danni +0,1 e critico +1/2/4 |
+| 1 | ogni colpo accumulato (max 15, si azzera ogni 5 attacchi e a ogni mostro): danni +0,02 e critico +1/2/4 |
+| 2 | ogni colpo accumulato (max 15, si azzera ogni 5 attacchi e a ogni mostro): danni +0,03 e critico +1/2/4 |
+| 3 | ogni colpo accumulato (max 15, si azzera ogni 5 attacchi e a ogni mostro): danni +0,05 e critico +1/2/4 |
+| 4 *(con essenza)* | ogni colpo accumulato (max 15, si azzera ogni 5 attacchi e a ogni mostro): danni +0,07 e critico +1/2/4 |
+| 5 *(con essenza)* | ogni colpo accumulato (max 15, si azzera ogni 5 attacchi e a ogni mostro): danni +0,1 e critico +1/2/4 |
 
 ## Dove si trova
 
@@ -62,6 +62,12 @@
 | Gemma Incessante I | 1 | 120 | Gioiello akito ×3<br>Astalos: Scaglia ×25 | 55.900 |
 | Gemma Incessante II | 2 | 250 | Gioiello scorrisangue ×6<br>Zinogre: Pelo ×22<br>Zinogre: Gemma ×6 | 833.600 |
 | Gemma Incessante III | 3 | 350 | Gioiello lapislazuli ×10<br>Zinogre: Pelo ×46<br>Zinogre: Gemma ×18 | 3.500.000 |
+
+### Abilità combinate
+
+| Combinata | Livelli dati |
+|---|---|
+| [Furia](furia.md) | liv 2: +1, liv 3: +3 |
 
 
 ## Vedi anche

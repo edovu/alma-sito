@@ -25,7 +25,7 @@
 |---|---|---|---|---|---|
 | T1 | 50 | — | [Balistica](../abilita/balistica.md) 1 | Yian Kut-Ku blu: Scaglia ×10 | 2.020 |
 | T2 | 214 | 1 | [Balistica](../abilita/balistica.md) 2 | Yian Kut-Ku blu: Scaglia ×18<br>Yian Kut-Ku blu: Becco ×4 | 20.080 |
-| T3 | 331 | 1 | [Balistica](../abilita/balistica.md) 2 | Yian Kut-Ku blu: Scaglia ×28<br>Yian Kut-Ku blu: Becco ×11<br>Minerale di machalite ×9 | 60.780 |
+| T3 | 331 | 1 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Balistica](../abilita/balistica.md) 1 | Yian Kut-Ku blu: Scaglia ×28<br>Yian Kut-Ku blu: Becco ×11<br>Minerale di machalite ×9 | 60.780 |
 | T4 | 416 | 2 | [Balistica](../abilita/balistica.md) 2 | Yian Kut-Ku blu: Scaglia ×41<br>Yian Kut-Ku blu: Becco ×21<br>Yian Kut-Ku blu: Gemma ×4<br>Minerale di machalite ×14 | 100.390 |
 | T5 | 536 | 2 | [Balistica](../abilita/balistica.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Yian Kut-Ku blu: Scaglia ×60<br>Yian Kut-Ku blu: Becco ×36<br>Yian Kut-Ku blu: Gemma ×8<br>Minerale di machalite ×24 | 218.010 |
 

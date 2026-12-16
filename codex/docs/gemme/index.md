@@ -1,6 +1,6 @@
 # Gemme
 
-Ci sono **139 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli **slot** di armi, pezzi di armatura e talismani.
+Ci sono **144 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli **slot** di armi, pezzi di armatura e talismani.
 
 ## Come funzionano
 
@@ -17,7 +17,7 @@ Ci sono **139 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli 
 
 | Fascia | Gemme | Quando |
 |---|---|---|
-| [Fascia base](#fascia-base) | 50 | le gemme più semplici: la I dal livello 60, la II dal 200, la III dal 300 |
+| [Fascia base](#fascia-base) | 55 | le gemme più semplici: la I dal livello 60, la II dal 200, la III dal 300 |
 | [Fascia media](#fascia-media) | 22 | la I dal livello 120, la II dal 250, la III dal 350 |
 | [Fascia alta](#fascia-alta) | 24 | le abilità più forti: la I dal livello 120, la II dal 250, la III dal 350 |
 | [Gemme delle abilità combinate](#gemme-delle-abilita-combinate) | 23 | la I dal livello 120, la II dal 250, la III dal 350; danno livelli di più abilità insieme |
@@ -48,6 +48,8 @@ Ci sono **139 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli 
 | Gemma Evasione I | [Evasione](../abilita/evasione.md) | 1 | 60 | Gioiello suiko ×3<br>Yian Kut-Ku: Scaglia ×15 | 20.200 | 910 |
 | Gemma Evasione II | [Evasione](../abilita/evasione.md) | 2 | 200 | Gemma Evasione I ×1<br>Gioiello scorrisangue ×6<br>Nargacuga: Pelle ×22<br>Nargacuga: Gemma ×6 | 833.600 | 6.000 |
 | Gemma Evasione III | [Evasione](../abilita/evasione.md) | 3 | 300 | Gemma Evasione II ×1<br>Gioiello lapislazuli ×10<br>Nargacuga: Pelle ×46<br>Nargacuga: Gemma ×18 | 2.500.000 | 15.000 |
+| Gemma Evasione potente I | [Evasione potente](../abilita/evasione-potente.md) | 1 | 60 | Gioiello suiko ×3<br>Yian Kut-Ku: Scaglia ×15 | 20.200 | 910 |
+| Gemma Evasione potente II | [Evasione potente](../abilita/evasione-potente.md) | 2 | 200 | Gemma Evasione potente I ×1<br>Gioiello scorrisangue ×6<br>Nargacuga: Pelle ×22<br>Nargacuga: Gemma ×6 | 833.600 | 6.000 |
 | Gemma Guardia I | [Guardia](../abilita/guardia.md) | 1 | 60 | Gioiello suiko ×3<br>Daimyo Hermitaur: Guscio ×15 | 20.200 | 910 |
 | Gemma Guardia II | [Guardia](../abilita/guardia.md) | 2 | 200 | Gemma Guardia I ×1<br>Gioiello scorrisangue ×6<br>Uragaan: Mento ×22<br>Uragaan: Gemma ×6 | 833.600 | 6.000 |
 | Gemma Guardia III | [Guardia](../abilita/guardia.md) | 3 | 300 | Gemma Guardia II ×1<br>Gioiello lapislazuli ×10<br>Uragaan: Mento ×46<br>Uragaan: Gemma ×18 | 2.500.000 | 15.000 |
@@ -73,6 +75,9 @@ Ci sono **139 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli 
 | Gemma Ripresa I | [Ripresa](../abilita/ripresa.md) | 1 | 60 | Gioiello suiko ×3<br>Nerscylla: Carapace ×15 | 20.200 | 910 |
 | Gemma Ripresa II | [Ripresa](../abilita/ripresa.md) | 2 | 200 | Gemma Ripresa I ×1<br>Gioiello scorrisangue ×6<br>Lagiacrus: Artiglio ×22<br>Lagiacrus: Gemma ×6 | 833.600 | 6.000 |
 | Gemma Ripresa III | [Ripresa](../abilita/ripresa.md) | 3 | 300 | Gemma Ripresa II ×1<br>Gioiello lapislazuli ×10<br>Lagiacrus: Artiglio ×46<br>Lagiacrus: Gemma ×18 | 2.500.000 | 15.000 |
+| Gemma Schivata critica I | [Schivata critica](../abilita/schivata-critica.md) | 1 | 60 | Gioiello suiko ×3<br>Yian Kut-Ku: Scaglia ×15 | 20.200 | 910 |
+| Gemma Schivata critica II | [Schivata critica](../abilita/schivata-critica.md) | 2 | 200 | Gemma Schivata critica I ×1<br>Gioiello scorrisangue ×6<br>Nargacuga: Pelle ×22<br>Nargacuga: Gemma ×6 | 833.600 | 6.000 |
+| Gemma Schivata critica III | [Schivata critica](../abilita/schivata-critica.md) | 3 | 300 | Gemma Schivata critica II ×1<br>Gioiello lapislazuli ×10<br>Nargacuga: Pelle ×46<br>Nargacuga: Gemma ×18 | 2.500.000 | 15.000 |
 | Gemma Status up I | [Status up](../abilita/status-up.md) | 1 | 60 | Gioiello suiko ×3<br>Gypceros: Pelle ×15 | 20.200 | 910 |
 | Gemma Status up II | [Status up](../abilita/status-up.md) | 2 | 200 | Gemma Status up I ×1<br>Gioiello scorrisangue ×6<br>Brachydios: Melma ×22<br>Brachydios: Gemma ×6 | 833.600 | 6.000 |
 | Gemma Status up III | [Status up](../abilita/status-up.md) | 3 | 300 | Gemma Status up II ×1<br>Gioiello lapislazuli ×10<br>Brachydios: Melma ×46<br>Brachydios: Gemma ×18 | 2.500.000 | 15.000 |

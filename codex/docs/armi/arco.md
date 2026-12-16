@@ -13,14 +13,16 @@
 
 </div>
 
-**Arco** è una delle 15 classi d'arma. Più il mostro ha poca vita, più fa danni; a volte schiva il contrattacco.
+**Arco** è una delle 15 classi d'arma. Più il mostro ha poca vita, più fa danni; schiva i contrattacchi e carica fiale di stato.
 
 ## Combo
 
 Più **forte quando il mostro ha poca vita**, e schiva i contrattacchi.
 
 - Danno da ×1,15 (mostro a vita piena) a ×2,5 (mostro quasi morto), in proporzione alla vita che gli manca.
-- Finché usi l'Arco, 30% di probabilità di **schivare** il contrattacco.
+- Finché usi l'Arco, 30% di probabilità di **schivare** il contrattacco. Dopo una schivata (anche con [Evasione](../abilita/evasione.md)) il colpo successivo fa **×1,3**.
+- A ogni colpo, 10% di probabilità di **caricare una fiala** per il colpo dopo: esplosione, paralisi, fatica, sonno o veleno.
+- **Critico**: carica sempre una fiala (se non ce n'è già una).
 - [Balistica](../abilita/balistica.md) alza il massimo; [Cartucciera](../abilita/cartucciera.md) +10%/+20% di danno.
 
 ## Iniziale

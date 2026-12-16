@@ -65,7 +65,7 @@
 |---|---|---|---|---|---|
 | T1 | 59 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Nargacuga: Zanna ×10 | 2.580 |
 | T2 | 220 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Nargacuga: Zanna ×18<br>Nargacuga: Pelle ×4 | 21.090 |
-| T3 | 336 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Nargacuga: Zanna ×28<br>Nargacuga: Pelle ×11<br>Minerale di dragonite ×9 | 62.450 |
+| T3 | 336 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Nargacuga: Zanna ×28<br>Nargacuga: Pelle ×11<br>Minerale di dragonite ×9 | 62.450 |
 | T4 | 419 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Nargacuga: Zanna ×41<br>Nargacuga: Pelle ×21<br>Nargacuga: Gemma ×4<br>Minerale di dragonite ×14 | 102.290 |
 | T5 | 537 | 2 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Guardia](../abilita/guardia.md) 1 | Nargacuga: Zanna ×60<br>Nargacuga: Pelle ×36<br>Nargacuga: Gemma ×8<br>Minerale di dragonite ×24 | 220.330 |
 

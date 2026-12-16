@@ -331,6 +331,7 @@ nav:
           - Condizionale:
               - "Adrenalina": abilita/adrenalina.md
               - "Compensazione": abilita/compensazione.md
+              - "Evasione potente": abilita/evasione-potente.md
               - "Giocoliere": abilita/giocoliere.md
               - "Incessante": abilita/incessante.md
               - "Indebolito": abilita/indebolito.md
@@ -338,6 +339,7 @@ nav:
               - "Opportunista": abilita/opportunista.md
               - "Pazienza": abilita/pazienza.md
               - "Peso piuma": abilita/peso-piuma.md
+              - "Schivata critica": abilita/schivata-critica.md
           - Statistica:
               - "Colpo doppio": abilita/colpo-doppio.md
               - "Difesa su": abilita/difesa-su.md
@@ -367,6 +369,7 @@ nav:
           - Combinata:
               - "Allenato": abilita/allenato.md
               - "Anormalità": abilita/anormalita.md
+              - "Evasione assoluta": abilita/evasione-assoluta.md
               - "Fomentare": abilita/fomentare.md
               - "Fortezza": abilita/fortezza.md
               - "Furia": abilita/furia.md

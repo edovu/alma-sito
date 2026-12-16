@@ -53,7 +53,7 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 98 | 1 | [Oscurità](../abilita/oscurita.md) 1 | Nakarkos: Osso ×10 | 5.720 |
+| T1 | 98 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Nakarkos: Osso ×10 | 5.720 |
 | T2 | 248 | 1 | [Oscurità](../abilita/oscurita.md) 1 | Nakarkos: Osso ×18<br>Nakarkos: Nucleo ×4 | 26.060 |
 | T3 | 356 | 2 | [Oscurità](../abilita/oscurita.md) 2 | Nakarkos: Osso ×28<br>Nakarkos: Nucleo ×11<br>Minerale di meldspar ×9 | 70.580 |
 | T4 | 433 | 2 | [Oscurità](../abilita/oscurita.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Nakarkos: Osso ×41<br>Nakarkos: Nucleo ×21<br>Nakarkos: Gemma ×4<br>Minerale di meldspar ×14 | 111.480 |
@@ -64,7 +64,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 98 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Nakarkos: Osso ×10 | 5.720 |
-| T2 | 248 | 2 | [Furia](../abilita/furia.md) 1 | Nakarkos: Osso ×18<br>Nakarkos: Nucleo ×4 | 26.060 |
+| T2 | 248 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Nakarkos: Osso ×18<br>Nakarkos: Nucleo ×4 | 26.060 |
 | T3 | 356 | 2 | [Furia](../abilita/furia.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | Nakarkos: Osso ×28<br>Nakarkos: Nucleo ×11<br>Minerale di meldspar ×9 | 70.580 |
 | T4 | 433 | 2 | [Furia](../abilita/furia.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Nakarkos: Osso ×41<br>Nakarkos: Nucleo ×21<br>Nakarkos: Gemma ×4<br>Minerale di meldspar ×14 | 111.480 |
 | T5 | 543 | 3 | [Furia](../abilita/furia.md) 2<br>[Vita su](../abilita/vita-su.md) 2 | Nakarkos: Osso ×60<br>Nakarkos: Nucleo ×36<br>Nakarkos: Gemma ×8<br>Minerale di meldspar ×24 | 231.490 |

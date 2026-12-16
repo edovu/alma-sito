@@ -34,7 +34,7 @@
 |---|---|---|---|---|---|
 | T1 | 40 | — | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1 | Qurupeco: Piuma ×10 | 1.430 |
 | T2 | 207 | 1 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1 | Qurupeco: Piuma ×18<br>Qurupeco: Sacca ×4 | 18.980 |
-| T3 | 326 | 1 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1<br>[Instancabile](../abilita/instancabile.md) 1 | Qurupeco: Piuma ×28<br>Qurupeco: Sacca ×11<br>Minerale di machalite ×9 | 58.940 |
+| T3 | 326 | 1 | [Fomentare](../abilita/fomentare.md) 1<br>[Instancabile](../abilita/instancabile.md) 1 | Qurupeco: Piuma ×28<br>Qurupeco: Sacca ×11<br>Minerale di machalite ×9 | 58.940 |
 | T4 | 412 | 2 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Qurupeco: Piuma ×41<br>Qurupeco: Sacca ×21<br>Qurupeco: Gemma ×4<br>Minerale di machalite ×14 | 98.290 |
 | T5 | 534 | 2 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Qurupeco: Piuma ×60<br>Qurupeco: Sacca ×36<br>Qurupeco: Gemma ×8<br>Minerale di machalite ×24 | 215.440 |
 

@@ -13,23 +13,20 @@
 
 </div>
 
-**Lama caricata** è una delle 15 classi d'arma. Carica le fiale e poi le scarica in un colpo potentissimo.
+**Lama caricata** è una delle 15 classi d'arma. Carica scudo e lama e poi scarica; un critico sulla scarica la trasforma in ascia.
 
 ## Combo
 
-Giro di **6 colpi**: carica la lama, carica le fiale, scarica.
+Giro di **3 colpi**: carica lo scudo, carica la lama, scarica.
 
 | Colpo | Danno | Effetto |
 |---|---|---|
-| 1 | ×1,3 | **lama carica**: +5% a tutti i colpi fino alla fine del giro |
-| 2 | ×1,3 | fiale |
+| 1 | ×1,3 | **scudo carico**: difesa +10% |
+| 2 | ×1,3 | **lama carica**: da qui +5% a tutti i colpi |
 | 3 – scarica | ×2,6 | |
-| 4 | ×1,3 | **scudo carico** (se la lama è carica): difesa +10% |
-| 5 | ×1,3 | fiale |
-| 6 – scarica finale | ×2,6 | con lama e scudo carichi: **scarica suprema**, +15% |
 
-- Dopo il colpo 6 lama e scudo si scaricano e il giro ricomincia.
-- [Carica su](../abilita/carica-su.md) +0,25 alle scariche; [Cartucciera](../abilita/cartucciera.md) +0,25/+0,5 alle scariche.
+- **Critico sulla scarica**: la lama diventa un'**ascia caricata** per 3 colpi, ognuno ×1,8 con 3-5 fiale (+2% ciascuna); il 3° colpo dell'ascia fa +15%. Poi lama e scudo si scaricano e si riparte dal colpo 1.
+- [Carica su](../abilita/carica-su.md) +0,25 alla scarica; [Cartucciera](../abilita/cartucciera.md) +0,25/+0,5 alla scarica.
 
 ## Iniziale
 

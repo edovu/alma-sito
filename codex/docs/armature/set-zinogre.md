@@ -53,7 +53,7 @@
 |---|---|---|---|---|---|
 | T1 | 68 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Zinogre: Artiglio ×10 | 3.250 |
 | T2 | 227 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Zinogre: Artiglio ×18<br>Zinogre: Pelo ×4 | 22.220 |
-| T3 | 341 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Zinogre: Artiglio ×28<br>Zinogre: Pelo ×11<br>Minerale di dragonite ×9 | 64.320 |
+| T3 | 341 | 1 | [Furia](../abilita/furia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Zinogre: Artiglio ×28<br>Zinogre: Pelo ×11<br>Minerale di dragonite ×9 | 64.320 |
 | T4 | 422 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Zinogre: Artiglio ×41<br>Zinogre: Pelo ×21<br>Zinogre: Gemma ×4<br>Minerale di dragonite ×14 | 104.410 |
 | T5 | 539 | 2 | [Furia](../abilita/furia.md) 1<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | Zinogre: Artiglio ×60<br>Zinogre: Pelo ×36<br>Zinogre: Gemma ×8<br>Minerale di dragonite ×24 | 222.910 |
 

@@ -45,7 +45,7 @@
 |---|---|---|---|---|---|
 | T1 | 35 | — | [Difesa su](../abilita/difesa-su.md) 1 | Daimyo Hermitaur: Guscio ×10<br>Hermitaur: Corazza ×6 | 1.110 |
 | T2 | 203 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Daimyo Hermitaur: Guscio ×18<br>Daimyo Hermitaur: Chela ×4<br>Hermitaur: Corazza ×10 | 18.330 |
-| T3 | 323 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Daimyo Hermitaur: Guscio ×28<br>Daimyo Hermitaur: Chela ×11<br>Hermitaur: Corazza ×17<br>Minerale di machalite ×9 | 57.850 |
+| T3 | 323 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | Daimyo Hermitaur: Guscio ×28<br>Daimyo Hermitaur: Chela ×11<br>Hermitaur: Corazza ×17<br>Minerale di machalite ×9 | 57.850 |
 | T4 | 410 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | Daimyo Hermitaur: Guscio ×41<br>Daimyo Hermitaur: Chela ×21<br>Daimyo Hermitaur: Gemma ×4<br>Hermitaur: Corazza ×29<br>Minerale di machalite ×14 | 97.040 |
 | T5 | 533 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Evasione](../abilita/evasione.md) 2 | Daimyo Hermitaur: Guscio ×60<br>Daimyo Hermitaur: Chela ×36<br>Daimyo Hermitaur: Gemma ×8<br>Hermitaur: Corazza ×48<br>Minerale di machalite ×24 | 213.900 |
 

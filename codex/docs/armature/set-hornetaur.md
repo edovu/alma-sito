@@ -35,7 +35,7 @@
 |---|---|---|---|---|---|
 | T1 | 18 | — | [Attacco su](../abilita/attacco-su.md) 1 | Hornetaur: Carapace ×10<br>Insettamaro ×6<br>Minerale di ferro ×6 | 370 |
 | T2 | 191 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Hornetaur: Carapace ×18<br>Hornetaur: Ala ×4<br>Insettamaro ×10<br>Minerale di ferro ×10 | 16.620 |
-| T3 | 315 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Hornetaur: Carapace ×28<br>Hornetaur: Ala ×11<br>Insettamaro ×17<br>Minerale di ferro ×17 | 54.950 |
+| T3 | 315 | 1 | [Furia](../abilita/furia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Hornetaur: Carapace ×28<br>Hornetaur: Ala ×11<br>Insettamaro ×17<br>Minerale di ferro ×17 | 54.950 |
 | T4 | 404 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Hornetaur: Carapace ×41<br>Hornetaur: Ala ×21<br>Hornetaur: Aculeo ×4<br>Insettamaro ×23<br>Minerale di ferro ×23 | 93.720 |
 | T5 | 531 | 2 | [Attacco su](../abilita/attacco-su.md) 3 | Hornetaur: Carapace ×60<br>Hornetaur: Ala ×36<br>Hornetaur: Aculeo ×8<br>Insettamaro ×36<br>Minerale di ferro ×36 | 209.820 |
 

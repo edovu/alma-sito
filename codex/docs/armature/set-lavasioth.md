@@ -55,7 +55,7 @@
 |---|---|---|---|---|---|
 | T1 | 54 | — | [Vita su](../abilita/vita-su.md) 1 | Lavasioth: Scaglia ×10 | 2.260 |
 | T2 | 217 | — | [Vita su](../abilita/vita-su.md) 1 | Lavasioth: Scaglia ×18<br>Lavasioth: Corazza ×4 | 20.530 |
-| T3 | 333 | 1 | [Vita su](../abilita/vita-su.md) 2 | Lavasioth: Scaglia ×28<br>Lavasioth: Corazza ×11<br>Minerale di machalite ×9 | 61.520 |
+| T3 | 333 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | Lavasioth: Scaglia ×28<br>Lavasioth: Corazza ×11<br>Minerale di machalite ×9 | 61.520 |
 | T4 | 417 | 1 | [Vita su](../abilita/vita-su.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Lavasioth: Scaglia ×41<br>Lavasioth: Corazza ×21<br>Lavasioth: Gemma ×4<br>Minerale di machalite ×14 | 101.230 |
 | T5 | 536 | 1 | [Vita su](../abilita/vita-su.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Lavasioth: Scaglia ×60<br>Lavasioth: Corazza ×36<br>Lavasioth: Gemma ×8<br>Minerale di machalite ×24 | 219.040 |
 

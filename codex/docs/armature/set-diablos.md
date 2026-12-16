@@ -35,7 +35,7 @@
 |---|---|---|---|---|---|
 | T1 | 66 | 1 | [Attacco su](../abilita/attacco-su.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×10 | 3.120 |
 | T2 | 226 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×18<br>Diablos: Coda ×4 | 21.990 |
-| T3 | 340 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×28<br>Diablos: Coda ×11<br>Minerale di dragonite ×9 | 63.940 |
+| T3 | 340 | 2 | [Furia](../abilita/furia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×28<br>Diablos: Coda ×11<br>Minerale di dragonite ×9 | 63.940 |
 | T4 | 421 | 2 | [Furia](../abilita/furia.md) 1<br>[Scherma](../abilita/scherma.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×41<br>Diablos: Coda ×21<br>Diablos: Gemma ×4<br>Minerale di dragonite ×14 | 103.980 |
 | T5 | 538 | 2 | [Furia](../abilita/furia.md) 1<br>[Scherma](../abilita/scherma.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×60<br>Diablos: Coda ×36<br>Diablos: Gemma ×8<br>Minerale di dragonite ×24 | 222.390 |
 

@@ -45,7 +45,7 @@
 |---|---|---|---|---|---|
 | T1 | 60 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Agnaktor: Scaglia ×10 | 2.650 |
 | T2 | 221 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Agnaktor: Scaglia ×18<br>Agnaktor: Corazza ×4 | 21.200 |
-| T3 | 336 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Agnaktor: Scaglia ×28<br>Agnaktor: Corazza ×11<br>Minerale di dragonite ×9 | 62.640 |
+| T3 | 336 | 1 | [Oscurità](../abilita/oscurita.md) 1<br>[Attacco perforante](../abilita/attacco-perforante.md) 1 | Agnaktor: Scaglia ×28<br>Agnaktor: Corazza ×11<br>Minerale di dragonite ×9 | 62.640 |
 | T4 | 419 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | Agnaktor: Scaglia ×41<br>Agnaktor: Corazza ×21<br>Agnaktor: Gemma ×4<br>Minerale di dragonite ×14 | 102.500 |
 | T5 | 537 | 2 | [Oscurità](../abilita/oscurita.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | Agnaktor: Scaglia ×60<br>Agnaktor: Corazza ×36<br>Agnaktor: Gemma ×8<br>Minerale di dragonite ×24 | 220.580 |
 

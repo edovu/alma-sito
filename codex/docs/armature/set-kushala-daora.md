@@ -45,7 +45,7 @@
 |---|---|---|---|---|---|
 | T1 | 39 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Kushala Daora: Scaglia ×10 | 1.380 |
 | T2 | 206 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Kushala Daora: Scaglia ×18<br>Kushala Daora: Membrana ×4 | 18.870 |
-| T3 | 326 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Kushala Daora: Scaglia ×28<br>Kushala Daora: Membrana ×11<br>Minerale di machalite ×9 | 58.760 |
+| T3 | 326 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | Kushala Daora: Scaglia ×28<br>Kushala Daora: Membrana ×11<br>Minerale di machalite ×9 | 58.760 |
 | T4 | 412 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Kushala Daora: Scaglia ×41<br>Kushala Daora: Membrana ×21<br>Kushala Daora: Gemma ×4<br>Minerale di machalite ×14 | 98.080 |
 | T5 | 534 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Kushala Daora: Scaglia ×60<br>Kushala Daora: Membrana ×36<br>Kushala Daora: Gemma ×8<br>Minerale di machalite ×24 | 215.180 |
 

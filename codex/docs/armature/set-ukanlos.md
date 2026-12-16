@@ -33,8 +33,8 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 94 | 2 | [Attacco forte](../abilita/attacco-forte.md) 1 | Ukanlos: Scaglia ×10 | 5.330 |
-| T2 | 245 | 2 | [Attacco forte](../abilita/attacco-forte.md) 2 | Ukanlos: Scaglia ×18<br>Ukanlos: Zanna ×4 | 25.470 |
+| T1 | 94 | 2 | [Attacco su](../abilita/attacco-su.md) 1 | Ukanlos: Scaglia ×10 | 5.330 |
+| T2 | 245 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Ukanlos: Scaglia ×18<br>Ukanlos: Zanna ×4 | 25.470 |
 | T3 | 354 | 3 | [Attacco forte](../abilita/attacco-forte.md) 2 | Ukanlos: Scaglia ×28<br>Ukanlos: Zanna ×11<br>Minerale di meldspar ×9 | 69.620 |
 | T4 | 432 | 3 | [Furia](../abilita/furia.md) 1<br>[Recupero](../abilita/recupero.md) 2 | Ukanlos: Scaglia ×41<br>Ukanlos: Zanna ×21<br>Ukanlos: Gemma ×4<br>Minerale di meldspar ×14 | 110.400 |
 | T5 | 543 | 3 | [Furia](../abilita/furia.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Ukanlos: Scaglia ×60<br>Ukanlos: Zanna ×36<br>Ukanlos: Gemma ×8<br>Minerale di meldspar ×24 | 230.180 |

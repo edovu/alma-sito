@@ -63,7 +63,7 @@
 |---|---|---|---|---|---|
 | T1 | 49 | — | [Attacco su](../abilita/attacco-su.md) 1 | Tigrex: Scaglia ×10 | 1.950 |
 | T2 | 213 | — | [Attacco su](../abilita/attacco-su.md) 2 | Tigrex: Scaglia ×18<br>Tigrex: Zanna ×4 | 19.970 |
-| T3 | 331 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Tigrex: Scaglia ×28<br>Tigrex: Zanna ×11<br>Minerale di machalite ×9 | 60.600 |
+| T3 | 331 | 1 | [Furia](../abilita/furia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Tigrex: Scaglia ×28<br>Tigrex: Zanna ×11<br>Minerale di machalite ×9 | 60.600 |
 | T4 | 415 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Tigrex: Scaglia ×41<br>Tigrex: Zanna ×21<br>Tigrex: Gemma ×4<br>Minerale di machalite ×14 | 100.180 |
 | T5 | 536 | 1 | [Furia](../abilita/furia.md) 1<br>[Evasione](../abilita/evasione.md) 2 | Tigrex: Scaglia ×60<br>Tigrex: Zanna ×36<br>Tigrex: Gemma ×8<br>Minerale di machalite ×24 | 217.750 |
 

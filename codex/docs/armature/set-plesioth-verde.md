@@ -45,7 +45,7 @@
 |---|---|---|---|---|---|
 | T1 | 77 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Plesioth verde: Scaglia ×10 | 3.890 |
 | T2 | 233 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Plesioth verde: Scaglia ×18<br>Plesioth verde: Squama ×4 | 23.250 |
-| T3 | 345 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | Plesioth verde: Scaglia ×28<br>Plesioth verde: Squama ×11<br>Minerale di carbalite ×9 | 66.010 |
+| T3 | 345 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | Plesioth verde: Scaglia ×28<br>Plesioth verde: Squama ×11<br>Minerale di carbalite ×9 | 66.010 |
 | T4 | 425 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Plesioth verde: Scaglia ×41<br>Plesioth verde: Squama ×21<br>Plesioth verde: Gemma ×4<br>Minerale di carbalite ×14 | 106.320 |
 | T5 | 540 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Plesioth verde: Scaglia ×60<br>Plesioth verde: Squama ×36<br>Plesioth verde: Gemma ×8<br>Minerale di carbalite ×24 | 225.240 |
 

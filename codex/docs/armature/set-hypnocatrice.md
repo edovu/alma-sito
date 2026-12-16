@@ -65,7 +65,7 @@
 |---|---|---|---|---|---|
 | T1 | 37 | — | [Status up](../abilita/status-up.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
 | T2 | 204 | — | [Status up](../abilita/status-up.md) 2 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
-| T3 | 324 | 1 | [Status up](../abilita/status-up.md) 2 | Hypnocatrice: Becco ×28<br>Hypnocatrice: Piuma ×11<br>Minerale di machalite ×9 | 58.210 |
+| T3 | 324 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Hypnocatrice: Becco ×28<br>Hypnocatrice: Piuma ×11<br>Minerale di machalite ×9 | 58.210 |
 | T4 | 411 | 1 | [Status up](../abilita/status-up.md) 3 | Hypnocatrice: Becco ×41<br>Hypnocatrice: Piuma ×21<br>Hypnocatrice: Gemma ×4<br>Minerale di machalite ×14 | 97.460 |
 | T5 | 534 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Hypnocatrice: Becco ×60<br>Hypnocatrice: Piuma ×36<br>Hypnocatrice: Gemma ×8<br>Minerale di machalite ×24 | 214.410 |
 

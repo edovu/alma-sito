@@ -21,9 +21,9 @@
 !!! abstract "Essenza del Fatalis"
     Si attiva indossando almeno 2 pezzi di questo set.
 
-    - **Livello 1** (2 pezzi): danni +5% e contrattacco subito −5/−10/−18%
-    - **Livello 2** (3-4 pezzi): danni +10% e contrattacco subito −5/−10/−18%
-    - **Livello 3** (5 pezzi): danni +18% e contrattacco subito −5/−10/−18%
+    - **Livello 1** (2 pezzi): danni +3% e danno dei contrattacchi subiti −3%
+    - **Livello 2** (3-4 pezzi): danni +5% e danno dei contrattacchi subiti −5%
+    - **Livello 3** (5 pezzi): danni +10% e danno dei contrattacchi subiti −10%
 
     [Dettagli dell'abilità](../abilita/essenza-del-fatalis.md)
 

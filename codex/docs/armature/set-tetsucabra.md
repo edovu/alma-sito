@@ -25,7 +25,7 @@
 |---|---|---|---|---|---|
 | T1 | 38 | — | [Attacco su](../abilita/attacco-su.md) 1 | Tetsucabra: Pelle ×10 | 1.320 |
 | T2 | 206 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Tetsucabra: Pelle ×18<br>Tetsucabra: Zanna ×4 | 18.760 |
-| T3 | 325 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Tetsucabra: Pelle ×28<br>Tetsucabra: Zanna ×11<br>Minerale di machalite ×9 | 58.580 |
+| T3 | 325 | 1 | [Furia](../abilita/furia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Tetsucabra: Pelle ×28<br>Tetsucabra: Zanna ×11<br>Minerale di machalite ×9 | 58.580 |
 | T4 | 411 | 2 | [Attacco su](../abilita/attacco-su.md) 3 | Tetsucabra: Pelle ×41<br>Tetsucabra: Zanna ×21<br>Tetsucabra: Gemma ×4<br>Minerale di machalite ×14 | 97.870 |
 | T5 | 534 | 2 | [Furia](../abilita/furia.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Tetsucabra: Pelle ×60<br>Tetsucabra: Zanna ×36<br>Tetsucabra: Gemma ×8<br>Minerale di machalite ×24 | 214.930 |
 

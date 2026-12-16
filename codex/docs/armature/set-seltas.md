@@ -65,7 +65,7 @@
 |---|---|---|---|---|---|
 | T1 | 34 | — | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Seltas: Carapace ×10 | 1.060 |
 | T2 | 202 | — | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Seltas: Carapace ×18<br>Seltas: Mandibola ×4 | 18.220 |
-| T3 | 323 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Seltas: Carapace ×28<br>Seltas: Mandibola ×11<br>Minerale di machalite ×9 | 57.660 |
+| T3 | 323 | 1 | [Oscurità](../abilita/oscurita.md) 1<br>[Attacco perforante](../abilita/attacco-perforante.md) 1 | Seltas: Carapace ×28<br>Seltas: Mandibola ×11<br>Minerale di machalite ×9 | 57.660 |
 | T4 | 409 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | Seltas: Carapace ×41<br>Seltas: Mandibola ×21<br>Seltas: Gemma ×4<br>Minerale di machalite ×14 | 96.830 |
 | T5 | 533 | 2 | [Oscurità](../abilita/oscurita.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Seltas: Carapace ×60<br>Seltas: Mandibola ×36<br>Seltas: Gemma ×8<br>Minerale di machalite ×24 | 213.650 |
 

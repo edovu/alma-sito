@@ -45,7 +45,7 @@
 |---|---|---|---|---|---|
 | T1 | 37 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Shogun Ceanataur: Guscio ×10<br>Ceanataur: Corazza ×6 | 1.270 |
 | T2 | 205 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Shogun Ceanataur: Guscio ×18<br>Shogun Ceanataur: Lama ×4<br>Ceanataur: Corazza ×10 | 18.650 |
-| T3 | 325 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Shogun Ceanataur: Guscio ×28<br>Shogun Ceanataur: Lama ×11<br>Ceanataur: Corazza ×17<br>Minerale di machalite ×9 | 58.390 |
+| T3 | 325 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Shogun Ceanataur: Guscio ×28<br>Shogun Ceanataur: Lama ×11<br>Ceanataur: Corazza ×17<br>Minerale di machalite ×9 | 58.390 |
 | T4 | 411 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Shogun Ceanataur: Guscio ×41<br>Shogun Ceanataur: Lama ×21<br>Shogun Ceanataur: Gemma ×4<br>Ceanataur: Corazza ×29<br>Minerale di machalite ×14 | 97.660 |
 | T5 | 534 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | Shogun Ceanataur: Guscio ×60<br>Shogun Ceanataur: Lama ×36<br>Shogun Ceanataur: Gemma ×8<br>Ceanataur: Corazza ×48<br>Minerale di machalite ×24 | 214.670 |
 

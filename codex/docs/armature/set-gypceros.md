@@ -45,7 +45,7 @@
 |---|---|---|---|---|---|
 | T1 | 32 | — | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Gypceros: Pelle ×10 | 960 |
 | T2 | 201 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Gypceros: Pelle ×18<br>Gypceros: Cresta ×4 | 18.000 |
-| T3 | 322 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | Gypceros: Pelle ×28<br>Gypceros: Cresta ×11<br>Minerale di machalite ×9 | 57.300 |
+| T3 | 322 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | Gypceros: Pelle ×28<br>Gypceros: Cresta ×11<br>Minerale di machalite ×9 | 57.300 |
 | T4 | 409 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | Gypceros: Pelle ×41<br>Gypceros: Cresta ×21<br>Gypceros: Gemma ×4<br>Minerale di machalite ×14 | 96.410 |
 | T5 | 533 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | Gypceros: Pelle ×60<br>Gypceros: Cresta ×36<br>Gypceros: Gemma ×8<br>Minerale di machalite ×24 | 213.130 |
 

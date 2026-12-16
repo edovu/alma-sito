@@ -63,7 +63,7 @@
 |---|---|---|---|---|---|
 | T1 | 74 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Rathalos azzurro: Scaglia ×10 | 3.670 |
 | T2 | 231 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Rathalos azzurro: Scaglia ×18<br>Rathalos azzurro: Corazza ×4 | 22.900 |
-| T3 | 344 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Rathalos azzurro: Scaglia ×28<br>Rathalos azzurro: Corazza ×11<br>Minerale di dragonite ×9 | 65.440 |
+| T3 | 344 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Rathalos azzurro: Scaglia ×28<br>Rathalos azzurro: Corazza ×11<br>Minerale di dragonite ×9 | 65.440 |
 | T4 | 424 | 1 | [Bonus critico](../abilita/bonus-critico.md) 3 | Rathalos azzurro: Scaglia ×41<br>Rathalos azzurro: Corazza ×21<br>Rathalos azzurro: Gemma ×4<br>Minerale di dragonite ×14 | 105.680 |
 | T5 | 540 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Incessante](../abilita/incessante.md) 2 | Rathalos azzurro: Scaglia ×60<br>Rathalos azzurro: Corazza ×36<br>Rathalos azzurro: Gemma ×8<br>Minerale di dragonite ×24 | 224.460 |
 

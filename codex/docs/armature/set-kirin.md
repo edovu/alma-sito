@@ -33,7 +33,7 @@
 |---|---|---|---|---|---|
 | T1 | 56 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Kirin: Criniera ×10 | 2.390 |
 | T2 | 218 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Kirin: Criniera ×18<br>Kirin: Pelliccia ×4 | 20.750 |
-| T3 | 334 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Kirin: Criniera ×28<br>Kirin: Pelliccia ×11<br>Minerale di machalite ×9 | 61.890 |
+| T3 | 334 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 1<br>[Indebolito](../abilita/indebolito.md) 1 | Kirin: Criniera ×28<br>Kirin: Pelliccia ×11<br>Minerale di machalite ×9 | 61.890 |
 | T4 | 418 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Kirin: Criniera ×41<br>Kirin: Pelliccia ×21<br>Kirin: Gemma ×4<br>Minerale di machalite ×14 | 101.650 |
 | T5 | 537 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Kirin: Criniera ×60<br>Kirin: Pelliccia ×36<br>Kirin: Gemma ×8<br>Minerale di machalite ×24 | 219.550 |
 

@@ -22,12 +22,11 @@ Giro di **3 colpi** che mandano il mostro **KO**.
 | Colpo | Danno | KO |
 |---|---|---|
 | 1 | ×1,4 | 15% di probabilità; se va a segno, +1 minuto prima della fuga |
-| 2 | ×1,6 | 15% di probabilità; se va a segno, +1 minuto prima della fuga |
-| 3 | ×2,4 | sempre |
+| 2 | ×1,4 | 15% di probabilità; se va a segno, +1 minuto prima della fuga |
+| 3 | ×2,0 | sempre |
 
-- **Critico**: onda d'urto, +30% di danno.
-- Il KO fa più male al colpo successivo (vedi [stati](../guida/03-stati-e-danni.md)).
-- **Resistenza al KO:** l'attacco che fa uscire il mostro dal KO non può rimandarlo KO, e dopo ogni KO il mostro resiste ai **2 colpi da KO** successivi ("Il mostro resiste al KO! (ancora N)").
+- **Critico**: manda il mostro KO e fa +5% di danno.
+- Il KO vale la **soglia di tolleranza**: dopo il primo, il mostro resiste ai colpi da KO finché non ne riceve 3, poi 6, 12… (vedi [stati](../guida/03-stati-e-danni.md)).
 - [Maestro del Ko](../abilita/maestro-del-ko.md) +15% di probabilità di KO, [Concentrazione](../abilita/concentrazione.md) +10%/+20%, [Carica su](../abilita/carica-su.md) +0,15 a ogni colpo.
 
 ## Iniziale

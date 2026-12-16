@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | danni +5% e contrattacco subito −5/−10/−18% |
-| 2 | danni +10% e contrattacco subito −5/−10/−18% |
-| 3 | danni +18% e contrattacco subito −5/−10/−18% |
+| 1 | danni +3% e danno dei contrattacchi subiti −3% |
+| 2 | danni +5% e danno dei contrattacchi subiti −5% |
+| 3 | danni +10% e danno dei contrattacchi subiti −10% |
 
 ## Dove si trova
 

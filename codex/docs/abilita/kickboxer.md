@@ -19,8 +19,8 @@
 
 | Livello | Abilità ottenute |
 |---|---|
-| 1 | [Colpo disarmato](colpo-disarmato.md) +2, [Attacco su](attacco-su.md) +3 |
-| 2 | [Colpo disarmato](colpo-disarmato.md) +3, [Attacco su](attacco-su.md) +5 |
+| 1 | [Attacco su](attacco-su.md) +3, [Colpo disarmato](colpo-disarmato.md) +2 |
+| 2 | [Attacco su](attacco-su.md) +5, [Colpo disarmato](colpo-disarmato.md) +3 |
 
 ## Dove si trova
 
@@ -28,6 +28,7 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Pezzi Conga](../armature/pezzi-conga.md) | D | Guanti (1) |
 | [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Elmo (1) |
 | [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Cinta (1) |
 

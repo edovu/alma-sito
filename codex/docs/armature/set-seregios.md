@@ -73,7 +73,7 @@
 |---|---|---|---|---|---|
 | T1 | 79 | 1 | [Status up](../abilita/status-up.md) 1 | Seregios: Piuma ×10 | 4.110 |
 | T2 | 235 | 1 | [Status up](../abilita/status-up.md) 2 | Seregios: Piuma ×18<br>Seregios: Scaglia ×4 | 23.600 |
-| T3 | 346 | 2 | [Status up](../abilita/status-up.md) 2 | Seregios: Piuma ×28<br>Seregios: Scaglia ×11<br>Minerale di carbalite ×9 | 66.580 |
+| T3 | 346 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Seregios: Piuma ×28<br>Seregios: Scaglia ×11<br>Minerale di carbalite ×9 | 66.580 |
 | T4 | 426 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Medicina](../abilita/medicina.md) 2 | Seregios: Piuma ×41<br>Seregios: Scaglia ×21<br>Seregios: Gemma ×4<br>Minerale di carbalite ×14 | 106.960 |
 | T5 | 540 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Medicina](../abilita/medicina.md) 2 | Seregios: Piuma ×60<br>Seregios: Scaglia ×36<br>Seregios: Gemma ×8<br>Minerale di carbalite ×24 | 226.020 |
 

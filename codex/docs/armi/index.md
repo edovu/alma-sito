@@ -15,21 +15,21 @@ Un colpo può essere **critico**: la probabilità è l'**affinità** dell'arma p
 
 | Classe | Come funziona |
 |---|---|
-| [Spadone](spadone.md) | Colpi lenti e potenti: si carica e il colpo caricato fa molti più danni. |
-| [Spada e scudo](spada-e-scudo.md) | Combo di tre colpi sempre più forti; i colpi critici fanno più danni che con le altre armi. |
-| [Duals (Doppie lame)](duals.md) | Catene di colpi multipli che fanno sanguinare il mostro. |
+| [Spadone](spadone.md) | Colpi lenti e potenti: le cariche crescono, e i critici fanno arrivare prima la carica più forte. |
+| [Spada e scudo](spada-e-scudo.md) | Combo di tre colpi sempre più forti con oli che applicano stati; i critici fanno più danni che con le altre armi. |
+| [Duals (Doppie lame)](duals.md) | Catene di colpi multipli che fanno sanguinare ed esplodere il mostro. |
 | [Martello](martello.md) | Combo di colpi sempre più forti che mandano il mostro KO. |
 | [Corno da caccia](corno-da-caccia.md) | Due note e poi un recital: il recital è il colpo più forte e dà un buff a tutta la squadra (attacco, critico o difesa secondo le note). |
 | [Lancia](lancia.md) | Perfora la difesa del mostro e ne riduce i colpi. |
-| [Spada lunga](spada-lunga.md) | Più colpi metti a segno, più il contatore della spada sale e più fai danni. |
-| [Falcione](falcione.md) | Danno costante e alto a ogni colpo. |
-| [Lama caricata](lama-caricata.md) | Carica le fiale e poi le scarica in un colpo potentissimo. |
-| [Spadascia](spadascia.md) | Combo: il terzo colpo è molto forte e i colpi successivi restano potenziati. |
+| [Spada lunga](spada-lunga.md) | Più attacchi metti a segno sul mostro, più fai danni. |
+| [Falcione](falcione.md) | Danno costante e alto a ogni colpo, con gli estratti che potenziano attacco, difesa e critico. |
+| [Lama caricata](lama-caricata.md) | Carica scudo e lama e poi scarica; un critico sulla scarica la trasforma in ascia. |
+| [Spadascia](spadascia.md) | Applica una fiala, poi si trasforma in spada: il terzo colpo è molto forte e i successivi restano potenziati. |
 | [Lancia-fucile](lancia-fucile.md) | Oltre ai colpi normali spara colpi che ignorano la difesa del mostro. |
-| [Balestra leggera](balestra-leggera.md) | Più stati ha il mostro (veleno, paralisi, sonno...), più fa danni. |
+| [Balestra leggera](balestra-leggera.md) | Proiettili con stati a caso; più stati ha il mostro, più fa danni. |
 | [Balestra pesante](balestra-pesante.md) | Più dura la caccia, più diventa forte. |
-| [Arco](arco.md) | Più il mostro ha poca vita, più fa danni; a volte schiva il contrattacco. |
-| [Tonfa](tonfa.md) | Danno costante a ogni colpo. |
+| [Arco](arco.md) | Più il mostro ha poca vita, più fa danni; schiva i contrattacchi e carica fiale di stato. |
+| [Tonfa](tonfa.md) | Ryuki che abbassa la difesa e lo fa esplodere al quinto colpo. |
 
 ## I rami
 

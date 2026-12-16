@@ -19,8 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | Balestra pesante: soglia colpo preciso −1/−3 minuti; Arco: soglia +5%·1 degli hp |
-| 2 | Balestra pesante: soglia colpo preciso −1/−3 minuti; Arco: soglia +5%·2 degli hp |
+| 1 | Balestra pesante: conta 1,5·1 minuti di caccia in più; Arco: moltiplicatore massimo +0,1·1 |
+| 2 | Balestra pesante: conta 1,5·2 minuti di caccia in più; Arco: moltiplicatore massimo +0,1·2 |
 
 ## Dove si trova
 

@@ -9,7 +9,7 @@
 | Categoria | [Statistica](index.md#statistica) |
 | Livello massimo | 3 |
 | Armi | tutte |
-| Si trova su | armature, gemme |
+| Si trova su | armature, gemme, abilità combinate |
 
 </div>
 
@@ -67,6 +67,12 @@
 | Gemma Evasione I | 1 | 60 | Gioiello suiko ×3<br>Yian Kut-Ku: Scaglia ×15 | 20.200 |
 | Gemma Evasione II | 2 | 200 | Gioiello scorrisangue ×6<br>Nargacuga: Pelle ×22<br>Nargacuga: Gemma ×6 | 833.600 |
 | Gemma Evasione III | 3 | 300 | Gioiello lapislazuli ×10<br>Nargacuga: Pelle ×46<br>Nargacuga: Gemma ×18 | 2.500.000 |
+
+### Abilità combinate
+
+| Combinata | Livelli dati |
+|---|---|
+| [Evasione assoluta](evasione-assoluta.md) | liv 1: +2, liv 2: +2, liv 3: +3 |
 
 
 ## Vedi anche

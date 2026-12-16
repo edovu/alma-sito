@@ -19,11 +19,11 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | danni nel tempo e sanguinamento ×1,25; olio resistenza 4 attacchi, paralisi 4 attacchi |
-| 2 | danni nel tempo e sanguinamento ×1,5; olio resistenza 4 attacchi, paralisi 4 attacchi |
-| 3 | danni nel tempo e sanguinamento ×1,8; olio resistenza 4 attacchi, paralisi 4 attacchi |
-| 4 *(con essenza)* | danni nel tempo e sanguinamento ×2,1; olio resistenza 4 attacchi, paralisi 4 attacchi |
-| 5 *(con essenza)* | danni nel tempo e sanguinamento ×2,4; olio resistenza 4 attacchi, paralisi 4 attacchi |
+| 1 | veleno e sanguinamento ×1,25; per riapplicare uno status serve 1 colpo in meno; paralisi e fatica durano 1 attacco in più (2 dal livello 4) |
+| 2 | veleno e sanguinamento ×1,5; per riapplicare uno status serve 1 colpo in meno; paralisi e fatica durano 1 attacco in più (2 dal livello 4) |
+| 3 | veleno e sanguinamento ×1,8; per riapplicare uno status serve 1 colpo in meno; paralisi e fatica durano 1 attacco in più (2 dal livello 4) |
+| 4 *(con essenza)* | veleno e sanguinamento ×2,1; per riapplicare uno status serve 1 colpo in meno; paralisi e fatica durano 1 attacco in più (2 dal livello 4) |
+| 5 *(con essenza)* | veleno e sanguinamento ×2,4; per riapplicare uno status serve 1 colpo in meno; paralisi e fatica durano 1 attacco in più (2 dal livello 4) |
 
 ## Dove si trova
 

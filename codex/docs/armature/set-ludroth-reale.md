@@ -45,7 +45,7 @@
 |---|---|---|---|---|---|
 | T1 | 42 | — | [Vita su](../abilita/vita-su.md) 1 | Ludroth Reale: Scaglia ×10 | 1.540 |
 | T2 | 208 | 1 | [Vita su](../abilita/vita-su.md) 2 | Ludroth Reale: Scaglia ×18<br>Ludroth Reale: Criniera ×4 | 19.200 |
-| T3 | 327 | 1 | [Vita su](../abilita/vita-su.md) 2 | Ludroth Reale: Scaglia ×28<br>Ludroth Reale: Criniera ×11<br>Minerale di machalite ×9 | 59.310 |
+| T3 | 327 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | Ludroth Reale: Scaglia ×28<br>Ludroth Reale: Criniera ×11<br>Minerale di machalite ×9 | 59.310 |
 | T4 | 413 | 1 | [Vita su](../abilita/vita-su.md) 2 | Ludroth Reale: Scaglia ×41<br>Ludroth Reale: Criniera ×21<br>Ludroth Reale: Gemma ×4<br>Minerale di machalite ×14 | 98.710 |
 | T5 | 535 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Ludroth Reale: Scaglia ×60<br>Ludroth Reale: Criniera ×36<br>Ludroth Reale: Gemma ×8<br>Minerale di machalite ×24 | 215.950 |
 

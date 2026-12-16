@@ -63,7 +63,7 @@
 |---|---|---|---|---|---|
 | T1 | 82 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Valstrax: Membrana ×10 | 4.330 |
 | T2 | 237 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Valstrax: Membrana ×18<br>Valstrax: Scaglia ×4 | 23.940 |
-| T3 | 348 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Valstrax: Membrana ×28<br>Valstrax: Scaglia ×11<br>Minerale di carbalite ×9 | 67.140 |
+| T3 | 348 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Valstrax: Membrana ×28<br>Valstrax: Scaglia ×11<br>Minerale di carbalite ×9 | 67.140 |
 | T4 | 427 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Pazienza](../abilita/pazienza.md) 1 | Valstrax: Membrana ×41<br>Valstrax: Scaglia ×21<br>Valstrax: Gemma ×4<br>Minerale di carbalite ×14 | 107.610 |
 | T5 | 541 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Pazienza](../abilita/pazienza.md) 1 | Valstrax: Membrana ×60<br>Valstrax: Scaglia ×36<br>Valstrax: Gemma ×8<br>Minerale di carbalite ×24 | 226.800 |
 

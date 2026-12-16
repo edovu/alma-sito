@@ -45,7 +45,7 @@
 |---|---|---|---|---|---|
 | T1 | 61 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Teostra: Scaglia ×10 | 2.710 |
 | T2 | 222 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Teostra: Scaglia ×18<br>Teostra: Criniera ×4 | 21.310 |
-| T3 | 337 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Teostra: Scaglia ×28<br>Teostra: Criniera ×11<br>Minerale di dragonite ×9 | 62.820 |
+| T3 | 337 | 2 | [Furia](../abilita/furia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Teostra: Scaglia ×28<br>Teostra: Criniera ×11<br>Minerale di dragonite ×9 | 62.820 |
 | T4 | 419 | 2 | [Attacco su](../abilita/attacco-su.md) 3 | Teostra: Scaglia ×41<br>Teostra: Criniera ×21<br>Teostra: Gemma ×4<br>Minerale di dragonite ×14 | 102.710 |
 | T5 | 537 | 3 | [Furia](../abilita/furia.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | Teostra: Scaglia ×60<br>Teostra: Criniera ×36<br>Teostra: Gemma ×8<br>Minerale di dragonite ×24 | 220.840 |
 

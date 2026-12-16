@@ -29,16 +29,23 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Pezzi Bullfango](../armature/pezzi-bullfango.md) | D | Stivali (1) |
+| [Pezzi Blango](../armature/pezzi-blango.md) | D | Stivali (1) |
+| [Pezzi Hermitaur](../armature/pezzi-hermitaur.md) | D | Torso (1) |
+| [Set Giadrome](../armature/set-giadrome.md) | D | Cinta (1) |
+| [Set Fortuna](../armature/set-fortuna.md) | D | Cinta (1) |
 | [Set Barroth](../armature/set-barroth.md) | C | Cinta (1) |
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Guanti (1) |
 | [Set Khezu](../armature/set-khezu.md) | C | Elmo (1) |
+| [Set Avidità](../armature/set-avidita.md) | C | Guanti (1) |
 | [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Torso (1) |
 | [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Guanti (1) |
 | [Set Basarios](../armature/set-basarios.md) | C | Torso (1) |
-| [Set Lavasioth](../armature/set-lavasioth.md) | C | Stivali (1) |
-| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Stivali (1) |
-| [Set Gammoth](../armature/set-gammoth.md) | B | Stivali (1) |
-| [Set Gravios](../armature/set-gravios.md) | B | Torso (1) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Cinta (1), Stivali (1) |
+| [Set Saggezza](../armature/set-saggezza.md) | C | Torso (1) |
+| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Torso (1), Stivali (1) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Elmo (1), Stivali (1) |
+| [Set Gravios](../armature/set-gravios.md) | B | Elmo (1), Torso (1) |
 | [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Guanti (1), Cinta (1) |
 | [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Elmo (1) |
 | [Set Rajang](../armature/set-rajang.md) | A | Torso (1) |

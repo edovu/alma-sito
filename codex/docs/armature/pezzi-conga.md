@@ -25,7 +25,7 @@
 |---|---|---|---|---|---|
 | T1 | 1 | — | [Colpo disarmato](../abilita/colpo-disarmato.md) 1 | Conga: Pelliccia ×10 | 80 |
 | T2 | 185 | — | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | Conga: Pelliccia ×18<br>Conga: Artiglio ×4 | 15.670 |
-| T3 | 310 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | Conga: Pelliccia ×28<br>Conga: Artiglio ×11<br>Minerale di ferro ×9 | 53.330 |
+| T3 | 310 | 1 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Colpo disarmato](../abilita/colpo-disarmato.md) 1 | Conga: Pelliccia ×28<br>Conga: Artiglio ×11<br>Minerale di ferro ×9 | 53.330 |
 | T4 | 401 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 3 | Conga: Pelliccia ×41<br>Conga: Artiglio ×21<br>Conga: Sacca di gas ×4<br>Minerale di ferro ×14 | 91.860 |
 | T5 | 529 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 3 | Conga: Pelliccia ×60<br>Conga: Artiglio ×36<br>Conga: Sacca di gas ×8<br>Minerale di ferro ×24 | 207.530 |
 

@@ -55,7 +55,7 @@
 |---|---|---|---|---|---|
 | T1 | 55 | — | [Attacco su](../abilita/attacco-su.md) 1 | Rathalos: Scaglia ×10 | 2.330 |
 | T2 | 217 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Rathalos: Scaglia ×18<br>Rathalos: Corazza ×4 | 20.640 |
-| T3 | 334 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Rathalos: Scaglia ×28<br>Rathalos: Corazza ×11<br>Minerale di machalite ×9 | 61.710 |
+| T3 | 334 | 1 | [Furia](../abilita/furia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Rathalos: Scaglia ×28<br>Rathalos: Corazza ×11<br>Minerale di machalite ×9 | 61.710 |
 | T4 | 417 | 1 | [Attacco su](../abilita/attacco-su.md) 3 | Rathalos: Scaglia ×41<br>Rathalos: Corazza ×21<br>Rathalos: Gemma ×4<br>Minerale di machalite ×14 | 101.440 |
 | T5 | 537 | 2 | [Furia](../abilita/furia.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Rathalos: Scaglia ×60<br>Rathalos: Corazza ×36<br>Rathalos: Gemma ×8<br>Minerale di machalite ×24 | 219.290 |
 
