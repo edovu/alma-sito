@@ -2,6 +2,13 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.11.2
+
+### Status
+
+- **Veleno**: 1% della vita del mostro a ogni attacco (prima 2%)
+- **Sanguinamento**: 1% a pieni stack (0,1% per stack, prima 2%)
+
 ## Versione 0.11.1
 
 ### Bottino

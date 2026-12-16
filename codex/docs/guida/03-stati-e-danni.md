@@ -34,8 +34,8 @@ Uno stato già attivo non si riapplica (il sanguinamento invece si accumula).
 
 | Stato | Effetto | Quanto dura |
 |---|---|---|
-| **Veleno** | a ogni attacco di chiunque, danno extra pari al **2%** della vita massima del mostro | fino alla fine del mostro |
-| **Sanguinamento** | come il veleno, ma **0,2%** della vita massima per ogni stack (massimo 10 stack, cioè 2%) | fino alla fine del mostro |
+| **Veleno** | a ogni attacco di chiunque, danno extra pari all'**1%** della vita massima del mostro | fino alla fine del mostro |
+| **Sanguinamento** | come il veleno, ma **0,1%** della vita massima per ogni stack (massimo 10 stack, cioè 1%) | fino alla fine del mostro |
 | **Paralisi** | il mostro non contrattacca | **2 attacchi** |
 | **KO** | il mostro non contrattacca e i colpi fanno **×1,05**; il KO del Martello (colpi 1-2) allunga di 1 minuto il tempo prima della fuga | **2 attacchi** |
 | **Fatica** | difesa del mostro **−10%** | **3 attacchi** |
