@@ -15,6 +15,15 @@
 .md-typeset .infobox tbody tr:nth-child(even) { background: none; }
 @media screen and (max-width: 44.9375em) { .md-typeset .infobox { float: none; width: auto; margin: 0 0 1em; } }
 .md-typeset h2 { clear: right; }
+/* menu a tendina (selettore) e blocchi */
+.md-typeset .selettore { margin: .6em 0; }
+.md-typeset .selettore label { font-weight: 600; }
+.md-typeset .selettore select { margin-left: .4em; padding: .25em .5em; font: inherit; font-weight: 400; color: var(--md-default-fg-color);
+  background: var(--md-code-bg-color); border: 1px solid var(--md-default-fg-color--lighter); border-radius: .2rem; cursor: pointer; }
+.md-typeset .blocco-titolo { font-weight: 700; margin-bottom: .2em; }
+.js-sel .md-typeset .blocco-titolo { display: none; }
+.md-typeset [hidden] { display: none !important; }
+.md-typeset table.livelli { font-size: .78rem; }
 /* schede della home */
 .md-typeset .grid.cards > ul > li { transition: border-color .2s, box-shadow .2s; }
 .md-typeset .grid.cards > ul > li:hover { border-color: var(--md-accent-fg-color); }
