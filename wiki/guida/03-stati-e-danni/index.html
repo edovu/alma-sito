@@ -12157,7 +12157,7 @@ I valori sono quelli del bot alla versione 0.11.</p>
 <p>Per provare tutto senza rischi c'è il <strong>Manichino</strong> (<code>/dummy</code>), che usa lo stesso calcolo.</p>
 <h2 id="gli-stati-del-mostro">Gli stati del mostro<a class="headerlink" href="#gli-stati-del-mostro" title="Permanent link">&para;</a></h2>
 <p>Gli stati si applicano con le combo delle armi, con le armi che hanno lo <strong>Status</strong> (nella tabella delle armi), e con gli effetti sul critico delle armi.
-Uno stato già attivo non si riapplica (il sanguinamento invece si accumula).</p>
+Uno stato già attivo non si riapplica (veleno e sanguinamento invece si accumulano a stack).</p>
 <table>
 <thead>
 <tr>
@@ -12169,12 +12169,12 @@ Uno stato già attivo non si riapplica (il sanguinamento invece si accumula).</p
 <tbody>
 <tr>
 <td><strong>Veleno</strong></td>
-<td>a ogni attacco di chiunque, danno extra pari all'<strong>1%</strong> della vita massima del mostro</td>
+<td>a ogni attacco di chiunque, danno extra pari allo <strong>0,05%</strong> della vita massima del mostro per ogni stack; ogni colpo che avvelena aggiunge uno stack (massimo 20, cioè 1%)</td>
 <td>fino alla fine del mostro</td>
 </tr>
 <tr>
 <td><strong>Sanguinamento</strong></td>
-<td>come il veleno, ma <strong>0,1%</strong> della vita massima per ogni stack (massimo 10 stack, cioè 1%)</td>
+<td>come il veleno: <strong>0,05%</strong> della vita massima per ogni stack (massimo 20 stack, cioè 1%)</td>
 <td>fino alla fine del mostro</td>
 </tr>
 <tr>
@@ -12244,8 +12244,8 @@ Uno stato già attivo non si riapplica (il sanguinamento invece si accumula).</p
 <td>affaticato, per altri N attacchi</td>
 </tr>
 <tr>
-<td>Vln</td>
-<td>avvelenato</td>
+<td>Vln N</td>
+<td>avvelenato, con N stack</td>
 </tr>
 <tr>
 <td>Bld N</td>
