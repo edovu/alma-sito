@@ -14,7 +14,11 @@ Le note delle ultime versioni del bot, dalla più recente.
 - **Compensazione**: danno base ×1,5 (prima ×1,7)
 - **Attacco forte**: +35 all'attacco base ogni 100 livelli (prima +50)
 - **Scherma**: +3 / 5 / 10% del danno finale (prima 5 / 8 / 15%)
-- **Incessante**: ciclo di 5 colpi che riparte sempre, senza limiti: +3 / 5 / 10 / 12 / 15% di danno, poi di nuovo +3% (prima +2 / 3 / 5% per colpo, fino a 15 colpi)
+- **Incessante**: ciclo di 5 colpi che riparte sempre: +3 / 5 / 10 / 12 / 15% di danno, poi di nuovo +3%, a ogni livello; il livello dà solo affinità fissa +1 / 2 / 4 (prima +2 / 3 / 5% e affinità per colpo, fino a 15 colpi)
+
+### Livelli
+
+- L'esperienza per salire è una curva continua: ogni livello costa sempre un po' più del precedente (prima alcuni livelli costavano meno). Ognuno resta al suo livello e alla stessa percentuale verso il successivo
 
 ### Admin
 

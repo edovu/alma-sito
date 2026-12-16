@@ -19,11 +19,11 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | ciclo di 5 colpi che riparte sempre (si azzera a ogni mostro): danni +3/5/10/12/15% dal 1° al 5° colpo, poi di nuovo +3%, uguale a ogni livello; affinità +1 × posizione nel ciclo (1-5); un attacco con più colpi prende la media dei bonus dei suoi colpi |
-| 2 | ciclo di 5 colpi che riparte sempre (si azzera a ogni mostro): danni +3/5/10/12/15% dal 1° al 5° colpo, poi di nuovo +3%, uguale a ogni livello; affinità +2 × posizione nel ciclo (1-5); un attacco con più colpi prende la media dei bonus dei suoi colpi |
-| 3 | ciclo di 5 colpi che riparte sempre (si azzera a ogni mostro): danni +3/5/10/12/15% dal 1° al 5° colpo, poi di nuovo +3%, uguale a ogni livello; affinità +4 × posizione nel ciclo (1-5); un attacco con più colpi prende la media dei bonus dei suoi colpi |
-| 4 *(con essenza)* | ciclo di 5 colpi che riparte sempre (si azzera a ogni mostro): danni +3/5/10/12/15% dal 1° al 5° colpo, poi di nuovo +3%, uguale a ogni livello; affinità +4 × posizione nel ciclo (1-5); un attacco con più colpi prende la media dei bonus dei suoi colpi |
-| 5 *(con essenza)* | ciclo di 5 colpi che riparte sempre (si azzera a ogni mostro): danni +3/5/10/12/15% dal 1° al 5° colpo, poi di nuovo +3%, uguale a ogni livello; affinità +4 × posizione nel ciclo (1-5); un attacco con più colpi prende la media dei bonus dei suoi colpi |
+| 1 | ciclo di 5 colpi che riparte sempre (si azzera a ogni mostro): danni +3/5/10/12/15% dal 1° al 5° colpo, poi di nuovo +3%, uguale a ogni livello; affinità +1 a ogni colpo (fissa per livello); un attacco con più colpi prende la media dei bonus dei suoi colpi |
+| 2 | ciclo di 5 colpi che riparte sempre (si azzera a ogni mostro): danni +3/5/10/12/15% dal 1° al 5° colpo, poi di nuovo +3%, uguale a ogni livello; affinità +2 a ogni colpo (fissa per livello); un attacco con più colpi prende la media dei bonus dei suoi colpi |
+| 3 | ciclo di 5 colpi che riparte sempre (si azzera a ogni mostro): danni +3/5/10/12/15% dal 1° al 5° colpo, poi di nuovo +3%, uguale a ogni livello; affinità +4 a ogni colpo (fissa per livello); un attacco con più colpi prende la media dei bonus dei suoi colpi |
+| 4 *(con essenza)* | ciclo di 5 colpi che riparte sempre (si azzera a ogni mostro): danni +3/5/10/12/15% dal 1° al 5° colpo, poi di nuovo +3%, uguale a ogni livello; affinità +4 a ogni colpo (fissa per livello); un attacco con più colpi prende la media dei bonus dei suoi colpi |
+| 5 *(con essenza)* | ciclo di 5 colpi che riparte sempre (si azzera a ogni mostro): danni +3/5/10/12/15% dal 1° al 5° colpo, poi di nuovo +3%, uguale a ogni livello; affinità +4 a ogni colpo (fissa per livello); un attacco con più colpi prende la media dei bonus dei suoi colpi |
 
 ## Dove si trova
 
