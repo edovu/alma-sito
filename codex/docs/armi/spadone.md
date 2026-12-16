@@ -29,7 +29,7 @@ Lo Spadone carica i colpi: **carica 1 → 2 → 3**, poi si ricomincia.
 - **Critico sulla carica 1 o 2**: il prossimo colpo è subito una carica 3.
 - **Critico sulla carica 3**: il prossimo colpo è una **supercarica**, poi si torna alla carica 1.
 - Senza critici il giro è sempre 1 → 2 → 3.
-- [Carica su](../abilita/carica-su.md) aggiunge +0,2 a ogni carica; [Concentrazione](../abilita/concentrazione.md) dà +10/+20 di affinità sulle cariche 1-3.
+- [Carica su](../abilita/carica-su.md) fa ×1,1 su ogni carica; [Concentrazione](../abilita/concentrazione.md) dà +10/+20 di affinità sulle cariche 1-3.
 
 ## Iniziale
 

@@ -425,7 +425,7 @@ COMBO = {
 - **Critico sulla carica 1 o 2**: il prossimo colpo è subito una carica 3.
 - **Critico sulla carica 3**: il prossimo colpo è una **supercarica**, poi si torna alla carica 1.
 - Senza critici il giro è sempre 1 → 2 → 3.
-- [Carica su](../abilita/carica-su.md) aggiunge +0,2 a ogni carica; [Concentrazione](../abilita/concentrazione.md) dà +10/+20 di affinità sulle cariche 1-3.""",
+- [Carica su](../abilita/carica-su.md) fa ×1,1 su ogni carica; [Concentrazione](../abilita/concentrazione.md) dà +10/+20 di affinità sulle cariche 1-3.""",
  2: """Giro di **3 colpi** sempre più forti, con gli **oli**.
 
 | Colpo | Danno |
@@ -460,9 +460,9 @@ COMBO = {
 | 2 | ×1,4 | 15% di probabilità; se va a segno, +1 minuto prima della fuga |
 | 3 | ×2,0 | sempre |
 
-- **Critico**: manda il mostro KO e fa +5% di danno.
+- **Critico**: manda il mostro KO.
 - Il KO vale la **soglia di tolleranza**: dopo il primo, il mostro resiste ai colpi da KO finché non ne riceve 3, poi 6, 12… (vedi [stati](../guida/03-stati-e-danni.md)).
-- [Maestro del Ko](../abilita/maestro-del-ko.md) +15% di probabilità di KO, [Concentrazione](../abilita/concentrazione.md) +10%/+20%, [Carica su](../abilita/carica-su.md) +0,15 a ogni colpo.""",
+- [Maestro del Ko](../abilita/maestro-del-ko.md) +15% di probabilità di KO, [Concentrazione](../abilita/concentrazione.md) +10/+20 di affinità, [Carica su](../abilita/carica-su.md) ×1,1 su ogni colpo.""",
  5: """**Due note e poi un recital**, che dà un bonus a tutta la squadra.
 
 | Colpo | Danno | Effetto |

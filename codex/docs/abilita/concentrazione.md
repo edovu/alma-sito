@@ -19,8 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | Spadone: affinità +10·1 sulle cariche 1-3; Martello: probabilità di KO +10·1%; Duals: probabilità di concatenare un colpo +10·1% |
-| 2 | Spadone: affinità +10·2 sulle cariche 1-3; Martello: probabilità di KO +10·2%; Duals: probabilità di concatenare un colpo +10·2% |
+| 1 | Spadone: affinità +10·1 sulle cariche 1-3; Martello: affinità +10·1; Duals: probabilità di concatenare un colpo +10·1% |
+| 2 | Spadone: affinità +10·2 sulle cariche 1-3; Martello: affinità +10·2; Duals: probabilità di concatenare un colpo +10·2% |
 
 ## Dove si trova
 

@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Spadone: cariche +0,2; Martello: colpi +0,15; Lama caricata: scarica +0,25; Spadascia: trasformazione +0,2.
+Spadone e Martello: cariche/colpi ×1,1; Lama caricata: scarica +0,25; Spadascia: trasformazione +0,2.
 
 ## Dove si trova
 
