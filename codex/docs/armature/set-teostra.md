@@ -27,7 +27,7 @@
 
     [Dettagli dell'abilità](../abilita/essenza-del-teostra.md)
 
-**Abilità con tutti i pezzi al T5:** [Bonus critico](../abilita/bonus-critico.md) 3, [Tutto per tutto](../abilita/tutto-per-tutto.md) 3, [Ripresa](../abilita/ripresa.md) 2, [Scherma](../abilita/scherma.md) 2, [Stamina su](../abilita/stamina-su.md) 2, [Instancabile](../abilita/instancabile.md) 1, [Furia](../abilita/furia.md) 1, [Punto debole](../abilita/punto-debole.md) 1, [Occhio critico](../abilita/occhio-critico.md) 1, [Lupo solitario](../abilita/lupo-solitario.md) 1
+**Abilità con tutti i pezzi al T5:** [Bonus critico](../abilita/bonus-critico.md) 3, [Tutto per tutto](../abilita/tutto-per-tutto.md) 3, [Ripresa](../abilita/ripresa.md) 2, [Amicizia](../abilita/amicizia.md) 2, [Stamina su](../abilita/stamina-su.md) 2, [Instancabile](../abilita/instancabile.md) 1, [Furia](../abilita/furia.md) 1, [Punto debole](../abilita/punto-debole.md) 1, [Occhio critico](../abilita/occhio-critico.md) 1, [Lupo solitario](../abilita/lupo-solitario.md) 1
 
 ## Elmo Teostra
 
@@ -53,11 +53,11 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 61 | 1 | [Scherma](../abilita/scherma.md) 1 | Teostra: Scaglia ×10 | 2.710 |
-| T2 | 222 | 1 | [Scherma](../abilita/scherma.md) 1 | Teostra: Scaglia ×18<br>Teostra: Criniera ×4 | 21.310 |
-| T3 | 337 | 1 | [Scherma](../abilita/scherma.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Teostra: Scaglia ×49<br>Teostra: Criniera ×20<br>Minerale di dragonite ×16 | 62.820 |
-| T4 | 419 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Teostra: Scaglia ×103<br>Teostra: Criniera ×53<br>Teostra: Gemma ×10<br>Minerale di dragonite ×35 | 102.710 |
-| T5 | 537 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Teostra: Scaglia ×300<br>Teostra: Criniera ×180<br>Teostra: Gemma ×40<br>Minerale di dragonite ×120 | 220.840 |
+| T1 | 61 | 1 | [Amicizia](../abilita/amicizia.md) 1 | Teostra: Scaglia ×10 | 2.710 |
+| T2 | 222 | 1 | [Amicizia](../abilita/amicizia.md) 1 | Teostra: Scaglia ×18<br>Teostra: Criniera ×4 | 21.310 |
+| T3 | 337 | 1 | [Amicizia](../abilita/amicizia.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Teostra: Scaglia ×49<br>Teostra: Criniera ×20<br>Minerale di dragonite ×16 | 62.820 |
+| T4 | 419 | 2 | [Amicizia](../abilita/amicizia.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Teostra: Scaglia ×103<br>Teostra: Criniera ×53<br>Teostra: Gemma ×10<br>Minerale di dragonite ×35 | 102.710 |
+| T5 | 537 | 2 | [Amicizia](../abilita/amicizia.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Teostra: Scaglia ×300<br>Teostra: Criniera ×180<br>Teostra: Gemma ×40<br>Minerale di dragonite ×120 | 220.840 |
 
 ## Spira Teostra
 

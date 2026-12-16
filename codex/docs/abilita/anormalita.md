@@ -29,8 +29,8 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Pezzi Genprey](../armature/pezzi-genprey.md) | D | Cinta (1) |
-| [Pezzi Vespoid](../armature/pezzi-vespoid.md) | D | Elmo (1) |
+| [Set Genprey](../armature/set-genprey.md) | D | Cinta (1) |
+| [Set Vespoid](../armature/set-vespoid.md) | D | Elmo (1) |
 | [Set Remobra](../armature/set-remobra.md) | D | Torso (1) |
 | [Set Gendrome](../armature/set-gendrome.md) | D | Guanti (1) |
 | [Set Insetto Tuono](../armature/set-insetto-tuono.md) | D | Guanti (1) |

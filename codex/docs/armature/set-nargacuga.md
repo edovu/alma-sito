@@ -21,13 +21,13 @@
 !!! abstract "Essenza del Nargacuga"
     Si attiva indossando almeno 2 pezzi di questo set.
 
-    - **Livello 1** (2 pezzi): chance di critico +5 e moltiplicatore critico +0.05/0.10/0.20
-    - **Livello 2** (3-4 pezzi): chance di critico +15 e moltiplicatore critico +0.05/0.10/0.20
-    - **Livello 3** (5 pezzi): chance di critico +30 e moltiplicatore critico +0.05/0.10/0.20
+    - **Livello 1** (2 pezzi): chance di critico +5 e moltiplicatore critico +0,10/0,20/0,30
+    - **Livello 2** (3-4 pezzi): chance di critico +15 e moltiplicatore critico +0,10/0,20/0,30
+    - **Livello 3** (5 pezzi): chance di critico +30 e moltiplicatore critico +0,10/0,20/0,30
 
     [Dettagli dell'abilità](../abilita/essenza-del-nargacuga.md)
 
-**Abilità con tutti i pezzi al T5:** [Evasione](../abilita/evasione.md) 3, [Bonus critico](../abilita/bonus-critico.md) 3, [Punto debole](../abilita/punto-debole.md) 2, [Incessante](../abilita/incessante.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Lampo](../abilita/lampo.md) 1, [Instancabile](../abilita/instancabile.md) 1, [Indebolito](../abilita/indebolito.md) 1, [Guardia](../abilita/guardia.md) 1, [Difesa su](../abilita/difesa-su.md) 1
+**Abilità con tutti i pezzi al T5:** [Evasione](../abilita/evasione.md) 3, [Bonus critico](../abilita/bonus-critico.md) 3, [Punto debole](../abilita/punto-debole.md) 2, [Incessante](../abilita/incessante.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Lampo](../abilita/lampo.md) 1, [Colpo doppio](../abilita/colpo-doppio.md) 1, [Indebolito](../abilita/indebolito.md) 1, [Guardia](../abilita/guardia.md) 1, [Difesa su](../abilita/difesa-su.md) 1
 
 ## Elmo Nargacuga
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 59 | 1 | [Incessante](../abilita/incessante.md) 1 | Nargacuga: Zanna ×10 | 2.580 |
 | T2 | 220 | 1 | [Incessante](../abilita/incessante.md) 1 | Nargacuga: Zanna ×18<br>Nargacuga: Pelle ×4 | 21.090 |
-| T3 | 336 | 2 | [Incessante](../abilita/incessante.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Nargacuga: Zanna ×49<br>Nargacuga: Pelle ×20<br>Minerale di dragonite ×16 | 62.450 |
-| T4 | 419 | 2 | [Incessante](../abilita/incessante.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Nargacuga: Zanna ×103<br>Nargacuga: Pelle ×53<br>Nargacuga: Gemma ×10<br>Minerale di dragonite ×35 | 102.290 |
-| T5 | 537 | 3 | [Incessante](../abilita/incessante.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Nargacuga: Zanna ×300<br>Nargacuga: Pelle ×180<br>Nargacuga: Gemma ×40<br>Minerale di dragonite ×120 | 220.330 |
+| T3 | 336 | 2 | [Incessante](../abilita/incessante.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Nargacuga: Zanna ×49<br>Nargacuga: Pelle ×20<br>Minerale di dragonite ×16 | 62.450 |
+| T4 | 419 | 2 | [Incessante](../abilita/incessante.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Nargacuga: Zanna ×103<br>Nargacuga: Pelle ×53<br>Nargacuga: Gemma ×10<br>Minerale di dragonite ×35 | 102.290 |
+| T5 | 537 | 3 | [Incessante](../abilita/incessante.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Nargacuga: Zanna ×300<br>Nargacuga: Pelle ×180<br>Nargacuga: Gemma ×40<br>Minerale di dragonite ×120 | 220.330 |
 
 ## Bracciali Nargacuga
 

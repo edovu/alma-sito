@@ -19,11 +19,11 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | recuperi 0,5% della vita massima dopo ogni attacco |
-| 2 | recuperi 1% della vita massima dopo ogni attacco |
-| 3 | recuperi 2% della vita massima dopo ogni attacco |
-| 4 *(con essenza)* | recuperi 3% della vita massima dopo ogni attacco |
-| 5 *(con essenza)* | recuperi 4% della vita massima dopo ogni attacco |
+| 1 | dopo ogni attacco, prima del contrattacco (anche se non c'è), recuperi 0,5% della vita massima |
+| 2 | dopo ogni attacco, prima del contrattacco (anche se non c'è), recuperi 1% della vita massima |
+| 3 | dopo ogni attacco, prima del contrattacco (anche se non c'è), recuperi 2% della vita massima |
+| 4 *(con essenza)* | dopo ogni attacco, prima del contrattacco (anche se non c'è), recuperi 3% della vita massima |
+| 5 *(con essenza)* | dopo ogni attacco, prima del contrattacco (anche se non c'è), recuperi 4% della vita massima |
 
 ## Dove si trova
 
@@ -31,7 +31,9 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Pezzi Ioprey](../armature/pezzi-ioprey.md) | D | Guanti (1 → 3) |
+| [Set Conga](../armature/set-conga.md) | D | Cinta (1 → 3) |
+| [Set Hermitaur](../armature/set-hermitaur.md) | D | Cinta (1 → 3) |
+| [Set Ioprey](../armature/set-ioprey.md) | D | Guanti (1 → 3) |
 | [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Cinta (1) |
 | [Set Iodrome](../armature/set-iodrome.md) | D | Guanti (1 → 2) |
 | [Set Barroth](../armature/set-barroth.md) | C | Stivali (1 → 2) |
@@ -64,9 +66,7 @@
 | [Set Brachydios](../armature/set-brachydios.md) | A | Guanti (1) |
 | [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Cinta (1 → 3) |
 | [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Cinta (1) |
-| [Set Deviljho](../armature/set-deviljho.md) | A | Stivali (1 → 3) |
 | [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Torso (1 → 2) |
-| [Set Lunastra](../armature/set-lunastra.md) | A | Guanti (1 → 2) |
 | [Set Ukanlos](../armature/set-ukanlos.md) | S | Torso (1 → 2) |
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Cinta (1 → 3) |
 

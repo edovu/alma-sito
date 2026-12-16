@@ -25,7 +25,7 @@
 
     [Dettagli dell'abilità](../abilita/essenza-del-tigrex.md)
 
-**Abilità con tutti i pezzi al T5:** [Guardia](../abilita/guardia.md) 3, [Difesa su](../abilita/difesa-su.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Evasione](../abilita/evasione.md) 2, [Bonus critico](../abilita/bonus-critico.md) 1, [Tenacia](../abilita/tenacia.md) 1, [Scherma](../abilita/scherma.md) 1, [Furia](../abilita/furia.md) 1, [Vita su](../abilita/vita-su.md) 1
+**Abilità con tutti i pezzi al T5:** [Guardia](../abilita/guardia.md) 3, [Difesa su](../abilita/difesa-su.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Schivata critica](../abilita/schivata-critica.md) 2, [Evasione](../abilita/evasione.md) 2, [Bonus critico](../abilita/bonus-critico.md) 1, [Tenacia](../abilita/tenacia.md) 1, [Pazienza](../abilita/pazienza.md) 1, [Furia](../abilita/furia.md) 1, [Vita su](../abilita/vita-su.md) 1
 
 ## Elmo Tigrex
 
@@ -51,11 +51,11 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 49 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Tigrex: Scaglia ×10 | 1.950 |
-| T2 | 213 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Tigrex: Scaglia ×18<br>Tigrex: Zanna ×4 | 19.970 |
-| T3 | 331 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Tigrex: Scaglia ×49<br>Tigrex: Zanna ×20<br>Minerale di machalite ×16 | 60.600 |
-| T4 | 415 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Tigrex: Scaglia ×103<br>Tigrex: Zanna ×53<br>Tigrex: Gemma ×10<br>Minerale di machalite ×35 | 100.180 |
-| T5 | 536 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Tigrex: Scaglia ×300<br>Tigrex: Zanna ×180<br>Tigrex: Gemma ×40<br>Minerale di machalite ×120 | 217.750 |
+| T1 | 49 | — | [Schivata critica](../abilita/schivata-critica.md) 1 | Tigrex: Scaglia ×10 | 1.950 |
+| T2 | 213 | 1 | [Schivata critica](../abilita/schivata-critica.md) 1 | Tigrex: Scaglia ×18<br>Tigrex: Zanna ×4 | 19.970 |
+| T3 | 331 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2 | Tigrex: Scaglia ×49<br>Tigrex: Zanna ×20<br>Minerale di machalite ×16 | 60.600 |
+| T4 | 415 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | Tigrex: Scaglia ×103<br>Tigrex: Zanna ×53<br>Tigrex: Gemma ×10<br>Minerale di machalite ×35 | 100.180 |
+| T5 | 536 | 2 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | Tigrex: Scaglia ×300<br>Tigrex: Zanna ×180<br>Tigrex: Gemma ×40<br>Minerale di machalite ×120 | 217.750 |
 
 ## Spira Tigrex
 

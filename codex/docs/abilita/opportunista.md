@@ -31,17 +31,36 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Bullfango](../armature/set-bullfango.md) | D | Guanti (1 → 3) |
+| [Set Vespoid](../armature/set-vespoid.md) | D | Cinta (1 → 3) |
+| [Set Giadrome](../armature/set-giadrome.md) | D | Elmo (1 → 2) |
+| [Set Ceanataur](../armature/set-ceanataur.md) | D | Elmo (1 → 3) |
+| [Set Cephalos](../armature/set-cephalos.md) | D | Stivali (1 → 3) |
+| [Set Velocidrome](../armature/set-velocidrome.md) | D | Stivali (1 → 2) |
+| [Set Iodrome](../armature/set-iodrome.md) | D | Torso (1 → 2) |
+| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Elmo (2) |
+| [Set Congalala](../armature/set-congalala.md) | C | Stivali (1 → 2) |
 | [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Torso (1) |
+| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Torso (1 → 2) |
 | [Set Blangonga](../armature/set-blangonga.md) | C | Elmo (1 → 2) |
+| [Set Nerscylla](../armature/set-nerscylla.md) | C | Cinta (1 → 2) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Stivali (1 → 3) |
+| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Stivali (1 → 2) |
+| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Guanti (1 → 2) |
+| [Set Rathalos](../armature/set-rathalos.md) | C | Torso (1 → 3) |
+| [Set Glavenus](../armature/set-glavenus.md) | B | Guanti (1 → 2) |
 | [Set Zinogre](../armature/set-zinogre.md) | B | Torso (1 → 2) |
+| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Guanti (2) |
 | [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Cinta (1 → 2) |
+| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Torso (1 → 3) |
 | [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Torso (1) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Torso (1 → 2) |
-| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Guanti (1 → 3) |
+| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Torso (1 → 3), Guanti (1 → 3) |
+| [Set Rajang](../armature/set-rajang.md) | A | Torso (1 → 2) |
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Elmo (1 → 2) |
 | [Set Deviljho](../armature/set-deviljho.md) | A | Guanti (1 → 2) |
 | [Set Akantor](../armature/set-akantor.md) | A | Elmo (1 → 2) |
+| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Guanti (1 → 2) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Torso (1) |
 
 ### Gemme

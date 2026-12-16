@@ -17,7 +17,7 @@
 
 **Set Gypceros porpora** è un'armatura di **rango B**, fatta con i materiali del [Gypceros porpora](../mostri/051-gypceros-porpora.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Recupero](../abilita/recupero.md) 3, [Medicina](../abilita/medicina.md) 3, [Instancabile](../abilita/instancabile.md) 2, [Vita su](../abilita/vita-su.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Difesa su](../abilita/difesa-su.md) 1, [Anormalità](../abilita/anormalita.md) 1, [Evasione](../abilita/evasione.md) 1, [Occhio critico](../abilita/occhio-critico.md) 1, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1
+**Abilità con tutti i pezzi al T5:** [Recupero](../abilita/recupero.md) 3, [Medicina](../abilita/medicina.md) 3, [Ripresa](../abilita/ripresa.md) 2, [Evasione potente](../abilita/evasione-potente.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Tenacia](../abilita/tenacia.md) 1, [Anormalità](../abilita/anormalita.md) 1, [Evasione](../abilita/evasione.md) 1, [Occhio critico](../abilita/occhio-critico.md) 1, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1
 
 ## Elmo Gypceros porpora
 
@@ -27,7 +27,7 @@
 | T2 | 219 | 1 | [Recupero](../abilita/recupero.md) 2 | Gypceros porpora: Pelle ×18<br>Gypceros porpora: Cresta ×4 | 20.860 |
 | T3 | 335 | 2 | [Recupero](../abilita/recupero.md) 2 | Gypceros porpora: Pelle ×49<br>Gypceros porpora: Cresta ×20<br>Minerale di dragonite ×16 | 62.080 |
 | T4 | 418 | 2 | [Recupero](../abilita/recupero.md) 2 | Gypceros porpora: Pelle ×103<br>Gypceros porpora: Cresta ×53<br>Gypceros porpora: Gemma ×10<br>Minerale di dragonite ×35 | 101.860 |
-| T5 | 537 | 2 | [Recupero](../abilita/recupero.md) 3<br>[Difesa su](../abilita/difesa-su.md) 1 | Gypceros porpora: Pelle ×300<br>Gypceros porpora: Cresta ×180<br>Gypceros porpora: Gemma ×40<br>Minerale di dragonite ×120 | 219.810 |
+| T5 | 537 | 2 | [Recupero](../abilita/recupero.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | Gypceros porpora: Pelle ×300<br>Gypceros porpora: Cresta ×180<br>Gypceros porpora: Gemma ×40<br>Minerale di dragonite ×120 | 219.810 |
 
 ## Cotta Gypceros porpora
 
@@ -37,17 +37,17 @@
 | T2 | 219 | 1 | [Status up](../abilita/status-up.md) 2 | Gypceros porpora: Pelle ×18<br>Gypceros porpora: Cresta ×4 | 20.860 |
 | T3 | 335 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Gypceros porpora: Pelle ×49<br>Gypceros porpora: Cresta ×20<br>Minerale di dragonite ×16 | 62.080 |
 | T4 | 418 | 2 | [Status up](../abilita/status-up.md) 3 | Gypceros porpora: Pelle ×103<br>Gypceros porpora: Cresta ×53<br>Gypceros porpora: Gemma ×10<br>Minerale di dragonite ×35 | 101.860 |
-| T5 | 537 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Gypceros porpora: Pelle ×300<br>Gypceros porpora: Cresta ×180<br>Gypceros porpora: Gemma ×40<br>Minerale di dragonite ×120 | 219.810 |
+| T5 | 537 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | Gypceros porpora: Pelle ×300<br>Gypceros porpora: Cresta ×180<br>Gypceros porpora: Gemma ×40<br>Minerale di dragonite ×120 | 219.810 |
 
 ## Bracciali Gypceros porpora
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 57 | 1 | [Vita su](../abilita/vita-su.md) 1 | Gypceros porpora: Pelle ×10 | 2.450 |
-| T2 | 219 | 1 | [Vita su](../abilita/vita-su.md) 1 | Gypceros porpora: Pelle ×18<br>Gypceros porpora: Cresta ×4 | 20.860 |
-| T3 | 335 | 1 | [Vita su](../abilita/vita-su.md) 2 | Gypceros porpora: Pelle ×49<br>Gypceros porpora: Cresta ×20<br>Minerale di dragonite ×16 | 62.080 |
-| T4 | 418 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Gypceros porpora: Pelle ×103<br>Gypceros porpora: Cresta ×53<br>Gypceros porpora: Gemma ×10<br>Minerale di dragonite ×35 | 101.860 |
-| T5 | 537 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Gypceros porpora: Pelle ×300<br>Gypceros porpora: Cresta ×180<br>Gypceros porpora: Gemma ×40<br>Minerale di dragonite ×120 | 219.810 |
+| T1 | 57 | 1 | [Evasione potente](../abilita/evasione-potente.md) 1 | Gypceros porpora: Pelle ×10 | 2.450 |
+| T2 | 219 | 1 | [Evasione potente](../abilita/evasione-potente.md) 1 | Gypceros porpora: Pelle ×18<br>Gypceros porpora: Cresta ×4 | 20.860 |
+| T3 | 335 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2 | Gypceros porpora: Pelle ×49<br>Gypceros porpora: Cresta ×20<br>Minerale di dragonite ×16 | 62.080 |
+| T4 | 418 | 2 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Gypceros porpora: Pelle ×103<br>Gypceros porpora: Cresta ×53<br>Gypceros porpora: Gemma ×10<br>Minerale di dragonite ×35 | 101.860 |
+| T5 | 537 | 2 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Gypceros porpora: Pelle ×300<br>Gypceros porpora: Cresta ×180<br>Gypceros porpora: Gemma ×40<br>Minerale di dragonite ×120 | 219.810 |
 
 ## Spira Gypceros porpora
 

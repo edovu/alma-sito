@@ -4,48 +4,48 @@ Ogni mostro lascia tre materiali: uno **comune**, uno **non comune** e uno **rar
 
 | Materiale | Mostro | Rarità | Serve per | Vendita |
 |---|---|---|---|---|
-| Giaprey: Scaglia | [Giaprey](../mostri/001-giaprey.md) | comune | pezzi di armatura (30), armi (15), edifici del villaggio (1) | 17 |
-| Giaprey: Pelle | [Giaprey](../mostri/001-giaprey.md) | non comune | edifici del villaggio (10), pezzi di armatura (4) | 29 |
-| Giaprey: Artiglio affilato | [Giaprey](../mostri/001-giaprey.md) | raro | pezzi di armatura (2) | 54 |
-| Bullfango: Pelle | [Bullfango](../mostri/002-bullfango.md) | comune | pezzi di armatura (35), edifici del villaggio (2) | 20 |
-| Bullfango: Zanna | [Bullfango](../mostri/002-bullfango.md) | non comune | pezzi di armatura (8) | 35 |
-| Bullfango: Criniera | [Bullfango](../mostri/002-bullfango.md) | raro | pezzi di armatura (4) | 64 |
-| Conga: Pelliccia | [Conga](../mostri/003-conga.md) | comune | pezzi di armatura (30), armi (15) | 23 |
-| Conga: Artiglio | [Conga](../mostri/003-conga.md) | non comune | pezzi di armatura (4) | 41 |
-| Conga: Sacca di gas | [Conga](../mostri/003-conga.md) | raro | pezzi di armatura (2) | 75 |
-| Genprey: Scaglia | [Genprey](../mostri/004-genprey.md) | comune | pezzi di armatura (30), edifici del villaggio (1) | 26 |
-| Genprey: Zanna | [Genprey](../mostri/004-genprey.md) | non comune | pezzi di armatura (4) | 47 |
-| Genprey: Sacca paralitica | [Genprey](../mostri/004-genprey.md) | raro | pezzi di armatura (2) | 86 |
-| Blango: Pelliccia | [Blango](../mostri/005-blango.md) | comune | pezzi di armatura (35), edifici del villaggio (2) | 31 |
-| Blango: Zanna | [Blango](../mostri/005-blango.md) | non comune | pezzi di armatura (8) | 52 |
-| Blango: Artiglio gelido | [Blango](../mostri/005-blango.md) | raro | pezzi di armatura (4) | 96 |
-| Velociprey: Scaglia | [Velociprey](../mostri/006-velociprey.md) | comune | pezzi di armatura (35), armi (15) | 33 |
-| Velociprey: Pelle | [Velociprey](../mostri/006-velociprey.md) | non comune | pezzi di armatura (8) | 58 |
-| Velociprey: Artiglio | [Velociprey](../mostri/006-velociprey.md) | raro | pezzi di armatura (4) | 110 |
-| Vespoid: Ala | [Vespoid](../mostri/007-vespoid.md) | comune | pezzi di armatura (30), edifici del villaggio (1) | 37 |
-| Vespoid: Fluido | [Vespoid](../mostri/007-vespoid.md) | non comune | pezzi di armatura (4) | 63 |
-| Vespoid: Pungiglione | [Vespoid](../mostri/007-vespoid.md) | raro | pezzi di armatura (2) | 120 |
-| Hermitaur: Corazza | [Hermitaur](../mostri/008-hermitaur.md) | comune | pezzi di armatura (30), edifici del villaggio (2) | 39 |
-| Hermitaur: Artiglio | [Hermitaur](../mostri/008-hermitaur.md) | non comune | pezzi di armatura (4) | 68 |
-| Hermitaur: Chela | [Hermitaur](../mostri/008-hermitaur.md) | raro | pezzi di armatura (2) | 120 |
+| Giaprey: Scaglia | [Giaprey](../mostri/001-giaprey.md) | comune | pezzi di armatura (50), armi (15), edifici del villaggio (1) | 17 |
+| Giaprey: Pelle | [Giaprey](../mostri/001-giaprey.md) | non comune | pezzi di armatura (20), edifici del villaggio (10) | 29 |
+| Giaprey: Artiglio affilato | [Giaprey](../mostri/001-giaprey.md) | raro | pezzi di armatura (10) | 54 |
+| Bullfango: Pelle | [Bullfango](../mostri/002-bullfango.md) | comune | pezzi di armatura (50), edifici del villaggio (2) | 20 |
+| Bullfango: Zanna | [Bullfango](../mostri/002-bullfango.md) | non comune | pezzi di armatura (20) | 35 |
+| Bullfango: Criniera | [Bullfango](../mostri/002-bullfango.md) | raro | pezzi di armatura (10) | 64 |
+| Conga: Pelliccia | [Conga](../mostri/003-conga.md) | comune | pezzi di armatura (50), armi (15) | 23 |
+| Conga: Artiglio | [Conga](../mostri/003-conga.md) | non comune | pezzi di armatura (20) | 41 |
+| Conga: Sacca di gas | [Conga](../mostri/003-conga.md) | raro | pezzi di armatura (10) | 75 |
+| Genprey: Scaglia | [Genprey](../mostri/004-genprey.md) | comune | pezzi di armatura (50), edifici del villaggio (1) | 26 |
+| Genprey: Zanna | [Genprey](../mostri/004-genprey.md) | non comune | pezzi di armatura (20) | 47 |
+| Genprey: Sacca paralitica | [Genprey](../mostri/004-genprey.md) | raro | pezzi di armatura (10) | 86 |
+| Blango: Pelliccia | [Blango](../mostri/005-blango.md) | comune | pezzi di armatura (50), edifici del villaggio (2) | 31 |
+| Blango: Zanna | [Blango](../mostri/005-blango.md) | non comune | pezzi di armatura (20) | 52 |
+| Blango: Artiglio gelido | [Blango](../mostri/005-blango.md) | raro | pezzi di armatura (10) | 96 |
+| Velociprey: Scaglia | [Velociprey](../mostri/006-velociprey.md) | comune | pezzi di armatura (50), armi (15) | 33 |
+| Velociprey: Pelle | [Velociprey](../mostri/006-velociprey.md) | non comune | pezzi di armatura (20) | 58 |
+| Velociprey: Artiglio | [Velociprey](../mostri/006-velociprey.md) | raro | pezzi di armatura (10) | 110 |
+| Vespoid: Ala | [Vespoid](../mostri/007-vespoid.md) | comune | pezzi di armatura (50), edifici del villaggio (1) | 37 |
+| Vespoid: Fluido | [Vespoid](../mostri/007-vespoid.md) | non comune | pezzi di armatura (20) | 63 |
+| Vespoid: Pungiglione | [Vespoid](../mostri/007-vespoid.md) | raro | pezzi di armatura (10) | 120 |
+| Hermitaur: Corazza | [Hermitaur](../mostri/008-hermitaur.md) | comune | pezzi di armatura (50), edifici del villaggio (2) | 39 |
+| Hermitaur: Artiglio | [Hermitaur](../mostri/008-hermitaur.md) | non comune | pezzi di armatura (20) | 68 |
+| Hermitaur: Chela | [Hermitaur](../mostri/008-hermitaur.md) | raro | pezzi di armatura (10) | 120 |
 | Giadrome: Pelle | [Giadrome](../mostri/009-giadrome.md) | comune | pezzi di armatura (25) | 42 |
 | Giadrome: Scaglia | [Giadrome](../mostri/009-giadrome.md) | non comune | pezzi di armatura (20) | 73 |
 | Giadrome: Gemma | [Giadrome](../mostri/009-giadrome.md) | raro | pezzi di armatura (10) | 130 |
 | Remobra: Pelle | [Remobra](../mostri/010-remobra.md) | comune | pezzi di armatura (25), armi (15), edifici del villaggio (1) | 45 |
 | Remobra: Zanna | [Remobra](../mostri/010-remobra.md) | non comune | pezzi di armatura (20) | 78 |
 | Remobra: Sacca velenosa | [Remobra](../mostri/010-remobra.md) | raro | pezzi di armatura (10) | 140 |
-| Ioprey: Scaglia | [Ioprey](../mostri/011-ioprey.md) | comune | pezzi di armatura (30) | 48 |
-| Ioprey: Pelle | [Ioprey](../mostri/011-ioprey.md) | non comune | pezzi di armatura (4) | 83 |
-| Ioprey: Sacca velenosa | [Ioprey](../mostri/011-ioprey.md) | raro | pezzi di armatura (2) | 150 |
+| Ioprey: Scaglia | [Ioprey](../mostri/011-ioprey.md) | comune | pezzi di armatura (50) | 48 |
+| Ioprey: Pelle | [Ioprey](../mostri/011-ioprey.md) | non comune | pezzi di armatura (20) | 83 |
+| Ioprey: Sacca velenosa | [Ioprey](../mostri/011-ioprey.md) | raro | pezzi di armatura (10) | 150 |
 | Hornetaur: Carapace | [Hornetaur](../mostri/012-hornetaur.md) | comune | pezzi di armatura (25), armi (15), edifici del villaggio (1) | 51 |
 | Hornetaur: Ala | [Hornetaur](../mostri/012-hornetaur.md) | non comune | pezzi di armatura (20), edifici del villaggio (1) | 88 |
 | Hornetaur: Aculeo | [Hornetaur](../mostri/012-hornetaur.md) | raro | pezzi di armatura (10) | 160 |
-| Ceanataur: Corazza | [Ceanataur](../mostri/013-ceanataur.md) | comune | pezzi di armatura (35), edifici del villaggio (3) | 54 |
-| Ceanataur: Zampa | [Ceanataur](../mostri/013-ceanataur.md) | non comune | pezzi di armatura (8) | 92 |
-| Ceanataur: Artiglio | [Ceanataur](../mostri/013-ceanataur.md) | raro | armi (15), pezzi di armatura (4) | 170 |
-| Cephalos: Scaglia | [Cephalos](../mostri/014-cephalos.md) | comune | pezzi di armatura (30), armi (15) | 56 |
-| Cephalos: Pinna | [Cephalos](../mostri/014-cephalos.md) | non comune | pezzi di armatura (4) | 96 |
-| Cephalos: Orecchio | [Cephalos](../mostri/014-cephalos.md) | raro | pezzi di armatura (2) | 180 |
+| Ceanataur: Corazza | [Ceanataur](../mostri/013-ceanataur.md) | comune | pezzi di armatura (50), edifici del villaggio (3) | 54 |
+| Ceanataur: Zampa | [Ceanataur](../mostri/013-ceanataur.md) | non comune | pezzi di armatura (20) | 92 |
+| Ceanataur: Artiglio | [Ceanataur](../mostri/013-ceanataur.md) | raro | armi (15), pezzi di armatura (10) | 170 |
+| Cephalos: Scaglia | [Cephalos](../mostri/014-cephalos.md) | comune | pezzi di armatura (50), armi (15) | 56 |
+| Cephalos: Pinna | [Cephalos](../mostri/014-cephalos.md) | non comune | pezzi di armatura (20) | 96 |
+| Cephalos: Orecchio | [Cephalos](../mostri/014-cephalos.md) | raro | pezzi di armatura (10) | 180 |
 | Gendrome: Pelle | [Gendrome](../mostri/015-gendrome.md) | comune | pezzi di armatura (25), gemme (1) | 58 |
 | Gendrome: Scaglia | [Gendrome](../mostri/015-gendrome.md) | non comune | pezzi di armatura (20) | 100 |
 | Gendrome: Gemma | [Gendrome](../mostri/015-gendrome.md) | raro | pezzi di armatura (10) | 180 |

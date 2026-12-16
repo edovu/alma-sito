@@ -17,7 +17,7 @@
 
 **Set Bulldrome** è un'armatura di **rango D**, fatta con i materiali del [Bulldrome](../mostri/018-bulldrome.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Attacco su](../abilita/attacco-su.md) 3, [Difesa su](../abilita/difesa-su.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Scherma](../abilita/scherma.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Guardia](../abilita/guardia.md) 1, [Evasione](../abilita/evasione.md) 1
+**Abilità con tutti i pezzi al T5:** [Attacco su](../abilita/attacco-su.md) 3, [Difesa su](../abilita/difesa-su.md) 2, [Schivata critica](../abilita/schivata-critica.md) 2, [Scherma](../abilita/scherma.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Guardia](../abilita/guardia.md) 1, [Evasione](../abilita/evasione.md) 1
 
 ## Elmo Bulldrome
 
@@ -33,11 +33,11 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 25 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Bulldrome: Zanna ×10<br>Bullfango: Pelle ×6 | 620 |
-| T2 | 196 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Bulldrome: Zanna ×18<br>Bulldrome: Pelle ×4<br>Bullfango: Pelle ×10 | 17.250 |
-| T3 | 318 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Bulldrome: Zanna ×49<br>Bulldrome: Pelle ×20<br>Bullfango: Pelle ×30<br>Minerale di ferro ×16 | 56.030 |
-| T4 | 406 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Bulldrome: Zanna ×103<br>Bulldrome: Pelle ×53<br>Bulldrome: Gemma ×10<br>Bullfango: Pelle ×73<br>Minerale di ferro ×35 | 94.960 |
-| T5 | 532 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Bulldrome: Zanna ×300<br>Bulldrome: Pelle ×180<br>Bulldrome: Gemma ×40<br>Bullfango: Pelle ×240<br>Minerale di ferro ×120 | 211.350 |
+| T1 | 25 | — | [Schivata critica](../abilita/schivata-critica.md) 1 | Bulldrome: Zanna ×10<br>Bullfango: Pelle ×6 | 620 |
+| T2 | 196 | 1 | [Schivata critica](../abilita/schivata-critica.md) 1 | Bulldrome: Zanna ×18<br>Bulldrome: Pelle ×4<br>Bullfango: Pelle ×10 | 17.250 |
+| T3 | 318 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2 | Bulldrome: Zanna ×49<br>Bulldrome: Pelle ×20<br>Bullfango: Pelle ×30<br>Minerale di ferro ×16 | 56.030 |
+| T4 | 406 | 2 | [Schivata critica](../abilita/schivata-critica.md) 2 | Bulldrome: Zanna ×103<br>Bulldrome: Pelle ×53<br>Bulldrome: Gemma ×10<br>Bullfango: Pelle ×73<br>Minerale di ferro ×35 | 94.960 |
+| T5 | 532 | 2 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Bulldrome: Zanna ×300<br>Bulldrome: Pelle ×180<br>Bulldrome: Gemma ×40<br>Bullfango: Pelle ×240<br>Minerale di ferro ×120 | 211.350 |
 
 ## Bracciali Bulldrome
 

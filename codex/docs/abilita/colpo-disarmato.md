@@ -29,7 +29,7 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Pezzi Conga](../armature/pezzi-conga.md) | D | Guanti (1 → 3) |
+| [Set Conga](../armature/set-conga.md) | D | Guanti (1 → 3) |
 | [Set Congalala](../armature/set-congalala.md) | C | Torso (1 → 3) |
 | [Set Blangonga](../armature/set-blangonga.md) | C | Guanti (1 → 3) |
 | [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Elmo (1 → 2) |

@@ -28,8 +28,8 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Pezzi Giaprey](../armature/pezzi-giaprey.md) | D | Elmo (1) |
-| [Pezzi Ceanataur](../armature/pezzi-ceanataur.md) | D | Guanti (1) |
+| [Set Giaprey](../armature/set-giaprey.md) | D | Elmo (1) |
+| [Set Ceanataur](../armature/set-ceanataur.md) | D | Guanti (1) |
 | [Set Velocidrome](../armature/set-velocidrome.md) | D | Guanti (1) |
 | [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Guanti (1) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Elmo (1) |

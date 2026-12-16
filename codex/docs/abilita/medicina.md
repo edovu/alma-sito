@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | danni ×1,03 nel colpo in cui infliggi uno status |
-| 2 | danni ×1,05 nel colpo in cui infliggi uno status |
-| 3 | danni ×1,1 nel colpo in cui infliggi uno status |
+| 1 | danni ×1,04 nel colpo in cui infliggi uno status |
+| 2 | danni ×1,08 nel colpo in cui infliggi uno status |
+| 3 | danni ×1,15 nel colpo in cui infliggi uno status |
 
 ## Dove si trova
 
@@ -29,8 +29,10 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Pezzi Vespoid](../armature/pezzi-vespoid.md) | D | Elmo (1 → 3) |
+| [Set Genprey](../armature/set-genprey.md) | D | Elmo (1 → 3) |
+| [Set Vespoid](../armature/set-vespoid.md) | D | Elmo (1 → 3) |
 | [Set Remobra](../armature/set-remobra.md) | D | Cinta (1 → 2) |
+| [Set Ioprey](../armature/set-ioprey.md) | D | Torso (1 → 3) |
 | [Set Gendrome](../armature/set-gendrome.md) | D | Stivali (1 → 2) |
 | [Set Insetto Tuono](../armature/set-insetto-tuono.md) | D | Guanti (1 → 2) |
 | [Set Iodrome](../armature/set-iodrome.md) | D | Elmo (1 → 2) |

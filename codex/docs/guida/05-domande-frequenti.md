@@ -40,7 +40,7 @@ Le risposte brevi alle domande più comuni. Ogni risposta rimanda alla pagina co
     Si creano e si potenziano dal Fabbro, ramo per ramo, con materiali, zenny e a volte [ticket sfida](../oggetti/gioielli-box-ticket.md#ticket-sfida). Ogni arma indica da quale deriva.
 
 ??? question "Come si attiva un'essenza?"
-    Indossando più pezzi dello stesso set: livello 1 con 2 pezzi, livello 2 con 3-4 pezzi, livello 3 con 5 pezzi. Vedi [Armature](../armature/index.md).
+    Indossando più pezzi dello stesso set: livello 1 con 2 pezzi, livello 2 con 3-4 pezzi, livello 3 con 5 pezzi (per Anima Rossa e Anima Blu basta 1 pezzo). Vedi [Armature](../armature/index.md).
 
 ??? question "Posso provare un set prima di costruirlo?"
     Sì, nella [Forgia di Gemma](/forgia/): scegli arma, pezzi, gemme e talismano e vedi abilità e danni. Le build si possono condividere nella [Bacheca delle build](/forgia/#bacheca).

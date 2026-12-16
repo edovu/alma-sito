@@ -21,21 +21,21 @@
 !!! abstract "Essenza dello Zinogre"
     Si attiva indossando almeno 2 pezzi di questo set.
 
-    Potenzia Incessante: +1 livello (2 pezzi) / +1 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2.
+    Potenzia Incessante: +1 livello (2 pezzi) / +2 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2.
 
     [Dettagli dell'abilità](../abilita/essenza-dello-zinogre.md)
 
-**Abilità con tutti i pezzi al T5:** [Incessante](../abilita/incessante.md) 3, [Instancabile](../abilita/instancabile.md) 2, [Furia](../abilita/furia.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Colpo doppio](../abilita/colpo-doppio.md) 2, [Scherma](../abilita/scherma.md) 2, [Indebolito](../abilita/indebolito.md) 1, [Stamina su](../abilita/stamina-su.md) 1, [Bonus critico](../abilita/bonus-critico.md) 1
+**Abilità con tutti i pezzi al T5:** [Incessante](../abilita/incessante.md) 3, [Ripresa](../abilita/ripresa.md) 2, [Furia](../abilita/furia.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Colpo doppio](../abilita/colpo-doppio.md) 2, [Scherma](../abilita/scherma.md) 2, [Indebolito](../abilita/indebolito.md) 1, [Stamina su](../abilita/stamina-su.md) 1, [Bonus critico](../abilita/bonus-critico.md) 1
 
 ## Elmo Zinogre
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 68 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Zinogre: Artiglio ×10 | 3.250 |
-| T2 | 227 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Zinogre: Artiglio ×18<br>Zinogre: Pelo ×4 | 22.220 |
-| T3 | 341 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Zinogre: Artiglio ×49<br>Zinogre: Pelo ×20<br>Minerale di dragonite ×16 | 64.320 |
-| T4 | 422 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Zinogre: Artiglio ×103<br>Zinogre: Pelo ×53<br>Zinogre: Gemma ×10<br>Minerale di dragonite ×35 | 104.410 |
-| T5 | 539 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Zinogre: Artiglio ×300<br>Zinogre: Pelo ×180<br>Zinogre: Gemma ×40<br>Minerale di dragonite ×120 | 222.910 |
+| T1 | 68 | 1 | [Ripresa](../abilita/ripresa.md) 1 | Zinogre: Artiglio ×10 | 3.250 |
+| T2 | 227 | 1 | [Ripresa](../abilita/ripresa.md) 1 | Zinogre: Artiglio ×18<br>Zinogre: Pelo ×4 | 22.220 |
+| T3 | 341 | 2 | [Ripresa](../abilita/ripresa.md) 2 | Zinogre: Artiglio ×49<br>Zinogre: Pelo ×20<br>Minerale di dragonite ×16 | 64.320 |
+| T4 | 422 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Zinogre: Artiglio ×103<br>Zinogre: Pelo ×53<br>Zinogre: Gemma ×10<br>Minerale di dragonite ×35 | 104.410 |
+| T5 | 539 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Zinogre: Artiglio ×300<br>Zinogre: Pelo ×180<br>Zinogre: Gemma ×40<br>Minerale di dragonite ×120 | 222.910 |
 
 ## Cotta Zinogre
 

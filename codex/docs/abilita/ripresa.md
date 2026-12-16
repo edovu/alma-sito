@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Categoria | [Statistica](index.md#statistica) |
-| Livello massimo | 3 |
+| Livello massimo | 2 |
 | Armi | tutte |
 | Si trova su | armature, gemme |
 
@@ -19,9 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | 3% di probabilità di recuperare 1 punto di stamina a ogni colpo (massimo 20) |
-| 2 | 5% di probabilità di recuperare 1 punto di stamina a ogni colpo (massimo 20) |
-| 3 | 10% di probabilità di recuperare 1 punto di stamina a ogni colpo (massimo 20) |
+| 1 | 10% di probabilità di recuperare 1 punto di stamina a ogni colpo (massimo 20) |
+| 2 | 15% di probabilità di recuperare 1 punto di stamina a ogni colpo (massimo 20) |
 
 ## Dove si trova
 
@@ -29,8 +28,24 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Gendrome](../armature/set-gendrome.md) | D | Elmo (1 → 2) |
+| [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Cinta (1 → 2) |
+| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Stivali (1 → 2) |
+| [Set Barroth](../armature/set-barroth.md) | C | Guanti (1) |
+| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Torso (1 → 2) |
+| [Set Seltas](../armature/set-seltas.md) | C | Torso (1) |
+| [Set Khezu](../armature/set-khezu.md) | C | Guanti (1) |
+| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Guanti (1 → 2) |
+| [Set Nerscylla](../armature/set-nerscylla.md) | C | Torso (2) |
+| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Cinta (1 → 2) |
+| [Set Malfestio](../armature/set-malfestio.md) | C | Stivali (1 → 2) |
+| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Torso (2) |
 | [Set Teostra](../armature/set-teostra.md) | B | Torso (2) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Cinta (1) |
 | [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Stivali (1 → 2) |
+| [Set Zinogre](../armature/set-zinogre.md) | B | Elmo (1 → 2) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Elmo (2) |
+| [Set Brachydios](../armature/set-brachydios.md) | A | Elmo (2) |
 | [Set Lunastra](../armature/set-lunastra.md) | A | Torso (2) |
 
 ### Gemme

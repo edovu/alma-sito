@@ -31,7 +31,9 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Velociprey](../armature/set-velociprey.md) | D | Torso (1 → 3) |
 | [Set Giadrome](../armature/set-giadrome.md) | D | Stivali (1) |
+| [Set Cephalos](../armature/set-cephalos.md) | D | Guanti (1 → 3) |
 | [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Elmo (1 → 3) |
 | [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Cinta (1) |
 | [Set Seltas](../armature/set-seltas.md) | C | Guanti (1 → 3) |
@@ -47,6 +49,7 @@
 | [Set Zinogre](../armature/set-zinogre.md) | B | Cinta (1 → 3) |
 | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Cinta (2) |
 | [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Stivali (1) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Elmo (2) |
 | [Set Seregios](../armature/set-seregios.md) | A | Elmo (1 → 3) |
 | [Set Valstrax](../armature/set-valstrax.md) | A | Torso (1 → 2) |
 | [Set Amatsu](../armature/set-amatsu.md) | A | Torso (1) |

@@ -207,21 +207,21 @@ nav:
       - Armature:
           - armature/index.md
           - Rango D:
-              - "Pezzi Giaprey": armature/pezzi-giaprey.md
-              - "Pezzi Bullfango": armature/pezzi-bullfango.md
-              - "Pezzi Conga": armature/pezzi-conga.md
-              - "Pezzi Genprey": armature/pezzi-genprey.md
-              - "Pezzi Blango": armature/pezzi-blango.md
-              - "Pezzi Velociprey": armature/pezzi-velociprey.md
-              - "Pezzi Vespoid": armature/pezzi-vespoid.md
-              - "Pezzi Hermitaur": armature/pezzi-hermitaur.md
+              - "Set Giaprey": armature/set-giaprey.md
+              - "Set Bullfango": armature/set-bullfango.md
+              - "Set Conga": armature/set-conga.md
+              - "Set Genprey": armature/set-genprey.md
+              - "Set Blango": armature/set-blango.md
+              - "Set Velociprey": armature/set-velociprey.md
+              - "Set Vespoid": armature/set-vespoid.md
+              - "Set Hermitaur": armature/set-hermitaur.md
               - "Set Giadrome": armature/set-giadrome.md
               - "Set Remobra": armature/set-remobra.md
               - "Set Fortuna": armature/set-fortuna.md
-              - "Pezzi Ioprey": armature/pezzi-ioprey.md
+              - "Set Ioprey": armature/set-ioprey.md
               - "Set Hornetaur": armature/set-hornetaur.md
-              - "Pezzi Ceanataur": armature/pezzi-ceanataur.md
-              - "Pezzi Cephalos": armature/pezzi-cephalos.md
+              - "Set Ceanataur": armature/set-ceanataur.md
+              - "Set Cephalos": armature/set-cephalos.md
               - "Set Gendrome": armature/set-gendrome.md
               - "Set Insetto Tuono": armature/set-insetto-tuono.md
               - "Set Velocidrome": armature/set-velocidrome.md
@@ -330,6 +330,7 @@ nav:
               - "Punto debole": abilita/punto-debole.md
           - Condizionale:
               - "Adrenalina": abilita/adrenalina.md
+              - "Amicizia": abilita/amicizia.md
               - "Compensazione": abilita/compensazione.md
               - "Evasione potente": abilita/evasione-potente.md
               - "Giocoliere": abilita/giocoliere.md
@@ -356,7 +357,6 @@ nav:
               - "Ricerca dello status": abilita/ricerca-dello-status.md
               - "Status up": abilita/status-up.md
           - Arma:
-              - "Amicizia": abilita/amicizia.md
               - "Artiglieria": abilita/artiglieria.md
               - "Attacco perforante": abilita/attacco-perforante.md
               - "Balistica": abilita/balistica.md

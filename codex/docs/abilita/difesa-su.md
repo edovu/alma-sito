@@ -19,11 +19,11 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | difesa +5% |
-| 2 | difesa +10% |
-| 3 | difesa +20% |
-| 4 | difesa +25% |
-| 5 | difesa +35% |
+| 1 | difesa +3% |
+| 2 | difesa +5% |
+| 3 | difesa +10% |
+| 4 | difesa +15% |
+| 5 | difesa +25% |
 
 ## Dove si trova
 
@@ -31,10 +31,12 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Pezzi Bullfango](../armature/pezzi-bullfango.md) | D | Stivali (1 → 3) |
-| [Pezzi Hermitaur](../armature/pezzi-hermitaur.md) | D | Torso (1 → 3) |
+| [Set Bullfango](../armature/set-bullfango.md) | D | Stivali (1 → 3) |
+| [Set Blango](../armature/set-blango.md) | D | Torso (1 → 3) |
+| [Set Hermitaur](../armature/set-hermitaur.md) | D | Torso (1 → 3) |
 | [Set Fortuna](../armature/set-fortuna.md) | D | Guanti (1) |
 | [Set Hornetaur](../armature/set-hornetaur.md) | D | Elmo (1 → 2) |
+| [Set Ceanataur](../armature/set-ceanataur.md) | D | Torso (1 → 3) |
 | [Set Bulldrome](../armature/set-bulldrome.md) | D | Elmo (1 → 2) |
 | [Set Iodrome](../armature/set-iodrome.md) | D | Torso (1) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Stivali (1) |
@@ -58,21 +60,14 @@
 | [Set Malfestio](../armature/set-malfestio.md) | C | Cinta (1) |
 | [Set Lavasioth](../armature/set-lavasioth.md) | C | Stivali (1 → 3) |
 | [Set Saggezza](../armature/set-saggezza.md) | C | Guanti (1) |
-| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Elmo (1) |
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Stivali (1 → 3) |
 | [Set Nargacuga](../armature/set-nargacuga.md) | B | Stivali (1) |
 | [Set Gammoth](../armature/set-gammoth.md) | B | Elmo (1 → 3) |
-| [Set Mizutsune](../armature/set-mizutsune.md) | B | Elmo (1) |
-| [Set Diablos](../armature/set-diablos.md) | B | Torso (1) |
 | [Set Gravios](../armature/set-gravios.md) | B | Torso (1 → 2) |
-| [Set Chameleos](../armature/set-chameleos.md) | B | Cinta (1 → 2) |
 | [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Guanti (1 → 2) |
 | [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Cinta (1) |
-| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Guanti (1 → 2) |
 | [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Stivali (1) |
 | [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Stivali (1 → 2) |
-| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Torso (1 → 2) |
-| [Set Uragaan](../armature/set-uragaan.md) | A | Guanti (1 → 2) |
 | [Set Gravios nero](../armature/set-gravios-nero.md) | A | Cinta (1 → 2) |
 | [Set Brachydios](../armature/set-brachydios.md) | A | Torso (1 → 2) |
 | [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Cinta (1) |
@@ -82,7 +77,6 @@
 | [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Elmo (1) |
 | [Set Ukanlos](../armature/set-ukanlos.md) | S | Guanti (2) |
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Stivali (1 → 3) |
-| [Set Nakarkos](../armature/set-nakarkos.md) | S | Elmo (1 → 2) |
 | [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Guanti (1) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Elmo (1 → 2) |
 | [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Stivali (1 → 2) |

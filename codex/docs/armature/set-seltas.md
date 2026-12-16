@@ -17,7 +17,7 @@
 
 **Set Seltas** è un'armatura di **rango C**, fatta con i materiali del [Seltas](../mostri/027-seltas.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Incessante](../abilita/incessante.md) 3, [Scherma](../abilita/scherma.md) 2, [Bonus critico](../abilita/bonus-critico.md) 2, [Indebolito](../abilita/indebolito.md) 2, [Punto debole](../abilita/punto-debole.md) 2, [Stamina su](../abilita/stamina-su.md) 1, [Instancabile](../abilita/instancabile.md) 1, [Occhio critico](../abilita/occhio-critico.md) 1, [Oscurità](../abilita/oscurita.md) 1
+**Abilità con tutti i pezzi al T5:** [Incessante](../abilita/incessante.md) 3, [Scherma](../abilita/scherma.md) 2, [Bonus critico](../abilita/bonus-critico.md) 2, [Indebolito](../abilita/indebolito.md) 2, [Punto debole](../abilita/punto-debole.md) 2, [Stamina su](../abilita/stamina-su.md) 1, [Ripresa](../abilita/ripresa.md) 1, [Occhio critico](../abilita/occhio-critico.md) 1, [Oscurità](../abilita/oscurita.md) 1
 
 ## Elmo Seltas
 
@@ -37,7 +37,7 @@
 | T2 | 202 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Seltas: Carapace ×18<br>Seltas: Mandibola ×4 | 18.220 |
 | T3 | 323 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Seltas: Carapace ×49<br>Seltas: Mandibola ×20<br>Minerale di machalite ×16 | 57.660 |
 | T4 | 409 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | Seltas: Carapace ×103<br>Seltas: Mandibola ×53<br>Seltas: Gemma ×10<br>Minerale di machalite ×35 | 96.830 |
-| T5 | 533 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Seltas: Carapace ×300<br>Seltas: Mandibola ×180<br>Seltas: Gemma ×40<br>Minerale di machalite ×120 | 213.650 |
+| T5 | 533 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | Seltas: Carapace ×300<br>Seltas: Mandibola ×180<br>Seltas: Gemma ×40<br>Minerale di machalite ×120 | 213.650 |
 
 ## Bracciali Seltas
 

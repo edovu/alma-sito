@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | chance di critico +20; se il mostro ha una parte recisa o la testa rotta +30/40/60 |
-| 2 | chance di critico +25; se il mostro ha una parte recisa o la testa rotta +30/40/60 |
-| 3 | chance di critico +35; se il mostro ha una parte recisa o la testa rotta +30/40/60 |
+| 1 | chance di critico +20; se il mostro ha una parte recisa o la testa rotta +35/40/50 |
+| 2 | chance di critico +25; se il mostro ha una parte recisa o la testa rotta +35/40/50 |
+| 3 | chance di critico +35; se il mostro ha una parte recisa o la testa rotta +35/40/50 |
 
 ## Dove si trova
 
@@ -29,7 +29,9 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Giaprey](../armature/set-giaprey.md) | D | Torso (1 → 3) |
 | [Set Giadrome](../armature/set-giadrome.md) | D | Guanti (1 → 2) |
+| [Set Ceanataur](../armature/set-ceanataur.md) | D | Stivali (1 → 3) |
 | [Set Insetto Tuono](../armature/set-insetto-tuono.md) | D | Stivali (1 → 2) |
 | [Set Velocidrome](../armature/set-velocidrome.md) | D | Elmo (1 → 2) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Stivali (1 → 2) |

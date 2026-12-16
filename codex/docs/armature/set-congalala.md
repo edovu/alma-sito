@@ -17,7 +17,7 @@
 
 **Set Congalala** è un'armatura di **rango C**, fatta con i materiali del [Congalala](../mostri/026-congalala.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Colpo disarmato](../abilita/colpo-disarmato.md) 3, [Bonus critico](../abilita/bonus-critico.md) 2, [Recupero](../abilita/recupero.md) 2, [Scherma](../abilita/scherma.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Furia](../abilita/furia.md) 1, [Lupo solitario](../abilita/lupo-solitario.md) 1, [Difesa su](../abilita/difesa-su.md) 1, [Vita su](../abilita/vita-su.md) 1
+**Abilità con tutti i pezzi al T5:** [Colpo disarmato](../abilita/colpo-disarmato.md) 3, [Bonus critico](../abilita/bonus-critico.md) 2, [Recupero](../abilita/recupero.md) 2, [Attacco perforante](../abilita/attacco-perforante.md) 2, [Opportunista](../abilita/opportunista.md) 2, [Furia](../abilita/furia.md) 1, [Lupo solitario](../abilita/lupo-solitario.md) 1, [Difesa su](../abilita/difesa-su.md) 1, [Tenacia](../abilita/tenacia.md) 1
 
 ## Elmo Congalala
 
@@ -53,21 +53,21 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 33 | — | [Scherma](../abilita/scherma.md) 1 | Congalala: Artiglio ×10<br>Conga: Pelliccia ×6 | 1.010 |
-| T2 | 201 | — | [Scherma](../abilita/scherma.md) 1 | Congalala: Artiglio ×18<br>Congalala: Pelliccia ×4<br>Conga: Pelliccia ×10 | 18.110 |
-| T3 | 322 | 1 | [Scherma](../abilita/scherma.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Congalala: Artiglio ×49<br>Congalala: Pelliccia ×20<br>Conga: Pelliccia ×30<br>Minerale di machalite ×16 | 57.480 |
-| T4 | 409 | 1 | [Scherma](../abilita/scherma.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Congalala: Artiglio ×103<br>Congalala: Pelliccia ×53<br>Congalala: Gemma ×10<br>Conga: Pelliccia ×73<br>Minerale di machalite ×35 | 96.620 |
-| T5 | 533 | 1 | [Scherma](../abilita/scherma.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Congalala: Artiglio ×300<br>Congalala: Pelliccia ×180<br>Congalala: Gemma ×40<br>Conga: Pelliccia ×240<br>Minerale di machalite ×120 | 213.390 |
+| T1 | 33 | — | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Congalala: Artiglio ×10<br>Conga: Pelliccia ×6 | 1.010 |
+| T2 | 201 | — | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Congalala: Artiglio ×18<br>Congalala: Pelliccia ×4<br>Conga: Pelliccia ×10 | 18.110 |
+| T3 | 322 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Congalala: Artiglio ×49<br>Congalala: Pelliccia ×20<br>Conga: Pelliccia ×30<br>Minerale di machalite ×16 | 57.480 |
+| T4 | 409 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Congalala: Artiglio ×103<br>Congalala: Pelliccia ×53<br>Congalala: Gemma ×10<br>Conga: Pelliccia ×73<br>Minerale di machalite ×35 | 96.620 |
+| T5 | 533 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Congalala: Artiglio ×300<br>Congalala: Pelliccia ×180<br>Congalala: Gemma ×40<br>Conga: Pelliccia ×240<br>Minerale di machalite ×120 | 213.390 |
 
 ## Schinieri Congalala
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 33 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Congalala: Artiglio ×10<br>Conga: Pelliccia ×6 | 1.010 |
-| T2 | 201 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Congalala: Artiglio ×18<br>Congalala: Pelliccia ×4<br>Conga: Pelliccia ×10 | 18.110 |
-| T3 | 322 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Congalala: Artiglio ×49<br>Congalala: Pelliccia ×20<br>Conga: Pelliccia ×30<br>Minerale di machalite ×16 | 57.480 |
-| T4 | 409 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Congalala: Artiglio ×103<br>Congalala: Pelliccia ×53<br>Congalala: Gemma ×10<br>Conga: Pelliccia ×73<br>Minerale di machalite ×35 | 96.620 |
-| T5 | 533 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Congalala: Artiglio ×300<br>Congalala: Pelliccia ×180<br>Congalala: Gemma ×40<br>Conga: Pelliccia ×240<br>Minerale di machalite ×120 | 213.390 |
+| T1 | 33 | — | [Opportunista](../abilita/opportunista.md) 1 | Congalala: Artiglio ×10<br>Conga: Pelliccia ×6 | 1.010 |
+| T2 | 201 | — | [Opportunista](../abilita/opportunista.md) 1 | Congalala: Artiglio ×18<br>Congalala: Pelliccia ×4<br>Conga: Pelliccia ×10 | 18.110 |
+| T3 | 322 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Congalala: Artiglio ×49<br>Congalala: Pelliccia ×20<br>Conga: Pelliccia ×30<br>Minerale di machalite ×16 | 57.480 |
+| T4 | 409 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | Congalala: Artiglio ×103<br>Congalala: Pelliccia ×53<br>Congalala: Gemma ×10<br>Conga: Pelliccia ×73<br>Minerale di machalite ×35 | 96.620 |
+| T5 | 533 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | Congalala: Artiglio ×300<br>Congalala: Pelliccia ×180<br>Congalala: Gemma ×40<br>Conga: Pelliccia ×240<br>Minerale di machalite ×120 | 213.390 |
 
 ## Vedi anche
 

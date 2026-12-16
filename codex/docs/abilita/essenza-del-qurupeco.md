@@ -19,8 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | il bersaglio della missione dà +1 materiali |
-| 2 | il bersaglio della missione dà +2 materiali |
+| 1 | il bersaglio della missione dà +2 materiali |
+| 2 | il bersaglio della missione dà +3 materiali |
 
 ## Dove si trova
 

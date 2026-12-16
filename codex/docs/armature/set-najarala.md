@@ -17,7 +17,7 @@
 
 **Set Najarala** è un'armatura di **rango B**, fatta con i materiali del [Najarala](../mostri/067-najarala.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Lupo solitario](../abilita/lupo-solitario.md) 3, [Recupero](../abilita/recupero.md) 2, [Anormalità](../abilita/anormalita.md) 2, [Instancabile](../abilita/instancabile.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Scherma](../abilita/scherma.md) 2, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1, [Pazienza](../abilita/pazienza.md) 1, [Occhio critico](../abilita/occhio-critico.md) 1
+**Abilità con tutti i pezzi al T5:** [Lupo solitario](../abilita/lupo-solitario.md) 3, [Recupero](../abilita/recupero.md) 2, [Anormalità](../abilita/anormalita.md) 2, [Instancabile](../abilita/instancabile.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Amicizia](../abilita/amicizia.md) 2, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1, [Pazienza](../abilita/pazienza.md) 1, [Colpo fortunato](../abilita/colpo-fortunato.md) 1
 
 ## Elmo Najarala
 
@@ -57,7 +57,7 @@
 | T2 | 230 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Najarala: Pelle ×18<br>Najarala: Scaglia ×4 | 22.670 |
 | T3 | 343 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Najarala: Pelle ×49<br>Najarala: Scaglia ×20<br>Minerale di dragonite ×16 | 65.070 |
 | T4 | 424 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 3 | Najarala: Pelle ×103<br>Najarala: Scaglia ×53<br>Najarala: Gemma ×10<br>Minerale di dragonite ×35 | 105.260 |
-| T5 | 539 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Najarala: Pelle ×300<br>Najarala: Scaglia ×180<br>Najarala: Gemma ×40<br>Minerale di dragonite ×120 | 223.940 |
+| T5 | 539 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | Najarala: Pelle ×300<br>Najarala: Scaglia ×180<br>Najarala: Gemma ×40<br>Minerale di dragonite ×120 | 223.940 |
 
 ## Schinieri Najarala
 
@@ -67,7 +67,7 @@
 | T2 | 230 | 1 | [Medicina](../abilita/medicina.md) 2 | Najarala: Pelle ×18<br>Najarala: Scaglia ×4 | 22.670 |
 | T3 | 343 | 1 | [Medicina](../abilita/medicina.md) 2 | Najarala: Pelle ×49<br>Najarala: Scaglia ×20<br>Minerale di dragonite ×16 | 65.070 |
 | T4 | 424 | 2 | [Medicina](../abilita/medicina.md) 2 | Najarala: Pelle ×103<br>Najarala: Scaglia ×53<br>Najarala: Gemma ×10<br>Minerale di dragonite ×35 | 105.260 |
-| T5 | 539 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Najarala: Pelle ×300<br>Najarala: Scaglia ×180<br>Najarala: Gemma ×40<br>Minerale di dragonite ×120 | 223.940 |
+| T5 | 539 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Amicizia](../abilita/amicizia.md) 2 | Najarala: Pelle ×300<br>Najarala: Scaglia ×180<br>Najarala: Gemma ×40<br>Minerale di dragonite ×120 | 223.940 |
 
 ## Vedi anche
 

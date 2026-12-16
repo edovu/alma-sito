@@ -17,7 +17,7 @@
 
 **Set Blangonga rame** è un'armatura di **rango A**, fatta con i materiali del [Blangonga rame](../mostri/073-blangonga-rame.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Instancabile](../abilita/instancabile.md) 3, [Occhio critico](../abilita/occhio-critico.md) 2, [Vita su](../abilita/vita-su.md) 2, [Scherma](../abilita/scherma.md) 2, [Bonus critico](../abilita/bonus-critico.md) 2, [Difesa su](../abilita/difesa-su.md) 2, [Furia](../abilita/furia.md) 1, [Opportunista](../abilita/opportunista.md) 1, [Carica su](../abilita/carica-su.md) 1, [Kickboxer](../abilita/kickboxer.md) 1
+**Abilità con tutti i pezzi al T5:** [Instancabile](../abilita/instancabile.md) 3, [Incessante](../abilita/incessante.md) 2, [Guardia](../abilita/guardia.md) 2, [Attacco perforante](../abilita/attacco-perforante.md) 2, [Bonus critico](../abilita/bonus-critico.md) 2, [Difesa su](../abilita/difesa-su.md) 2, [Furia](../abilita/furia.md) 1, [Opportunista](../abilita/opportunista.md) 1, [Carica su](../abilita/carica-su.md) 1, [Kickboxer](../abilita/kickboxer.md) 1
 
 ## Elmo Blangonga rame
 
@@ -27,7 +27,7 @@
 | T2 | 234 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Blangonga rame: Pelliccia ×18<br>Blangonga rame: Pelle ×4 | 23.360 |
 | T3 | 345 | 2 | [Attacco forte](../abilita/attacco-forte.md) 2 | Blangonga rame: Pelliccia ×49<br>Blangonga rame: Pelle ×20<br>Minerale di carbalite ×16 | 66.200 |
 | T4 | 426 | 2 | [Attacco forte](../abilita/attacco-forte.md) 3 | Blangonga rame: Pelliccia ×103<br>Blangonga rame: Pelle ×53<br>Blangonga rame: Gemma ×10<br>Minerale di carbalite ×35 | 106.540 |
-| T5 | 540 | 3 | [Furia](../abilita/furia.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | Blangonga rame: Pelliccia ×300<br>Blangonga rame: Pelle ×180<br>Blangonga rame: Gemma ×40<br>Minerale di carbalite ×120 | 225.500 |
+| T5 | 540 | 3 | [Furia](../abilita/furia.md) 1<br>[Incessante](../abilita/incessante.md) 2 | Blangonga rame: Pelliccia ×300<br>Blangonga rame: Pelle ×180<br>Blangonga rame: Gemma ×40<br>Minerale di carbalite ×120 | 225.500 |
 
 ## Cotta Blangonga rame
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 77 | 1 | [Carica su](../abilita/carica-su.md) 1 | Blangonga rame: Pelliccia ×10 | 3.960 |
 | T2 | 234 | 1 | [Carica su](../abilita/carica-su.md) 1 | Blangonga rame: Pelliccia ×18<br>Blangonga rame: Pelle ×4 | 23.360 |
-| T3 | 345 | 2 | [Carica su](../abilita/carica-su.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | Blangonga rame: Pelliccia ×49<br>Blangonga rame: Pelle ×20<br>Minerale di carbalite ×16 | 66.200 |
-| T4 | 426 | 2 | [Carica su](../abilita/carica-su.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Blangonga rame: Pelliccia ×103<br>Blangonga rame: Pelle ×53<br>Blangonga rame: Gemma ×10<br>Minerale di carbalite ×35 | 106.540 |
-| T5 | 540 | 3 | [Carica su](../abilita/carica-su.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | Blangonga rame: Pelliccia ×300<br>Blangonga rame: Pelle ×180<br>Blangonga rame: Gemma ×40<br>Minerale di carbalite ×120 | 225.500 |
+| T3 | 345 | 2 | [Carica su](../abilita/carica-su.md) 1<br>[Guardia](../abilita/guardia.md) 1 | Blangonga rame: Pelliccia ×49<br>Blangonga rame: Pelle ×20<br>Minerale di carbalite ×16 | 66.200 |
+| T4 | 426 | 2 | [Carica su](../abilita/carica-su.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Blangonga rame: Pelliccia ×103<br>Blangonga rame: Pelle ×53<br>Blangonga rame: Gemma ×10<br>Minerale di carbalite ×35 | 106.540 |
+| T5 | 540 | 3 | [Carica su](../abilita/carica-su.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Blangonga rame: Pelliccia ×300<br>Blangonga rame: Pelle ×180<br>Blangonga rame: Gemma ×40<br>Minerale di carbalite ×120 | 225.500 |
 
 ## Spira Blangonga rame
 
@@ -56,8 +56,8 @@
 | T1 | 77 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 1 | Blangonga rame: Pelliccia ×10 | 3.960 |
 | T2 | 234 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | Blangonga rame: Pelliccia ×18<br>Blangonga rame: Pelle ×4 | 23.360 |
 | T3 | 345 | 1 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Colpo disarmato](../abilita/colpo-disarmato.md) 1 | Blangonga rame: Pelliccia ×49<br>Blangonga rame: Pelle ×20<br>Minerale di carbalite ×16 | 66.200 |
-| T4 | 426 | 2 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Blangonga rame: Pelliccia ×103<br>Blangonga rame: Pelle ×53<br>Blangonga rame: Gemma ×10<br>Minerale di carbalite ×35 | 106.540 |
-| T5 | 540 | 2 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Blangonga rame: Pelliccia ×300<br>Blangonga rame: Pelle ×180<br>Blangonga rame: Gemma ×40<br>Minerale di carbalite ×120 | 225.500 |
+| T4 | 426 | 2 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Attacco perforante](../abilita/attacco-perforante.md) 2 | Blangonga rame: Pelliccia ×103<br>Blangonga rame: Pelle ×53<br>Blangonga rame: Gemma ×10<br>Minerale di carbalite ×35 | 106.540 |
+| T5 | 540 | 2 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Attacco perforante](../abilita/attacco-perforante.md) 2 | Blangonga rame: Pelliccia ×300<br>Blangonga rame: Pelle ×180<br>Blangonga rame: Gemma ×40<br>Minerale di carbalite ×120 | 225.500 |
 
 ## Schinieri Blangonga rame
 

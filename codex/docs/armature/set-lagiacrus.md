@@ -21,7 +21,7 @@
 !!! abstract "Essenza del Lagiacrus"
     Si attiva indossando almeno 2 pezzi di questo set.
 
-    Potenzia Stamina su: +1 livello (2 pezzi) / +1 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2.
+    Potenzia Stamina su: +1 livello (2 pezzi) / +2 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2; dà anche Ripresa 1.
 
     [Dettagli dell'abilità](../abilita/essenza-del-lagiacrus.md)
 

@@ -25,7 +25,7 @@
 
     [Dettagli dell'abilità](../abilita/essenza-del-deviljho.md)
 
-**Abilità con tutti i pezzi al T5:** [Recupero](../abilita/recupero.md) 3, [Furia](../abilita/furia.md) 2, [Evasione](../abilita/evasione.md) 2, [Bonus critico](../abilita/bonus-critico.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Difesa su](../abilita/difesa-su.md) 2, [Stamina su](../abilita/stamina-su.md) 2, [Fortezza](../abilita/fortezza.md) 1, [Medicina](../abilita/medicina.md) 1
+**Abilità con tutti i pezzi al T5:** [Guardia](../abilita/guardia.md) 3, [Furia](../abilita/furia.md) 2, [Evasione](../abilita/evasione.md) 2, [Bonus critico](../abilita/bonus-critico.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Difesa su](../abilita/difesa-su.md) 2, [Stamina su](../abilita/stamina-su.md) 2, [Fortezza](../abilita/fortezza.md) 1, [Medicina](../abilita/medicina.md) 1
 
 ## Elmo Deviljho
 
@@ -71,11 +71,11 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 88 | 1 | [Recupero](../abilita/recupero.md) 1 | Deviljho: Scaglia ×10 | 4.860 |
-| T2 | 241 | 1 | [Recupero](../abilita/recupero.md) 2 | Deviljho: Scaglia ×18<br>Deviljho: Zanna ×4 | 24.760 |
-| T3 | 351 | 2 | [Recupero](../abilita/recupero.md) 2 | Deviljho: Scaglia ×49<br>Deviljho: Zanna ×20<br>Minerale di carbalite ×16 | 68.470 |
-| T4 | 430 | 2 | [Recupero](../abilita/recupero.md) 3 | Deviljho: Scaglia ×103<br>Deviljho: Zanna ×53<br>Deviljho: Gemma ×10<br>Minerale di carbalite ×35 | 109.110 |
-| T5 | 542 | 2 | [Recupero](../abilita/recupero.md) 3<br>[Medicina](../abilita/medicina.md) 1 | Deviljho: Scaglia ×300<br>Deviljho: Zanna ×180<br>Deviljho: Gemma ×40<br>Minerale di carbalite ×120 | 228.620 |
+| T1 | 88 | 1 | [Guardia](../abilita/guardia.md) 1 | Deviljho: Scaglia ×10 | 4.860 |
+| T2 | 241 | 1 | [Guardia](../abilita/guardia.md) 2 | Deviljho: Scaglia ×18<br>Deviljho: Zanna ×4 | 24.760 |
+| T3 | 351 | 2 | [Guardia](../abilita/guardia.md) 2 | Deviljho: Scaglia ×49<br>Deviljho: Zanna ×20<br>Minerale di carbalite ×16 | 68.470 |
+| T4 | 430 | 2 | [Guardia](../abilita/guardia.md) 3 | Deviljho: Scaglia ×103<br>Deviljho: Zanna ×53<br>Deviljho: Gemma ×10<br>Minerale di carbalite ×35 | 109.110 |
+| T5 | 542 | 2 | [Guardia](../abilita/guardia.md) 3<br>[Medicina](../abilita/medicina.md) 1 | Deviljho: Scaglia ×300<br>Deviljho: Zanna ×180<br>Deviljho: Gemma ×40<br>Minerale di carbalite ×120 | 228.620 |
 
 ## Vedi anche
 

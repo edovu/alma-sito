@@ -31,9 +31,11 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Giaprey](../armature/set-giaprey.md) | D | Guanti (1 → 3) |
+| [Set Velociprey](../armature/set-velociprey.md) | D | Cinta (1 → 3) |
 | [Set Remobra](../armature/set-remobra.md) | D | Elmo (1 → 3) |
 | [Set Hornetaur](../armature/set-hornetaur.md) | D | Guanti (1 → 2) |
-| [Pezzi Cephalos](../armature/pezzi-cephalos.md) | D | Elmo (1 → 3) |
+| [Set Cephalos](../armature/set-cephalos.md) | D | Elmo (1 → 3) |
 | [Set Bulldrome](../armature/set-bulldrome.md) | D | Cinta (1 → 2) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Torso (1 → 2) |
 | [Set Congalala](../armature/set-congalala.md) | C | Guanti (1) |

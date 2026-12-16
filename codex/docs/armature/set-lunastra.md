@@ -27,7 +27,7 @@
 
     [Dettagli dell'abilità](../abilita/essenza-del-teostra.md)
 
-**Abilità con tutti i pezzi al T5:** [Tutto per tutto](../abilita/tutto-per-tutto.md) 3, [Anormalità](../abilita/anormalita.md) 2, [Ripresa](../abilita/ripresa.md) 2, [Stamina su](../abilita/stamina-su.md) 2, [Recupero](../abilita/recupero.md) 2, [Instancabile](../abilita/instancabile.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Occhio critico](../abilita/occhio-critico.md) 1, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1
+**Abilità con tutti i pezzi al T5:** [Tutto per tutto](../abilita/tutto-per-tutto.md) 3, [Anormalità](../abilita/anormalita.md) 2, [Ripresa](../abilita/ripresa.md) 2, [Stamina su](../abilita/stamina-su.md) 2, [Evasione](../abilita/evasione.md) 2, [Instancabile](../abilita/instancabile.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Occhio critico](../abilita/occhio-critico.md) 1, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1
 
 ## Elmo Lunastra
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 93 | 1 | [Stamina su](../abilita/stamina-su.md) 1 | Lunastra: Scaglia ×10 | 5.250 |
 | T2 | 245 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | Lunastra: Scaglia ×18<br>Lunastra: Criniera ×4 | 25.350 |
-| T3 | 353 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Lunastra: Scaglia ×49<br>Lunastra: Criniera ×20<br>Minerale di carbalite ×16 | 69.430 |
-| T4 | 431 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Lunastra: Scaglia ×103<br>Lunastra: Criniera ×53<br>Lunastra: Gemma ×10<br>Minerale di carbalite ×35 | 110.180 |
-| T5 | 543 | 3 | [Stamina su](../abilita/stamina-su.md) 2<br>[Recupero](../abilita/recupero.md) 2 | Lunastra: Scaglia ×300<br>Lunastra: Criniera ×180<br>Lunastra: Gemma ×40<br>Minerale di carbalite ×120 | 229.920 |
+| T3 | 353 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Lunastra: Scaglia ×49<br>Lunastra: Criniera ×20<br>Minerale di carbalite ×16 | 69.430 |
+| T4 | 431 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Lunastra: Scaglia ×103<br>Lunastra: Criniera ×53<br>Lunastra: Gemma ×10<br>Minerale di carbalite ×35 | 110.180 |
+| T5 | 543 | 3 | [Stamina su](../abilita/stamina-su.md) 2<br>[Evasione](../abilita/evasione.md) 2 | Lunastra: Scaglia ×300<br>Lunastra: Criniera ×180<br>Lunastra: Gemma ×40<br>Minerale di carbalite ×120 | 229.920 |
 
 ## Spira Lunastra
 

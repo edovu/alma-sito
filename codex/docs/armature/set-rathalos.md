@@ -27,7 +27,7 @@
 
     [Dettagli dell'abilità](../abilita/essenza-del-rathalos.md)
 
-**Abilità con tutti i pezzi al T5:** [Occhio critico](../abilita/occhio-critico.md) 3, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Scherma](../abilita/scherma.md) 2, [Incessante](../abilita/incessante.md) 2, [Bonus critico](../abilita/bonus-critico.md) 2, [Indebolito](../abilita/indebolito.md) 1, [Instancabile](../abilita/instancabile.md) 1, [Furia](../abilita/furia.md) 1, [Vita su](../abilita/vita-su.md) 1, [Punto debole](../abilita/punto-debole.md) 1
+**Abilità con tutti i pezzi al T5:** [Opportunista](../abilita/opportunista.md) 3, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Scherma](../abilita/scherma.md) 2, [Incessante](../abilita/incessante.md) 2, [Bonus critico](../abilita/bonus-critico.md) 2, [Indebolito](../abilita/indebolito.md) 1, [Colpo doppio](../abilita/colpo-doppio.md) 1, [Furia](../abilita/furia.md) 1, [Vita su](../abilita/vita-su.md) 1, [Punto debole](../abilita/punto-debole.md) 1
 
 ## Elmo Rathalos
 
@@ -43,11 +43,11 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 55 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Rathalos: Scaglia ×10 | 2.330 |
-| T2 | 217 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Rathalos: Scaglia ×18<br>Rathalos: Corazza ×4 | 20.640 |
-| T3 | 334 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Rathalos: Scaglia ×49<br>Rathalos: Corazza ×20<br>Minerale di machalite ×16 | 61.710 |
-| T4 | 417 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | Rathalos: Scaglia ×103<br>Rathalos: Corazza ×53<br>Rathalos: Gemma ×10<br>Minerale di machalite ×35 | 101.440 |
-| T5 | 537 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Instancabile](../abilita/instancabile.md) 1 | Rathalos: Scaglia ×300<br>Rathalos: Corazza ×180<br>Rathalos: Gemma ×40<br>Minerale di machalite ×120 | 219.290 |
+| T1 | 55 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Rathalos: Scaglia ×10 | 2.330 |
+| T2 | 217 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Rathalos: Scaglia ×18<br>Rathalos: Corazza ×4 | 20.640 |
+| T3 | 334 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Rathalos: Scaglia ×49<br>Rathalos: Corazza ×20<br>Minerale di machalite ×16 | 61.710 |
+| T4 | 417 | 2 | [Opportunista](../abilita/opportunista.md) 2 | Rathalos: Scaglia ×103<br>Rathalos: Corazza ×53<br>Rathalos: Gemma ×10<br>Minerale di machalite ×35 | 101.440 |
+| T5 | 537 | 2 | [Opportunista](../abilita/opportunista.md) 3<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Rathalos: Scaglia ×300<br>Rathalos: Corazza ×180<br>Rathalos: Gemma ×40<br>Minerale di machalite ×120 | 219.290 |
 
 ## Bracciali Rathalos
 

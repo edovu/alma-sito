@@ -17,7 +17,7 @@
 
 **Set Blangonga** è un'armatura di **rango C**, fatta con i materiali del [Blangonga](../mostri/035-blangonga.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Colpo disarmato](../abilita/colpo-disarmato.md) 3, [Opportunista](../abilita/opportunista.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Scherma](../abilita/scherma.md) 2, [Bonus critico](../abilita/bonus-critico.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 1, [Furia](../abilita/furia.md) 1, [Vita su](../abilita/vita-su.md) 1, [Indebolito](../abilita/indebolito.md) 1
+**Abilità con tutti i pezzi al T5:** [Colpo disarmato](../abilita/colpo-disarmato.md) 3, [Opportunista](../abilita/opportunista.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Attacco perforante](../abilita/attacco-perforante.md) 2, [Bonus critico](../abilita/bonus-critico.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 1, [Furia](../abilita/furia.md) 1, [Vita su](../abilita/vita-su.md) 1, [Indebolito](../abilita/indebolito.md) 1
 
 ## Elmo Blangonga
 
@@ -53,11 +53,11 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 41 | — | [Scherma](../abilita/scherma.md) 1 | Blangonga: Artiglio ×10<br>Blango: Pelliccia ×6 | 1.490 |
-| T2 | 208 | — | [Scherma](../abilita/scherma.md) 1 | Blangonga: Artiglio ×18<br>Blangonga: Pelliccia ×4<br>Blango: Pelliccia ×10 | 19.090 |
-| T3 | 327 | 1 | [Scherma](../abilita/scherma.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Blangonga: Artiglio ×49<br>Blangonga: Pelliccia ×20<br>Blango: Pelliccia ×30<br>Minerale di machalite ×16 | 59.130 |
-| T4 | 412 | 1 | [Scherma](../abilita/scherma.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Blangonga: Artiglio ×103<br>Blangonga: Pelliccia ×53<br>Blangonga: Gemma ×10<br>Blango: Pelliccia ×73<br>Minerale di machalite ×35 | 98.500 |
-| T5 | 534 | 1 | [Scherma](../abilita/scherma.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Blangonga: Artiglio ×300<br>Blangonga: Pelliccia ×180<br>Blangonga: Gemma ×40<br>Blango: Pelliccia ×240<br>Minerale di machalite ×120 | 215.700 |
+| T1 | 41 | — | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Blangonga: Artiglio ×10<br>Blango: Pelliccia ×6 | 1.490 |
+| T2 | 208 | — | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Blangonga: Artiglio ×18<br>Blangonga: Pelliccia ×4<br>Blango: Pelliccia ×10 | 19.090 |
+| T3 | 327 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Blangonga: Artiglio ×49<br>Blangonga: Pelliccia ×20<br>Blango: Pelliccia ×30<br>Minerale di machalite ×16 | 59.130 |
+| T4 | 412 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Blangonga: Artiglio ×103<br>Blangonga: Pelliccia ×53<br>Blangonga: Gemma ×10<br>Blango: Pelliccia ×73<br>Minerale di machalite ×35 | 98.500 |
+| T5 | 534 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Blangonga: Artiglio ×300<br>Blangonga: Pelliccia ×180<br>Blangonga: Gemma ×40<br>Blango: Pelliccia ×240<br>Minerale di machalite ×120 | 215.700 |
 
 ## Schinieri Blangonga
 

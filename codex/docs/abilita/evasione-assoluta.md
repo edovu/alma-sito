@@ -29,7 +29,7 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Pezzi Velociprey](../armature/pezzi-velociprey.md) | D | Stivali (1) |
+| [Set Velociprey](../armature/set-velociprey.md) | D | Stivali (1) |
 | [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Stivali (1) |
 
 

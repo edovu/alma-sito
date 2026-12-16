@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Potenzia Attacco perforante: +1 livello (2 pezzi) / +1 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2.
+Potenzia Attacco perforante: +1 livello (2 pezzi) / +2 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2; dà anche perforazione +0,1 e danno ×1,05.
 
 ## Dove si trova
 

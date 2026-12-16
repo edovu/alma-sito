@@ -26,7 +26,7 @@ Le risorse si raccolgono nella **Fattoria** e nella **Miniera** del villaggio e 
 | Risorsa | Dal livello | Dove si trova | Serve per | Vendita |
 |---|---|---|---|---|
 | Pietra | 1 | Miniera del villaggio<br>Spedizione: [Foresta e Colline](../spedizioni/index.md#foresta-e-colline), [Deserto](../spedizioni/index.md#deserto) | pezzi di armatura (25) | 23 |
-| Minerale di ferro | 1 | Miniera del villaggio<br>Spedizione: [Foresta e Colline](../spedizioni/index.md#foresta-e-colline), [Deserto](../spedizioni/index.md#deserto) | pezzi di armatura (160), armi (30), talismani (1) | 23 |
+| Minerale di ferro | 1 | Miniera del villaggio<br>Spedizione: [Foresta e Colline](../spedizioni/index.md#foresta-e-colline), [Deserto](../spedizioni/index.md#deserto) | pezzi di armatura (280), armi (30), talismani (1) | 23 |
 | Cristallo terra | 35 | Miniera del villaggio<br>Spedizione: [Deserto](../spedizioni/index.md#deserto), [Picchi innevati](../spedizioni/index.md#picchi-innevati) | armi (60), edifici del villaggio (4) | 160 |
 | Minerale di machalite | 75 | Miniera del villaggio<br>Spedizione: [Picchi innevati](../spedizioni/index.md#picchi-innevati), [Vulcano](../spedizioni/index.md#vulcano) | pezzi di armatura (450), armi (30), edifici del villaggio (3) | 270 |
 | Minerale di dragonite | 120 | Miniera del villaggio<br>Spedizione: [Vulcano](../spedizioni/index.md#vulcano), [Torre antica](../spedizioni/index.md#torre-antica), [Crepaccio del drago](../spedizioni/index.md#crepaccio-del-drago) | pezzi di armatura (300), armi (60) | 390 |

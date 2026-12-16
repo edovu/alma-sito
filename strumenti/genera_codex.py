@@ -500,8 +500,7 @@ COMBO = {
  7: """Ogni colpo vale **×1,4, più 0,05 per ogni attacco** che hai già fatto con la Spada lunga su quel mostro, fino a 20 attacchi (×2,4).
 
 - **Critico**: conta come **2 attacchi**.
-- Contro un mostro KO: un altro +10%.
-- [Amicizia](../abilita/amicizia.md) conta come attacchi in più (+1/+2/+4).""",
+- Contro un mostro KO: un altro +10%.""",
  8: """Il Falcione raccoglie **estratti**: ogni colpo vale **×1,65**.
 
 - A ogni attacco ottieni un estratto, che dura 5 attacchi. Un estratto che **non hai** è **5 volte** più probabile di uno già attivo: con un estratto attivo, riprendere lo stesso capita 1 volta su 11; senza estratti, ogni colore è 1 su 3.
@@ -727,8 +726,9 @@ s = ["# Armature", "",
      "Alcuni set di mostri iconici hanno un'**essenza**: un'abilità speciale che si attiva indossando più pezzi dello **stesso set**.", "",
      "| Pezzi dello stesso set | Livello dell'essenza |", "|---|---|",
      "| 2 | 1 |", "| 3 o 4 | 2 |", "| 5 | 3 |", "",
+     "Per [Anima Rossa](../abilita/anima-rossa.md) e [Anima Blu](../abilita/anima-blu.md) basta **1 pezzo**.", "",
      "Le **gemme essenza** (dal livello 300) contano come pezzi in più, ma solo se l'essenza è già attiva con i pezzi indossati (almeno 2). "
-     "Alcune essenze **potenziano** un'abilità normale (+1 / +1 / +2 livelli) e le permettono di superare il suo massimo.", "",
+     "Alcune essenze **potenziano** un'abilità normale (+1 / +1 / +2 livelli; Lagiacrus, Glavenus, Zinogre e Seregios +1 / +2 / +2) e le permettono di superare il suo massimo.", "",
      "## Rango", "",
      "Il rango (da D a S) indica quanto è avanzato il mostro da cui viene l'armatura: le armature di rango più alto si costruiscono più avanti nel gioco.", "",
      "!!! tip \"Prova i set\"", "    Nella [Forgia di Gemma](/forgia/) puoi mettere insieme pezzi, gemme e talismano e vedere subito le abilità attive.", ""]
@@ -769,7 +769,7 @@ for x in set_arm:
     if ess in ABNOME:
         a = AB[ABNOME[ess]]
         v = vals(a)
-        p += ["", f"!!! abstract \"{ess}\"", "    Si attiva indossando almeno 2 pezzi di questo set.", ""]
+        p += ["", f"!!! abstract \"{ess}\"", f"    Si attiva indossando almeno {a['pezzi_min'] or 2} pezz{'o' if a['pezzi_min'] == 1 else 'i'} di questo set.", ""]
         if v and a["max"] > 1 and "potenzia " not in effetto(a):
             for i, n in zip(range(1, a["max"] + 1), ["2 pezzi", "3-4 pezzi", "5 pezzi"]):
                 p.append(f"    - **Livello {i}** ({n}): {lv_testo(a, i)}")
@@ -812,8 +812,8 @@ s = ["# Abilità", "",
      "| Lucky | si tira la probabilità due volte e si tiene il risultato migliore |",
      "| Unlucky | si tira la probabilità due volte e si tiene il risultato peggiore |",
      "| Combinata | abilità che dà livelli di altre abilità; si sommano a quelli che hai già, fino al massimo di ciascuna |",
-     "| Essenza | abilità di set: livello 1 con 2 pezzi, livello 2 con 3 pezzi, livello 3 con 5 pezzi |",
-     "| Potenziamento | alcune essenze danno +1 / +1 / +2 livelli a un'abilità normale, anche oltre il suo massimo (fino a max + 2) |", ""]
+     "| Essenza | abilità di set: livello 1 con 2 pezzi, livello 2 con 3-4 pezzi, livello 3 con 5 pezzi (Anima Rossa e Anima Blu: basta 1 pezzo) |",
+     "| Potenziamento | alcune essenze danno +1 / +1 / +2 livelli (Lagiacrus, Glavenus, Zinogre e Seregios +1 / +2 / +2) a un'abilità normale, anche oltre il suo massimo (fino a max + 2) |", ""]
 for cat in CAT_ORD:
     lista = sorted([a for a in abil if a["categoria"] == cat], key=lambda a: a["nome"])
     if not lista:

@@ -7,8 +7,8 @@ Ci sono **83 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 | Lucky | si tira la probabilità due volte e si tiene il risultato migliore |
 | Unlucky | si tira la probabilità due volte e si tiene il risultato peggiore |
 | Combinata | abilità che dà livelli di altre abilità; si sommano a quelli che hai già, fino al massimo di ciascuna |
-| Essenza | abilità di set: livello 1 con 2 pezzi, livello 2 con 3 pezzi, livello 3 con 5 pezzi |
-| Potenziamento | alcune essenze danno +1 / +1 / +2 livelli a un'abilità normale, anche oltre il suo massimo (fino a max + 2) |
+| Essenza | abilità di set: livello 1 con 2 pezzi, livello 2 con 3-4 pezzi, livello 3 con 5 pezzi (Anima Rossa e Anima Blu: basta 1 pezzo) |
+| Potenziamento | alcune essenze danno +1 / +1 / +2 livelli (Lagiacrus, Glavenus, Zinogre e Seregios +1 / +2 / +2) a un'abilità normale, anche oltre il suo massimo (fino a max + 2) |
 
 ## Offensiva
 
@@ -41,8 +41,9 @@ Ci sono **83 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 | Abilità | Livello max | Armi | Dove si trova |
 |---|---|---|---|
 | [Adrenalina](adrenalina.md) | 3 | tutte | armature, gemme |
+| [Amicizia](amicizia.md) | 3 | tutte | armature, gemme |
 | [Compensazione](compensazione.md) | 1 | tutte | armature |
-| [Evasione potente](evasione-potente.md) | 2 | tutte | gemme, combinate |
+| [Evasione potente](evasione-potente.md) | 2 | tutte | armature, gemme, combinate |
 | [Giocoliere](giocoliere.md) | 1 | tutte | armature, gemme |
 | [Incessante](incessante.md) | 3 | tutte | armature, gemme, combinate |
 | [Indebolito](indebolito.md) | 2 | tutte | armature, gemme, combinate |
@@ -50,7 +51,7 @@ Ci sono **83 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 | [Opportunista](opportunista.md) | 5 | tutte | armature, gemme, combinate |
 | [Pazienza](pazienza.md) | 1 | tutte | armature, gemme |
 | [Peso piuma](peso-piuma.md) | 1 | tutte | armature, gemme |
-| [Schivata critica](schivata-critica.md) | 3 | tutte | gemme, combinate |
+| [Schivata critica](schivata-critica.md) | 3 | tutte | armature, gemme, combinate |
 
 ## Statistica
 
@@ -64,7 +65,7 @@ Ci sono **83 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 | [Guardia](guardia.md) | 3 | tutte | armature, gemme |
 | [Instancabile](instancabile.md) | 5 | tutte | armature, gemme |
 | [Recupero](recupero.md) | 3 | tutte | armature, gemme |
-| [Ripresa](ripresa.md) | 3 | tutte | armature, gemme |
+| [Ripresa](ripresa.md) | 2 | tutte | armature, gemme |
 | [Stamina su](stamina-su.md) | 2 | tutte | armature, gemme |
 | [Tenacia](tenacia.md) | 1 | tutte | armature |
 | [Vita su](vita-su.md) | 3 | tutte | armature, gemme, combinate |
@@ -85,7 +86,6 @@ Ci sono **83 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 
 | Abilità | Livello max | Armi | Dove si trova |
 |---|---|---|---|
-| [Amicizia](amicizia.md) | 3 | Spada lunga | armature, gemme |
 | [Artiglieria](artiglieria.md) | 3 | Lancia-fucile, Balestra pesante | armature, gemme, combinate |
 | [Attacco perforante](attacco-perforante.md) | 3 | Lancia, Tonfa, Spadascia (e olio resistenza, ryuki) | armature, gemme, combinate |
 | [Balistica](balistica.md) | 2 | Balestra pesante, Arco | armature, gemme, combinate |

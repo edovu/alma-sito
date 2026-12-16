@@ -27,7 +27,7 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Pezzi Velociprey](../armature/pezzi-velociprey.md) | D | Guanti (1) |
+| [Set Velociprey](../armature/set-velociprey.md) | D | Guanti (1) |
 
 ### Gemme
 

@@ -26,6 +26,8 @@ Il tiro del critico è Lucky.
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Kirin](../armature/set-kirin.md) | C | Stivali (1) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Guanti (1) |
+| [Set Najarala](../armature/set-najarala.md) | B | Cinta (1) |
 | [Set Gravios nero](../armature/set-gravios-nero.md) | A | Guanti (1) |
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Elmo (1) |
 | [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Guanti (1) |

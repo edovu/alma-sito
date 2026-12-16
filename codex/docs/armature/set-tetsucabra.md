@@ -17,7 +17,7 @@
 
 **Set Tetsucabra** è un'armatura di **rango C**, fatta con i materiali del [Tetsucabra](../mostri/032-tetsucabra.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Difesa su](../abilita/difesa-su.md) 3, [Bonus critico](../abilita/bonus-critico.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Instancabile](../abilita/instancabile.md) 2, [Concentrazione](../abilita/concentrazione.md) 2, [Furia](../abilita/furia.md) 1, [Vita su](../abilita/vita-su.md) 1, [Guardia](../abilita/guardia.md) 1, [Lupo solitario](../abilita/lupo-solitario.md) 1
+**Abilità con tutti i pezzi al T5:** [Difesa su](../abilita/difesa-su.md) 3, [Bonus critico](../abilita/bonus-critico.md) 2, [Opportunista](../abilita/opportunista.md) 2, [Ripresa](../abilita/ripresa.md) 2, [Concentrazione](../abilita/concentrazione.md) 2, [Furia](../abilita/furia.md) 1, [Vita su](../abilita/vita-su.md) 1, [Guardia](../abilita/guardia.md) 1, [Lupo solitario](../abilita/lupo-solitario.md) 1
 
 ## Elmo Tetsucabra
 
@@ -33,21 +33,21 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 38 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Tetsucabra: Pelle ×10 | 1.320 |
-| T2 | 206 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Tetsucabra: Pelle ×18<br>Tetsucabra: Zanna ×4 | 18.760 |
-| T3 | 325 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Tetsucabra: Pelle ×49<br>Tetsucabra: Zanna ×20<br>Minerale di machalite ×16 | 58.580 |
-| T4 | 411 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Tetsucabra: Pelle ×103<br>Tetsucabra: Zanna ×53<br>Tetsucabra: Gemma ×10<br>Minerale di machalite ×35 | 97.870 |
-| T5 | 534 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Tetsucabra: Pelle ×300<br>Tetsucabra: Zanna ×180<br>Tetsucabra: Gemma ×40<br>Minerale di machalite ×120 | 214.930 |
+| T1 | 38 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Tetsucabra: Pelle ×10 | 1.320 |
+| T2 | 206 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Tetsucabra: Pelle ×18<br>Tetsucabra: Zanna ×4 | 18.760 |
+| T3 | 325 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Tetsucabra: Pelle ×49<br>Tetsucabra: Zanna ×20<br>Minerale di machalite ×16 | 58.580 |
+| T4 | 411 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Tetsucabra: Pelle ×103<br>Tetsucabra: Zanna ×53<br>Tetsucabra: Gemma ×10<br>Minerale di machalite ×35 | 97.870 |
+| T5 | 534 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Tetsucabra: Pelle ×300<br>Tetsucabra: Zanna ×180<br>Tetsucabra: Gemma ×40<br>Minerale di machalite ×120 | 214.930 |
 
 ## Bracciali Tetsucabra
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 38 | — | [Instancabile](../abilita/instancabile.md) 1 | Tetsucabra: Pelle ×10 | 1.320 |
-| T2 | 206 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Tetsucabra: Pelle ×18<br>Tetsucabra: Zanna ×4 | 18.760 |
-| T3 | 325 | 1 | [Instancabile](../abilita/instancabile.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Tetsucabra: Pelle ×49<br>Tetsucabra: Zanna ×20<br>Minerale di machalite ×16 | 58.580 |
-| T4 | 411 | 1 | [Instancabile](../abilita/instancabile.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Tetsucabra: Pelle ×103<br>Tetsucabra: Zanna ×53<br>Tetsucabra: Gemma ×10<br>Minerale di machalite ×35 | 97.870 |
-| T5 | 534 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Tetsucabra: Pelle ×300<br>Tetsucabra: Zanna ×180<br>Tetsucabra: Gemma ×40<br>Minerale di machalite ×120 | 214.930 |
+| T1 | 38 | — | [Ripresa](../abilita/ripresa.md) 1 | Tetsucabra: Pelle ×10 | 1.320 |
+| T2 | 206 | 1 | [Ripresa](../abilita/ripresa.md) 1 | Tetsucabra: Pelle ×18<br>Tetsucabra: Zanna ×4 | 18.760 |
+| T3 | 325 | 1 | [Ripresa](../abilita/ripresa.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Tetsucabra: Pelle ×49<br>Tetsucabra: Zanna ×20<br>Minerale di machalite ×16 | 58.580 |
+| T4 | 411 | 1 | [Ripresa](../abilita/ripresa.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Tetsucabra: Pelle ×103<br>Tetsucabra: Zanna ×53<br>Tetsucabra: Gemma ×10<br>Minerale di machalite ×35 | 97.870 |
+| T5 | 534 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Tetsucabra: Pelle ×300<br>Tetsucabra: Zanna ×180<br>Tetsucabra: Gemma ×40<br>Minerale di machalite ×120 | 214.930 |
 
 ## Spira Tetsucabra
 

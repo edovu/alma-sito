@@ -11,7 +11,7 @@
 | Vita al ciclo 1 | 127 |
 | Materiali | Scaglia<br>Pelle<br>Artiglio affilato |
 | Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Pezzi Giaprey](../armature/pezzi-giaprey.md) |
+| Armatura | [Set Giaprey](../armature/set-giaprey.md) |
 
 </div>
 
@@ -31,7 +31,7 @@ Il **Giaprey** Ã¨ il mostro di **grado 1** su 100 della caccia. Al primo ciclo Ã
 
 ## Armature
 
-[Pezzi Giaprey](../armature/pezzi-giaprey.md)
+[Set Giaprey](../armature/set-giaprey.md)
 
 ## Statistiche per ciclo
 

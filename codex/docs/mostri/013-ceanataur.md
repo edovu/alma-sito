@@ -11,7 +11,7 @@
 | Vita al ciclo 1 | 379 |
 | Materiali | Corazza<br>Zampa<br>Artiglio |
 | Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Pezzi Ceanataur](../armature/pezzi-ceanataur.md) |
+| Armatura | [Set Ceanataur](../armature/set-ceanataur.md) |
 
 </div>
 
@@ -31,7 +31,7 @@ Il **Ceanataur** è il mostro di **grado 13** su 100 della caccia. Al primo cicl
 
 ## Armature
 
-[Pezzi Ceanataur](../armature/pezzi-ceanataur.md)
+[Set Ceanataur](../armature/set-ceanataur.md)
 
 ## Statistiche per ciclo
 

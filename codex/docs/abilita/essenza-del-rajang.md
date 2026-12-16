@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Potenzia Furia: +1 livello (fino al 3°, anche senza Furia) e Attacco forte +1 / +2 / +3 (essenza al livello 1 / 2 / 3).
+Potenzia Furia: +1 livello (fino al 3°, anche senza Furia) e Attacco forte +0 / +1 / +2 (essenza al livello 1 / 2 / 3).
 
 ## Dove si trova
 

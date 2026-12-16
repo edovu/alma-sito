@@ -9,7 +9,7 @@
 | Categoria | [Condizionale](index.md#condizionale) |
 | Livello massimo | 3 |
 | Armi | tutte |
-| Si trova su | gemme, abilità combinate |
+| Si trova su | armature, gemme, abilità combinate |
 
 </div>
 
@@ -24,6 +24,17 @@
 | 3 | dopo una schivata (Evasione o Arco), l'attacco successivo ha affinità +20 e moltiplicatore critico +0,1 |
 
 ## Dove si trova
+
+### Pezzi di armatura
+
+| Armatura | Rango | Pezzi (punti dal T1 al T5) |
+|---|---|---|
+| [Set Bulldrome](../armature/set-bulldrome.md) | D | Torso (1 → 2) |
+| [Set Gypceros](../armature/set-gypceros.md) | C | Torso (1) |
+| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Cinta (1 → 2) |
+| [Set Tigrex](../armature/set-tigrex.md) | C | Guanti (1 → 2) |
+| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Elmo (1 → 3) |
+| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Stivali (1 → 2) |
 
 ### Gemme
 

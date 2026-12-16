@@ -20,10 +20,10 @@
 | Livello | Effetto |
 |---|---|
 | 1 | contrattacco del mostro subito −3% |
-| 2 | contrattacco del mostro subito −6% |
+| 2 | contrattacco del mostro subito −5% |
 | 3 | contrattacco del mostro subito −10% |
-| 4 *(con essenza)* | contrattacco del mostro subito −15% |
-| 5 *(con essenza)* | contrattacco del mostro subito −20% |
+| 4 *(con essenza)* | contrattacco del mostro subito −12% |
+| 5 *(con essenza)* | contrattacco del mostro subito −15% |
 
 ## Dove si trova
 
@@ -31,6 +31,9 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Bullfango](../armature/set-bullfango.md) | D | Elmo (1 → 3) |
+| [Set Blango](../armature/set-blango.md) | D | Elmo (1 → 3) |
+| [Set Hermitaur](../armature/set-hermitaur.md) | D | Guanti (1 → 3) |
 | [Set Remobra](../armature/set-remobra.md) | D | Guanti (1) |
 | [Set Hornetaur](../armature/set-hornetaur.md) | D | Stivali (1 → 2) |
 | [Set Bulldrome](../armature/set-bulldrome.md) | D | Torso (1) |
@@ -58,13 +61,16 @@
 | [Set Chameleos](../armature/set-chameleos.md) | B | Torso (2) |
 | [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Cinta (2) |
 | [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Torso (1 → 3) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Guanti (1 → 2) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Torso (2) |
+| [Set Uragaan](../armature/set-uragaan.md) | A | Guanti (1 → 2) |
 | [Set Gravios nero](../armature/set-gravios-nero.md) | A | Stivali (1) |
 | [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Torso (1 → 2) |
+| [Set Deviljho](../armature/set-deviljho.md) | A | Stivali (1 → 3) |
 | [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Stivali (1 → 3) |
 | [Set Ukanlos](../armature/set-ukanlos.md) | S | Cinta (1 → 3) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Cinta (1 → 2) |
-| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Elmo (1) |
+| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Elmo (1), Torso (1 → 3), Cinta (2) |
 
 ### Gemme
 

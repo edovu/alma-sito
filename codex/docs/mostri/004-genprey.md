@@ -11,7 +11,7 @@
 | Vita al ciclo 1 | 197 |
 | Materiali | Scaglia<br>Zanna<br>Sacca paralitica |
 | Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Pezzi Genprey](../armature/pezzi-genprey.md) |
+| Armatura | [Set Genprey](../armature/set-genprey.md) |
 
 </div>
 
@@ -27,7 +27,7 @@ Il **Genprey** Ã¨ il mostro di **grado 4** su 100 della caccia. Al primo ciclo Ã
 
 ## Armature
 
-[Pezzi Genprey](../armature/pezzi-genprey.md)
+[Set Genprey](../armature/set-genprey.md)
 
 ## Statistiche per ciclo
 

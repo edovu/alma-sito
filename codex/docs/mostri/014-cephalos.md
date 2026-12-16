@@ -11,7 +11,7 @@
 | Vita al ciclo 1 | 400 |
 | Materiali | Scaglia<br>Pinna<br>Orecchio |
 | Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Pezzi Cephalos](../armature/pezzi-cephalos.md) |
+| Armatura | [Set Cephalos](../armature/set-cephalos.md) |
 
 </div>
 
@@ -31,7 +31,7 @@ Il **Cephalos** è il mostro di **grado 14** su 100 della caccia. Al primo ciclo
 
 ## Armature
 
-[Pezzi Cephalos](../armature/pezzi-cephalos.md)
+[Set Cephalos](../armature/set-cephalos.md)
 
 ## Statistiche per ciclo
 

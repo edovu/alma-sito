@@ -26,7 +26,12 @@ Negli ultimi 5 minuti della caccia l'attacco sale da ×1 a ×2.
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Remobra](../armature/set-remobra.md) | D | Guanti (1) |
+| [Set Nerscylla](../armature/set-nerscylla.md) | C | Guanti (1) |
 | [Set Gobul](../armature/set-gobul.md) | C | Guanti (1) |
+| [Set Tigrex](../armature/set-tigrex.md) | C | Guanti (1) |
+| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Torso (1) |
+| [Set Glavenus](../armature/set-glavenus.md) | B | Cinta (1) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Cinta (1) |
 | [Set Najarala](../armature/set-najarala.md) | B | Guanti (1) |
 | [Set Valstrax](../armature/set-valstrax.md) | A | Cinta (1) |
 | [Set Amatsu](../armature/set-amatsu.md) | A | Elmo (1) |

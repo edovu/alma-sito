@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Niente critici; danni ×(1 + chance critico / 200).
+Niente critici; danni ×(1 + affinità totale / 100), anche oltre 100.
 
 ## Dove si trova
 

@@ -27,7 +27,7 @@
 
     [Dettagli dell'abilità](../abilita/essenza-del-rathalos.md)
 
-**Abilità con tutti i pezzi al T5:** [Attacco su](../abilita/attacco-su.md) 3, [Anormalità](../abilita/anormalita.md) 2, [Instancabile](../abilita/instancabile.md) 2, [Bonus critico](../abilita/bonus-critico.md) 2, [Stamina su](../abilita/stamina-su.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1, [Tenacia](../abilita/tenacia.md) 1, [Fortezza](../abilita/fortezza.md) 1
+**Abilità con tutti i pezzi al T5:** [Attacco perforante](../abilita/attacco-perforante.md) 3, [Anormalità](../abilita/anormalita.md) 2, [Instancabile](../abilita/instancabile.md) 2, [Bonus critico](../abilita/bonus-critico.md) 2, [Stamina su](../abilita/stamina-su.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1, [Tenacia](../abilita/tenacia.md) 1, [Fortezza](../abilita/fortezza.md) 1
 
 ## Elmo Rathian dorata
 
@@ -63,11 +63,11 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 87 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Rathian dorata: Scaglia ×10 | 4.780 |
-| T2 | 241 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Rathian dorata: Scaglia ×18<br>Rathian dorata: Ala ×4 | 24.640 |
-| T3 | 351 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Rathian dorata: Scaglia ×49<br>Rathian dorata: Ala ×20<br>Minerale di carbalite ×16 | 68.280 |
-| T4 | 429 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Rathian dorata: Scaglia ×103<br>Rathian dorata: Ala ×53<br>Rathian dorata: Gemma ×10<br>Minerale di carbalite ×35 | 108.890 |
-| T5 | 542 | 2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | Rathian dorata: Scaglia ×300<br>Rathian dorata: Ala ×180<br>Rathian dorata: Gemma ×40<br>Minerale di carbalite ×120 | 228.360 |
+| T1 | 87 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Rathian dorata: Scaglia ×10 | 4.780 |
+| T2 | 241 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Rathian dorata: Scaglia ×18<br>Rathian dorata: Ala ×4 | 24.640 |
+| T3 | 351 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Rathian dorata: Scaglia ×49<br>Rathian dorata: Ala ×20<br>Minerale di carbalite ×16 | 68.280 |
+| T4 | 429 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Rathian dorata: Scaglia ×103<br>Rathian dorata: Ala ×53<br>Rathian dorata: Gemma ×10<br>Minerale di carbalite ×35 | 108.890 |
+| T5 | 542 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | Rathian dorata: Scaglia ×300<br>Rathian dorata: Ala ×180<br>Rathian dorata: Gemma ×40<br>Minerale di carbalite ×120 | 228.360 |
 
 ## Schinieri Rathian dorata
 

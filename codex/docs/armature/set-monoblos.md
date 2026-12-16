@@ -17,7 +17,7 @@
 
 **Set Monoblos** è un'armatura di **rango C**, fatta con i materiali del [Monoblos](../mostri/041-monoblos.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Attacco perforante](../abilita/attacco-perforante.md) 3, [Bonus critico](../abilita/bonus-critico.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Punto debole](../abilita/punto-debole.md) 2, [Status up](../abilita/status-up.md) 2, [Scherma](../abilita/scherma.md) 1, [Indebolito](../abilita/indebolito.md) 1, [Allenato](../abilita/allenato.md) 1, [Carica su](../abilita/carica-su.md) 1, [Occhio critico](../abilita/occhio-critico.md) 1
+**Abilità con tutti i pezzi al T5:** [Attacco perforante](../abilita/attacco-perforante.md) 3, [Bonus critico](../abilita/bonus-critico.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Punto debole](../abilita/punto-debole.md) 2, [Status up](../abilita/status-up.md) 2, [Amicizia](../abilita/amicizia.md) 1, [Indebolito](../abilita/indebolito.md) 1, [Allenato](../abilita/allenato.md) 1, [Carica su](../abilita/carica-su.md) 1, [Occhio critico](../abilita/occhio-critico.md) 1
 
 ## Elmo Monoblos
 
@@ -26,8 +26,8 @@
 | T1 | 47 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Monoblos: Guscio ×10 | 1.830 |
 | T2 | 212 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Monoblos: Guscio ×18<br>Monoblos: Corno ×4 | 19.750 |
 | T3 | 330 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Monoblos: Guscio ×49<br>Monoblos: Corno ×20<br>Minerale di machalite ×16 | 60.230 |
-| T4 | 414 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Monoblos: Guscio ×103<br>Monoblos: Corno ×53<br>Monoblos: Gemma ×10<br>Minerale di machalite ×35 | 99.760 |
-| T5 | 535 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Monoblos: Guscio ×300<br>Monoblos: Corno ×180<br>Monoblos: Gemma ×40<br>Minerale di machalite ×120 | 217.240 |
+| T4 | 414 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Amicizia](../abilita/amicizia.md) 1 | Monoblos: Guscio ×103<br>Monoblos: Corno ×53<br>Monoblos: Gemma ×10<br>Minerale di machalite ×35 | 99.760 |
+| T5 | 535 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Amicizia](../abilita/amicizia.md) 1 | Monoblos: Guscio ×300<br>Monoblos: Corno ×180<br>Monoblos: Gemma ×40<br>Minerale di machalite ×120 | 217.240 |
 
 ## Cotta Monoblos
 

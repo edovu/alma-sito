@@ -79,7 +79,7 @@ Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità
 | [Punto debole](../abilita/punto-debole.md) | alta | 3 |
 | [Recupero](../abilita/recupero.md) | base | 3 |
 | [Ricerca dello status](../abilita/ricerca-dello-status.md) | base | 1 |
-| [Ripresa](../abilita/ripresa.md) | base | 3 |
+| [Ripresa](../abilita/ripresa.md) | base | 2 |
 | [Scherma](../abilita/scherma.md) | media | 3 |
 | [Schivata critica](../abilita/schivata-critica.md) | base | 3 |
 | [Stamina su](../abilita/stamina-su.md) | alta | 2 |

@@ -29,6 +29,9 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Conga](../armature/set-conga.md) | D | Elmo (1 → 3) |
+| [Set Velociprey](../armature/set-velociprey.md) | D | Guanti (1 → 2) |
+| [Set Hermitaur](../armature/set-hermitaur.md) | D | Stivali (1 → 3) |
 | [Set Khezu](../armature/set-khezu.md) | C | Stivali (1 → 2) |
 | [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Elmo (1) |
 | [Set Rathian](../armature/set-rathian.md) | C | Stivali (1) |
@@ -42,6 +45,7 @@
 | [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Cinta (1) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Elmo (1 → 3) |
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Stivali (2 → 3) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Stivali (1 → 2) |
 
 ### Gemme
 

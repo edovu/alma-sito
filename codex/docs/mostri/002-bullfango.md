@@ -11,7 +11,7 @@
 | Vita al ciclo 1 | 131 |
 | Materiali | Pelle<br>Zanna<br>Criniera |
 | Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Pezzi Bullfango](../armature/pezzi-bullfango.md) |
+| Armatura | [Set Bullfango](../armature/set-bullfango.md) |
 
 </div>
 
@@ -27,7 +27,7 @@ Il **Bullfango** è il mostro di **grado 2** su 100 della caccia. Al primo ciclo
 
 ## Armature
 
-[Pezzi Bullfango](../armature/pezzi-bullfango.md)
+[Set Bullfango](../armature/set-bullfango.md)
 
 ## Statistiche per ciclo
 

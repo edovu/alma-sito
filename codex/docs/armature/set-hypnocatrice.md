@@ -17,7 +17,7 @@
 
 **Set Hypnocatrice** è un'armatura di **rango C**, fatta con i materiali del [Hypnocatrice](../mostri/030-hypnocatrice.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Evasione](../abilita/evasione.md) 3, [Guardia](../abilita/guardia.md) 2, [Medicina](../abilita/medicina.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Attacco su](../abilita/attacco-su.md) 1, [Difesa su](../abilita/difesa-su.md) 1, [Recupero](../abilita/recupero.md) 1, [Anormalità](../abilita/anormalita.md) 1, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1
+**Abilità con tutti i pezzi al T5:** [Evasione](../abilita/evasione.md) 3, [Guardia](../abilita/guardia.md) 2, [Medicina](../abilita/medicina.md) 2, [Schivata critica](../abilita/schivata-critica.md) 2, [Attacco su](../abilita/attacco-su.md) 1, [Difesa su](../abilita/difesa-su.md) 1, [Recupero](../abilita/recupero.md) 1, [Anormalità](../abilita/anormalita.md) 1, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1
 
 ## Elmo Hypnocatrice
 
@@ -53,11 +53,11 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 37 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
-| T2 | 204 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
-| T3 | 324 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Hypnocatrice: Becco ×49<br>Hypnocatrice: Piuma ×20<br>Minerale di machalite ×16 | 58.210 |
-| T4 | 411 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Hypnocatrice: Becco ×103<br>Hypnocatrice: Piuma ×53<br>Hypnocatrice: Gemma ×10<br>Minerale di machalite ×35 | 97.460 |
-| T5 | 534 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Hypnocatrice: Becco ×300<br>Hypnocatrice: Piuma ×180<br>Hypnocatrice: Gemma ×40<br>Minerale di machalite ×120 | 214.410 |
+| T1 | 37 | — | [Schivata critica](../abilita/schivata-critica.md) 1 | Hypnocatrice: Becco ×10 | 1.210 |
+| T2 | 204 | — | [Schivata critica](../abilita/schivata-critica.md) 1 | Hypnocatrice: Becco ×18<br>Hypnocatrice: Piuma ×4 | 18.540 |
+| T3 | 324 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2 | Hypnocatrice: Becco ×49<br>Hypnocatrice: Piuma ×20<br>Minerale di machalite ×16 | 58.210 |
+| T4 | 411 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Hypnocatrice: Becco ×103<br>Hypnocatrice: Piuma ×53<br>Hypnocatrice: Gemma ×10<br>Minerale di machalite ×35 | 97.460 |
+| T5 | 534 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Hypnocatrice: Becco ×300<br>Hypnocatrice: Piuma ×180<br>Hypnocatrice: Gemma ×40<br>Minerale di machalite ×120 | 214.410 |
 
 ## Schinieri Hypnocatrice
 

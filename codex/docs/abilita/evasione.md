@@ -29,9 +29,13 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Pezzi Velociprey](../armature/pezzi-velociprey.md) | D | Stivali (1 → 3) |
+| [Set Giaprey](../armature/set-giaprey.md) | D | Stivali (1 → 3) |
+| [Set Genprey](../armature/set-genprey.md) | D | Stivali (1 → 3) |
+| [Set Velociprey](../armature/set-velociprey.md) | D | Stivali (1 → 3) |
 | [Set Fortuna](../armature/set-fortuna.md) | D | Stivali (1) |
+| [Set Ioprey](../armature/set-ioprey.md) | D | Stivali (1 → 3) |
 | [Set Hornetaur](../armature/set-hornetaur.md) | D | Cinta (1 → 2) |
+| [Set Cephalos](../armature/set-cephalos.md) | D | Cinta (1 → 3) |
 | [Set Bulldrome](../armature/set-bulldrome.md) | D | Cinta (1) |
 | [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Stivali (1 → 2) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Cinta (1 → 3) |
@@ -40,6 +44,7 @@
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Guanti (2) |
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Torso (1 → 3) |
 | [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Guanti (1 → 3) |
+| [Set Rathian](../armature/set-rathian.md) | C | Torso (1 → 3) |
 | [Set Plesioth](../armature/set-plesioth.md) | C | Cinta (1 → 3) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Cinta (2) |
 | [Set Basarios](../armature/set-basarios.md) | C | Stivali (1 → 2) |
@@ -51,14 +56,20 @@
 | [Set Nargacuga](../armature/set-nargacuga.md) | B | Guanti (1 → 3) |
 | [Set Gammoth](../armature/set-gammoth.md) | B | Torso (1 → 2) |
 | [Set Mizutsune](../armature/set-mizutsune.md) | B | Cinta (1 → 3) |
+| [Set Diablos](../armature/set-diablos.md) | B | Guanti (1) |
 | [Set Gravios](../armature/set-gravios.md) | B | Torso (2) |
 | [Set Chameleos](../armature/set-chameleos.md) | B | Stivali (1 → 3) |
 | [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Elmo (1 → 2) |
+| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Guanti (1 → 2) |
 | [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Stivali (1 → 3) |
+| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Torso (1 → 2) |
+| [Set Uragaan](../armature/set-uragaan.md) | A | Stivali (1 → 2) |
 | [Set Deviljho](../armature/set-deviljho.md) | A | Elmo (2) |
 | [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Cinta (1 → 3) |
+| [Set Lunastra](../armature/set-lunastra.md) | A | Guanti (1 → 2) |
 | [Set Ukanlos](../armature/set-ukanlos.md) | S | Guanti (1 → 2) |
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Torso (1 → 2) |
+| [Set Nakarkos](../armature/set-nakarkos.md) | S | Elmo (1 → 2) |
 
 ### Gemme
 

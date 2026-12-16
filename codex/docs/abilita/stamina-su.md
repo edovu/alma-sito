@@ -19,10 +19,10 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | stamina massima +10% (arrotondata, minimo +1) |
-| 2 | stamina massima +15% (arrotondata, minimo +1) |
-| 3 *(con essenza)* | stamina massima +20% (arrotondata, minimo +1) |
-| 4 *(con essenza)* | stamina massima +25% (arrotondata, minimo +1) |
+| 1 | stamina massima +1 |
+| 2 | stamina massima +2 |
+| 3 *(con essenza)* | stamina massima +3 |
+| 4 *(con essenza)* | stamina massima +4 |
 
 ## Dove si trova
 

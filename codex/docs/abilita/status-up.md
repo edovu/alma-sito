@@ -31,8 +31,10 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Pezzi Genprey](../armature/pezzi-genprey.md) | D | Cinta (1 → 3) |
+| [Set Genprey](../armature/set-genprey.md) | D | Cinta (1 → 3) |
+| [Set Vespoid](../armature/set-vespoid.md) | D | Torso (1 → 3) |
 | [Set Remobra](../armature/set-remobra.md) | D | Torso (1 → 3) |
+| [Set Ioprey](../armature/set-ioprey.md) | D | Elmo (1 → 3) |
 | [Set Gendrome](../armature/set-gendrome.md) | D | Guanti (1 → 3) |
 | [Set Iodrome](../armature/set-iodrome.md) | D | Stivali (1 → 3) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Elmo (1 → 2) |

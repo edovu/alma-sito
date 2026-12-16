@@ -22,8 +22,8 @@
     Si attiva indossando almeno 2 pezzi di questo set.
 
     - **Livello 1** (2 pezzi): veleno (se il mostro è avvelenato) e sanguinamento (se ha almeno 1 stack): +1% della vita massima del mostro a ogni attacco, una volta sola
-    - **Livello 2** (3-4 pezzi): veleno (se il mostro è avvelenato) e sanguinamento (se ha almeno 1 stack): +3% della vita massima del mostro a ogni attacco, una volta sola
-    - **Livello 3** (5 pezzi): veleno (se il mostro è avvelenato) e sanguinamento (se ha almeno 1 stack): +6% della vita massima del mostro a ogni attacco, una volta sola
+    - **Livello 2** (3-4 pezzi): veleno (se il mostro è avvelenato) e sanguinamento (se ha almeno 1 stack): +2% della vita massima del mostro a ogni attacco, una volta sola
+    - **Livello 3** (5 pezzi): veleno (se il mostro è avvelenato) e sanguinamento (se ha almeno 1 stack): +5% della vita massima del mostro a ogni attacco, una volta sola
 
     [Dettagli dell'abilità](../abilita/essenza-del-garuga.md)
 

@@ -29,9 +29,9 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Pezzi Bullfango](../armature/pezzi-bullfango.md) | D | Stivali (1) |
-| [Pezzi Blango](../armature/pezzi-blango.md) | D | Stivali (1) |
-| [Pezzi Hermitaur](../armature/pezzi-hermitaur.md) | D | Torso (1) |
+| [Set Bullfango](../armature/set-bullfango.md) | D | Stivali (1) |
+| [Set Blango](../armature/set-blango.md) | D | Stivali (1) |
+| [Set Hermitaur](../armature/set-hermitaur.md) | D | Torso (1) |
 | [Set Giadrome](../armature/set-giadrome.md) | D | Cinta (1) |
 | [Set Fortuna](../armature/set-fortuna.md) | D | Cinta (1) |
 | [Set Barroth](../armature/set-barroth.md) | C | Cinta (1) |

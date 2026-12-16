@@ -11,7 +11,7 @@
 | Vita al ciclo 1 | 261 |
 | Materiali | Ala<br>Fluido<br>Pungiglione |
 | Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Pezzi Vespoid](../armature/pezzi-vespoid.md) |
+| Armatura | [Set Vespoid](../armature/set-vespoid.md) |
 
 </div>
 
@@ -27,7 +27,7 @@ Il **Vespoid** Ã¨ il mostro di **grado 7** su 100 della caccia. Al primo ciclo Ã
 
 ## Armature
 
-[Pezzi Vespoid](../armature/pezzi-vespoid.md)
+[Set Vespoid](../armature/set-vespoid.md)
 
 ## Statistiche per ciclo
 

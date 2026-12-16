@@ -23,7 +23,7 @@
 | 2 | 10% di probabilità di non consumare stamina durante un attacco |
 | 3 | 20% di probabilità di non consumare stamina durante un attacco |
 | 4 | 25% di probabilità di non consumare stamina durante un attacco |
-| 5 | 35% di probabilità di non consumare stamina durante un attacco |
+| 5 | 30% di probabilità di non consumare stamina durante un attacco |
 
 ## Dove si trova
 
@@ -31,54 +31,33 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Pezzi Blango](../armature/pezzi-blango.md) | D | Guanti (1 → 3) |
+| [Set Genprey](../armature/set-genprey.md) | D | Torso (1 → 3) |
+| [Set Blango](../armature/set-blango.md) | D | Guanti (1 → 3) |
+| [Set Vespoid](../armature/set-vespoid.md) | D | Stivali (1 → 3) |
 | [Set Fortuna](../armature/set-fortuna.md) | D | Torso (1 → 2) |
-| [Set Gendrome](../armature/set-gendrome.md) | D | Elmo (1 → 2) |
 | [Set Insetto Tuono](../armature/set-insetto-tuono.md) | D | Elmo (1 → 2) |
-| [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Cinta (1 → 2) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Elmo (1) |
-| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Stivali (1 → 2) |
-| [Set Barroth](../armature/set-barroth.md) | C | Guanti (1) |
-| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Torso (1 → 2) |
-| [Set Seltas](../armature/set-seltas.md) | C | Torso (1) |
-| [Set Khezu](../armature/set-khezu.md) | C | Guanti (1) |
 | [Set Avidità](../armature/set-avidita.md) | C | Torso (1 → 2) |
-| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Guanti (1 → 2) |
 | [Set Qurupeco](../armature/set-qurupeco.md) | C | Elmo (1 → 2) |
 | [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Elmo (1 → 2) |
-| [Set Nerscylla](../armature/set-nerscylla.md) | C | Torso (2) |
-| [Set Gobul](../armature/set-gobul.md) | C | Torso (1 → 2) |
-| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Cinta (1 → 2) |
-| [Set Basarios](../armature/set-basarios.md) | C | Elmo (1) |
-| [Set Malfestio](../armature/set-malfestio.md) | C | Stivali (1 → 2) |
-| [Set Rathalos](../armature/set-rathalos.md) | C | Torso (1) |
 | [Set Kirin](../armature/set-kirin.md) | C | Guanti (1 → 2) |
 | [Set Saggezza](../armature/set-saggezza.md) | C | Cinta (1) |
-| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Torso (2) |
-| [Set Nargacuga](../armature/set-nargacuga.md) | B | Torso (1) |
 | [Set Agnaktor](../armature/set-agnaktor.md) | B | Stivali (1) |
 | [Set Teostra](../armature/set-teostra.md) | B | Elmo (1) |
-| [Set Gammoth](../armature/set-gammoth.md) | B | Cinta (1) |
 | [Set Astalos](../armature/set-astalos.md) | B | Guanti (1) |
 | [Set Mizutsune](../armature/set-mizutsune.md) | B | Cinta (1) |
 | [Set Glavenus](../armature/set-glavenus.md) | B | Stivali (1) |
 | [Set Barioth](../armature/set-barioth.md) | B | Guanti (1) |
-| [Set Diablos](../armature/set-diablos.md) | B | Stivali (1 → 2) |
 | [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Guanti (2) |
-| [Set Zinogre](../armature/set-zinogre.md) | B | Elmo (1 → 2) |
 | [Set Gravios](../armature/set-gravios.md) | B | Cinta (1) |
 | [Set Chameleos](../armature/set-chameleos.md) | B | Guanti (1 → 2) |
 | [Set Najarala](../armature/set-najarala.md) | B | Torso (2) |
 | [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Torso (1) |
 | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Stivali (2) |
-| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Cinta (1 → 3) |
-| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Elmo (2) |
 | [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Torso (1 → 3) |
 | [Set Seregios](../armature/set-seregios.md) | A | Guanti (2) |
 | [Set Diablos nera](../armature/set-diablos-nera.md) | A | Stivali (1 → 2) |
-| [Set Uragaan](../armature/set-uragaan.md) | A | Cinta (1 → 2) |
 | [Set Gravios nero](../armature/set-gravios-nero.md) | A | Stivali (1 → 3) |
-| [Set Brachydios](../armature/set-brachydios.md) | A | Elmo (2) |
 | [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Guanti (1 → 3) |
 | [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Elmo (2) |
 | [Set Amatsu](../armature/set-amatsu.md) | A | Stivali (1 → 3) |
@@ -88,7 +67,6 @@
 | [Set Alatreon](../armature/set-alatreon.md) | S | Elmo (1 → 2) |
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Elmo (1 → 3) |
 | [Set Nakarkos](../armature/set-nakarkos.md) | S | Cinta (1) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Torso (1 → 3) |
 | [Set Fatalis](../armature/set-fatalis.md) | S | Cinta (1 → 3) |
 
 ### Gemme

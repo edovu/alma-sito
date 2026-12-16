@@ -21,7 +21,6 @@ Ogni colpo vale **×1,4, più 0,05 per ogni attacco** che hai già fatto con la 
 
 - **Critico**: conta come **2 attacchi**.
 - Contro un mostro KO: un altro +10%.
-- [Amicizia](../abilita/amicizia.md) conta come attacchi in più (+1/+2/+4).
 
 ## Iniziale
 

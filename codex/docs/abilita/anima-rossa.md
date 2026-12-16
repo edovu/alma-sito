@@ -19,7 +19,7 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | danni ×1,1 se l'attacco precedente è di un giocatore con Anima Blu |
+| 1 | danni sempre ×1,05; il colpo che cambia l'anima da blu a rossa fa in più ×1,1; applica l'anima rossa (basta 1 pezzo) |
 
 ## Dove si trova
 

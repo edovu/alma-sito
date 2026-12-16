@@ -19,7 +19,7 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | moltiplicatore critico +0.05 sempre; critico +15 e +0.05 se l'attacco precedente è di un giocatore con Anima Rossa |
+| 1 | moltiplicatore critico +0,05 sempre; al cambio d'anima da rossa a blu critico +15 e +0,05; applica l'anima blu (basta 1 pezzo) |
 
 ## Dove si trova
 

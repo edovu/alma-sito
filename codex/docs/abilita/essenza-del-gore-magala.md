@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | dopo un contrattacco che ti toglie più del 15% della vita, il tuo attacco successivo fa +10% danni |
-| 2 | dopo un contrattacco che ti toglie più del 15% della vita, il tuo attacco successivo fa +20% danni |
-| 3 | dopo un contrattacco che ti toglie più del 15% della vita, il tuo attacco successivo fa +35% danni |
+| 1 | dopo un contrattacco che ti toglie più del 25% della vita, il tuo attacco successivo fa +10% danni |
+| 2 | dopo un contrattacco che ti toglie più del 25% della vita, il tuo attacco successivo fa +15% danni |
+| 3 | dopo un contrattacco che ti toglie più del 25% della vita, il tuo attacco successivo fa +25% danni |
 
 ## Dove si trova
 

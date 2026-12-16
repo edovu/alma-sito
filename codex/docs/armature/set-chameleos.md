@@ -17,7 +17,7 @@
 
 **Set Chameleos** è un'armatura di **rango B**, fatta con i materiali del [Chameleos](../mostri/065-chameleos.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Evasione](../abilita/evasione.md) 3, [Anormalità](../abilita/anormalita.md) 2, [Guardia](../abilita/guardia.md) 2, [Instancabile](../abilita/instancabile.md) 2, [Difesa su](../abilita/difesa-su.md) 2, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1, [Recupero](../abilita/recupero.md) 1, [Attacco su](../abilita/attacco-su.md) 1, [Occhio critico](../abilita/occhio-critico.md) 1
+**Abilità con tutti i pezzi al T5:** [Evasione](../abilita/evasione.md) 3, [Anormalità](../abilita/anormalita.md) 2, [Guardia](../abilita/guardia.md) 2, [Instancabile](../abilita/instancabile.md) 2, [Evasione potente](../abilita/evasione-potente.md) 2, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1, [Recupero](../abilita/recupero.md) 1, [Pazienza](../abilita/pazienza.md) 1, [Occhio critico](../abilita/occhio-critico.md) 1
 
 ## Elmo Chameleos
 
@@ -53,11 +53,11 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 70 | — | [Difesa su](../abilita/difesa-su.md) 1 | Chameleos: Pelle ×10 | 3.390 |
-| T2 | 228 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Chameleos: Pelle ×18<br>Chameleos: Coda ×4 | 22.450 |
-| T3 | 342 | 1 | [Difesa su](../abilita/difesa-su.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Chameleos: Pelle ×49<br>Chameleos: Coda ×20<br>Minerale di dragonite ×16 | 64.690 |
-| T4 | 423 | 1 | [Difesa su](../abilita/difesa-su.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Chameleos: Pelle ×103<br>Chameleos: Coda ×53<br>Chameleos: Gemma ×10<br>Minerale di dragonite ×35 | 104.830 |
-| T5 | 539 | 2 | [Difesa su](../abilita/difesa-su.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Chameleos: Pelle ×300<br>Chameleos: Coda ×180<br>Chameleos: Gemma ×40<br>Minerale di dragonite ×120 | 223.430 |
+| T1 | 70 | — | [Evasione potente](../abilita/evasione-potente.md) 1 | Chameleos: Pelle ×10 | 3.390 |
+| T2 | 228 | 1 | [Evasione potente](../abilita/evasione-potente.md) 1 | Chameleos: Pelle ×18<br>Chameleos: Coda ×4 | 22.450 |
+| T3 | 342 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | Chameleos: Pelle ×49<br>Chameleos: Coda ×20<br>Minerale di dragonite ×16 | 64.690 |
+| T4 | 423 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | Chameleos: Pelle ×103<br>Chameleos: Coda ×53<br>Chameleos: Gemma ×10<br>Minerale di dragonite ×35 | 104.830 |
+| T5 | 539 | 2 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | Chameleos: Pelle ×300<br>Chameleos: Coda ×180<br>Chameleos: Gemma ×40<br>Minerale di dragonite ×120 | 223.430 |
 
 ## Schinieri Chameleos
 

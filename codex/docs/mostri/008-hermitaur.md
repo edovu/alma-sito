@@ -11,7 +11,7 @@
 | Vita al ciclo 1 | 279 |
 | Materiali | Corazza<br>Artiglio<br>Chela |
 | Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Pezzi Hermitaur](../armature/pezzi-hermitaur.md) |
+| Armatura | [Set Hermitaur](../armature/set-hermitaur.md) |
 
 </div>
 
@@ -27,7 +27,7 @@ Il **Hermitaur** è il mostro di **grado 8** su 100 della caccia. Al primo ciclo
 
 ## Armature
 
-[Pezzi Hermitaur](../armature/pezzi-hermitaur.md)
+[Set Hermitaur](../armature/set-hermitaur.md)
 
 ## Statistiche per ciclo
 

@@ -11,10 +11,10 @@ Ogni attacco passa da questi passaggi, in quest'ordine:
    [Attacco su](../abilita/attacco-su.md) oppure [Attacco forte](../abilita/attacco-forte.md), [Pazienza](../abilita/pazienza.md),
    [Lupo solitario](../abilita/lupo-solitario.md), [Opportunista](../abilita/opportunista.md), [Peso piuma](../abilita/peso-piuma.md),
    [Essenza del Rathalos](../abilita/essenza-del-rathalos.md).
-   Attacco forte aggiunge 100 × il suo valore (1,30 / 1,35 / 1,50) per ogni 100 livelli completi: al livello 190 con Attacco forte 3, 286 + 150 = 436.
+   Attacco forte aggiunge 50 all'attacco per ogni 50 livelli completi e poi moltiplica per il suo valore (1,25 / 1,30 / 1,45, +0,01 per ogni livello di Attacco su): al livello 190 con Attacco forte 3, (286 + 150) × 1,45 ≈ 633.
 2. **× l'arma**: il moltiplicatore d'attacco dell'[arma](../armi/index.md). Con [Compensazione](../abilita/compensazione.md) questo danno base si moltiplica per ×1,7. Dopo una schivata, [Evasione potente](../abilita/evasione-potente.md) aggiunge +5/10%.
-3. **× la combo dell'arma**: ogni classe ha la sua sequenza di colpi (vedi la pagina di ogni arma), più [Giocoliere](../abilita/giocoliere.md).
-4. **Difesa del mostro**: viene ridotta dagli stati (fatica, ryuki), dalla Lancia e da [Attacco perforante](../abilita/attacco-perforante.md). Se la difesa è ridotta, vale anche [Indebolito](../abilita/indebolito.md). [Punto debole](../abilita/punto-debole.md) dà più affinità se il mostro ha una parte recisa o la testa rotta.
+3. **× la combo dell'arma**: ogni classe ha la sua sequenza di colpi (vedi la pagina di ogni arma), più [Giocoliere](../abilita/giocoliere.md), [Anima Rossa](../abilita/anima-rossa.md) e [Amicizia](../abilita/amicizia.md).
+4. **Difesa del mostro**: viene ridotta dagli stati (fatica, ryuki), dalla Lancia, da [Attacco perforante](../abilita/attacco-perforante.md) e dall'[Essenza del Glavenus](../abilita/essenza-del-glavenus.md) (che dà anche danno ×1,05). Se la difesa è ridotta, vale anche [Indebolito](../abilita/indebolito.md). [Punto debole](../abilita/punto-debole.md) dà più affinità se il mostro ha una parte recisa o la testa rotta.
 5. **[Incessante](../abilita/incessante.md)**: bonus che cresce con i colpi sul mostro attuale.
 6. **Critico**: la probabilità è l'affinità (arma + abilità + bonus). Se esce, il danno si moltiplica per il **moltiplicatore del critico**: ×1,2 di base (×1,5 con la Spada e scudo), più quello dell'arma, di [Bonus critico](../abilita/bonus-critico.md) e, dopo una schivata, di [Schivata critica](../abilita/schivata-critica.md) (+0,1). Ogni classe d'arma ha anche un **effetto sul critico** (vedi la pagina di ogni arma: KO, status, cariche, difesa ignorata...). Con [Compensazione](../abilita/compensazione.md) il moltiplicatore è sempre ×1: il critico esce, ma non fa danni in più. Con **affinità negativa** non ci sono critici: con probabilità pari all'affinità (senza segno, per esempio −20% → 20%) il colpo è un **colpo debole** e il danno fa ×0,8. Non succede con Compensazione né con [Conversione critica](../abilita/conversione-critica.md); [Colpo fortunato](../abilita/colpo-fortunato.md) ne fa uscire meno, [Maledizione](../abilita/maledizione.md) di più.
 7. **− difesa del mostro** (il colpo fa sempre almeno 1 danno).
@@ -93,6 +93,6 @@ Dopo ogni tuo attacco il mostro contrattacca (se non è morto). **Non contrattac
 - la Lancia lo riduce del 7%, l'Arco ha il 30% di schivarlo, il bonus difesa del Corno, l'estratto giallo del Falcione e lo scudo della Lama caricata alzano la difesa;
 - [Evasione](../abilita/evasione.md): probabilità di non subire danni;
 - [Tenacia](../abilita/tenacia.md): una volta per mostro, un colpo letale ti lascia a 1 di vita;
-- [Recupero](../abilita/recupero.md): dopo ogni attacco recuperi una parte della vita.
+- [Recupero](../abilita/recupero.md): dopo ogni tuo attacco, prima del contrattacco (anche se il mostro non contrattacca), recuperi una parte della vita.
 
 A 0 vita sei fuori fino al prossimo mostro, ma tieni le ricompense per i danni già fatti.

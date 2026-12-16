@@ -29,7 +29,7 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Pezzi Ceanataur](../armature/pezzi-ceanataur.md) | D | Guanti (1 → 3) |
+| [Set Ceanataur](../armature/set-ceanataur.md) | D | Guanti (1 → 3) |
 | [Set Velocidrome](../armature/set-velocidrome.md) | D | Guanti (1 → 2) |
 | [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Cinta (1 → 2) |
 | [Set Congalala](../armature/set-congalala.md) | C | Elmo (2) |
@@ -51,13 +51,10 @@
 | [Set Barioth](../armature/set-barioth.md) | B | Guanti (1 → 2) |
 | [Set Diablos](../armature/set-diablos.md) | B | Guanti (1 → 2) |
 | [Set Zinogre](../armature/set-zinogre.md) | B | Stivali (1) |
-| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Guanti (2) |
 | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Cinta (1 → 3) |
 | [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Torso (1) |
 | [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Stivali (1 → 2) |
 | [Set Seregios](../armature/set-seregios.md) | A | Elmo (1) |
-| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Torso (1 → 3) |
-| [Set Rajang](../armature/set-rajang.md) | A | Torso (1 → 2) |
 | [Set Valstrax](../armature/set-valstrax.md) | A | Stivali (1 → 3) |
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Cinta (1) |
 | [Set Uragaan](../armature/set-uragaan.md) | A | Elmo (2) |
@@ -68,7 +65,6 @@
 | [Set Akantor](../armature/set-akantor.md) | A | Cinta (1 → 3) |
 | [Set Ukanlos](../armature/set-ukanlos.md) | S | Elmo (1) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Torso (1) |
-| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Guanti (1 → 2) |
 | [Set Alatreon](../armature/set-alatreon.md) | S | Stivali (1 → 3) |
 | [Set Fatalis](../armature/set-fatalis.md) | S | Torso (1 → 2) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Guanti (1) |

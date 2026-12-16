@@ -25,10 +25,15 @@ Le note delle ultime versioni del bot, dalla più recente.
 ### Abilità
 
 - Nuove **Schivata critica**, **Evasione potente**, **Evasione assoluta**
-- Rivisti Compensazione, Incessante, Attacco forte, Furia, Rajang, Fatalis
-- **Affinità negativa**: può fare un **colpo debole** (x0,8)
-- **Concentrazione** e **Carica su** (x1,1) per Spadone e Martello; **Punto debole** al massimo solo su mostro reciso o con la testa rotta
-- **Peso piuma** +20% per slot vuoto; rimosso l'olio resistenza dal manichino
+- Rivisti i valori di quasi tutte le abilità ed essenze: **Attacco forte**, Concentrazione, Carica su, Amicizia, Recupero, Stamina su...
+- **Affinità negativa**: **colpo debole** (x0,8)
+- Rimosso l'olio resistenza
+
+### Armature
+
+- I set dei mostri piccoli hanno ora **5 pezzi**
+- Set più diversi tra loro, meno abilità ripetute
+- Set 96-100 più deboli ai gradi I e II
 
 ### Oggetti
 

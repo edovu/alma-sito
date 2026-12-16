@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | con critico negativo: probabilità 30/30/50% di critico garantito con moltiplicatore +0,9 |
-| 2 | con critico negativo: probabilità 30/30/50% di critico garantito con moltiplicatore +1,4 |
-| 3 | con critico negativo: probabilità 30/30/50% di critico garantito con moltiplicatore +1,4 |
+| 1 | con affinità negativa: probabilità 20/30/50% di critico garantito con moltiplicatore +0,9 |
+| 2 | con affinità negativa: probabilità 20/30/50% di critico garantito con moltiplicatore +1,1 |
+| 3 | con affinità negativa: probabilità 20/30/50% di critico garantito con moltiplicatore +1,4 |
 
 ## Dove si trova
 

@@ -9,7 +9,7 @@
 | Categoria | [Condizionale](index.md#condizionale) |
 | Livello massimo | 2 |
 | Armi | tutte |
-| Si trova su | gemme, abilità combinate |
+| Si trova su | armature, gemme, abilità combinate |
 
 </div>
 
@@ -23,6 +23,18 @@
 | 2 | dopo una schivata (Evasione o Arco), l'attacco successivo fa +10% di danno |
 
 ## Dove si trova
+
+### Pezzi di armatura
+
+| Armatura | Rango | Pezzi (punti dal T1 al T5) |
+|---|---|---|
+| [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Torso (2) |
+| [Set Basarios](../armature/set-basarios.md) | C | Torso (2) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Cinta (1 → 2) |
+| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Guanti (1 → 2) |
+| [Set Mizutsune](../armature/set-mizutsune.md) | B | Guanti (1 → 2) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Cinta (1 → 2) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Guanti (1 → 2) |
 
 ### Gemme
 

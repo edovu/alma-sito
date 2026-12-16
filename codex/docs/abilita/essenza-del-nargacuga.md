@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | chance di critico +5 e moltiplicatore critico +0.05/0.10/0.20 |
-| 2 | chance di critico +15 e moltiplicatore critico +0.05/0.10/0.20 |
-| 3 | chance di critico +30 e moltiplicatore critico +0.05/0.10/0.20 |
+| 1 | chance di critico +5 e moltiplicatore critico +0,10/0,20/0,30 |
+| 2 | chance di critico +15 e moltiplicatore critico +0,10/0,20/0,30 |
+| 3 | chance di critico +30 e moltiplicatore critico +0,10/0,20/0,30 |
 
 ## Dove si trova
 

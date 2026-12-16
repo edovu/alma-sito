@@ -11,7 +11,7 @@
 | Vita al ciclo 1 | 338 |
 | Materiali | Scaglia<br>Pelle<br>Sacca velenosa |
 | Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Pezzi Ioprey](../armature/pezzi-ioprey.md) |
+| Armatura | [Set Ioprey](../armature/set-ioprey.md) |
 
 </div>
 
@@ -27,7 +27,7 @@ Il **Ioprey** Ã¨ il mostro di **grado 11** su 100 della caccia. Al primo ciclo Ã
 
 ## Armature
 
-[Pezzi Ioprey](../armature/pezzi-ioprey.md)
+[Set Ioprey](../armature/set-ioprey.md)
 
 ## Statistiche per ciclo
 

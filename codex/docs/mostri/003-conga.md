@@ -11,7 +11,7 @@
 | Vita al ciclo 1 | 176 |
 | Materiali | Pelliccia<br>Artiglio<br>Sacca di gas |
 | Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Pezzi Conga](../armature/pezzi-conga.md) |
+| Armatura | [Set Conga](../armature/set-conga.md) |
 
 </div>
 
@@ -31,7 +31,7 @@ Il **Conga** è il mostro di **grado 3** su 100 della caccia. Al primo ciclo è 
 
 ## Armature
 
-[Pezzi Conga](../armature/pezzi-conga.md)
+[Set Conga](../armature/set-conga.md)
 
 ## Statistiche per ciclo
 

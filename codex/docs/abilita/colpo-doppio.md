@@ -29,16 +29,26 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Blango](../armature/set-blango.md) | D | Cinta (1 → 3) |
+| [Set Vespoid](../armature/set-vespoid.md) | D | Guanti (1 → 3) |
 | [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Torso (1 → 2) |
+| [Set Gobul](../armature/set-gobul.md) | C | Torso (1 → 2) |
+| [Set Basarios](../armature/set-basarios.md) | C | Elmo (1) |
+| [Set Rathalos](../armature/set-rathalos.md) | C | Torso (1) |
 | [Set Kirin](../armature/set-kirin.md) | C | Cinta (1 → 3) |
+| [Set Nargacuga](../armature/set-nargacuga.md) | B | Torso (1) |
 | [Set Astalos](../armature/set-astalos.md) | B | Cinta (2) |
 | [Set Mizutsune](../armature/set-mizutsune.md) | B | Stivali (1 → 2) |
 | [Set Barioth](../armature/set-barioth.md) | B | Torso (1) |
+| [Set Diablos](../armature/set-diablos.md) | B | Stivali (1 → 2) |
 | [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Elmo (1 → 2) |
 | [Set Zinogre](../armature/set-zinogre.md) | B | Guanti (2) |
+| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Cinta (1 → 3) |
+| [Set Uragaan](../armature/set-uragaan.md) | A | Cinta (1 → 2) |
 | [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Elmo (2) |
 | [Set Amatsu](../armature/set-amatsu.md) | A | Guanti (1 → 3) |
 | [Set Nakarkos](../armature/set-nakarkos.md) | S | Guanti (1) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Torso (1 → 3) |
 
 ### Gemme
 

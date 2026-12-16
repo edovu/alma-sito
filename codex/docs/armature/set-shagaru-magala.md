@@ -21,9 +21,9 @@
 !!! abstract "Essenza del Gore Magala"
     Si attiva indossando almeno 2 pezzi di questo set.
 
-    - **Livello 1** (2 pezzi): dopo un contrattacco che ti toglie più del 15% della vita, il tuo attacco successivo fa +10% danni
-    - **Livello 2** (3-4 pezzi): dopo un contrattacco che ti toglie più del 15% della vita, il tuo attacco successivo fa +20% danni
-    - **Livello 3** (5 pezzi): dopo un contrattacco che ti toglie più del 15% della vita, il tuo attacco successivo fa +35% danni
+    - **Livello 1** (2 pezzi): dopo un contrattacco che ti toglie più del 25% della vita, il tuo attacco successivo fa +10% danni
+    - **Livello 2** (3-4 pezzi): dopo un contrattacco che ti toglie più del 25% della vita, il tuo attacco successivo fa +15% danni
+    - **Livello 3** (5 pezzi): dopo un contrattacco che ti toglie più del 25% della vita, il tuo attacco successivo fa +25% danni
 
     [Dettagli dell'abilità](../abilita/essenza-del-gore-magala.md)
 

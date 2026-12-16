@@ -11,7 +11,7 @@
 | Vita al ciclo 1 | 223 |
 | Materiali | Pelliccia<br>Zanna<br>Artiglio gelido |
 | Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Pezzi Blango](../armature/pezzi-blango.md) |
+| Armatura | [Set Blango](../armature/set-blango.md) |
 
 </div>
 
@@ -27,7 +27,7 @@ Il **Blango** è il mostro di **grado 5** su 100 della caccia. Al primo ciclo è
 
 ## Armature
 
-[Pezzi Blango](../armature/pezzi-blango.md)
+[Set Blango](../armature/set-blango.md)
 
 ## Statistiche per ciclo
 

@@ -17,7 +17,7 @@
 
 **Set Gobul** è un'armatura di **rango C**, fatta con i materiali del [Gobul](../mostri/042-gobul.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Instancabile](../abilita/instancabile.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Fomentare](../abilita/fomentare.md) 1, [Maestro del Ko](../abilita/maestro-del-ko.md) 1, [Scherma](../abilita/scherma.md) 1, [Pazienza](../abilita/pazienza.md) 1, [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1, [Vita su](../abilita/vita-su.md) 1
+**Abilità con tutti i pezzi al T5:** [Colpo doppio](../abilita/colpo-doppio.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Fomentare](../abilita/fomentare.md) 1, [Maestro del Ko](../abilita/maestro-del-ko.md) 1, [Attacco perforante](../abilita/attacco-perforante.md) 1, [Pazienza](../abilita/pazienza.md) 1, [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1, [Vita su](../abilita/vita-su.md) 1
 
 ## Elmo Gobul
 
@@ -33,11 +33,11 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 48 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Gobul: Pelle ×10 | 1.890 |
-| T2 | 213 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Gobul: Pelle ×18<br>Gobul: Esca ×4 | 19.860 |
-| T3 | 330 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Gobul: Pelle ×49<br>Gobul: Esca ×20<br>Minerale di machalite ×16 | 60.410 |
-| T4 | 415 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Gobul: Pelle ×103<br>Gobul: Esca ×53<br>Gobul: Gemma ×10<br>Minerale di machalite ×35 | 99.970 |
-| T5 | 535 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Gobul: Pelle ×300<br>Gobul: Esca ×180<br>Gobul: Gemma ×40<br>Minerale di machalite ×120 | 217.490 |
+| T1 | 48 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 1 | Gobul: Pelle ×10 | 1.890 |
+| T2 | 213 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 1 | Gobul: Pelle ×18<br>Gobul: Esca ×4 | 19.860 |
+| T3 | 330 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | Gobul: Pelle ×49<br>Gobul: Esca ×20<br>Minerale di machalite ×16 | 60.410 |
+| T4 | 415 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | Gobul: Pelle ×103<br>Gobul: Esca ×53<br>Gobul: Gemma ×10<br>Minerale di machalite ×35 | 99.970 |
+| T5 | 535 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Attacco perforante](../abilita/attacco-perforante.md) 1 | Gobul: Pelle ×300<br>Gobul: Esca ×180<br>Gobul: Gemma ×40<br>Minerale di machalite ×120 | 217.490 |
 
 ## Bracciali Gobul
 

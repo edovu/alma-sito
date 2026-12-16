@@ -17,7 +17,7 @@
 
 **Set Brachydios** è un'armatura di **rango A**, fatta con i materiali del [Brachydios](../mostri/082-brachydios.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Scherma](../abilita/scherma.md) 3, [Instancabile](../abilita/instancabile.md) 2, [Difesa su](../abilita/difesa-su.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Stamina su](../abilita/stamina-su.md) 2, [Bonus critico](../abilita/bonus-critico.md) 2, [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1, [Lampo](../abilita/lampo.md) 1, [Vita su](../abilita/vita-su.md) 1, [Furia](../abilita/furia.md) 1
+**Abilità con tutti i pezzi al T5:** [Amicizia](../abilita/amicizia.md) 3, [Ripresa](../abilita/ripresa.md) 2, [Difesa su](../abilita/difesa-su.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Stamina su](../abilita/stamina-su.md) 2, [Bonus critico](../abilita/bonus-critico.md) 2, [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1, [Lampo](../abilita/lampo.md) 1, [Vita su](../abilita/vita-su.md) 1, [Furia](../abilita/furia.md) 1
 
 ## Elmo Brachydios
 
@@ -26,8 +26,8 @@
 | T1 | 86 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 1 | Brachydios: Scaglia ×10 | 4.630 |
 | T2 | 239 | 2 | [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1 | Brachydios: Scaglia ×18<br>Brachydios: Melma ×4 | 24.410 |
 | T3 | 350 | 2 | [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1 | Brachydios: Scaglia ×49<br>Brachydios: Melma ×20<br>Minerale di carbalite ×16 | 67.900 |
-| T4 | 429 | 2 | [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
-| T5 | 541 | 3 | [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Brachydios: Scaglia ×300<br>Brachydios: Melma ×180<br>Brachydios: Gemma ×40<br>Minerale di carbalite ×120 | 227.840 |
+| T4 | 429 | 2 | [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
+| T5 | 541 | 3 | [Re del Kickboxing](../abilita/re-del-kickboxing.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | Brachydios: Scaglia ×300<br>Brachydios: Melma ×180<br>Brachydios: Gemma ×40<br>Minerale di carbalite ×120 | 227.840 |
 
 ## Cotta Brachydios
 
@@ -53,11 +53,11 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 86 | 1 | [Scherma](../abilita/scherma.md) 1 | Brachydios: Scaglia ×10 | 4.630 |
-| T2 | 239 | 1 | [Scherma](../abilita/scherma.md) 2 | Brachydios: Scaglia ×18<br>Brachydios: Melma ×4 | 24.410 |
-| T3 | 350 | 1 | [Scherma](../abilita/scherma.md) 2 | Brachydios: Scaglia ×49<br>Brachydios: Melma ×20<br>Minerale di carbalite ×16 | 67.900 |
-| T4 | 429 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
-| T5 | 541 | 2 | [Scherma](../abilita/scherma.md) 3<br>[Vita su](../abilita/vita-su.md) 1 | Brachydios: Scaglia ×300<br>Brachydios: Melma ×180<br>Brachydios: Gemma ×40<br>Minerale di carbalite ×120 | 227.840 |
+| T1 | 86 | 1 | [Amicizia](../abilita/amicizia.md) 1 | Brachydios: Scaglia ×10 | 4.630 |
+| T2 | 239 | 1 | [Amicizia](../abilita/amicizia.md) 2 | Brachydios: Scaglia ×18<br>Brachydios: Melma ×4 | 24.410 |
+| T3 | 350 | 1 | [Amicizia](../abilita/amicizia.md) 2 | Brachydios: Scaglia ×49<br>Brachydios: Melma ×20<br>Minerale di carbalite ×16 | 67.900 |
+| T4 | 429 | 2 | [Amicizia](../abilita/amicizia.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
+| T5 | 541 | 2 | [Amicizia](../abilita/amicizia.md) 3<br>[Vita su](../abilita/vita-su.md) 1 | Brachydios: Scaglia ×300<br>Brachydios: Melma ×180<br>Brachydios: Gemma ×40<br>Minerale di carbalite ×120 | 227.840 |
 
 ## Schinieri Brachydios
 

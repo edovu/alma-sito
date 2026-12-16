@@ -11,7 +11,7 @@
 | Vita al ciclo 1 | 242 |
 | Materiali | Scaglia<br>Pelle<br>Artiglio |
 | Ticket | [Ticket mostri 1-20](../oggetti/gioielli-box-ticket.md#ticket-mostri) |
-| Armatura | [Pezzi Velociprey](../armature/pezzi-velociprey.md) |
+| Armatura | [Set Velociprey](../armature/set-velociprey.md) |
 
 </div>
 
@@ -31,7 +31,7 @@ Il **Velociprey** è il mostro di **grado 6** su 100 della caccia. Al primo cicl
 
 ## Armature
 
-[Pezzi Velociprey](../armature/pezzi-velociprey.md)
+[Set Velociprey](../armature/set-velociprey.md)
 
 ## Statistiche per ciclo
 

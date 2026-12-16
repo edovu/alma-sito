@@ -17,7 +17,7 @@
 
 **Set Astalos** è un'armatura di **rango B**, fatta con i materiali del [Astalos](../mostri/057-astalos.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Bonus critico](../abilita/bonus-critico.md) 3, [Incessante](../abilita/incessante.md) 3, [Stamina su](../abilita/stamina-su.md) 2, [Colpo doppio](../abilita/colpo-doppio.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Indebolito](../abilita/indebolito.md) 1, [Punto debole](../abilita/punto-debole.md) 1, [Instancabile](../abilita/instancabile.md) 1, [Lampo](../abilita/lampo.md) 1, [Scherma](../abilita/scherma.md) 1
+**Abilità con tutti i pezzi al T5:** [Bonus critico](../abilita/bonus-critico.md) 3, [Incessante](../abilita/incessante.md) 3, [Stamina su](../abilita/stamina-su.md) 2, [Colpo doppio](../abilita/colpo-doppio.md) 2, [Attacco perforante](../abilita/attacco-perforante.md) 2, [Indebolito](../abilita/indebolito.md) 1, [Punto debole](../abilita/punto-debole.md) 1, [Instancabile](../abilita/instancabile.md) 1, [Lampo](../abilita/lampo.md) 1, [Scherma](../abilita/scherma.md) 1
 
 ## Elmo Astalos
 
@@ -63,11 +63,11 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 63 | — | [Attacco su](../abilita/attacco-su.md) 1 | Astalos: Scaglia ×10 | 2.850 |
-| T2 | 223 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Astalos: Scaglia ×18<br>Astalos: Membrana ×4 | 21.540 |
-| T3 | 338 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Astalos: Scaglia ×49<br>Astalos: Membrana ×20<br>Minerale di dragonite ×16 | 63.190 |
-| T4 | 420 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Astalos: Scaglia ×103<br>Astalos: Membrana ×53<br>Astalos: Gemma ×10<br>Minerale di dragonite ×35 | 103.130 |
-| T5 | 538 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Astalos: Scaglia ×300<br>Astalos: Membrana ×180<br>Astalos: Gemma ×40<br>Minerale di dragonite ×120 | 221.360 |
+| T1 | 63 | — | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Astalos: Scaglia ×10 | 2.850 |
+| T2 | 223 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Astalos: Scaglia ×18<br>Astalos: Membrana ×4 | 21.540 |
+| T3 | 338 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Astalos: Scaglia ×49<br>Astalos: Membrana ×20<br>Minerale di dragonite ×16 | 63.190 |
+| T4 | 420 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Astalos: Scaglia ×103<br>Astalos: Membrana ×53<br>Astalos: Gemma ×10<br>Minerale di dragonite ×35 | 103.130 |
+| T5 | 538 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Astalos: Scaglia ×300<br>Astalos: Membrana ×180<br>Astalos: Gemma ×40<br>Minerale di dragonite ×120 | 221.360 |
 
 ## Vedi anche
 

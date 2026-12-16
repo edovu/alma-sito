@@ -21,11 +21,11 @@
 !!! abstract "Essenza del Glavenus"
     Si attiva indossando almeno 2 pezzi di questo set.
 
-    Potenzia Attacco perforante: +1 livello (2 pezzi) / +1 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2.
+    Potenzia Attacco perforante: +1 livello (2 pezzi) / +2 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2; dà anche perforazione +0,1 e danno ×1,05.
 
     [Dettagli dell'abilità](../abilita/essenza-del-glavenus.md)
 
-**Abilità con tutti i pezzi al T5:** [Attacco su](../abilita/attacco-su.md) 3, [Status up](../abilita/status-up.md) 2, [Indebolito](../abilita/indebolito.md) 2, [Occhio critico](../abilita/occhio-critico.md) 2, [Punto debole](../abilita/punto-debole.md) 2, [Oscurità](../abilita/oscurita.md) 1, [Bonus critico](../abilita/bonus-critico.md) 1, [Lupo solitario](../abilita/lupo-solitario.md) 1, [Scherma](../abilita/scherma.md) 1, [Instancabile](../abilita/instancabile.md) 1
+**Abilità con tutti i pezzi al T5:** [Attacco su](../abilita/attacco-su.md) 3, [Status up](../abilita/status-up.md) 2, [Indebolito](../abilita/indebolito.md) 2, [Opportunista](../abilita/opportunista.md) 2, [Punto debole](../abilita/punto-debole.md) 2, [Oscurità](../abilita/oscurita.md) 1, [Bonus critico](../abilita/bonus-critico.md) 1, [Lupo solitario](../abilita/lupo-solitario.md) 1, [Pazienza](../abilita/pazienza.md) 1, [Instancabile](../abilita/instancabile.md) 1
 
 ## Elmo Glavenus
 
@@ -51,11 +51,11 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 64 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Glavenus: Scaglia ×10 | 2.980 |
-| T2 | 224 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Glavenus: Scaglia ×18<br>Glavenus: Coda ×4 | 21.760 |
-| T3 | 339 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Glavenus: Scaglia ×49<br>Glavenus: Coda ×20<br>Minerale di dragonite ×16 | 63.570 |
-| T4 | 421 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Glavenus: Scaglia ×103<br>Glavenus: Coda ×53<br>Glavenus: Gemma ×10<br>Minerale di dragonite ×35 | 103.560 |
-| T5 | 538 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Glavenus: Scaglia ×300<br>Glavenus: Coda ×180<br>Glavenus: Gemma ×40<br>Minerale di dragonite ×120 | 221.870 |
+| T1 | 64 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Glavenus: Scaglia ×10 | 2.980 |
+| T2 | 224 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Glavenus: Scaglia ×18<br>Glavenus: Coda ×4 | 21.760 |
+| T3 | 339 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Glavenus: Scaglia ×49<br>Glavenus: Coda ×20<br>Minerale di dragonite ×16 | 63.570 |
+| T4 | 421 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Glavenus: Scaglia ×103<br>Glavenus: Coda ×53<br>Glavenus: Gemma ×10<br>Minerale di dragonite ×35 | 103.560 |
+| T5 | 538 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Glavenus: Scaglia ×300<br>Glavenus: Coda ×180<br>Glavenus: Gemma ×40<br>Minerale di dragonite ×120 | 221.870 |
 
 ## Spira Glavenus
 
@@ -65,7 +65,7 @@
 | T2 | 224 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Glavenus: Scaglia ×18<br>Glavenus: Coda ×4 | 21.760 |
 | T3 | 339 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Glavenus: Scaglia ×49<br>Glavenus: Coda ×20<br>Minerale di dragonite ×16 | 63.570 |
 | T4 | 421 | 1 | [Attacco su](../abilita/attacco-su.md) 3 | Glavenus: Scaglia ×103<br>Glavenus: Coda ×53<br>Glavenus: Gemma ×10<br>Minerale di dragonite ×35 | 103.560 |
-| T5 | 538 | 2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Scherma](../abilita/scherma.md) 1 | Glavenus: Scaglia ×300<br>Glavenus: Coda ×180<br>Glavenus: Gemma ×40<br>Minerale di dragonite ×120 | 221.870 |
+| T5 | 538 | 2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Pazienza](../abilita/pazienza.md) 1 | Glavenus: Scaglia ×300<br>Glavenus: Coda ×180<br>Glavenus: Gemma ×40<br>Minerale di dragonite ×120 | 221.870 |
 
 ## Schinieri Glavenus
 

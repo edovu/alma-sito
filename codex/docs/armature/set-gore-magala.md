@@ -21,13 +21,13 @@
 !!! abstract "Essenza del Gore Magala"
     Si attiva indossando almeno 2 pezzi di questo set.
 
-    - **Livello 1** (2 pezzi): dopo un contrattacco che ti toglie più del 15% della vita, il tuo attacco successivo fa +10% danni
-    - **Livello 2** (3-4 pezzi): dopo un contrattacco che ti toglie più del 15% della vita, il tuo attacco successivo fa +20% danni
-    - **Livello 3** (5 pezzi): dopo un contrattacco che ti toglie più del 15% della vita, il tuo attacco successivo fa +35% danni
+    - **Livello 1** (2 pezzi): dopo un contrattacco che ti toglie più del 25% della vita, il tuo attacco successivo fa +10% danni
+    - **Livello 2** (3-4 pezzi): dopo un contrattacco che ti toglie più del 25% della vita, il tuo attacco successivo fa +15% danni
+    - **Livello 3** (5 pezzi): dopo un contrattacco che ti toglie più del 25% della vita, il tuo attacco successivo fa +25% danni
 
     [Dettagli dell'abilità](../abilita/essenza-del-gore-magala.md)
 
-**Abilità con tutti i pezzi al T5:** [Adrenalina](../abilita/adrenalina.md) 3, [Indebolito](../abilita/indebolito.md) 2, [Guardia](../abilita/guardia.md) 2, [Vita su](../abilita/vita-su.md) 2, [Punto debole](../abilita/punto-debole.md) 2, [Scherma](../abilita/scherma.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Occhio critico](../abilita/occhio-critico.md) 1, [Furia](../abilita/furia.md) 1, [Oscurità](../abilita/oscurita.md) 1
+**Abilità con tutti i pezzi al T5:** [Adrenalina](../abilita/adrenalina.md) 3, [Indebolito](../abilita/indebolito.md) 2, [Guardia](../abilita/guardia.md) 2, [Vita su](../abilita/vita-su.md) 2, [Punto debole](../abilita/punto-debole.md) 2, [Scherma](../abilita/scherma.md) 2, [Amicizia](../abilita/amicizia.md) 2, [Occhio critico](../abilita/occhio-critico.md) 1, [Furia](../abilita/furia.md) 1, [Oscurità](../abilita/oscurita.md) 1
 
 ## Elmo Gore Magala
 
@@ -77,7 +77,7 @@
 | T2 | 234 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Gore Magala: Scaglia ×18<br>Gore Magala: Corno ×4 | 23.480 |
 | T3 | 346 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Gore Magala: Scaglia ×49<br>Gore Magala: Corno ×20<br>Minerale di carbalite ×16 | 66.390 |
 | T4 | 426 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | Gore Magala: Scaglia ×103<br>Gore Magala: Corno ×53<br>Gore Magala: Gemma ×10<br>Minerale di carbalite ×35 | 106.750 |
-| T5 | 540 | 2 | [Oscurità](../abilita/oscurita.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Gore Magala: Scaglia ×300<br>Gore Magala: Corno ×180<br>Gore Magala: Gemma ×40<br>Minerale di carbalite ×120 | 225.760 |
+| T5 | 540 | 2 | [Oscurità](../abilita/oscurita.md) 1<br>[Amicizia](../abilita/amicizia.md) 2 | Gore Magala: Scaglia ×300<br>Gore Magala: Corno ×180<br>Gore Magala: Gemma ×40<br>Minerale di carbalite ×120 | 225.760 |
 
 ## Vedi anche
 
