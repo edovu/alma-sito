@@ -854,7 +854,7 @@ function render(note){
   $('atkBig').textContent=t.atk;
   if(FD){const S=t.sim;
     $('atkBrk').innerHTML=S.passi.map(([n,v])=>`${n} <b>${v}</b>`).join(' → ')+` · arma <b>×${S.wa}</b>`;
-    $('critBrk').innerHTML=S.conv?'Conversione critica: niente critici, danno <b>×'+(1+Math.max(0,S.prob)/200).toFixed(2)+'</b>':`Affinità arma <b>${t.w?t.w.aff:0}%</b> + abilità <b>${t.crit-(t.w?t.w.aff:0)}%</b> · `+(S.feeble?`affinità negativa: <b>${S.pr}%</b> di colpo debole <b>×0,8</b>`:`moltiplicatore critico <b>×${S.cm}</b>`);
+    $('critBrk').innerHTML=S.conv?'Conversione critica: niente critici, danno <b>×'+(1+Math.max(0,S.prob)/100).toFixed(2)+'</b>':`Affinità arma <b>${t.w?t.w.aff:0}%</b> + abilità <b>${t.crit-(t.w?t.w.aff:0)}%</b> · `+(S.feeble?`affinità negativa: <b>${S.pr}%</b> di colpo debole <b>×0,8</b>`:`moltiplicatore critico <b>×${S.cm}</b>`);
     $('critV').textContent=(S.conv?0:t.crit)+'%';
     $('modV').textContent='×'+S.mod.toFixed(2).replace(/0$/,'')+(S.modMax>S.mod?' – ×'+S.modMax.toFixed(2).replace(/0$/,''):'');$('modV').title=S.nota||'';
     $('effV').textContent=S.normal;$('critHit').textContent=S.critHit;$('critHit').previousElementSibling.textContent=S.feeble?'Colpo debole':'Colpo critico';

@@ -17,6 +17,10 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 - I materiali dei mostri danno sempre **almeno 1** pezzo: la quantità va da **1** al massimo, che cresce con il ciclo come prima
 
+### Correzioni
+
+- La terza abilità dei pezzi d'armatura appariva con **-** (es. Compensazione -1) ma è sempre stata un bonus: ora si vede **+1**
+
 ## Versione 0.11
 
 ### Caccia
