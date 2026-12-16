@@ -62,7 +62,7 @@
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Torso (1 → 3) |
 | [Set Fatalis](../armature/set-fatalis.md) | S | Stivali (1 → 2) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Elmo (1 → 3) |
-| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Torso (1 → 2) |
+| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Torso (2) |
 
 ### Gemme
 

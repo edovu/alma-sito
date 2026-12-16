@@ -64,7 +64,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 87 | 1 | [Stamina su](../abilita/stamina-su.md) 1 | Yama Tsukami: Tentacolo ×10 | 4.710 |
-| T2 | 240 | 1 | [Stamina su](../abilita/stamina-su.md) 1 | Yama Tsukami: Tentacolo ×18<br>Yama Tsukami: Radice ×4 | 24.530 |
+| T2 | 240 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | Yama Tsukami: Tentacolo ×18<br>Yama Tsukami: Radice ×4 | 24.530 |
 | T3 | 350 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Adrenalina](../abilita/adrenalina.md) 1 | Yama Tsukami: Tentacolo ×49<br>Yama Tsukami: Radice ×20<br>Minerale di carbalite ×16 | 68.090 |
 | T4 | 450 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Adrenalina](../abilita/adrenalina.md) 1 | Yama Tsukami: Tentacolo ×103<br>Yama Tsukami: Radice ×53<br>Yama Tsukami: Gemma ×10<br>Minerale di carbalite ×35 | 108.680 |
 | T5 | 569 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Adrenalina](../abilita/adrenalina.md) 2 | Yama Tsukami: Tentacolo ×300<br>Yama Tsukami: Radice ×180<br>Yama Tsukami: Gemma ×40<br>Minerale di carbalite ×120 | 228.100 |

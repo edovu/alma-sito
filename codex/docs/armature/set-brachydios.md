@@ -44,9 +44,9 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 86 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Brachydios: Scaglia ×10 | 4.630 |
-| T2 | 239 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Brachydios: Scaglia ×18<br>Brachydios: Melma ×4 | 24.410 |
-| T3 | 350 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Brachydios: Scaglia ×49<br>Brachydios: Melma ×20<br>Minerale di carbalite ×16 | 67.900 |
-| T4 | 450 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
+| T2 | 239 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Brachydios: Scaglia ×18<br>Brachydios: Melma ×4 | 24.410 |
+| T3 | 350 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Brachydios: Scaglia ×49<br>Brachydios: Melma ×20<br>Minerale di carbalite ×16 | 67.900 |
+| T4 | 450 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Brachydios: Scaglia ×103<br>Brachydios: Melma ×53<br>Brachydios: Gemma ×10<br>Minerale di carbalite ×35 | 108.460 |
 | T5 | 568 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | Brachydios: Scaglia ×300<br>Brachydios: Melma ×180<br>Brachydios: Gemma ×40<br>Minerale di carbalite ×120 | 227.840 |
 
 ## Spira Brachydios

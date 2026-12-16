@@ -55,8 +55,8 @@
 |---|---|---|---|---|---|
 | T1 | 80 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Diablos nera: Guscio ×10 | 4.180 |
 | T2 | 236 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Diablos nera: Guscio ×18<br>Diablos nera: Corno ×4 | 23.710 |
-| T3 | 347 | 2 | [Furia](../abilita/furia.md) 1<br>[Opportunista](../abilita/opportunista.md) 1 | Diablos nera: Guscio ×49<br>Diablos nera: Corno ×20<br>Minerale di carbalite ×16 | 66.760 |
-| T4 | 448 | 2 | [Opportunista](../abilita/opportunista.md) 3 | Diablos nera: Guscio ×103<br>Diablos nera: Corno ×53<br>Diablos nera: Gemma ×10<br>Minerale di carbalite ×35 | 107.180 |
+| T3 | 347 | 2 | [Furia](../abilita/furia.md) 1 | Diablos nera: Guscio ×49<br>Diablos nera: Corno ×20<br>Minerale di carbalite ×16 | 66.760 |
+| T4 | 448 | 2 | [Furia](../abilita/furia.md) 1 | Diablos nera: Guscio ×103<br>Diablos nera: Corno ×53<br>Diablos nera: Gemma ×10<br>Minerale di carbalite ×35 | 107.180 |
 | T5 | 568 | 3 | [Furia](../abilita/furia.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | Diablos nera: Guscio ×300<br>Diablos nera: Corno ×180<br>Diablos nera: Gemma ×40<br>Minerale di carbalite ×120 | 226.280 |
 
 ## Spira Diablos nera
@@ -74,7 +74,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 80 | 1 | [Scherma](../abilita/scherma.md) 1 | Diablos nera: Guscio ×10 | 4.180 |
-| T2 | 236 | 1 | [Scherma](../abilita/scherma.md) 1 | Diablos nera: Guscio ×18<br>Diablos nera: Corno ×4 | 23.710 |
+| T2 | 236 | 1 | [Scherma](../abilita/scherma.md) 2 | Diablos nera: Guscio ×18<br>Diablos nera: Corno ×4 | 23.710 |
 | T3 | 347 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Diablos nera: Guscio ×49<br>Diablos nera: Corno ×20<br>Minerale di carbalite ×16 | 66.760 |
 | T4 | 448 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Diablos nera: Guscio ×103<br>Diablos nera: Corno ×53<br>Diablos nera: Gemma ×10<br>Minerale di carbalite ×35 | 107.180 |
 | T5 | 568 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Instancabile](../abilita/instancabile.md) 2 | Diablos nera: Guscio ×300<br>Diablos nera: Corno ×180<br>Diablos nera: Gemma ×40<br>Minerale di carbalite ×120 | 226.280 |

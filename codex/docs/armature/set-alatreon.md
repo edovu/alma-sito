@@ -25,7 +25,7 @@
 
     [Dettagli dell'abilità](../abilita/essenza-dell-alatreon.md)
 
-**Abilità con tutti i pezzi al T5:** [Bonus critico](../abilita/bonus-critico.md) 3, [Instancabile](../abilita/instancabile.md) 2, [Furia](../abilita/furia.md) 2, [Lampo](../abilita/lampo.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Anormalità](../abilita/anormalita.md) 2, [Medicina](../abilita/medicina.md) 2, [Giocoliere](../abilita/giocoliere.md) 1, [Stamina su](../abilita/stamina-su.md) 1, [Scherma](../abilita/scherma.md) 1
+**Abilità con tutti i pezzi al T5:** [Bonus critico](../abilita/bonus-critico.md) 3, [Instancabile](../abilita/instancabile.md) 2, [Furia](../abilita/furia.md) 2, [Stamina su](../abilita/stamina-su.md) 2, [Lampo](../abilita/lampo.md) 2, [Lupo solitario](../abilita/lupo-solitario.md) 2, [Anormalità](../abilita/anormalita.md) 2, [Scherma](../abilita/scherma.md) 2, [Medicina](../abilita/medicina.md) 2, [Giocoliere](../abilita/giocoliere.md) 1
 
 ## Elmo Alatreon
 
@@ -45,7 +45,7 @@
 | T2 | 247 | 2 | [Furia](../abilita/furia.md) 1 | Alatreon: Scaglia ×18<br>Alatreon: Placca ×4 | 25.820 |
 | T3 | 355 | 3 | [Furia](../abilita/furia.md) 1 | Alatreon: Scaglia ×49<br>Alatreon: Placca ×20<br>Minerale di meldspar ×16 | 70.190 |
 | T4 | 455 | 3 | [Furia](../abilita/furia.md) 1<br>[Stamina su](../abilita/stamina-su.md) 2 | Alatreon: Scaglia ×103<br>Alatreon: Placca ×53<br>Alatreon: Gemma ×10<br>Minerale di meldspar ×35 | 111.050 |
-| T5 | 570 | 3 | [Furia](../abilita/furia.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | Alatreon: Scaglia ×300<br>Alatreon: Placca ×180<br>Alatreon: Gemma ×40<br>Minerale di meldspar ×120 | 230.970 |
+| T5 | 570 | 3 | [Furia](../abilita/furia.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | Alatreon: Scaglia ×300<br>Alatreon: Placca ×180<br>Alatreon: Gemma ×40<br>Minerale di meldspar ×120 | 230.970 |
 
 ## Bracciali Alatreon
 
@@ -65,7 +65,7 @@
 | T2 | 247 | 1 | [Status up](../abilita/status-up.md) 2 | Alatreon: Scaglia ×18<br>Alatreon: Placca ×4 | 25.820 |
 | T3 | 355 | 2 | [Status up](../abilita/status-up.md) 2 | Alatreon: Scaglia ×49<br>Alatreon: Placca ×20<br>Minerale di meldspar ×16 | 70.190 |
 | T4 | 455 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Scherma](../abilita/scherma.md) 2 | Alatreon: Scaglia ×103<br>Alatreon: Placca ×53<br>Alatreon: Gemma ×10<br>Minerale di meldspar ×35 | 111.050 |
-| T5 | 570 | 3 | [Anormalità](../abilita/anormalita.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Alatreon: Scaglia ×300<br>Alatreon: Placca ×180<br>Alatreon: Gemma ×40<br>Minerale di meldspar ×120 | 230.970 |
+| T5 | 570 | 3 | [Anormalità](../abilita/anormalita.md) 2<br>[Scherma](../abilita/scherma.md) 2 | Alatreon: Scaglia ×300<br>Alatreon: Placca ×180<br>Alatreon: Gemma ×40<br>Minerale di meldspar ×120 | 230.970 |
 
 ## Schinieri Alatreon
 

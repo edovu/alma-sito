@@ -55,7 +55,7 @@
 | [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Torso (1 → 3) |
 | [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Torso (1) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Torso (1 → 2) |
-| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Torso (1 → 3), Guanti (1 → 3) |
+| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Torso (1 → 3), Guanti (1 → 2) |
 | [Set Rajang](../armature/set-rajang.md) | A | Torso (1 → 2) |
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Elmo (1 → 2) |
 | [Set Deviljho](../armature/set-deviljho.md) | A | Guanti (1 → 2) |

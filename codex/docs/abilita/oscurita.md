@@ -32,7 +32,7 @@
 | [Set Seltas](../armature/set-seltas.md) | C | Stivali (1) |
 | [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Cinta (1) |
 | [Set Agnaktor](../armature/set-agnaktor.md) | B | Guanti (1) |
-| [Set Glavenus](../armature/set-glavenus.md) | B | Elmo (1), Stivali (1) |
+| [Set Glavenus](../armature/set-glavenus.md) | B | Elmo (1) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Stivali (1) |
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Torso (1) |
 | [Set Akantor](../armature/set-akantor.md) | A | Torso (1), Stivali (1) |

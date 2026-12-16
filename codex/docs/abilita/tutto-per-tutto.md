@@ -52,6 +52,7 @@ Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Barroth](../armature/set-barroth.md) | C | Elmo (1 → 2) |
 | [Set Teostra](../armature/set-teostra.md) | B | Cinta (1 → 3) |
 | [Set Lunastra](../armature/set-lunastra.md) | A | Elmo (1 → 3) |
 

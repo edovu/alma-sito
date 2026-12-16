@@ -25,7 +25,7 @@
 |---|---|---|---|---|---|
 | T1 | 70 | 1 | [Status up](../abilita/status-up.md) 1 | Chameleos: Pelle ×10 | 3.390 |
 | T2 | 228 | 1 | [Status up](../abilita/status-up.md) 2 | Chameleos: Pelle ×18<br>Chameleos: Coda ×4 | 22.450 |
-| T3 | 342 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Chameleos: Pelle ×49<br>Chameleos: Coda ×20<br>Minerale di dragonite ×16 | 64.690 |
+| T3 | 342 | 2 | [Anormalità](../abilita/anormalita.md) 1 | Chameleos: Pelle ×49<br>Chameleos: Coda ×20<br>Minerale di dragonite ×16 | 64.690 |
 | T4 | 444 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Chameleos: Pelle ×103<br>Chameleos: Coda ×53<br>Chameleos: Gemma ×10<br>Minerale di dragonite ×35 | 104.830 |
 | T5 | 566 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Chameleos: Pelle ×300<br>Chameleos: Coda ×180<br>Chameleos: Gemma ×40<br>Minerale di dragonite ×120 | 223.430 |
 
@@ -44,7 +44,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 70 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Chameleos: Pelle ×10 | 3.390 |
-| T2 | 228 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Chameleos: Pelle ×18<br>Chameleos: Coda ×4 | 22.450 |
+| T2 | 228 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Chameleos: Pelle ×18<br>Chameleos: Coda ×4 | 22.450 |
 | T3 | 342 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Chameleos: Pelle ×49<br>Chameleos: Coda ×20<br>Minerale di dragonite ×16 | 64.690 |
 | T4 | 444 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Chameleos: Pelle ×103<br>Chameleos: Coda ×53<br>Chameleos: Gemma ×10<br>Minerale di dragonite ×35 | 104.830 |
 | T5 | 566 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Chameleos: Pelle ×300<br>Chameleos: Coda ×180<br>Chameleos: Gemma ×40<br>Minerale di dragonite ×120 | 223.430 |
@@ -54,7 +54,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 70 | — | [Evasione potente](../abilita/evasione-potente.md) 1 | Chameleos: Pelle ×10 | 3.390 |
-| T2 | 228 | 1 | [Evasione potente](../abilita/evasione-potente.md) 1 | Chameleos: Pelle ×18<br>Chameleos: Coda ×4 | 22.450 |
+| T2 | 228 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2 | Chameleos: Pelle ×18<br>Chameleos: Coda ×4 | 22.450 |
 | T3 | 342 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | Chameleos: Pelle ×49<br>Chameleos: Coda ×20<br>Minerale di dragonite ×16 | 64.690 |
 | T4 | 444 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | Chameleos: Pelle ×103<br>Chameleos: Coda ×53<br>Chameleos: Gemma ×10<br>Minerale di dragonite ×35 | 104.830 |
 | T5 | 566 | 2 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | Chameleos: Pelle ×300<br>Chameleos: Coda ×180<br>Chameleos: Gemma ×40<br>Minerale di dragonite ×120 | 223.430 |

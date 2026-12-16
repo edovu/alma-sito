@@ -24,7 +24,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 71 | 1 | [Evasione](../abilita/evasione.md) 1 | Khezu rosso: Fluido ×10 | 3.460 |
-| T2 | 229 | 1 | [Evasione](../abilita/evasione.md) 1 | Khezu rosso: Fluido ×18<br>Khezu rosso: Pelle ×4 | 22.560 |
+| T2 | 229 | 1 | [Evasione](../abilita/evasione.md) 2 | Khezu rosso: Fluido ×18<br>Khezu rosso: Pelle ×4 | 22.560 |
 | T3 | 342 | 2 | [Evasione](../abilita/evasione.md) 2 | Khezu rosso: Fluido ×49<br>Khezu rosso: Pelle ×20<br>Minerale di dragonite ×16 | 64.880 |
 | T4 | 444 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Khezu rosso: Fluido ×103<br>Khezu rosso: Pelle ×53<br>Khezu rosso: Gemma ×10<br>Minerale di dragonite ×35 | 105.040 |
 | T5 | 566 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Khezu rosso: Fluido ×300<br>Khezu rosso: Pelle ×180<br>Khezu rosso: Gemma ×40<br>Minerale di dragonite ×120 | 223.680 |
@@ -44,9 +44,9 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 71 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Khezu rosso: Fluido ×10 | 3.460 |
-| T2 | 229 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Khezu rosso: Fluido ×18<br>Khezu rosso: Pelle ×4 | 22.560 |
-| T3 | 342 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Khezu rosso: Fluido ×49<br>Khezu rosso: Pelle ×20<br>Minerale di dragonite ×16 | 64.880 |
-| T4 | 444 | 2 | [Difesa su](../abilita/difesa-su.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Khezu rosso: Fluido ×103<br>Khezu rosso: Pelle ×53<br>Khezu rosso: Gemma ×10<br>Minerale di dragonite ×35 | 105.040 |
+| T2 | 229 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Khezu rosso: Fluido ×18<br>Khezu rosso: Pelle ×4 | 22.560 |
+| T3 | 342 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Khezu rosso: Fluido ×49<br>Khezu rosso: Pelle ×20<br>Minerale di dragonite ×16 | 64.880 |
+| T4 | 444 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Khezu rosso: Fluido ×103<br>Khezu rosso: Pelle ×53<br>Khezu rosso: Gemma ×10<br>Minerale di dragonite ×35 | 105.040 |
 | T5 | 566 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Khezu rosso: Fluido ×300<br>Khezu rosso: Pelle ×180<br>Khezu rosso: Gemma ×40<br>Minerale di dragonite ×120 | 223.680 |
 
 ## Spira Khezu rosso

@@ -61,7 +61,7 @@
 | [Set Amatsu](../armature/set-amatsu.md) | A | Torso (1 → 3) |
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Cinta (1 → 2) |
 | [Set Alatreon](../armature/set-alatreon.md) | S | Guanti (1 → 2) |
-| [Set Fatalis](../armature/set-fatalis.md) | S | Elmo (1 → 2) |
+| [Set Fatalis](../armature/set-fatalis.md) | S | Elmo (2) |
 
 ### Gemme
 

@@ -26,6 +26,8 @@ La scelta del materiale dei mostri è Lucky (tende verso il raro).
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Fortuna](../armature/set-fortuna.md) | D | Elmo (1) |
+| [Set Seltas](../armature/set-seltas.md) | C | Guanti (1) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Cinta (1) |
 | [Set Qurupeco](../armature/set-qurupeco.md) | C | Stivali (1) |
 
 

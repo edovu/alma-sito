@@ -29,6 +29,8 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Cephadrome](../armature/set-cephadrome.md) | C | Cinta (1) |
+| [Set Rathian](../armature/set-rathian.md) | C | Torso (1) |
 | [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Elmo (2 → 3) |
 | [Set Diablos nera](../armature/set-diablos-nera.md) | A | Cinta (2) |
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Stivali (2 → 3) |

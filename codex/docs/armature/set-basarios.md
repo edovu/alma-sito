@@ -24,7 +24,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 51 | — | [Recupero](../abilita/recupero.md) 1 | Basarios: Guscio ×10 | 2.080 |
-| T2 | 215 | 1 | [Recupero](../abilita/recupero.md) 1 | Basarios: Guscio ×18<br>Basarios: Carapace ×4 | 20.190 |
+| T2 | 215 | 1 | [Recupero](../abilita/recupero.md) 2 | Basarios: Guscio ×18<br>Basarios: Carapace ×4 | 20.190 |
 | T3 | 332 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Basarios: Guscio ×49<br>Basarios: Carapace ×20<br>Minerale di machalite ×16 | 60.970 |
 | T4 | 437 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Basarios: Guscio ×103<br>Basarios: Carapace ×53<br>Basarios: Gemma ×10<br>Minerale di machalite ×35 | 100.600 |
 | T5 | 563 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Basarios: Guscio ×300<br>Basarios: Carapace ×180<br>Basarios: Gemma ×40<br>Minerale di machalite ×120 | 218.260 |
@@ -35,8 +35,8 @@
 |---|---|---|---|---|---|
 | T1 | 51 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Basarios: Guscio ×10 | 2.080 |
 | T2 | 215 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Basarios: Guscio ×18<br>Basarios: Carapace ×4 | 20.190 |
-| T3 | 332 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | Basarios: Guscio ×49<br>Basarios: Carapace ×20<br>Minerale di machalite ×16 | 60.970 |
-| T4 | 437 | 2 | [Difesa su](../abilita/difesa-su.md) 3 | Basarios: Guscio ×103<br>Basarios: Carapace ×53<br>Basarios: Gemma ×10<br>Minerale di machalite ×35 | 100.600 |
+| T3 | 332 | 1 | [Fortezza](../abilita/fortezza.md) 1 | Basarios: Guscio ×49<br>Basarios: Carapace ×20<br>Minerale di machalite ×16 | 60.970 |
+| T4 | 437 | 2 | [Fortezza](../abilita/fortezza.md) 1 | Basarios: Guscio ×103<br>Basarios: Carapace ×53<br>Basarios: Gemma ×10<br>Minerale di machalite ×35 | 100.600 |
 | T5 | 563 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Evasione potente](../abilita/evasione-potente.md) 2 | Basarios: Guscio ×300<br>Basarios: Carapace ×180<br>Basarios: Gemma ×40<br>Minerale di machalite ×120 | 218.260 |
 
 ## Bracciali Basarios
@@ -64,7 +64,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 51 | — | [Evasione](../abilita/evasione.md) 1 | Basarios: Guscio ×10 | 2.080 |
-| T2 | 215 | — | [Evasione](../abilita/evasione.md) 1 | Basarios: Guscio ×18<br>Basarios: Carapace ×4 | 20.190 |
+| T2 | 215 | — | [Evasione](../abilita/evasione.md) 2 | Basarios: Guscio ×18<br>Basarios: Carapace ×4 | 20.190 |
 | T3 | 332 | 1 | [Evasione](../abilita/evasione.md) 2 | Basarios: Guscio ×49<br>Basarios: Carapace ×20<br>Minerale di machalite ×16 | 60.970 |
 | T4 | 437 | 1 | [Evasione](../abilita/evasione.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Basarios: Guscio ×103<br>Basarios: Carapace ×53<br>Basarios: Gemma ×10<br>Minerale di machalite ×35 | 100.600 |
 | T5 | 563 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Basarios: Guscio ×300<br>Basarios: Carapace ×180<br>Basarios: Gemma ×40<br>Minerale di machalite ×120 | 218.260 |

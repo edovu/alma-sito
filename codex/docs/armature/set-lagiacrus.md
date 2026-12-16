@@ -32,7 +32,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 67 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 1 | Lagiacrus: Scaglia ×10 | 3.180 |
-| T2 | 226 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 1 | Lagiacrus: Scaglia ×18<br>Lagiacrus: Artiglio ×4 | 22.100 |
+| T2 | 226 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | Lagiacrus: Scaglia ×18<br>Lagiacrus: Artiglio ×4 | 22.100 |
 | T3 | 340 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Lagiacrus: Scaglia ×49<br>Lagiacrus: Artiglio ×20<br>Minerale di dragonite ×16 | 64.130 |
 | T4 | 443 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Lagiacrus: Scaglia ×103<br>Lagiacrus: Artiglio ×53<br>Lagiacrus: Gemma ×10<br>Minerale di dragonite ×35 | 104.190 |
 | T5 | 566 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Lagiacrus: Scaglia ×300<br>Lagiacrus: Artiglio ×180<br>Lagiacrus: Gemma ×40<br>Minerale di dragonite ×120 | 222.650 |
@@ -53,7 +53,7 @@
 |---|---|---|---|---|---|
 | T1 | 67 | 1 | [Artiglieria](../abilita/artiglieria.md) 1 | Lagiacrus: Scaglia ×10 | 3.180 |
 | T2 | 226 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | Lagiacrus: Scaglia ×18<br>Lagiacrus: Artiglio ×4 | 22.100 |
-| T3 | 340 | 1 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Artiglieria](../abilita/artiglieria.md) 1 | Lagiacrus: Scaglia ×49<br>Lagiacrus: Artiglio ×20<br>Minerale di dragonite ×16 | 64.130 |
+| T3 | 340 | 1 | [Sovraccarico](../abilita/sovraccarico.md) 1 | Lagiacrus: Scaglia ×49<br>Lagiacrus: Artiglio ×20<br>Minerale di dragonite ×16 | 64.130 |
 | T4 | 443 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Lagiacrus: Scaglia ×103<br>Lagiacrus: Artiglio ×53<br>Lagiacrus: Gemma ×10<br>Minerale di dragonite ×35 | 104.190 |
 | T5 | 566 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | Lagiacrus: Scaglia ×300<br>Lagiacrus: Artiglio ×180<br>Lagiacrus: Gemma ×40<br>Minerale di dragonite ×120 | 222.650 |
 
@@ -72,7 +72,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 67 | — | [Ripresa](../abilita/ripresa.md) 1 | Lagiacrus: Scaglia ×10 | 3.180 |
-| T2 | 226 | 1 | [Ripresa](../abilita/ripresa.md) 1 | Lagiacrus: Scaglia ×18<br>Lagiacrus: Artiglio ×4 | 22.100 |
+| T2 | 226 | 1 | [Ripresa](../abilita/ripresa.md) 2 | Lagiacrus: Scaglia ×18<br>Lagiacrus: Artiglio ×4 | 22.100 |
 | T3 | 340 | 1 | [Ripresa](../abilita/ripresa.md) 2 | Lagiacrus: Scaglia ×49<br>Lagiacrus: Artiglio ×20<br>Minerale di dragonite ×16 | 64.130 |
 | T4 | 443 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Lagiacrus: Scaglia ×103<br>Lagiacrus: Artiglio ×53<br>Lagiacrus: Gemma ×10<br>Minerale di dragonite ×35 | 104.190 |
 | T5 | 566 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Lagiacrus: Scaglia ×300<br>Lagiacrus: Artiglio ×180<br>Lagiacrus: Gemma ×40<br>Minerale di dragonite ×120 | 222.650 |

@@ -31,7 +31,7 @@
 |---|---|---|
 | [Set Giaprey](../armature/set-giaprey.md) | D | Stivali (1 → 3) |
 | [Set Genprey](../armature/set-genprey.md) | D | Stivali (1 → 3) |
-| [Set Velociprey](../armature/set-velociprey.md) | D | Stivali (1 → 3) |
+| [Set Velociprey](../armature/set-velociprey.md) | D | Stivali (1 → 2) |
 | [Set Fortuna](../armature/set-fortuna.md) | D | Stivali (1) |
 | [Set Ioprey](../armature/set-ioprey.md) | D | Stivali (1 → 3) |
 | [Set Hornetaur](../armature/set-hornetaur.md) | D | Cinta (1 → 2) |
@@ -67,7 +67,7 @@
 | [Set Deviljho](../armature/set-deviljho.md) | A | Elmo (2) |
 | [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Cinta (1 → 3) |
 | [Set Lunastra](../armature/set-lunastra.md) | A | Guanti (1 → 2) |
-| [Set Ukanlos](../armature/set-ukanlos.md) | S | Guanti (1 → 2) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Guanti (2) |
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Torso (1 → 2) |
 | [Set Nakarkos](../armature/set-nakarkos.md) | S | Elmo (1 → 2) |
 

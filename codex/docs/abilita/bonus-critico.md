@@ -29,7 +29,7 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Ceanataur](../armature/set-ceanataur.md) | D | Guanti (1 → 3) |
+| [Set Ceanataur](../armature/set-ceanataur.md) | D | Guanti (1 → 2) |
 | [Set Velocidrome](../armature/set-velocidrome.md) | D | Guanti (1 → 2) |
 | [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Cinta (1 → 2) |
 | [Set Congalala](../armature/set-congalala.md) | C | Elmo (2) |
@@ -43,15 +43,15 @@
 | [Set Lavasioth](../armature/set-lavasioth.md) | C | Cinta (1) |
 | [Set Rathalos](../armature/set-rathalos.md) | C | Stivali (1 → 2) |
 | [Set Kirin](../armature/set-kirin.md) | C | Elmo (1 → 2) |
-| [Set Nargacuga](../armature/set-nargacuga.md) | B | Cinta (1 → 3) |
+| [Set Nargacuga](../armature/set-nargacuga.md) | B | Cinta (1 → 2) |
 | [Set Agnaktor](../armature/set-agnaktor.md) | B | Torso (1) |
 | [Set Teostra](../armature/set-teostra.md) | B | Elmo (1 → 3) |
-| [Set Astalos](../armature/set-astalos.md) | B | Torso (1 → 3) |
+| [Set Astalos](../armature/set-astalos.md) | B | Torso (1 → 2) |
 | [Set Glavenus](../armature/set-glavenus.md) | B | Torso (1) |
 | [Set Barioth](../armature/set-barioth.md) | B | Guanti (1 → 2) |
 | [Set Diablos](../armature/set-diablos.md) | B | Guanti (1 → 2) |
 | [Set Zinogre](../armature/set-zinogre.md) | B | Stivali (1) |
-| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Cinta (1 → 3) |
+| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Cinta (1 → 2) |
 | [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Torso (1) |
 | [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Stivali (1 → 2) |
 | [Set Seregios](../armature/set-seregios.md) | A | Elmo (1) |

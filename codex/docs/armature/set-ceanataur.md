@@ -17,7 +17,7 @@
 
 **Set Ceanataur** è un'armatura di **rango D**, fatta con i materiali del [Ceanataur](../mostri/013-ceanataur.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Opportunista](../abilita/opportunista.md) 3, [Difesa su](../abilita/difesa-su.md) 3, [Bonus critico](../abilita/bonus-critico.md) 3, [Scherma](../abilita/scherma.md) 3, [Punto debole](../abilita/punto-debole.md) 3
+**Abilità con tutti i pezzi al T5:** [Opportunista](../abilita/opportunista.md) 3, [Difesa su](../abilita/difesa-su.md) 3, [Scherma](../abilita/scherma.md) 3, [Punto debole](../abilita/punto-debole.md) 3, [Lampo](../abilita/lampo.md) 1
 
 ## Elmo Ceanataur
 
@@ -45,9 +45,9 @@
 |---|---|---|---|---|---|
 | T1 | 19 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Ceanataur: Corazza ×10 | 410 |
 | T2 | 192 | — | [Bonus critico](../abilita/bonus-critico.md) 2 | Ceanataur: Corazza ×18<br>Ceanataur: Zampa ×4 | 16.720 |
-| T3 | 316 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Ceanataur: Corazza ×49<br>Ceanataur: Zampa ×20<br>Minerale di ferro ×16 | 55.130 |
-| T4 | 424 | 1 | [Bonus critico](../abilita/bonus-critico.md) 3 | Ceanataur: Corazza ×103<br>Ceanataur: Zampa ×53<br>Ceanataur: Artiglio ×10<br>Minerale di ferro ×35 | 93.920 |
-| T5 | 558 | 1 | [Bonus critico](../abilita/bonus-critico.md) 3 | Ceanataur: Corazza ×300<br>Ceanataur: Zampa ×180<br>Ceanataur: Artiglio ×40<br>Minerale di ferro ×120 | 210.070 |
+| T3 | 316 | 1 | [Lampo](../abilita/lampo.md) 1 | Ceanataur: Corazza ×49<br>Ceanataur: Zampa ×20<br>Minerale di ferro ×16 | 55.130 |
+| T4 | 424 | 1 | [Lampo](../abilita/lampo.md) 1 | Ceanataur: Corazza ×103<br>Ceanataur: Zampa ×53<br>Ceanataur: Artiglio ×10<br>Minerale di ferro ×35 | 93.920 |
+| T5 | 558 | 1 | [Lampo](../abilita/lampo.md) 1 | Ceanataur: Corazza ×300<br>Ceanataur: Zampa ×180<br>Ceanataur: Artiglio ×40<br>Minerale di ferro ×120 | 210.070 |
 
 ## Spira Ceanataur
 

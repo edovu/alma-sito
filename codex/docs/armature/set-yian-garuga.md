@@ -27,7 +27,7 @@
 
     [Dettagli dell'abilità](../abilita/essenza-del-garuga.md)
 
-**Abilità con tutti i pezzi al T5:** [Opportunista](../abilita/opportunista.md) 3, [Medicina](../abilita/medicina.md) 2, [Indebolito](../abilita/indebolito.md) 2, [Status up](../abilita/status-up.md) 2, [Punto debole](../abilita/punto-debole.md) 2, [Lampo](../abilita/lampo.md) 1, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1, [Incessante](../abilita/incessante.md) 1, [Attacco su](../abilita/attacco-su.md) 1
+**Abilità con tutti i pezzi al T5:** [Opportunista](../abilita/opportunista.md) 3, [Medicina](../abilita/medicina.md) 2, [Indebolito](../abilita/indebolito.md) 2, [Status up](../abilita/status-up.md) 2, [Punto debole](../abilita/punto-debole.md) 2, [Lampo](../abilita/lampo.md) 1, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1, [Incessante](../abilita/incessante.md) 1, [Attacco su](../abilita/attacco-su.md) 1, [Compensazione](../abilita/compensazione.md) 1
 
 ## Elmo Yian Garuga
 
@@ -35,8 +35,8 @@
 |---|---|---|---|---|---|
 | T1 | 44 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Yian Garuga: Scaglia ×10 | 1.660 |
 | T2 | 210 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Yian Garuga: Scaglia ×18<br>Yian Garuga: Orecchio ×4 | 19.420 |
-| T3 | 328 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Yian Garuga: Scaglia ×49<br>Yian Garuga: Orecchio ×20<br>Minerale di machalite ×16 | 59.680 |
-| T4 | 434 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3 | Yian Garuga: Scaglia ×103<br>Yian Garuga: Orecchio ×53<br>Yian Garuga: Gemma ×10<br>Minerale di machalite ×35 | 99.130 |
+| T3 | 328 | 1 | [Lampo](../abilita/lampo.md) 1 | Yian Garuga: Scaglia ×49<br>Yian Garuga: Orecchio ×20<br>Minerale di machalite ×16 | 59.680 |
+| T4 | 434 | 2 | [Lampo](../abilita/lampo.md) 1 | Yian Garuga: Scaglia ×103<br>Yian Garuga: Orecchio ×53<br>Yian Garuga: Gemma ×10<br>Minerale di machalite ×35 | 99.130 |
 | T5 | 562 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Medicina](../abilita/medicina.md) 2 | Yian Garuga: Scaglia ×300<br>Yian Garuga: Orecchio ×180<br>Yian Garuga: Gemma ×40<br>Minerale di machalite ×120 | 216.470 |
 
 ## Cotta Yian Garuga
@@ -54,7 +54,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 44 | — | [Status up](../abilita/status-up.md) 1 | Yian Garuga: Scaglia ×10 | 1.660 |
-| T2 | 210 | 1 | [Status up](../abilita/status-up.md) 1 | Yian Garuga: Scaglia ×18<br>Yian Garuga: Orecchio ×4 | 19.420 |
+| T2 | 210 | 1 | [Status up](../abilita/status-up.md) 2 | Yian Garuga: Scaglia ×18<br>Yian Garuga: Orecchio ×4 | 19.420 |
 | T3 | 328 | 1 | [Status up](../abilita/status-up.md) 2 | Yian Garuga: Scaglia ×49<br>Yian Garuga: Orecchio ×20<br>Minerale di machalite ×16 | 59.680 |
 | T4 | 434 | 1 | [Status up](../abilita/status-up.md) 2<br>[Incessante](../abilita/incessante.md) 1 | Yian Garuga: Scaglia ×103<br>Yian Garuga: Orecchio ×53<br>Yian Garuga: Gemma ×10<br>Minerale di machalite ×35 | 99.130 |
 | T5 | 562 | 2 | [Status up](../abilita/status-up.md) 2<br>[Incessante](../abilita/incessante.md) 1 | Yian Garuga: Scaglia ×300<br>Yian Garuga: Orecchio ×180<br>Yian Garuga: Gemma ×40<br>Minerale di machalite ×120 | 216.470 |
@@ -64,7 +64,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 44 | — | [Punto debole](../abilita/punto-debole.md) 1 | Yian Garuga: Scaglia ×10 | 1.660 |
-| T2 | 210 | — | [Punto debole](../abilita/punto-debole.md) 1 | Yian Garuga: Scaglia ×18<br>Yian Garuga: Orecchio ×4 | 19.420 |
+| T2 | 210 | — | [Punto debole](../abilita/punto-debole.md) 2 | Yian Garuga: Scaglia ×18<br>Yian Garuga: Orecchio ×4 | 19.420 |
 | T3 | 328 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Yian Garuga: Scaglia ×49<br>Yian Garuga: Orecchio ×20<br>Minerale di machalite ×16 | 59.680 |
 | T4 | 434 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Yian Garuga: Scaglia ×103<br>Yian Garuga: Orecchio ×53<br>Yian Garuga: Gemma ×10<br>Minerale di machalite ×35 | 99.130 |
 | T5 | 562 | 1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | Yian Garuga: Scaglia ×300<br>Yian Garuga: Orecchio ×180<br>Yian Garuga: Gemma ×40<br>Minerale di machalite ×120 | 216.470 |
@@ -73,11 +73,11 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 44 | — | [Opportunista](../abilita/opportunista.md) 1 | Yian Garuga: Scaglia ×10 | 1.660 |
-| T2 | 210 | — | [Opportunista](../abilita/opportunista.md) 2 | Yian Garuga: Scaglia ×18<br>Yian Garuga: Orecchio ×4 | 19.420 |
-| T3 | 328 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Yian Garuga: Scaglia ×49<br>Yian Garuga: Orecchio ×20<br>Minerale di machalite ×16 | 59.680 |
-| T4 | 434 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Yian Garuga: Scaglia ×103<br>Yian Garuga: Orecchio ×53<br>Yian Garuga: Gemma ×10<br>Minerale di machalite ×35 | 99.130 |
-| T5 | 562 | 2 | [Opportunista](../abilita/opportunista.md) 3 | Yian Garuga: Scaglia ×300<br>Yian Garuga: Orecchio ×180<br>Yian Garuga: Gemma ×40<br>Minerale di machalite ×120 | 216.470 |
+| T1 | 44 | — | [Opportunista](../abilita/opportunista.md) 1<br>[Compensazione](../abilita/compensazione.md) 1 | Yian Garuga: Scaglia ×10 | 1.660 |
+| T2 | 210 | — | [Opportunista](../abilita/opportunista.md) 2<br>[Compensazione](../abilita/compensazione.md) 1 | Yian Garuga: Scaglia ×18<br>Yian Garuga: Orecchio ×4 | 19.420 |
+| T3 | 328 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Compensazione](../abilita/compensazione.md) 1 | Yian Garuga: Scaglia ×49<br>Yian Garuga: Orecchio ×20<br>Minerale di machalite ×16 | 59.680 |
+| T4 | 434 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Compensazione](../abilita/compensazione.md) 1 | Yian Garuga: Scaglia ×103<br>Yian Garuga: Orecchio ×53<br>Yian Garuga: Gemma ×10<br>Minerale di machalite ×35 | 99.130 |
+| T5 | 562 | 2 | [Opportunista](../abilita/opportunista.md) 3<br>[Compensazione](../abilita/compensazione.md) 1 | Yian Garuga: Scaglia ×300<br>Yian Garuga: Orecchio ×180<br>Yian Garuga: Gemma ×40<br>Minerale di machalite ×120 | 216.470 |
 
 ## Vedi anche
 

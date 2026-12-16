@@ -120,8 +120,8 @@ Ci sono **83 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 
 | Abilità | Livello max | Armi | Dove si trova |
 |---|---|---|---|
-| [Anima Blu](anima-blu.md) | 1 | tutte | set |
-| [Anima Rossa](anima-rossa.md) | 1 | tutte | set |
+| [Anima Blu](anima-blu.md) | 1 | tutte | armature, set |
+| [Anima Rossa](anima-rossa.md) | 1 | tutte | armature, set |
 | [Avidità](avidita.md) | 3 | tutte | set |
 | [Essenza del Deviljho](essenza-del-deviljho.md) | 3 | tutte | set, gemme |
 | [Essenza del Diablos](essenza-del-diablos.md) | 3 | tutte | set, gemme |

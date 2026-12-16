@@ -31,7 +31,7 @@
 |---|---|---|
 | [Set Bullfango](../armature/set-bullfango.md) | D | Cinta (1 → 3) |
 | [Set Conga](../armature/set-conga.md) | D | Torso (1 → 3) |
-| [Set Blango](../armature/set-blango.md) | D | Stivali (1 → 3) |
+| [Set Blango](../armature/set-blango.md) | D | Stivali (1 → 2) |
 | [Set Hermitaur](../armature/set-hermitaur.md) | D | Elmo (1 → 3) |
 | [Set Giadrome](../armature/set-giadrome.md) | D | Cinta (1 → 2) |
 | [Set Fortuna](../armature/set-fortuna.md) | D | Cinta (1) |
@@ -43,7 +43,7 @@
 | [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Torso (1) |
 | [Set Gypceros](../armature/set-gypceros.md) | C | Stivali (1) |
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Stivali (1 → 2) |
-| [Set Khezu](../armature/set-khezu.md) | C | Elmo (1 → 3) |
+| [Set Khezu](../armature/set-khezu.md) | C | Elmo (1 → 2) |
 | [Set Avidità](../armature/set-avidita.md) | C | Cinta (1) |
 | [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Torso (1) |
 | [Set Blangonga](../armature/set-blangonga.md) | C | Cinta (1) |
@@ -59,7 +59,7 @@
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Torso (1 → 2) |
 | [Set Gammoth](../armature/set-gammoth.md) | B | Stivali (1 → 3) |
 | [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Stivali (1) |
-| [Set Gravios](../armature/set-gravios.md) | B | Elmo (1 → 3) |
+| [Set Gravios](../armature/set-gravios.md) | B | Elmo (1 → 2) |
 | [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Cinta (1 → 2) |
 | [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Elmo (1 → 3) |
 | [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Cinta (1 → 2) |
@@ -77,8 +77,9 @@
 | [Set Ukanlos](../armature/set-ukanlos.md) | S | Elmo (1 → 3) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Stivali (1 → 2) |
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Guanti (1 → 2) |
+| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Cinta (1) |
 | [Set Nakarkos](../armature/set-nakarkos.md) | S | Stivali (1 → 2) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Elmo (2), Cinta (1) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Elmo (1), Cinta (1) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Cinta (1 → 2) |
 | [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Cinta (1 → 2) |
 

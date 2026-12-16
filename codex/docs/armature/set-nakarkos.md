@@ -53,7 +53,7 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 98 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Nakarkos: Osso ×10 | 5.720 |
+| T1 | 98 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Nakarkos: Osso ×10 | 5.720 |
 | T2 | 248 | 1 | [Oscurità](../abilita/oscurita.md) 1 | Nakarkos: Osso ×18<br>Nakarkos: Nucleo ×4 | 26.060 |
 | T3 | 356 | 2 | [Oscurità](../abilita/oscurita.md) 2 | Nakarkos: Osso ×49<br>Nakarkos: Nucleo ×20<br>Minerale di meldspar ×16 | 70.580 |
 | T4 | 455 | 2 | [Oscurità](../abilita/oscurita.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Nakarkos: Osso ×103<br>Nakarkos: Nucleo ×53<br>Nakarkos: Gemma ×10<br>Minerale di meldspar ×35 | 111.480 |

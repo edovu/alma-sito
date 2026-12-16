@@ -33,17 +33,17 @@
 |---|---|---|
 | [Set Conga](../armature/set-conga.md) | D | Stivali (1 → 3) |
 | [Set Cephalos](../armature/set-cephalos.md) | D | Torso (1 → 3) |
-| [Set Cephadrome](../armature/set-cephadrome.md) | C | Guanti (1 → 3) |
+| [Set Cephadrome](../armature/set-cephadrome.md) | C | Guanti (1 → 2) |
 | [Set Congalala](../armature/set-congalala.md) | C | Cinta (1 → 2) |
-| [Set Seltas](../armature/set-seltas.md) | C | Stivali (1 → 3) |
+| [Set Seltas](../armature/set-seltas.md) | C | Stivali (1 → 2) |
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Elmo (1 → 3) |
 | [Set Blangonga](../armature/set-blangonga.md) | C | Cinta (1 → 2) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Torso (1 → 3) |
 | [Set Gobul](../armature/set-gobul.md) | C | Torso (1) |
-| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Cinta (1 → 3), Stivali (1 → 2) |
+| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Cinta (1 → 2), Stivali (1 → 2) |
 | [Set Lavasioth](../armature/set-lavasioth.md) | C | Guanti (1 → 3) |
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Cinta (1 → 3) |
-| [Set Agnaktor](../armature/set-agnaktor.md) | B | Elmo (1 → 3), Guanti (1 → 3) |
+| [Set Agnaktor](../armature/set-agnaktor.md) | B | Elmo (1 → 3), Guanti (1 → 2) |
 | [Set Astalos](../armature/set-astalos.md) | B | Stivali (1 → 2) |
 | [Set Glavenus](../armature/set-glavenus.md) | B | Elmo (1 → 3) |
 | [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Cinta (1 → 2) |
@@ -54,7 +54,7 @@
 | [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Cinta (1 → 3) |
 | [Set Akantor](../armature/set-akantor.md) | A | Stivali (1 → 2) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Guanti (1 → 2) |
-| [Set Nakarkos](../armature/set-nakarkos.md) | S | Cinta (2) |
+| [Set Nakarkos](../armature/set-nakarkos.md) | S | Cinta (1) |
 
 ### Gemme
 

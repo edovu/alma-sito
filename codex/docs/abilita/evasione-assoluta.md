@@ -31,6 +31,7 @@
 |---|---|---|
 | [Set Velociprey](../armature/set-velociprey.md) | D | Stivali (1) |
 | [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Stivali (1) |
+| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Torso (1) |
 
 
 ## Vedi anche

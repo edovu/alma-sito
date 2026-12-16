@@ -53,7 +53,7 @@
 | [Set Akantor](../armature/set-akantor.md) | A | Elmo (2) |
 | [Set Lunastra](../armature/set-lunastra.md) | A | Guanti (1 → 2) |
 | [Set Ukanlos](../armature/set-ukanlos.md) | S | Stivali (2) |
-| [Set Alatreon](../armature/set-alatreon.md) | S | Torso (1 → 2) |
+| [Set Alatreon](../armature/set-alatreon.md) | S | Torso (2) |
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Stivali (2) |
 
 ### Gemme

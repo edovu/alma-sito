@@ -42,7 +42,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 74 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Rathalos azzurro: Scaglia ×10 | 3.670 |
-| T2 | 231 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Rathalos azzurro: Scaglia ×18<br>Rathalos azzurro: Corazza ×4 | 22.900 |
+| T2 | 231 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Rathalos azzurro: Scaglia ×18<br>Rathalos azzurro: Corazza ×4 | 22.900 |
 | T3 | 344 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | Rathalos azzurro: Scaglia ×49<br>Rathalos azzurro: Corazza ×20<br>Minerale di dragonite ×16 | 65.440 |
 | T4 | 445 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | Rathalos azzurro: Scaglia ×103<br>Rathalos azzurro: Corazza ×53<br>Rathalos azzurro: Gemma ×10<br>Minerale di dragonite ×35 | 105.680 |
 | T5 | 567 | 3 | [Punto debole](../abilita/punto-debole.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | Rathalos azzurro: Scaglia ×300<br>Rathalos azzurro: Corazza ×180<br>Rathalos azzurro: Gemma ×40<br>Minerale di dragonite ×120 | 224.460 |
@@ -52,7 +52,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 74 | 1 | [Scherma](../abilita/scherma.md) 1 | Rathalos azzurro: Scaglia ×10 | 3.670 |
-| T2 | 231 | 1 | [Scherma](../abilita/scherma.md) 1 | Rathalos azzurro: Scaglia ×18<br>Rathalos azzurro: Corazza ×4 | 22.900 |
+| T2 | 231 | 1 | [Scherma](../abilita/scherma.md) 2 | Rathalos azzurro: Scaglia ×18<br>Rathalos azzurro: Corazza ×4 | 22.900 |
 | T3 | 344 | 1 | [Scherma](../abilita/scherma.md) 2 | Rathalos azzurro: Scaglia ×49<br>Rathalos azzurro: Corazza ×20<br>Minerale di dragonite ×16 | 65.440 |
 | T4 | 445 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Rathalos azzurro: Scaglia ×103<br>Rathalos azzurro: Corazza ×53<br>Rathalos azzurro: Gemma ×10<br>Minerale di dragonite ×35 | 105.680 |
 | T5 | 567 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Rathalos azzurro: Scaglia ×300<br>Rathalos azzurro: Corazza ×180<br>Rathalos azzurro: Gemma ×40<br>Minerale di dragonite ×120 | 224.460 |
@@ -63,8 +63,8 @@
 |---|---|---|---|---|---|
 | T1 | 74 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Rathalos azzurro: Scaglia ×10 | 3.670 |
 | T2 | 231 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Rathalos azzurro: Scaglia ×18<br>Rathalos azzurro: Corazza ×4 | 22.900 |
-| T3 | 344 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Rathalos azzurro: Scaglia ×49<br>Rathalos azzurro: Corazza ×20<br>Minerale di dragonite ×16 | 65.440 |
-| T4 | 445 | 1 | [Bonus critico](../abilita/bonus-critico.md) 3 | Rathalos azzurro: Scaglia ×103<br>Rathalos azzurro: Corazza ×53<br>Rathalos azzurro: Gemma ×10<br>Minerale di dragonite ×35 | 105.680 |
+| T3 | 344 | 1 | [Lampo](../abilita/lampo.md) 1 | Rathalos azzurro: Scaglia ×49<br>Rathalos azzurro: Corazza ×20<br>Minerale di dragonite ×16 | 65.440 |
+| T4 | 445 | 1 | [Lampo](../abilita/lampo.md) 1 | Rathalos azzurro: Scaglia ×103<br>Rathalos azzurro: Corazza ×53<br>Rathalos azzurro: Gemma ×10<br>Minerale di dragonite ×35 | 105.680 |
 | T5 | 567 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Incessante](../abilita/incessante.md) 2 | Rathalos azzurro: Scaglia ×300<br>Rathalos azzurro: Corazza ×180<br>Rathalos azzurro: Gemma ×40<br>Minerale di dragonite ×120 | 224.460 |
 
 ## Schinieri Rathalos azzurro

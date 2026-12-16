@@ -24,7 +24,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 47 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Monoblos: Guscio ×10 | 1.830 |
-| T2 | 212 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Monoblos: Guscio ×18<br>Monoblos: Corno ×4 | 19.750 |
+| T2 | 212 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Monoblos: Guscio ×18<br>Monoblos: Corno ×4 | 19.750 |
 | T3 | 330 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Monoblos: Guscio ×49<br>Monoblos: Corno ×20<br>Minerale di machalite ×16 | 60.230 |
 | T4 | 435 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Amicizia](../abilita/amicizia.md) 1 | Monoblos: Guscio ×103<br>Monoblos: Corno ×53<br>Monoblos: Gemma ×10<br>Minerale di machalite ×35 | 99.760 |
 | T5 | 562 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Amicizia](../abilita/amicizia.md) 1 | Monoblos: Guscio ×300<br>Monoblos: Corno ×180<br>Monoblos: Gemma ×40<br>Minerale di machalite ×120 | 217.240 |
@@ -45,8 +45,8 @@
 |---|---|---|---|---|---|
 | T1 | 47 | — | [Concentrazione](../abilita/concentrazione.md) 1 | Monoblos: Guscio ×10 | 1.830 |
 | T2 | 212 | 1 | [Concentrazione](../abilita/concentrazione.md) 2 | Monoblos: Guscio ×18<br>Monoblos: Corno ×4 | 19.750 |
-| T3 | 330 | 1 | [Allenato](../abilita/allenato.md) 1<br>[Concentrazione](../abilita/concentrazione.md) 1 | Monoblos: Guscio ×49<br>Monoblos: Corno ×20<br>Minerale di machalite ×16 | 60.230 |
-| T4 | 435 | 1 | [Concentrazione](../abilita/concentrazione.md) 2 | Monoblos: Guscio ×103<br>Monoblos: Corno ×53<br>Monoblos: Gemma ×10<br>Minerale di machalite ×35 | 99.760 |
+| T3 | 330 | 1 | [Allenato](../abilita/allenato.md) 1 | Monoblos: Guscio ×49<br>Monoblos: Corno ×20<br>Minerale di machalite ×16 | 60.230 |
+| T4 | 435 | 1 | [Allenato](../abilita/allenato.md) 1 | Monoblos: Guscio ×103<br>Monoblos: Corno ×53<br>Monoblos: Gemma ×10<br>Minerale di machalite ×35 | 99.760 |
 | T5 | 562 | 2 | [Allenato](../abilita/allenato.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Monoblos: Guscio ×300<br>Monoblos: Corno ×180<br>Monoblos: Gemma ×40<br>Minerale di machalite ×120 | 217.240 |
 
 ## Spira Monoblos
@@ -64,7 +64,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 47 | — | [Status up](../abilita/status-up.md) 1 | Monoblos: Guscio ×10 | 1.830 |
-| T2 | 212 | — | [Status up](../abilita/status-up.md) 1 | Monoblos: Guscio ×18<br>Monoblos: Corno ×4 | 19.750 |
+| T2 | 212 | — | [Status up](../abilita/status-up.md) 2 | Monoblos: Guscio ×18<br>Monoblos: Corno ×4 | 19.750 |
 | T3 | 330 | 1 | [Status up](../abilita/status-up.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Monoblos: Guscio ×49<br>Monoblos: Corno ×20<br>Minerale di machalite ×16 | 60.230 |
 | T4 | 435 | 1 | [Status up](../abilita/status-up.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Monoblos: Guscio ×103<br>Monoblos: Corno ×53<br>Monoblos: Gemma ×10<br>Minerale di machalite ×35 | 99.760 |
 | T5 | 562 | 2 | [Status up](../abilita/status-up.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Monoblos: Guscio ×300<br>Monoblos: Corno ×180<br>Monoblos: Gemma ×40<br>Minerale di machalite ×120 | 217.240 |

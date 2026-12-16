@@ -43,7 +43,7 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 101 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Fatalis cremisi: Scaglia ×10 | 5.960 |
+| T1 | 101 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Fatalis cremisi: Scaglia ×10 | 5.960 |
 | T2 | 250 | 1 | [Furia](../abilita/furia.md) 1 | Fatalis cremisi: Scaglia ×18<br>Fatalis cremisi: Corno ×4 | 26.410 |
 | T3 | 357 | 3 | [Furia](../abilita/furia.md) 2 | Fatalis cremisi: Scaglia ×49<br>Fatalis cremisi: Corno ×20<br>Minerale di meldspar ×16 | 71.150 |
 | T4 | 456 | 3 | [Furia](../abilita/furia.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | Fatalis cremisi: Scaglia ×103<br>Fatalis cremisi: Corno ×53<br>Fatalis cremisi: Gemma ×10<br>Minerale di meldspar ×35 | 112.130 |
@@ -54,7 +54,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 101 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Fatalis cremisi: Scaglia ×10 | 5.960 |
-| T2 | 250 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Fatalis cremisi: Scaglia ×18<br>Fatalis cremisi: Corno ×4 | 26.410 |
+| T2 | 250 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Fatalis cremisi: Scaglia ×18<br>Fatalis cremisi: Corno ×4 | 26.410 |
 | T3 | 357 | 2 | [Lampo](../abilita/lampo.md) 1 | Fatalis cremisi: Scaglia ×49<br>Fatalis cremisi: Corno ×20<br>Minerale di meldspar ×16 | 71.150 |
 | T4 | 456 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Carica su](../abilita/carica-su.md) 1 | Fatalis cremisi: Scaglia ×103<br>Fatalis cremisi: Corno ×53<br>Fatalis cremisi: Gemma ×10<br>Minerale di meldspar ×35 | 112.130 |
 | T5 | 571 | 3 | [Lampo](../abilita/lampo.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | Fatalis cremisi: Scaglia ×300<br>Fatalis cremisi: Corno ×180<br>Fatalis cremisi: Gemma ×40<br>Minerale di meldspar ×120 | 232.270 |
@@ -73,7 +73,7 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 101 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Fatalis cremisi: Scaglia ×10 | 5.960 |
+| T1 | 101 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Fatalis cremisi: Scaglia ×10 | 5.960 |
 | T2 | 250 | 2 | [Attacco su](../abilita/attacco-su.md) 1 | Fatalis cremisi: Scaglia ×18<br>Fatalis cremisi: Corno ×4 | 26.410 |
 | T3 | 357 | 2 | [Attacco forte](../abilita/attacco-forte.md) 2 | Fatalis cremisi: Scaglia ×49<br>Fatalis cremisi: Corno ×20<br>Minerale di meldspar ×16 | 71.150 |
 | T4 | 456 | 2 | [Attacco forte](../abilita/attacco-forte.md) 3 | Fatalis cremisi: Scaglia ×103<br>Fatalis cremisi: Corno ×53<br>Fatalis cremisi: Gemma ×10<br>Minerale di meldspar ×35 | 112.130 |

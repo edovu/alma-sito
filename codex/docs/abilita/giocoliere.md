@@ -29,6 +29,7 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Stivali (1) |
 | [Set Barioth](../armature/set-barioth.md) | B | Elmo (1) |
 | [Set Alatreon](../armature/set-alatreon.md) | S | Elmo (1) |
 

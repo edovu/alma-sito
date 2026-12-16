@@ -52,7 +52,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 64 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Glavenus: Scaglia ×10 | 2.980 |
-| T2 | 224 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Glavenus: Scaglia ×18<br>Glavenus: Coda ×4 | 21.760 |
+| T2 | 224 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Glavenus: Scaglia ×18<br>Glavenus: Coda ×4 | 21.760 |
 | T3 | 339 | 1 | [Opportunista](../abilita/opportunista.md) 2 | Glavenus: Scaglia ×49<br>Glavenus: Coda ×20<br>Minerale di dragonite ×16 | 63.570 |
 | T4 | 442 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Glavenus: Scaglia ×103<br>Glavenus: Coda ×53<br>Glavenus: Gemma ×10<br>Minerale di dragonite ×35 | 103.560 |
 | T5 | 565 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Glavenus: Scaglia ×300<br>Glavenus: Coda ×180<br>Glavenus: Gemma ×40<br>Minerale di dragonite ×120 | 221.870 |
@@ -72,8 +72,8 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 64 | — | [Punto debole](../abilita/punto-debole.md) 1 | Glavenus: Scaglia ×10 | 2.980 |
-| T2 | 224 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Glavenus: Scaglia ×18<br>Glavenus: Coda ×4 | 21.760 |
-| T3 | 339 | 1 | [Oscurità](../abilita/oscurita.md) 1<br>[Punto debole](../abilita/punto-debole.md) 1<br>[Instancabile](../abilita/instancabile.md) 1 | Glavenus: Scaglia ×49<br>Glavenus: Coda ×20<br>Minerale di dragonite ×16 | 63.570 |
+| T2 | 224 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Glavenus: Scaglia ×18<br>Glavenus: Coda ×4 | 21.760 |
+| T3 | 339 | 1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Glavenus: Scaglia ×49<br>Glavenus: Coda ×20<br>Minerale di dragonite ×16 | 63.570 |
 | T4 | 442 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Glavenus: Scaglia ×103<br>Glavenus: Coda ×53<br>Glavenus: Gemma ×10<br>Minerale di dragonite ×35 | 103.560 |
 | T5 | 565 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Glavenus: Scaglia ×300<br>Glavenus: Coda ×180<br>Glavenus: Gemma ×40<br>Minerale di dragonite ×120 | 221.870 |
 

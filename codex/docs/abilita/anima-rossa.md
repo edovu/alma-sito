@@ -23,7 +23,13 @@
 
 ## Dove si trova
 
-**Essenza dei set:** [Set Rathian rosa](../armature/set-rathian-rosa.md) (2 pezzi = liv 1, 3-4 pezzi = liv 2, 5 pezzi = liv 3)
+**Essenza dei set:** [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md), [Set Rathian](../armature/set-rathian.md), [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md), [Set Rathian rosa](../armature/set-rathian-rosa.md) (basta 1 pezzo)
+
+### Pezzi di armatura
+
+| Armatura | Rango | Pezzi (punti dal T1 al T5) |
+|---|---|---|
+| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Elmo (1), Torso (1), Guanti (1), Cinta (1), Stivali (1) |
 
 
 ## Vedi anche

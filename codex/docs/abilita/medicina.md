@@ -30,13 +30,13 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Genprey](../armature/set-genprey.md) | D | Elmo (1 → 3) |
-| [Set Vespoid](../armature/set-vespoid.md) | D | Elmo (1 → 3) |
+| [Set Vespoid](../armature/set-vespoid.md) | D | Elmo (1 → 2) |
 | [Set Remobra](../armature/set-remobra.md) | D | Cinta (1 → 2) |
 | [Set Ioprey](../armature/set-ioprey.md) | D | Torso (1 → 3) |
 | [Set Gendrome](../armature/set-gendrome.md) | D | Stivali (1 → 2) |
 | [Set Insetto Tuono](../armature/set-insetto-tuono.md) | D | Guanti (1 → 2) |
 | [Set Iodrome](../armature/set-iodrome.md) | D | Elmo (1 → 2) |
-| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Cinta (1 → 3) |
+| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Cinta (1 → 2) |
 | [Set Gypceros](../armature/set-gypceros.md) | C | Cinta (2) |
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Guanti (1 → 2) |
 | [Set Qurupeco](../armature/set-qurupeco.md) | C | Torso (2) |

@@ -17,7 +17,7 @@
 
 **Set Hermitaur** è un'armatura di **rango D**, fatta con i materiali del [Hermitaur](../mostri/008-hermitaur.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Vita su](../abilita/vita-su.md) 3, [Difesa su](../abilita/difesa-su.md) 3, [Guardia](../abilita/guardia.md) 3, [Recupero](../abilita/recupero.md) 3, [Adrenalina](../abilita/adrenalina.md) 3
+**Abilità con tutti i pezzi al T5:** [Vita su](../abilita/vita-su.md) 3, [Guardia](../abilita/guardia.md) 3, [Recupero](../abilita/recupero.md) 3, [Adrenalina](../abilita/adrenalina.md) 3, [Fortezza](../abilita/fortezza.md) 1
 
 ## Elmo Hermitaur
 
@@ -35,9 +35,9 @@
 |---|---|---|---|---|---|
 | T1 | 9 | — | [Difesa su](../abilita/difesa-su.md) 1 | Hermitaur: Corazza ×10 | 230 |
 | T2 | 188 | — | [Difesa su](../abilita/difesa-su.md) 2 | Hermitaur: Corazza ×18<br>Hermitaur: Artiglio ×4 | 16.190 |
-| T3 | 313 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | Hermitaur: Corazza ×49<br>Hermitaur: Artiglio ×20<br>Minerale di ferro ×16 | 54.230 |
-| T4 | 422 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | Hermitaur: Corazza ×103<br>Hermitaur: Artiglio ×53<br>Hermitaur: Chela ×10<br>Minerale di ferro ×35 | 92.890 |
-| T5 | 556 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | Hermitaur: Corazza ×300<br>Hermitaur: Artiglio ×180<br>Hermitaur: Chela ×40<br>Minerale di ferro ×120 | 208.800 |
+| T3 | 313 | 1 | [Fortezza](../abilita/fortezza.md) 1 | Hermitaur: Corazza ×49<br>Hermitaur: Artiglio ×20<br>Minerale di ferro ×16 | 54.230 |
+| T4 | 422 | 1 | [Fortezza](../abilita/fortezza.md) 1 | Hermitaur: Corazza ×103<br>Hermitaur: Artiglio ×53<br>Hermitaur: Chela ×10<br>Minerale di ferro ×35 | 92.890 |
+| T5 | 556 | 1 | [Fortezza](../abilita/fortezza.md) 1 | Hermitaur: Corazza ×300<br>Hermitaur: Artiglio ×180<br>Hermitaur: Chela ×40<br>Minerale di ferro ×120 | 208.800 |
 
 ## Bracciali Hermitaur
 

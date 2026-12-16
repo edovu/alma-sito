@@ -45,7 +45,7 @@
 |---|---|---|---|---|---|
 | T1 | 78 | 1 | [Opportunista](../abilita/opportunista.md) 1 | Gore Magala: Scaglia ×10 | 4.040 |
 | T2 | 234 | 2 | [Opportunista](../abilita/opportunista.md) 2 | Gore Magala: Scaglia ×18<br>Gore Magala: Corno ×4 | 23.480 |
-| T3 | 346 | 2 | [Furia](../abilita/furia.md) 1<br>[Opportunista](../abilita/opportunista.md) 1 | Gore Magala: Scaglia ×49<br>Gore Magala: Corno ×20<br>Minerale di carbalite ×16 | 66.390 |
+| T3 | 346 | 2 | [Furia](../abilita/furia.md) 1 | Gore Magala: Scaglia ×49<br>Gore Magala: Corno ×20<br>Minerale di carbalite ×16 | 66.390 |
 | T4 | 447 | 3 | [Furia](../abilita/furia.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Gore Magala: Scaglia ×103<br>Gore Magala: Corno ×53<br>Gore Magala: Gemma ×10<br>Minerale di carbalite ×35 | 106.750 |
 | T5 | 567 | 3 | [Furia](../abilita/furia.md) 1<br>[Guardia](../abilita/guardia.md) 2 | Gore Magala: Scaglia ×300<br>Gore Magala: Corno ×180<br>Gore Magala: Gemma ×40<br>Minerale di carbalite ×120 | 225.760 |
 
@@ -54,7 +54,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 78 | 1 | [Vita su](../abilita/vita-su.md) 1 | Gore Magala: Scaglia ×10 | 4.040 |
-| T2 | 234 | 1 | [Vita su](../abilita/vita-su.md) 1 | Gore Magala: Scaglia ×18<br>Gore Magala: Corno ×4 | 23.480 |
+| T2 | 234 | 1 | [Vita su](../abilita/vita-su.md) 2 | Gore Magala: Scaglia ×18<br>Gore Magala: Corno ×4 | 23.480 |
 | T3 | 346 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Gore Magala: Scaglia ×49<br>Gore Magala: Corno ×20<br>Minerale di carbalite ×16 | 66.390 |
 | T4 | 447 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Gore Magala: Scaglia ×103<br>Gore Magala: Corno ×53<br>Gore Magala: Gemma ×10<br>Minerale di carbalite ×35 | 106.750 |
 | T5 | 567 | 3 | [Vita su](../abilita/vita-su.md) 2<br>[Punto debole](../abilita/punto-debole.md) 2 | Gore Magala: Scaglia ×300<br>Gore Magala: Corno ×180<br>Gore Magala: Gemma ×40<br>Minerale di carbalite ×120 | 225.760 |

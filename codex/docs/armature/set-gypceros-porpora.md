@@ -35,8 +35,8 @@
 |---|---|---|---|---|---|
 | T1 | 57 | 1 | [Status up](../abilita/status-up.md) 1 | Gypceros porpora: Pelle ×10 | 2.450 |
 | T2 | 219 | 1 | [Status up](../abilita/status-up.md) 2 | Gypceros porpora: Pelle ×18<br>Gypceros porpora: Cresta ×4 | 20.860 |
-| T3 | 335 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Gypceros porpora: Pelle ×49<br>Gypceros porpora: Cresta ×20<br>Minerale di dragonite ×16 | 62.080 |
-| T4 | 439 | 2 | [Status up](../abilita/status-up.md) 3 | Gypceros porpora: Pelle ×103<br>Gypceros porpora: Cresta ×53<br>Gypceros porpora: Gemma ×10<br>Minerale di dragonite ×35 | 101.860 |
+| T3 | 335 | 2 | [Anormalità](../abilita/anormalita.md) 1 | Gypceros porpora: Pelle ×49<br>Gypceros porpora: Cresta ×20<br>Minerale di dragonite ×16 | 62.080 |
+| T4 | 439 | 2 | [Anormalità](../abilita/anormalita.md) 1 | Gypceros porpora: Pelle ×103<br>Gypceros porpora: Cresta ×53<br>Gypceros porpora: Gemma ×10<br>Minerale di dragonite ×35 | 101.860 |
 | T5 | 564 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | Gypceros porpora: Pelle ×300<br>Gypceros porpora: Cresta ×180<br>Gypceros porpora: Gemma ×40<br>Minerale di dragonite ×120 | 219.810 |
 
 ## Bracciali Gypceros porpora
@@ -44,7 +44,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 57 | 1 | [Evasione potente](../abilita/evasione-potente.md) 1 | Gypceros porpora: Pelle ×10 | 2.450 |
-| T2 | 219 | 1 | [Evasione potente](../abilita/evasione-potente.md) 1 | Gypceros porpora: Pelle ×18<br>Gypceros porpora: Cresta ×4 | 20.860 |
+| T2 | 219 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2 | Gypceros porpora: Pelle ×18<br>Gypceros porpora: Cresta ×4 | 20.860 |
 | T3 | 335 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2 | Gypceros porpora: Pelle ×49<br>Gypceros porpora: Cresta ×20<br>Minerale di dragonite ×16 | 62.080 |
 | T4 | 439 | 2 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Gypceros porpora: Pelle ×103<br>Gypceros porpora: Cresta ×53<br>Gypceros porpora: Gemma ×10<br>Minerale di dragonite ×35 | 101.860 |
 | T5 | 564 | 2 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Gypceros porpora: Pelle ×300<br>Gypceros porpora: Cresta ×180<br>Gypceros porpora: Gemma ×40<br>Minerale di dragonite ×120 | 219.810 |

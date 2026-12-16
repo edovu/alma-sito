@@ -31,20 +31,20 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Bullfango](../armature/set-bullfango.md) | D | Stivali (1 → 3) |
+| [Set Bullfango](../armature/set-bullfango.md) | D | Stivali (1 → 2) |
 | [Set Blango](../armature/set-blango.md) | D | Torso (1 → 3) |
-| [Set Hermitaur](../armature/set-hermitaur.md) | D | Torso (1 → 3) |
+| [Set Hermitaur](../armature/set-hermitaur.md) | D | Torso (1 → 2) |
 | [Set Fortuna](../armature/set-fortuna.md) | D | Guanti (1) |
 | [Set Hornetaur](../armature/set-hornetaur.md) | D | Elmo (1 → 2) |
 | [Set Ceanataur](../armature/set-ceanataur.md) | D | Torso (1 → 3) |
 | [Set Bulldrome](../armature/set-bulldrome.md) | D | Elmo (1 → 2) |
 | [Set Iodrome](../armature/set-iodrome.md) | D | Torso (1) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Stivali (1) |
-| [Set Barroth](../armature/set-barroth.md) | C | Cinta (1 → 3) |
+| [Set Barroth](../armature/set-barroth.md) | C | Cinta (1 → 2) |
 | [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Guanti (1) |
 | [Set Gypceros](../armature/set-gypceros.md) | C | Guanti (1 → 2) |
 | [Set Congalala](../armature/set-congalala.md) | C | Cinta (1) |
-| [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Guanti (1 → 3) |
+| [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Guanti (1 → 2) |
 | [Set Khezu](../armature/set-khezu.md) | C | Elmo (2) |
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Guanti (1) |
 | [Set Avidità](../armature/set-avidita.md) | C | Guanti (1) |
@@ -55,14 +55,14 @@
 | [Set Rathian](../armature/set-rathian.md) | C | Guanti (1 → 2) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Elmo (1 → 2) |
 | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Cinta (1) |
-| [Set Basarios](../armature/set-basarios.md) | C | Torso (1 → 3) |
+| [Set Basarios](../armature/set-basarios.md) | C | Torso (1 → 2) |
 | [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Guanti (1) |
 | [Set Malfestio](../armature/set-malfestio.md) | C | Cinta (1) |
 | [Set Lavasioth](../armature/set-lavasioth.md) | C | Stivali (1 → 3) |
 | [Set Saggezza](../armature/set-saggezza.md) | C | Guanti (1) |
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Stivali (1 → 3) |
 | [Set Nargacuga](../armature/set-nargacuga.md) | B | Stivali (1) |
-| [Set Gammoth](../armature/set-gammoth.md) | B | Elmo (1 → 3) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Elmo (1 → 2) |
 | [Set Gravios](../armature/set-gravios.md) | B | Torso (1 → 2) |
 | [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Guanti (1 → 2) |
 | [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Cinta (1) |
@@ -71,11 +71,10 @@
 | [Set Gravios nero](../armature/set-gravios-nero.md) | A | Cinta (1 → 2) |
 | [Set Brachydios](../armature/set-brachydios.md) | A | Torso (1 → 2) |
 | [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Cinta (1) |
-| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Guanti (1) |
 | [Set Deviljho](../armature/set-deviljho.md) | A | Cinta (1 → 2) |
 | [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Guanti (1 → 2) |
 | [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Elmo (1) |
-| [Set Ukanlos](../armature/set-ukanlos.md) | S | Guanti (2) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Guanti (1) |
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Stivali (1 → 3) |
 | [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Guanti (1) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Elmo (1 → 2) |

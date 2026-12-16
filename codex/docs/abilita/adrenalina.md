@@ -40,11 +40,10 @@
 | [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Torso (1 → 3) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Cinta (1 → 3) |
 | [Set Rajang](../armature/set-rajang.md) | A | Guanti (1 → 3) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Guanti (1) |
 | [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Stivali (1 → 2) |
 | [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Cinta (1) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Elmo (1 → 3) |
-| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Stivali (2 → 3) |
+| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Stivali (1 → 3) |
 | [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Stivali (1 → 2) |
 
 ### Gemme

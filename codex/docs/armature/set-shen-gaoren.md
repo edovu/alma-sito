@@ -23,7 +23,7 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 99 | 1 | [Vita su](../abilita/vita-su.md) 2 | Shen Gaoren: Guscio ×10 | 5.800 |
+| T1 | 99 | 1 | [Vita su](../abilita/vita-su.md) 1 | Shen Gaoren: Guscio ×10 | 5.800 |
 | T2 | 249 | 1 | [Fortezza](../abilita/fortezza.md) 1 | Shen Gaoren: Guscio ×18<br>Shen Gaoren: Corazza ×4 | 26.180 |
 | T3 | 357 | 2 | [Fortezza](../abilita/fortezza.md) 2 | Shen Gaoren: Guscio ×49<br>Shen Gaoren: Corazza ×20<br>Minerale di meldspar ×16 | 70.770 |
 | T4 | 456 | 3 | [Fortezza](../abilita/fortezza.md) 2 | Shen Gaoren: Guscio ×103<br>Shen Gaoren: Corazza ×53<br>Shen Gaoren: Gemma ×10<br>Minerale di meldspar ×35 | 111.700 |
@@ -43,7 +43,7 @@
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| T1 | 99 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | Shen Gaoren: Guscio ×10 | 5.800 |
+| T1 | 99 | 1 | [Artiglieria](../abilita/artiglieria.md) 1 | Shen Gaoren: Guscio ×10 | 5.800 |
 | T2 | 249 | 1 | [Artiglieria](../abilita/artiglieria.md) 1 | Shen Gaoren: Guscio ×18<br>Shen Gaoren: Corazza ×4 | 26.180 |
 | T3 | 357 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 2 | Shen Gaoren: Guscio ×49<br>Shen Gaoren: Corazza ×20<br>Minerale di meldspar ×16 | 70.770 |
 | T4 | 456 | 3 | [Sovraccarico](../abilita/sovraccarico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Shen Gaoren: Guscio ×103<br>Shen Gaoren: Corazza ×53<br>Shen Gaoren: Gemma ×10<br>Minerale di meldspar ×35 | 111.700 |

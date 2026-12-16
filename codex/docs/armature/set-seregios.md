@@ -62,7 +62,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 79 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Seregios: Piuma ×10 | 4.110 |
-| T2 | 235 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | Seregios: Piuma ×18<br>Seregios: Scaglia ×4 | 23.600 |
+| T2 | 235 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | Seregios: Piuma ×18<br>Seregios: Scaglia ×4 | 23.600 |
 | T3 | 346 | 1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Seregios: Piuma ×49<br>Seregios: Scaglia ×20<br>Minerale di carbalite ×16 | 66.580 |
 | T4 | 447 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Seregios: Piuma ×103<br>Seregios: Scaglia ×53<br>Seregios: Gemma ×10<br>Minerale di carbalite ×35 | 106.960 |
 | T5 | 567 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Indebolito](../abilita/indebolito.md) 2 | Seregios: Piuma ×300<br>Seregios: Scaglia ×180<br>Seregios: Gemma ×40<br>Minerale di carbalite ×120 | 226.020 |
@@ -73,7 +73,7 @@
 |---|---|---|---|---|---|
 | T1 | 79 | 1 | [Status up](../abilita/status-up.md) 1 | Seregios: Piuma ×10 | 4.110 |
 | T2 | 235 | 1 | [Status up](../abilita/status-up.md) 2 | Seregios: Piuma ×18<br>Seregios: Scaglia ×4 | 23.600 |
-| T3 | 346 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Seregios: Piuma ×49<br>Seregios: Scaglia ×20<br>Minerale di carbalite ×16 | 66.580 |
+| T3 | 346 | 2 | [Anormalità](../abilita/anormalita.md) 1 | Seregios: Piuma ×49<br>Seregios: Scaglia ×20<br>Minerale di carbalite ×16 | 66.580 |
 | T4 | 447 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Medicina](../abilita/medicina.md) 2 | Seregios: Piuma ×103<br>Seregios: Scaglia ×53<br>Seregios: Gemma ×10<br>Minerale di carbalite ×35 | 106.960 |
 | T5 | 567 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Medicina](../abilita/medicina.md) 2 | Seregios: Piuma ×300<br>Seregios: Scaglia ×180<br>Seregios: Gemma ×40<br>Minerale di carbalite ×120 | 226.020 |
 

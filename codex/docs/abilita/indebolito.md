@@ -61,7 +61,7 @@
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Stivali (1 → 2) |
 | [Set Nakarkos](../armature/set-nakarkos.md) | S | Guanti (1 → 2) |
 | [Set Fatalis](../armature/set-fatalis.md) | S | Cinta (1 → 2) |
-| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Elmo (1 → 2) |
+| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Elmo (2) |
 
 ### Gemme
 

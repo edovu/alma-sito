@@ -45,8 +45,8 @@
 |---|---|---|---|---|---|
 | T1 | 60 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Agnaktor: Scaglia ×10 | 2.650 |
 | T2 | 221 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Agnaktor: Scaglia ×18<br>Agnaktor: Corazza ×4 | 21.200 |
-| T3 | 336 | 1 | [Oscurità](../abilita/oscurita.md) 1<br>[Attacco perforante](../abilita/attacco-perforante.md) 1 | Agnaktor: Scaglia ×49<br>Agnaktor: Corazza ×20<br>Minerale di dragonite ×16 | 62.640 |
-| T4 | 440 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | Agnaktor: Scaglia ×103<br>Agnaktor: Corazza ×53<br>Agnaktor: Gemma ×10<br>Minerale di dragonite ×35 | 102.500 |
+| T3 | 336 | 1 | [Oscurità](../abilita/oscurita.md) 1 | Agnaktor: Scaglia ×49<br>Agnaktor: Corazza ×20<br>Minerale di dragonite ×16 | 62.640 |
+| T4 | 440 | 2 | [Oscurità](../abilita/oscurita.md) 1 | Agnaktor: Scaglia ×103<br>Agnaktor: Corazza ×53<br>Agnaktor: Gemma ×10<br>Minerale di dragonite ×35 | 102.500 |
 | T5 | 564 | 2 | [Oscurità](../abilita/oscurita.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | Agnaktor: Scaglia ×300<br>Agnaktor: Corazza ×180<br>Agnaktor: Gemma ×40<br>Minerale di dragonite ×120 | 220.580 |
 
 ## Spira Agnaktor
@@ -54,7 +54,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 60 | — | [Status up](../abilita/status-up.md) 1 | Agnaktor: Scaglia ×10 | 2.650 |
-| T2 | 221 | 1 | [Status up](../abilita/status-up.md) 1 | Agnaktor: Scaglia ×18<br>Agnaktor: Corazza ×4 | 21.200 |
+| T2 | 221 | 1 | [Status up](../abilita/status-up.md) 2 | Agnaktor: Scaglia ×18<br>Agnaktor: Corazza ×4 | 21.200 |
 | T3 | 336 | 1 | [Status up](../abilita/status-up.md) 2 | Agnaktor: Scaglia ×49<br>Agnaktor: Corazza ×20<br>Minerale di dragonite ×16 | 62.640 |
 | T4 | 440 | 1 | [Status up](../abilita/status-up.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Agnaktor: Scaglia ×103<br>Agnaktor: Corazza ×53<br>Agnaktor: Gemma ×10<br>Minerale di dragonite ×35 | 102.500 |
 | T5 | 564 | 2 | [Status up](../abilita/status-up.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Agnaktor: Scaglia ×300<br>Agnaktor: Corazza ×180<br>Agnaktor: Gemma ×40<br>Minerale di dragonite ×120 | 220.580 |
@@ -64,7 +64,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 60 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Agnaktor: Scaglia ×10 | 2.650 |
-| T2 | 221 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Agnaktor: Scaglia ×18<br>Agnaktor: Corazza ×4 | 21.200 |
+| T2 | 221 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Agnaktor: Scaglia ×18<br>Agnaktor: Corazza ×4 | 21.200 |
 | T3 | 336 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Agnaktor: Scaglia ×49<br>Agnaktor: Corazza ×20<br>Minerale di dragonite ×16 | 62.640 |
 | T4 | 440 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Agnaktor: Scaglia ×103<br>Agnaktor: Corazza ×53<br>Agnaktor: Gemma ×10<br>Minerale di dragonite ×35 | 102.500 |
 | T5 | 564 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | Agnaktor: Scaglia ×300<br>Agnaktor: Corazza ×180<br>Agnaktor: Gemma ×40<br>Minerale di dragonite ×120 | 220.580 |

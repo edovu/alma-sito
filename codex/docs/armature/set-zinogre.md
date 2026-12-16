@@ -32,7 +32,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 68 | 1 | [Ripresa](../abilita/ripresa.md) 1 | Zinogre: Artiglio ×10 | 3.250 |
-| T2 | 227 | 1 | [Ripresa](../abilita/ripresa.md) 1 | Zinogre: Artiglio ×18<br>Zinogre: Pelo ×4 | 22.220 |
+| T2 | 227 | 1 | [Ripresa](../abilita/ripresa.md) 2 | Zinogre: Artiglio ×18<br>Zinogre: Pelo ×4 | 22.220 |
 | T3 | 341 | 2 | [Ripresa](../abilita/ripresa.md) 2 | Zinogre: Artiglio ×49<br>Zinogre: Pelo ×20<br>Minerale di dragonite ×16 | 64.320 |
 | T4 | 443 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Zinogre: Artiglio ×103<br>Zinogre: Pelo ×53<br>Zinogre: Gemma ×10<br>Minerale di dragonite ×35 | 104.410 |
 | T5 | 566 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | Zinogre: Artiglio ×300<br>Zinogre: Pelo ×180<br>Zinogre: Gemma ×40<br>Minerale di dragonite ×120 | 222.910 |
@@ -53,8 +53,8 @@
 |---|---|---|---|---|---|
 | T1 | 68 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Zinogre: Artiglio ×10 | 3.250 |
 | T2 | 227 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Zinogre: Artiglio ×18<br>Zinogre: Pelo ×4 | 22.220 |
-| T3 | 341 | 1 | [Furia](../abilita/furia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Zinogre: Artiglio ×49<br>Zinogre: Pelo ×20<br>Minerale di dragonite ×16 | 64.320 |
-| T4 | 443 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | Zinogre: Artiglio ×103<br>Zinogre: Pelo ×53<br>Zinogre: Gemma ×10<br>Minerale di dragonite ×35 | 104.410 |
+| T3 | 341 | 1 | [Furia](../abilita/furia.md) 1 | Zinogre: Artiglio ×49<br>Zinogre: Pelo ×20<br>Minerale di dragonite ×16 | 64.320 |
+| T4 | 443 | 2 | [Furia](../abilita/furia.md) 1 | Zinogre: Artiglio ×103<br>Zinogre: Pelo ×53<br>Zinogre: Gemma ×10<br>Minerale di dragonite ×35 | 104.410 |
 | T5 | 566 | 2 | [Furia](../abilita/furia.md) 1<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | Zinogre: Artiglio ×300<br>Zinogre: Pelo ×180<br>Zinogre: Gemma ×40<br>Minerale di dragonite ×120 | 222.910 |
 
 ## Spira Zinogre
@@ -72,7 +72,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 68 | — | [Scherma](../abilita/scherma.md) 1 | Zinogre: Artiglio ×10 | 3.250 |
-| T2 | 227 | 1 | [Scherma](../abilita/scherma.md) 1 | Zinogre: Artiglio ×18<br>Zinogre: Pelo ×4 | 22.220 |
+| T2 | 227 | 1 | [Scherma](../abilita/scherma.md) 2 | Zinogre: Artiglio ×18<br>Zinogre: Pelo ×4 | 22.220 |
 | T3 | 341 | 1 | [Scherma](../abilita/scherma.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Zinogre: Artiglio ×49<br>Zinogre: Pelo ×20<br>Minerale di dragonite ×16 | 64.320 |
 | T4 | 443 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Zinogre: Artiglio ×103<br>Zinogre: Pelo ×53<br>Zinogre: Gemma ×10<br>Minerale di dragonite ×35 | 104.410 |
 | T5 | 566 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Zinogre: Artiglio ×300<br>Zinogre: Pelo ×180<br>Zinogre: Gemma ×40<br>Minerale di dragonite ×120 | 222.910 |

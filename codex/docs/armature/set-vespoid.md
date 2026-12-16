@@ -17,7 +17,7 @@
 
 **Set Vespoid** è un'armatura di **rango D**, fatta con i materiali del [Vespoid](../mostri/007-vespoid.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Medicina](../abilita/medicina.md) 3, [Status up](../abilita/status-up.md) 3, [Colpo doppio](../abilita/colpo-doppio.md) 3, [Opportunista](../abilita/opportunista.md) 3, [Instancabile](../abilita/instancabile.md) 3
+**Abilità con tutti i pezzi al T5:** [Status up](../abilita/status-up.md) 3, [Colpo doppio](../abilita/colpo-doppio.md) 3, [Opportunista](../abilita/opportunista.md) 3, [Instancabile](../abilita/instancabile.md) 3, [Anormalità](../abilita/anormalita.md) 1
 
 ## Elmo Vespoid
 
@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | T1 | 5 | — | [Medicina](../abilita/medicina.md) 1 | Vespoid: Ala ×10 | 200 |
 | T2 | 188 | — | [Medicina](../abilita/medicina.md) 2 | Vespoid: Ala ×18<br>Vespoid: Fluido ×4 | 16.090 |
-| T3 | 313 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Medicina](../abilita/medicina.md) 1 | Vespoid: Ala ×49<br>Vespoid: Fluido ×20<br>Minerale di ferro ×16 | 54.050 |
-| T4 | 422 | 1 | [Medicina](../abilita/medicina.md) 3 | Vespoid: Ala ×103<br>Vespoid: Fluido ×53<br>Vespoid: Pungiglione ×10<br>Minerale di ferro ×35 | 92.690 |
-| T5 | 556 | 1 | [Medicina](../abilita/medicina.md) 3 | Vespoid: Ala ×300<br>Vespoid: Fluido ×180<br>Vespoid: Pungiglione ×40<br>Minerale di ferro ×120 | 208.540 |
+| T3 | 313 | 1 | [Anormalità](../abilita/anormalita.md) 1 | Vespoid: Ala ×49<br>Vespoid: Fluido ×20<br>Minerale di ferro ×16 | 54.050 |
+| T4 | 422 | 1 | [Anormalità](../abilita/anormalita.md) 1 | Vespoid: Ala ×103<br>Vespoid: Fluido ×53<br>Vespoid: Pungiglione ×10<br>Minerale di ferro ×35 | 92.690 |
+| T5 | 556 | 1 | [Anormalità](../abilita/anormalita.md) 1 | Vespoid: Ala ×300<br>Vespoid: Fluido ×180<br>Vespoid: Pungiglione ×40<br>Minerale di ferro ×120 | 208.540 |
 
 ## Cotta Vespoid
 

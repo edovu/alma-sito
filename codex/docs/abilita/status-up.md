@@ -31,27 +31,27 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Genprey](../armature/set-genprey.md) | D | Cinta (1 → 3) |
+| [Set Genprey](../armature/set-genprey.md) | D | Cinta (1 → 2) |
 | [Set Vespoid](../armature/set-vespoid.md) | D | Torso (1 → 3) |
 | [Set Remobra](../armature/set-remobra.md) | D | Torso (1 → 3) |
 | [Set Ioprey](../armature/set-ioprey.md) | D | Elmo (1 → 3) |
-| [Set Gendrome](../armature/set-gendrome.md) | D | Guanti (1 → 3) |
-| [Set Iodrome](../armature/set-iodrome.md) | D | Stivali (1 → 3) |
+| [Set Gendrome](../armature/set-gendrome.md) | D | Guanti (1 → 2) |
+| [Set Iodrome](../armature/set-iodrome.md) | D | Stivali (1 → 2) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Elmo (1 → 2) |
 | [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Elmo (1 → 3) |
 | [Set Gypceros](../armature/set-gypceros.md) | C | Cinta (1 → 3) |
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Torso (1) |
 | [Set Khezu](../armature/set-khezu.md) | C | Torso (1 → 3) |
-| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Stivali (1 → 3) |
+| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Stivali (1 → 2) |
 | [Set Qurupeco](../armature/set-qurupeco.md) | C | Cinta (1 → 2) |
-| [Set Nerscylla](../armature/set-nerscylla.md) | C | Torso (1 → 3) |
+| [Set Nerscylla](../armature/set-nerscylla.md) | C | Torso (1 → 2) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Guanti (1 → 2) |
-| [Set Rathian](../armature/set-rathian.md) | C | Cinta (1 → 3) |
+| [Set Rathian](../armature/set-rathian.md) | C | Cinta (1 → 2) |
 | [Set Plesioth](../armature/set-plesioth.md) | C | Guanti (1 → 2) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Stivali (1 → 2) |
 | [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Elmo (1) |
-| [Set Malfestio](../armature/set-malfestio.md) | C | Elmo (1 → 3) |
-| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Torso (1 → 3) |
+| [Set Malfestio](../armature/set-malfestio.md) | C | Elmo (1 → 2) |
+| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Torso (1 → 2) |
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Torso (1) |
 | [Set Agnaktor](../armature/set-agnaktor.md) | B | Cinta (1 → 2) |
 | [Set Glavenus](../armature/set-glavenus.md) | B | Elmo (2) |
@@ -63,7 +63,6 @@
 | [Set Seregios](../armature/set-seregios.md) | A | Stivali (1 → 2) |
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Stivali (2) |
 | [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Torso (1) |
-| [Set Akantor](../armature/set-akantor.md) | A | Elmo (1) |
 | [Set Lunastra](../armature/set-lunastra.md) | A | Torso (1) |
 | [Set Alatreon](../armature/set-alatreon.md) | S | Cinta (1 → 2) |
 

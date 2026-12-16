@@ -27,7 +27,7 @@
 
     [Dettagli dell'abilità](../abilita/essenza-del-nargacuga.md)
 
-**Abilità con tutti i pezzi al T5:** [Evasione](../abilita/evasione.md) 3, [Bonus critico](../abilita/bonus-critico.md) 3, [Punto debole](../abilita/punto-debole.md) 2, [Incessante](../abilita/incessante.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Lampo](../abilita/lampo.md) 1, [Colpo doppio](../abilita/colpo-doppio.md) 1, [Indebolito](../abilita/indebolito.md) 1, [Guardia](../abilita/guardia.md) 1, [Difesa su](../abilita/difesa-su.md) 1
+**Abilità con tutti i pezzi al T5:** [Evasione](../abilita/evasione.md) 3, [Lampo](../abilita/lampo.md) 2, [Punto debole](../abilita/punto-debole.md) 2, [Incessante](../abilita/incessante.md) 2, [Attacco su](../abilita/attacco-su.md) 2, [Colpo doppio](../abilita/colpo-doppio.md) 1, [Indebolito](../abilita/indebolito.md) 1, [Guardia](../abilita/guardia.md) 1, [Difesa su](../abilita/difesa-su.md) 1
 
 ## Elmo Nargacuga
 
@@ -44,7 +44,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 59 | 1 | [Incessante](../abilita/incessante.md) 1 | Nargacuga: Zanna ×10 | 2.580 |
-| T2 | 220 | 1 | [Incessante](../abilita/incessante.md) 1 | Nargacuga: Zanna ×18<br>Nargacuga: Pelle ×4 | 21.090 |
+| T2 | 220 | 1 | [Incessante](../abilita/incessante.md) 2 | Nargacuga: Zanna ×18<br>Nargacuga: Pelle ×4 | 21.090 |
 | T3 | 336 | 2 | [Incessante](../abilita/incessante.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Nargacuga: Zanna ×49<br>Nargacuga: Pelle ×20<br>Minerale di dragonite ×16 | 62.450 |
 | T4 | 440 | 2 | [Incessante](../abilita/incessante.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Nargacuga: Zanna ×103<br>Nargacuga: Pelle ×53<br>Nargacuga: Gemma ×10<br>Minerale di dragonite ×35 | 102.290 |
 | T5 | 564 | 3 | [Incessante](../abilita/incessante.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | Nargacuga: Zanna ×300<br>Nargacuga: Pelle ×180<br>Nargacuga: Gemma ×40<br>Minerale di dragonite ×120 | 220.330 |
@@ -65,16 +65,16 @@
 |---|---|---|---|---|---|
 | T1 | 59 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | Nargacuga: Zanna ×10 | 2.580 |
 | T2 | 220 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Nargacuga: Zanna ×18<br>Nargacuga: Pelle ×4 | 21.090 |
-| T3 | 336 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Nargacuga: Zanna ×49<br>Nargacuga: Pelle ×20<br>Minerale di dragonite ×16 | 62.450 |
-| T4 | 440 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Nargacuga: Zanna ×103<br>Nargacuga: Pelle ×53<br>Nargacuga: Gemma ×10<br>Minerale di dragonite ×35 | 102.290 |
-| T5 | 564 | 2 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Guardia](../abilita/guardia.md) 1 | Nargacuga: Zanna ×300<br>Nargacuga: Pelle ×180<br>Nargacuga: Gemma ×40<br>Minerale di dragonite ×120 | 220.330 |
+| T3 | 336 | 1 | [Lampo](../abilita/lampo.md) 1 | Nargacuga: Zanna ×49<br>Nargacuga: Pelle ×20<br>Minerale di dragonite ×16 | 62.450 |
+| T4 | 440 | 1 | [Lampo](../abilita/lampo.md) 1 | Nargacuga: Zanna ×103<br>Nargacuga: Pelle ×53<br>Nargacuga: Gemma ×10<br>Minerale di dragonite ×35 | 102.290 |
+| T5 | 564 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Guardia](../abilita/guardia.md) 1 | Nargacuga: Zanna ×300<br>Nargacuga: Pelle ×180<br>Nargacuga: Gemma ×40<br>Minerale di dragonite ×120 | 220.330 |
 
 ## Schinieri Nargacuga
 
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 59 | — | [Attacco su](../abilita/attacco-su.md) 1 | Nargacuga: Zanna ×10 | 2.580 |
-| T2 | 220 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Nargacuga: Zanna ×18<br>Nargacuga: Pelle ×4 | 21.090 |
+| T2 | 220 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Nargacuga: Zanna ×18<br>Nargacuga: Pelle ×4 | 21.090 |
 | T3 | 336 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Nargacuga: Zanna ×49<br>Nargacuga: Pelle ×20<br>Minerale di dragonite ×16 | 62.450 |
 | T4 | 440 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Nargacuga: Zanna ×103<br>Nargacuga: Pelle ×53<br>Nargacuga: Gemma ×10<br>Minerale di dragonite ×35 | 102.290 |
 | T5 | 564 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Nargacuga: Zanna ×300<br>Nargacuga: Pelle ×180<br>Nargacuga: Gemma ×40<br>Minerale di dragonite ×120 | 220.330 |

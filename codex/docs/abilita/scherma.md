@@ -54,16 +54,13 @@
 | [Set Valstrax](../armature/set-valstrax.md) | A | Elmo (1) |
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Elmo (1 → 2) |
 | [Set Uragaan](../armature/set-uragaan.md) | A | Stivali (1 → 2) |
-| [Set Deviljho](../armature/set-deviljho.md) | A | Cinta (1) |
 | [Set Amatsu](../armature/set-amatsu.md) | A | Guanti (1) |
-| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Torso (1) |
 | [Set Akantor](../armature/set-akantor.md) | A | Stivali (2) |
-| [Set Ukanlos](../armature/set-ukanlos.md) | S | Stivali (1) |
-| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Elmo (1 → 2) |
-| [Set Alatreon](../armature/set-alatreon.md) | S | Cinta (1 → 2) |
+| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Elmo (2) |
+| [Set Alatreon](../armature/set-alatreon.md) | S | Cinta (2) |
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Guanti (1 → 2) |
 | [Set Nakarkos](../armature/set-nakarkos.md) | S | Torso (1 → 2) |
-| [Set Fatalis](../armature/set-fatalis.md) | S | Guanti (1 → 2) |
+| [Set Fatalis](../armature/set-fatalis.md) | S | Guanti (2) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Stivali (1) |
 | [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Guanti (1 → 2) |
 

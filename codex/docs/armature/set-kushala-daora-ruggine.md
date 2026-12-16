@@ -44,9 +44,9 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 91 | 1 | [Recupero](../abilita/recupero.md) 1 | Kushala Daora ruggine: Scaglia ×10 | 5.090 |
-| T2 | 243 | 2 | [Recupero](../abilita/recupero.md) 1 | Kushala Daora ruggine: Scaglia ×18<br>Kushala Daora ruggine: Piastra ×4 | 25.110 |
-| T3 | 352 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Kushala Daora ruggine: Scaglia ×49<br>Kushala Daora ruggine: Piastra ×20<br>Minerale di carbalite ×16 | 69.050 |
-| T4 | 453 | 3 | [Recupero](../abilita/recupero.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Kushala Daora ruggine: Scaglia ×103<br>Kushala Daora ruggine: Piastra ×53<br>Kushala Daora ruggine: Gemma ×10<br>Minerale di carbalite ×35 | 109.750 |
+| T2 | 243 | 2 | [Recupero](../abilita/recupero.md) 2 | Kushala Daora ruggine: Scaglia ×18<br>Kushala Daora ruggine: Piastra ×4 | 25.110 |
+| T3 | 352 | 2 | [Recupero](../abilita/recupero.md) 2 | Kushala Daora ruggine: Scaglia ×49<br>Kushala Daora ruggine: Piastra ×20<br>Minerale di carbalite ×16 | 69.050 |
+| T4 | 453 | 3 | [Recupero](../abilita/recupero.md) 2 | Kushala Daora ruggine: Scaglia ×103<br>Kushala Daora ruggine: Piastra ×53<br>Kushala Daora ruggine: Gemma ×10<br>Minerale di carbalite ×35 | 109.750 |
 | T5 | 569 | 3 | [Recupero](../abilita/recupero.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | Kushala Daora ruggine: Scaglia ×300<br>Kushala Daora ruggine: Piastra ×180<br>Kushala Daora ruggine: Gemma ×40<br>Minerale di carbalite ×120 | 229.400 |
 
 ## Bracciali Kushala Daora ruggine

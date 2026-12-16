@@ -62,9 +62,9 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 88 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Deviljho: Scaglia ×10 | 4.860 |
-| T2 | 241 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | Deviljho: Scaglia ×18<br>Deviljho: Zanna ×4 | 24.760 |
-| T3 | 351 | 1 | [Difesa su](../abilita/difesa-su.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Deviljho: Scaglia ×49<br>Deviljho: Zanna ×20<br>Minerale di carbalite ×16 | 68.470 |
-| T4 | 452 | 2 | [Difesa su](../abilita/difesa-su.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Deviljho: Scaglia ×103<br>Deviljho: Zanna ×53<br>Deviljho: Gemma ×10<br>Minerale di carbalite ×35 | 109.110 |
+| T2 | 241 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Deviljho: Scaglia ×18<br>Deviljho: Zanna ×4 | 24.760 |
+| T3 | 351 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | Deviljho: Scaglia ×49<br>Deviljho: Zanna ×20<br>Minerale di carbalite ×16 | 68.470 |
+| T4 | 452 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | Deviljho: Scaglia ×103<br>Deviljho: Zanna ×53<br>Deviljho: Gemma ×10<br>Minerale di carbalite ×35 | 109.110 |
 | T5 | 569 | 2 | [Difesa su](../abilita/difesa-su.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | Deviljho: Scaglia ×300<br>Deviljho: Zanna ×180<br>Deviljho: Gemma ×40<br>Minerale di carbalite ×120 | 228.620 |
 
 ## Schinieri Deviljho

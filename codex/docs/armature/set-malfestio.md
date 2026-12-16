@@ -25,8 +25,8 @@
 |---|---|---|---|---|---|
 | T1 | 53 | — | [Status up](../abilita/status-up.md) 1 | Malfestio: Becco ×10 | 2.200 |
 | T2 | 216 | 1 | [Status up](../abilita/status-up.md) 2 | Malfestio: Becco ×18<br>Malfestio: Piuma ×4 | 20.420 |
-| T3 | 333 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Malfestio: Becco ×49<br>Malfestio: Piuma ×20<br>Minerale di machalite ×16 | 61.340 |
-| T4 | 438 | 2 | [Status up](../abilita/status-up.md) 3 | Malfestio: Becco ×103<br>Malfestio: Piuma ×53<br>Malfestio: Gemma ×10<br>Minerale di machalite ×35 | 101.020 |
+| T3 | 333 | 1 | [Anormalità](../abilita/anormalita.md) 1 | Malfestio: Becco ×49<br>Malfestio: Piuma ×20<br>Minerale di machalite ×16 | 61.340 |
+| T4 | 438 | 2 | [Anormalità](../abilita/anormalita.md) 1 | Malfestio: Becco ×103<br>Malfestio: Piuma ×53<br>Malfestio: Gemma ×10<br>Minerale di machalite ×35 | 101.020 |
 | T5 | 563 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Medicina](../abilita/medicina.md) 2 | Malfestio: Becco ×300<br>Malfestio: Piuma ×180<br>Malfestio: Gemma ×40<br>Minerale di machalite ×120 | 218.780 |
 
 ## Cotta Malfestio
@@ -44,7 +44,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 53 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Malfestio: Becco ×10 | 2.200 |
-| T2 | 216 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | Malfestio: Becco ×18<br>Malfestio: Piuma ×4 | 20.420 |
+| T2 | 216 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Malfestio: Becco ×18<br>Malfestio: Piuma ×4 | 20.420 |
 | T3 | 333 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Malfestio: Becco ×49<br>Malfestio: Piuma ×20<br>Minerale di machalite ×16 | 61.340 |
 | T4 | 438 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | Malfestio: Becco ×103<br>Malfestio: Piuma ×53<br>Malfestio: Gemma ×10<br>Minerale di machalite ×35 | 101.020 |
 | T5 | 563 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Guardia](../abilita/guardia.md) 1 | Malfestio: Becco ×300<br>Malfestio: Piuma ×180<br>Malfestio: Gemma ×40<br>Minerale di machalite ×120 | 218.780 |
@@ -54,7 +54,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 53 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Malfestio: Becco ×10 | 2.200 |
-| T2 | 216 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Malfestio: Becco ×18<br>Malfestio: Piuma ×4 | 20.420 |
+| T2 | 216 | — | [Occhio critico](../abilita/occhio-critico.md) 2 | Malfestio: Becco ×18<br>Malfestio: Piuma ×4 | 20.420 |
 | T3 | 333 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Malfestio: Becco ×49<br>Malfestio: Piuma ×20<br>Minerale di machalite ×16 | 61.340 |
 | T4 | 438 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Malfestio: Becco ×103<br>Malfestio: Piuma ×53<br>Malfestio: Gemma ×10<br>Minerale di machalite ×35 | 101.020 |
 | T5 | 563 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | Malfestio: Becco ×300<br>Malfestio: Piuma ×180<br>Malfestio: Gemma ×40<br>Minerale di machalite ×120 | 218.780 |
@@ -64,7 +64,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 53 | — | [Ripresa](../abilita/ripresa.md) 1 | Malfestio: Becco ×10 | 2.200 |
-| T2 | 216 | — | [Ripresa](../abilita/ripresa.md) 1 | Malfestio: Becco ×18<br>Malfestio: Piuma ×4 | 20.420 |
+| T2 | 216 | — | [Ripresa](../abilita/ripresa.md) 2 | Malfestio: Becco ×18<br>Malfestio: Piuma ×4 | 20.420 |
 | T3 | 333 | 1 | [Ripresa](../abilita/ripresa.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Malfestio: Becco ×49<br>Malfestio: Piuma ×20<br>Minerale di machalite ×16 | 61.340 |
 | T4 | 438 | 1 | [Ripresa](../abilita/ripresa.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Malfestio: Becco ×103<br>Malfestio: Piuma ×53<br>Malfestio: Gemma ×10<br>Minerale di machalite ×35 | 101.020 |
 | T5 | 563 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Malfestio: Becco ×300<br>Malfestio: Piuma ×180<br>Malfestio: Gemma ×40<br>Minerale di machalite ×120 | 218.780 |

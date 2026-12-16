@@ -38,7 +38,6 @@
 | [Set Hornetaur](../armature/set-hornetaur.md) | D | Stivali (1 → 2) |
 | [Set Bulldrome](../armature/set-bulldrome.md) | D | Torso (1) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Torso (1) |
-| [Set Barroth](../armature/set-barroth.md) | C | Elmo (1 → 2) |
 | [Set Gypceros](../armature/set-gypceros.md) | C | Stivali (1 → 2) |
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Torso (1 → 2) |
 | [Set Khezu](../armature/set-khezu.md) | C | Guanti (1 → 2) |
@@ -64,13 +63,12 @@
 | [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Guanti (1 → 2) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Torso (2) |
 | [Set Uragaan](../armature/set-uragaan.md) | A | Guanti (1 → 2) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Stivali (1) |
 | [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Torso (1 → 2) |
 | [Set Deviljho](../armature/set-deviljho.md) | A | Stivali (1 → 3) |
 | [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Stivali (1 → 3) |
 | [Set Ukanlos](../armature/set-ukanlos.md) | S | Cinta (1 → 3) |
-| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Cinta (1 → 2) |
-| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Elmo (1), Torso (1 → 3), Cinta (2) |
+| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Cinta (2) |
+| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Torso (1 → 3) |
 
 ### Gemme
 

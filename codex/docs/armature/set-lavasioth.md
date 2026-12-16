@@ -24,7 +24,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 54 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | Lavasioth: Scaglia ×10 | 2.260 |
-| T2 | 217 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | Lavasioth: Scaglia ×18<br>Lavasioth: Corazza ×4 | 20.530 |
+| T2 | 217 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | Lavasioth: Scaglia ×18<br>Lavasioth: Corazza ×4 | 20.530 |
 | T3 | 333 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Lavasioth: Scaglia ×49<br>Lavasioth: Corazza ×20<br>Minerale di machalite ×16 | 61.520 |
 | T4 | 438 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Lavasioth: Scaglia ×103<br>Lavasioth: Corazza ×53<br>Lavasioth: Gemma ×10<br>Minerale di machalite ×35 | 101.230 |
 | T5 | 563 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Lavasioth: Scaglia ×300<br>Lavasioth: Corazza ×180<br>Lavasioth: Gemma ×40<br>Minerale di machalite ×120 | 219.040 |
@@ -34,7 +34,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 54 | 1 | [Amicizia](../abilita/amicizia.md) 1 | Lavasioth: Scaglia ×10 | 2.260 |
-| T2 | 217 | 1 | [Amicizia](../abilita/amicizia.md) 1 | Lavasioth: Scaglia ×18<br>Lavasioth: Corazza ×4 | 20.530 |
+| T2 | 217 | 1 | [Amicizia](../abilita/amicizia.md) 2 | Lavasioth: Scaglia ×18<br>Lavasioth: Corazza ×4 | 20.530 |
 | T3 | 333 | 1 | [Amicizia](../abilita/amicizia.md) 2 | Lavasioth: Scaglia ×49<br>Lavasioth: Corazza ×20<br>Minerale di machalite ×16 | 61.520 |
 | T4 | 438 | 2 | [Amicizia](../abilita/amicizia.md) 2 | Lavasioth: Scaglia ×103<br>Lavasioth: Corazza ×53<br>Lavasioth: Gemma ×10<br>Minerale di machalite ×35 | 101.230 |
 | T5 | 563 | 2 | [Amicizia](../abilita/amicizia.md) 2<br>[Recupero](../abilita/recupero.md) 1 | Lavasioth: Scaglia ×300<br>Lavasioth: Corazza ×180<br>Lavasioth: Gemma ×40<br>Minerale di machalite ×120 | 219.040 |
@@ -54,8 +54,8 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 54 | — | [Evasione potente](../abilita/evasione-potente.md) 1 | Lavasioth: Scaglia ×10 | 2.260 |
-| T2 | 217 | — | [Evasione potente](../abilita/evasione-potente.md) 1 | Lavasioth: Scaglia ×18<br>Lavasioth: Corazza ×4 | 20.530 |
-| T3 | 333 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Evasione potente](../abilita/evasione-potente.md) 1 | Lavasioth: Scaglia ×49<br>Lavasioth: Corazza ×20<br>Minerale di machalite ×16 | 61.520 |
+| T2 | 217 | — | [Evasione potente](../abilita/evasione-potente.md) 2 | Lavasioth: Scaglia ×18<br>Lavasioth: Corazza ×4 | 20.530 |
+| T3 | 333 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2 | Lavasioth: Scaglia ×49<br>Lavasioth: Corazza ×20<br>Minerale di machalite ×16 | 61.520 |
 | T4 | 438 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Lavasioth: Scaglia ×103<br>Lavasioth: Corazza ×53<br>Lavasioth: Gemma ×10<br>Minerale di machalite ×35 | 101.230 |
 | T5 | 563 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | Lavasioth: Scaglia ×300<br>Lavasioth: Corazza ×180<br>Lavasioth: Gemma ×40<br>Minerale di machalite ×120 | 219.040 |
 

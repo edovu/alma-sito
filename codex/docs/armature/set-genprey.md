@@ -17,7 +17,7 @@
 
 **Set Genprey** è un'armatura di **rango D**, fatta con i materiali del [Genprey](../mostri/004-genprey.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Medicina](../abilita/medicina.md) 3, [Instancabile](../abilita/instancabile.md) 3, [Amicizia](../abilita/amicizia.md) 3, [Status up](../abilita/status-up.md) 3, [Evasione](../abilita/evasione.md) 3
+**Abilità con tutti i pezzi al T5:** [Medicina](../abilita/medicina.md) 3, [Instancabile](../abilita/instancabile.md) 3, [Amicizia](../abilita/amicizia.md) 3, [Evasione](../abilita/evasione.md) 3, [Anormalità](../abilita/anormalita.md) 1
 
 ## Elmo Genprey
 
@@ -55,9 +55,9 @@
 |---|---|---|---|---|---|
 | T1 | 1 | — | [Status up](../abilita/status-up.md) 1 | Genprey: Scaglia ×10 | 110 |
 | T2 | 185 | — | [Status up](../abilita/status-up.md) 2 | Genprey: Scaglia ×18<br>Genprey: Zanna ×4 | 15.780 |
-| T3 | 311 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Status up](../abilita/status-up.md) 1 | Genprey: Scaglia ×49<br>Genprey: Zanna ×20<br>Minerale di ferro ×16 | 53.510 |
-| T4 | 421 | 1 | [Status up](../abilita/status-up.md) 3 | Genprey: Scaglia ×103<br>Genprey: Zanna ×53<br>Genprey: Sacca paralitica ×10<br>Minerale di ferro ×35 | 92.070 |
-| T5 | 555 | 1 | [Status up](../abilita/status-up.md) 3 | Genprey: Scaglia ×300<br>Genprey: Zanna ×180<br>Genprey: Sacca paralitica ×40<br>Minerale di ferro ×120 | 207.780 |
+| T3 | 311 | 1 | [Anormalità](../abilita/anormalita.md) 1 | Genprey: Scaglia ×49<br>Genprey: Zanna ×20<br>Minerale di ferro ×16 | 53.510 |
+| T4 | 421 | 1 | [Anormalità](../abilita/anormalita.md) 1 | Genprey: Scaglia ×103<br>Genprey: Zanna ×53<br>Genprey: Sacca paralitica ×10<br>Minerale di ferro ×35 | 92.070 |
+| T5 | 555 | 1 | [Anormalità](../abilita/anormalita.md) 1 | Genprey: Scaglia ×300<br>Genprey: Zanna ×180<br>Genprey: Sacca paralitica ×40<br>Minerale di ferro ×120 | 207.780 |
 
 ## Schinieri Genprey
 

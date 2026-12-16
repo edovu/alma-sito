@@ -25,7 +25,7 @@
 |---|---|---|---|---|---|
 | T1 | 76 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 1 | Congalala smeraldo: Pelliccia ×10 | 3.820 |
 | T2 | 232 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | Congalala smeraldo: Pelliccia ×18<br>Congalala smeraldo: Artiglio ×4 | 23.130 |
-| T3 | 344 | 2 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Colpo disarmato](../abilita/colpo-disarmato.md) 1 | Congalala smeraldo: Pelliccia ×49<br>Congalala smeraldo: Artiglio ×20<br>Minerale di carbalite ×16 | 65.820 |
+| T3 | 344 | 2 | [Kickboxer](../abilita/kickboxer.md) 1 | Congalala smeraldo: Pelliccia ×49<br>Congalala smeraldo: Artiglio ×20<br>Minerale di carbalite ×16 | 65.820 |
 | T4 | 446 | 2 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Congalala smeraldo: Pelliccia ×103<br>Congalala smeraldo: Artiglio ×53<br>Congalala smeraldo: Gemma ×10<br>Minerale di carbalite ×35 | 106.110 |
 | T5 | 567 | 3 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | Congalala smeraldo: Pelliccia ×300<br>Congalala smeraldo: Artiglio ×180<br>Congalala smeraldo: Gemma ×40<br>Minerale di carbalite ×120 | 224.980 |
 
@@ -44,7 +44,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 76 | 1 | [Medicina](../abilita/medicina.md) 1 | Congalala smeraldo: Pelliccia ×10 | 3.820 |
-| T2 | 232 | 1 | [Medicina](../abilita/medicina.md) 1 | Congalala smeraldo: Pelliccia ×18<br>Congalala smeraldo: Artiglio ×4 | 23.130 |
+| T2 | 232 | 1 | [Medicina](../abilita/medicina.md) 2 | Congalala smeraldo: Pelliccia ×18<br>Congalala smeraldo: Artiglio ×4 | 23.130 |
 | T3 | 344 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Congalala smeraldo: Pelliccia ×49<br>Congalala smeraldo: Artiglio ×20<br>Minerale di carbalite ×16 | 65.820 |
 | T4 | 446 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Congalala smeraldo: Pelliccia ×103<br>Congalala smeraldo: Artiglio ×53<br>Congalala smeraldo: Gemma ×10<br>Minerale di carbalite ×35 | 106.110 |
 | T5 | 567 | 3 | [Medicina](../abilita/medicina.md) 2<br>[Evasione](../abilita/evasione.md) 2 | Congalala smeraldo: Pelliccia ×300<br>Congalala smeraldo: Artiglio ×180<br>Congalala smeraldo: Gemma ×40<br>Minerale di carbalite ×120 | 224.980 |

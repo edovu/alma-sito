@@ -17,7 +17,7 @@
 
 **Set Velociprey** è un'armatura di **rango D**, fatta con i materiali del [Velociprey](../mostri/006-velociprey.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Occhio critico](../abilita/occhio-critico.md) 3, [Incessante](../abilita/incessante.md) 3, [Lupo solitario](../abilita/lupo-solitario.md) 3, [Evasione](../abilita/evasione.md) 3, [Adrenalina](../abilita/adrenalina.md) 2, [Peso piuma](../abilita/peso-piuma.md) 1
+**Abilità con tutti i pezzi al T5:** [Occhio critico](../abilita/occhio-critico.md) 3, [Incessante](../abilita/incessante.md) 3, [Lupo solitario](../abilita/lupo-solitario.md) 3, [Adrenalina](../abilita/adrenalina.md) 2, [Peso piuma](../abilita/peso-piuma.md) 1, [Evasione assoluta](../abilita/evasione-assoluta.md) 1
 
 ## Elmo Velociprey
 
@@ -65,9 +65,9 @@
 |---|---|---|---|---|---|
 | T1 | 1 | — | [Evasione](../abilita/evasione.md) 1 | Velociprey: Scaglia ×10 | 160 |
 | T2 | 187 | — | [Evasione](../abilita/evasione.md) 2 | Velociprey: Scaglia ×18<br>Velociprey: Pelle ×4 | 15.990 |
-| T3 | 312 | 1 | [Evasione assoluta](../abilita/evasione-assoluta.md) 1<br>[Evasione](../abilita/evasione.md) 1 | Velociprey: Scaglia ×49<br>Velociprey: Pelle ×20<br>Minerale di ferro ×16 | 53.870 |
-| T4 | 422 | 1 | [Evasione](../abilita/evasione.md) 3 | Velociprey: Scaglia ×103<br>Velociprey: Pelle ×53<br>Velociprey: Artiglio ×10<br>Minerale di ferro ×35 | 92.480 |
-| T5 | 556 | 1 | [Evasione](../abilita/evasione.md) 3 | Velociprey: Scaglia ×300<br>Velociprey: Pelle ×180<br>Velociprey: Artiglio ×40<br>Minerale di ferro ×120 | 208.290 |
+| T3 | 312 | 1 | [Evasione assoluta](../abilita/evasione-assoluta.md) 1 | Velociprey: Scaglia ×49<br>Velociprey: Pelle ×20<br>Minerale di ferro ×16 | 53.870 |
+| T4 | 422 | 1 | [Evasione assoluta](../abilita/evasione-assoluta.md) 1 | Velociprey: Scaglia ×103<br>Velociprey: Pelle ×53<br>Velociprey: Artiglio ×10<br>Minerale di ferro ×35 | 92.480 |
+| T5 | 556 | 1 | [Evasione assoluta](../abilita/evasione-assoluta.md) 1 | Velociprey: Scaglia ×300<br>Velociprey: Pelle ×180<br>Velociprey: Artiglio ×40<br>Minerale di ferro ×120 | 208.290 |
 
 ## Vedi anche
 

@@ -64,7 +64,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 84 | 1 | [Evasione](../abilita/evasione.md) 1 | Uragaan: Scaglia ×10 | 4.480 |
-| T2 | 238 | 1 | [Evasione](../abilita/evasione.md) 1 | Uragaan: Scaglia ×18<br>Uragaan: Mento ×4 | 24.180 |
+| T2 | 238 | 1 | [Evasione](../abilita/evasione.md) 2 | Uragaan: Scaglia ×18<br>Uragaan: Mento ×4 | 24.180 |
 | T3 | 349 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Uragaan: Scaglia ×49<br>Uragaan: Mento ×20<br>Minerale di carbalite ×16 | 67.520 |
 | T4 | 449 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | Uragaan: Scaglia ×103<br>Uragaan: Mento ×53<br>Uragaan: Gemma ×10<br>Minerale di carbalite ×35 | 108.040 |
 | T5 | 568 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 2 | Uragaan: Scaglia ×300<br>Uragaan: Mento ×180<br>Uragaan: Gemma ×40<br>Minerale di carbalite ×120 | 227.320 |

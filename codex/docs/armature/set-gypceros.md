@@ -17,7 +17,7 @@
 
 **Set Gypceros** è un'armatura di **rango C**, fatta con i materiali del [Gypceros](../mostri/025-gypceros.md). Ogni pezzo si potenzia dal tier T1 al T5: più difesa, più slot e più punti abilità.
 
-**Abilità con tutti i pezzi al T5:** [Evasione](../abilita/evasione.md) 3, [Recupero](../abilita/recupero.md) 2, [Difesa su](../abilita/difesa-su.md) 2, [Medicina](../abilita/medicina.md) 2, [Guardia](../abilita/guardia.md) 2, [Schivata critica](../abilita/schivata-critica.md) 1, [Ricerca dello status](../abilita/ricerca-dello-status.md) 1, [Anormalità](../abilita/anormalita.md) 1, [Vita su](../abilita/vita-su.md) 1
+**Abilità con tutti i pezzi al T5:** [Evasione](../abilita/evasione.md) 3, [Recupero](../abilita/recupero.md) 2, [Anormalità](../abilita/anormalita.md) 2, [Difesa su](../abilita/difesa-su.md) 2, [Medicina](../abilita/medicina.md) 2, [Guardia](../abilita/guardia.md) 2, [Schivata critica](../abilita/schivata-critica.md) 1, [Vita su](../abilita/vita-su.md) 1
 
 ## Elmo Gypceros
 
@@ -34,7 +34,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 32 | 1 | [Recupero](../abilita/recupero.md) 1 | Gypceros: Pelle ×10 | 960 |
-| T2 | 201 | 1 | [Recupero](../abilita/recupero.md) 1 | Gypceros: Pelle ×18<br>Gypceros: Cresta ×4 | 18.000 |
+| T2 | 201 | 1 | [Recupero](../abilita/recupero.md) 2 | Gypceros: Pelle ×18<br>Gypceros: Cresta ×4 | 18.000 |
 | T3 | 322 | 1 | [Recupero](../abilita/recupero.md) 2 | Gypceros: Pelle ×49<br>Gypceros: Cresta ×20<br>Minerale di machalite ×16 | 57.300 |
 | T4 | 429 | 2 | [Recupero](../abilita/recupero.md) 2 | Gypceros: Pelle ×103<br>Gypceros: Cresta ×53<br>Gypceros: Gemma ×10<br>Minerale di machalite ×35 | 96.410 |
 | T5 | 560 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Schivata critica](../abilita/schivata-critica.md) 1 | Gypceros: Pelle ×300<br>Gypceros: Cresta ×180<br>Gypceros: Gemma ×40<br>Minerale di machalite ×120 | 213.130 |
@@ -46,8 +46,8 @@
 | T1 | 32 | — | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Gypceros: Pelle ×10 | 960 |
 | T2 | 201 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Gypceros: Pelle ×18<br>Gypceros: Cresta ×4 | 18.000 |
 | T3 | 322 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | Gypceros: Pelle ×49<br>Gypceros: Cresta ×20<br>Minerale di machalite ×16 | 57.300 |
-| T4 | 429 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | Gypceros: Pelle ×103<br>Gypceros: Cresta ×53<br>Gypceros: Gemma ×10<br>Minerale di machalite ×35 | 96.410 |
-| T5 | 560 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | Gypceros: Pelle ×300<br>Gypceros: Cresta ×180<br>Gypceros: Gemma ×40<br>Minerale di machalite ×120 | 213.130 |
+| T4 | 429 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | Gypceros: Pelle ×103<br>Gypceros: Cresta ×53<br>Gypceros: Gemma ×10<br>Minerale di machalite ×35 | 96.410 |
+| T5 | 560 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | Gypceros: Pelle ×300<br>Gypceros: Cresta ×180<br>Gypceros: Gemma ×40<br>Minerale di machalite ×120 | 213.130 |
 
 ## Spira Gypceros
 
@@ -64,7 +64,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 32 | — | [Guardia](../abilita/guardia.md) 1 | Gypceros: Pelle ×10 | 960 |
-| T2 | 201 | — | [Guardia](../abilita/guardia.md) 1 | Gypceros: Pelle ×18<br>Gypceros: Cresta ×4 | 18.000 |
+| T2 | 201 | — | [Guardia](../abilita/guardia.md) 2 | Gypceros: Pelle ×18<br>Gypceros: Cresta ×4 | 18.000 |
 | T3 | 322 | 1 | [Guardia](../abilita/guardia.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gypceros: Pelle ×49<br>Gypceros: Cresta ×20<br>Minerale di machalite ×16 | 57.300 |
 | T4 | 429 | 1 | [Guardia](../abilita/guardia.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gypceros: Pelle ×103<br>Gypceros: Cresta ×53<br>Gypceros: Gemma ×10<br>Minerale di machalite ×35 | 96.410 |
 | T5 | 560 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | Gypceros: Pelle ×300<br>Gypceros: Cresta ×180<br>Gypceros: Gemma ×40<br>Minerale di machalite ×120 | 213.130 |

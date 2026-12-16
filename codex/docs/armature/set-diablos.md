@@ -35,7 +35,7 @@
 |---|---|---|---|---|---|
 | T1 | 66 | 1 | [Attacco su](../abilita/attacco-su.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×10 | 3.120 |
 | T2 | 226 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×18<br>Diablos: Coda ×4 | 21.990 |
-| T3 | 340 | 2 | [Furia](../abilita/furia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×49<br>Diablos: Coda ×20<br>Minerale di dragonite ×16 | 63.940 |
+| T3 | 340 | 2 | [Furia](../abilita/furia.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×49<br>Diablos: Coda ×20<br>Minerale di dragonite ×16 | 63.940 |
 | T4 | 442 | 2 | [Furia](../abilita/furia.md) 1<br>[Scherma](../abilita/scherma.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×103<br>Diablos: Coda ×53<br>Diablos: Gemma ×10<br>Minerale di dragonite ×35 | 103.980 |
 | T5 | 565 | 2 | [Furia](../abilita/furia.md) 1<br>[Scherma](../abilita/scherma.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×300<br>Diablos: Coda ×180<br>Diablos: Gemma ×40<br>Minerale di dragonite ×120 | 222.390 |
 
@@ -44,7 +44,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 66 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×10 | 3.120 |
-| T2 | 226 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×18<br>Diablos: Coda ×4 | 21.990 |
+| T2 | 226 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×18<br>Diablos: Coda ×4 | 21.990 |
 | T3 | 340 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Tenacia](../abilita/tenacia.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×49<br>Diablos: Coda ×20<br>Minerale di dragonite ×16 | 63.940 |
 | T4 | 442 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Tenacia](../abilita/tenacia.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×103<br>Diablos: Coda ×53<br>Diablos: Gemma ×10<br>Minerale di dragonite ×35 | 103.980 |
 | T5 | 565 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Tenacia](../abilita/tenacia.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | Diablos: Guscio ×300<br>Diablos: Coda ×180<br>Diablos: Gemma ×40<br>Minerale di dragonite ×120 | 222.390 |
@@ -54,7 +54,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 66 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Diablos: Guscio ×10 | 3.120 |
-| T2 | 226 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | Diablos: Guscio ×18<br>Diablos: Coda ×4 | 21.990 |
+| T2 | 226 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Diablos: Guscio ×18<br>Diablos: Coda ×4 | 21.990 |
 | T3 | 340 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | Diablos: Guscio ×49<br>Diablos: Coda ×20<br>Minerale di dragonite ×16 | 63.940 |
 | T4 | 442 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Diablos: Guscio ×103<br>Diablos: Coda ×53<br>Diablos: Gemma ×10<br>Minerale di dragonite ×35 | 103.980 |
 | T5 | 565 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Evasione](../abilita/evasione.md) 1 | Diablos: Guscio ×300<br>Diablos: Coda ×180<br>Diablos: Gemma ×40<br>Minerale di dragonite ×120 | 222.390 |

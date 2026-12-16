@@ -28,6 +28,7 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Torso (1) |
 | [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Torso (2) |
 | [Set Basarios](../armature/set-basarios.md) | C | Torso (2) |
 | [Set Lavasioth](../armature/set-lavasioth.md) | C | Cinta (1 → 2) |

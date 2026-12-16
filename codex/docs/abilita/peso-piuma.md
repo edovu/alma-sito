@@ -28,6 +28,8 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Velociprey](../armature/set-velociprey.md) | D | Guanti (1) |
+| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Elmo (1) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Torso (1) |
 
 ### Gemme
 

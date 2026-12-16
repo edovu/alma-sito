@@ -877,7 +877,7 @@ for a in abil:
     if ESS_SET.get(i):
         trovato = True
         p += ["**Essenza dei set:** " + ", ".join(f"[{SET_ID[x]['nome']}](../armature/{SSLUG[x]}.md)" for x in ESS_SET[i])
-              + " (2 pezzi = liv 1, 3-4 pezzi = liv 2, 5 pezzi = liv 3)", ""]
+              + (" (basta 1 pezzo)" if AB[i]["pezzi_min"] == 1 else " (2 pezzi = liv 1, 3-4 pezzi = liv 2, 5 pezzi = liv 3)"), ""]
     for titolo, fonte in (("Pezzi di armatura", FONTE_ARM), ("Pezzi di armatura (come abilità negativa)", NEG_ARM)):
         if fonte.get(i):
             trovato = True

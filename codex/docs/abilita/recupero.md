@@ -63,11 +63,9 @@
 | [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Cinta (1 → 3) |
 | [Set Rajang](../armature/set-rajang.md) | A | Elmo (1 → 2) |
 | [Set Gravios nero](../armature/set-gravios-nero.md) | A | Guanti (1 → 2) |
-| [Set Brachydios](../armature/set-brachydios.md) | A | Guanti (1) |
 | [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Cinta (1 → 3) |
-| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Cinta (1) |
 | [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Torso (1 → 2) |
-| [Set Ukanlos](../armature/set-ukanlos.md) | S | Torso (1 → 2) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Torso (2) |
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Cinta (1 → 3) |
 
 ### Gemme

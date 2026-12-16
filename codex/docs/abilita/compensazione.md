@@ -25,6 +25,8 @@ Danno base (attacco × arma, prima della difesa del mostro) ×1,7; i critici non
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Cinta (1) |
+| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Stivali (1) |
 | [Set Valstrax](../armature/set-valstrax.md) | A | Guanti (1) |
 
 

@@ -46,7 +46,7 @@
 | T1 | 77 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Plesioth verde: Scaglia ×10 | 3.890 |
 | T2 | 233 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | Plesioth verde: Scaglia ×18<br>Plesioth verde: Squama ×4 | 23.250 |
 | T3 | 345 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Evasione potente](../abilita/evasione-potente.md) 1 | Plesioth verde: Scaglia ×49<br>Plesioth verde: Squama ×20<br>Minerale di carbalite ×16 | 66.010 |
-| T4 | 446 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Evasione potente](../abilita/evasione-potente.md) 2 | Plesioth verde: Scaglia ×103<br>Plesioth verde: Squama ×53<br>Plesioth verde: Gemma ×10<br>Minerale di carbalite ×35 | 106.320 |
+| T4 | 446 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Evasione potente](../abilita/evasione-potente.md) 2 | Plesioth verde: Scaglia ×103<br>Plesioth verde: Squama ×53<br>Plesioth verde: Gemma ×10<br>Minerale di carbalite ×35 | 106.320 |
 | T5 | 567 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Evasione potente](../abilita/evasione-potente.md) 2 | Plesioth verde: Scaglia ×300<br>Plesioth verde: Squama ×180<br>Plesioth verde: Gemma ×40<br>Minerale di carbalite ×120 | 225.240 |
 
 ## Spira Plesioth verde

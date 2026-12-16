@@ -24,7 +24,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 89 | 1 | [Stamina su](../abilita/stamina-su.md) 1 | Amatsu: Scaglia ×10 | 4.940 |
-| T2 | 242 | 2 | [Stamina su](../abilita/stamina-su.md) 1 | Amatsu: Scaglia ×18<br>Amatsu: Pleura ×4 | 24.880 |
+| T2 | 242 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | Amatsu: Scaglia ×18<br>Amatsu: Pleura ×4 | 24.880 |
 | T3 | 351 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | Amatsu: Scaglia ×49<br>Amatsu: Pleura ×20<br>Minerale di carbalite ×16 | 68.660 |
 | T4 | 452 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | Amatsu: Scaglia ×103<br>Amatsu: Pleura ×53<br>Amatsu: Gemma ×10<br>Minerale di carbalite ×35 | 109.320 |
 | T5 | 569 | 3 | [Stamina su](../abilita/stamina-su.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | Amatsu: Scaglia ×300<br>Amatsu: Pleura ×180<br>Amatsu: Gemma ×40<br>Minerale di carbalite ×120 | 228.880 |
@@ -65,8 +65,8 @@
 |---|---|---|---|---|---|
 | T1 | 89 | 1 | [Instancabile](../abilita/instancabile.md) 1 | Amatsu: Scaglia ×10 | 4.940 |
 | T2 | 242 | 1 | [Instancabile](../abilita/instancabile.md) 2 | Amatsu: Scaglia ×18<br>Amatsu: Pleura ×4 | 24.880 |
-| T3 | 351 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Amatsu: Scaglia ×49<br>Amatsu: Pleura ×20<br>Minerale di carbalite ×16 | 68.660 |
-| T4 | 452 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | Amatsu: Scaglia ×103<br>Amatsu: Pleura ×53<br>Amatsu: Gemma ×10<br>Minerale di carbalite ×35 | 109.320 |
+| T3 | 351 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Amatsu: Scaglia ×49<br>Amatsu: Pleura ×20<br>Minerale di carbalite ×16 | 68.660 |
+| T4 | 452 | 2 | [Instancabile](../abilita/instancabile.md) 2 | Amatsu: Scaglia ×103<br>Amatsu: Pleura ×53<br>Amatsu: Gemma ×10<br>Minerale di carbalite ×35 | 109.320 |
 | T5 | 569 | 2 | [Instancabile](../abilita/instancabile.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | Amatsu: Scaglia ×300<br>Amatsu: Pleura ×180<br>Amatsu: Gemma ×40<br>Minerale di carbalite ×120 | 228.880 |
 
 ## Vedi anche

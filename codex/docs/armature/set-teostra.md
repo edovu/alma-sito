@@ -45,8 +45,8 @@
 |---|---|---|---|---|---|
 | T1 | 61 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | Teostra: Scaglia ×10 | 2.710 |
 | T2 | 222 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | Teostra: Scaglia ×18<br>Teostra: Criniera ×4 | 21.310 |
-| T3 | 337 | 2 | [Furia](../abilita/furia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | Teostra: Scaglia ×49<br>Teostra: Criniera ×20<br>Minerale di dragonite ×16 | 62.820 |
-| T4 | 440 | 2 | [Attacco su](../abilita/attacco-su.md) 3 | Teostra: Scaglia ×103<br>Teostra: Criniera ×53<br>Teostra: Gemma ×10<br>Minerale di dragonite ×35 | 102.710 |
+| T3 | 337 | 2 | [Furia](../abilita/furia.md) 1 | Teostra: Scaglia ×49<br>Teostra: Criniera ×20<br>Minerale di dragonite ×16 | 62.820 |
+| T4 | 440 | 2 | [Furia](../abilita/furia.md) 1 | Teostra: Scaglia ×103<br>Teostra: Criniera ×53<br>Teostra: Gemma ×10<br>Minerale di dragonite ×35 | 102.710 |
 | T5 | 564 | 3 | [Furia](../abilita/furia.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | Teostra: Scaglia ×300<br>Teostra: Criniera ×180<br>Teostra: Gemma ×40<br>Minerale di dragonite ×120 | 220.840 |
 
 ## Bracciali Teostra
@@ -54,7 +54,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 61 | 1 | [Amicizia](../abilita/amicizia.md) 1 | Teostra: Scaglia ×10 | 2.710 |
-| T2 | 222 | 1 | [Amicizia](../abilita/amicizia.md) 1 | Teostra: Scaglia ×18<br>Teostra: Criniera ×4 | 21.310 |
+| T2 | 222 | 1 | [Amicizia](../abilita/amicizia.md) 2 | Teostra: Scaglia ×18<br>Teostra: Criniera ×4 | 21.310 |
 | T3 | 337 | 1 | [Amicizia](../abilita/amicizia.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Teostra: Scaglia ×49<br>Teostra: Criniera ×20<br>Minerale di dragonite ×16 | 62.820 |
 | T4 | 440 | 2 | [Amicizia](../abilita/amicizia.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Teostra: Scaglia ×103<br>Teostra: Criniera ×53<br>Teostra: Gemma ×10<br>Minerale di dragonite ×35 | 102.710 |
 | T5 | 564 | 2 | [Amicizia](../abilita/amicizia.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | Teostra: Scaglia ×300<br>Teostra: Criniera ×180<br>Teostra: Gemma ×40<br>Minerale di dragonite ×120 | 220.840 |
@@ -74,7 +74,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 61 | — | [Stamina su](../abilita/stamina-su.md) 1 | Teostra: Scaglia ×10 | 2.710 |
-| T2 | 222 | 1 | [Stamina su](../abilita/stamina-su.md) 1 | Teostra: Scaglia ×18<br>Teostra: Criniera ×4 | 21.310 |
+| T2 | 222 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | Teostra: Scaglia ×18<br>Teostra: Criniera ×4 | 21.310 |
 | T3 | 337 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | Teostra: Scaglia ×49<br>Teostra: Criniera ×20<br>Minerale di dragonite ×16 | 62.820 |
 | T4 | 440 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Teostra: Scaglia ×103<br>Teostra: Criniera ×53<br>Teostra: Gemma ×10<br>Minerale di dragonite ×35 | 102.710 |
 | T5 | 564 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | Teostra: Scaglia ×300<br>Teostra: Criniera ×180<br>Teostra: Gemma ×40<br>Minerale di dragonite ×120 | 220.840 |

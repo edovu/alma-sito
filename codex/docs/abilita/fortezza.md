@@ -41,7 +41,7 @@
 | [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Torso (1) |
 | [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Guanti (1) |
 | [Set Basarios](../armature/set-basarios.md) | C | Torso (1) |
-| [Set Lavasioth](../armature/set-lavasioth.md) | C | Cinta (1), Stivali (1) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Stivali (1) |
 | [Set Saggezza](../armature/set-saggezza.md) | C | Torso (1) |
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Torso (1), Stivali (1) |
 | [Set Gammoth](../armature/set-gammoth.md) | B | Elmo (1), Stivali (1) |

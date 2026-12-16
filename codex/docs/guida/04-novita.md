@@ -31,6 +31,9 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 - I set dei mostri piccoli hanno **5 pezzi**
 - Set più diversi tra loro
+- Le abilità crescono di grado in grado: un'abilità base può diventare la sua **abilità composta** e non sparisce più
+- Ogni abilità è su almeno **3 pezzi diversi**
+- **Anima Rossa** su tutti i set Rathian e Daimyo Hermitaur, **Anima Blu** su tutti i set Rathalos e Shogun Ceanataur
 - Gradi **IV** e **V** più resistenti
 
 ### Oggetti

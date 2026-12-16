@@ -24,7 +24,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 83 | 1 | [Scherma](../abilita/scherma.md) 1 | Monoblos bianco: Guscio ×10 | 4.400 |
-| T2 | 237 | 2 | [Scherma](../abilita/scherma.md) 1 | Monoblos bianco: Guscio ×18<br>Monoblos bianco: Corno ×4 | 24.060 |
+| T2 | 237 | 2 | [Scherma](../abilita/scherma.md) 2 | Monoblos bianco: Guscio ×18<br>Monoblos bianco: Corno ×4 | 24.060 |
 | T3 | 348 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | Monoblos bianco: Guscio ×49<br>Monoblos bianco: Corno ×20<br>Minerale di carbalite ×16 | 67.330 |
 | T4 | 449 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | Monoblos bianco: Guscio ×103<br>Monoblos bianco: Corno ×53<br>Monoblos bianco: Gemma ×10<br>Minerale di carbalite ×35 | 107.820 |
 | T5 | 568 | 3 | [Scherma](../abilita/scherma.md) 2<br>[Opportunista](../abilita/opportunista.md) 2 | Monoblos bianco: Guscio ×300<br>Monoblos bianco: Corno ×180<br>Monoblos bianco: Gemma ×40<br>Minerale di carbalite ×120 | 227.060 |
@@ -35,7 +35,7 @@
 |---|---|---|---|---|---|
 | T1 | 83 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 1 | Monoblos bianco: Guscio ×10 | 4.400 |
 | T2 | 237 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | Monoblos bianco: Guscio ×18<br>Monoblos bianco: Corno ×4 | 24.060 |
-| T3 | 348 | 2 | [Oscurità](../abilita/oscurita.md) 1<br>[Attacco perforante](../abilita/attacco-perforante.md) 1 | Monoblos bianco: Guscio ×49<br>Monoblos bianco: Corno ×20<br>Minerale di carbalite ×16 | 67.330 |
+| T3 | 348 | 2 | [Oscurità](../abilita/oscurita.md) 1 | Monoblos bianco: Guscio ×49<br>Monoblos bianco: Corno ×20<br>Minerale di carbalite ×16 | 67.330 |
 | T4 | 449 | 3 | [Oscurità](../abilita/oscurita.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Monoblos bianco: Guscio ×103<br>Monoblos bianco: Corno ×53<br>Monoblos bianco: Gemma ×10<br>Minerale di carbalite ×35 | 107.820 |
 | T5 | 568 | 3 | [Oscurità](../abilita/oscurita.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | Monoblos bianco: Guscio ×300<br>Monoblos bianco: Corno ×180<br>Monoblos bianco: Gemma ×40<br>Minerale di carbalite ×120 | 227.060 |
 

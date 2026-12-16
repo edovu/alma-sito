@@ -54,9 +54,9 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 63 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 1 | Mizutsune: Pinna ×10 | 2.910 |
-| T2 | 224 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 1 | Mizutsune: Pinna ×18<br>Mizutsune: Scaglia ×4 | 21.650 |
-| T3 | 338 | 1 | [Fomentare](../abilita/fomentare.md) 1<br>[Incoraggiare](../abilita/incoraggiare.md) 1 | Mizutsune: Pinna ×49<br>Mizutsune: Scaglia ×20<br>Minerale di dragonite ×16 | 63.380 |
-| T4 | 441 | 2 | [Incoraggiare](../abilita/incoraggiare.md) 2<br>[Evasione potente](../abilita/evasione-potente.md) 1 | Mizutsune: Pinna ×103<br>Mizutsune: Scaglia ×53<br>Mizutsune: Gemma ×10<br>Minerale di dragonite ×35 | 103.350 |
+| T2 | 224 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 2 | Mizutsune: Pinna ×18<br>Mizutsune: Scaglia ×4 | 21.650 |
+| T3 | 338 | 1 | [Fomentare](../abilita/fomentare.md) 1 | Mizutsune: Pinna ×49<br>Mizutsune: Scaglia ×20<br>Minerale di dragonite ×16 | 63.380 |
+| T4 | 441 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Evasione potente](../abilita/evasione-potente.md) 1 | Mizutsune: Pinna ×103<br>Mizutsune: Scaglia ×53<br>Mizutsune: Gemma ×10<br>Minerale di dragonite ×35 | 103.350 |
 | T5 | 565 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Evasione potente](../abilita/evasione-potente.md) 2 | Mizutsune: Pinna ×300<br>Mizutsune: Scaglia ×180<br>Mizutsune: Gemma ×40<br>Minerale di dragonite ×120 | 221.620 |
 
 ## Spira Mizutsune
@@ -74,7 +74,7 @@
 | Tier | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | T1 | 63 | — | [Colpo doppio](../abilita/colpo-doppio.md) 1 | Mizutsune: Pinna ×10 | 2.910 |
-| T2 | 224 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 1 | Mizutsune: Pinna ×18<br>Mizutsune: Scaglia ×4 | 21.650 |
+| T2 | 224 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | Mizutsune: Pinna ×18<br>Mizutsune: Scaglia ×4 | 21.650 |
 | T3 | 338 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Medicina](../abilita/medicina.md) 1 | Mizutsune: Pinna ×49<br>Mizutsune: Scaglia ×20<br>Minerale di dragonite ×16 | 63.380 |
 | T4 | 441 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Medicina](../abilita/medicina.md) 1 | Mizutsune: Pinna ×103<br>Mizutsune: Scaglia ×53<br>Mizutsune: Gemma ×10<br>Minerale di dragonite ×35 | 103.350 |
 | T5 | 565 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Medicina](../abilita/medicina.md) 1 | Mizutsune: Pinna ×300<br>Mizutsune: Scaglia ×180<br>Mizutsune: Gemma ×40<br>Minerale di dragonite ×120 | 221.620 |
