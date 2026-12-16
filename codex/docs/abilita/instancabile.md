@@ -20,10 +20,10 @@
 | Livello | Effetto |
 |---|---|
 | 1 | 5% di probabilità di non consumare stamina durante un attacco |
-| 2 | 10% di probabilità di non consumare stamina durante un attacco |
-| 3 | 20% di probabilità di non consumare stamina durante un attacco |
-| 4 | 25% di probabilità di non consumare stamina durante un attacco |
-| 5 | 30% di probabilità di non consumare stamina durante un attacco |
+| 2 | 8% di probabilità di non consumare stamina durante un attacco |
+| 3 | 10% di probabilità di non consumare stamina durante un attacco |
+| 4 | 15% di probabilità di non consumare stamina durante un attacco |
+| 5 | 20% di probabilità di non consumare stamina durante un attacco |
 
 ## Dove si trova
 

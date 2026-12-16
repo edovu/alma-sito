@@ -8,6 +8,10 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 - **Veleno** e **sanguinamento** vanno a **stack**: ogni colpo che li infligge aggiunge uno stack da **0,05%** della vita del mostro a ogni attacco, fino a **20 stack** (1%)
 
+### Abilità
+
+- **Instancabile**: 5 / 8 / 10 / 15 / 20% che l'attacco non costi stamina (prima fino al 30%)
+
 ## Versione 0.11.1
 
 ### Mostri
