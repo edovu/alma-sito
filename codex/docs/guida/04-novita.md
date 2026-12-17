@@ -13,18 +13,20 @@ Le note delle ultime versioni del bot, dalla più recente.
 - **Instancabile**: 3 / 5 / 8 / 10 / 15% che l'attacco non costi stamina (prima fino al 30%)
 - **Ripresa**: 5 / 10% di riavere 1 stamina a ogni attacco, max 20 stamina (prima 10 / 15%)
 - **Compensazione**: danno base ×1,5 (prima ×1,7)
-- **Attacco forte**: ×1,25 / 1,30 / 1,35 (prima 1,45 al 3), +35 all'attacco base ogni 100 livelli (prima +50)
+- **Attacco forte**: ×1,25 / 1,30 / 1,35 (prima 1,45 al 3), +25 all'attacco base ogni 100 livelli (prima +50)
 - **Opportunista**: con il mostro al **20%** della vita (prima 40%), attacco ×1,03 / 1,05 / 1,10 / 1,15 / 1,20
-- **Attacco perforante**: solo sulla difesa ridotta dalla propria arma (Lancia, fatica e ryuki inflitti da sé)
+- **Attacco perforante**: solo sulla difesa ridotta dalla propria arma
+- **Occhio critico**: +30 al livello 5 (prima +40)
+- **Punto debole**: con una parte recisa o la testa rotta +25 / 30 / 40 (prima 35 / 40 / 50)
 - **Indebolito**: ×1,05 / 1,10 (prima 1,15)
 - **Stamina su**: danno −10% a ogni livello
 - **Scherma**: +3 / 5 / 10% del danno finale (prima 5 / 8 / 15%)
-- **Incessante**: ciclo di 5 colpi che riparte sempre: +3 / 5 / 10 / 12 / 15% di danno, poi di nuovo +3%, a ogni livello; il livello dà solo affinità fissa +5 / 10 / 15 (20 / 25 con lo Zinogre) (prima +2 / 3 / 5% e affinità per colpo, fino a 15 colpi)
+- **Incessante**: ciclo di 5 colpi che riparte sempre, +3 / 5 / 10 / 12 / 15% di danno a ogni livello; il livello dà affinità fissa +5 / 10 / 15 (20 / 25 con lo Zinogre)
 
 ### Livelli
 
 - L'esperienza per salire è una curva continua: ogni livello costa sempre un po' più del precedente (prima alcuni livelli costavano meno)
-- I livelli sono tarati sulla **squadra**: il **250** arriva poco prima del **ciclo 5** e il **500** alla fine del **ciclo 10**, ripetendo i mostri persi. Fino al 100 non cambia nulla, dal 100 al 250 si sale più piano, oltre il 270 molto più facilmente di prima (prima ci si fermava intorno al 340)
+- I livelli sono tarati sulla **squadra**: il **250** arriva poco prima del **ciclo 5** e il **500** alla fine del **ciclo 10**, ripetendo i mostri persi. Fino al 100 non cambia nulla, dal 100 al 250 si sale più piano, oltre il 270 più facilmente
 - Ognuno resta al suo livello e alla stessa percentuale verso il successivo
 
 ### Admin

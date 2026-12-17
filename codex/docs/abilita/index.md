@@ -17,7 +17,7 @@ Ci sono **83 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 | [Amicizia](amicizia.md) | Condizionale | tutte le armi: danno ×(1,05 + 0,03/0,05/0,1 per ogni altro giocatore che ha già colpito il mostro) | max 3 | [Gemma Amicizia](../oggetti/gemma-amicizia-i.md) |
 | [Anormalità](anormalita.md) | Combinata | dà livelli di Status up, Medicina, Ricerca dello status | max 3 | [Gemma Anormalità](../oggetti/gemma-anormalita-i.md) |
 | [Artiglieria](artiglieria.md) | Arma | Lancia-fucile: danno base degli spari ×1,2/1,4/1,7; Balestra pesante: danni ×1,2/1,4/1,7 | max 3; solo Lancia-fucile, Balestra pesante | [Gemma Artiglieria](../oggetti/gemma-artiglieria-i.md) |
-| [Attacco forte](attacco-forte.md) | Offensiva | attacco = (attacco base + 35 per ogni 100 livelli completi) × 1,25/1,3/1,35 (+0,01 per ogni livello di Attacco su); sostituisce Attacco su | max 3 | [Gemma Attacco forte](../oggetti/gemma-attacco-forte-i.md) |
+| [Attacco forte](attacco-forte.md) | Offensiva | attacco = (attacco base + 25 per ogni 100 livelli completi) × 1,25/1,3/1,35 (+0,01 per ogni livello di Attacco su); sostituisce Attacco su | max 3 | [Gemma Attacco forte](../oggetti/gemma-attacco-forte-i.md) |
 | [Attacco perforante](attacco-perforante.md) | Arma | le riduzioni di difesa del mostro fatte dalla tua arma (Lancia, fatica e ryuki inflitti da te) sono più forti di 0,05/0,1/0,2/0,25/0,3 | max 3 (5 con [Essenza del Glavenus](essenza-del-glavenus.md)); solo Lancia, Tonfa, Spadascia (e olio resistenza, ryuki) | [Gemma Attacco perforante](../oggetti/gemma-attacco-perforante-i.md) |
 | [Attacco su](attacco-su.md) | Offensiva | attacco ×1,05/1,08/1,13/1,18/1,25 (ignorato se hai Attacco forte: lì ogni livello dà +0,01 al valore di Attacco forte) | max 5 | [Gemma Attacco su](../oggetti/gemma-attacco-su-i.md) |
 | [Balistica](balistica.md) | Arma | Balestra pesante: conta 1,5·1/2 minuti di caccia in più; Arco: moltiplicatore massimo +0,1·1/2 | max 2; solo Balestra pesante, Arco | [Gemma Balistica](../oggetti/gemma-balistica-i.md) |
@@ -51,13 +51,13 @@ Ci sono **83 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 | [Maestro del Ko](maestro-del-ko.md) | Arma | Martello: probabilità di KO +15% a ogni colpo; Corno: il recital manda il mostro KO | max 1; solo Martello, Corno da caccia | [Gemma Maestro del Ko](../oggetti/gemma-maestro-del-ko-i.md) |
 | [Maledizione](maledizione.md) | Negativa | il tiro del critico è Unlucky | max 1 | — |
 | [Medicina](medicina.md) | Status | danni ×1,04/1,08/1,15 nel colpo in cui infliggi uno status | max 3 | [Gemma Medicina](../oggetti/gemma-medicina-i.md) |
-| [Occhio critico](occhio-critico.md) | Critico | chance di critico +5/10/20/25/40 | max 5 | [Gemma Occhio critico](../oggetti/gemma-occhio-critico-i.md) |
+| [Occhio critico](occhio-critico.md) | Critico | chance di critico +5/10/20/25/30 | max 5 | [Gemma Occhio critico](../oggetti/gemma-occhio-critico-i.md) |
 | [Opportunista](opportunista.md) | Condizionale | con mostro al 20% della vita o meno: attacco ×1,03/1,05/1,1/1,15/1,2 e affinità +2/5/9/12/18 | max 5 | [Gemma Opportunista](../oggetti/gemma-opportunista-i.md) |
 | [Oscurità](oscurita.md) | Combinata | dà livelli di Attacco perforante, Indebolito | max 2 | [Gemma Oscurità](../oggetti/gemma-oscurita-i.md) |
 | [Pacifico](pacifico.md) | Negativa | affinità −10/15/20/25/30 (se diventa negativa: colpo debole ×0,8, con probabilità pari all'affinità senza segno) | max 5 | — |
 | [Pazienza](pazienza.md) | Condizionale | negli ultimi 5 minuti della caccia l'attacco sale da ×1 a ×2 | max 1 | [Gemma Pazienza](../oggetti/gemma-pazienza-i.md) |
 | [Peso piuma](peso-piuma.md) | Condizionale | attacco ×(1 + 0,2 per ogni pezzo di armatura mancante) | max 1 | [Gemma Peso piuma](../oggetti/gemma-peso-piuma-i.md) |
-| [Punto debole](punto-debole.md) | Critico | chance di critico +20/25/35; se il mostro ha una parte recisa o la testa rotta +35/40/50 | max 3 | [Gemma Punto debole](../oggetti/gemma-punto-debole-i.md) |
+| [Punto debole](punto-debole.md) | Critico | chance di critico +20/25/35; se il mostro ha una parte recisa o la testa rotta +25/30/40 | max 3 | [Gemma Punto debole](../oggetti/gemma-punto-debole-i.md) |
 | [Re del Kickboxing](re-del-kickboxing.md) | Combinata | dà livelli di Colpo disarmato, Attacco forte | max 1; solo disarmato | [Gemma Re del Kickboxing](../oggetti/gemma-re-del-kickboxing-i.md) |
 | [Recupero](recupero.md) | Statistica | dopo ogni attacco, prima del contrattacco (anche se non c'è), recuperi 0,5/1/2/3/4% della vita massima | max 3 (5 con [Essenza del Deviljho](essenza-del-deviljho.md)) | [Gemma Recupero](../oggetti/gemma-recupero-i.md) |
 | [Ricerca dello status](ricerca-dello-status.md) | Status | danni ×1,15 se il mostro ha già lo status che infliggi | max 1 | [Gemma Ricerca dello status](../oggetti/gemma-ricerca-dello-status-i.md) |

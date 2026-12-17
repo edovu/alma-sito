@@ -23,7 +23,7 @@
 | 2 | chance di critico +10 |
 | 3 | chance di critico +20 |
 | 4 | chance di critico +25 |
-| 5 | chance di critico +40 |
+| 5 | chance di critico +30 |
 
 ## Dove si trova
 

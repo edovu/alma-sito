@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | chance di critico +20; se il mostro ha una parte recisa o la testa rotta +35/40/50 |
-| 2 | chance di critico +25; se il mostro ha una parte recisa o la testa rotta +35/40/50 |
-| 3 | chance di critico +35; se il mostro ha una parte recisa o la testa rotta +35/40/50 |
+| 1 | chance di critico +20; se il mostro ha una parte recisa o la testa rotta +25/30/40 |
+| 2 | chance di critico +25; se il mostro ha una parte recisa o la testa rotta +25/30/40 |
+| 3 | chance di critico +35; se il mostro ha una parte recisa o la testa rotta +25/30/40 |
 
 ## Dove si trova
 
