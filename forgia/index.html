@@ -483,7 +483,7 @@ textarea.code{min-height:96px;word-break:break-all}
 
     </div>
   </div>
-  <p class="note" id="foot">Dati del bot: armi, armature, gemme e talismani aggiornati. Il danno è una simulazione del colpo medio: abilità condizionali (Opportunista, Adrenalina, Lupo solitario…) sono indicate ma non entrano nel numero.</p>
+  <p class="note" id="foot">Dati del bot: armi, armature, gemme e talismani aggiornati. Il danno è una simulazione del colpo medio: abilità condizionali (Opportunista, Adrenalina, Lupo solitario, il ciclo di Incessante…) sono indicate ma non entrano nel numero.</p>
 </main>
 <dialog id="importDlg" aria-labelledby="impT">
   <form method="dialog" class="dlg">
@@ -859,7 +859,7 @@ function render(note){
     $('modV').textContent='×'+S.mod.toFixed(2).replace(/0$/,'')+(S.modMax>S.mod?' – ×'+S.modMax.toFixed(2).replace(/0$/,''):'');$('modV').title=S.nota||'';
     $('effV').textContent=S.normal;$('critHit').textContent=S.critHit;$('critHit').previousElementSibling.textContent=S.feeble?'Colpo debole':'Colpo critico';
     $('eqCount').textContent+=` · difesa ${t.def}`;
-    $('foot').innerHTML=`Colpo calcolato con il primo moltiplicatore della classe${S.nota?' ('+S.nota+')':''}, contro un mostro con difesa 0: nel bot si sottrae la difesa del mostro (dopo il critico) e Scherma si applica dopo. Danno medio con ${S.feeble?'i colpi deboli':'i critici'}: <b>${S.medio}</b>. Le abilità condizionali (Lupo solitario, Adrenalina, Opportunista, Pazienza, Incessante…) e i buff del Corno non sono inclusi.`}
+    $('foot').innerHTML=`Colpo calcolato con il primo moltiplicatore della classe${S.nota?' ('+S.nota+')':''}, contro un mostro con difesa 0: nel bot si sottrae la difesa del mostro (dopo il critico) e Scherma si applica dopo. Danno medio con ${S.feeble?'i colpi deboli':'i critici'}: <b>${S.medio}</b>. Incluse l'affinità fissa di Incessante e il danno ×0,9 di Stamina su; le abilità condizionali (Lupo solitario, Adrenalina, Opportunista, Pazienza, il ciclo +3/5/10/12/15% di Incessante…) e i buff del Corno non sono inclusi.`}
   else{$('atkBrk').innerHTML=`Base <b>${t.base}</b> + arma <b>${t.watk}</b> + skill <b>${t.satk}</b>`;$('critBrk').innerHTML=`Affinità arma <b>${t.w?t.w.aff:0}%</b> + Occhio critico <b>${t.eff.crit*10}%</b>`}
   if(!FD){$('critV').textContent=t.crit+'%';$('modV').textContent='×'+t.mod;$('effV').textContent=Math.round(t.atk*t.mod);$('critHit').textContent=Math.round(t.atk*t.mod*CONFIG.critMult)}
   // skills
@@ -1221,7 +1221,7 @@ function difesa(t){
     ['Evasione',ev?`${pc(ev)} di non subire danni`:''],
     ['Tenacia',ten?'un colpo letale ti lascia a 1 di vita (una volta per mostro)':''],
     ['Recupero',re?`+${nf(Math.max(1,Math.round(hp*re/100)))} vita dopo ogni attacco, prima del contrattacco (${pc(re)})`:''],
-    ['Stamina',`${stB} dal livello${stBon?` + ${stBon} da Stamina su`:''}`],
+    ['Stamina',`${stB} dal livello${stBon?` + ${stBon} da Stamina su (danno di ogni attacco ×0,9)`:''}`],
     ['Instancabile',inst?`${pc(inst)} di non consumare stamina`:''],
     ['Ripresa',rip?`${pc(rip)} di recuperare 1 stamina a ogni colpo (max 20)`:''],
   ];
