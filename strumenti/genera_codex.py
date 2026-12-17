@@ -1703,7 +1703,7 @@ Ogni attacco costa 1 stamina; il primo attacco con un'arma diversa dalla precede
     - se sei **sotto** il mostro, prendi al massimo l'esperienza dell'ultimo mostro con livello consigliato fino al tuo livello ×1,2.
 - **Limite dell'uccisione:** ogni uccisione e ogni Ricerca danno **al massimo il 120%** dell'esperienza che serve per il livello successivo, e fanno salire **al massimo di 1 livello**. L'esperienza dei singoli colpi non ha questo limite.
 - Il bottone **Ricerca**, al posto dell'attacco, dà l'esperienza dell'uccisione più quella di 2 colpi di stamina (con lo stesso limite).
-- {ab_link(54)} aumenta l'esperienza guadagnata. Dal livello **100** serve più esperienza: +15% al 100, fino a +75% al 499 (già nella tabella sopra).
+- {ab_link(54)} aumenta l'esperienza guadagnata. I livelli sono tarati sulla **squadra**: il **250** arriva poco prima del **ciclo 5** e il **500** alla fine del **ciclo 10**; ogni livello costa sempre un po' più del precedente (vedi la tabella sopra).
 
 ## Il profilo
 

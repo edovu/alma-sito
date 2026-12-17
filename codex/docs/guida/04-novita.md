@@ -10,7 +10,8 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 ### Abilità
 
-- **Instancabile**: 5 / 8 / 10 / 15 / 20% che l'attacco non costi stamina (prima fino al 30%)
+- **Instancabile**: 3 / 5 / 8 / 10 / 15% che l'attacco non costi stamina (prima fino al 30%)
+- **Ripresa**: 5 / 10% di riavere 1 stamina a ogni attacco, max 20 stamina (prima 10 / 15%)
 - **Compensazione**: danno base ×1,5 (prima ×1,7)
 - **Attacco forte**: +35 all'attacco base ogni 100 livelli (prima +50)
 - **Scherma**: +3 / 5 / 10% del danno finale (prima 5 / 8 / 15%)
@@ -18,7 +19,9 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 ### Livelli
 
-- L'esperienza per salire è una curva continua: ogni livello costa sempre un po' più del precedente (prima alcuni livelli costavano meno). Ognuno resta al suo livello e alla stessa percentuale verso il successivo
+- L'esperienza per salire è una curva continua: ogni livello costa sempre un po' più del precedente (prima alcuni livelli costavano meno)
+- I livelli sono tarati sulla **squadra**: il **250** arriva poco prima del **ciclo 5** e il **500** alla fine del **ciclo 10**, ripetendo i mostri persi. Fino al 100 non cambia nulla, dal 100 al 250 si sale più piano, oltre il 270 molto più facilmente di prima (prima ci si fermava intorno al 340)
+- Ognuno resta al suo livello e alla stessa percentuale verso il successivo
 
 ### Admin
 

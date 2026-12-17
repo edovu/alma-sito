@@ -19,8 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | 10% di probabilità di recuperare 1 punto di stamina a ogni colpo (massimo 20) |
-| 2 | 15% di probabilità di recuperare 1 punto di stamina a ogni colpo (massimo 20) |
+| 1 | 5% di probabilità di recuperare 1 punto di stamina a ogni colpo (massimo 20) |
+| 2 | 10% di probabilità di recuperare 1 punto di stamina a ogni colpo (massimo 20) |
 
 ## Dove si trova
 

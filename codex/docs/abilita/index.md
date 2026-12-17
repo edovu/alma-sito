@@ -43,7 +43,7 @@ Ci sono **83 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 | [Incessante](incessante.md) | Condizionale | ciclo di 5 colpi che riparte sempre (si azzera a ogni mostro): danni +3/5/10/12/15% dal 1° al 5° colpo, poi di nuovo +3%, uguale a ogni livello; affinità fissa +5/10/15/20/25 su ogni attacco (non si accumula); un attacco con più colpi prende la media dei bonus dei suoi colpi | max 3 (5 con [Essenza dello Zinogre](essenza-dello-zinogre.md)) | [Gemma Incessante](../oggetti/gemma-incessante-i.md) |
 | [Incoraggiare](incoraggiare.md) | Arma | danni ×1,1/1,3 se è attiva una melodia del corno | max 2; solo Corno da caccia | [Gemma Incoraggiare](../oggetti/gemma-incoraggiare-i.md) |
 | [Indebolito](indebolito.md) | Condizionale | danni ×1,05/1,15 se il mostro ha la difesa ridotta | max 2 | [Gemma Indebolito](../oggetti/gemma-indebolito-i.md) |
-| [Instancabile](instancabile.md) | Statistica | 5/8/10/15/20% di probabilità di non consumare stamina durante un attacco | max 5 | [Gemma Instancabile](../oggetti/gemma-instancabile-i.md) |
+| [Instancabile](instancabile.md) | Statistica | 3/5/8/10/15% di probabilità di non consumare stamina durante un attacco | max 5 | [Gemma Instancabile](../oggetti/gemma-instancabile-i.md) |
 | [Kickboxer](kickboxer.md) | Combinata | dà livelli di Attacco su, Colpo disarmato | max 2; solo disarmato | [Gemma Kickboxer](../oggetti/gemma-kickboxer-i.md) |
 | [Lampo](lampo.md) | Combinata | dà livelli di Bonus critico, Occhio critico | max 2 | [Gemma Lampo](../oggetti/gemma-lampo-i.md) |
 | [Lupo solitario](lupo-solitario.md) | Condizionale | attacco ×1,2/1,3/1,5/1,7/2 se si attacca per primi | max 3 (5 con [Essenza del Valstrax](essenza-del-valstrax.md)) | [Gemma Lupo solitario](../oggetti/gemma-lupo-solitario-i.md) |
@@ -61,7 +61,7 @@ Ci sono **83 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 | [Re del Kickboxing](re-del-kickboxing.md) | Combinata | dà livelli di Colpo disarmato, Attacco forte | max 1; solo disarmato | [Gemma Re del Kickboxing](../oggetti/gemma-re-del-kickboxing-i.md) |
 | [Recupero](recupero.md) | Statistica | dopo ogni attacco, prima del contrattacco (anche se non c'è), recuperi 0,5/1/2/3/4% della vita massima | max 3 (5 con [Essenza del Deviljho](essenza-del-deviljho.md)) | [Gemma Recupero](../oggetti/gemma-recupero-i.md) |
 | [Ricerca dello status](ricerca-dello-status.md) | Status | danni ×1,15 se il mostro ha già lo status che infliggi | max 1 | [Gemma Ricerca dello status](../oggetti/gemma-ricerca-dello-status-i.md) |
-| [Ripresa](ripresa.md) | Statistica | 10/15% di probabilità di recuperare 1 punto di stamina a ogni colpo (massimo 20) | max 2 | [Gemma Ripresa](../oggetti/gemma-ripresa-i.md) |
+| [Ripresa](ripresa.md) | Statistica | 5/10% di probabilità di recuperare 1 punto di stamina a ogni colpo (massimo 20) | max 2 | [Gemma Ripresa](../oggetti/gemma-ripresa-i.md) |
 | [Scherma](scherma.md) | Offensiva | danno finale +3/5/10% (dopo la difesa) | max 3 | [Gemma Scherma](../oggetti/gemma-scherma-i.md) |
 | [Schivata critica](schivata-critica.md) | Condizionale | dopo una schivata (Evasione o Arco), l'attacco successivo ha affinità +5/10/20 e moltiplicatore critico +0,1 | max 3 | [Gemma Schivata critica](../oggetti/gemma-schivata-critica-i.md) |
 | [Sovraccarico](sovraccarico.md) | Combinata | dà livelli di Artiglieria, Balistica, Cartucciera | max 3; solo Lancia-fucile, Balestra pesante, Arco | [Gemma Sovraccarico](../oggetti/gemma-sovraccarico-i.md) |
