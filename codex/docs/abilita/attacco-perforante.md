@@ -19,11 +19,11 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | le riduzioni di difesa del mostro sono più forti di 0,05 |
-| 2 | le riduzioni di difesa del mostro sono più forti di 0,1 |
-| 3 | le riduzioni di difesa del mostro sono più forti di 0,2 |
-| 4 *(con essenza)* | le riduzioni di difesa del mostro sono più forti di 0,25 |
-| 5 *(con essenza)* | le riduzioni di difesa del mostro sono più forti di 0,3 |
+| 1 | le riduzioni di difesa del mostro fatte dalla tua arma (Lancia, fatica e ryuki inflitti da te) sono più forti di 0,05 |
+| 2 | le riduzioni di difesa del mostro fatte dalla tua arma (Lancia, fatica e ryuki inflitti da te) sono più forti di 0,1 |
+| 3 | le riduzioni di difesa del mostro fatte dalla tua arma (Lancia, fatica e ryuki inflitti da te) sono più forti di 0,2 |
+| 4 *(con essenza)* | le riduzioni di difesa del mostro fatte dalla tua arma (Lancia, fatica e ryuki inflitti da te) sono più forti di 0,25 |
+| 5 *(con essenza)* | le riduzioni di difesa del mostro fatte dalla tua arma (Lancia, fatica e ryuki inflitti da te) sono più forti di 0,3 |
 
 ## Dove si trova
 

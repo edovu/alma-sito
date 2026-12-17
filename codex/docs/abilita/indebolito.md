@@ -20,7 +20,7 @@
 | Livello | Effetto |
 |---|---|
 | 1 | danni ×1,05 se il mostro ha la difesa ridotta |
-| 2 | danni ×1,15 se il mostro ha la difesa ridotta |
+| 2 | danni ×1,1 se il mostro ha la difesa ridotta |
 
 ## Dove si trova
 

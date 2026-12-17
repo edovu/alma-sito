@@ -69,7 +69,9 @@ nav:
       - guida/index.md
       - "Come si gioca": guida/01-come-si-gioca.md
       - "Comandi": guida/02-comandi.md
-      - Giocatori: profilo/index.md
+      - Giocatori:
+          - profilo/index.md
+          - Livelli per ciclo: profilo/livelli-per-ciclo.md
       - "Stati e danni": guida/03-stati-e-danni.md
       - Spedizioni:
           - spedizioni/index.md

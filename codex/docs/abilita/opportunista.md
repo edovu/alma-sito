@@ -19,11 +19,11 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | con mostro sotto il 40% della vita: attacco ×1,04 e affinità +2/5/9/12/18 |
-| 2 | con mostro sotto il 40% della vita: attacco ×1,07 e affinità +2/5/9/12/18 |
-| 3 | con mostro sotto il 40% della vita: attacco ×1,12 e affinità +2/5/9/12/18 |
-| 4 | con mostro sotto il 40% della vita: attacco ×1,18 e affinità +2/5/9/12/18 |
-| 5 | con mostro sotto il 40% della vita: attacco ×1,25 e affinità +2/5/9/12/18 |
+| 1 | con mostro al 20% della vita o meno: attacco ×1,03 e affinità +2/5/9/12/18 |
+| 2 | con mostro al 20% della vita o meno: attacco ×1,05 e affinità +2/5/9/12/18 |
+| 3 | con mostro al 20% della vita o meno: attacco ×1,1 e affinità +2/5/9/12/18 |
+| 4 | con mostro al 20% della vita o meno: attacco ×1,15 e affinità +2/5/9/12/18 |
+| 5 | con mostro al 20% della vita o meno: attacco ×1,2 e affinità +2/5/9/12/18 |
 
 ## Dove si trova
 

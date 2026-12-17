@@ -19,10 +19,10 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | stamina massima +1 |
-| 2 | stamina massima +2 |
-| 3 *(con essenza)* | stamina massima +3 |
-| 4 *(con essenza)* | stamina massima +4 |
+| 1 | stamina massima +1, ma il danno di ogni attacco è ×0,9 (a qualunque livello) |
+| 2 | stamina massima +2, ma il danno di ogni attacco è ×0,9 (a qualunque livello) |
+| 3 *(con essenza)* | stamina massima +3, ma il danno di ogni attacco è ×0,9 (a qualunque livello) |
+| 4 *(con essenza)* | stamina massima +4, ma il danno di ogni attacco è ×0,9 (a qualunque livello) |
 
 ## Dove si trova
 

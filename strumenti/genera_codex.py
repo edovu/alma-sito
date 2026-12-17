@@ -1702,6 +1702,7 @@ Ogni attacco costa 1 stamina; il primo attacco con un'arma diversa dalla precede
     - se sei **sopra** il mostro, prendi tutta l'esperienza fino a **10 livelli** sopra (o il 10% del suo livello, se è di più); poi cala, fino al **10%** dopo altri 20 livelli (o il 20%, se è di più);
     - se sei **sotto** il mostro, prendi al massimo l'esperienza dell'ultimo mostro con livello consigliato fino al tuo livello ×1,2.
 - **Limite dell'uccisione:** ogni uccisione e ogni Ricerca danno **al massimo il 120%** dell'esperienza che serve per il livello successivo, e fanno salire **al massimo di 1 livello**. L'esperienza dei singoli colpi non ha questo limite.
+- Quale livello serve per ogni mostro e ciclo: vedi [Livelli per ciclo](livelli-per-ciclo.md).
 - Il bottone **Ricerca**, al posto dell'attacco, dà l'esperienza dell'uccisione più quella di 2 colpi di stamina (con lo stesso limite).
 - {ab_link(54)} aumenta l'esperienza guadagnata. I livelli sono tarati sulla **squadra**: il **250** arriva poco prima del **ciclo 5** e il **500** alla fine del **ciclo 10**; ogni livello costa sempre un po' più del precedente (vedi la tabella sopra).
 
@@ -1717,6 +1718,34 @@ Ogni attacco costa 1 stamina; il primo attacco con un'arma diversa dalla precede
 | :material-star-four-points: Abilità attive | tutte le [abilità](../abilita/index.md) con il loro livello |
 """]
 write("profilo/index.md", "\n".join(s))
+
+# --- livello giusto per ogni ciclo (foglio esperienza_livelli, calcolato con alma/balance.py)
+XPL = sheet("esperienza_livelli")
+s = ["# Livelli per ciclo", "",
+     "Ogni mostro della caccia ha un **livello** (il livello consigliato). L'esperienza che prendi da un mostro, per i colpi, l'uccisione e la Ricerca, "
+     "dipende da quanto il tuo livello è vicino al suo:", "",
+     "- **Esperienza piena** se il tuo livello è nell'intervallo della tabella.",
+     "- **Sotto** l'intervallo prendi al massimo l'esperienza di un mostro adatto a te: l'ultimo mostro con livello fino al tuo livello ×1,2.",
+     "- **Sopra** l'intervallo l'esperienza cala, fino al **10%** dal livello dell'ultima colonna (oltre il 500 non si scende).",
+     "- In più ogni uccisione o Ricerca dà al massimo il 120% dell'esperienza del tuo livello e fa salire al massimo di 1 livello.", "",
+     "## Riepilogo per ciclo", "",
+     "La colonna **Livello previsto** è dove arriva un cacciatore che gioca con la squadra (la tabella dei livelli è tarata così: il 250 poco prima del ciclo 5, il 500 alla fine del ciclo 10).", "",
+     table(["Ciclo", "Livello dei mostri", "Livello previsto", "Esperienza piena con tutti i mostri del ciclo", "Esperienza piena con almeno un mostro del ciclo"],
+           [(c, f"{min(r['livello_mostro'] for r in g)}–{max(r['livello_mostro'] for r in g)}",
+             f"{g[0]['livello_previsto_squadra']}–{g[-1]['livello_previsto_squadra']}",
+             (lambda a, b: f"dal {a} al {b}" if a <= b else "—")(max(r["piena_dal_livello"] for r in g), min(r["piena_fino_al_livello"] for r in g)),
+             f"dal {min(r['piena_dal_livello'] for r in g)} al {max(r['piena_fino_al_livello'] for r in g)}")
+            for c in CICLI for g in [[r for r in XPL if r["ciclo"] == c]]]), "",
+     "## Mostro per mostro", "",
+     "Scegli il ciclo: per ogni mostro il suo livello e i livelli del cacciatore che prendono tutta la sua esperienza.", "",
+     selettore("ciclo", "Ciclo", [(c, f"Ciclo {c}") for c in CICLI])]
+for c in CICLI:
+    righe = [(r["grado"], f"[{r['mostro']}](../mostri/{MSLUG[r['grado']]}.md)", r["livello_mostro"], r["livello_previsto_squadra"],
+              f"{r['piena_dal_livello']}–{r['piena_fino_al_livello']}", r["10%_dal_livello"] or "—", num(r["esperienza_uccisione"]))
+             for r in XPL if r["ciclo"] == c]
+    s.append(blocco("ciclo", c, f"Ciclo {c}", table(["Grado", "Mostro", "Livello del mostro", "Livello previsto", "Esperienza piena dal livello … al livello",
+                                                     "10% dal livello", "Esperienza dell'uccisione"], righe)))
+write("profilo/livelli-per-ciclo.md", "\n".join(s))
 
 # --- guida: pagine scritte a mano, aggiunte al menu in ordine di nome file
 guida = sorted(f for f in os.listdir(os.path.join(DOCS, "guida")) if f.endswith(".md") and f != "index.md")
@@ -1814,7 +1843,7 @@ _altre = [f for f in guida if f not in _ord]
 nav_guida = "\n".join(
     ["  - Guida:", "      - guida/index.md",
      *[f'      - "{titolo(f)}": guida/{f}' for f in ("01-come-si-gioca.md", "02-comandi.md") if f in guida],
-     "      - Giocatori: profilo/index.md",
+     "      - Giocatori:", "          - profilo/index.md", "          - Livelli per ciclo: profilo/livelli-per-ciclo.md",
      *[f'      - "{titolo(f)}": guida/{f}' for f in ("03-stati-e-danni.md",) if f in guida],
      "      - Spedizioni:", "          - spedizioni/index.md", *[f'          - "{l["luogo"]}": spedizioni/{LSLUG[l["luogo"]]}.md' for l in luoghi],
      "      - Villaggio:", "          - villaggio/index.md", *[f'          - "{n}": villaggio/{slug(n)}.md' for n in EDIFICI],
