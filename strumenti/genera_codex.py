@@ -491,20 +491,26 @@ def albero_svg(c, link=False):
             ps = [pa] + [x for x, _ in altre if x in T]
             riga[k] = sum(riga[x] for x in ps) / len(ps)
     W, H, DX, DY, M = 150, 46, 200, 62, 8
+    # colori scritti nel disegno (così si vede bene anche se il foglio di stile è vecchio o in cache); stile.css li può ritoccare
+    COL = {"iniziale": ("#eee8dc", "#8a7a5c"), "fattoria": ("#e3e1d8", "#7d7a6c"), "brutale": ("#e8d2bd", "#8f5f36"), "tuono": ("#f6e7a4", "#a8871a"),
+           "status": ("#d9ebc4", "#5d8a33"), "acqua": ("#c9def5", "#3b6ea8"), "fuoco": ("#f6c7b6", "#b4472a"), "ghiaccio": ("#d3f0f2", "#3c99a3"),
+           "drago": ("#e0d0ee", "#6d4592"), "finale": ("#f1d9a0", "#8c1f1f")}
+    GR = "#8d8d8d"
     X = lambda k: M + prof[k] * DX
     Y = lambda k: M + riga[k] * DY
     larg = M * 2 + max(prof.values()) * DX + W; alt = M * 2 + (n[0] - 1) * DY + H
-    s = [f'<svg class="albero" viewBox="0 0 {larg} {alt}" width="{larg}" role="img" aria-labelledby="alb-t{c}">'
+    s = [f'<svg class="albero" viewBox="0 0 {larg} {alt}" width="{larg}" style="display:block;min-width:640px;max-width:100%;height:auto;font-family:Roboto,sans-serif" role="img" aria-labelledby="alb-t{c}">'
          f'<title id="alb-t{c}">Albero dei potenziamenti delle armi: da quale versione di un ramo si passa al ramo successivo</title>'
          '<defs><marker id="freccia" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">'
-         '<path d="M0 0L10 5L0 10z" class="punta"/></marker></defs>']
+         '<path d="M0 0L10 5L0 10z" class="punta" fill="{GR}"/></marker></defs>']
     def arco(da, a, cls, etichetta=None):
         x1, y1, x2, y2 = X(da) + W, Y(da) + H / 2, X(a) - 2, Y(a) + H / 2
         x0 = x1 if X(a) - X(da) <= DX else X(a) - DX + W   # le frecce lunghe corrono dritte fino all'ultima colonna, poi curvano
         mx = (x0 + x2) / 2
-        s.append(f'<path class="{cls}" d="M{x1:.0f} {y1:.0f}L{x0:.0f} {y1:.0f}C{mx:.0f} {y1:.0f} {mx:.0f} {y2:.0f} {x2:.0f} {y2:.0f}" marker-end="url(#freccia)"/>')
+        tr = ' stroke-dasharray="5 4" stroke-width="1.2" opacity=".7"' if "altro" in cls else ' stroke-width="1.6"'
+        s.append(f'<path class="{cls}" fill="none" stroke="{GR}"{tr} d="M{x1:.0f} {y1:.0f}L{x0:.0f} {y1:.0f}C{mx:.0f} {y1:.0f} {mx:.0f} {y2:.0f} {x2:.0f} {y2:.0f}" marker-end="url(#freccia)"/>')
         if etichetta:
-            s.append(f'<text class="etichetta" x="{x2 - 6:.0f}" y="{y2 - 6:.0f}" text-anchor="end">{etichetta}</text>')
+            s.append(f'<text class="etichetta" fill="{GR}" font-size="11" font-weight="600" x="{x2 - 6:.0f}" y="{y2 - 6:.0f}" text-anchor="end">{etichetta}</text>')
     for k, (pa, ver, altre) in T.items():
         for x, v in altre:
             if x in T:
@@ -513,14 +519,15 @@ def albero_svg(c, link=False):
             arco(pa, k, "arco", f"dal {ROMANI.get(ver, ver)}")
     for k in T:
         x, y = X(k), Y(k)
-        g = (f'<rect class="nodo r-{slug(k)}" x="{x}" y="{y}" width="{W}" height="{H}" rx="7"/>'
-             f'<text class="nome" x="{x + W / 2:.0f}" y="{y + 20}" text-anchor="middle">{k}</text>'
-             f'<text class="sotto" x="{x + W / 2:.0f}" y="{y + 37}" text-anchor="middle">{NOME.get(k, "")} I–VI</text>')
+        fi, st = COL.get(slug(k), COL["iniziale"])
+        g = (f'<rect class="nodo r-{slug(k)}" fill="{fi}" stroke="{st}" stroke-width="{2.5 if slug(k) == "finale" else 1.5}" x="{x}" y="{y}" width="{W}" height="{H}" rx="7"/>'
+             f'<text class="nome" fill="#2a2118" font-size="14" font-weight="700" x="{x + W / 2:.0f}" y="{y + 20}" text-anchor="middle">{k}</text>'
+             f'<text class="sotto" fill="#4a3f33" font-size="11.5" x="{x + W / 2:.0f}" y="{y + 37}" text-anchor="middle">{NOME.get(k, "")} I–VI</text>')
         if link:
             g = f'<a href="?ramo={slug(k)}#armi" data-imposta="ramo" data-v="{slug(k)}"><title>Mostra le armi del ramo {k}</title>{g}</a>'
         s.append(g)
     s.append("</svg>")
-    return '<div class="albero-wrap">' + "".join(s) + "</div>"
+    return '<div class="albero-wrap" style="overflow-x:auto;margin:.8em 0 1.2em">' + "".join(s) + "</div>"
 
 def frase_rami(c):
     """Descrizione a parole dell'albero, dai dati."""
@@ -2045,6 +2052,10 @@ nav:
   - "Forgia ↗": /forgia/
   - "Homepage ↗": /
 """
+# versione di stile e script nell'indirizzo: dopo ogni aggiornamento il browser li riscarica invece di usare quelli in cache
+import hashlib
+_VER = hashlib.md5(open(__file__, "rb").read()).hexdigest()[:8]
+yml = yml.replace("\n  - stile.css\n", f"\n  - stile.css?v={_VER}\n").replace("\n  - js/selettore.js\n", f"\n  - js/selettore.js?v={_VER}\n")
 with open(os.path.join(OUT, "mkdocs.yml"), "w", encoding="utf-8") as f:
     f.write(yml)
 write("stile.css", """/* tabelle */
