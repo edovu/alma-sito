@@ -446,6 +446,97 @@ def ramo_base(v):
 
 TIPO_CLASSE = {**{k: "da taglio" for k in (1, 2, 3, 6, 7, 8, 9, 10, 11)}, 4: "contundente", 5: "contundente", 15: "da taglio e contundente",
                12: "a distanza", 13: "a distanza", 14: "a distanza"}
+ROMANI = {1: "I", 2: "II", 3: "III", 4: "IV", 5: "V", 6: "VI"}
+
+def rami_albero(c):
+    """Rami della classe c come albero, dai dati: {ramo: (padre, versione del padre, [(altro padre, versione)])}."""
+    out = {}
+    for r in rami:
+        mie = sorted([a for a in armi if a["classe"] == c and a["ramo"] == r["ramo"]], key=lambda a: a["versione"])
+        if not mie:
+            continue
+        a = mie[0]; da = ARMI_ID.get(a["upgrades_from"])
+        altre = [(ARMI_ID[x]["ramo"], ARMI_ID[x]["versione"]) for x in EXTRA_DA.get(a["id"], []) if x in ARMI_ID]
+        out[r["ramo"]] = (da["ramo"] if da else None, da["versione"] if da else None, altre)
+    return out
+
+def albero_svg(c, link=False):
+    """Albero dei potenziamenti (SVG): ogni ramo è un riquadro, le frecce dicono da quale versione si passa al ramo dopo."""
+    T = rami_albero(c); NOME = {r["ramo"]: r["nome nell'arma"] for r in rami}
+    figli = collections.defaultdict(list)
+    for k, (pa, _, _) in T.items():
+        if pa:
+            figli[pa].append(k)
+    prof = {}
+    def depth(k):
+        if k not in prof:
+            pa, _, alt = T[k]
+            prof[k] = 0 if not pa else 1 + max([depth(pa)] + [depth(x) for x, _ in alt if x in T])
+        return prof[k]
+    for k in T:
+        depth(k)
+    riga, n = {}, [0]
+    def posa(k):
+        if not figli[k]:
+            riga[k] = n[0]; n[0] += 1
+        else:
+            for f in figli[k]:
+                posa(f)
+            riga[k] = sum(riga[f] for f in figli[k]) / len(figli[k])
+    for k in T:
+        if not T[k][0]:
+            posa(k)
+    for k, (pa, _, altre) in T.items():   # un ramo con più strade (il Finale) sta a metà fra tutti i suoi rami di partenza
+        if altre:
+            ps = [pa] + [x for x, _ in altre if x in T]
+            riga[k] = sum(riga[x] for x in ps) / len(ps)
+    W, H, DX, DY, M = 150, 46, 200, 62, 8
+    X = lambda k: M + prof[k] * DX
+    Y = lambda k: M + riga[k] * DY
+    larg = M * 2 + max(prof.values()) * DX + W; alt = M * 2 + (n[0] - 1) * DY + H
+    s = [f'<svg class="albero" viewBox="0 0 {larg} {alt}" width="{larg}" role="img" aria-labelledby="alb-t{c}">'
+         f'<title id="alb-t{c}">Albero dei potenziamenti delle armi: da quale versione di un ramo si passa al ramo successivo</title>'
+         '<defs><marker id="freccia" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">'
+         '<path d="M0 0L10 5L0 10z" class="punta"/></marker></defs>']
+    def arco(da, a, cls, etichetta=None):
+        x1, y1, x2, y2 = X(da) + W, Y(da) + H / 2, X(a) - 2, Y(a) + H / 2
+        x0 = x1 if X(a) - X(da) <= DX else X(a) - DX + W   # le frecce lunghe corrono dritte fino all'ultima colonna, poi curvano
+        mx = (x0 + x2) / 2
+        s.append(f'<path class="{cls}" d="M{x1:.0f} {y1:.0f}L{x0:.0f} {y1:.0f}C{mx:.0f} {y1:.0f} {mx:.0f} {y2:.0f} {x2:.0f} {y2:.0f}" marker-end="url(#freccia)"/>')
+        if etichetta:
+            s.append(f'<text class="etichetta" x="{x2 - 6:.0f}" y="{y2 - 6:.0f}" text-anchor="end">{etichetta}</text>')
+    for k, (pa, ver, altre) in T.items():
+        for x, v in altre:
+            if x in T:
+                arco(x, k, "arco altro")
+        if pa:
+            arco(pa, k, "arco", f"dal {ROMANI.get(ver, ver)}")
+    for k in T:
+        x, y = X(k), Y(k)
+        g = (f'<rect class="nodo r-{slug(k)}" x="{x}" y="{y}" width="{W}" height="{H}" rx="7"/>'
+             f'<text class="nome" x="{x + W / 2:.0f}" y="{y + 20}" text-anchor="middle">{k}</text>'
+             f'<text class="sotto" x="{x + W / 2:.0f}" y="{y + 37}" text-anchor="middle">{NOME.get(k, "")} I–VI</text>')
+        if link:
+            g = f'<a href="?ramo={slug(k)}#armi" data-imposta="ramo" data-v="{slug(k)}"><title>Mostra le armi del ramo {k}</title>{g}</a>'
+        s.append(g)
+    s.append("</svg>")
+    return '<div class="albero-wrap">' + "".join(s) + "</div>"
+
+def frase_rami(c):
+    """Descrizione a parole dell'albero, dai dati."""
+    T = rami_albero(c); per = collections.defaultdict(list)
+    for k, (pa, ver, altre) in T.items():
+        if pa and not altre:
+            per[(pa, ver)].append(k)
+    DAL = lambda x: "dall'" + x if x[0] in "AEIOU" else ("dalla " + x if x in ("Fattoria",) else "dal " + x)
+    e_ = lambda l: ", ".join(l[:-1]) + " e " + l[-1] if len(l) > 1 else l[0]
+    parti = [f"{DAL(pa)} {ROMANI[v]} a {e_(ks)}" for (pa, v), ks in per.items()]
+    fin = [k for k, (pa, ver, altre) in T.items() if altre]
+    for k in fin:
+        pa, ver, altre = T[k]
+        parti.append(f"il {k} si crea {DAL(pa)} {ROMANI[ver]} o da un " + ", ".join(f"{x} {ROMANI[v]}" for x, v in altre[:-1]) + f" o {altre[-1][0]} {ROMANI[altre[-1][1]]}")
+    return "; ".join(parti)
+
 s = ["# Armi", "",
      f"Ci sono **{len(classi)} classi d'arma**, ognuna con la sua combo. Ogni classe ha **{len(rami)} rami** di potenziamento e ogni ramo **6 versioni** (da I a VI). "
      "Apri una classe per vedere come si calcolano i suoi danni e tutte le sue armi.", "",
@@ -454,8 +545,11 @@ s = ["# Armi", "",
      "",
      "## I rami", "",
      "Tutte le classi hanno gli stessi rami. Si parte dall'Iniziale e, arrivati a una certa versione, si passa a un ramo nuovo: "
-     "dall'Iniziale VI a Status e Drago, dalla Fattoria VI a Tuono (Fulmine) e Acqua (Marea), dal Brutale VI a Fuoco (Fiamma) e Ghiaccio (Gelo); "
-     "il Finale (Fatalis) si crea da un **qualunque VI elementale**. La prima versione di un ramo elementale chiede 3 materiali di mostri diversi di quell'elemento.", "",
+     + frase_rami(1) + ". La prima versione di un ramo elementale chiede 3 materiali di mostri diversi di quell'elemento.", "",
+     "### Albero dei potenziamenti", "",
+     "Ogni riquadro è un ramo (con il nome che ha nell'arma); la freccia dice da quale versione del ramo precedente si crea la prima arma del ramo. "
+     "Le frecce tratteggiate sono le altre strade per il Finale. Nella pagina di ogni classe cliccando su un ramo si vedono le sue armi.", "",
+     albero_svg(1), "",
      table(["Ramo", "Nome nell'arma", "Caratteristica", "Si sblocca da", "Mostri"],
            [(r["ramo"], r["nome nell'arma"], r["caratteristica"], ramo_base(r["parte da"]), r["mostri"]) for r in rami]),
      "",
@@ -654,6 +748,9 @@ for c in sorted(classi):
     p += ["Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). "
           "Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).", "",
           "## Combo", "", COMBO[c].strip(), "", "## Armi", "",
+          f"Si parte da **{classi[c]} {next(r['nome nell\'arma'] for r in rami)} I**. Clicca su un ramo dell'albero per vedere le sue armi qui sotto; "
+          "la freccia dice da quale versione si passa al ramo successivo (tratteggiate: le altre strade per il Finale).", "",
+          albero_svg(c, link=True), "",
           selettore("ramo", "Ramo", [(slug(r["ramo"]), r["ramo"]) for r in rami if any(a["ramo"] == r["ramo"] for a in _mie)])]
     for r in rami:
         lista = sorted([a for a in _mie if a["ramo"] == r["ramo"]], key=lambda a: a["versione"])
@@ -1976,6 +2073,27 @@ write("stile.css", """/* tabelle */
 .js-sel .md-typeset .blocco-titolo { display: none; }
 .md-typeset [hidden] { display: none !important; }
 .md-typeset table.livelli { font-size: .78rem; }
+/* albero dei potenziamenti delle armi */
+.md-typeset .albero-wrap { overflow-x: auto; margin: .8em 0 1.2em; }
+.md-typeset svg.albero { display: block; min-width: 640px; max-width: 100%; height: auto; font-family: var(--md-text-font-family); }
+.md-typeset svg.albero .nodo { stroke-width: 1.5; fill: #eee8dc; stroke: #8a7a5c; }
+.md-typeset svg.albero .nome { font-size: 14px; font-weight: 700; fill: #2a2118; }
+.md-typeset svg.albero .sotto { font-size: 11.5px; fill: #4a3f33; }
+.md-typeset svg.albero .arco { fill: none; stroke: var(--md-default-fg-color--light); stroke-width: 1.6; }
+.md-typeset svg.albero .arco.altro { stroke-dasharray: 5 4; stroke-width: 1.2; opacity: .7; }
+.md-typeset svg.albero .punta { fill: var(--md-default-fg-color--light); }
+.md-typeset svg.albero .etichetta { font-size: 11px; font-weight: 600; fill: var(--md-default-fg-color--light); }
+.md-typeset svg.albero a { cursor: pointer; }
+.md-typeset svg.albero a:hover .nodo, .md-typeset svg.albero a.scelto .nodo { stroke: var(--md-accent-fg-color); stroke-width: 3; }
+.md-typeset svg.albero .r-fattoria { fill: #e3e1d8; stroke: #7d7a6c; }
+.md-typeset svg.albero .r-brutale { fill: #e8d2bd; stroke: #8f5f36; }
+.md-typeset svg.albero .r-tuono { fill: #f6e7a4; stroke: #a8871a; }
+.md-typeset svg.albero .r-status { fill: #d9ebc4; stroke: #5d8a33; }
+.md-typeset svg.albero .r-acqua { fill: #c9def5; stroke: #3b6ea8; }
+.md-typeset svg.albero .r-fuoco { fill: #f6c7b6; stroke: #b4472a; }
+.md-typeset svg.albero .r-ghiaccio { fill: #d3f0f2; stroke: #3c99a3; }
+.md-typeset svg.albero .r-drago { fill: #e0d0ee; stroke: #6d4592; }
+.md-typeset svg.albero .r-finale { fill: #f1d9a0; stroke: #8c1f1f; stroke-width: 2.5; }
 /* schede della home */
 .md-typeset .grid.cards > ul > li { transition: border-color .2s, box-shadow .2s; }
 .md-typeset .grid.cards > ul > li:hover { border-color: var(--md-accent-fg-color); }
@@ -1996,9 +2114,21 @@ write("js/selettore.js", """// menu a tendina del Codex: mostra solo i blocchi (
       var k = s.getAttribute("data-sel"), v = new URLSearchParams(location.search).get(k);
       if (!v) { try { v = sessionStorage.getItem(chiave(k)); } catch (e) {} }
       if (v && s.querySelector('option[value="' + v + '"]')) s.value = v;
-      s.addEventListener("change", function () { mostra(s); });
-      mostra(s);
+      s.addEventListener("change", function () { mostra(s); segna(k, s.value); });
+      mostra(s); segna(k, s.value);
     });
+    // link che scelgono un valore (es. i rami nell'albero delle armi): niente ricarica della pagina
+    document.querySelectorAll("[data-imposta]").forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        var k = a.getAttribute("data-imposta"), v = a.getAttribute("data-v"), s = document.querySelector('select[data-sel="' + k + '"]');
+        if (!s || !s.querySelector('option[value="' + v + '"]')) return;
+        e.preventDefault(); s.value = v; mostra(s); segna(k, v);
+        s.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+  }
+  function segna(k, v) {
+    document.querySelectorAll('[data-imposta="' + k + '"]').forEach(function (a) { a.classList.toggle("scelto", a.getAttribute("data-v") === v); });
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", avvia); else avvia();
 })();

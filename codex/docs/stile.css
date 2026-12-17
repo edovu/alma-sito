@@ -24,6 +24,27 @@
 .js-sel .md-typeset .blocco-titolo { display: none; }
 .md-typeset [hidden] { display: none !important; }
 .md-typeset table.livelli { font-size: .78rem; }
+/* albero dei potenziamenti delle armi */
+.md-typeset .albero-wrap { overflow-x: auto; margin: .8em 0 1.2em; }
+.md-typeset svg.albero { display: block; min-width: 640px; max-width: 100%; height: auto; font-family: var(--md-text-font-family); }
+.md-typeset svg.albero .nodo { stroke-width: 1.5; fill: #eee8dc; stroke: #8a7a5c; }
+.md-typeset svg.albero .nome { font-size: 14px; font-weight: 700; fill: #2a2118; }
+.md-typeset svg.albero .sotto { font-size: 11.5px; fill: #4a3f33; }
+.md-typeset svg.albero .arco { fill: none; stroke: var(--md-default-fg-color--light); stroke-width: 1.6; }
+.md-typeset svg.albero .arco.altro { stroke-dasharray: 5 4; stroke-width: 1.2; opacity: .7; }
+.md-typeset svg.albero .punta { fill: var(--md-default-fg-color--light); }
+.md-typeset svg.albero .etichetta { font-size: 11px; font-weight: 600; fill: var(--md-default-fg-color--light); }
+.md-typeset svg.albero a { cursor: pointer; }
+.md-typeset svg.albero a:hover .nodo, .md-typeset svg.albero a.scelto .nodo { stroke: var(--md-accent-fg-color); stroke-width: 3; }
+.md-typeset svg.albero .r-fattoria { fill: #e3e1d8; stroke: #7d7a6c; }
+.md-typeset svg.albero .r-brutale { fill: #e8d2bd; stroke: #8f5f36; }
+.md-typeset svg.albero .r-tuono { fill: #f6e7a4; stroke: #a8871a; }
+.md-typeset svg.albero .r-status { fill: #d9ebc4; stroke: #5d8a33; }
+.md-typeset svg.albero .r-acqua { fill: #c9def5; stroke: #3b6ea8; }
+.md-typeset svg.albero .r-fuoco { fill: #f6c7b6; stroke: #b4472a; }
+.md-typeset svg.albero .r-ghiaccio { fill: #d3f0f2; stroke: #3c99a3; }
+.md-typeset svg.albero .r-drago { fill: #e0d0ee; stroke: #6d4592; }
+.md-typeset svg.albero .r-finale { fill: #f1d9a0; stroke: #8c1f1f; stroke-width: 2.5; }
 /* schede della home */
 .md-typeset .grid.cards > ul > li { transition: border-color .2s, box-shadow .2s; }
 .md-typeset .grid.cards > ul > li:hover { border-color: var(--md-accent-fg-color); }
