@@ -6,13 +6,17 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 ### Esperienza
 
-- Il **livello dei mostri per l'esperienza** ora sale di **50 livelli per ciclo**: il ciclo 5 va dal 226 al 275, con la media al **250**
-- Contro un mostro più basso di te l'esperienza scende fino al **10%** quando lo superi di **50 livelli** (esempio: un giocatore al 300 nei cicli 1-4 prende il 10%)
-- Vita, attacco, difesa, esperienza e zenny dei mostri non cambiano
+- Il **livello dei mostri per l'esperienza** ora sale di **50 livelli per ciclo**: il ciclo 4 va dal **250** al **300**, il ciclo 5 dal **300** al **350**
+- Contro un mostro più basso di te l'esperienza scende fino al **10%** quando lo superi di **50 livelli** (esempio: un giocatore al 250 prende tutta l'esperienza dal ciclo 4, uno al 300 dal ciclo 5; un giocatore al 300 nei cicli 1-3 prende il 10%)
+- I **colpi non danno più esperienza**: in cambio l'esperienza dell'**uccisione** di ogni mostro è **+10%**
+- Vita, attacco, difesa e zenny dei mostri non cambiano
 
 ### Abilità
 
 - **Anima Rossa** e **Anima Blu** insieme ora si **alternano**, una per attacco: prima valevano tutte e due in ogni attacco, con entrambi i bonus del cambio d'anima
+- **Colpo doppio**: ora fa un **secondo colpo** pari al **15% del danno** inflitto al mostro (prima raddoppiava il danno), con più probabilità: **3% / 5% / 10%** (prima 2% / 4% / 7%)
+- **Tutto per tutto**: danno ridotto, ora x **0,6 / 0,7 / 0,9** (prima 0,9 / 1 / 1,1) e il colpo vale x (1 + **0,35** x stamina consumata) (prima 0,5)
+- **Lupo solitario**: ora x **1,1 / 1,15 / 1,2 / 1,4 / 1,5** (prima 1,2 / 1,3 / 1,5 / 1,7 / 2,0)
 
 ## Versione 0.11.4
 

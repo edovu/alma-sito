@@ -19,21 +19,21 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | consuma tutta la stamina per un solo colpo: danno × (1 + 0,5 × stamina consumata) × 0,9 (al livello 2 con 10 stamina: ×6). Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento si applicano una volta sola. Si somma all'Essenza del Teostra |
-| 2 | consuma tutta la stamina per un solo colpo: danno × (1 + 0,5 × stamina consumata) × 1 (al livello 2 con 10 stamina: ×6). Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento si applicano una volta sola. Si somma all'Essenza del Teostra |
-| 3 | consuma tutta la stamina per un solo colpo: danno × (1 + 0,5 × stamina consumata) × 1,1 (al livello 2 con 10 stamina: ×6). Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento si applicano una volta sola. Si somma all'Essenza del Teostra |
+| 1 | consuma tutta la stamina per un solo colpo: danno × (1 + 0,35 × stamina consumata) × 0,6 (al livello 2 con 10 stamina: ×3,15). Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento si applicano una volta sola. Si somma all'Essenza del Teostra |
+| 2 | consuma tutta la stamina per un solo colpo: danno × (1 + 0,35 × stamina consumata) × 0,7 (al livello 2 con 10 stamina: ×3,15). Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento si applicano una volta sola. Si somma all'Essenza del Teostra |
+| 3 | consuma tutta la stamina per un solo colpo: danno × (1 + 0,35 × stamina consumata) × 0,9 (al livello 2 con 10 stamina: ×3,15). Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento si applicano una volta sola. Si somma all'Essenza del Teostra |
 
 ## Esempi e consigli
 
-Il colpo vale **(1 + 0,5 × stamina consumata) × il valore dell'abilità**:
+Il colpo vale **(1 + 0,35 × stamina consumata) × il valore dell'abilità** (dalla 0.12; prima 1 + 0,5 × stamina e ×0,9 / 1 / 1,1):
 
-| Stamina consumata | Livello 1 (×0,9) | Livello 2 (×1) | Livello 3 (×1,1) |
+| Stamina consumata | Livello 1 (×0,6) | Livello 2 (×0,7) | Livello 3 (×0,9) |
 |---|---|---|---|
-| 1 | ×1,35 | ×1,5 | ×1,65 |
-| 3 | ×2,25 | ×2,5 | ×2,75 |
-| 5 | ×3,15 | ×3,5 | ×3,85 |
-| 10 | ×5,4 | ×6 | ×6,6 |
-| 20 | ×9,9 | ×11 | ×12,1 |
+| 1 | ×0,81 | ×0,94 | ×1,22 |
+| 3 | ×1,23 | ×1,43 | ×1,84 |
+| 5 | ×1,65 | ×1,92 | ×2,48 |
+| 10 | ×2,7 | ×3,15 | ×4,05 |
+| 20 | ×4,8 | ×5,6 | ×7,2 |
 
 Con Tutto per tutto ogni attacco usa **tutta la stamina**, che torna piena al mostro successivo: si fa quindi **un solo colpo per mostro**, ed è sempre il **primo colpo della combo** dell'arma. Conviene un'arma con un primo colpo forte (vedi le [combo delle armi](../armi/index.md)):
 
@@ -45,7 +45,7 @@ Con Tutto per tutto ogni attacco usa **tutta la stamina**, che torna piena al mo
 - ×1,3: Spadone, Lama caricata, Lancia-fucile;
 - ×1,2: Spada e scudo, Balestra leggera.
 
-Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×1,35–1,65.
+Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×0,81–1,22.
 
 ## Dove si trova
 

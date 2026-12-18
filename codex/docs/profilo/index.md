@@ -567,13 +567,12 @@ Ogni attacco costa 1 stamina; il primo attacco con un'arma diversa dalla precede
 
 ## Esperienza e livelli
 
-- **In caccia**, ogni colpo dà esperienza in base al **tuo attacco** e all'**attacco dell'arma**: classe dell'arma, abilità e critici non contano.
-- **Quando il mostro muore**, tutti quelli che l'hanno colpito ricevono l'esperienza dell'uccisione, la stessa per tutti. Se qualcuno ha rotto la [testa](../guida/03-stati-e-danni.md#parti-del-mostro), il bonus si aggiunge dopo.
-- **Livello del mostro:** ogni mostro ha un **livello per l'esperienza**, che sale di **50 livelli per ciclo** (ciclo 1 dal 26 al 75, ciclo 5 dal 226 al 275, ciclo 10 fino al 500). Vale per i colpi, l'uccisione e la Ricerca:
-    - se sei **sopra** il mostro, prendi tutta l'esperienza solo fino al **suo livello**; poi cala, fino al **10%** quando lo superi di **50 livelli** (esempio: al livello 300 nei cicli 1-4 prendi il 10%);
-    - se sei **sotto** il mostro, prendi al massimo l'esperienza dell'ultimo mostro con livello fino al tuo livello ×1,2.
+- **I colpi non danno esperienza** (dalla 0.12): l'esperienza arriva **quando il mostro muore**. Tutti quelli che l'hanno colpito ricevono l'esperienza dell'uccisione (aumentata del 10% nella 0.12), la stessa per tutti. Se qualcuno ha rotto la [testa](../guida/03-stati-e-danni.md#parti-del-mostro), il bonus si aggiunge dopo.
+- **Livello del mostro:** ogni mostro ha un **livello per l'esperienza**, che sale di **50 livelli per ciclo**: ciclo 1 dal 100 al 150, ciclo 4 dal 250 al 300, ciclo 5 dal 300 al 350, e dal ciclo 8 (mostro 100) è sempre 500. Vale per l'uccisione e la Ricerca:
+    - se sei **sopra** il mostro, prendi tutta l'esperienza solo fino al **suo livello**; poi cala, fino al **10%** quando lo superi di **50 livelli** (esempio: un cacciatore al 250 prende tutta l'esperienza dal ciclo 4, uno al 300 dal ciclo 5; al 300 nei cicli 1-3 prende il 10%);
+    - se sei molto **sotto** il mostro, prendi al massimo l'esperienza di un mostro adatto al tuo livello.
     - È solo il livello per l'esperienza: vita, attacco, difesa, esperienza e zenny dei mostri non dipendono da questo.
-- **Limite dell'uccisione:** ogni uccisione e ogni Ricerca danno **al massimo il 120%** dell'esperienza che serve per il livello successivo, e fanno salire **al massimo di 1 livello**. L'esperienza dei singoli colpi non ha questo limite.
+- **Limite dell'uccisione:** ogni uccisione e ogni Ricerca danno **al massimo il 120%** dell'esperienza che serve per il livello successivo, e fanno salire **al massimo di 1 livello**.
 - Quale livello serve per ogni mostro e ciclo: vedi [Livelli per ciclo](livelli-per-ciclo.md).
 - Il bottone **Ricerca**, al posto dell'attacco, dà l'esperienza dell'uccisione più quella di 2 colpi di stamina (con lo stesso limite).
 - [Saggezza](../abilita/saggezza.md) aumenta l'esperienza guadagnata. I livelli sono tarati sulla **squadra**: il **250** arriva poco prima del **ciclo 5** e il **500** alla fine del **ciclo 10**; ogni livello costa sempre un po' più del precedente (vedi la tabella sopra).

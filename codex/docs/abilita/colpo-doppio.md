@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | 2% di probabilità che un attacco colpisca due volte, senza consumare altra stamina |
-| 2 | 4% di probabilità che un attacco colpisca due volte, senza consumare altra stamina |
-| 3 | 7% di probabilità che un attacco colpisca due volte, senza consumare altra stamina |
+| 1 | 3% di probabilità di un secondo colpo che fa il 15% del danno inflitto al mostro, senza consumare altra stamina |
+| 2 | 5% di probabilità di un secondo colpo che fa il 15% del danno inflitto al mostro, senza consumare altra stamina |
+| 3 | 10% di probabilità di un secondo colpo che fa il 15% del danno inflitto al mostro, senza consumare altra stamina |
 
 ## Dove si trova
 

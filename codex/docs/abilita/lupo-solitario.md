@@ -19,11 +19,11 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | attacco ×1,2 se si attacca per primi |
-| 2 | attacco ×1,3 se si attacca per primi |
-| 3 | attacco ×1,5 se si attacca per primi |
-| 4 *(con essenza)* | attacco ×1,7 se si attacca per primi |
-| 5 *(con essenza)* | attacco ×2 se si attacca per primi |
+| 1 | attacco ×1,1 se si attacca per primi |
+| 2 | attacco ×1,15 se si attacca per primi |
+| 3 | attacco ×1,2 se si attacca per primi |
+| 4 *(con essenza)* | attacco ×1,4 se si attacca per primi |
+| 5 *(con essenza)* | attacco ×1,5 se si attacca per primi |
 
 ## Dove si trova
 
