@@ -16,7 +16,7 @@ Impostazioni (variabili d'ambiente):
 
 Prova da terminale, senza server:  python3 infodati.py 2026-12-14 > prova.html
 """
-import html, os, re, sqlite3, statistics, sys, threading, time
+import html, json, os, re, sqlite3, statistics, sys, threading, time
 from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -132,7 +132,31 @@ def dati_giorno(con, g):
     record_prima = con.execute("select max(posizione) from cacce where not evocato and ts<?", (da,)).fetchone()[0]
     return dict(g=g, da=da, al=al, cacce=cacce, evocati=evocati, att=att, premi=premi, eventi=eventi, errori=errori,
                 prima=tuple(prima) if prima else None, ultimo_dato=ultimo_dato, record_prima=record_prima,
-                livelli=level_up(con, da, al))
+                livelli=level_up(con, da, al), con=con)
+
+
+SOLO_LIVELLI = "coalesce(json_extract(dettagli, '$.tipo'), 'livello') = 'livello'"
+
+
+def equipaggiamento(con, al, chi):
+    """Per ogni cacciatore attivo nel giorno (chi: {nome: id Discord o None}) l'ultima istantanea dell'equipaggiamento
+    prima della fine del giorno: righe build con dettagli.tipo = 'equip' e dettagli.pezzi = [{slot, nome, set, tier}]."""
+    out = {}
+    for n, u in chi.items():
+        r = None
+        if u:
+            r = con.execute("select dettagli from build where json_extract(dettagli, '$.tipo')='equip' and json_extract(dettagli, '$.utente') in (?, ?) "
+                            "and ts<? order by ts desc, id desc limit 1", (u, int(u) if str(u).isdigit() else u, al)).fetchone()
+        if not r:
+            r = con.execute("select dettagli from build where json_extract(dettagli, '$.tipo')='equip' and giocatore=? and ts<? "
+                            "order by ts desc, id desc limit 1", (n, al)).fetchone()
+        if r:
+            try:
+                d = json.loads(r[0])
+                out[n] = [x for x in d.get("pezzi") or [] if isinstance(x, dict) and x.get("nome")]
+            except (ValueError, TypeError):
+                pass
+    return out
 
 
 def level_up(con, da, al):
@@ -141,18 +165,18 @@ def level_up(con, da, al):
     degli attacchi (attacchi.utente); senza id, dal nome. Livello di partenza: l'ultimo prima del giorno, se c'è,
     altrimenti il primo del giorno meno 1."""
     q = ("select ts, giocatore, livello, json_extract(dettagli, '$.utente') as u from build "
-         "where livello is not null and ts>=? and ts<? order by ts, id")
+         f"where livello is not null and {SOLO_LIVELLI} and ts>=? and ts<? order by ts, id")
     out = {}
     for r in con.execute(q, (da, al)):
         u = str(r["u"]) if r["u"] is not None else None
         k = ("u", u) if u else ("n", r["giocatore"])
         if k not in out:
             if u:
-                p = con.execute("select livello from build where livello is not null and json_extract(dettagli, '$.utente') in (?, ?) "
+                p = con.execute(f"select livello from build where livello is not null and {SOLO_LIVELLI} and json_extract(dettagli, '$.utente') in (?, ?) "
                                 "and ts<? order by ts desc, id desc limit 1", (u, int(u) if u.isdigit() else u, da)).fetchone()
                 nome = con.execute("select giocatore from attacchi where utente=? order by ts desc, id desc limit 1", (u,)).fetchone()
             else:
-                p = con.execute("select livello from build where giocatore=? and livello is not null and ts<? order by ts desc, id desc limit 1",
+                p = con.execute(f"select livello from build where giocatore=? and livello is not null and {SOLO_LIVELLI} and ts<? order by ts desc, id desc limit 1",
                                 (r["giocatore"], da)).fetchone()
                 nome = None
             out[k] = dict(nome=nome[0] if nome else r["giocatore"], da=p[0] if p else r["livello"] - 1, a=r["livello"], ts=r["ts"])
@@ -298,6 +322,8 @@ th{color:var(--mu);font-weight:600}th:first-child,td:first-child,td.l,th.l{text-
 .sel{fill:var(--ac);opacity:.12}.graf.piccolo{min-width:300px}
 .riga{display:grid;grid-template-columns:minmax(0,2fr) minmax(14rem,1fr);gap:1rem;align-items:start}
 .due{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1rem;align-items:start}
+.barra{display:grid;grid-template-columns:9rem 1fr 3.2rem;align-items:center;gap:.5rem;margin:.22rem 0;font-size:.85rem}
+.barra .lbl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.barra .b{height:.9rem;background:var(--li2);border-radius:3px;min-width:2px}.barra .v{color:var(--mu);text-align:right}
 .lato{background:var(--pa);border:1px solid var(--li);border-radius:8px;padding:.6rem .85rem;font-size:.9rem}.lato p{margin:.2rem 0 .55rem}.lato p:last-child{margin-bottom:0}
 .lato h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mu);margin:0 0 .3rem}
 .riga>*,.due>*{min-width:0}@media(max-width:52rem){.riga,.due{grid-template-columns:1fr}}.b-ucc{fill:var(--ok)}.b-fuga{fill:var(--ko)}
@@ -487,6 +513,68 @@ def report(con, g):
                  + tabella(["Cacciatore", "Da", "A", "Livelli", "Ultimo alle"], [(N(n), L[n]["da"], L[n]["a"], f'+{L[n]["a"] - L[n]["da"]}', ora(L[n]["ts"])) for n in ordl]))
     else:
         s.append('<p class="testo">Nessuna salita di livello registrata.</p>')
+
+    # armi: tipologia più usata
+    TA = defaultdict(lambda: dict(attacchi=0, danno=0, gioc=set(), armi=Counter()))
+    TP = defaultdict(Counter)   # cacciatore -> attacchi per tipologia
+    for h in cacce:
+        for x in att[h["id"]]:
+            t = x["tipo_arma"] or "–"; T = TA[t]
+            T["attacchi"] += 1; T["danno"] += x["danno"]; T["gioc"].add(x["giocatore"]); T["armi"][x["arma"] or t] += 1; TP[x["giocatore"]][t] += 1
+    if TA:
+        princ = Counter(c.most_common(1)[0][0] for c in TP.values())
+        tot_a = sum(T["attacchi"] for T in TA.values()) or 1
+        ord_t = sorted(TA, key=lambda t: -TA[t]["attacchi"])
+        mx = TA[ord_t[0]]["attacchi"]
+        barre = "".join(f'<div class="barra"><span class="lbl">{E(t)}</span><span class="b" style="width:{100 * TA[t]["attacchi"] / mx:.1f}%"></span>'
+                        f'<span class="v">{pct(100 * TA[t]["attacchi"] / tot_a, 0)}</span></div>' for t in ord_t[:10])
+        t0, t1 = ord_t[0], ord_t[1] if len(ord_t) > 1 else None
+        a = [f'<p>La tipologia più usata è <b>{E(t0)}</b>: {pct(100 * TA[t0]["attacchi"] / tot_a)} degli attacchi, '
+             f'{pl(len(TA[t0]["gioc"]), "cacciatore", "cacciatori")}.</p>']
+        if t1:
+            a.append(f'<p>Seguono {E(t1)} ({pct(100 * TA[t1]["attacchi"] / tot_a)})'
+                     + (f' e {E(ord_t[2])} ({pct(100 * TA[ord_t[2]]["attacchi"] / tot_a)})' if len(ord_t) > 2 else "") + '.</p>')
+        dmax = max(TA, key=lambda t: TA[t]["danno"] / max(1, TA[t]["attacchi"]) if TA[t]["attacchi"] >= 20 else 0)
+        if TA[dmax]["attacchi"] >= 20:
+            a.append(f'<p>Il colpo medio più alto (almeno 20 attacchi) è con <b>{E(dmax)}</b>: {nf(TA[dmax]["danno"] / TA[dmax]["attacchi"])} danni.</p>')
+        arma_top = Counter({k: v for T in TA.values() for k, v in T["armi"].items()}).most_common(1)
+        if arma_top:
+            a.append(f'<p>L\'arma singola più usata: <b>{E(arma_top[0][0])}</b> ({nf(arma_top[0][1])} attacchi).</p>')
+        righe = [(E(t), len(TA[t]["gioc"]), princ.get(t, 0) or "–", nf(TA[t]["attacchi"]), pct(100 * TA[t]["attacchi"] / tot_a), pct(100 * TA[t]["danno"] / tot),
+                  nf(TA[t]["danno"] / TA[t]["attacchi"]), E(TA[t]["armi"].most_common(1)[0][0])) for t in ord_t]
+        s.append('<h2>Armi più usate</h2><div class="riga"><div>' + barre + '</div><div class="lato"><h3>In breve</h3>' + "".join(a) + '</div></div>'
+                 + tabella(["Tipologia", "Cacciatori", "Principale per", "Attacchi", "Quota", "Quota danno", "Colpo medio", "Arma più usata"], righe)
+                 + '<p class="nota">«Principale per»: per quanti cacciatori è la tipologia con cui hanno attaccato di più nel giorno.</p>')
+
+    # armature: pezzi e set più usati (dalle istantanee dell'equipaggiamento mandate dal bot)
+    chi = {}
+    for v in att.values():
+        for x in v:
+            chi.setdefault(x["giocatore"], x["utente"] if (x["utente"] or "").isdigit() else None)
+    EQ = equipaggiamento(D["con"], D["al"], chi)
+    s.append('<h2>Armature più usate</h2>')
+    if EQ:
+        SET_ = defaultdict(lambda: dict(pezzi=0, gioc=set())); PZ = Counter()
+        for n, pezzi in EQ.items():
+            for x in pezzi:
+                st = x.get("set") or "–"; SET_[st]["pezzi"] += 1; SET_[st]["gioc"].add(n)
+                PZ[(x["nome"], x.get("tier"))] += 1
+        ord_s = sorted(SET_, key=lambda k: (-SET_[k]["pezzi"], -len(SET_[k]["gioc"])))
+        mx = SET_[ord_s[0]]["pezzi"]
+        barre = "".join(f'<div class="barra"><span class="lbl">{E(k)}</span><span class="b" style="width:{100 * SET_[k]["pezzi"] / mx:.1f}%"></span>'
+                        f'<span class="v">{SET_[k]["pezzi"]}</span></div>' for k in ord_s[:10])
+        k0 = ord_s[0]; tp = sum(v["pezzi"] for v in SET_.values()) or 1
+        a = [f'<p>Il set più indossato è <b>{E(k0)}</b>: {pl(SET_[k0]["pezzi"], "pezzo", "pezzi")} ({pct(100 * SET_[k0]["pezzi"] / tp, 0)}) '
+             f'su {pl(len(SET_[k0]["gioc"]), "cacciatore", "cacciatori")}.</p>']
+        (pn, pt), pv = PZ.most_common(1)[0]
+        a.append(f'<p>Il pezzo più usato: <b>{E(pn)}{f" T{pt}" if pt else ""}</b> ({pl(pv, "cacciatore", "cacciatori")}).</p>')
+        a.append(f'<p>Equipaggiamento noto per {pl(len(EQ), "cacciatore", "cacciatori")} su {len(chi)} attivi.</p>')
+        s.append('<div class="riga"><div>' + barre + '</div><div class="lato"><h3>In breve</h3>' + "".join(a) + '</div></div>'
+                 + '<div class="due"><div>' + tabella(["Set", "Pezzi", "Cacciatori"], [(E(k), SET_[k]["pezzi"], len(SET_[k]["gioc"])) for k in ord_s]) + '</div><div>'
+                 + tabella(["Pezzo", "Cacciatori"], [(E(n_) + (f" T{t_}" if t_ else ""), v) for (n_, t_), v in PZ.most_common(15)]) + '</div></div>'
+                 + '<p class="nota">Pezzi indossati a fine giornata (o adesso, per oggi) dai cacciatori che hanno attaccato.</p>')
+    else:
+        s.append('<p class="testo">Ancora nessun dato sull\'equipaggiamento: compare quando il bot registra le armature dei cacciatori.</p>')
 
     # cicli
     per = defaultdict(list)

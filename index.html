@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alma</title>
-<meta name="description" content="Alma, il bot di caccia per Discord: Codex e Forgia di Gemma">
+<meta name="description" content="Alma, il bot di caccia per Discord: Codex, Forgia di Gemma e Infodati">
 <style>
   :root { --bg:#17120e; --pan:#221a14; --bor:#3d2e22; --oro:#e0b25c; --txt:#e8dccb; --mut:#a8957f; }
   * { box-sizing:border-box; margin:0; }
@@ -14,7 +14,7 @@
   .stemma { width:76px; height:76px; margin:0 auto 14px; }
   h1 { font:600 46px/1.1 Georgia, "Times New Roman", serif; color:var(--oro); letter-spacing:.02em; }
   header p { color:var(--mut); margin-top:8px; }
-  main { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px; width:100%; max-width:1100px; }
+  main { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:20px; width:100%; max-width:1100px; }
   a.card { display:block; text-decoration:none; color:inherit; background:var(--pan); border:1px solid var(--bor); border-radius:10px;
            padding:26px 24px; transition:border-color .15s, transform .15s; }
   a.card:hover, a.card:focus-visible { border-color:var(--oro); transform:translateY(-2px); outline:none; }
@@ -56,6 +56,13 @@
     <h2>Bacheca della Forgia</h2>
     <p>Le build condivise dai cacciatori: filtra per arma, aprile nella Forgia o pubblica la tua.</p>
     <span>Apri la Bacheca →</span>
+  </a>
+  <a class="card" href="/infodati/oggi">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+    <h2>Infodati</h2>
+    <p>Il report di ogni giorno di caccia: dove è arrivata la gilda, fughe, cacciatori, armi e level up.</p>
+    <span>Apri il report di oggi →</span>
   </a>
 </main>
 <footer>Alma · dati generati dal database del bot</footer>

@@ -103,6 +103,8 @@ alma-stats. Nessun file di dati viene pubblicato: solo le pagine HTML.
 Dopo un `git pull` che cambia `_pi/infodati.py`: `sudo systemctl restart alma-infodati`.
 
 I level up vengono dalla tabella `build` di alma-stats: compaiono quando il bot chiama `AlmaStats.build(giocatore, livello)` a ogni salita di livello.
+Le armature più usate vengono dalle righe `build` con `dettagli.tipo = "equip"` e `dettagli.pezzi = [{slot, nome, set, tier}]`
+(un'istantanea dell'equipaggiamento mandata dal bot); le armi dalle righe degli attacchi.
 
 Prova senza server: `ALMA_STATS_DB=/var/lib/alma-stats/alma_stats.db python3 _pi/infodati.py 2026-12-14 > prova.html`.
 
