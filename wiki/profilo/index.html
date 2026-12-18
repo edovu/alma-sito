@@ -51,7 +51,7 @@
       
     
     
-      <link rel="stylesheet" href="../stile.css?v=bffa4687">
+      <link rel="stylesheet" href="../stile.css?v=eb39a366">
     
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -13331,9 +13331,10 @@ Dal profilo, <strong>Gestisci equipaggiamento</strong> apre il menu per cambiare
 <ul>
 <li><strong>In caccia</strong>, ogni colpo dà esperienza in base al <strong>tuo attacco</strong> e all'<strong>attacco dell'arma</strong>: classe dell'arma, abilità e critici non contano.</li>
 <li><strong>Quando il mostro muore</strong>, tutti quelli che l'hanno colpito ricevono l'esperienza dell'uccisione, la stessa per tutti. Se qualcuno ha rotto la <a href="../guida/03-stati-e-danni/#parti-del-mostro">testa</a>, il bonus si aggiunge dopo.</li>
-<li><strong>Livello del mostro:</strong> ogni mostro ha un <strong>livello consigliato</strong> (diverso per ogni ciclo). Vale per i colpi, l'uccisione e la Ricerca:<ul>
-<li>se sei <strong>sopra</strong> il mostro, prendi tutta l'esperienza fino a <strong>10 livelli</strong> sopra (o il 10% del suo livello, se è di più); poi cala, fino al <strong>10%</strong> dopo altri 20 livelli (o il 20%, se è di più);</li>
-<li>se sei <strong>sotto</strong> il mostro, prendi al massimo l'esperienza dell'ultimo mostro con livello consigliato fino al tuo livello ×1,2.</li>
+<li><strong>Livello del mostro:</strong> ogni mostro ha un <strong>livello per l'esperienza</strong>, che sale di <strong>50 livelli per ciclo</strong> (ciclo 1 dal 26 al 75, ciclo 5 dal 226 al 275, ciclo 10 fino al 500). Vale per i colpi, l'uccisione e la Ricerca:<ul>
+<li>se sei <strong>sopra</strong> il mostro, prendi tutta l'esperienza solo fino al <strong>suo livello</strong>; poi cala, fino al <strong>10%</strong> quando lo superi di <strong>50 livelli</strong> (esempio: al livello 300 nei cicli 1-4 prendi il 10%);</li>
+<li>se sei <strong>sotto</strong> il mostro, prendi al massimo l'esperienza dell'ultimo mostro con livello fino al tuo livello ×1,2.</li>
+<li>È solo il livello per l'esperienza: vita, attacco, difesa, esperienza e zenny dei mostri non dipendono da questo.</li>
 </ul>
 </li>
 <li><strong>Limite dell'uccisione:</strong> ogni uccisione e ogni Ricerca danno <strong>al massimo il 120%</strong> dell'esperienza che serve per il livello successivo, e fanno salire <strong>al massimo di 1 livello</strong>. L'esperienza dei singoli colpi non ha questo limite.</li>
@@ -13479,7 +13480,7 @@ Dal profilo, <strong>Gestisci equipaggiamento</strong> apre il menu per cambiare
     
       <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
-        <script src="../js/selettore.js?v=bffa4687"></script>
+        <script src="../js/selettore.js?v=eb39a366"></script>
       
     
   </body>
