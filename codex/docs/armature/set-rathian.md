@@ -3,7 +3,7 @@
 Armatura di **rango C**, con i materiali del [Rathian](../mostri/039-rathian.md) (grado 39), 5 pezzi. Essenza: [Anima Rossa](../abilita/anima-rossa.md).
 
 !!! abstract "Anima Rossa"
-    Danni sempre ×1,05; il colpo che cambia l'anima da blu a rossa fa in più ×1,1; applica l'anima rossa (basta 1 pezzo). Basta 1 pezzo.
+    Danni sempre ×1,05; il colpo che cambia l'anima da blu a rossa fa in più ×1,1; applica l'anima rossa (basta 1 pezzo); con anche l'Anima Blu le due anime si alternano, una per attacco. Basta 1 pezzo.
 
 ## Pezzi
 

@@ -3,7 +3,7 @@
 Armatura di **rango C**, con i materiali del [Shogun Ceanataur](../mostri/031-shogun-ceanataur.md) (grado 31), 5 pezzi. Essenza: [Anima Blu](../abilita/anima-blu.md).
 
 !!! abstract "Anima Blu"
-    Moltiplicatore critico +0,05 sempre; al cambio d'anima da rossa a blu critico +15 e +0,05; applica l'anima blu (basta 1 pezzo). Basta 1 pezzo.
+    Moltiplicatore critico +0,05 sempre; al cambio d'anima da rossa a blu critico +15 e +0,05; applica l'anima blu (basta 1 pezzo); con anche l'Anima Rossa le due anime si alternano, una per attacco. Basta 1 pezzo.
 
 ## Pezzi
 

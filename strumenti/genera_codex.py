@@ -926,7 +926,7 @@ s = ["# Armature", "",
      "- Le [abilità combinate](../abilita/index.md) (come Furia o Lampo) al T1 non ci sono; al T2 solo nei set 81-100 (max 1 punto per set); dal T3 in quasi tutti i set. "
      "[Attacco forte](../abilita/attacco-forte.md) c'è solo dal T3.",
      "- Alcuni set hanno un'**[essenza](../abilita/index.md#essenze)**: si attiva con 2 pezzi dello stesso set (livello 1), 3-4 (livello 2) o 5 (livello 3); "
-     "per Anima Rossa e Anima Blu basta 1 pezzo.",
+     "per Anima Rossa e Anima Blu basta 1 pezzo (se le hai tutte e due, si alternano: una per attacco).",
      "- Il **rango** (da D a S) indica quanto è avanzato il mostro da cui viene l'armatura.", "",
      "## Elenco delle armature", "",
      table(["Armatura", "Rango", "Mostro", "Pezzi", "Essenza", "Abilità (punti al T5, tutti i pezzi)"],
@@ -1035,7 +1035,7 @@ s = ["# Abilità", "",
             for a in sorted([a for a in abil if a["categoria"] != "Set"], key=lambda a: slug(a["nome"]))]), "",
      "## Essenze", "",
      "Le essenze sono abilità di set: si attivano indossando pezzi dello **stesso set** — livello 1 con 2 pezzi, 2 con 3-4, 3 con 5 "
-     "(Anima Rossa e Anima Blu: basta 1 pezzo). Le **gemme essenza** (dal livello 300) contano come un pezzo in più, solo se l'essenza è già attiva con i pezzi indossati. Le **gemme essenza II** (dal livello 350) danno invece **+1 livello** dell'essenza, con la stessa condizione e fino al suo massimo.", "",
+     "(Anima Rossa e Anima Blu: basta 1 pezzo; tutte e due insieme si alternano, una per attacco). Le **gemme essenza** (dal livello 300) contano come un pezzo in più, solo se l'essenza è già attiva con i pezzi indossati. Le **gemme essenza II** (dal livello 350) danno invece **+1 livello** dell'essenza, con la stessa condizione e fino al suo massimo.", "",
      table(["Essenza", "Cosa fa", "Set", "Gemma"],
            [(f"[{a['nome']}]({ABSLUG[a['id']]}.md)", cosa_fa(a),
              ", ".join(f"[{SET_ID[x]['nome']}](../armature/{SSLUG[x]}.md)" for x in ESS_SET.get(a["id"], [])) or "—",
@@ -1885,9 +1885,10 @@ Ogni attacco costa 1 stamina; il primo attacco con un'arma diversa dalla precede
 
 - **In caccia**, ogni colpo dà esperienza in base al **tuo attacco** e all'**attacco dell'arma**: classe dell'arma, abilità e critici non contano.
 - **Quando il mostro muore**, tutti quelli che l'hanno colpito ricevono l'esperienza dell'uccisione, la stessa per tutti. Se qualcuno ha rotto la [testa](../guida/03-stati-e-danni.md#parti-del-mostro), il bonus si aggiunge dopo.
-- **Livello del mostro:** ogni mostro ha un **livello consigliato** (diverso per ogni ciclo). Vale per i colpi, l'uccisione e la Ricerca:
-    - se sei **sopra** il mostro, prendi tutta l'esperienza fino a **10 livelli** sopra (o il 10% del suo livello, se è di più); poi cala, fino al **10%** dopo altri 20 livelli (o il 20%, se è di più);
-    - se sei **sotto** il mostro, prendi al massimo l'esperienza dell'ultimo mostro con livello consigliato fino al tuo livello ×1,2.
+- **Livello del mostro:** ogni mostro ha un **livello per l'esperienza**, che sale di **50 livelli per ciclo** (ciclo 1 dal 26 al 75, ciclo 5 dal 226 al 275, ciclo 10 fino al 500). Vale per i colpi, l'uccisione e la Ricerca:
+    - se sei **sopra** il mostro, prendi tutta l'esperienza solo fino al **suo livello**; poi cala, fino al **10%** quando lo superi di **50 livelli** (esempio: al livello 300 nei cicli 1-4 prendi il 10%);
+    - se sei **sotto** il mostro, prendi al massimo l'esperienza dell'ultimo mostro con livello fino al tuo livello ×1,2.
+    - È solo il livello per l'esperienza: vita, attacco, difesa, esperienza e zenny dei mostri non dipendono da questo.
 - **Limite dell'uccisione:** ogni uccisione e ogni Ricerca danno **al massimo il 120%** dell'esperienza che serve per il livello successivo, e fanno salire **al massimo di 1 livello**. L'esperienza dei singoli colpi non ha questo limite.
 - Quale livello serve per ogni mostro e ciclo: vedi [Livelli per ciclo](livelli-per-ciclo.md).
 - Il bottone **Ricerca**, al posto dell'attacco, dà l'esperienza dell'uccisione più quella di 2 colpi di stamina (con lo stesso limite).
@@ -1909,11 +1910,12 @@ write("profilo/index.md", "\n".join(s))
 # --- livello giusto per ogni ciclo (foglio esperienza_livelli, calcolato con alma/balance.py)
 XPL = sheet("esperienza_livelli")
 s = ["# Livelli per ciclo", "",
-     "Ogni mostro della caccia ha un **livello** (il livello consigliato). L'esperienza che prendi da un mostro, per i colpi, l'uccisione e la Ricerca, "
+     "Ogni mostro della caccia ha un **livello per l'esperienza**, che sale di **50 livelli per ciclo** (dalla 0.12: il ciclo 5 va dal 226 al 275, con la media al 250). "
+     "L'esperienza che prendi da un mostro, per i colpi, l'uccisione e la Ricerca, "
      "dipende da quanto il tuo livello è vicino al suo:", "",
      "- **Esperienza piena** se il tuo livello è nell'intervallo della tabella.",
      "- **Sotto** l'intervallo prendi al massimo l'esperienza di un mostro adatto a te: l'ultimo mostro con livello fino al tuo livello ×1,2.",
-     "- **Sopra** l'intervallo l'esperienza cala, fino al **10%** dal livello dell'ultima colonna (oltre il 500 non si scende).",
+     "- **Sopra** il livello del mostro l'esperienza cala, fino al **10%** quando lo superi di **50 livelli** (la colonna «10% dal livello»; oltre il 500 non si scende).",
      "- In più ogni uccisione o Ricerca dà al massimo il 120% dell'esperienza del tuo livello e fa salire al massimo di 1 livello.", "",
      "## Riepilogo per ciclo", "",
      "La colonna **Livello previsto** è dove arriva un cacciatore che gioca con la squadra (la tabella dei livelli è tarata così: il 250 poco prima del ciclo 5, il 500 alla fine del ciclo 10).", "",

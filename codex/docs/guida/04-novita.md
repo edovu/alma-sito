@@ -2,6 +2,18 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.12
+
+### Esperienza
+
+- Il **livello dei mostri per l'esperienza** ora sale di **50 livelli per ciclo**: il ciclo 5 va dal 226 al 275, con la media al **250**
+- Contro un mostro più basso di te l'esperienza scende fino al **10%** quando lo superi di **50 livelli** (esempio: un giocatore al 300 nei cicli 1-4 prende il 10%)
+- Vita, attacco, difesa, esperienza e zenny dei mostri non cambiano
+
+### Abilità
+
+- **Anima Rossa** e **Anima Blu** insieme ora si **alternano**, una per attacco: prima valevano tutte e due in ogni attacco, con entrambi i bonus del cambio d'anima
+
 ## Versione 0.11.4
 
 ### Armi
@@ -23,6 +35,7 @@ Le note delle ultime versioni del bot, dalla più recente.
 ### Menu
 
 - **Equipaggiamento → Gemme**: nuovo tasto **🏠 Home** che riporta subito alla scelta del pezzo
+- **Box di gilda**: nuovo tasto **Apri tutti** quando ne hai più di uno dello stesso tipo
 - **Fabbro → Crea gemma**: gemme divise in **Abilità**, **Essenze** e **Maestro e Dio** (per classe d'arma)
 
 ## Versione 0.11.3
@@ -262,71 +275,3 @@ Le note delle ultime versioni del bot, dalla più recente.
 - Nel **Profilo** il bottone 🔗 **Collega la Forgia** ti dà un codice personale e un link: aperto il link, la Forgia del sito legge da sola il tuo inventario ogni volta che la apri, senza caricare il file
 - Il codice lo vedi solo tu e il bot non lo conserva: se lo perdi o finisce in giro premi **Nuovo codice** e quello di prima smette di funzionare. Chi ha il codice vede il tuo inventario ma non può cambiarlo
 - Il bottone 📤 **Esporta per la Forgia** con il file resta
-
-## Versione 0.10.7
-
-### Evocazione
-
-- Quando un mostro evocato viene sconfitto o scappa, dopo 5 minuti spariscono dal canale il suo messaggio e quelli che lo riguardano (sconfitta o fuga, materiali ottenuti, chiamata a raccolta), così non coprono la caccia della Gilda
-
-### Armi
-
-- **Lancia**: il 1° e il 2° colpo del ciclo fanno x1,4 (prima x1,5); il 3° resta x2,0
-- **Ramo Osso**: l'attacco sale a ogni grado. Prima andava da 1,00 a 1,06 e Ferro I (1,10) lo superava già, ora è 1,00 / 1,02 / 1,06 / 1,09 / 1,12 / 1,17 dal grado I al VI
-
-### Ricerca
-
-- La **Ricerca** dava troppa esperienza: usava ancora la formula della 0.9, che cresce con il livello (al livello 300 dava circa 7 volte l'esperienza dell'uccisione). Ora dà l'esperienza dell'uccisione del mostro, come chi lo caccia, più quella di 2 colpi di stamina
-
-### Backup
-
-- Ogni backup notturno può essere copiato anche su un disco USB e caricato, cifrato, su Google Drive, così i dati non stanno solo sulla scheda del Raspberry
-
-### Esperienza
-
-- L'esperienza di ogni colpo non dipende più dai danni fatti, ma solo dal tuo attacco e dall'attacco dell'arma: la classe dell'arma (combo, primo colpo, difesa ignorata), le abilità e i critici non contano più. A pari livello e arma ogni classe dà la stessa esperienza, così conviene scegliere l'arma che aiuta di più la squadra
-- Prima chi infliggeva più danni prendeva più esperienza: per esempio la Lancia col primo colpo (+30% e difesa quasi tutta ignorata) o la Balestra pesante
-
-### Livelli
-
-- Quando sali di livello vedi cosa ti dà: attacco, vita e stamina nuovi, e cosa si sblocca (luoghi delle spedizioni, oggetti del Market, oggetti di Fattoria e Miniera, amuleti e gemme del Fabbro, bonus delle spedizioni ogni 50 livelli e dello scalco ogni 100)
-
-### Villaggio
-
-- Quando **Miniera** o **Fattoria** consegnano i materiali, cosa ha ricevuto ognuno resta scritto nella **Cassetta delle lettere**, in alto nel canale, finché non arriva la consegna successiva (della Miniera o della Fattoria). Prima c'era solo un messaggio nel canale, senza dire cosa si era ricevuto
-
-### Profilo
-
-- Nuovo bottone 📤 **Esporta per la Forgia**: ti manda (solo a te) un file con il tuo equipaggiamento e il tuo inventario. Importalo nella Forgia del sito per vedere cosa puoi creare o migliorare e cosa ti manca
-
-## Versione 0.10.5
-
-### Bacheca
-
-- Nel pannello **Evoca** c'è anche il bottone 🎁 **Apri box**: scegli il Box di gilda, vedi cosa contiene (ticket dei mostri e probabilità di un talismano) e lo apri. Il comando /apri resta
-
-### Materiali dei mostri
-
-- Allo scalco ognuno dei 3 materiali del mostro si tira a parte, ciascuno con la sua probabilità e la sua quantità (prima ne usciva uno a scelta, e i materiali si "rubavano" la probabilità a vicenda)
-- **Materiale 1**: 100% al ciclo 1, poi +20% a ogni ciclo
-- **Materiale 2**: 15% al ciclo 2, 35% al 3, 55% al 4, 80% al 5, 100% al 6, poi +20% a ogni ciclo
-- **Materiale 3**: 5% dal ciclo 5, poi +10% e +5% alternati fino al 100% (ciclo 18), poi +20% a ogni ciclo
-- Oltre il 100% il materiale esce più volte: con 120% esce sicuro una volta e ha il 20% di uscire una seconda volta, ogni volta con la sua quantità
-- La quantità di ogni uscita resta quella di prima: 1-3 pezzi (di più con il livello e con la fortuna), ognuno vale quanto il ciclo
-- **Benedizione**: se un materiale non esce, ritenta il tiro una seconda volta
-- Le probabilità si fermano al 300% (al massimo 3 uscite per materiale)
-
-### Armi
-
-- **Gradi V e VI** dei rami Fulmine, Veleno, Marea, Fiamma, Gelo e Drago: attacco +8% al V e +15% al VI, ora richiedono il materiale raro (terza colonna) del mostro
-- **Gradi I-IV** degli stessi rami: non richiedono più il materiale raro, al massimo quello non comune
-- **Brutale VI**: attacco +10%, richiede 25 materiali rari del mostro
-- I rami Osso e Ferro non richiedono mai materiali rari
-
-### Spedizioni
-
-- **Bonus del livello**: ogni 50 livelli del giocatore ogni oggetto trovato è +2 (livello 150: +6). Conta il livello quando si ritira la spedizione, i box di gilda sono esclusi
-
-### Evocazione
-
-- Ogni giocatore può evocare un mostro ogni 2 ore (prima ogni 6). Vale subito anche per chi sta già aspettando

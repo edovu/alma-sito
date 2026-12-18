@@ -569,9 +569,10 @@ Ogni attacco costa 1 stamina; il primo attacco con un'arma diversa dalla precede
 
 - **In caccia**, ogni colpo dà esperienza in base al **tuo attacco** e all'**attacco dell'arma**: classe dell'arma, abilità e critici non contano.
 - **Quando il mostro muore**, tutti quelli che l'hanno colpito ricevono l'esperienza dell'uccisione, la stessa per tutti. Se qualcuno ha rotto la [testa](../guida/03-stati-e-danni.md#parti-del-mostro), il bonus si aggiunge dopo.
-- **Livello del mostro:** ogni mostro ha un **livello consigliato** (diverso per ogni ciclo). Vale per i colpi, l'uccisione e la Ricerca:
-    - se sei **sopra** il mostro, prendi tutta l'esperienza fino a **10 livelli** sopra (o il 10% del suo livello, se è di più); poi cala, fino al **10%** dopo altri 20 livelli (o il 20%, se è di più);
-    - se sei **sotto** il mostro, prendi al massimo l'esperienza dell'ultimo mostro con livello consigliato fino al tuo livello ×1,2.
+- **Livello del mostro:** ogni mostro ha un **livello per l'esperienza**, che sale di **50 livelli per ciclo** (ciclo 1 dal 26 al 75, ciclo 5 dal 226 al 275, ciclo 10 fino al 500). Vale per i colpi, l'uccisione e la Ricerca:
+    - se sei **sopra** il mostro, prendi tutta l'esperienza solo fino al **suo livello**; poi cala, fino al **10%** quando lo superi di **50 livelli** (esempio: al livello 300 nei cicli 1-4 prendi il 10%);
+    - se sei **sotto** il mostro, prendi al massimo l'esperienza dell'ultimo mostro con livello fino al tuo livello ×1,2.
+    - È solo il livello per l'esperienza: vita, attacco, difesa, esperienza e zenny dei mostri non dipendono da questo.
 - **Limite dell'uccisione:** ogni uccisione e ogni Ricerca danno **al massimo il 120%** dell'esperienza che serve per il livello successivo, e fanno salire **al massimo di 1 livello**. L'esperienza dei singoli colpi non ha questo limite.
 - Quale livello serve per ogni mostro e ciclo: vedi [Livelli per ciclo](livelli-per-ciclo.md).
 - Il bottone **Ricerca**, al posto dell'attacco, dà l'esperienza dell'uccisione più quella di 2 colpi di stamina (con lo stesso limite).

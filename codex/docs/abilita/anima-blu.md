@@ -19,7 +19,7 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | moltiplicatore critico +0,05 sempre; al cambio d'anima da rossa a blu critico +15 e +0,05; applica l'anima blu (basta 1 pezzo) |
+| 1 | moltiplicatore critico +0,05 sempre; al cambio d'anima da rossa a blu critico +15 e +0,05; applica l'anima blu (basta 1 pezzo); con anche l'Anima Rossa le due anime si alternano, una per attacco |
 
 ## Dove si trova
 

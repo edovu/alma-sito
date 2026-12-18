@@ -5,7 +5,7 @@ Ci sono **103 armature**. Ognuna ha fino a **5 pezzi** (Elmo, Torso, Guanti, Cin
 - I punti abilità di pezzi, gemme e talismano si **sommano**, fino al livello massimo di ogni abilità. Si possono **mischiare** pezzi di armature diverse.
 - Alcuni pezzi molto forti hanno un'abilità **negativa** (Pacifico o Maledizione).
 - Le [abilità combinate](../abilita/index.md) (come Furia o Lampo) al T1 non ci sono; al T2 solo nei set 81-100 (max 1 punto per set); dal T3 in quasi tutti i set. [Attacco forte](../abilita/attacco-forte.md) c'è solo dal T3.
-- Alcuni set hanno un'**[essenza](../abilita/index.md#essenze)**: si attiva con 2 pezzi dello stesso set (livello 1), 3-4 (livello 2) o 5 (livello 3); per Anima Rossa e Anima Blu basta 1 pezzo.
+- Alcuni set hanno un'**[essenza](../abilita/index.md#essenze)**: si attiva con 2 pezzi dello stesso set (livello 1), 3-4 (livello 2) o 5 (livello 3); per Anima Rossa e Anima Blu basta 1 pezzo (se le hai tutte e due, si alternano: una per attacco).
 - Il **rango** (da D a S) indica quanto è avanzato il mostro da cui viene l'armatura.
 
 ## Elenco delle armature
