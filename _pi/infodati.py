@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Infodati: il report di un giorno di Alma (cacce, fughe, cacciatori, eventi), costruito al momento.
+"""Infodati: il report di un giorno di Alma (cacce, fughe, cacciatori, level up), costruito al momento.
 
 Legge in sola lettura il database del kit alma-stats (alma_stats.db, scritto dal bot con AlmaStats.log
 nello stesso punto in cui manda i messaggi nel canale di log). Solo libreria standard.
@@ -129,8 +129,32 @@ def dati_giorno(con, g):
     errori = con.execute("select count(*) from grezzi where tipo='errore' and ts>=? and ts<?", (da, al)).fetchone()[0]
     prima = con.execute("select ciclo, numero from cacce where not evocato and ts<? order by ts desc, id desc limit 1", (da,)).fetchone()
     ultimo_dato = con.execute("select max(ts) from grezzi").fetchone()[0]
+    record_prima = con.execute("select max(posizione) from cacce where not evocato and ts<?", (da,)).fetchone()[0]
     return dict(g=g, da=da, al=al, cacce=cacce, evocati=evocati, att=att, premi=premi, eventi=eventi, errori=errori,
-                prima=tuple(prima) if prima else None, ultimo_dato=ultimo_dato)
+                prima=tuple(prima) if prima else None, ultimo_dato=ultimo_dato, record_prima=record_prima,
+                livelli=level_up(con, da, al))
+
+
+def level_up(con, da, al):
+    """Salite di livello del giorno: dalla tabella build (il bot chiama AlmaStats.build(giocatore, livello)
+    a ogni salita). Per ogni cacciatore: livello prima del giorno (o il primo del giorno - 1) e ultimo del giorno."""
+    out = {}
+    for r in con.execute("select ts, giocatore, livello from build where livello is not null and ts>=? and ts<? order by ts, id", (da, al)):
+        n = r["giocatore"]
+        if n not in out:
+            p = con.execute("select livello from build where giocatore=? and livello is not null and ts<? order by ts desc, id desc limit 1", (n, da)).fetchone()
+            out[n] = dict(da=p[0] if p else r["livello"] - 1, a=r["livello"], ts=r["ts"])
+        out[n]["a"] = max(out[n]["a"], r["livello"]); out[n]["ts"] = r["ts"]
+    return {n: v for n, v in out.items() if v["a"] > v["da"]}
+
+
+def ultimi_giorni(con, g, n=14):
+    """Uccisioni e fughe degli n giorni fino a g compreso: [(giorno, uccisioni, fughe)]."""
+    da, _ = limiti(g - timedelta(days=n - 1)); _, al = limiti(g)
+    c = defaultdict(lambda: [0, 0])
+    for r in con.execute("select ts, esito from cacce where not evocato and ts>=? and ts<? and esito in ('uccisione','fuga')", (da, al)):
+        c[datetime.fromtimestamp(r["ts"], ROMA).date()][r["esito"] == "fuga"] += 1
+    return [(g - timedelta(days=i), *c[g - timedelta(days=i)]) for i in range(n - 1, -1, -1)]
 
 
 def riassunto(D):
@@ -173,14 +197,44 @@ def grafico_posizione(D):
     for p in range(lo, hi + 1, passo):
         c, n = (p - 1) // MOSTRI_PER_CICLO + 1, (p - 1) % MOSTRI_PER_CICLO + 1
         s.append(f'<line x1="{ML}" x2="{W - MR}" y1="{y(p):.1f}" y2="{y(p):.1f}" class="griglia"/><text x="{ML - 6}" y="{y(p) + 4:.1f}" text-anchor="end" class="asse">C{c} #{n}</text>')
-    for e in D["eventi"]:
-        X = x(e["ts"])
-        s.append(f'<line x1="{X:.1f}" x2="{X:.1f}" y1="{MT}" y2="{H - 22}" class="evento"><title>{ora(e["ts"])} · {E(e["tipo"])}</title></line>')
+    p0 = (D["prima"][0] - 1) * MOSTRI_PER_CICLO + D["prima"][1] if D["prima"] else cacce[0]["posizione"]
+    s.append(f'<line x1="{ML}" x2="{W - MR}" y1="{y(p0):.1f}" y2="{y(p0):.1f}" class="partenza"><title>Partenza del giorno: {pos((p0 - 1) // MOSTRI_PER_CICLO + 1, (p0 - 1) % MOSTRI_PER_CICLO + 1)}</title></line>'
+             f'<text x="{W - MR - 4}" y="{y(p0) - 5:.1f}" text-anchor="end" class="asse">partenza</text>')
     punti = " ".join(f'{x(h["ts"]):.1f},{y(h["posizione"]):.1f}' for h in cacce)
     s.append(f'<polyline points="{punti}" class="linea"/>')
     for h in cacce:
         if h["esito"] == "fuga":
             s.append(f'<circle cx="{x(h["ts"]):.1f}" cy="{y(h["posizione"]):.1f}" r="4.5" class="fuga"><title>{ora(h["ts"])} · fuga di {E(h["mostro"])} ({pos(h["ciclo"], h["numero"])}), −{h["posizioni_perse"]} posizioni</title></circle>')
+    rec = max(cacce, key=lambda h: (h["posizione"], -h["ts"]))
+    X, Y = x(rec["ts"]), y(rec["posizione"])
+    s.append(f'<circle cx="{X:.1f}" cy="{Y:.1f}" r="6" class="record"><title>Record del giorno: {pos(rec["ciclo"], rec["numero"])} alle {ora(rec["ts"])}</title></circle>'
+             + (f'<text x="{X - 10:.1f}" y="{max(Y + 4, MT + 10):.1f}" text-anchor="end" class="asse rec">record {pos(rec["ciclo"], rec["numero"])}</text>' if X > ML + 140 else
+              f'<text x="{X + 10:.1f}" y="{max(Y + 4, MT + 10):.1f}" class="asse rec">record {pos(rec["ciclo"], rec["numero"])}</text>'))
+    s.append("</svg>")
+    return "".join(s)
+
+
+def grafico_giorni(G, g):
+    """Uccisioni e fughe degli ultimi giorni, il giorno del report evidenziato."""
+    if not any(a + b for _, a, b in G):
+        return ""
+    W, H, ML, MR, MT = 380, 200, 34, 8, 12
+    mx = max(a + b for _, a, b in G) or 1
+    bw = (W - ML - MR) / len(G); y = lambda v: MT + (1 - v / mx) * (H - MT - 28)
+    s = [f'<svg viewBox="0 0 {W} {H}" class="graf piccolo" role="img" aria-label="Uccisioni e fughe per giorno">']
+    for v in sorted({0, mx // 2, mx}):
+        s.append(f'<line x1="{ML}" x2="{W - MR}" y1="{y(v):.1f}" y2="{y(v):.1f}" class="griglia"/><text x="{ML - 5}" y="{y(v) + 4:.1f}" text-anchor="end" class="asse">{v}</text>')
+    for i, (d, a, b) in enumerate(G):
+        X = ML + i * bw; 
+        if d == g:
+            s.append(f'<rect x="{X:.1f}" y="{MT}" width="{bw:.1f}" height="{y(0) - MT:.1f}" class="sel"/>')
+        t = f'{GIORNI[d.weekday()][:3]} {d.day}/{d.month} · {pl(a, "uccisione", "uccisioni")}, {pl(b, "fuga", "fughe")}'
+        if a:
+            s.append(f'<rect x="{X + 2:.1f}" y="{y(a):.1f}" width="{bw - 4:.1f}" height="{y(0) - y(a):.1f}" class="b-ucc"><title>{t}</title></rect>')
+        if b:
+            s.append(f'<rect x="{X + 2:.1f}" y="{y(a + b):.1f}" width="{bw - 4:.1f}" height="{y(a) - y(a + b):.1f}" class="b-fuga"><title>{t}</title></rect>')
+        if (len(G) - 1 - i) % 2 == 0 or d == g:
+            s.append(f'<text x="{X + bw / 2:.1f}" y="{H - 6}" text-anchor="middle" class="asse{" rec" if d == g else ""}">{d.day}/{d.month}</text>')
     s.append("</svg>")
     return "".join(s)
 
@@ -226,9 +280,15 @@ header b{margin-right:auto}a{color:var(--li2)}h1{font-size:1.6rem;line-height:1.
 .su{color:var(--ok)}.giu{color:var(--ko)}p.testo{max-width:46rem}
 .tab{overflow-x:auto}table{border-collapse:collapse;font-size:.85rem;margin:.4rem 0}th,td{text-align:right;padding:.28rem .6rem;border-bottom:1px solid var(--li);white-space:nowrap}
 th{color:var(--mu);font-weight:600}th:first-child,td:first-child,td.l,th.l{text-align:left}tbody tr:nth-child(even){background:var(--pa)}
-.graf{width:100%;min-width:600px;height:auto;display:block}.griglia{stroke:var(--li);stroke-width:1}.asse{fill:var(--mu);font-size:11px}
+.graf{width:100%;min-width:520px;height:auto;display:block}.griglia{stroke:var(--li);stroke-width:1}.asse{fill:var(--mu);font-size:11px}
 .linea{fill:none;stroke:var(--li2);stroke-width:2;stroke-linejoin:round}.fuga{fill:var(--ko);stroke:var(--bg);stroke-width:1.5}
-.evento{stroke:var(--ac);stroke-width:1.5;stroke-dasharray:4 3}.b-ucc{fill:var(--ok)}.b-fuga{fill:var(--ko)}
+.partenza{stroke:#b9bfc6;stroke-width:1.5}.record{fill:var(--ac);stroke:var(--bg);stroke-width:2}.rec{fill:var(--ac);font-weight:700}
+.sel{fill:var(--ac);opacity:.12}.graf.piccolo{min-width:300px}
+.riga{display:grid;grid-template-columns:minmax(0,2fr) minmax(14rem,1fr);gap:1rem;align-items:start}
+.due{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1rem;align-items:start}
+.lato{background:var(--pa);border:1px solid var(--li);border-radius:8px;padding:.6rem .85rem;font-size:.9rem}.lato p{margin:.2rem 0 .55rem}.lato p:last-child{margin-bottom:0}
+.lato h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mu);margin:0 0 .3rem}
+.riga>*,.due>*{min-width:0}@media(max-width:52rem){.riga,.due{grid-template-columns:1fr}}.b-ucc{fill:var(--ok)}.b-fuga{fill:var(--ko)}
 .leg{font-size:.8rem;color:var(--mu)}.leg i{display:inline-block;width:.8rem;height:.8rem;border-radius:2px;margin:0 .3rem 0 .8rem;vertical-align:-1px}
 .e-ok{color:var(--ok)}.e-ko{color:var(--ko)}.nota{font-size:.8rem;color:var(--mu)}details summary{cursor:pointer;color:var(--li2);margin:.4rem 0}
 """
@@ -320,6 +380,7 @@ def report(con, g):
         h = R["in_corso"]
         frasi.append(f'Adesso c\'è <b>{E(h["mostro"])}</b> ({pos(h["ciclo"], h["numero"])}, {nf(h["hp"])} HP), apparso alle {ora(h["ts"])}.')
     s.append(f'<p class="testo">{" ".join(frasi)}</p>')
+    rec = R["record"]; nuovo_rec = D["record_prima"] is not None and rec["posizione"] > D["record_prima"]
 
     s.append('<div class="carte">' + "".join([
         carta(R["uccisioni"], "uccisioni", confronto(R["uccisioni"], ieri["uccisioni"])),
@@ -330,13 +391,65 @@ def report(con, g):
         carta(durata(R["durata"]), "durata tipica di un'uccisione", "valore centrale"),
         carta(nf(R["danno"]), "danno totale"),
         carta(len(D["evocati"]), "mostri evocati", "esclusi dai numeri"),
+        carta(pos(rec["ciclo"], rec["numero"]), "record del giorno", f'alle {ora(rec["ts"])}' + (' · <span class="su">record di sempre</span>' if nuovo_rec else "")),
+        carta(sum(v["a"] - v["da"] for v in D["livelli"].values()), "level up", pl(len(D["livelli"]), "cacciatore", "cacciatori") if D["livelli"] else "nessuno registrato"),
     ]) + "</div>")
 
-    s.append('<h2>Dove è arrivata la gilda</h2><div class="tab">' + grafico_posizione(D) + '</div>'
+    # posizione: grafico e, a fianco, l'analisi a parole
+    a = []
+    pi_ = (inizio[0] - 1) * MOSTRI_PER_CICLO + inizio[1]
+    a.append(f'<p>Partenza dal <b>{pos(*inizio)}</b> (linea grigia), {"ora" if vivo else "fine giornata"} al <b>{pos(*fine)}</b>: '
+             + (f'<span class="su">+{pl(dp, "posizione", "posizioni")}</span>' if dp > 0 else f'<span class="giu">−{pl(-dp, "posizione", "posizioni")}</span>' if dp < 0 else "stessa posizione") + '.</p>')
+    sopra = rec["posizione"] - pi_
+    a.append(f'<p><b>Record del giorno</b>: {pos(rec["ciclo"], rec["numero"])} alle {ora(rec["ts"])}'
+             + (f', {pl(sopra, "posizione", "posizioni")} sopra la partenza' if sopra > 0 else "")
+             + ('. <span class="su">È anche il record di sempre</span>' + (f' (prima: {pos((D["record_prima"] - 1) // MOSTRI_PER_CICLO + 1, (D["record_prima"] - 1) % MOSTRI_PER_CICLO + 1)})' if D["record_prima"] else "")
+                if nuovo_rec else (f'; il record di sempre è {pos((D["record_prima"] - 1) // MOSTRI_PER_CICLO + 1, (D["record_prima"] - 1) % MOSTRI_PER_CICLO + 1)}, {pl(D["record_prima"] - rec["posizione"], "posizione", "posizioni")} più avanti' if D["record_prima"] else ""))
+             + '.</p>')
+    fu = [h for h in cacce if h["esito"] == "fuga"]
+    if fu:
+        g_ = max(fu, key=lambda h: h["posizioni_perse"])
+        a.append(f'<p>{pl(len(fu), "fuga", "fughe")} hanno fatto perdere <b>{pl(R["posizioni_perse"], "posizione", "posizioni")}</b>'
+                 + (f'; la più pesante alle {ora(g_["ts"])}: {E(g_["mostro"])}, −{g_["posizioni_perse"]}' if g_["posizioni_perse"] else "") + '.</p>')
+    else:
+        a.append('<p>Nessuna fuga: la gilda non ha mai perso terreno.</p>')
+    perora = Counter(datetime.fromtimestamp(h["ts"], ROMA).hour for h in cacce if h["esito"] == "uccisione")
+    ore_att = len({datetime.fromtimestamp(h["ts"], ROMA).hour for h in cacce})
+    if R["uccisioni"] and ore_att:
+        a.append(f'<p>Ritmo: {nf(R["uccisioni"] / ore_att, 1)} uccisioni per ora di gioco ({pl(ore_att, "ora", "ore")} con almeno una caccia).</p>')
+    s.append('<h2>Dove è arrivata la gilda</h2><div class="riga"><div><div class="tab">' + grafico_posizione(D) + '</div>'
              + '<p class="leg"><i style="background:var(--li2)"></i>posizione (ciclo e mostro)<i style="background:var(--ko);border-radius:50%"></i>fuga'
-             + '<i style="background:var(--ac)"></i>evento (patch, riavvio, voto…)</p>')
-    s.append('<h2>Cacce ora per ora</h2><div class="tab">' + grafico_ore(D) + '</div>'
-             + '<p class="leg"><i style="background:var(--ok)"></i>uccisioni<i style="background:var(--ko)"></i>fughe</p>')
+             + '<i style="background:var(--ac);border-radius:50%"></i>record del giorno<i style="background:#b9bfc6;height:3px;vertical-align:3px"></i>partenza</p></div>'
+             + '<div class="lato"><h3>In breve</h3>' + "".join(a) + '</div></div>')
+
+    # cacce per ora e per giorno, con l'analisi
+    G = ultimi_giorni(con, g)
+    a = []
+    if perora:
+        o, n = perora.most_common(1)[0]
+        a.append(f'<p>L\'ora più attiva: <b>{o:02d}:00–{o:02d}:59</b>, con {pl(n, "uccisione", "uccisioni")}.</p>')
+    ore = sorted({datetime.fromtimestamp(h["ts"], ROMA).hour for h in cacce})
+    buchi = [(x0 + 1, x1) for x0, x1 in zip(ore, ore[1:]) if x1 - x0 > 2]
+    if buchi:
+        b0, b1 = max(buchi, key=lambda t: t[1] - t[0])
+        a.append(f'<p>La pausa più lunga: nessuna caccia dalle {b0:02d}:00 alle {b1:02d}:00.</p>')
+    passati = [(d, k, f) for d, k, f in G[:-1] if k + f]
+    if passati:
+        med = statistics.fmean(k for _, k, _ in passati)
+        a.append(f'<p>Negli altri giorni (ultime due settimane) la media è di <b>{nf(med, 1)}</b> uccisioni al giorno: '
+                 + f'questo giorno è <span class="{"su" if R["uccisioni"] >= med else "giu"}">{"sopra" if R["uccisioni"] >= med else "sotto"}</span>'
+                 + f' ({R["uccisioni"]}{" finora" if vivo else ""}).</p>')
+        best = max(G, key=lambda t: t[1])
+        if best[0] == g and len(passati) > 1:
+            a.append('<p>È il giorno con più uccisioni delle ultime due settimane.</p>')
+        fpast = [100 * f / (k + f) for _, k, f in passati]
+        if R["fughe_su_100"] is not None and fpast:
+            mf = statistics.fmean(fpast)
+            a.append(f'<p>Fughe: {pct(R["fughe_su_100"])} delle cacce, contro una media del {pct(mf)}.</p>')
+    s.append('<div class="due"><div><h2>Cacce per ora</h2><div class="tab">' + grafico_ore(D) + '</div></div>'
+             + '<div><h2>Cacce per giorno</h2><div class="tab">' + grafico_giorni(G, g) + '</div></div></div>'
+             + '<p class="leg"><i style="background:var(--ok)"></i>uccisioni<i style="background:var(--ko)"></i>fughe<i style="background:var(--ac);opacity:.35"></i>giorno del report</p>'
+             + ('<div class="lato"><h3>In breve</h3>' + "".join(a) + '</div>' if a else ""))
 
     # giocatori
     righe = []
@@ -350,6 +463,18 @@ def report(con, g):
     s.append('<h2>Cacciatori</h2>' + tabella(["Cacciatore", "Cacce", "Attacchi", "Danno", "Quota", "Colpo medio", "Critici", "Arma più usata", "XP", "Zenny", "Uccisioni quasi da solo"], righe)
              + '<p class="nota">XP e Zenny sono quelli delle ricompense del giorno (uccisioni, ricerche, spedizioni, Market…). '
              + '“Quasi da solo”: almeno il 95% del danno di un\'uccisione.</p>')
+
+    # level up
+    L = D["livelli"]
+    s.append('<h2>Level up di oggi</h2>' if vivo else '<h2>Level up del giorno</h2>')
+    if L:
+        ordl = sorted(L, key=lambda n: (-(L[n]["a"] - L[n]["da"]), -L[n]["a"]))
+        tot_l = sum(v["a"] - v["da"] for v in L.values())
+        s.append(f'<p class="testo">{pl(len(L), "cacciatore è salito", "cacciatori sono saliti")} di livello, per un totale di <b>{pl(tot_l, "livello", "livelli")}</b>. '
+                 f'Il più veloce: <b>{N(ordl[0])}</b>, +{L[ordl[0]]["a"] - L[ordl[0]]["da"]} (dal {L[ordl[0]]["da"]} al {L[ordl[0]]["a"]}).</p>'
+                 + tabella(["Cacciatore", "Da", "A", "Livelli", "Ultimo alle"], [(N(n), L[n]["da"], L[n]["a"], f'+{L[n]["a"] - L[n]["da"]}', ora(L[n]["ts"])) for n in ordl]))
+    else:
+        s.append('<p class="testo">Nessuna salita di livello registrata.</p>')
 
     # cicli
     per = defaultdict(list)
@@ -382,12 +507,6 @@ def report(con, g):
         righe = [(E(NOMI_R.get(t, t[:1].upper() + t[1:])), n) for t, n in rt.most_common()]
         s.append('<h2>Ricompense</h2>' + tabella(["Tipo", "Quante"], righe) + '<p class="nota">Una per cacciatore: un\'uccisione con 4 cacciatori conta 4.</p>')
 
-    # eventi
-    if D["eventi"] or D["errori"]:
-        righe = [(ora(e["ts"]), E(e["tipo"]), E(re.sub(r"\s*Backup: \S+", "", e["testo"] or "")[:220])) for e in D["eventi"]]
-        s.append('<h2>Eventi</h2>' + (tabella(["Ora", "Evento", "Dettagli"], righe, sx=3) if righe else "")
-                 + (f'<p class="nota">Messaggi di errore nel registro: {D["errori"]} (il testo non è mostrato).</p>' if D["errori"] else ""))
-
     # elenco delle cacce
     righe = []
     for h in reversed(cacce):
@@ -408,7 +527,7 @@ def report(con, g):
 
 def elenco(con):
     G = giorni_con_dati(con)
-    s = ['<h1>Infodati</h1><p class="sub">Il report di ogni giorno di caccia: uccisioni, fughe, cacciatori, eventi. '
+    s = ['<h1>Infodati</h1><p class="sub">Il report di ogni giorno di caccia: uccisioni, fughe, cacciatori, level up. '
          f'Il giorno di oggi si aggiorna mentre si gioca.</p><p><a href="{BASE}oggi"><b>Vai a oggi →</b></a></p>']
     if not G:
         s.append('<p>Non ci sono ancora dati registrati.</p>')

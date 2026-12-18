@@ -76,7 +76,8 @@ Se il bot è spento la Forgia mostra "Il bot non risponde" e si può sempre usar
 ## Infodati: il report di ogni giorno (una volta sola, sul Pi)
 
 `/infodati/` elenca i giorni con dati; `/infodati/AAAA-MM-GG` è il report di quel giorno (uccisioni, fughe, posizione
-della gilda ora per ora, cacciatori, cicli, mostri fuggiti, ricompense, eventi, tutte le cacce); `/infodati/oggi` porta
+della gilda con partenza e record, cacce per ora e per giorno con un commento a parole, cacciatori, level up, cicli, mostri fuggiti,
+ricompense, tutte le cacce); `/infodati/oggi` porta
 al giorno in corso, che si aggiorna da solo ogni minuto. Le pagine sono costruite al momento dal servizio `alma-infodati`
 (`_pi/infodati.py`, Python, nessuna libreria da installare), che legge **in sola lettura** il database del kit
 alma-stats. Nessun file di dati viene pubblicato: solo le pagine HTML.
@@ -100,6 +101,8 @@ alma-stats. Nessun file di dati viene pubblicato: solo le pagine HTML.
    ```
 
 Dopo un `git pull` che cambia `_pi/infodati.py`: `sudo systemctl restart alma-infodati`.
+
+I level up vengono dalla tabella `build` di alma-stats: compaiono quando il bot chiama `AlmaStats.build(giocatore, livello)` a ogni salita di livello.
 
 Prova senza server: `ALMA_STATS_DB=/var/lib/alma-stats/alma_stats.db python3 _pi/infodati.py 2026-12-14 > prova.html`.
 
