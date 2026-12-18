@@ -5,6 +5,7 @@
 | `/` | homepage (`index.html`) |
 | `/forgia/` | Forgia di Gemma, simulatore di set (file unico con i dati) |
 | `/forgia/#bacheca` | Bacheca della Forgia: build condivise dai giocatori (servizio `_pi/bacheca.py`) |
+| `/infodati/` | Infodati: il report di ogni giorno (`/infodati/AAAA-MM-GG`, `/infodati/oggi`), dal database di alma-stats (servizio `_pi/infodati.py`) |
 | `/forgia/#inventario` | Il mio cacciatore: i dati del giocatore, chiesti al bot con il codice personale (`/forgia/api/giocatore`) |
 | `/wiki/` | Codex di Alma: **pagine pubblicate**, costruite in automatico da `codex/` |
 | `codex/` | sorgenti del Codex (Markdown): **qui si modifica** |
@@ -71,3 +72,37 @@ sudo cp /var/www/alma/_pi/nginx-alma.conf /etc/nginx/sites-available/alma && sud
 ```
 
 Se il bot è spento la Forgia mostra "Il bot non risponde" e si può sempre usare il file.
+
+## Infodati: il report di ogni giorno (una volta sola, sul Pi)
+
+`/infodati/` elenca i giorni con dati; `/infodati/AAAA-MM-GG` è il report di quel giorno (uccisioni, fughe, posizione
+della gilda ora per ora, cacciatori, cicli, mostri fuggiti, ricompense, eventi, tutte le cacce); `/infodati/oggi` porta
+al giorno in corso, che si aggiorna da solo ogni minuto. Le pagine sono costruite al momento dal servizio `alma-infodati`
+(`_pi/infodati.py`, Python, nessuna libreria da installare), che legge **in sola lettura** il database del kit
+alma-stats. Nessun file di dati viene pubblicato: solo le pagine HTML.
+
+1. Il bot registra il canale di log con `AlmaStats` (kit alma-stats) nel file `/var/lib/alma-stats/alma_stats.db`.
+   La cartella deve esistere e appartenere all'utente con cui gira il bot:
+
+   ```bash
+   sudo install -d -o UTENTE_DEL_BOT -m 755 /var/lib/alma-stats
+   ```
+
+   Per partire con i dati già raccolti (9–15 dicembre), copia lì il database del kit:
+   `cp alma-stats/dati/alma_stats.db /var/lib/alma-stats/` (come utente del bot, a bot fermo).
+2. Servizio e nginx:
+
+   ```bash
+   cd /var/www/alma && git pull
+   sudo cp _pi/alma-infodati.service /etc/systemd/system/
+   sudo systemctl daemon-reload && sudo systemctl enable --now alma-infodati
+   sudo cp _pi/nginx-alma.conf /etc/nginx/sites-available/alma && sudo nginx -t && sudo systemctl reload nginx
+   ```
+
+Dopo un `git pull` che cambia `_pi/infodati.py`: `sudo systemctl restart alma-infodati`.
+
+Prova senza server: `ALMA_STATS_DB=/var/lib/alma-stats/alma_stats.db python3 _pi/infodati.py 2026-12-14 > prova.html`.
+
+**Nomi dei giocatori.** Il report mostra i nomi come nel canale di log. Per nasconderli (diventano "Cacciatore 1, 2…"):
+`sudo systemctl edit alma-infodati`, aggiungi `[Service]` e `Environment=INFODATI_NOMI=nessuno`, poi
+`sudo systemctl restart alma-infodati`. I testi degli errori non vengono mai mostrati, solo quanti sono.

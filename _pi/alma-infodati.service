@@ -1,0 +1,23 @@
+# Infodati (/infodati/): report di ogni giorno dal database di alma-stats. Installazione: vedi README del repository.
+[Unit]
+Description=Alma - Infodati (report giornalieri)
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /var/www/alma/_pi/infodati.py
+# il database scritto dal bot (AlmaStats): il servizio lo legge soltanto
+Environment=ALMA_STATS_DB=/var/lib/alma-stats/alma_stats.db
+# nomi dei giocatori nel report: tutti | nessuno ("Cacciatore 1, 2...")
+Environment=INFODATI_NOMI=tutti
+DynamicUser=yes
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+MemoryMax=150M
+
+[Install]
+WantedBy=multi-user.target
