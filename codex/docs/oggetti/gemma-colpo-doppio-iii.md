@@ -10,6 +10,7 @@ Gemma di **[Colpo doppio](../abilita/colpo-doppio.md)** +3. Fascia: alto.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Colpo doppio](../abilita/colpo-doppio.md).
+- Serve per creare le gemme master: [Gemma master Spada e Scudo IV](gemma-master-spada-e-scudo-iv.md) (×5), [Gemma master Doppie Lame I](gemma-master-doppie-lame-i.md) (×5), [Gemma master Falcione I](gemma-master-falcione-i.md) (×5), [Gemma master Lancia-fucile V](gemma-master-lancia-fucile-v.md) (×5), [Gemma master Balestra leggera V](gemma-master-balestra-leggera-v.md) (×5), [Gemma master Tonfa II](gemma-master-tonfa-ii.md) (×5).
 
 ## Mercato
 

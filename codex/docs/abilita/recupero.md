@@ -76,6 +76,19 @@
 | Gemma Recupero II | 2 | 200 | Gioiello scorrisangue ×14<br>Mizutsune: Scaglia ×50<br>Glavenus: Coda ×14 | 833.600 |
 | Gemma Recupero III | 3 | 300 | Gioiello lapislazuli ×35<br>Mizutsune: Gemma ×161<br>Glavenus: Gemma ×63 | 2.500.000 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Spada e Scudo](../oggetti/gemma-god-spada-e-scudo.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
+| [Gemma master Spada e Scudo V](../oggetti/gemma-master-spada-e-scudo-v.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
+| [Gemma god Corno da caccia](../oggetti/gemma-god-corno-da-caccia.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 3 |
+| [Gemma master Corno da caccia II](../oggetti/gemma-master-corno-da-caccia-ii.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 3 |
+| [Gemma god Tonfa](../oggetti/gemma-god-tonfa.md) | [Tonfa](../armi/tonfa.md) | 3 |
+| [Gemma master Tonfa IV](../oggetti/gemma-master-tonfa-iv.md) | [Tonfa](../armi/tonfa.md) | 3 |
+
 
 ## Vedi anche
 

@@ -10,6 +10,7 @@ Gemma di **[Attacco su](../abilita/attacco-su.md)** +3. Fascia: alto.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Attacco su](../abilita/attacco-su.md).
+- Serve per creare le gemme master: [Gemma master Spada e Scudo III](gemma-master-spada-e-scudo-iii.md) (×5), [Gemma master Corno da caccia IV](gemma-master-corno-da-caccia-iv.md) (×5), [Gemma master Spada Lunga II](gemma-master-spada-lunga-ii.md) (×5), [Gemma master Falcione III](gemma-master-falcione-iii.md) (×5), [Gemma master Spadascia III](gemma-master-spadascia-iii.md) (×5), [Gemma master Tonfa I](gemma-master-tonfa-i.md) (×5).
 
 ## Mercato
 

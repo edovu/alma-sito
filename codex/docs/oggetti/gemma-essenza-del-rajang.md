@@ -10,6 +10,7 @@ Gemma di **[Essenza del Rajang](../abilita/essenza-del-rajang.md)** +1 (gemma es
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Essenza del Rajang](../abilita/essenza-del-rajang.md).
+- Si potenzia in [Gemma Essenza del Rajang II](gemma-essenza-del-rajang-ii.md).
 
 ## Mercato
 

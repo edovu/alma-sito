@@ -10,6 +10,7 @@ Gemma di **[Evasione](../abilita/evasione.md)** +3. Fascia: base.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Evasione](../abilita/evasione.md).
+- Serve per creare le gemme master: [Gemma master Spada e Scudo II](gemma-master-spada-e-scudo-ii.md) (×5), [Gemma master Doppie Lame V](gemma-master-doppie-lame-v.md) (×5), [Gemma master Spada Lunga III](gemma-master-spada-lunga-iii.md) (×5), [Gemma master Falcione II](gemma-master-falcione-ii.md) (×5), [Gemma master Lancia-fucile III](gemma-master-lancia-fucile-iii.md) (×5), [Gemma master Balestra leggera IV](gemma-master-balestra-leggera-iv.md) (×5), [Gemma master Tonfa IV](gemma-master-tonfa-iv.md) (×5).
 
 ## Mercato
 

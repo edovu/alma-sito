@@ -10,6 +10,7 @@ Gemma di **[Essenza del Garuga](../abilita/essenza-del-garuga.md)** +1 (gemma es
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Essenza del Garuga](../abilita/essenza-del-garuga.md).
+- Si potenzia in [Gemma Essenza del Garuga II](gemma-essenza-del-garuga-ii.md).
 
 ## Mercato
 

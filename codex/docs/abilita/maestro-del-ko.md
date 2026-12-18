@@ -36,6 +36,17 @@ Martello: probabilità di KO +15% a ogni colpo; Corno: il recital manda il mostr
 |---|---|---|---|---|
 | Gemma Maestro del Ko I | 1 | 60 | Gioiello suiko ×4<br>Gendrome: Pelle ×17 | 20.200 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Martello](../oggetti/gemma-god-martello.md) | [Martello](../armi/martello.md) | 1 |
+| [Gemma master Martello I](../oggetti/gemma-master-martello-i.md) | [Martello](../armi/martello.md) | 1 |
+| [Gemma god Corno da caccia](../oggetti/gemma-god-corno-da-caccia.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 1 |
+| [Gemma master Corno da caccia V](../oggetti/gemma-master-corno-da-caccia-v.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 1 |
+
 ### Abilità combinate
 
 | Combinata | Livelli dati |

@@ -10,6 +10,7 @@ Gemma di **[Carica su](../abilita/carica-su.md)** +1. Fascia: medio.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Carica su](../abilita/carica-su.md).
+- Serve per creare le gemme master: [Gemma master Spadone I](gemma-master-spadone-i.md) (×5), [Gemma master Martello I](gemma-master-martello-i.md) (×5), [Gemma master Lama caricata I](gemma-master-lama-caricata-i.md) (×5).
 
 ## Mercato
 

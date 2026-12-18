@@ -10,6 +10,7 @@ Gemma di **[Essenza del Tigrex](../abilita/essenza-del-tigrex.md)** +1 (gemma es
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Essenza del Tigrex](../abilita/essenza-del-tigrex.md).
+- Si potenzia in [Gemma Essenza del Tigrex II](gemma-essenza-del-tigrex-ii.md).
 
 ## Mercato
 

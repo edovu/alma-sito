@@ -42,6 +42,17 @@
 | Gemma Cartucciera I | 1 | 60 | Gioiello suiko ×4<br>Cephadrome: Scaglia ×17 | 20.200 |
 | Gemma Cartucciera II | 2 | 200 | Gioiello scorrisangue ×14<br>Lavasioth: Corazza ×50<br>Rathalos: Corazza ×14 | 833.600 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Lancia-fucile](../oggetti/gemma-god-lancia-fucile.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 2 |
+| [Gemma master Lancia-fucile I](../oggetti/gemma-master-lancia-fucile-i.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 2 |
+| [Gemma god Balestra leggera](../oggetti/gemma-god-balestra-leggera.md) | [Balestra leggera](../armi/balestra-leggera.md) | 2 |
+| [Gemma master Balestra leggera I](../oggetti/gemma-master-balestra-leggera-i.md) | [Balestra leggera](../armi/balestra-leggera.md) | 2 |
+
 ### Abilità combinate
 
 | Combinata | Livelli dati |

@@ -32,8 +32,9 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Essenza del Kushala Daora | 1 | 300 | Gioiello lapislazuli ×6<br>Kushala Daora: Membrana ×28<br>Kushala Daora: Gemma ×9 | 833.600 |
+| Gemma Essenza del Kushala Daora II | 2 | 350 | Gioiello lapislazuli ×14<br>Kushala Daora: Membrana ×63<br>Kushala Daora: Gemma ×21 | 3.500.000 |
 
-La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati.
+La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati; la gemma essenza II dà invece +1 livello dell'essenza, con la stessa condizione e fino al massimo.
 
 
 ## Vedi anche

@@ -10,6 +10,7 @@ Gemma di **[Adrenalina](../abilita/adrenalina.md)** +3. Fascia: medio.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Adrenalina](../abilita/adrenalina.md).
+- Serve per creare le gemme master: [Gemma master Martello V](gemma-master-martello-v.md) (×5), [Gemma master Tonfa V](gemma-master-tonfa-v.md) (×5).
 
 ## Mercato
 

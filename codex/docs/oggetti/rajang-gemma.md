@@ -11,7 +11,7 @@ Materiale **raro** del [Rajang](../mostri/077-rajang.md), il mostro di grado 77.
 ## A cosa serve
 
 - **Armature:** [Set Rajang](../armature/set-rajang.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
-- **Gemme:** [Gemma Colpo disarmato III](gemma-colpo-disarmato-iii.md) ×161, [Gemma Essenza del Rajang](gemma-essenza-del-rajang.md) ×9
+- **Gemme:** [Gemma Colpo disarmato III](gemma-colpo-disarmato-iii.md) ×161, [Gemma Essenza del Rajang](gemma-essenza-del-rajang.md) ×9, [Gemma Essenza del Rajang II](gemma-essenza-del-rajang-ii.md) ×21
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

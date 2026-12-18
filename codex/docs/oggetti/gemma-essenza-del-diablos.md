@@ -10,6 +10,7 @@ Gemma di **[Essenza del Diablos](../abilita/essenza-del-diablos.md)** +1 (gemma 
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Essenza del Diablos](../abilita/essenza-del-diablos.md).
+- Si potenzia in [Gemma Essenza del Diablos II](gemma-essenza-del-diablos-ii.md).
 
 ## Mercato
 

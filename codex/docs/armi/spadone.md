@@ -208,4 +208,18 @@ Si parte da **Spadone Osso I**. Clicca su un ramo dell'albero per vedere le sue 
 
 </div>
 
+
+## Gemme master e god
+
+Dal livello 400. Valgono **solo con un'arma Spadone**; le master si creano con 5 gemme per ciascuna delle loro abilità, la god con le 5 master. Non si vendono.
+
+| Gemma | Abilità | Gemme richieste | Zenny |
+|---|---|---|---|
+| [Gemma master Spadone I](../oggetti/gemma-master-spadone-i.md) | [Carica su](../abilita/carica-su.md) +1, [Concentrazione](../abilita/concentrazione.md) +2 | [Gemma Concentrazione II](../oggetti/gemma-concentrazione-ii.md) ×5<br>[Gemma Carica su I](../oggetti/gemma-carica-su-i.md) ×5 | 33.333.333 |
+| [Gemma master Spadone II](../oggetti/gemma-master-spadone-ii.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Bonus critico](../abilita/bonus-critico.md) +3 | [Gemma Bonus critico III](../oggetti/gemma-bonus-critico-iii.md) ×5<br>[Gemma Attacco forte III](../oggetti/gemma-attacco-forte-iii.md) ×5 | 33.333.333 |
+| [Gemma master Spadone III](../oggetti/gemma-master-spadone-iii.md) | [Occhio critico](../abilita/occhio-critico.md) +3, [Punto debole](../abilita/punto-debole.md) +3 | [Gemma Occhio critico III](../oggetti/gemma-occhio-critico-iii.md) ×5<br>[Gemma Punto debole III](../oggetti/gemma-punto-debole-iii.md) ×5 | 33.333.333 |
+| [Gemma master Spadone IV](../oggetti/gemma-master-spadone-iv.md) | [Instancabile](../abilita/instancabile.md) +3, [Stamina su](../abilita/stamina-su.md) +2 | [Gemma Instancabile III](../oggetti/gemma-instancabile-iii.md) ×5<br>[Gemma Stamina su II](../oggetti/gemma-stamina-su-ii.md) ×5 | 33.333.333 |
+| [Gemma master Spadone V](../oggetti/gemma-master-spadone-v.md) | [Vita su](../abilita/vita-su.md) +3, [Guardia](../abilita/guardia.md) +3 | [Gemma Vita su III](../oggetti/gemma-vita-su-iii.md) ×5<br>[Gemma Guardia III](../oggetti/gemma-guardia-iii.md) ×5 | 33.333.333 |
+| [Gemma god Spadone](../oggetti/gemma-god-spadone.md) | [Carica su](../abilita/carica-su.md) +1, [Concentrazione](../abilita/concentrazione.md) +2, [Bonus critico](../abilita/bonus-critico.md) +3, [Occhio critico](../abilita/occhio-critico.md) +3, [Punto debole](../abilita/punto-debole.md) +3, [Attacco forte](../abilita/attacco-forte.md) +3, [Vita su](../abilita/vita-su.md) +3, [Instancabile](../abilita/instancabile.md) +3, [Guardia](../abilita/guardia.md) +3, [Stamina su](../abilita/stamina-su.md) +2 | [Gemma master Spadone I](../oggetti/gemma-master-spadone-i.md) ×1<br>[Gemma master Spadone II](../oggetti/gemma-master-spadone-ii.md) ×1<br>[Gemma master Spadone III](../oggetti/gemma-master-spadone-iii.md) ×1<br>[Gemma master Spadone IV](../oggetti/gemma-master-spadone-iv.md) ×1<br>[Gemma master Spadone V](../oggetti/gemma-master-spadone-v.md) ×1 | 166.666.665 |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

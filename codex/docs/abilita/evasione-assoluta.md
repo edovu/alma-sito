@@ -9,7 +9,7 @@
 | Categoria | Combinata |
 | Livello massimo | 3 |
 | Armi | tutte |
-| Si trova su | armature |
+| Si trova su | armature, gemme |
 
 </div>
 
@@ -32,6 +32,14 @@
 | [Set Velociprey](../armature/set-velociprey.md) | D | Stivali (1) |
 | [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Stivali (1) |
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Torso (1) |
+
+### Gemme
+
+| Gemma | Punti | Livello richiesto | Materiali | Zenny |
+|---|---|---|---|---|
+| Gemma Evasione assoluta I | 1 | 120 | Gioiello akito ×4<br>Nargacuga: Zanna ×28 | 42.600 |
+| Gemma Evasione assoluta II | 2 | 250 | Gioiello lucedisol ×14<br>Amatsu: Pleura ×50<br>Lunastra: Criniera ×14 | 385.500 |
+| Gemma Evasione assoluta III | 3 | 350 | Gioiello lapislazuli ×35<br>Amatsu: Gemma ×161<br>Lunastra: Gemma ×63 | 3.500.000 |
 
 
 ## Vedi anche

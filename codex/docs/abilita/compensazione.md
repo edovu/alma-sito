@@ -9,7 +9,7 @@
 | Categoria | Condizionale |
 | Livello massimo | 1 |
 | Armi | tutte |
-| Si trova su | armature |
+| Si trova su | armature, gemme |
 
 </div>
 
@@ -28,6 +28,12 @@ Danno base (attacco × arma, prima della difesa del mostro) ×1,5; i critici non
 | [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Cinta (1) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Stivali (1) |
 | [Set Valstrax](../armature/set-valstrax.md) | A | Guanti (1) |
+
+### Gemme
+
+| Gemma | Punti | Livello richiesto | Materiali | Zenny |
+|---|---|---|---|---|
+| Gemma Compensazione I | 1 | 120 | Gioiello akito ×4<br>Akantor: Scaglia ×33<br>Akantor: Mascella ×11 | 128.500 |
 
 
 ## Vedi anche

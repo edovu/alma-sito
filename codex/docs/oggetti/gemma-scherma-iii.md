@@ -10,6 +10,7 @@ Gemma di **[Scherma](../abilita/scherma.md)** +3. Fascia: medio.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Scherma](../abilita/scherma.md).
+- Serve per creare le gemme master: [Gemma master Spada e Scudo III](gemma-master-spada-e-scudo-iii.md) (×5), [Gemma master Spada Lunga II](gemma-master-spada-lunga-ii.md) (×5), [Gemma master Lancia-fucile II](gemma-master-lancia-fucile-ii.md) (×5).
 
 ## Mercato
 

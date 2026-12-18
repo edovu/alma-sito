@@ -38,11 +38,12 @@ Il colpo vale **(1 + 0,5 × stamina consumata) × il valore dell'abilità**:
 Con Tutto per tutto ogni attacco usa **tutta la stamina**, che torna piena al mostro successivo: si fa quindi **un solo colpo per mostro**, ed è sempre il **primo colpo della combo** dell'arma. Conviene un'arma con un primo colpo forte (vedi le [combo delle armi](../armi/index.md)):
 
 - **Arco**: da ×1,15 fino a ×2,5 sul mostro quasi morto;
-- **Falcione** ×1,65;
+- **Falcione** ×1,6;
 - **Balestra pesante**: da ×1,15 fino a ×1,55 a caccia avanzata;
-- **Doppie lame** ×1,5; **Tonfa** ×1,45;
-- ×1,4: Lancia (+30% se è il primo colpo sul mostro), Spada lunga, Spadascia, Martello, Lancia-fucile, Corno;
-- ×1,3: Spadone, Spada e scudo, Lama caricata, Balestra leggera.
+- **Doppie lame** ×1,5;
+- ×1,4: Lancia (+30% se è il primo colpo sul mostro), Spada lunga, Spadascia, Martello, Corno, Tonfa;
+- ×1,3: Spadone, Lama caricata, Lancia-fucile;
+- ×1,2: Spada e scudo, Balestra leggera.
 
 Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×1,35–1,65.
 
@@ -63,6 +64,19 @@ Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che
 | Gemma Tutto per tutto I | 1 | 120 | Gioiello akito ×4<br>Teostra: Scaglia ×33<br>Teostra: Criniera ×11 | 128.500 |
 | Gemma Tutto per tutto II | 2 | 250 | Gioiello lapislazuli ×14<br>Amatsu: Pleura ×63<br>Rathalos argentato: Corazza ×21 | 1.188.500 |
 | Gemma Tutto per tutto III | 3 | 350 | Gioiello lapislazuli ×35<br>Amatsu: Gemma ×161<br>Rathalos argentato: Gemma ×63 | 3.500.000 |
+
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Martello](../oggetti/gemma-god-martello.md) | [Martello](../armi/martello.md) | 3 |
+| [Gemma master Martello V](../oggetti/gemma-master-martello-v.md) | [Martello](../armi/martello.md) | 3 |
+| [Gemma god Lama caricata](../oggetti/gemma-god-lama-caricata.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
+| [Gemma master Lama caricata V](../oggetti/gemma-master-lama-caricata-v.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
+| [Gemma god Arco](../oggetti/gemma-god-arco.md) | [Arco](../armi/arco.md) | 3 |
+| [Gemma master Arco V](../oggetti/gemma-master-arco-v.md) | [Arco](../armi/arco.md) | 3 |
 
 
 ## Vedi anche

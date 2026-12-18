@@ -10,6 +10,7 @@ Gemma di **[Attacco forte](../abilita/attacco-forte.md)** +3. Fascia: alto.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Attacco forte](../abilita/attacco-forte.md).
+- Serve per creare le gemme master: [Gemma master Spadone II](gemma-master-spadone-ii.md) (×5), [Gemma master Martello II](gemma-master-martello-ii.md) (×5), [Gemma master Lama caricata III](gemma-master-lama-caricata-iii.md) (×5), [Gemma master Lancia-fucile II](gemma-master-lancia-fucile-ii.md) (×5), [Gemma master Balestra pesante II](gemma-master-balestra-pesante-ii.md) (×5).
 
 ## Mercato
 

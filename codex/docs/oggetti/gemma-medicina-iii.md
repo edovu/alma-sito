@@ -10,6 +10,7 @@ Gemma di **[Medicina](../abilita/medicina.md)** +3. Fascia: base.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Medicina](../abilita/medicina.md).
+- Serve per creare le gemme master: [Gemma master Spada e Scudo I](gemma-master-spada-e-scudo-i.md) (×5), [Gemma master Corno da caccia IV](gemma-master-corno-da-caccia-iv.md) (×5), [Gemma master Falcione V](gemma-master-falcione-v.md) (×5), [Gemma master Spadascia II](gemma-master-spadascia-ii.md) (×5), [Gemma master Lancia-fucile IV](gemma-master-lancia-fucile-iv.md) (×5).
 
 ## Mercato
 

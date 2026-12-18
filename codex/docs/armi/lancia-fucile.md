@@ -10,13 +10,13 @@ Arma da taglio. Oltre ai colpi normali spara colpi che ignorano la difesa del mo
 4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,2** più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
 5. **− difesa del mostro**, poi i bonus finali (stati, veleno, essenze di squadra…).
 
-**Esempio:** al livello 100 (attacco 115) con **Lancia-fucile Osso VI** (attacco ×1,287), il primo colpo della combo (×1,4) vale 115 × 1,287 × 1,4 ≈ **207**, prima di critico e difesa del mostro.
+**Esempio:** al livello 100 (attacco 115) con **Lancia-fucile Osso VI** (attacco ×1,287), il primo colpo della combo (×1,3) vale 115 × 1,287 × 1,3 ≈ **192**, prima di critico e difesa del mostro.
 
 Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
 ## Combo
 
-Ogni colpo vale **×1,4** e può **sparare**; giro di 6 colpi.
+Ogni colpo vale **×1,3** e può **sparare**; giro di 6 colpi.
 
 - A ogni attacco, 50% di probabilità di uno **sparo**: +30% del colpo, ignora la difesa e aggiunge 1 stack di **sanguinamento**.
 - Al colpo 4 piazza l'**esplosivo** sul mostro: dal colpo 4 al 6 gli spari possibili sono 2 per attacco.
@@ -201,5 +201,19 @@ Si parte da **Lancia-fucile Osso I**. Clicca su un ramo dell'albero per vedere l
 | Lancia-fucile Fatalis VI | +895% | +20% | +10% | — | — | Fatalis bianco: Gemma ×1.998<br>Fatalis bianco: Mantello ×3.990<br>Ticket sfida V ×1 | 681.869 | Lancia-fucile Fatalis V |
 
 </div>
+
+
+## Gemme master e god
+
+Dal livello 400. Valgono **solo con un'arma Lancia-fucile**; le master si creano con 5 gemme per ciascuna delle loro abilità, la god con le 5 master. Non si vendono.
+
+| Gemma | Abilità | Gemme richieste | Zenny |
+|---|---|---|---|
+| [Gemma master Lancia-fucile I](../oggetti/gemma-master-lancia-fucile-i.md) | [Artiglieria](../abilita/artiglieria.md) +3, [Cartucciera](../abilita/cartucciera.md) +2 | [Gemma Artiglieria III](../oggetti/gemma-artiglieria-iii.md) ×5<br>[Gemma Cartucciera II](../oggetti/gemma-cartucciera-ii.md) ×5 | 33.333.333 |
+| [Gemma master Lancia-fucile II](../oggetti/gemma-master-lancia-fucile-ii.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Scherma](../abilita/scherma.md) +3 | [Gemma Attacco forte III](../oggetti/gemma-attacco-forte-iii.md) ×5<br>[Gemma Scherma III](../oggetti/gemma-scherma-iii.md) ×5 | 33.333.333 |
+| [Gemma master Lancia-fucile III](../oggetti/gemma-master-lancia-fucile-iii.md) | [Evasione](../abilita/evasione.md) +3, [Guardia](../abilita/guardia.md) +3 | [Gemma Evasione III](../oggetti/gemma-evasione-iii.md) ×5<br>[Gemma Guardia III](../oggetti/gemma-guardia-iii.md) ×5 | 33.333.333 |
+| [Gemma master Lancia-fucile IV](../oggetti/gemma-master-lancia-fucile-iv.md) | [Status up](../abilita/status-up.md) +3, [Medicina](../abilita/medicina.md) +3 | [Gemma Status up III](../oggetti/gemma-status-up-iii.md) ×5<br>[Gemma Medicina III](../oggetti/gemma-medicina-iii.md) ×5 | 33.333.333 |
+| [Gemma master Lancia-fucile V](../oggetti/gemma-master-lancia-fucile-v.md) | [Ricerca dello status](../abilita/ricerca-dello-status.md) +1, [Colpo doppio](../abilita/colpo-doppio.md) +3 | [Gemma Ricerca dello status I](../oggetti/gemma-ricerca-dello-status-i.md) ×5<br>[Gemma Colpo doppio III](../oggetti/gemma-colpo-doppio-iii.md) ×5 | 33.333.333 |
+| [Gemma god Lancia-fucile](../oggetti/gemma-god-lancia-fucile.md) | [Artiglieria](../abilita/artiglieria.md) +3, [Status up](../abilita/status-up.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1, [Cartucciera](../abilita/cartucciera.md) +2, [Medicina](../abilita/medicina.md) +3, [Attacco forte](../abilita/attacco-forte.md) +3, [Scherma](../abilita/scherma.md) +3, [Evasione](../abilita/evasione.md) +3, [Guardia](../abilita/guardia.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +3 | [Gemma master Lancia-fucile I](../oggetti/gemma-master-lancia-fucile-i.md) ×1<br>[Gemma master Lancia-fucile II](../oggetti/gemma-master-lancia-fucile-ii.md) ×1<br>[Gemma master Lancia-fucile III](../oggetti/gemma-master-lancia-fucile-iii.md) ×1<br>[Gemma master Lancia-fucile IV](../oggetti/gemma-master-lancia-fucile-iv.md) ×1<br>[Gemma master Lancia-fucile V](../oggetti/gemma-master-lancia-fucile-v.md) ×1 | 166.666.665 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

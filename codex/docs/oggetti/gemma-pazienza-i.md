@@ -10,6 +10,7 @@ Gemma di **[Pazienza](../abilita/pazienza.md)** +1. Fascia: base.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Pazienza](../abilita/pazienza.md).
+- Serve per creare le gemme master: [Gemma master Lancia III](gemma-master-lancia-iii.md) (×5), [Gemma master Balestra pesante V](gemma-master-balestra-pesante-v.md) (×5).
 
 ## Mercato
 

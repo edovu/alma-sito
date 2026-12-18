@@ -10,6 +10,7 @@ Gemma di **[Punto debole](../abilita/punto-debole.md)** +3. Fascia: alto.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Punto debole](../abilita/punto-debole.md).
+- Serve per creare le gemme master: [Gemma master Spadone III](gemma-master-spadone-iii.md) (×5), [Gemma master Martello III](gemma-master-martello-iii.md) (×5), [Gemma master Lancia IV](gemma-master-lancia-iv.md) (×5), [Gemma master Spadascia V](gemma-master-spadascia-v.md) (×5), [Gemma master Balestra leggera III](gemma-master-balestra-leggera-iii.md) (×5), [Gemma master Arco III](gemma-master-arco-iii.md) (×5).
 
 ## Mercato
 

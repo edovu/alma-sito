@@ -10,6 +10,7 @@ Gemma di **[Essenza del Glavenus](../abilita/essenza-del-glavenus.md)** +1 (gemm
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Essenza del Glavenus](../abilita/essenza-del-glavenus.md).
+- Si potenzia in [Gemma Essenza del Glavenus II](gemma-essenza-del-glavenus-ii.md).
 
 ## Mercato
 

@@ -10,6 +10,7 @@ Gemma di **[Essenza del Rathalos](../abilita/essenza-del-rathalos.md)** +1 (gemm
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Essenza del Rathalos](../abilita/essenza-del-rathalos.md).
+- Si potenzia in [Gemma Essenza del Rathalos II](gemma-essenza-del-rathalos-ii.md).
 
 ## Mercato
 

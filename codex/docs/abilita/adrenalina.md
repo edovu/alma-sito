@@ -54,6 +54,17 @@
 | Gemma Adrenalina II | 2 | 250 | Gioiello scorrisangue ×14<br>Rajang furioso: Pelle ×50<br>Alatreon: Placca ×14 | 833.600 |
 | Gemma Adrenalina III | 3 | 350 | Gioiello lapislazuli ×35<br>Rajang furioso: Gemma ×161<br>Alatreon: Gemma ×63 | 3.500.000 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Martello](../oggetti/gemma-god-martello.md) | [Martello](../armi/martello.md) | 3 |
+| [Gemma master Martello V](../oggetti/gemma-master-martello-v.md) | [Martello](../armi/martello.md) | 3 |
+| [Gemma god Tonfa](../oggetti/gemma-god-tonfa.md) | [Tonfa](../armi/tonfa.md) | 3 |
+| [Gemma master Tonfa V](../oggetti/gemma-master-tonfa-v.md) | [Tonfa](../armi/tonfa.md) | 3 |
+
 
 ## Vedi anche
 

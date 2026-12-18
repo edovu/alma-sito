@@ -10,19 +10,19 @@ Arma da taglio e contundente. Ryuki che abbassa la difesa e lo fa esplodere al q
 4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,2** più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
 5. **− difesa del mostro**, poi i bonus finali (stati, veleno, essenze di squadra…).
 
-**Esempio:** al livello 100 (attacco 115) con **Tonfa Osso VI** (attacco ×1,287), il primo colpo della combo (×1,45) vale 115 × 1,287 × 1,45 ≈ **215**, prima di critico e difesa del mostro.
+**Esempio:** al livello 100 (attacco 115) con **Tonfa Osso VI** (attacco ×1,287), il primo colpo della combo (×1,4) vale 115 × 1,287 × 1,4 ≈ **207**, prima di critico e difesa del mostro.
 
 Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
 ## Combo
 
-Giro di **5 colpi**, ognuno ×1,45, con il **ryuki**.
+Giro di **5 colpi**, ognuno ×1,4, con il **ryuki**.
 
 | Colpo | Effetto |
 |---|---|
 | 1 | applica il **ryuki** sul mostro: difesa −10% già da questo colpo, fino alla fine del mostro |
 | 2, 3, 4 | normali |
-| 5 | **esplosione del ryuki**: ×2 (il ryuki resta); un altro +10% se sul mostro c'è un'esplosione in carica |
+| 5 | **esplosione del ryuki**: +75% (il ryuki resta); un altro +10% se sul mostro c'è un'esplosione in carica |
 
 - **Critico**: sanguinamento (+1 stack) e un colpo d'**esplosione**.
 
@@ -203,5 +203,19 @@ Si parte da **Tonfa Osso I**. Clicca su un ramo dell'albero per vedere le sue ar
 | Tonfa Fatalis VI | +895% | +20% | +10% | — | — | Fatalis bianco: Gemma ×1.998<br>Fatalis bianco: Mantello ×3.990<br>Ticket sfida V ×1 | 681.869 | Tonfa Fatalis V |
 
 </div>
+
+
+## Gemme master e god
+
+Dal livello 400. Valgono **solo con un'arma Tonfa**; le master si creano con 5 gemme per ciascuna delle loro abilità, la god con le 5 master. Non si vendono.
+
+| Gemma | Abilità | Gemme richieste | Zenny |
+|---|---|---|---|
+| [Gemma master Tonfa I](../oggetti/gemma-master-tonfa-i.md) | [Colpo disarmato](../abilita/colpo-disarmato.md) +3, [Attacco su](../abilita/attacco-su.md) +3 | [Gemma Attacco su III](../oggetti/gemma-attacco-su-iii.md) ×5<br>[Gemma Colpo disarmato III](../oggetti/gemma-colpo-disarmato-iii.md) ×5 | 33.333.333 |
+| [Gemma master Tonfa II](../oggetti/gemma-master-tonfa-ii.md) | [Colpo doppio](../abilita/colpo-doppio.md) +3, [Incessante](../abilita/incessante.md) +3 | [Gemma Incessante III](../oggetti/gemma-incessante-iii.md) ×5<br>[Gemma Colpo doppio III](../oggetti/gemma-colpo-doppio-iii.md) ×5 | 33.333.333 |
+| [Gemma master Tonfa III](../oggetti/gemma-master-tonfa-iii.md) | [Attacco perforante](../abilita/attacco-perforante.md) +3, [Indebolito](../abilita/indebolito.md) +2 | [Gemma Attacco perforante III](../oggetti/gemma-attacco-perforante-iii.md) ×5<br>[Gemma Indebolito II](../oggetti/gemma-indebolito-ii.md) ×5 | 33.333.333 |
+| [Gemma master Tonfa IV](../oggetti/gemma-master-tonfa-iv.md) | [Evasione](../abilita/evasione.md) +3, [Recupero](../abilita/recupero.md) +3 | [Gemma Recupero III](../oggetti/gemma-recupero-iii.md) ×5<br>[Gemma Evasione III](../oggetti/gemma-evasione-iii.md) ×5 | 33.333.333 |
+| [Gemma master Tonfa V](../oggetti/gemma-master-tonfa-v.md) | [Adrenalina](../abilita/adrenalina.md) +3, [Instancabile](../abilita/instancabile.md) +3 | [Gemma Instancabile III](../oggetti/gemma-instancabile-iii.md) ×5<br>[Gemma Adrenalina III](../oggetti/gemma-adrenalina-iii.md) ×5 | 33.333.333 |
+| [Gemma god Tonfa](../oggetti/gemma-god-tonfa.md) | [Colpo disarmato](../abilita/colpo-disarmato.md) +3, [Attacco su](../abilita/attacco-su.md) +3, [Attacco perforante](../abilita/attacco-perforante.md) +3, [Incessante](../abilita/incessante.md) +3, [Indebolito](../abilita/indebolito.md) +2, [Instancabile](../abilita/instancabile.md) +3, [Recupero](../abilita/recupero.md) +3, [Evasione](../abilita/evasione.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +3, [Adrenalina](../abilita/adrenalina.md) +3 | [Gemma master Tonfa I](../oggetti/gemma-master-tonfa-i.md) ×1<br>[Gemma master Tonfa II](../oggetti/gemma-master-tonfa-ii.md) ×1<br>[Gemma master Tonfa III](../oggetti/gemma-master-tonfa-iii.md) ×1<br>[Gemma master Tonfa IV](../oggetti/gemma-master-tonfa-iv.md) ×1<br>[Gemma master Tonfa V](../oggetti/gemma-master-tonfa-v.md) ×1 | 166.666.665 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

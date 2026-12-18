@@ -10,7 +10,7 @@ Arma da taglio. Combo di tre colpi sempre più forti con oli che applicano stati
 4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,5** (la Spada e scudo ha il critico più forte) più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
 5. **− difesa del mostro**, poi i bonus finali (stati, veleno, essenze di squadra…).
 
-**Esempio:** al livello 100 (attacco 115) con **Spada e scudo Osso VI** (attacco ×1,287), il primo colpo della combo (×1,3) vale 115 × 1,287 × 1,3 ≈ **192**, prima di critico e difesa del mostro.
+**Esempio:** al livello 100 (attacco 115) con **Spada e scudo Osso VI** (attacco ×1,287), il primo colpo della combo (×1,2) vale 115 × 1,287 × 1,2 ≈ **178**, prima di critico e difesa del mostro.
 
 Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
@@ -20,9 +20,9 @@ Giro di **3 colpi** sempre più forti, con gli **oli**.
 
 | Colpo | Danno |
 |---|---|
-| 1 | ×1,3 |
-| 2 | ×1,6 |
-| 3 | ×1,8 |
+| 1 | ×1,2 |
+| 2 | ×1,5 |
+| 3 | ×1,7 |
 
 - A ogni colpo 1 del giro la Spada e scudo prende un **olio nuovo** a caso (diverso dal precedente) tra **fatica, paralisi, sonno, esplosione e veleno**, e **ogni colpo** prova ad applicarlo (vedi [stati](../guida/03-stati-e-danni.md)).
 - **Critico**: vale ×1,5 di base invece di ×1,2 e applica anche un **secondo olio** a caso.
@@ -204,5 +204,19 @@ Si parte da **Spada e scudo Osso I**. Clicca su un ramo dell'albero per vedere l
 | Spada e scudo Fatalis VI | +895% | +20% | +10% | — | — | Fatalis bianco: Gemma ×1.998<br>Fatalis bianco: Mantello ×3.990<br>Ticket sfida V ×1 | 681.869 | Spada e scudo Fatalis V |
 
 </div>
+
+
+## Gemme master e god
+
+Dal livello 400. Valgono **solo con un'arma Spada e scudo**; le master si creano con 5 gemme per ciascuna delle loro abilità, la god con le 5 master. Non si vendono.
+
+| Gemma | Abilità | Gemme richieste | Zenny |
+|---|---|---|---|
+| [Gemma master Spada e Scudo I](../oggetti/gemma-master-spada-e-scudo-i.md) | [Medicina](../abilita/medicina.md) +3, [Status up](../abilita/status-up.md) +3 | [Gemma Status up III](../oggetti/gemma-status-up-iii.md) ×5<br>[Gemma Medicina III](../oggetti/gemma-medicina-iii.md) ×5 | 33.333.333 |
+| [Gemma master Spada e Scudo II](../oggetti/gemma-master-spada-e-scudo-ii.md) | [Guardia](../abilita/guardia.md) +3, [Evasione](../abilita/evasione.md) +3 | [Gemma Evasione III](../oggetti/gemma-evasione-iii.md) ×5<br>[Gemma Guardia III](../oggetti/gemma-guardia-iii.md) ×5 | 33.333.333 |
+| [Gemma master Spada e Scudo III](../oggetti/gemma-master-spada-e-scudo-iii.md) | [Attacco su](../abilita/attacco-su.md) +3, [Scherma](../abilita/scherma.md) +3 | [Gemma Attacco su III](../oggetti/gemma-attacco-su-iii.md) ×5<br>[Gemma Scherma III](../oggetti/gemma-scherma-iii.md) ×5 | 33.333.333 |
+| [Gemma master Spada e Scudo IV](../oggetti/gemma-master-spada-e-scudo-iv.md) | [Occhio critico](../abilita/occhio-critico.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +3 | [Gemma Occhio critico III](../oggetti/gemma-occhio-critico-iii.md) ×5<br>[Gemma Colpo doppio III](../oggetti/gemma-colpo-doppio-iii.md) ×5 | 33.333.333 |
+| [Gemma master Spada e Scudo V](../oggetti/gemma-master-spada-e-scudo-v.md) | [Ricerca dello status](../abilita/ricerca-dello-status.md) +1, [Recupero](../abilita/recupero.md) +3 | [Gemma Ricerca dello status I](../oggetti/gemma-ricerca-dello-status-i.md) ×5<br>[Gemma Recupero III](../oggetti/gemma-recupero-iii.md) ×5 | 33.333.333 |
+| [Gemma god Spada e Scudo](../oggetti/gemma-god-spada-e-scudo.md) | [Medicina](../abilita/medicina.md) +3, [Occhio critico](../abilita/occhio-critico.md) +3, [Attacco su](../abilita/attacco-su.md) +3, [Status up](../abilita/status-up.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1, [Scherma](../abilita/scherma.md) +3, [Recupero](../abilita/recupero.md) +3, [Evasione](../abilita/evasione.md) +3, [Guardia](../abilita/guardia.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +3 | [Gemma master Spada e Scudo I](../oggetti/gemma-master-spada-e-scudo-i.md) ×1<br>[Gemma master Spada e Scudo II](../oggetti/gemma-master-spada-e-scudo-ii.md) ×1<br>[Gemma master Spada e Scudo III](../oggetti/gemma-master-spada-e-scudo-iii.md) ×1<br>[Gemma master Spada e Scudo IV](../oggetti/gemma-master-spada-e-scudo-iv.md) ×1<br>[Gemma master Spada e Scudo V](../oggetti/gemma-master-spada-e-scudo-v.md) ×1 | 166.666.665 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

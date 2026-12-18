@@ -10,6 +10,7 @@ Gemma di **[Maestro d'orchestra](../abilita/maestro-d-orchestra.md)** +1. Fascia
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Maestro d'orchestra](../abilita/maestro-d-orchestra.md).
+- Serve per creare le gemme master: [Gemma master Corno da caccia I](gemma-master-corno-da-caccia-i.md) (×5).
 
 ## Mercato
 

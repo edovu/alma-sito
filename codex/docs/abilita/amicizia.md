@@ -54,6 +54,15 @@
 | Gemma Amicizia II | 2 | 200 | Gioiello scorrisangue ×14<br>Rathian dorata: Ala ×50<br>Deviljho: Zanna ×14 | 833.600 |
 | Gemma Amicizia III | 3 | 300 | Gioiello lapislazuli ×35<br>Rathian dorata: Gemma ×161<br>Deviljho: Gemma ×63 | 2.500.000 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Corno da caccia](../oggetti/gemma-god-corno-da-caccia.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 3 |
+| [Gemma master Corno da caccia II](../oggetti/gemma-master-corno-da-caccia-ii.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 3 |
+
 
 ## Vedi anche
 

@@ -11,6 +11,7 @@ Insetto della **Fattoria**, disponibile dal livello 150 del cacciatore.
 
 - **Armi:** Fattoria IV (tutte le classi, ×57)
 - **Armature:** [Set Fortuna](../armature/set-fortuna.md) (T5 ×300 a pezzo)
+- **Gemme:** [Gemma Essenza Fortuna](gemma-essenza-fortuna.md) ×9, [Gemma Essenza Fortuna II](gemma-essenza-fortuna-ii.md) ×21
 
 ## Mercato
 

@@ -42,6 +42,23 @@
 | Gemma Concentrazione I | 1 | 120 | Gioiello akito ×4<br>Malfestio: Becco ×28 | 55.900 |
 | Gemma Concentrazione II | 2 | 250 | Gioiello scorrisangue ×14<br>Shagaru Magala: Mantello ×50<br>Rajang furioso: Pelle ×14 | 833.600 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Spadone](../oggetti/gemma-god-spadone.md) | [Spadone](../armi/spadone.md) | 2 |
+| [Gemma master Spadone I](../oggetti/gemma-master-spadone-i.md) | [Spadone](../armi/spadone.md) | 2 |
+| [Gemma god Martello](../oggetti/gemma-god-martello.md) | [Martello](../armi/martello.md) | 2 |
+| [Gemma master Martello II](../oggetti/gemma-master-martello-ii.md) | [Martello](../armi/martello.md) | 2 |
+| [Gemma god Lama caricata](../oggetti/gemma-god-lama-caricata.md) | [Lama caricata](../armi/lama-caricata.md) | 2 |
+| [Gemma master Lama caricata III](../oggetti/gemma-master-lama-caricata-iii.md) | [Lama caricata](../armi/lama-caricata.md) | 2 |
+| [Gemma god Balestra pesante](../oggetti/gemma-god-balestra-pesante.md) | [Balestra pesante](../armi/balestra-pesante.md) | 2 |
+| [Gemma master Balestra pesante IV](../oggetti/gemma-master-balestra-pesante-iv.md) | [Balestra pesante](../armi/balestra-pesante.md) | 2 |
+| [Gemma god Arco](../oggetti/gemma-god-arco.md) | [Arco](../armi/arco.md) | 2 |
+| [Gemma master Arco I](../oggetti/gemma-master-arco-i.md) | [Arco](../armi/arco.md) | 2 |
+
 ### Abilità combinate
 
 | Combinata | Livelli dati |

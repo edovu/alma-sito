@@ -42,6 +42,17 @@ Negli ultimi 5 minuti della caccia l'attacco sale da ×1 a ×2.
 |---|---|---|---|---|
 | Gemma Pazienza I | 1 | 60 | Gioiello suiko ×4<br>Tetsucabra: Pelle ×17 | 20.200 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Lancia](../oggetti/gemma-god-lancia.md) | [Lancia](../armi/lancia.md) | 1 |
+| [Gemma master Lancia III](../oggetti/gemma-master-lancia-iii.md) | [Lancia](../armi/lancia.md) | 1 |
+| [Gemma god Balestra pesante](../oggetti/gemma-god-balestra-pesante.md) | [Balestra pesante](../armi/balestra-pesante.md) | 1 |
+| [Gemma master Balestra pesante V](../oggetti/gemma-master-balestra-pesante-v.md) | [Balestra pesante](../armi/balestra-pesante.md) | 1 |
+
 
 ## Vedi anche
 

@@ -10,6 +10,7 @@ Gemma di **[Lupo solitario](../abilita/lupo-solitario.md)** +3. Fascia: base.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Lupo solitario](../abilita/lupo-solitario.md).
+- Serve per creare le gemme master: [Gemma master Spada Lunga IV](gemma-master-spada-lunga-iv.md) (×5), [Gemma master Balestra pesante V](gemma-master-balestra-pesante-v.md) (×5), [Gemma master Arco V](gemma-master-arco-v.md) (×5).
 
 ## Mercato
 

@@ -12,7 +12,7 @@ Materiale **non comune** del [Nargacuga](../mostri/053-nargacuga.md), il mostro 
 
 - **Armi:** Brutale IV (tutte le classi, ×79)
 - **Armature:** [Set Nargacuga](../armature/set-nargacuga.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
-- **Gemme:** [Gemma Essenza del Nargacuga](gemma-essenza-del-nargacuga.md) ×28, [Gemma Evasione II](gemma-evasione-ii.md) ×50, [Gemma Schivata critica II](gemma-schivata-critica-ii.md) ×50, [Gemma Evasione potente II](gemma-evasione-potente-ii.md) ×50
+- **Gemme:** [Gemma Essenza del Nargacuga](gemma-essenza-del-nargacuga.md) ×28, [Gemma Evasione II](gemma-evasione-ii.md) ×50, [Gemma Schivata critica II](gemma-schivata-critica-ii.md) ×50, [Gemma Evasione potente II](gemma-evasione-potente-ii.md) ×50, [Gemma Essenza del Nargacuga II](gemma-essenza-del-nargacuga-ii.md) ×63
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

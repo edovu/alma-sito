@@ -10,6 +10,7 @@ Pianta della **Fattoria**, disponibile dal livello 150 del cacciatore.
 ## A cosa serve
 
 - **Armature:** [Set Fortuna](../armature/set-fortuna.md) (T5 ×300 a pezzo); [Set Saggezza](../armature/set-saggezza.md) (T1 ×12 a pezzo)
+- **Gemme:** [Gemma Essenza Fortuna](gemma-essenza-fortuna.md) ×28, [Gemma Essenza Fortuna II](gemma-essenza-fortuna-ii.md) ×63
 
 ## Mercato
 

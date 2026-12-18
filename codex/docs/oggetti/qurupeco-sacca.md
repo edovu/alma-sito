@@ -11,7 +11,7 @@ Materiale **non comune** del [Qurupeco](../mostri/034-qurupeco.md), il mostro di
 ## A cosa serve
 
 - **Armature:** [Set Qurupeco](../armature/set-qurupeco.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
-- **Gemme:** [Gemma Essenza del Qurupeco](gemma-essenza-del-qurupeco.md) ×28
+- **Gemme:** [Gemma Essenza del Qurupeco](gemma-essenza-del-qurupeco.md) ×28, [Gemma Essenza del Qurupeco II](gemma-essenza-del-qurupeco-ii.md) ×63
 - **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 4 ×544 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

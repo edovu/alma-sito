@@ -10,6 +10,7 @@ Gemma di **[Essenza del Deviljho](../abilita/essenza-del-deviljho.md)** +1 (gemm
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Essenza del Deviljho](../abilita/essenza-del-deviljho.md).
+- Si potenzia in [Gemma Essenza del Deviljho II](gemma-essenza-del-deviljho-ii.md).
 
 ## Mercato
 

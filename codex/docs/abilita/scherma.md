@@ -72,6 +72,19 @@
 | Gemma Scherma II | 2 | 250 | Gioiello scorrisangue ×14<br>Seregios: Scaglia ×50<br>Diablos nera: Corno ×14 | 833.600 |
 | Gemma Scherma III | 3 | 350 | Gioiello lapislazuli ×35<br>Seregios: Gemma ×161<br>Diablos nera: Gemma ×63 | 3.500.000 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Spada e Scudo](../oggetti/gemma-god-spada-e-scudo.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
+| [Gemma master Spada e Scudo III](../oggetti/gemma-master-spada-e-scudo-iii.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
+| [Gemma god Spada Lunga](../oggetti/gemma-god-spada-lunga.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
+| [Gemma master Spada Lunga II](../oggetti/gemma-master-spada-lunga-ii.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
+| [Gemma god Lancia-fucile](../oggetti/gemma-god-lancia-fucile.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
+| [Gemma master Lancia-fucile II](../oggetti/gemma-master-lancia-fucile-ii.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
+
 
 ## Vedi anche
 

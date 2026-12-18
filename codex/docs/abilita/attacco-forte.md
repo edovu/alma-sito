@@ -45,6 +45,23 @@
 | Gemma Attacco forte II | 2 | 250 | Gioiello lapislazuli ×14<br>Lao-Shan Lung: Roccia ×63<br>Nakarkos: Nucleo ×21 | 1.188.500 |
 | Gemma Attacco forte III | 3 | 350 | Gioiello lapislazuli ×35<br>Lao-Shan Lung: Gemma ×161<br>Nakarkos: Gemma ×63 | 3.500.000 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Spadone](../oggetti/gemma-god-spadone.md) | [Spadone](../armi/spadone.md) | 3 |
+| [Gemma master Spadone II](../oggetti/gemma-master-spadone-ii.md) | [Spadone](../armi/spadone.md) | 3 |
+| [Gemma god Martello](../oggetti/gemma-god-martello.md) | [Martello](../armi/martello.md) | 3 |
+| [Gemma master Martello II](../oggetti/gemma-master-martello-ii.md) | [Martello](../armi/martello.md) | 3 |
+| [Gemma god Lama caricata](../oggetti/gemma-god-lama-caricata.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
+| [Gemma master Lama caricata III](../oggetti/gemma-master-lama-caricata-iii.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
+| [Gemma god Lancia-fucile](../oggetti/gemma-god-lancia-fucile.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
+| [Gemma master Lancia-fucile II](../oggetti/gemma-master-lancia-fucile-ii.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
+| [Gemma god Balestra pesante](../oggetti/gemma-god-balestra-pesante.md) | [Balestra pesante](../armi/balestra-pesante.md) | 3 |
+| [Gemma master Balestra pesante II](../oggetti/gemma-master-balestra-pesante-ii.md) | [Balestra pesante](../armi/balestra-pesante.md) | 3 |
+
 ### Abilità combinate
 
 | Combinata | Livelli dati |

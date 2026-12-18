@@ -205,4 +205,18 @@ Si parte da **Lama caricata Osso I**. Clicca su un ramo dell'albero per vedere l
 
 </div>
 
+
+## Gemme master e god
+
+Dal livello 400. Valgono **solo con un'arma Lama caricata**; le master si creano con 5 gemme per ciascuna delle loro abilità, la god con le 5 master. Non si vendono.
+
+| Gemma | Abilità | Gemme richieste | Zenny |
+|---|---|---|---|
+| [Gemma master Lama caricata I](../oggetti/gemma-master-lama-caricata-i.md) | [Artiglieria](../abilita/artiglieria.md) +3, [Carica su](../abilita/carica-su.md) +1 | [Gemma Artiglieria III](../oggetti/gemma-artiglieria-iii.md) ×5<br>[Gemma Carica su I](../oggetti/gemma-carica-su-i.md) ×5 | 33.333.333 |
+| [Gemma master Lama caricata II](../oggetti/gemma-master-lama-caricata-ii.md) | [Guardia](../abilita/guardia.md) +3, [Difesa su](../abilita/difesa-su.md) +3 | [Gemma Difesa su III](../oggetti/gemma-difesa-su-iii.md) ×5<br>[Gemma Guardia III](../oggetti/gemma-guardia-iii.md) ×5 | 33.333.333 |
+| [Gemma master Lama caricata III](../oggetti/gemma-master-lama-caricata-iii.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Concentrazione](../abilita/concentrazione.md) +2 | [Gemma Concentrazione II](../oggetti/gemma-concentrazione-ii.md) ×5<br>[Gemma Attacco forte III](../oggetti/gemma-attacco-forte-iii.md) ×5 | 33.333.333 |
+| [Gemma master Lama caricata IV](../oggetti/gemma-master-lama-caricata-iv.md) | [Status up](../abilita/status-up.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1 | [Gemma Status up III](../oggetti/gemma-status-up-iii.md) ×5<br>[Gemma Ricerca dello status I](../oggetti/gemma-ricerca-dello-status-i.md) ×5 | 33.333.333 |
+| [Gemma master Lama caricata V](../oggetti/gemma-master-lama-caricata-v.md) | [Tutto per tutto](../abilita/tutto-per-tutto.md) +3, [Stamina su](../abilita/stamina-su.md) +2 | [Gemma Stamina su II](../oggetti/gemma-stamina-su-ii.md) ×5<br>[Gemma Tutto per tutto III](../oggetti/gemma-tutto-per-tutto-iii.md) ×5 | 33.333.333 |
+| [Gemma god Lama caricata](../oggetti/gemma-god-lama-caricata.md) | [Artiglieria](../abilita/artiglieria.md) +3, [Concentrazione](../abilita/concentrazione.md) +2, [Status up](../abilita/status-up.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1, [Carica su](../abilita/carica-su.md) +1, [Attacco forte](../abilita/attacco-forte.md) +3, [Difesa su](../abilita/difesa-su.md) +3, [Guardia](../abilita/guardia.md) +3, [Stamina su](../abilita/stamina-su.md) +2, [Tutto per tutto](../abilita/tutto-per-tutto.md) +3 | [Gemma master Lama caricata I](../oggetti/gemma-master-lama-caricata-i.md) ×1<br>[Gemma master Lama caricata II](../oggetti/gemma-master-lama-caricata-ii.md) ×1<br>[Gemma master Lama caricata III](../oggetti/gemma-master-lama-caricata-iii.md) ×1<br>[Gemma master Lama caricata IV](../oggetti/gemma-master-lama-caricata-iv.md) ×1<br>[Gemma master Lama caricata V](../oggetti/gemma-master-lama-caricata-v.md) ×1 | 166.666.665 |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

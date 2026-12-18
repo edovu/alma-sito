@@ -10,6 +10,7 @@ Gemma di **[Maestro del Ko](../abilita/maestro-del-ko.md)** +1. Fascia: base.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Maestro del Ko](../abilita/maestro-del-ko.md).
+- Serve per creare le gemme master: [Gemma master Martello I](gemma-master-martello-i.md) (×5), [Gemma master Corno da caccia V](gemma-master-corno-da-caccia-v.md) (×5).
 
 ## Mercato
 

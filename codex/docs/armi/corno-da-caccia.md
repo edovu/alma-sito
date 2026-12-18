@@ -217,4 +217,18 @@ Si parte da **Corno da caccia Osso I**. Clicca su un ramo dell'albero per vedere
 
 </div>
 
+
+## Gemme master e god
+
+Dal livello 400. Valgono **solo con un'arma Corno da caccia**; le master si creano con 5 gemme per ciascuna delle loro abilità, la god con le 5 master. Non si vendono.
+
+| Gemma | Abilità | Gemme richieste | Zenny |
+|---|---|---|---|
+| [Gemma master Corno da caccia I](../oggetti/gemma-master-corno-da-caccia-i.md) | [Incoraggiare](../abilita/incoraggiare.md) +2, [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) +1 | [Gemma Maestro d'orchestra I](../oggetti/gemma-maestro-d-orchestra-i.md) ×5<br>[Gemma Incoraggiare II](../oggetti/gemma-incoraggiare-ii.md) ×5 | 33.333.333 |
+| [Gemma master Corno da caccia II](../oggetti/gemma-master-corno-da-caccia-ii.md) | [Amicizia](../abilita/amicizia.md) +3, [Recupero](../abilita/recupero.md) +3 | [Gemma Amicizia III](../oggetti/gemma-amicizia-iii.md) ×5<br>[Gemma Recupero III](../oggetti/gemma-recupero-iii.md) ×5 | 33.333.333 |
+| [Gemma master Corno da caccia III](../oggetti/gemma-master-corno-da-caccia-iii.md) | [Vita su](../abilita/vita-su.md) +3, [Difesa su](../abilita/difesa-su.md) +3 | [Gemma Vita su III](../oggetti/gemma-vita-su-iii.md) ×5<br>[Gemma Difesa su III](../oggetti/gemma-difesa-su-iii.md) ×5 | 33.333.333 |
+| [Gemma master Corno da caccia IV](../oggetti/gemma-master-corno-da-caccia-iv.md) | [Attacco su](../abilita/attacco-su.md) +3, [Medicina](../abilita/medicina.md) +3 | [Gemma Attacco su III](../oggetti/gemma-attacco-su-iii.md) ×5<br>[Gemma Medicina III](../oggetti/gemma-medicina-iii.md) ×5 | 33.333.333 |
+| [Gemma master Corno da caccia V](../oggetti/gemma-master-corno-da-caccia-v.md) | [Maestro del Ko](../abilita/maestro-del-ko.md) +1, [Instancabile](../abilita/instancabile.md) +3 | [Gemma Maestro del Ko I](../oggetti/gemma-maestro-del-ko-i.md) ×5<br>[Gemma Instancabile III](../oggetti/gemma-instancabile-iii.md) ×5 | 33.333.333 |
+| [Gemma god Corno da caccia](../oggetti/gemma-god-corno-da-caccia.md) | [Incoraggiare](../abilita/incoraggiare.md) +2, [Attacco su](../abilita/attacco-su.md) +3, [Maestro del Ko](../abilita/maestro-del-ko.md) +1, [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) +1, [Amicizia](../abilita/amicizia.md) +3, [Medicina](../abilita/medicina.md) +3, [Vita su](../abilita/vita-su.md) +3, [Difesa su](../abilita/difesa-su.md) +3, [Instancabile](../abilita/instancabile.md) +3, [Recupero](../abilita/recupero.md) +3 | [Gemma master Corno da caccia I](../oggetti/gemma-master-corno-da-caccia-i.md) ×1<br>[Gemma master Corno da caccia II](../oggetti/gemma-master-corno-da-caccia-ii.md) ×1<br>[Gemma master Corno da caccia III](../oggetti/gemma-master-corno-da-caccia-iii.md) ×1<br>[Gemma master Corno da caccia IV](../oggetti/gemma-master-corno-da-caccia-iv.md) ×1<br>[Gemma master Corno da caccia V](../oggetti/gemma-master-corno-da-caccia-v.md) ×1 | 166.666.665 |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

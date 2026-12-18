@@ -28,8 +28,9 @@ Potenzia Stamina su: +1 livello (2 pezzi) / +2 (3 pezzi) / +2 (5 pezzi); i livel
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Essenza del Lagiacrus | 1 | 300 | Gioiello lapislazuli ×6<br>Lagiacrus: Artiglio ×28<br>Lagiacrus: Gemma ×9 | 833.600 |
+| Gemma Essenza del Lagiacrus II | 2 | 350 | Gioiello lapislazuli ×14<br>Lagiacrus: Artiglio ×63<br>Lagiacrus: Gemma ×21 | 3.500.000 |
 
-La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati.
+La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati; la gemma essenza II dà invece +1 livello dell'essenza, con la stessa condizione e fino al massimo.
 
 
 ## Vedi anche

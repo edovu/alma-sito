@@ -9,7 +9,7 @@
 | Categoria | Raccolta |
 | Livello massimo | 1 |
 | Armi | tutte |
-| Si trova su | armature |
+| Si trova su | armature, gemme |
 
 </div>
 
@@ -29,6 +29,12 @@ La scelta del materiale dei mostri è Lucky (tende verso il raro).
 | [Set Seltas](../armature/set-seltas.md) | C | Guanti (1) |
 | [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Cinta (1) |
 | [Set Qurupeco](../armature/set-qurupeco.md) | C | Stivali (1) |
+
+### Gemme
+
+| Gemma | Punti | Livello richiesto | Materiali | Zenny |
+|---|---|---|---|---|
+| Gemma Benedizione I | 1 | 120 | Gioiello akito ×4<br>Kirin: Criniera ×28 | 55.900 |
 
 
 ## Vedi anche

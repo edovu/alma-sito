@@ -2,6 +2,28 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.11.4
+
+### Armi
+
+- **Falcione**: ×1,60 (prima 1,65); estratti +5% (prima +10%), con tutti e tre +10% (prima +15%)
+- **Tonfa**: ×1,40 (prima 1,45); esplosione del ryuki +75% (prima +100%)
+- **Lancia-fucile**: ×1,30 (prima 1,40)
+- **Spada e Scudo**: colpi ×1,2 / 1,5 / 1,7 (prima 1,3 / 1,6 / 1,8)
+- **Balestra leggera**: ×1,2 (prima 1,3)
+
+### Gemme
+
+- Nuove gemme: **Compensazione**, **Tenacia**, **Benedizione**, **Evasione assoluta** (I / II / III), essenze di **Avidità**, **Saggezza** e **Fortuna**
+- **Gemme delle essenze II** (livello 350): **+1 livello** dell'essenza (la I vale un pezzo del set), solo se i pezzi la attivano già
+- **Gemme master e god** (livello 400): per ogni classe d'arma 5 master da 2 abilità e una god con tutte e 10; valgono solo con un'arma della loro classe
+- Le master si creano con 5 gemme per ciascuna delle loro abilità, la god con le sue 5 master; non si vendono al Market
+
+### Menu
+
+- **Equipaggiamento → Gemme**: nuovo tasto **🏠 Home** che riporta subito alla scelta del pezzo
+- **Fabbro → Crea gemma**: gemme divise in **Abilità**, **Essenze** e **Master e god** (per classe d'arma)
+
 ## Versione 0.11.3
 
 ### Abilità

@@ -78,6 +78,25 @@
 | Gemma Guardia II | 2 | 200 | Gioiello scorrisangue ×14<br>Uragaan: Mento ×50<br>Gravios nero: Midollo ×14 | 833.600 |
 | Gemma Guardia III | 3 | 300 | Gioiello lapislazuli ×35<br>Uragaan: Gemma ×161<br>Gravios nero: Gemma ×63 | 2.500.000 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Spadone](../oggetti/gemma-god-spadone.md) | [Spadone](../armi/spadone.md) | 3 |
+| [Gemma master Spadone V](../oggetti/gemma-master-spadone-v.md) | [Spadone](../armi/spadone.md) | 3 |
+| [Gemma god Spada e Scudo](../oggetti/gemma-god-spada-e-scudo.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
+| [Gemma master Spada e Scudo II](../oggetti/gemma-master-spada-e-scudo-ii.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
+| [Gemma god Lancia](../oggetti/gemma-god-lancia.md) | [Lancia](../armi/lancia.md) | 3 |
+| [Gemma master Lancia I](../oggetti/gemma-master-lancia-i.md) | [Lancia](../armi/lancia.md) | 3 |
+| [Gemma god Lama caricata](../oggetti/gemma-god-lama-caricata.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
+| [Gemma master Lama caricata II](../oggetti/gemma-master-lama-caricata-ii.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
+| [Gemma god Lancia-fucile](../oggetti/gemma-god-lancia-fucile.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
+| [Gemma master Lancia-fucile III](../oggetti/gemma-master-lancia-fucile-iii.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
+| [Gemma god Balestra pesante](../oggetti/gemma-god-balestra-pesante.md) | [Balestra pesante](../armi/balestra-pesante.md) | 3 |
+| [Gemma master Balestra pesante III](../oggetti/gemma-master-balestra-pesante-iii.md) | [Balestra pesante](../armi/balestra-pesante.md) | 3 |
+
 
 ## Vedi anche
 

@@ -10,6 +10,7 @@ Gemma di **[Essenza del Mizutsune](../abilita/essenza-del-mizutsune.md)** +1 (ge
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Essenza del Mizutsune](../abilita/essenza-del-mizutsune.md).
+- Si potenzia in [Gemma Essenza del Mizutsune II](gemma-essenza-del-mizutsune-ii.md).
 
 ## Mercato
 

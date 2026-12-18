@@ -10,6 +10,7 @@ Gemma di **[Essenza del Valstrax](../abilita/essenza-del-valstrax.md)** +1 (gemm
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Essenza del Valstrax](../abilita/essenza-del-valstrax.md).
+- Si potenzia in [Gemma Essenza del Valstrax II](gemma-essenza-del-valstrax-ii.md).
 
 ## Mercato
 

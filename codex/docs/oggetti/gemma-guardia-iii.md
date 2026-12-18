@@ -10,6 +10,7 @@ Gemma di **[Guardia](../abilita/guardia.md)** +3. Fascia: base.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Guardia](../abilita/guardia.md).
+- Serve per creare le gemme master: [Gemma master Spadone V](gemma-master-spadone-v.md) (×5), [Gemma master Spada e Scudo II](gemma-master-spada-e-scudo-ii.md) (×5), [Gemma master Lancia I](gemma-master-lancia-i.md) (×5), [Gemma master Lama caricata II](gemma-master-lama-caricata-ii.md) (×5), [Gemma master Lancia-fucile III](gemma-master-lancia-fucile-iii.md) (×5), [Gemma master Balestra pesante III](gemma-master-balestra-pesante-iii.md) (×5).
 
 ## Mercato
 

@@ -10,6 +10,7 @@ Gemma di **[Status up](../abilita/status-up.md)** +3. Fascia: base.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Status up](../abilita/status-up.md).
+- Serve per creare le gemme master: [Gemma master Spada e Scudo I](gemma-master-spada-e-scudo-i.md) (×5), [Gemma master Doppie Lame IV](gemma-master-doppie-lame-iv.md) (×5), [Gemma master Falcione I](gemma-master-falcione-i.md) (×5), [Gemma master Lama caricata IV](gemma-master-lama-caricata-iv.md) (×5), [Gemma master Spadascia II](gemma-master-spadascia-ii.md) (×5), [Gemma master Lancia-fucile IV](gemma-master-lancia-fucile-iv.md) (×5), [Gemma master Balestra leggera II](gemma-master-balestra-leggera-ii.md) (×5).
 
 ## Mercato
 

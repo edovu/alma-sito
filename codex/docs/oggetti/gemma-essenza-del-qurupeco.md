@@ -10,6 +10,7 @@ Gemma di **[Essenza del Qurupeco](../abilita/essenza-del-qurupeco.md)** +1 (gemm
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Essenza del Qurupeco](../abilita/essenza-del-qurupeco.md).
+- Si potenzia in [Gemma Essenza del Qurupeco II](gemma-essenza-del-qurupeco-ii.md).
 
 ## Mercato
 

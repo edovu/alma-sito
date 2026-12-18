@@ -199,4 +199,18 @@ Si parte da **Spada lunga Osso I**. Clicca su un ramo dell'albero per vedere le 
 
 </div>
 
+
+## Gemme master e god
+
+Dal livello 400. Valgono **solo con un'arma Spada lunga**; le master si creano con 5 gemme per ciascuna delle loro abilità, la god con le 5 master. Non si vendono.
+
+| Gemma | Abilità | Gemme richieste | Zenny |
+|---|---|---|---|
+| [Gemma master Spada Lunga I](../oggetti/gemma-master-spada-lunga-i.md) | [Occhio critico](../abilita/occhio-critico.md) +3, [Bonus critico](../abilita/bonus-critico.md) +3 | [Gemma Bonus critico III](../oggetti/gemma-bonus-critico-iii.md) ×5<br>[Gemma Occhio critico III](../oggetti/gemma-occhio-critico-iii.md) ×5 | 33.333.333 |
+| [Gemma master Spada Lunga II](../oggetti/gemma-master-spada-lunga-ii.md) | [Attacco su](../abilita/attacco-su.md) +3, [Scherma](../abilita/scherma.md) +3 | [Gemma Attacco su III](../oggetti/gemma-attacco-su-iii.md) ×5<br>[Gemma Scherma III](../oggetti/gemma-scherma-iii.md) ×5 | 33.333.333 |
+| [Gemma master Spada Lunga III](../oggetti/gemma-master-spada-lunga-iii.md) | [Evasione](../abilita/evasione.md) +3, [Opportunista](../abilita/opportunista.md) +3 | [Gemma Opportunista III](../oggetti/gemma-opportunista-iii.md) ×5<br>[Gemma Evasione III](../oggetti/gemma-evasione-iii.md) ×5 | 33.333.333 |
+| [Gemma master Spada Lunga IV](../oggetti/gemma-master-spada-lunga-iv.md) | [Lupo solitario](../abilita/lupo-solitario.md) +3, [Conversione critica](../abilita/conversione-critica.md) +1 | [Gemma Lupo solitario III](../oggetti/gemma-lupo-solitario-iii.md) ×5<br>[Gemma Conversione critica I](../oggetti/gemma-conversione-critica-i.md) ×5 | 33.333.333 |
+| [Gemma master Spada Lunga V](../oggetti/gemma-master-spada-lunga-v.md) | [Colpo fortunato](../abilita/colpo-fortunato.md) +1, [Incessante](../abilita/incessante.md) +3 | [Gemma Incessante III](../oggetti/gemma-incessante-iii.md) ×5<br>[Gemma Colpo fortunato I](../oggetti/gemma-colpo-fortunato-i.md) ×5 | 33.333.333 |
+| [Gemma god Spada Lunga](../oggetti/gemma-god-spada-lunga.md) | [Occhio critico](../abilita/occhio-critico.md) +3, [Bonus critico](../abilita/bonus-critico.md) +3, [Attacco su](../abilita/attacco-su.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Opportunista](../abilita/opportunista.md) +3, [Conversione critica](../abilita/conversione-critica.md) +1, [Incessante](../abilita/incessante.md) +3, [Scherma](../abilita/scherma.md) +3, [Colpo fortunato](../abilita/colpo-fortunato.md) +1, [Evasione](../abilita/evasione.md) +3 | [Gemma master Spada Lunga I](../oggetti/gemma-master-spada-lunga-i.md) ×1<br>[Gemma master Spada Lunga II](../oggetti/gemma-master-spada-lunga-ii.md) ×1<br>[Gemma master Spada Lunga III](../oggetti/gemma-master-spada-lunga-iii.md) ×1<br>[Gemma master Spada Lunga IV](../oggetti/gemma-master-spada-lunga-iv.md) ×1<br>[Gemma master Spada Lunga V](../oggetti/gemma-master-spada-lunga-v.md) ×1 | 166.666.665 |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -10,6 +10,7 @@ Gemma di **[Essenza del Seregios](../abilita/essenza-del-seregios.md)** +1 (gemm
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Essenza del Seregios](../abilita/essenza-del-seregios.md).
+- Si potenzia in [Gemma Essenza del Seregios II](gemma-essenza-del-seregios-ii.md).
 
 ## Mercato
 

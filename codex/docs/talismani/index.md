@@ -51,12 +51,14 @@ Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità
 | [Attacco perforante](../abilita/attacco-perforante.md) | media | 3 |
 | [Attacco su](../abilita/attacco-su.md) | alta | 5 |
 | [Balistica](../abilita/balistica.md) | base | 2 |
+| [Benedizione](../abilita/benedizione.md) | media | 1 |
 | [Bonus critico](../abilita/bonus-critico.md) | alta | 3 |
 | [Carica su](../abilita/carica-su.md) | media | 1 |
 | [Cartucciera](../abilita/cartucciera.md) | base | 2 |
 | [Colpo disarmato](../abilita/colpo-disarmato.md) | base | 3 |
 | [Colpo doppio](../abilita/colpo-doppio.md) | alta | 3 |
 | [Colpo fortunato](../abilita/colpo-fortunato.md) | alta | 1 |
+| [Compensazione](../abilita/compensazione.md) | alta | 1 |
 | [Concentrazione](../abilita/concentrazione.md) | media | 2 |
 | [Conversione critica](../abilita/conversione-critica.md) | media | 1 |
 | [Difesa su](../abilita/difesa-su.md) | base | 5 |
@@ -84,6 +86,7 @@ Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità
 | [Schivata critica](../abilita/schivata-critica.md) | base | 3 |
 | [Stamina su](../abilita/stamina-su.md) | alta | 2 |
 | [Status up](../abilita/status-up.md) | base | 3 |
+| [Tenacia](../abilita/tenacia.md) | media | 1 |
 | [Tutto per tutto](../abilita/tutto-per-tutto.md) | alta | 3 |
 | [Vita su](../abilita/vita-su.md) | base | 3 |
 

@@ -10,6 +10,7 @@ Gemma di **[Essenza dello Zinogre](../abilita/essenza-dello-zinogre.md)** +1 (ge
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Essenza dello Zinogre](../abilita/essenza-dello-zinogre.md).
+- Si potenzia in [Gemma Essenza dello Zinogre II](gemma-essenza-dello-zinogre-ii.md).
 
 ## Mercato
 

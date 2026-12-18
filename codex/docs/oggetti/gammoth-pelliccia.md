@@ -11,7 +11,7 @@ Materiale **comune** del [Gammoth](../mostri/056-gammoth.md), il mostro di grado
 ## A cosa serve
 
 - **Armature:** [Set Gammoth](../armature/set-gammoth.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo)
-- **Gemme:** [Gemma Fortezza I](gemma-fortezza-i.md) ×28
+- **Gemme:** [Gemma Fortezza I](gemma-fortezza-i.md) ×28, [Gemma Tenacia I](gemma-tenacia-i.md) ×28
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

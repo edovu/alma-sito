@@ -78,6 +78,25 @@
 | Gemma Bonus critico II | 2 | 250 | Gioiello lapislazuli ×14<br>Akantor: Mascella ×63<br>Lunastra: Criniera ×21 | 1.188.500 |
 | Gemma Bonus critico III | 3 | 350 | Gioiello lapislazuli ×35<br>Akantor: Gemma ×161<br>Lunastra: Gemma ×63 | 3.500.000 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Spadone](../oggetti/gemma-god-spadone.md) | [Spadone](../armi/spadone.md) | 3 |
+| [Gemma master Spadone II](../oggetti/gemma-master-spadone-ii.md) | [Spadone](../armi/spadone.md) | 3 |
+| [Gemma god Doppie Lame](../oggetti/gemma-god-doppie-lame.md) | [Duals (Doppie lame)](../armi/duals.md) | 3 |
+| [Gemma master Doppie Lame III](../oggetti/gemma-master-doppie-lame-iii.md) | [Duals (Doppie lame)](../armi/duals.md) | 3 |
+| [Gemma god Spada Lunga](../oggetti/gemma-god-spada-lunga.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
+| [Gemma master Spada Lunga I](../oggetti/gemma-master-spada-lunga-i.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
+| [Gemma god Spadascia](../oggetti/gemma-god-spadascia.md) | [Spadascia](../armi/spadascia.md) | 3 |
+| [Gemma master Spadascia III](../oggetti/gemma-master-spadascia-iii.md) | [Spadascia](../armi/spadascia.md) | 3 |
+| [Gemma god Balestra pesante](../oggetti/gemma-god-balestra-pesante.md) | [Balestra pesante](../armi/balestra-pesante.md) | 3 |
+| [Gemma master Balestra pesante IV](../oggetti/gemma-master-balestra-pesante-iv.md) | [Balestra pesante](../armi/balestra-pesante.md) | 3 |
+| [Gemma god Arco](../oggetti/gemma-god-arco.md) | [Arco](../armi/arco.md) | 3 |
+| [Gemma master Arco II](../oggetti/gemma-master-arco-ii.md) | [Arco](../armi/arco.md) | 3 |
+
 ### Abilità combinate
 
 | Combinata | Livelli dati |

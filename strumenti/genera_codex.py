@@ -157,6 +157,30 @@ def glink(i, rel="../oggetti/", nome=None):
 
 
 GEMMA_N = {g["id"]: g["nome"] for g in gemme}
+AB = {a["id"]: a for a in abil}
+ABSLUG = {a["id"]: slug(a["nome"]) for a in abil}
+# 0.11.4: gemme master e god (per classe d'arma, id 2000 + classe×10 + n), con più abilità e create da altre gemme
+MG_FASCE = ("master", "god")
+MG = [g for g in gemme if g["fascia"] in MG_FASCE]
+MG_CLASSE = {g["id"]: (g["id"] - 2000) // 10 for g in MG}
+MG_AB = collections.defaultdict(list)       # gemma -> [(id abilità, punti)], la principale per prima
+for g in MG:
+    MG_AB[g["id"]].append((g["id_abilita"], g["punti"]))
+for r in sheet("gemme_abilita"):
+    MG_AB[r["id_gemma"]].append((r["id_abilita"], r["punti"]))
+MG_RIC = collections.defaultdict(list)      # gemma -> [(id gemma materiale, qta)]
+for r in sheet("gemme_ricette"):
+    MG_RIC[r["id_gemma"]].append((r["id_gemma_materiale"], r["qta"]))
+
+
+def mg_abilita(g, rel="../abilita/"):
+    return ", ".join(f"[{AB[a]['nome']}]({rel}{ABSLUG[a]}.md) +{q}" if a in AB else str(a) for a, q in MG_AB[g["id"]])
+
+
+def mg_ricetta(g, rel="../oggetti/"):
+    return [f"{glink(x, rel)} ×{q}" for x, q in MG_RIC[g["id"]]]
+
+
 CICLI = list(range(1, 11))
 
 # mostri: grado -> nome (ciclo 1)
@@ -202,15 +226,15 @@ for _c, _n in list(classi.items()):
     if _n in ALIAS_CLASSE:
         classi[_c] = f"{_n} ({ALIAS_CLASSE[_n]})"
 
-# moltiplicatori di classe (motore del bot 0.11)
+# moltiplicatori di classe (motore del bot 0.11.4)
 CLASSE = {1: (1.3, 2.5, "cariche 1,3 / 1,6 / 2,0; supercarica 2,5 senza critico"),
-          2: (1.3, 1.8, "1,3 / 1,6 / 1,8; critico di base ×1,5"),
+          2: (1.2, 1.7, "1,2 / 1,5 / 1,7; critico di base ×1,5"),
           3: (1.5, 2.9, "totale per n colpi 1,5 / 2,0 / 2,4 / 2,7 / 2,9"),
           4: (1.4, 2.0, "1,4 / 1,4 / 2,0"), 5: (1.4, 2.2, "note 1,4; recital 2,2"), 6: (1.4, 2.0, "1,4 / 1,4 / 2,0"),
-          7: (1.4, 2.4, "+0,05 per ogni attacco già fatto sul mostro (max 20)"), 8: (1.65, 1.65, ""), 9: (1.3, 2.6, "scarica 2,6"),
-          10: (1.4, 2.24, "+60% al 3° colpo, +25% dal 4° al 6°"), 11: (1.4, 1.4, "più spari che ignorano la difesa"),
-          12: (1.3, 1.3, "+0,1 per ogni stato sul mostro"), 13: (1.15, 1.55, "+0,04 al minuto (max 10)"),
-          14: (1.15, 2.5, "da 1,15 (vita piena) a 2,5 (vita 0)"), 15: (1.45, 1.45, "")}
+          7: (1.4, 2.4, "+0,05 per ogni attacco già fatto sul mostro (max 20)"), 8: (1.6, 1.6, ""), 9: (1.3, 2.6, "scarica 2,6"),
+          10: (1.4, 2.24, "+60% al 3° colpo, +25% dal 4° al 6°"), 11: (1.3, 1.3, "più spari che ignorano la difesa"),
+          12: (1.2, 1.2, "+0,1 per ogni stato sul mostro"), 13: (1.15, 1.55, "+0,04 al minuto (max 10)"),
+          14: (1.15, 2.5, "da 1,15 (vita piena) a 2,5 (vita 0)"), 15: (1.4, 1.4, "")}
 
 # ---------------------------------------------------------------- pulizia
 GENERATE = ["index.md", "stile.css", "spedizioni", "mostri", "armi", "armature", "abilita", "gemme", "talismani",
@@ -591,9 +615,9 @@ COMBO = {
 
 | Colpo | Danno |
 |---|---|
-| 1 | ×1,3 |
-| 2 | ×1,6 |
-| 3 | ×1,8 |
+| 1 | ×1,2 |
+| 2 | ×1,5 |
+| 3 | ×1,7 |
 
 - A ogni colpo 1 del giro la Spada e scudo prende un **olio nuovo** a caso (diverso dal precedente) tra **fatica, paralisi, sonno, esplosione e veleno**, e **ogni colpo** prova ad applicarlo (vedi [stati](../guida/03-stati-e-danni.md)).
 - **Critico**: vale ×1,5 di base invece di ×1,2 e applica anche un **secondo olio** a caso.""",
@@ -662,17 +686,17 @@ COMBO = {
 
 - **Critico**: conta come **2 attacchi**.
 - Contro un mostro KO: un altro +10%.""",
- 8: """Il Falcione raccoglie **estratti**: ogni colpo vale **×1,65**.
+ 8: """Il Falcione raccoglie **estratti**: ogni colpo vale **×1,6**.
 
 - A ogni attacco ottieni un estratto, che dura 5 attacchi. Un estratto che **non hai** è **5 volte** più probabile di uno già attivo: con un estratto attivo, riprendere lo stesso capita 1 volta su 11; senza estratti, ogni colore è 1 su 3.
 
 | Estratto | Effetto |
 |---|---|
-| rosso | attacco +10% |
-| giallo | difesa +10% contro i contrattacchi |
-| bianco | affinità +10 |
+| rosso | attacco +5% |
+| giallo | difesa +5% contro i contrattacchi |
+| bianco | affinità +5 |
 
-- **Tutti e tre insieme**: diventano +15% ciascuno e durano 10 attacchi, e finché durano non arrivano estratti nuovi; in più, a ogni attacco, 33% di probabilità di un **estratto verde** che cura il **5%** della vita massima.
+- **Tutti e tre insieme**: diventano +10% ciascuno e durano 10 attacchi, e finché durano non arrivano estratti nuovi; in più, a ogni attacco, 33% di probabilità di un **estratto verde** che cura il **5%** della vita massima.
 - **Critico**: avvelena il mostro (uno stack di veleno in più).""",
  9: """Giro di **3 colpi**: carica lo scudo, carica la lama, scarica.
 
@@ -695,14 +719,14 @@ COMBO = {
 
 - **Critico**: riapplica la fiala del giro.
 - [Carica su](../abilita/carica-su.md) +20% alla trasformazione.""",
- 11: """Ogni colpo vale **×1,4** e può **sparare**; giro di 6 colpi.
+ 11: """Ogni colpo vale **×1,3** e può **sparare**; giro di 6 colpi.
 
 - A ogni attacco, 50% di probabilità di uno **sparo**: +30% del colpo, ignora la difesa e aggiunge 1 stack di **sanguinamento**.
 - Al colpo 4 piazza l'**esplosivo** sul mostro: dal colpo 4 al 6 gli spari possibili sono 2 per attacco.
 - **Critico**: spara sempre almeno una volta e mette a segno un colpo d'**esplosione**.
 - [Artiglieria](../abilita/artiglieria.md) potenzia gli spari, [Cartucciera](../abilita/cartucciera.md) +10%/+20% di probabilità di sparare.
 - Con [Tutto per tutto](../abilita/tutto-per-tutto.md) non spara.""",
- 12: """Ogni colpo vale **×1,3**, più **+0,1 per ogni stato** attivo sul mostro.
+ 12: """Ogni colpo vale **×1,2**, più **+0,1 per ogni stato** attivo sul mostro.
 
 - A ogni attacco, 50% di probabilità di un **proiettile speciale** a caso tra paralisi, sonno, fatica, sanguinamento, veleno ed esplosione.
 - **Critico**: applica **2 stati** a caso.
@@ -721,13 +745,13 @@ COMBO = {
 - A ogni colpo, 10% di probabilità di **caricare una fiala** per il colpo dopo: esplosione, paralisi, fatica, sonno o veleno.
 - **Critico**: carica sempre una fiala (se non ce n'è già una).
 - [Balistica](../abilita/balistica.md) alza il massimo; [Cartucciera](../abilita/cartucciera.md) +10%/+20% di danno.""",
- 15: """Giro di **5 colpi**, ognuno ×1,45, con il **ryuki**.
+ 15: """Giro di **5 colpi**, ognuno ×1,4, con il **ryuki**.
 
 | Colpo | Effetto |
 |---|---|
 | 1 | applica il **ryuki** sul mostro: difesa −10% già da questo colpo, fino alla fine del mostro |
 | 2, 3, 4 | normali |
-| 5 | **esplosione del ryuki**: ×2 (il ryuki resta); un altro +10% se sul mostro c'è un'esplosione in carica |
+| 5 | **esplosione del ryuki**: +75% (il ryuki resta); un altro +10% se sul mostro c'è un'esplosione in carica |
 
 - **Critico**: sanguinamento (+1 stack) e un colpo d'**esplosione**.""",
 }
@@ -774,14 +798,18 @@ for c in sorted(classi):
         testo = (f"*{r['caratteristica'][0].upper()}{r['caratteristica'][1:]}.*" + (f" Si sblocca dal ramo {ramo_base(r['parte da'])}." if r["parte da"] else "")
                  + "\n\n" + table(["Arma", "Attacco", "Affinità", "Critico", "Slot", "Status", "Materiali", "Zenny", "Deriva da"], righe))
         p.append(blocco("ramo", slug(r["ramo"]), f"Ramo {r['ramo']}", testo))
+    _mg = sorted([g for g in MG if MG_CLASSE[g["id"]] == c], key=lambda g: (g["fascia"] == "god", g["id"]))
+    if _mg:
+        p += ["", "## Gemme master e god", "",
+              f"Dal livello 400. Valgono **solo con un'arma {classi[c]}**; le master si creano con 5 gemme per ciascuna delle loro abilità, la god con le 5 master. Non si vendono.", "",
+              table(["Gemma", "Abilità", "Gemme richieste", "Zenny"],
+                    [(glink(g["id"]), mg_abilita(g), "<br>".join(mg_ricetta(g)), num(g["prezzo"])) for g in _mg])]
     write(f"armi/{CSLUG[c]}.md", "\n".join(p))
 
 # ---------------------------------------------------------------- armature + abilità
 TIPI = {1: "Elmo", 2: "Torso", 3: "Guanti", 4: "Cinta", 5: "Stivali"}
 RANGHI = ["D", "C", "B", "A", "S"]
 TIPOSET = {"grande": "mostro grande", "piccolo": "mostro piccolo", "entry level": "iniziale", "fattoria": "fattoria"}
-AB = {a["id"]: a for a in abil}
-ABSLUG = {a["id"]: slug(a["nome"]) for a in abil}
 ABNOME = {a["nome"]: a["id"] for a in abil}
 PEZZI_SET = collections.defaultdict(list)
 for x in pezzi:
@@ -855,8 +883,14 @@ for x in set_arm:
         if nome in ABNOME:
             ESS_SET[ABNOME[nome]].append(x["id_set"])
 GEMME_AB = collections.defaultdict(list)
+GEMME_MG = collections.defaultdict(list)    # abilità -> gemme master/god che la danno
 for g in gemme:
-    GEMME_AB[g["id_abilita"]].append(g)
+    if g["fascia"] in MG_FASCE:
+        for a, _ in MG_AB[g["id"]]:
+            if g not in GEMME_MG[a]:
+                GEMME_MG[a].append(g)
+    else:
+        GEMME_AB[g["id_abilita"]].append(g)
 DA_COMB = collections.defaultdict(lambda: collections.defaultdict(dict))  # ab -> combinata -> lv -> +n
 COMB_DA = collections.defaultdict(lambda: collections.defaultdict(dict))  # combinata -> lv -> ab -> +n
 for c in comb:
@@ -1001,7 +1035,7 @@ s = ["# Abilità", "",
             for a in sorted([a for a in abil if a["categoria"] != "Set"], key=lambda a: slug(a["nome"]))]), "",
      "## Essenze", "",
      "Le essenze sono abilità di set: si attivano indossando pezzi dello **stesso set** — livello 1 con 2 pezzi, 2 con 3-4, 3 con 5 "
-     "(Anima Rossa e Anima Blu: basta 1 pezzo). Le **gemme essenza** (dal livello 300) contano come un pezzo in più, solo se l'essenza è già attiva con i pezzi indossati.", "",
+     "(Anima Rossa e Anima Blu: basta 1 pezzo). Le **gemme essenza** (dal livello 300) contano come un pezzo in più, solo se l'essenza è già attiva con i pezzi indossati. Le **gemme essenza II** (dal livello 350) danno invece **+1 livello** dell'essenza, con la stessa condizione e fino al suo massimo.", "",
      table(["Essenza", "Cosa fa", "Set", "Gemma"],
            [(f"[{a['nome']}]({ABSLUG[a['id']]}.md)", cosa_fa(a),
              ", ".join(f"[{SET_ID[x]['nome']}](../armature/{SSLUG[x]}.md)" for x in ESS_SET.get(a["id"], [])) or "—",
@@ -1040,11 +1074,12 @@ for a in abil:
               "ed è sempre il **primo colpo della combo** dell'arma. Conviene un'arma con un primo colpo forte "
               "(vedi le [combo delle armi](../armi/index.md)):", "",
               "- **Arco**: da ×1,15 fino a ×2,5 sul mostro quasi morto;",
-              "- **Falcione** ×1,65;",
+              "- **Falcione** ×1,6;",
               "- **Balestra pesante**: da ×1,15 fino a ×1,55 a caccia avanzata;",
-              "- **Doppie lame** ×1,5; **Tonfa** ×1,45;",
-              "- ×1,4: Lancia (+30% se è il primo colpo sul mostro), Spada lunga, Spadascia, Martello, Lancia-fucile, Corno;",
-              "- ×1,3: Spadone, Spada e scudo, Lama caricata, Balestra leggera.", "",
+              "- **Doppie lame** ×1,5;",
+              "- ×1,4: Lancia (+30% se è il primo colpo sul mostro), Spada lunga, Spadascia, Martello, Corno, Tonfa;",
+              "- ×1,3: Spadone, Lama caricata, Lancia-fucile;",
+              "- ×1,2: Spada e scudo, Balestra leggera.", "",
               "Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×1,35–1,65."]
     p += ["", "## Dove si trova", ""]
     trovato = False
@@ -1069,7 +1104,14 @@ for a in abil:
             righe.append((g["nome"], g["punti"], g["livello richiesto"], "<br>".join(mats), num(g["prezzo"])))
         p += ["### Gemme", "", table(["Gemma", "Punti", "Livello richiesto", "Materiali", "Zenny"], righe), ""]
         if any(g["fascia"] == "essenza" for g in GEMME_AB[i]):
-            p += ["La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati.", ""]
+            p += ["La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati"
+                  + ("; la gemma essenza II dà invece +1 livello dell'essenza, con la stessa condizione e fino al massimo." if any(g["fascia"] == "essenza II" for g in GEMME_AB[i]) else "."), ""]
+    if GEMME_MG.get(i):
+        trovato = True
+        righe = [(glink(g["id"], "../oggetti/"), f"[{classi[MG_CLASSE[g['id']]]}](../armi/{CSLUG[MG_CLASSE[g['id']]]}.md)",
+                  sum(q for a, q in MG_AB[g["id"]] if a == i)) for g in sorted(GEMME_MG[i], key=lambda g: g["id"])]
+        p += ["### Gemme master e god", "", "Valgono solo con un'arma della loro classe.", "",
+              table(["Gemma", "Classe d'arma", "Punti"], righe), ""]
     if DA_COMB.get(i):
         trovato = True
         righe = [(ab_link(c, ""), ", ".join(f"liv {lv}: +{n}" for lv, n in sorted(d.items()))) for c, d in DA_COMB[i].items()]
@@ -1101,7 +1143,13 @@ FASCE = [("base", "Fascia base", "le gemme più semplici: la I dal livello 60, l
          ("medio", "Fascia media", "la I dal livello 120, la II dal 250, la III dal 350"),
          ("alto", "Fascia alta", "le abilità più forti: la I dal livello 120, la II dal 250, la III dal 350"),
          ("combinata", "Gemme delle abilità combinate", "la I dal livello 120, la II dal 250, la III dal 350; danno livelli di più abilità insieme"),
-         ("essenza", "Gemme essenza", "dal livello 300; contano come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati (almeno 2)")]
+         ("essenza", "Gemme essenza", "dal livello 300; contano come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati (almeno 2)"),
+         ("essenza II", "Gemme essenza II", "dal livello 350, potenziando la gemma essenza; danno +1 livello dell'essenza, fino al suo massimo, solo se l'essenza è già attiva con i pezzi indossati. "
+          "Non esistono per le essenze che hanno già il massimo a 1"),
+         ("master", "Gemme master", "dal livello 400; per ogni classe d'arma 5 gemme con 2 abilità ciascuna; valgono solo con un'arma della loro classe; "
+          "si creano con 5 gemme per ciascuna delle loro abilità e non si vendono"),
+         ("god", "Gemme god", "dal livello 400; una per classe d'arma, con tutte e 10 le abilità delle sue master; vale solo con un'arma della sua classe; "
+          "si crea con le 5 master della classe e non si vende")]
 
 s = ["# Gemme", "",
      f"Ci sono **{len(gemme)} gemme**. Ogni gemma dà punti in un'abilità e si incastona negli **slot** di armi, pezzi di armatura e talismani.", "",
@@ -1110,13 +1158,19 @@ s = ["# Gemme", "",
      "- I punti delle gemme si **sommano** a quelli dell'armatura e del talismano, fino al livello massimo dell'abilità.",
      "- Il **livello richiesto** serve solo per **creare** la gemma al Fabbro: una volta creata, la puoi usare a qualunque livello.",
      "- La gemma **II** si crea potenziando la gemma **I** della stessa abilità, e la **III** potenziando la II (non tutte le abilità hanno la III).",
-     "- Le gemme si possono **vendere** al mercato, ma non mentre sono incastonate.", "",
+     "- Le gemme si possono **vendere** al mercato, ma non mentre sono incastonate (le master e le god non si vendono mai).",
+     "- Le gemme **master** e **god** valgono solo se hai equipaggiata un'arma della **loro classe**: con un'altra arma restano incastonate ma non danno niente.", "",
      "!!! tip \"Prova le gemme\"", "    Nella [Forgia di Gemma](/forgia/) puoi incastonare le gemme e vedere subito quali abilità si attivano.", "",
      "## Fasce", "",
      table(["Fascia", "Gemme", "Quando"], [(f"[{t}](#{slug(t)})", sum(1 for g in gemme if g["fascia"] == k), d) for k, t, d in FASCE]), ""]
 for k, t, d in FASCE:
     lista = sorted([g for g in gemme if g["fascia"] == k], key=lambda g: (g["abilità"], g["punti"]))
     s += [f"## {t}", "", f"*{d[0].upper()}{d[1:]}.*", ""]
+    if k in MG_FASCE:
+        righe = [(glink(g["id"]), f"[{classi[MG_CLASSE[g['id']]]}](../armi/{CSLUG[MG_CLASSE[g['id']]]}.md)", mg_abilita(g),
+                  "<br>".join(mg_ricetta(g)), num(g["prezzo"])) for g in sorted(lista, key=lambda g: g["id"])]
+        s += [table(["Gemma", "Classe d'arma", "Abilità", "Gemme richieste", "Zenny"], righe), ""]
+        continue
     righe = []
     for g in lista:
         mats = [f"{g[f'mat{j}']} ×{num(g[f'qta{j}'])}" for j in (1, 2, 3) if g.get(f"mat{j}")]
@@ -1472,19 +1526,45 @@ SUCC = collections.defaultdict(list)
 for g in gemme:
     if g["potenzia da"]:
         SUCC[g["potenzia da"]].append(g["id"])
+for g in MG:
+    c = MG_CLASSE[g["id"]]; cl = f"[{classi[c]}](../armi/{CSLUG[c]}.md)"
+    usi = [x for x in MG if any(y == g["id"] for y, _ in MG_RIC[x["id"]])]
+    p = [f"# {g['nome']}", "",
+         f"Gemma **{g['fascia']}** di {cl}: {mg_abilita(g)}.", "",
+         "## Dove si ottiene", "",
+         f"- Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **{g['livello richiesto']}**.",
+         f"- Costo: {', '.join(mg_ricetta(g, ''))}; {num(g['prezzo'])} zenny.", "",
+         "## A cosa serve", "",
+         f"- Si incastona in uno **slot** di arma, pezzo di armatura o talismano e dà tutte le abilità qui sopra, **solo se hai equipaggiata un'arma {cl}**.",
+         *([f"- Serve per creare {', '.join(glink(x['id'], '') for x in usi)}."] if usi else []), "",
+         "## Mercato", "", "- **Vendi:** non si vende.", "",
+         "## Limiti", "",
+         f"- Il livello {g['livello richiesto']} serve solo per **crearla**.",
+         f"- Con un'arma di un'altra classe non dà niente.", "",
+         "---", "", "[Tutte le gemme](gemme.md) · [Gemme: regole e fasce](../gemme/index.md#gemme-master)"]
+    write(f"oggetti/{GSLUG[g['id']]}.md", "\n".join(p))
+MG_USO = collections.defaultdict(list)   # gemma normale -> master che la usano
+for x in MG:
+    for y, q in MG_RIC[x["id"]]:
+        MG_USO[y].append((x["id"], q))
 for g in gemme:
+    if g["fascia"] in MG_FASCE:
+        continue
     mats = ([f"{glink(GEMMA_ID[g['potenzia da']]['id'], '')} ×1"] if g["potenzia da"] in GEMMA_ID else []) + \
            [f"{olink(OID[g[f'mat{k}']], '', g[f'mat{k}']) if g[f'mat{k}'] in OID else g[f'mat{k}']} ×{num(g[f'qta{k}'])}" for k in (1, 2, 3) if g.get(f"mat{k}")]
+    _usi = ", ".join(f"{glink(x, '')} (×{q})" for x, q in MG_USO.get(g["id"], []))
     abl = ab_link(g["id_abilita"]) if g["id_abilita"] in AB else g["abilità"]
     p = [f"# {g['nome']}", "",
-         f"Gemma di **{abl}** +{g['punti']}" + (" (gemma essenza: conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati)" if g["fascia"] == "essenza" else "")
+         f"Gemma di **{abl}** +{g['punti']}" + (" (gemma essenza: conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati)" if g["fascia"] == "essenza" else
+            " (gemma essenza II: +1 livello dell'essenza, fino al suo massimo, solo se l'essenza è già attiva con i pezzi indossati)" if g["fascia"] == "essenza II" else "")
          + f". Fascia: {g['fascia']}.", "",
          "## Dove si ottiene", "",
          f"- Si crea al **Fabbro** dal livello **{g['livello richiesto']}**" + (", potenziando la gemma del grado prima" if g["potenzia da"] else "") + ".",
          f"- Costo: {', '.join(mats)}; {num(g['prezzo'])} zenny.", "",
          "## A cosa serve", "",
          f"- Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **{g['punti']} punt{'o' if g['punti'] == 1 else 'i'}** di {abl}.",
-         *([f"- Si potenzia in {', '.join(glink(x, '') for x in SUCC[g['id']])}."] if SUCC.get(g["id"]) else []), "",
+         *([f"- Si potenzia in {', '.join(glink(x, '') for x in SUCC[g['id']])}."] if SUCC.get(g["id"]) else []),
+         *([f"- Serve per creare le gemme master: {_usi}."] if _usi else []), "",
          "## Mercato", "",
          f"- **Vendi:** {num(VENDI_GEMMA[g['id']])} zenny." if g["id"] in VENDI_GEMMA else "- **Vendi:** non si vende.", "",
          "## Limiti", "",
@@ -1542,12 +1622,15 @@ s += [table(["Luogo", "Dal livello", "Oggetti"], righe)]
 write("oggetti/spedizioni.md", "\n".join(s))
 
 righe = []
-for a in sorted({g["id_abilita"] for g in gemme}, key=lambda i: slug(AB[i]["nome"]) if i in AB else ""):
+for a in sorted({g["id_abilita"] for g in gemme if g["fascia"] not in MG_FASCE}, key=lambda i: slug(AB[i]["nome"]) if i in AB else ""):
     gs = sorted(GEMME_AB[a], key=lambda g: g["punti"])
     righe.append((ab_link(a) if a in AB else gs[0]["abilità"], ", ".join(glink(g["id"], "") for g in gs), " / ".join(str(g["livello richiesto"]) for g in gs)))
 write("oggetti/gemme.md", "\n".join(["# Gemme", "",
       f"Le {len(gemme)} gemme, per abilità. Regole e fasce nella pagina [Gemme](../gemme/index.md).", "",
-      table(["Abilità", "Gemme", "Livello richiesto"], righe)]))
+      table(["Abilità", "Gemme", "Livello richiesto"], righe), "",
+      "## Gemme master e god", "", "Dal livello 400, valgono solo con un'arma della loro classe.", "",
+      table(["Classe d'arma", "Gemme"], [(f"[{classi[c]}](../armi/{CSLUG[c]}.md)", ", ".join(glink(g["id"], "") for g in sorted(MG, key=lambda g: (g["fascia"] == "god", g["id"])) if MG_CLASSE[g["id"]] == c))
+                                         for c in sorted(set(MG_CLASSE.values()))])]))
 
 # --- mercato
 LIVP = [1, 50, 100, 150, 200, 250, 300, 350, 400, 450, 500]
@@ -1758,13 +1841,13 @@ for r in list(CONSUMABILI) + list(GIOI_MKT.values()):
     SBL[r[5]]["Mercato"].append(olink(r[0], "../oggetti/", r[1]))
 SBL[1]["Mercato"] += ["[ticket mostri](mercato-ticket)", "[Ticket esperienza](../oggetti/ticket-esperienza.md) (fino al livello 119)"]
 SBL[1]["Mercato"] = [x.replace("(mercato-ticket)", "(../mercato/index.md#ticket-mostri)") for x in SBL[1]["Mercato"]]
-_FN = {"base": "fascia base", "medio": "fascia media", "alto": "fascia alta", "combinata": "combinate", "essenza": "essenza"}
+_FN = {"base": "fascia base", "medio": "fascia media", "alto": "fascia alta", "combinata": "combinate", "essenza": "essenza", "essenza II": "essenza II", "master": "master e god"}
 _gem = collections.defaultdict(set)
 for g in gemme:
     m = re.search(r"\s([IVX]+)$", g["nome"])
-    _gem[g["livello richiesto"]].add((g["fascia"], m.group(1) if m else ""))
+    _gem[g["livello richiesto"]].add(("master", "") if g["fascia"] in MG_FASCE else (g["fascia"], m.group(1) if m else ""))
 for lv, v in _gem.items():
-    SBL[lv]["Gemme"].append(", ".join(f"{gr} {_FN.get(f, f)}" if f != "essenza" else "essenza" for f, gr in sorted(v, key=lambda x: list(_FN).index(x[0]) if x[0] in _FN else 9)))
+    SBL[lv]["Gemme"].append(", ".join(f"{gr} {_FN.get(f, f)}" if f not in ("essenza", "essenza II", "master") else _FN[f] for f, gr in sorted(v, key=lambda x: list(_FN).index(x[0]) if x[0] in _FN else 9)))
 for a in amu_base:
     SBL[a["livello richiesto"]]["Talismani"].append(f"[{a['nome']}](../talismani/index.md#talismani-base) ({a['slot']} slot)")
 for lv, rar in ((120, "Raro"), (201, "Epico"), (301, "Leggendario")):

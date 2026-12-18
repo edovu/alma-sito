@@ -542,9 +542,10 @@ Cosa si sblocca salendo di livello.
 | 301 | **Talismani:** [casuali Leggendario](../talismani/index.md#dai-box-di-gilda) dai Box di gilda (5%) |
 | 310 | **Miniera:** [Minerale di firestone](../oggetti/minerale-di-firestone.md) |
 | 320 | **Fattoria:** [Fiore del drago](../oggetti/fiore-del-drago.md) |
-| 350 | **Miniera:** [Minerale di allfire](../oggetti/minerale-di-allfire.md)<br>**Gemme:** III fascia media, III fascia alta, III combinate<br>**Talismani:** [Amuleto della leggenda](../talismani/index.md#talismani-base) (3 slot) |
+| 350 | **Miniera:** [Minerale di allfire](../oggetti/minerale-di-allfire.md)<br>**Gemme:** III fascia media, III fascia alta, III combinate, essenza II<br>**Talismani:** [Amuleto della leggenda](../talismani/index.md#talismani-base) (3 slot) |
 | 370 | **Fattoria:** [Radice antica](../oggetti/radice-antica.md) |
 | 390 | **Miniera:** [Minerale di ultimas](../oggetti/minerale-di-ultimas.md) |
+| 400 | **Gemme:** master e god |
 | 420 | **Fattoria:** [Loto celeste](../oggetti/loto-celeste.md) |
 | 440 | **Miniera:** [Cristallo dell'aurora](../oggetti/cristallo-dell-aurora.md) |
 | 480 | **Fattoria:** [Fiore eterno](../oggetti/fiore-eterno.md) |

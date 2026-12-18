@@ -28,8 +28,9 @@ Potenzia Incessante: +1 livello (2 pezzi) / +2 (3 pezzi) / +2 (5 pezzi); i livel
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Essenza dello Zinogre | 1 | 300 | Gioiello lapislazuli ×6<br>Zinogre: Pelo ×28<br>Zinogre: Gemma ×9 | 833.600 |
+| Gemma Essenza dello Zinogre II | 2 | 350 | Gioiello lapislazuli ×14<br>Zinogre: Pelo ×63<br>Zinogre: Gemma ×21 | 3.500.000 |
 
-La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati.
+La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati; la gemma essenza II dà invece +1 livello dell'essenza, con la stessa condizione e fino al massimo.
 
 
 ## Vedi anche

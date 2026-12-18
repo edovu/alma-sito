@@ -10,23 +10,23 @@ Arma da taglio. Danno costante e alto a ogni colpo, con gli estratti che potenzi
 4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,2** più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
 5. **− difesa del mostro**, poi i bonus finali (stati, veleno, essenze di squadra…).
 
-**Esempio:** al livello 100 (attacco 115) con **Falcione Osso VI** (attacco ×1,287), il primo colpo della combo (×1,65) vale 115 × 1,287 × 1,65 ≈ **244**, prima di critico e difesa del mostro.
+**Esempio:** al livello 100 (attacco 115) con **Falcione Osso VI** (attacco ×1,287), il primo colpo della combo (×1,6) vale 115 × 1,287 × 1,6 ≈ **237**, prima di critico e difesa del mostro.
 
 Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
 ## Combo
 
-Il Falcione raccoglie **estratti**: ogni colpo vale **×1,65**.
+Il Falcione raccoglie **estratti**: ogni colpo vale **×1,6**.
 
 - A ogni attacco ottieni un estratto, che dura 5 attacchi. Un estratto che **non hai** è **5 volte** più probabile di uno già attivo: con un estratto attivo, riprendere lo stesso capita 1 volta su 11; senza estratti, ogni colore è 1 su 3.
 
 | Estratto | Effetto |
 |---|---|
-| rosso | attacco +10% |
-| giallo | difesa +10% contro i contrattacchi |
-| bianco | affinità +10 |
+| rosso | attacco +5% |
+| giallo | difesa +5% contro i contrattacchi |
+| bianco | affinità +5 |
 
-- **Tutti e tre insieme**: diventano +15% ciascuno e durano 10 attacchi, e finché durano non arrivano estratti nuovi; in più, a ogni attacco, 33% di probabilità di un **estratto verde** che cura il **5%** della vita massima.
+- **Tutti e tre insieme**: diventano +10% ciascuno e durano 10 attacchi, e finché durano non arrivano estratti nuovi; in più, a ogni attacco, 33% di probabilità di un **estratto verde** che cura il **5%** della vita massima.
 - **Critico**: avvelena il mostro (uno stack di veleno in più).
 
 ## Armi
@@ -206,5 +206,19 @@ Si parte da **Falcione Osso I**. Clicca su un ramo dell'albero per vedere le sue
 | Falcione Fatalis VI | +895% | +20% | +10% | — | — | Fatalis bianco: Gemma ×1.998<br>Fatalis bianco: Mantello ×3.990<br>Ticket sfida V ×1 | 681.869 | Falcione Fatalis V |
 
 </div>
+
+
+## Gemme master e god
+
+Dal livello 400. Valgono **solo con un'arma Falcione**; le master si creano con 5 gemme per ciascuna delle loro abilità, la god con le 5 master. Non si vendono.
+
+| Gemma | Abilità | Gemme richieste | Zenny |
+|---|---|---|---|
+| [Gemma master Falcione I](../oggetti/gemma-master-falcione-i.md) | [Colpo doppio](../abilita/colpo-doppio.md) +3, [Status up](../abilita/status-up.md) +3 | [Gemma Status up III](../oggetti/gemma-status-up-iii.md) ×5<br>[Gemma Colpo doppio III](../oggetti/gemma-colpo-doppio-iii.md) ×5 | 33.333.333 |
+| [Gemma master Falcione II](../oggetti/gemma-master-falcione-ii.md) | [Evasione](../abilita/evasione.md) +3, [Peso piuma](../abilita/peso-piuma.md) +1 | [Gemma Peso piuma I](../oggetti/gemma-peso-piuma-i.md) ×5<br>[Gemma Evasione III](../oggetti/gemma-evasione-iii.md) ×5 | 33.333.333 |
+| [Gemma master Falcione III](../oggetti/gemma-master-falcione-iii.md) | [Attacco su](../abilita/attacco-su.md) +3, [Occhio critico](../abilita/occhio-critico.md) +3 | [Gemma Occhio critico III](../oggetti/gemma-occhio-critico-iii.md) ×5<br>[Gemma Attacco su III](../oggetti/gemma-attacco-su-iii.md) ×5 | 33.333.333 |
+| [Gemma master Falcione IV](../oggetti/gemma-master-falcione-iv.md) | [Instancabile](../abilita/instancabile.md) +3, [Ripresa](../abilita/ripresa.md) +3 | [Gemma Instancabile III](../oggetti/gemma-instancabile-iii.md) ×5<br>[Gemma Ripresa III](../oggetti/gemma-ripresa-iii.md) ×5 | 33.333.333 |
+| [Gemma master Falcione V](../oggetti/gemma-master-falcione-v.md) | [Medicina](../abilita/medicina.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1 | [Gemma Ricerca dello status I](../oggetti/gemma-ricerca-dello-status-i.md) ×5<br>[Gemma Medicina III](../oggetti/gemma-medicina-iii.md) ×5 | 33.333.333 |
+| [Gemma god Falcione](../oggetti/gemma-god-falcione.md) | [Colpo doppio](../abilita/colpo-doppio.md) +3, [Occhio critico](../abilita/occhio-critico.md) +3, [Attacco su](../abilita/attacco-su.md) +3, [Status up](../abilita/status-up.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1, [Peso piuma](../abilita/peso-piuma.md) +1, [Medicina](../abilita/medicina.md) +3, [Instancabile](../abilita/instancabile.md) +3, [Evasione](../abilita/evasione.md) +3, [Ripresa](../abilita/ripresa.md) +3 | [Gemma master Falcione I](../oggetti/gemma-master-falcione-i.md) ×1<br>[Gemma master Falcione II](../oggetti/gemma-master-falcione-ii.md) ×1<br>[Gemma master Falcione III](../oggetti/gemma-master-falcione-iii.md) ×1<br>[Gemma master Falcione IV](../oggetti/gemma-master-falcione-iv.md) ×1<br>[Gemma master Falcione V](../oggetti/gemma-master-falcione-v.md) ×1 | 166.666.665 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -10,6 +10,7 @@ Gemma di **[Essenza del Fatalis](../abilita/essenza-del-fatalis.md)** +1 (gemma 
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Essenza del Fatalis](../abilita/essenza-del-fatalis.md).
+- Si potenzia in [Gemma Essenza del Fatalis II](gemma-essenza-del-fatalis-ii.md).
 
 ## Mercato
 

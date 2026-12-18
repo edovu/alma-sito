@@ -44,6 +44,19 @@
 | Gemma Artiglieria II | 2 | 200 | Gioiello scorrisangue ×14<br>Agnaktor: Corazza ×50<br>Teostra: Criniera ×14 | 833.600 |
 | Gemma Artiglieria III | 3 | 300 | Gioiello lapislazuli ×35<br>Agnaktor: Gemma ×161<br>Teostra: Gemma ×63 | 2.500.000 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Lama caricata](../oggetti/gemma-god-lama-caricata.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
+| [Gemma master Lama caricata I](../oggetti/gemma-master-lama-caricata-i.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
+| [Gemma god Lancia-fucile](../oggetti/gemma-god-lancia-fucile.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
+| [Gemma master Lancia-fucile I](../oggetti/gemma-master-lancia-fucile-i.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
+| [Gemma god Balestra pesante](../oggetti/gemma-god-balestra-pesante.md) | [Balestra pesante](../armi/balestra-pesante.md) | 3 |
+| [Gemma master Balestra pesante I](../oggetti/gemma-master-balestra-pesante-i.md) | [Balestra pesante](../armi/balestra-pesante.md) | 3 |
+
 ### Abilità combinate
 
 | Combinata | Livelli dati |

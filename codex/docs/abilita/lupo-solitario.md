@@ -71,6 +71,19 @@
 | Gemma Lupo solitario II | 2 | 200 | Gioiello scorrisangue ×14<br>Valstrax: Scaglia ×50<br>Monoblos bianco: Corno ×14 | 833.600 |
 | Gemma Lupo solitario III | 3 | 300 | Gioiello lapislazuli ×35<br>Valstrax: Gemma ×161<br>Monoblos bianco: Gemma ×63 | 2.500.000 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Spada Lunga](../oggetti/gemma-god-spada-lunga.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
+| [Gemma master Spada Lunga IV](../oggetti/gemma-master-spada-lunga-iv.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
+| [Gemma god Balestra pesante](../oggetti/gemma-god-balestra-pesante.md) | [Balestra pesante](../armi/balestra-pesante.md) | 3 |
+| [Gemma master Balestra pesante V](../oggetti/gemma-master-balestra-pesante-v.md) | [Balestra pesante](../armi/balestra-pesante.md) | 3 |
+| [Gemma god Arco](../oggetti/gemma-god-arco.md) | [Arco](../armi/arco.md) | 3 |
+| [Gemma master Arco V](../oggetti/gemma-master-arco-v.md) | [Arco](../armi/arco.md) | 3 |
+
 
 ## Vedi anche
 

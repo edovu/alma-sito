@@ -10,6 +10,7 @@ Gemma di **[Indebolito](../abilita/indebolito.md)** +2. Fascia: medio.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **2 punti** di [Indebolito](../abilita/indebolito.md).
+- Serve per creare le gemme master: [Gemma master Martello III](gemma-master-martello-iii.md) (×5), [Gemma master Lancia II](gemma-master-lancia-ii.md) (×5), [Gemma master Spadascia I](gemma-master-spadascia-i.md) (×5), [Gemma master Tonfa III](gemma-master-tonfa-iii.md) (×5).
 
 ## Mercato
 

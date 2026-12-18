@@ -10,6 +10,7 @@ Gemma di **[Colpo disarmato](../abilita/colpo-disarmato.md)** +3. Fascia: base.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Colpo disarmato](../abilita/colpo-disarmato.md).
+- Serve per creare le gemme master: [Gemma master Tonfa I](gemma-master-tonfa-i.md) (×5).
 
 ## Mercato
 

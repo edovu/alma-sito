@@ -9,7 +9,7 @@
 | Categoria | Set |
 | Livello massimo | 3 |
 | Armi | tutte |
-| Si trova su | armature |
+| Si trova su | armature, gemme |
 
 </div>
 
@@ -26,6 +26,15 @@
 ## Dove si trova
 
 **Essenza dei set:** [Set Avidità](../armature/set-avidita.md) (2 pezzi = liv 1, 3-4 pezzi = liv 2, 5 pezzi = liv 3)
+
+### Gemme
+
+| Gemma | Punti | Livello richiesto | Materiali | Zenny |
+|---|---|---|---|---|
+| Gemma Essenza Avidità | 1 | 300 | Gioiello lapislazuli ×6<br>Foglia di cristallo ×28<br>Fiore del drago ×9 | 833.600 |
+| Gemma Essenza Avidità II | 2 | 350 | Gioiello lapislazuli ×14<br>Foglia di cristallo ×63<br>Fiore del drago ×21 | 3.500.000 |
+
+La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati; la gemma essenza II dà invece +1 livello dell'essenza, con la stessa condizione e fino al massimo.
 
 
 ## Vedi anche

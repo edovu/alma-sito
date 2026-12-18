@@ -10,6 +10,7 @@ Gemma di **[Vita su](../abilita/vita-su.md)** +3. Fascia: base.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Vita su](../abilita/vita-su.md).
+- Serve per creare le gemme master: [Gemma master Spadone V](gemma-master-spadone-v.md) (×5), [Gemma master Corno da caccia III](gemma-master-corno-da-caccia-iii.md) (×5), [Gemma master Lancia III](gemma-master-lancia-iii.md) (×5).
 
 ## Mercato
 

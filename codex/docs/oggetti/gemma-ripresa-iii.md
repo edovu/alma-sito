@@ -10,6 +10,7 @@ Gemma di **[Ripresa](../abilita/ripresa.md)** +3. Fascia: base.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Ripresa](../abilita/ripresa.md).
+- Serve per creare le gemme master: [Gemma master Doppie Lame II](gemma-master-doppie-lame-ii.md) (×5), [Gemma master Falcione IV](gemma-master-falcione-iv.md) (×5), [Gemma master Arco IV](gemma-master-arco-iv.md) (×5).
 
 ## Mercato
 

@@ -12,6 +12,7 @@ Materiale **comune** del [Nargacuga](../mostri/053-nargacuga.md), il mostro di g
 
 - **Armi:** Brutale IV (tutte le classi, ×157)
 - **Armature:** [Set Nargacuga](../armature/set-nargacuga.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo)
+- **Gemme:** [Gemma Evasione assoluta I](gemma-evasione-assoluta-i.md) ×28
 - **Villaggio:** [Capo](../villaggio/capo.md) livello 5 ×882 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

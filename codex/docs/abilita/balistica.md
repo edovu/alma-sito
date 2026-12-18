@@ -40,6 +40,19 @@
 | Gemma Balistica I | 1 | 60 | Gioiello suiko ×4<br>Shogun Ceanataur: Guscio ×17 | 20.200 |
 | Gemma Balistica II | 2 | 200 | Gioiello scorrisangue ×14<br>Plesioth verde: Squama ×50<br>Blangonga rame: Pelle ×14 | 833.600 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Balestra leggera](../oggetti/gemma-god-balestra-leggera.md) | [Balestra leggera](../armi/balestra-leggera.md) | 2 |
+| [Gemma master Balestra leggera I](../oggetti/gemma-master-balestra-leggera-i.md) | [Balestra leggera](../armi/balestra-leggera.md) | 2 |
+| [Gemma god Balestra pesante](../oggetti/gemma-god-balestra-pesante.md) | [Balestra pesante](../armi/balestra-pesante.md) | 2 |
+| [Gemma master Balestra pesante I](../oggetti/gemma-master-balestra-pesante-i.md) | [Balestra pesante](../armi/balestra-pesante.md) | 2 |
+| [Gemma god Arco](../oggetti/gemma-god-arco.md) | [Arco](../armi/arco.md) | 2 |
+| [Gemma master Arco I](../oggetti/gemma-master-arco-i.md) | [Arco](../armi/arco.md) | 2 |
+
 ### Abilità combinate
 
 | Combinata | Livelli dati |

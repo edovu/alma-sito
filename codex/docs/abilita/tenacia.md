@@ -9,7 +9,7 @@
 | Categoria | Statistica |
 | Livello massimo | 1 |
 | Armi | tutte |
-| Si trova su | armature |
+| Si trova su | armature, gemme |
 
 </div>
 
@@ -41,6 +41,12 @@ Una volta per caccia, un colpo letale lascia a 1 di vita.
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Stivali (1) |
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Guanti (1) |
 | [Set Fatalis](../armature/set-fatalis.md) | S | Stivali (1) |
+
+### Gemme
+
+| Gemma | Punti | Livello richiesto | Materiali | Zenny |
+|---|---|---|---|---|
+| Gemma Tenacia I | 1 | 120 | Gioiello akito ×4<br>Gammoth: Pelliccia ×28 | 55.900 |
 
 
 ## Vedi anche

@@ -10,6 +10,7 @@ Gemma di **[Colpo fortunato](../abilita/colpo-fortunato.md)** +1. Fascia: alto.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Colpo fortunato](../abilita/colpo-fortunato.md).
+- Serve per creare le gemme master: [Gemma master Spada Lunga V](gemma-master-spada-lunga-v.md) (×5), [Gemma master Spadascia V](gemma-master-spadascia-v.md) (×5).
 
 ## Mercato
 

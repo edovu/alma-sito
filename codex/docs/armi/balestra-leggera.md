@@ -10,13 +10,13 @@ Arma a distanza. Proiettili con stati a caso; più stati ha il mostro, più fa d
 4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,2** più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
 5. **− difesa del mostro**, poi i bonus finali (stati, veleno, essenze di squadra…).
 
-**Esempio:** al livello 100 (attacco 115) con **Balestra leggera Osso VI** (attacco ×1,287), il primo colpo della combo (×1,3) vale 115 × 1,287 × 1,3 ≈ **192**, prima di critico e difesa del mostro.
+**Esempio:** al livello 100 (attacco 115) con **Balestra leggera Osso VI** (attacco ×1,287), il primo colpo della combo (×1,2) vale 115 × 1,287 × 1,2 ≈ **178**, prima di critico e difesa del mostro.
 
 Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
 ## Combo
 
-Ogni colpo vale **×1,3**, più **+0,1 per ogni stato** attivo sul mostro.
+Ogni colpo vale **×1,2**, più **+0,1 per ogni stato** attivo sul mostro.
 
 - A ogni attacco, 50% di probabilità di un **proiettile speciale** a caso tra paralisi, sonno, fatica, sanguinamento, veleno ed esplosione.
 - **Critico**: applica **2 stati** a caso.
@@ -199,5 +199,19 @@ Si parte da **Balestra leggera Osso I**. Clicca su un ramo dell'albero per veder
 | Balestra leggera Fatalis VI | +895% | +20% | +10% | — | — | Fatalis bianco: Gemma ×1.998<br>Fatalis bianco: Mantello ×3.990<br>Ticket sfida V ×1 | 681.869 | Balestra leggera Fatalis V |
 
 </div>
+
+
+## Gemme master e god
+
+Dal livello 400. Valgono **solo con un'arma Balestra leggera**; le master si creano con 5 gemme per ciascuna delle loro abilità, la god con le 5 master. Non si vendono.
+
+| Gemma | Abilità | Gemme richieste | Zenny |
+|---|---|---|---|
+| [Gemma master Balestra leggera I](../oggetti/gemma-master-balestra-leggera-i.md) | [Balistica](../abilita/balistica.md) +2, [Cartucciera](../abilita/cartucciera.md) +2 | [Gemma Balistica II](../oggetti/gemma-balistica-ii.md) ×5<br>[Gemma Cartucciera II](../oggetti/gemma-cartucciera-ii.md) ×5 | 33.333.333 |
+| [Gemma master Balestra leggera II](../oggetti/gemma-master-balestra-leggera-ii.md) | [Status up](../abilita/status-up.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1 | [Gemma Status up III](../oggetti/gemma-status-up-iii.md) ×5<br>[Gemma Ricerca dello status I](../oggetti/gemma-ricerca-dello-status-i.md) ×5 | 33.333.333 |
+| [Gemma master Balestra leggera III](../oggetti/gemma-master-balestra-leggera-iii.md) | [Occhio critico](../abilita/occhio-critico.md) +3, [Punto debole](../abilita/punto-debole.md) +3 | [Gemma Occhio critico III](../oggetti/gemma-occhio-critico-iii.md) ×5<br>[Gemma Punto debole III](../oggetti/gemma-punto-debole-iii.md) ×5 | 33.333.333 |
+| [Gemma master Balestra leggera IV](../oggetti/gemma-master-balestra-leggera-iv.md) | [Evasione](../abilita/evasione.md) +3, [Peso piuma](../abilita/peso-piuma.md) +1 | [Gemma Peso piuma I](../oggetti/gemma-peso-piuma-i.md) ×5<br>[Gemma Evasione III](../oggetti/gemma-evasione-iii.md) ×5 | 33.333.333 |
+| [Gemma master Balestra leggera V](../oggetti/gemma-master-balestra-leggera-v.md) | [Colpo doppio](../abilita/colpo-doppio.md) +3, [Instancabile](../abilita/instancabile.md) +3 | [Gemma Instancabile III](../oggetti/gemma-instancabile-iii.md) ×5<br>[Gemma Colpo doppio III](../oggetti/gemma-colpo-doppio-iii.md) ×5 | 33.333.333 |
+| [Gemma god Balestra leggera](../oggetti/gemma-god-balestra-leggera.md) | [Balistica](../abilita/balistica.md) +2, [Occhio critico](../abilita/occhio-critico.md) +3, [Status up](../abilita/status-up.md) +3, [Punto debole](../abilita/punto-debole.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1, [Peso piuma](../abilita/peso-piuma.md) +1, [Cartucciera](../abilita/cartucciera.md) +2, [Instancabile](../abilita/instancabile.md) +3, [Evasione](../abilita/evasione.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +3 | [Gemma master Balestra leggera I](../oggetti/gemma-master-balestra-leggera-i.md) ×1<br>[Gemma master Balestra leggera II](../oggetti/gemma-master-balestra-leggera-ii.md) ×1<br>[Gemma master Balestra leggera III](../oggetti/gemma-master-balestra-leggera-iii.md) ×1<br>[Gemma master Balestra leggera IV](../oggetti/gemma-master-balestra-leggera-iv.md) ×1<br>[Gemma master Balestra leggera V](../oggetti/gemma-master-balestra-leggera-v.md) ×1 | 166.666.665 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

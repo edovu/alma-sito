@@ -10,6 +10,7 @@ Gemma di **[Essenza dell'Alatreon](../abilita/essenza-dell-alatreon.md)** +1 (ge
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Essenza dell'Alatreon](../abilita/essenza-dell-alatreon.md).
+- Si potenzia in [Gemma Essenza dell'Alatreon II](gemma-essenza-dell-alatreon-ii.md).
 
 ## Mercato
 

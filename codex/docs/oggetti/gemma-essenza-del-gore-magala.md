@@ -10,6 +10,7 @@ Gemma di **[Essenza del Gore Magala](../abilita/essenza-del-gore-magala.md)** +1
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Essenza del Gore Magala](../abilita/essenza-del-gore-magala.md).
+- Si potenzia in [Gemma Essenza del Gore Magala II](gemma-essenza-del-gore-magala-ii.md).
 
 ## Mercato
 

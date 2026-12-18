@@ -10,6 +10,7 @@ Gemma di **[Essenza del Lagiacrus](../abilita/essenza-del-lagiacrus.md)** +1 (ge
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Essenza del Lagiacrus](../abilita/essenza-del-lagiacrus.md).
+- Si potenzia in [Gemma Essenza del Lagiacrus II](gemma-essenza-del-lagiacrus-ii.md).
 
 ## Mercato
 

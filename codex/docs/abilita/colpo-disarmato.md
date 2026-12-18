@@ -46,6 +46,15 @@
 | Gemma Colpo disarmato II | 2 | 200 | Gioiello scorrisangue ×14<br>Rajang: Pelliccia ×50<br>Valstrax: Scaglia ×14 | 833.600 |
 | Gemma Colpo disarmato III | 3 | 300 | Gioiello lapislazuli ×35<br>Rajang: Gemma ×161<br>Valstrax: Gemma ×63 | 2.500.000 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Tonfa](../oggetti/gemma-god-tonfa.md) | [Tonfa](../armi/tonfa.md) | 3 |
+| [Gemma master Tonfa I](../oggetti/gemma-master-tonfa-i.md) | [Tonfa](../armi/tonfa.md) | 3 |
+
 ### Abilità combinate
 
 | Combinata | Livelli dati |

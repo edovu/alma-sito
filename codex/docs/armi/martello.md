@@ -206,4 +206,18 @@ Si parte da **Martello Osso I**. Clicca su un ramo dell'albero per vedere le sue
 
 </div>
 
+
+## Gemme master e god
+
+Dal livello 400. Valgono **solo con un'arma Martello**; le master si creano con 5 gemme per ciascuna delle loro abilità, la god con le 5 master. Non si vendono.
+
+| Gemma | Abilità | Gemme richieste | Zenny |
+|---|---|---|---|
+| [Gemma master Martello I](../oggetti/gemma-master-martello-i.md) | [Maestro del Ko](../abilita/maestro-del-ko.md) +1, [Carica su](../abilita/carica-su.md) +1 | [Gemma Maestro del Ko I](../oggetti/gemma-maestro-del-ko-i.md) ×5<br>[Gemma Carica su I](../oggetti/gemma-carica-su-i.md) ×5 | 33.333.333 |
+| [Gemma master Martello II](../oggetti/gemma-master-martello-ii.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Concentrazione](../abilita/concentrazione.md) +2 | [Gemma Concentrazione II](../oggetti/gemma-concentrazione-ii.md) ×5<br>[Gemma Attacco forte III](../oggetti/gemma-attacco-forte-iii.md) ×5 | 33.333.333 |
+| [Gemma master Martello III](../oggetti/gemma-master-martello-iii.md) | [Punto debole](../abilita/punto-debole.md) +3, [Indebolito](../abilita/indebolito.md) +2 | [Gemma Punto debole III](../oggetti/gemma-punto-debole-iii.md) ×5<br>[Gemma Indebolito II](../oggetti/gemma-indebolito-ii.md) ×5 | 33.333.333 |
+| [Gemma master Martello IV](../oggetti/gemma-master-martello-iv.md) | [Instancabile](../abilita/instancabile.md) +3, [Stamina su](../abilita/stamina-su.md) +2 | [Gemma Instancabile III](../oggetti/gemma-instancabile-iii.md) ×5<br>[Gemma Stamina su II](../oggetti/gemma-stamina-su-ii.md) ×5 | 33.333.333 |
+| [Gemma master Martello V](../oggetti/gemma-master-martello-v.md) | [Tutto per tutto](../abilita/tutto-per-tutto.md) +3, [Adrenalina](../abilita/adrenalina.md) +3 | [Gemma Adrenalina III](../oggetti/gemma-adrenalina-iii.md) ×5<br>[Gemma Tutto per tutto III](../oggetti/gemma-tutto-per-tutto-iii.md) ×5 | 33.333.333 |
+| [Gemma god Martello](../oggetti/gemma-god-martello.md) | [Maestro del Ko](../abilita/maestro-del-ko.md) +1, [Concentrazione](../abilita/concentrazione.md) +2, [Punto debole](../abilita/punto-debole.md) +3, [Indebolito](../abilita/indebolito.md) +2, [Carica su](../abilita/carica-su.md) +1, [Attacco forte](../abilita/attacco-forte.md) +3, [Instancabile](../abilita/instancabile.md) +3, [Stamina su](../abilita/stamina-su.md) +2, [Adrenalina](../abilita/adrenalina.md) +3, [Tutto per tutto](../abilita/tutto-per-tutto.md) +3 | [Gemma master Martello I](../oggetti/gemma-master-martello-i.md) ×1<br>[Gemma master Martello II](../oggetti/gemma-master-martello-ii.md) ×1<br>[Gemma master Martello III](../oggetti/gemma-master-martello-iii.md) ×1<br>[Gemma master Martello IV](../oggetti/gemma-master-martello-iv.md) ×1<br>[Gemma master Martello V](../oggetti/gemma-master-martello-v.md) ×1 | 166.666.665 |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

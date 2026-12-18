@@ -43,6 +43,19 @@ Spadone e Martello: cariche/colpi ×1,1; Lama caricata: scarica +0,25; Spadascia
 |---|---|---|---|---|
 | Gemma Carica su I | 1 | 120 | Gioiello akito ×4<br>Diablos: Guscio ×28 | 55.900 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Spadone](../oggetti/gemma-god-spadone.md) | [Spadone](../armi/spadone.md) | 1 |
+| [Gemma master Spadone I](../oggetti/gemma-master-spadone-i.md) | [Spadone](../armi/spadone.md) | 1 |
+| [Gemma god Martello](../oggetti/gemma-god-martello.md) | [Martello](../armi/martello.md) | 1 |
+| [Gemma master Martello I](../oggetti/gemma-master-martello-i.md) | [Martello](../armi/martello.md) | 1 |
+| [Gemma god Lama caricata](../oggetti/gemma-god-lama-caricata.md) | [Lama caricata](../armi/lama-caricata.md) | 1 |
+| [Gemma master Lama caricata I](../oggetti/gemma-master-lama-caricata-i.md) | [Lama caricata](../armi/lama-caricata.md) | 1 |
+
 ### Abilità combinate
 
 | Combinata | Livelli dati |

@@ -11,7 +11,7 @@ Materiale **raro** del [Qurupeco](../mostri/034-qurupeco.md), il mostro di grado
 ## A cosa serve
 
 - **Armature:** [Set Qurupeco](../armature/set-qurupeco.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
-- **Gemme:** [Gemma Essenza del Qurupeco](gemma-essenza-del-qurupeco.md) ×9
+- **Gemme:** [Gemma Essenza del Qurupeco](gemma-essenza-del-qurupeco.md) ×9, [Gemma Essenza del Qurupeco II](gemma-essenza-del-qurupeco-ii.md) ×21
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

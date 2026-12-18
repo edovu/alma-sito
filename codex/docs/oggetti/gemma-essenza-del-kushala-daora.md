@@ -10,6 +10,7 @@ Gemma di **[Essenza del Kushala Daora](../abilita/essenza-del-kushala-daora.md)*
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Essenza del Kushala Daora](../abilita/essenza-del-kushala-daora.md).
+- Si potenzia in [Gemma Essenza del Kushala Daora II](gemma-essenza-del-kushala-daora-ii.md).
 
 ## Mercato
 

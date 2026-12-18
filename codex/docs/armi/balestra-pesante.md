@@ -202,4 +202,18 @@ Si parte da **Balestra pesante Osso I**. Clicca su un ramo dell'albero per veder
 
 </div>
 
+
+## Gemme master e god
+
+Dal livello 400. Valgono **solo con un'arma Balestra pesante**; le master si creano con 5 gemme per ciascuna delle loro abilità, la god con le 5 master. Non si vendono.
+
+| Gemma | Abilità | Gemme richieste | Zenny |
+|---|---|---|---|
+| [Gemma master Balestra pesante I](../oggetti/gemma-master-balestra-pesante-i.md) | [Balistica](../abilita/balistica.md) +2, [Artiglieria](../abilita/artiglieria.md) +3 | [Gemma Artiglieria III](../oggetti/gemma-artiglieria-iii.md) ×5<br>[Gemma Balistica II](../oggetti/gemma-balistica-ii.md) ×5 | 33.333.333 |
+| [Gemma master Balestra pesante II](../oggetti/gemma-master-balestra-pesante-ii.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Attacco perforante](../abilita/attacco-perforante.md) +3 | [Gemma Attacco perforante III](../oggetti/gemma-attacco-perforante-iii.md) ×5<br>[Gemma Attacco forte III](../oggetti/gemma-attacco-forte-iii.md) ×5 | 33.333.333 |
+| [Gemma master Balestra pesante III](../oggetti/gemma-master-balestra-pesante-iii.md) | [Guardia](../abilita/guardia.md) +3, [Difesa su](../abilita/difesa-su.md) +3 | [Gemma Difesa su III](../oggetti/gemma-difesa-su-iii.md) ×5<br>[Gemma Guardia III](../oggetti/gemma-guardia-iii.md) ×5 | 33.333.333 |
+| [Gemma master Balestra pesante IV](../oggetti/gemma-master-balestra-pesante-iv.md) | [Bonus critico](../abilita/bonus-critico.md) +3, [Concentrazione](../abilita/concentrazione.md) +2 | [Gemma Concentrazione II](../oggetti/gemma-concentrazione-ii.md) ×5<br>[Gemma Bonus critico III](../oggetti/gemma-bonus-critico-iii.md) ×5 | 33.333.333 |
+| [Gemma master Balestra pesante V](../oggetti/gemma-master-balestra-pesante-v.md) | [Pazienza](../abilita/pazienza.md) +1, [Lupo solitario](../abilita/lupo-solitario.md) +3 | [Gemma Lupo solitario III](../oggetti/gemma-lupo-solitario-iii.md) ×5<br>[Gemma Pazienza I](../oggetti/gemma-pazienza-i.md) ×5 | 33.333.333 |
+| [Gemma god Balestra pesante](../oggetti/gemma-god-balestra-pesante.md) | [Balistica](../abilita/balistica.md) +2, [Concentrazione](../abilita/concentrazione.md) +2, [Bonus critico](../abilita/bonus-critico.md) +3, [Attacco perforante](../abilita/attacco-perforante.md) +3, [Artiglieria](../abilita/artiglieria.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Attacco forte](../abilita/attacco-forte.md) +3, [Difesa su](../abilita/difesa-su.md) +3, [Guardia](../abilita/guardia.md) +3 | [Gemma master Balestra pesante I](../oggetti/gemma-master-balestra-pesante-i.md) ×1<br>[Gemma master Balestra pesante II](../oggetti/gemma-master-balestra-pesante-ii.md) ×1<br>[Gemma master Balestra pesante III](../oggetti/gemma-master-balestra-pesante-iii.md) ×1<br>[Gemma master Balestra pesante IV](../oggetti/gemma-master-balestra-pesante-iv.md) ×1<br>[Gemma master Balestra pesante V](../oggetti/gemma-master-balestra-pesante-v.md) ×1 | 166.666.665 |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -207,4 +207,18 @@ Si parte da **Lancia Osso I**. Clicca su un ramo dell'albero per vedere le sue a
 
 </div>
 
+
+## Gemme master e god
+
+Dal livello 400. Valgono **solo con un'arma Lancia**; le master si creano con 5 gemme per ciascuna delle loro abilità, la god con le 5 master. Non si vendono.
+
+| Gemma | Abilità | Gemme richieste | Zenny |
+|---|---|---|---|
+| [Gemma master Lancia I](../oggetti/gemma-master-lancia-i.md) | [Guardia](../abilita/guardia.md) +3, [Difesa su](../abilita/difesa-su.md) +3 | [Gemma Difesa su III](../oggetti/gemma-difesa-su-iii.md) ×5<br>[Gemma Guardia III](../oggetti/gemma-guardia-iii.md) ×5 | 33.333.333 |
+| [Gemma master Lancia II](../oggetti/gemma-master-lancia-ii.md) | [Attacco perforante](../abilita/attacco-perforante.md) +3, [Indebolito](../abilita/indebolito.md) +2 | [Gemma Attacco perforante III](../oggetti/gemma-attacco-perforante-iii.md) ×5<br>[Gemma Indebolito II](../oggetti/gemma-indebolito-ii.md) ×5 | 33.333.333 |
+| [Gemma master Lancia III](../oggetti/gemma-master-lancia-iii.md) | [Pazienza](../abilita/pazienza.md) +1, [Vita su](../abilita/vita-su.md) +3 | [Gemma Pazienza I](../oggetti/gemma-pazienza-i.md) ×5<br>[Gemma Vita su III](../oggetti/gemma-vita-su-iii.md) ×5 | 33.333.333 |
+| [Gemma master Lancia IV](../oggetti/gemma-master-lancia-iv.md) | [Occhio critico](../abilita/occhio-critico.md) +3, [Punto debole](../abilita/punto-debole.md) +3 | [Gemma Occhio critico III](../oggetti/gemma-occhio-critico-iii.md) ×5<br>[Gemma Punto debole III](../oggetti/gemma-punto-debole-iii.md) ×5 | 33.333.333 |
+| [Gemma master Lancia V](../oggetti/gemma-master-lancia-v.md) | [Incessante](../abilita/incessante.md) +3, [Stamina su](../abilita/stamina-su.md) +2 | [Gemma Incessante III](../oggetti/gemma-incessante-iii.md) ×5<br>[Gemma Stamina su II](../oggetti/gemma-stamina-su-ii.md) ×5 | 33.333.333 |
+| [Gemma god Lancia](../oggetti/gemma-god-lancia.md) | [Guardia](../abilita/guardia.md) +3, [Occhio critico](../abilita/occhio-critico.md) +3, [Attacco perforante](../abilita/attacco-perforante.md) +3, [Punto debole](../abilita/punto-debole.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Incessante](../abilita/incessante.md) +3, [Indebolito](../abilita/indebolito.md) +2, [Vita su](../abilita/vita-su.md) +3, [Difesa su](../abilita/difesa-su.md) +3, [Stamina su](../abilita/stamina-su.md) +2 | [Gemma master Lancia I](../oggetti/gemma-master-lancia-i.md) ×1<br>[Gemma master Lancia II](../oggetti/gemma-master-lancia-ii.md) ×1<br>[Gemma master Lancia III](../oggetti/gemma-master-lancia-iii.md) ×1<br>[Gemma master Lancia IV](../oggetti/gemma-master-lancia-iv.md) ×1<br>[Gemma master Lancia V](../oggetti/gemma-master-lancia-v.md) ×1 | 166.666.665 |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

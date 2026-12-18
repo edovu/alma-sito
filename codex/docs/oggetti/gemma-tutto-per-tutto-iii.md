@@ -10,6 +10,7 @@ Gemma di **[Tutto per tutto](../abilita/tutto-per-tutto.md)** +3. Fascia: alto.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Tutto per tutto](../abilita/tutto-per-tutto.md).
+- Serve per creare le gemme master: [Gemma master Martello V](gemma-master-martello-v.md) (×5), [Gemma master Lama caricata V](gemma-master-lama-caricata-v.md) (×5), [Gemma master Arco V](gemma-master-arco-v.md) (×5).
 
 ## Mercato
 

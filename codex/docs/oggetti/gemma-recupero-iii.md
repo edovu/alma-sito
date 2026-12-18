@@ -10,6 +10,7 @@ Gemma di **[Recupero](../abilita/recupero.md)** +3. Fascia: base.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Recupero](../abilita/recupero.md).
+- Serve per creare le gemme master: [Gemma master Spada e Scudo V](gemma-master-spada-e-scudo-v.md) (×5), [Gemma master Corno da caccia II](gemma-master-corno-da-caccia-ii.md) (×5), [Gemma master Tonfa IV](gemma-master-tonfa-iv.md) (×5).
 
 ## Mercato
 

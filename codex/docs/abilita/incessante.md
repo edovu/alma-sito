@@ -63,8 +63,23 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Incessante I | 1 | 120 | Gioiello akito ×4<br>Astalos: Scaglia ×28 | 55.900 |
-| Gemma Incessante II | 2 | 250 | Gioiello scorrisangue ×14<br>Zinogre: Pelo ×50 | 833.600 |
-| Gemma Incessante III | 3 | 350 | Gioiello lapislazuli ×35<br>Zinogre: Gemma ×161 | 3.500.000 |
+| Gemma Incessante II | 2 | 250 | Gioiello scorrisangue ×14<br>Zinogre: Pelo ×50<br>Gravios: Carapace ×14 | 833.600 |
+| Gemma Incessante III | 3 | 350 | Gioiello lapislazuli ×35<br>Zinogre: Gemma ×161<br>Gravios: Gemma ×63 | 3.500.000 |
+
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Lancia](../oggetti/gemma-god-lancia.md) | [Lancia](../armi/lancia.md) | 3 |
+| [Gemma master Lancia V](../oggetti/gemma-master-lancia-v.md) | [Lancia](../armi/lancia.md) | 3 |
+| [Gemma god Spada Lunga](../oggetti/gemma-god-spada-lunga.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
+| [Gemma master Spada Lunga V](../oggetti/gemma-master-spada-lunga-v.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
+| [Gemma god Spadascia](../oggetti/gemma-god-spadascia.md) | [Spadascia](../armi/spadascia.md) | 3 |
+| [Gemma master Spadascia IV](../oggetti/gemma-master-spadascia-iv.md) | [Spadascia](../armi/spadascia.md) | 3 |
+| [Gemma god Tonfa](../oggetti/gemma-god-tonfa.md) | [Tonfa](../armi/tonfa.md) | 3 |
+| [Gemma master Tonfa II](../oggetti/gemma-master-tonfa-ii.md) | [Tonfa](../armi/tonfa.md) | 3 |
 
 ### Abilità combinate
 

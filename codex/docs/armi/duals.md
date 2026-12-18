@@ -214,4 +214,18 @@ Si parte da **Duals (Doppie lame) Osso I**. Clicca su un ramo dell'albero per ve
 
 </div>
 
+
+## Gemme master e god
+
+Dal livello 400. Valgono **solo con un'arma Duals (Doppie lame)**; le master si creano con 5 gemme per ciascuna delle loro abilità, la god con le 5 master. Non si vendono.
+
+| Gemma | Abilità | Gemme richieste | Zenny |
+|---|---|---|---|
+| [Gemma master Doppie Lame I](../oggetti/gemma-master-doppie-lame-i.md) | [Colpo doppio](../abilita/colpo-doppio.md) +3, [Stamina su](../abilita/stamina-su.md) +2 | [Gemma Colpo doppio III](../oggetti/gemma-colpo-doppio-iii.md) ×5<br>[Gemma Stamina su II](../oggetti/gemma-stamina-su-ii.md) ×5 | 33.333.333 |
+| [Gemma master Doppie Lame II](../oggetti/gemma-master-doppie-lame-ii.md) | [Instancabile](../abilita/instancabile.md) +3, [Ripresa](../abilita/ripresa.md) +3 | [Gemma Instancabile III](../oggetti/gemma-instancabile-iii.md) ×5<br>[Gemma Ripresa III](../oggetti/gemma-ripresa-iii.md) ×5 | 33.333.333 |
+| [Gemma master Doppie Lame III](../oggetti/gemma-master-doppie-lame-iii.md) | [Occhio critico](../abilita/occhio-critico.md) +3, [Bonus critico](../abilita/bonus-critico.md) +3 | [Gemma Bonus critico III](../oggetti/gemma-bonus-critico-iii.md) ×5<br>[Gemma Occhio critico III](../oggetti/gemma-occhio-critico-iii.md) ×5 | 33.333.333 |
+| [Gemma master Doppie Lame IV](../oggetti/gemma-master-doppie-lame-iv.md) | [Status up](../abilita/status-up.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1 | [Gemma Status up III](../oggetti/gemma-status-up-iii.md) ×5<br>[Gemma Ricerca dello status I](../oggetti/gemma-ricerca-dello-status-i.md) ×5 | 33.333.333 |
+| [Gemma master Doppie Lame V](../oggetti/gemma-master-doppie-lame-v.md) | [Evasione](../abilita/evasione.md) +3, [Peso piuma](../abilita/peso-piuma.md) +1 | [Gemma Peso piuma I](../oggetti/gemma-peso-piuma-i.md) ×5<br>[Gemma Evasione III](../oggetti/gemma-evasione-iii.md) ×5 | 33.333.333 |
+| [Gemma god Doppie Lame](../oggetti/gemma-god-doppie-lame.md) | [Colpo doppio](../abilita/colpo-doppio.md) +3, [Bonus critico](../abilita/bonus-critico.md) +3, [Occhio critico](../abilita/occhio-critico.md) +3, [Status up](../abilita/status-up.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1, [Peso piuma](../abilita/peso-piuma.md) +1, [Instancabile](../abilita/instancabile.md) +3, [Evasione](../abilita/evasione.md) +3, [Stamina su](../abilita/stamina-su.md) +2, [Ripresa](../abilita/ripresa.md) +3 | [Gemma master Doppie Lame I](../oggetti/gemma-master-doppie-lame-i.md) ×1<br>[Gemma master Doppie Lame II](../oggetti/gemma-master-doppie-lame-ii.md) ×1<br>[Gemma master Doppie Lame III](../oggetti/gemma-master-doppie-lame-iii.md) ×1<br>[Gemma master Doppie Lame IV](../oggetti/gemma-master-doppie-lame-iv.md) ×1<br>[Gemma master Doppie Lame V](../oggetti/gemma-master-doppie-lame-v.md) ×1 | 166.666.665 |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

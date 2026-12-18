@@ -70,6 +70,21 @@
 | Gemma Indebolito I | 1 | 120 | Gioiello akito ×4<br>Seltas Regina: Carapace ×28 | 55.900 |
 | Gemma Indebolito II | 2 | 250 | Gioiello scorrisangue ×14<br>Gore Magala: Corno ×50<br>Seregios: Scaglia ×14 | 833.600 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Martello](../oggetti/gemma-god-martello.md) | [Martello](../armi/martello.md) | 2 |
+| [Gemma master Martello III](../oggetti/gemma-master-martello-iii.md) | [Martello](../armi/martello.md) | 2 |
+| [Gemma god Lancia](../oggetti/gemma-god-lancia.md) | [Lancia](../armi/lancia.md) | 2 |
+| [Gemma master Lancia II](../oggetti/gemma-master-lancia-ii.md) | [Lancia](../armi/lancia.md) | 2 |
+| [Gemma god Spadascia](../oggetti/gemma-god-spadascia.md) | [Spadascia](../armi/spadascia.md) | 2 |
+| [Gemma master Spadascia I](../oggetti/gemma-master-spadascia-i.md) | [Spadascia](../armi/spadascia.md) | 2 |
+| [Gemma god Tonfa](../oggetti/gemma-god-tonfa.md) | [Tonfa](../armi/tonfa.md) | 2 |
+| [Gemma master Tonfa III](../oggetti/gemma-master-tonfa-iii.md) | [Tonfa](../armi/tonfa.md) | 2 |
+
 ### Abilità combinate
 
 | Combinata | Livelli dati |

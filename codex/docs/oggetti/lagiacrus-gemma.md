@@ -11,7 +11,7 @@ Materiale **raro** del [Lagiacrus](../mostri/062-lagiacrus.md), il mostro di gra
 ## A cosa serve
 
 - **Armature:** [Set Lagiacrus](../armature/set-lagiacrus.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
-- **Gemme:** [Gemma Essenza del Lagiacrus](gemma-essenza-del-lagiacrus.md) ×9, [Gemma Ripresa III](gemma-ripresa-iii.md) ×161
+- **Gemme:** [Gemma Essenza del Lagiacrus](gemma-essenza-del-lagiacrus.md) ×9, [Gemma Ripresa III](gemma-ripresa-iii.md) ×161, [Gemma Essenza del Lagiacrus II](gemma-essenza-del-lagiacrus-ii.md) ×21
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

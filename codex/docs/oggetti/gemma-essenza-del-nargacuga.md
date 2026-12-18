@@ -10,6 +10,7 @@ Gemma di **[Essenza del Nargacuga](../abilita/essenza-del-nargacuga.md)** +1 (ge
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Essenza del Nargacuga](../abilita/essenza-del-nargacuga.md).
+- Si potenzia in [Gemma Essenza del Nargacuga II](gemma-essenza-del-nargacuga-ii.md).
 
 ## Mercato
 
