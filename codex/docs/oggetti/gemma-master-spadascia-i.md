@@ -1,11 +1,11 @@
 # Gemma master Spadascia I
 
-Gemma **master** di [Spadascia](../armi/spadascia.md): [Attacco perforante](../abilita/attacco-perforante.md) +3, [Indebolito](../abilita/indebolito.md) +2.
+Gemma **master** di [Spadascia](../armi/spadascia.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Attacco perforante III](gemma-attacco-perforante-iii.md) ×5, [Gemma Indebolito II](gemma-indebolito-ii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Attacco forte III](gemma-attacco-forte-iii.md) ×10, [Gemma Adrenalina III](gemma-adrenalina-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

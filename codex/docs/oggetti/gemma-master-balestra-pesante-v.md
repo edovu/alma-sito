@@ -1,11 +1,11 @@
 # Gemma master Balestra pesante V
 
-Gemma **master** di [Balestra pesante](../armi/balestra-pesante.md): [Pazienza](../abilita/pazienza.md) +1, [Lupo solitario](../abilita/lupo-solitario.md) +3.
+Gemma **master** di [Balestra pesante](../armi/balestra-pesante.md): [Sovraccarico](../abilita/sovraccarico.md) +3, [Scherma](../abilita/scherma.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Lupo solitario III](gemma-lupo-solitario-iii.md) ×5, [Gemma Pazienza I](gemma-pazienza-i.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Scherma III](gemma-scherma-iii.md) ×10, [Gemma Sovraccarico III](gemma-sovraccarico-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

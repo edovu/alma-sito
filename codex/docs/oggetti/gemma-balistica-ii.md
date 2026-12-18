@@ -10,7 +10,6 @@ Gemma di **[Balistica](../abilita/balistica.md)** +2. Fascia: base.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **2 punti** di [Balistica](../abilita/balistica.md).
-- Serve per creare le gemme master: [Gemma master Balestra leggera I](gemma-master-balestra-leggera-i.md) (×5), [Gemma master Balestra pesante I](gemma-master-balestra-pesante-i.md) (×5), [Gemma master Arco I](gemma-master-arco-i.md) (×5).
 
 ## Mercato
 

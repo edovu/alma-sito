@@ -1,11 +1,11 @@
 # Gemma master Tonfa III
 
-Gemma **master** di [Tonfa](../armi/tonfa.md): [Attacco perforante](../abilita/attacco-perforante.md) +3, [Indebolito](../abilita/indebolito.md) +2.
+Gemma **master** di [Tonfa](../armi/tonfa.md): [Furia](../abilita/furia.md) +3, [Pazienza](../abilita/pazienza.md) +1.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Attacco perforante III](gemma-attacco-perforante-iii.md) ×5, [Gemma Indebolito II](gemma-indebolito-ii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Pazienza I](gemma-pazienza-i.md) ×10, [Gemma Furia III](gemma-furia-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

@@ -1,11 +1,11 @@
 # Gemma master Lama caricata V
 
-Gemma **master** di [Lama caricata](../armi/lama-caricata.md): [Tutto per tutto](../abilita/tutto-per-tutto.md) +3, [Stamina su](../abilita/stamina-su.md) +2.
+Gemma **master** di [Lama caricata](../armi/lama-caricata.md): [Guardia](../abilita/guardia.md) +3, [Scherma](../abilita/scherma.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Stamina su II](gemma-stamina-su-ii.md) ×5, [Gemma Tutto per tutto III](gemma-tutto-per-tutto-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Scherma III](gemma-scherma-iii.md) ×10, [Gemma Guardia III](gemma-guardia-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

@@ -1,6 +1,6 @@
 # Gemma god Lancia
 
-Gemma **god** di [Lancia](../armi/lancia.md): [Guardia](../abilita/guardia.md) +3, [Occhio critico](../abilita/occhio-critico.md) +3, [Attacco perforante](../abilita/attacco-perforante.md) +3, [Punto debole](../abilita/punto-debole.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Incessante](../abilita/incessante.md) +3, [Indebolito](../abilita/indebolito.md) +2, [Vita su](../abilita/vita-su.md) +3, [Difesa su](../abilita/difesa-su.md) +3, [Stamina su](../abilita/stamina-su.md) +2.
+Gemma **god** di [Lancia](../armi/lancia.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Oscurità](../abilita/oscurita.md) +2, [Scherma](../abilita/scherma.md) +3, [Recupero](../abilita/recupero.md) +3, [Guardia](../abilita/guardia.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
 
 ## Dove si ottiene
 

@@ -10,7 +10,6 @@ Gemma di **[Concentrazione](../abilita/concentrazione.md)** +2. Fascia: medio.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **2 punti** di [Concentrazione](../abilita/concentrazione.md).
-- Serve per creare le gemme master: [Gemma master Spadone I](gemma-master-spadone-i.md) (×5), [Gemma master Martello II](gemma-master-martello-ii.md) (×5), [Gemma master Lama caricata III](gemma-master-lama-caricata-iii.md) (×5), [Gemma master Balestra pesante IV](gemma-master-balestra-pesante-iv.md) (×5), [Gemma master Arco I](gemma-master-arco-i.md) (×5).
 
 ## Mercato
 

@@ -10,7 +10,6 @@ Gemma di **[Difesa su](../abilita/difesa-su.md)** +3. Fascia: base.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Difesa su](../abilita/difesa-su.md).
-- Serve per creare le gemme master: [Gemma master Corno da caccia III](gemma-master-corno-da-caccia-iii.md) (×5), [Gemma master Lancia I](gemma-master-lancia-i.md) (×5), [Gemma master Lama caricata II](gemma-master-lama-caricata-ii.md) (×5), [Gemma master Balestra pesante III](gemma-master-balestra-pesante-iii.md) (×5).
 
 ## Mercato
 

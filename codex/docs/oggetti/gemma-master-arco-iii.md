@@ -1,11 +1,11 @@
 # Gemma master Arco III
 
-Gemma **master** di [Arco](../armi/arco.md): [Punto debole](../abilita/punto-debole.md) +3, [Opportunista](../abilita/opportunista.md) +3.
+Gemma **master** di [Arco](../armi/arco.md): [Furia](../abilita/furia.md) +3, [Pazienza](../abilita/pazienza.md) +1.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Opportunista III](gemma-opportunista-iii.md) ×5, [Gemma Punto debole III](gemma-punto-debole-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Pazienza I](gemma-pazienza-i.md) ×10, [Gemma Furia III](gemma-furia-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

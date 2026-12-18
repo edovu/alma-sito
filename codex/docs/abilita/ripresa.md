@@ -56,19 +56,6 @@
 | Gemma Ripresa II | 2 | 200 | Gioiello scorrisangue ×14<br>Lagiacrus: Artiglio ×50<br>Zinogre: Pelo ×14 | 833.600 |
 | Gemma Ripresa III | 3 | 300 | Gioiello lapislazuli ×35<br>Lagiacrus: Gemma ×161<br>Zinogre: Gemma ×63 | 2.500.000 |
 
-### Gemme master e god
-
-Valgono solo con un'arma della loro classe.
-
-| Gemma | Classe d'arma | Punti |
-|---|---|---|
-| [Gemma god Doppie Lame](../oggetti/gemma-god-doppie-lame.md) | [Duals (Doppie lame)](../armi/duals.md) | 3 |
-| [Gemma master Doppie Lame II](../oggetti/gemma-master-doppie-lame-ii.md) | [Duals (Doppie lame)](../armi/duals.md) | 3 |
-| [Gemma god Falcione](../oggetti/gemma-god-falcione.md) | [Falcione](../armi/falcione.md) | 3 |
-| [Gemma master Falcione IV](../oggetti/gemma-master-falcione-iv.md) | [Falcione](../armi/falcione.md) | 3 |
-| [Gemma god Arco](../oggetti/gemma-god-arco.md) | [Arco](../armi/arco.md) | 3 |
-| [Gemma master Arco IV](../oggetti/gemma-master-arco-iv.md) | [Arco](../armi/arco.md) | 3 |
-
 
 ## Vedi anche
 

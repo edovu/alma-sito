@@ -39,6 +39,23 @@
 | Gemma Allenato I | 1 | 120 | Gioiello akito ×4<br>Monoblos: Guscio ×28 | 42.600 |
 | Gemma Allenato II | 2 | 250 | Gioiello lucedisol ×14<br>Uragaan: Mento ×50<br>Gravios nero: Midollo ×14 | 385.500 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Spadone](../oggetti/gemma-god-spadone.md) | [Spadone](../armi/spadone.md) | 2 |
+| [Gemma master Spadone IV](../oggetti/gemma-master-spadone-iv.md) | [Spadone](../armi/spadone.md) | 2 |
+| [Gemma god Doppie Lame](../oggetti/gemma-god-doppie-lame.md) | [Duals (Doppie lame)](../armi/duals.md) | 2 |
+| [Gemma master Doppie Lame IV](../oggetti/gemma-master-doppie-lame-iv.md) | [Duals (Doppie lame)](../armi/duals.md) | 2 |
+| [Gemma god Martello](../oggetti/gemma-god-martello.md) | [Martello](../armi/martello.md) | 2 |
+| [Gemma master Martello IV](../oggetti/gemma-master-martello-iv.md) | [Martello](../armi/martello.md) | 2 |
+| [Gemma god Lama caricata](../oggetti/gemma-god-lama-caricata.md) | [Lama caricata](../armi/lama-caricata.md) | 2 |
+| [Gemma master Lama caricata IV](../oggetti/gemma-master-lama-caricata-iv.md) | [Lama caricata](../armi/lama-caricata.md) | 2 |
+| [Gemma god Spadascia](../oggetti/gemma-god-spadascia.md) | [Spadascia](../armi/spadascia.md) | 2 |
+| [Gemma master Spadascia IV](../oggetti/gemma-master-spadascia-iv.md) | [Spadascia](../armi/spadascia.md) | 2 |
+
 
 ## Vedi anche
 

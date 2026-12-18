@@ -1,6 +1,6 @@
 # Gemma god Martello
 
-Gemma **god** di [Martello](../armi/martello.md): [Maestro del Ko](../abilita/maestro-del-ko.md) +1, [Concentrazione](../abilita/concentrazione.md) +2, [Punto debole](../abilita/punto-debole.md) +3, [Indebolito](../abilita/indebolito.md) +2, [Carica su](../abilita/carica-su.md) +1, [Attacco forte](../abilita/attacco-forte.md) +3, [Instancabile](../abilita/instancabile.md) +3, [Stamina su](../abilita/stamina-su.md) +2, [Adrenalina](../abilita/adrenalina.md) +3, [Tutto per tutto](../abilita/tutto-per-tutto.md) +3.
+Gemma **god** di [Martello](../armi/martello.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Allenato](../abilita/allenato.md) +2, [Scherma](../abilita/scherma.md) +3, [Fomentare](../abilita/fomentare.md) +2, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
 
 ## Dove si ottiene
 

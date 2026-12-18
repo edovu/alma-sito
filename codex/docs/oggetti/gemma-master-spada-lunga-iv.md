@@ -1,11 +1,11 @@
 # Gemma master Spada Lunga IV
 
-Gemma **master** di [Spada lunga](../armi/spada-lunga.md): [Lupo solitario](../abilita/lupo-solitario.md) +3, [Conversione critica](../abilita/conversione-critica.md) +1.
+Gemma **master** di [Spada lunga](../armi/spada-lunga.md): [Oscurità](../abilita/oscurita.md) +2, [Recupero](../abilita/recupero.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Lupo solitario III](gemma-lupo-solitario-iii.md) ×5, [Gemma Conversione critica I](gemma-conversione-critica-i.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Oscurità II](gemma-oscurita-ii.md) ×10, [Gemma Recupero III](gemma-recupero-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

@@ -61,6 +61,31 @@
 | Gemma Anormalità II | 2 | 250 | Gioiello lucedisol ×14<br>Lunastra: Criniera ×50<br>Ukanlos: Zanna ×14 | 385.500 |
 | Gemma Anormalità III | 3 | 350 | Gioiello lapislazuli ×35<br>Lunastra: Gemma ×161<br>Ukanlos: Gemma ×63 | 3.500.000 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Spada e Scudo](../oggetti/gemma-god-spada-e-scudo.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
+| [Gemma master Spada e Scudo IV](../oggetti/gemma-master-spada-e-scudo-iv.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
+| [Gemma god Doppie Lame](../oggetti/gemma-god-doppie-lame.md) | [Duals (Doppie lame)](../armi/duals.md) | 3 |
+| [Gemma master Doppie Lame V](../oggetti/gemma-master-doppie-lame-v.md) | [Duals (Doppie lame)](../armi/duals.md) | 3 |
+| [Gemma god Corno da caccia](../oggetti/gemma-god-corno-da-caccia.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 3 |
+| [Gemma master Corno da caccia IV](../oggetti/gemma-master-corno-da-caccia-iv.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 3 |
+| [Gemma god Spada Lunga](../oggetti/gemma-god-spada-lunga.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
+| [Gemma master Spada Lunga V](../oggetti/gemma-master-spada-lunga-v.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
+| [Gemma god Falcione](../oggetti/gemma-god-falcione.md) | [Falcione](../armi/falcione.md) | 3 |
+| [Gemma master Falcione IV](../oggetti/gemma-master-falcione-iv.md) | [Falcione](../armi/falcione.md) | 3 |
+| [Gemma god Spadascia](../oggetti/gemma-god-spadascia.md) | [Spadascia](../armi/spadascia.md) | 3 |
+| [Gemma master Spadascia V](../oggetti/gemma-master-spadascia-v.md) | [Spadascia](../armi/spadascia.md) | 3 |
+| [Gemma god Balestra leggera](../oggetti/gemma-god-balestra-leggera.md) | [Balestra leggera](../armi/balestra-leggera.md) | 3 |
+| [Gemma master Balestra leggera IV](../oggetti/gemma-master-balestra-leggera-iv.md) | [Balestra leggera](../armi/balestra-leggera.md) | 3 |
+| [Gemma god Arco](../oggetti/gemma-god-arco.md) | [Arco](../armi/arco.md) | 3 |
+| [Gemma master Arco V](../oggetti/gemma-master-arco-v.md) | [Arco](../armi/arco.md) | 3 |
+| [Gemma god Tonfa](../oggetti/gemma-god-tonfa.md) | [Tonfa](../armi/tonfa.md) | 3 |
+| [Gemma master Tonfa V](../oggetti/gemma-master-tonfa-v.md) | [Tonfa](../armi/tonfa.md) | 3 |
+
 
 ## Vedi anche
 

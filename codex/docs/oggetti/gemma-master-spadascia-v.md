@@ -1,11 +1,11 @@
 # Gemma master Spadascia V
 
-Gemma **master** di [Spadascia](../armi/spadascia.md): [Punto debole](../abilita/punto-debole.md) +3, [Colpo fortunato](../abilita/colpo-fortunato.md) +1.
+Gemma **master** di [Spadascia](../armi/spadascia.md): [Anormalità](../abilita/anormalita.md) +3, [Scherma](../abilita/scherma.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Punto debole III](gemma-punto-debole-iii.md) ×5, [Gemma Colpo fortunato I](gemma-colpo-fortunato-i.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Anormalità III](gemma-anormalita-iii.md) ×10, [Gemma Scherma III](gemma-scherma-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

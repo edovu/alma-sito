@@ -88,21 +88,6 @@
 | Gemma Difesa su II | 2 | 200 | Gioiello scorrisangue ×14<br>Gravios: Carapace ×50<br>Chameleos: Coda ×14 | 833.600 |
 | Gemma Difesa su III | 3 | 300 | Gioiello lapislazuli ×35<br>Gravios: Gemma ×161<br>Chameleos: Gemma ×63 | 2.500.000 |
 
-### Gemme master e god
-
-Valgono solo con un'arma della loro classe.
-
-| Gemma | Classe d'arma | Punti |
-|---|---|---|
-| [Gemma god Corno da caccia](../oggetti/gemma-god-corno-da-caccia.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 3 |
-| [Gemma master Corno da caccia III](../oggetti/gemma-master-corno-da-caccia-iii.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 3 |
-| [Gemma god Lancia](../oggetti/gemma-god-lancia.md) | [Lancia](../armi/lancia.md) | 3 |
-| [Gemma master Lancia I](../oggetti/gemma-master-lancia-i.md) | [Lancia](../armi/lancia.md) | 3 |
-| [Gemma god Lama caricata](../oggetti/gemma-god-lama-caricata.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
-| [Gemma master Lama caricata II](../oggetti/gemma-master-lama-caricata-ii.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
-| [Gemma god Balestra pesante](../oggetti/gemma-god-balestra-pesante.md) | [Balestra pesante](../armi/balestra-pesante.md) | 3 |
-| [Gemma master Balestra pesante III](../oggetti/gemma-master-balestra-pesante-iii.md) | [Balestra pesante](../armi/balestra-pesante.md) | 3 |
-
 ### Abilità combinate
 
 | Combinata | Livelli dati |

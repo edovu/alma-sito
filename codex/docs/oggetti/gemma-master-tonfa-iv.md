@@ -1,11 +1,11 @@
 # Gemma master Tonfa IV
 
-Gemma **master** di [Tonfa](../armi/tonfa.md): [Evasione](../abilita/evasione.md) +3, [Recupero](../abilita/recupero.md) +3.
+Gemma **master** di [Tonfa](../armi/tonfa.md): [Oscurità](../abilita/oscurita.md) +2, [Recupero](../abilita/recupero.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Recupero III](gemma-recupero-iii.md) ×5, [Gemma Evasione III](gemma-evasione-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Oscurità II](gemma-oscurita-ii.md) ×10, [Gemma Recupero III](gemma-recupero-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

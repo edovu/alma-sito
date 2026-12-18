@@ -1,11 +1,11 @@
 # Gemma master Lama caricata III
 
-Gemma **master** di [Lama caricata](../armi/lama-caricata.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Concentrazione](../abilita/concentrazione.md) +2.
+Gemma **master** di [Lama caricata](../armi/lama-caricata.md): [Furia](../abilita/furia.md) +3, [Pazienza](../abilita/pazienza.md) +1.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Concentrazione II](gemma-concentrazione-ii.md) ×5, [Gemma Attacco forte III](gemma-attacco-forte-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Pazienza I](gemma-pazienza-i.md) ×10, [Gemma Furia III](gemma-furia-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

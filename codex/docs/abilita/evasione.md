@@ -79,27 +79,6 @@
 | Gemma Evasione II | 2 | 200 | Gioiello scorrisangue ×14<br>Nargacuga: Pelle ×50<br>Agnaktor: Corazza ×14 | 833.600 |
 | Gemma Evasione III | 3 | 300 | Gioiello lapislazuli ×35<br>Nargacuga: Gemma ×161<br>Agnaktor: Gemma ×63 | 2.500.000 |
 
-### Gemme master e god
-
-Valgono solo con un'arma della loro classe.
-
-| Gemma | Classe d'arma | Punti |
-|---|---|---|
-| [Gemma god Spada e Scudo](../oggetti/gemma-god-spada-e-scudo.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
-| [Gemma master Spada e Scudo II](../oggetti/gemma-master-spada-e-scudo-ii.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
-| [Gemma god Doppie Lame](../oggetti/gemma-god-doppie-lame.md) | [Duals (Doppie lame)](../armi/duals.md) | 3 |
-| [Gemma master Doppie Lame V](../oggetti/gemma-master-doppie-lame-v.md) | [Duals (Doppie lame)](../armi/duals.md) | 3 |
-| [Gemma god Spada Lunga](../oggetti/gemma-god-spada-lunga.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
-| [Gemma master Spada Lunga III](../oggetti/gemma-master-spada-lunga-iii.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
-| [Gemma god Falcione](../oggetti/gemma-god-falcione.md) | [Falcione](../armi/falcione.md) | 3 |
-| [Gemma master Falcione II](../oggetti/gemma-master-falcione-ii.md) | [Falcione](../armi/falcione.md) | 3 |
-| [Gemma god Lancia-fucile](../oggetti/gemma-god-lancia-fucile.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
-| [Gemma master Lancia-fucile III](../oggetti/gemma-master-lancia-fucile-iii.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
-| [Gemma god Balestra leggera](../oggetti/gemma-god-balestra-leggera.md) | [Balestra leggera](../armi/balestra-leggera.md) | 3 |
-| [Gemma master Balestra leggera IV](../oggetti/gemma-master-balestra-leggera-iv.md) | [Balestra leggera](../armi/balestra-leggera.md) | 3 |
-| [Gemma god Tonfa](../oggetti/gemma-god-tonfa.md) | [Tonfa](../armi/tonfa.md) | 3 |
-| [Gemma master Tonfa IV](../oggetti/gemma-master-tonfa-iv.md) | [Tonfa](../armi/tonfa.md) | 3 |
-
 ### Abilità combinate
 
 | Combinata | Livelli dati |

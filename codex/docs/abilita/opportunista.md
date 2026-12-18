@@ -71,17 +71,6 @@
 | Gemma Opportunista II | 2 | 250 | Gioiello scorrisangue ×14<br>Rathalos argentato: Corazza ×50<br>Kushala Daora ruggine: Piastra ×14 | 833.600 |
 | Gemma Opportunista III | 3 | 350 | Gioiello lapislazuli ×35<br>Rathalos argentato: Gemma ×161<br>Kushala Daora ruggine: Gemma ×63 | 3.500.000 |
 
-### Gemme master e god
-
-Valgono solo con un'arma della loro classe.
-
-| Gemma | Classe d'arma | Punti |
-|---|---|---|
-| [Gemma god Spada Lunga](../oggetti/gemma-god-spada-lunga.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
-| [Gemma master Spada Lunga III](../oggetti/gemma-master-spada-lunga-iii.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
-| [Gemma god Arco](../oggetti/gemma-god-arco.md) | [Arco](../armi/arco.md) | 3 |
-| [Gemma master Arco III](../oggetti/gemma-master-arco-iii.md) | [Arco](../armi/arco.md) | 3 |
-
 ### Abilità combinate
 
 | Combinata | Livelli dati |

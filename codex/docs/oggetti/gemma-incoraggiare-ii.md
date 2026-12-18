@@ -10,7 +10,6 @@ Gemma di **[Incoraggiare](../abilita/incoraggiare.md)** +2. Fascia: base.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **2 punti** di [Incoraggiare](../abilita/incoraggiare.md).
-- Serve per creare le gemme master: [Gemma master Corno da caccia I](gemma-master-corno-da-caccia-i.md) (×5).
 
 ## Mercato
 

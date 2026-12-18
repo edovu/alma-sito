@@ -1,11 +1,11 @@
 # Gemma master Balestra leggera I
 
-Gemma **master** di [Balestra leggera](../armi/balestra-leggera.md): [Balistica](../abilita/balistica.md) +2, [Cartucciera](../abilita/cartucciera.md) +2.
+Gemma **master** di [Balestra leggera](../armi/balestra-leggera.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Balistica II](gemma-balistica-ii.md) ×5, [Gemma Cartucciera II](gemma-cartucciera-ii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Attacco forte III](gemma-attacco-forte-iii.md) ×10, [Gemma Adrenalina III](gemma-adrenalina-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

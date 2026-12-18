@@ -35,15 +35,6 @@ Il corno attiva la melodia potenziata (boost) invece di quella normale.
 |---|---|---|---|---|
 | Gemma Maestro d'orchestra I | 1 | 60 | Gioiello suiko ×4<br>Rathian: Scaglia ×17 | 20.200 |
 
-### Gemme master e god
-
-Valgono solo con un'arma della loro classe.
-
-| Gemma | Classe d'arma | Punti |
-|---|---|---|
-| [Gemma god Corno da caccia](../oggetti/gemma-god-corno-da-caccia.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 1 |
-| [Gemma master Corno da caccia I](../oggetti/gemma-master-corno-da-caccia-i.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 1 |
-
 ### Abilità combinate
 
 | Combinata | Livelli dati |

@@ -1,6 +1,6 @@
 # Gemma god Balestra leggera
 
-Gemma **god** di [Balestra leggera](../armi/balestra-leggera.md): [Balistica](../abilita/balistica.md) +2, [Occhio critico](../abilita/occhio-critico.md) +3, [Status up](../abilita/status-up.md) +3, [Punto debole](../abilita/punto-debole.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1, [Peso piuma](../abilita/peso-piuma.md) +1, [Cartucciera](../abilita/cartucciera.md) +2, [Instancabile](../abilita/instancabile.md) +3, [Evasione](../abilita/evasione.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +3.
+Gemma **god** di [Balestra leggera](../armi/balestra-leggera.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Anormalità](../abilita/anormalita.md) +3, [Oscurità](../abilita/oscurita.md) +2, [Scherma](../abilita/scherma.md) +3, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
 
 ## Dove si ottiene
 

@@ -1,11 +1,11 @@
 # Gemma master Balestra leggera V
 
-Gemma **master** di [Balestra leggera](../armi/balestra-leggera.md): [Colpo doppio](../abilita/colpo-doppio.md) +3, [Instancabile](../abilita/instancabile.md) +3.
+Gemma **master** di [Balestra leggera](../armi/balestra-leggera.md): [Oscurità](../abilita/oscurita.md) +2, [Scherma](../abilita/scherma.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Instancabile III](gemma-instancabile-iii.md) ×5, [Gemma Colpo doppio III](gemma-colpo-doppio-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Oscurità II](gemma-oscurita-ii.md) ×10, [Gemma Scherma III](gemma-scherma-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

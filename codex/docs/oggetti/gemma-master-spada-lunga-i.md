@@ -1,11 +1,11 @@
 # Gemma master Spada Lunga I
 
-Gemma **master** di [Spada lunga](../armi/spada-lunga.md): [Occhio critico](../abilita/occhio-critico.md) +3, [Bonus critico](../abilita/bonus-critico.md) +3.
+Gemma **master** di [Spada lunga](../armi/spada-lunga.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Bonus critico III](gemma-bonus-critico-iii.md) ×5, [Gemma Occhio critico III](gemma-occhio-critico-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Attacco forte III](gemma-attacco-forte-iii.md) ×10, [Gemma Adrenalina III](gemma-adrenalina-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

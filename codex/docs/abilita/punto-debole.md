@@ -72,25 +72,6 @@
 | Gemma Punto debole II | 2 | 250 | Gioiello lapislazuli ×14<br>Ukanlos: Zanna ×63<br>Shagaru Magala: Mantello ×21 | 1.188.500 |
 | Gemma Punto debole III | 3 | 350 | Gioiello lapislazuli ×35<br>Ukanlos: Gemma ×161<br>Shagaru Magala: Gemma ×63 | 3.500.000 |
 
-### Gemme master e god
-
-Valgono solo con un'arma della loro classe.
-
-| Gemma | Classe d'arma | Punti |
-|---|---|---|
-| [Gemma god Spadone](../oggetti/gemma-god-spadone.md) | [Spadone](../armi/spadone.md) | 3 |
-| [Gemma master Spadone III](../oggetti/gemma-master-spadone-iii.md) | [Spadone](../armi/spadone.md) | 3 |
-| [Gemma god Martello](../oggetti/gemma-god-martello.md) | [Martello](../armi/martello.md) | 3 |
-| [Gemma master Martello III](../oggetti/gemma-master-martello-iii.md) | [Martello](../armi/martello.md) | 3 |
-| [Gemma god Lancia](../oggetti/gemma-god-lancia.md) | [Lancia](../armi/lancia.md) | 3 |
-| [Gemma master Lancia IV](../oggetti/gemma-master-lancia-iv.md) | [Lancia](../armi/lancia.md) | 3 |
-| [Gemma god Spadascia](../oggetti/gemma-god-spadascia.md) | [Spadascia](../armi/spadascia.md) | 3 |
-| [Gemma master Spadascia V](../oggetti/gemma-master-spadascia-v.md) | [Spadascia](../armi/spadascia.md) | 3 |
-| [Gemma god Balestra leggera](../oggetti/gemma-god-balestra-leggera.md) | [Balestra leggera](../armi/balestra-leggera.md) | 3 |
-| [Gemma master Balestra leggera III](../oggetti/gemma-master-balestra-leggera-iii.md) | [Balestra leggera](../armi/balestra-leggera.md) | 3 |
-| [Gemma god Arco](../oggetti/gemma-god-arco.md) | [Arco](../armi/arco.md) | 3 |
-| [Gemma master Arco III](../oggetti/gemma-master-arco-iii.md) | [Arco](../armi/arco.md) | 3 |
-
 
 ## Vedi anche
 

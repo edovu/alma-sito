@@ -1,11 +1,11 @@
 # Gemma master Balestra pesante II
 
-Gemma **master** di [Balestra pesante](../armi/balestra-pesante.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Attacco perforante](../abilita/attacco-perforante.md) +3.
+Gemma **master** di [Balestra pesante](../armi/balestra-pesante.md): [Lampo](../abilita/lampo.md) +2, [Lupo solitario](../abilita/lupo-solitario.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Attacco perforante III](gemma-attacco-perforante-iii.md) ×5, [Gemma Attacco forte III](gemma-attacco-forte-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Lupo solitario III](gemma-lupo-solitario-iii.md) ×10, [Gemma Lampo II](gemma-lampo-ii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

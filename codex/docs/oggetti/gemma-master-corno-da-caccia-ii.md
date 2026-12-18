@@ -1,11 +1,11 @@
 # Gemma master Corno da caccia II
 
-Gemma **master** di [Corno da caccia](../armi/corno-da-caccia.md): [Amicizia](../abilita/amicizia.md) +3, [Recupero](../abilita/recupero.md) +3.
+Gemma **master** di [Corno da caccia](../armi/corno-da-caccia.md): [Lampo](../abilita/lampo.md) +2, [Lupo solitario](../abilita/lupo-solitario.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Amicizia III](gemma-amicizia-iii.md) ×5, [Gemma Recupero III](gemma-recupero-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Lupo solitario III](gemma-lupo-solitario-iii.md) ×10, [Gemma Lampo II](gemma-lampo-ii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

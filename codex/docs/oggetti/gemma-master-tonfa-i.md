@@ -1,11 +1,11 @@
 # Gemma master Tonfa I
 
-Gemma **master** di [Tonfa](../armi/tonfa.md): [Colpo disarmato](../abilita/colpo-disarmato.md) +3, [Attacco su](../abilita/attacco-su.md) +3.
+Gemma **master** di [Tonfa](../armi/tonfa.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Attacco su III](gemma-attacco-su-iii.md) ×5, [Gemma Colpo disarmato III](gemma-colpo-disarmato-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Attacco forte III](gemma-attacco-forte-iii.md) ×10, [Gemma Adrenalina III](gemma-adrenalina-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

@@ -1,11 +1,11 @@
 # Gemma master Spadone I
 
-Gemma **master** di [Spadone](../armi/spadone.md): [Carica su](../abilita/carica-su.md) +1, [Concentrazione](../abilita/concentrazione.md) +2.
+Gemma **master** di [Spadone](../armi/spadone.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Concentrazione II](gemma-concentrazione-ii.md) ×5, [Gemma Carica su I](gemma-carica-su-i.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Attacco forte III](gemma-attacco-forte-iii.md) ×10, [Gemma Adrenalina III](gemma-adrenalina-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

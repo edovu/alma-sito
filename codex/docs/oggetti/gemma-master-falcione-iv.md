@@ -1,11 +1,11 @@
 # Gemma master Falcione IV
 
-Gemma **master** di [Falcione](../armi/falcione.md): [Instancabile](../abilita/instancabile.md) +3, [Ripresa](../abilita/ripresa.md) +3.
+Gemma **master** di [Falcione](../armi/falcione.md): [Anormalità](../abilita/anormalita.md) +3, [Recupero](../abilita/recupero.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Instancabile III](gemma-instancabile-iii.md) ×5, [Gemma Ripresa III](gemma-ripresa-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Anormalità III](gemma-anormalita-iii.md) ×10, [Gemma Recupero III](gemma-recupero-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

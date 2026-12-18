@@ -10,7 +10,6 @@ Gemma di **[Amicizia](../abilita/amicizia.md)** +3. Fascia: base.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Amicizia](../abilita/amicizia.md).
-- Serve per creare le gemme master: [Gemma master Corno da caccia II](gemma-master-corno-da-caccia-ii.md) (×5).
 
 ## Mercato
 

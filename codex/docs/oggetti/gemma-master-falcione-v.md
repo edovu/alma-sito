@@ -1,11 +1,11 @@
 # Gemma master Falcione V
 
-Gemma **master** di [Falcione](../armi/falcione.md): [Medicina](../abilita/medicina.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
+Gemma **master** di [Falcione](../armi/falcione.md): [Oscurità](../abilita/oscurita.md) +2, [Scherma](../abilita/scherma.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Ricerca dello status I](gemma-ricerca-dello-status-i.md) ×5, [Gemma Medicina III](gemma-medicina-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Oscurità II](gemma-oscurita-ii.md) ×10, [Gemma Scherma III](gemma-scherma-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

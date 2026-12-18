@@ -63,25 +63,6 @@
 | Gemma Stamina su I | 1 | 120 | Gioiello akito ×4<br>Plesioth: Scaglia ×33<br>Plesioth: Pinna ×11 | 128.500 |
 | Gemma Stamina su II | 2 | 250 | Gioiello lapislazuli ×14<br>Kushala Daora ruggine: Piastra ×63<br>Akantor: Mascella ×21 | 1.188.500 |
 
-### Gemme master e god
-
-Valgono solo con un'arma della loro classe.
-
-| Gemma | Classe d'arma | Punti |
-|---|---|---|
-| [Gemma god Spadone](../oggetti/gemma-god-spadone.md) | [Spadone](../armi/spadone.md) | 2 |
-| [Gemma master Spadone IV](../oggetti/gemma-master-spadone-iv.md) | [Spadone](../armi/spadone.md) | 2 |
-| [Gemma god Doppie Lame](../oggetti/gemma-god-doppie-lame.md) | [Duals (Doppie lame)](../armi/duals.md) | 2 |
-| [Gemma master Doppie Lame I](../oggetti/gemma-master-doppie-lame-i.md) | [Duals (Doppie lame)](../armi/duals.md) | 2 |
-| [Gemma god Martello](../oggetti/gemma-god-martello.md) | [Martello](../armi/martello.md) | 2 |
-| [Gemma master Martello IV](../oggetti/gemma-master-martello-iv.md) | [Martello](../armi/martello.md) | 2 |
-| [Gemma god Lancia](../oggetti/gemma-god-lancia.md) | [Lancia](../armi/lancia.md) | 2 |
-| [Gemma master Lancia V](../oggetti/gemma-master-lancia-v.md) | [Lancia](../armi/lancia.md) | 2 |
-| [Gemma god Lama caricata](../oggetti/gemma-god-lama-caricata.md) | [Lama caricata](../armi/lama-caricata.md) | 2 |
-| [Gemma master Lama caricata V](../oggetti/gemma-master-lama-caricata-v.md) | [Lama caricata](../armi/lama-caricata.md) | 2 |
-| [Gemma god Arco](../oggetti/gemma-god-arco.md) | [Arco](../armi/arco.md) | 2 |
-| [Gemma master Arco IV](../oggetti/gemma-master-arco-iv.md) | [Arco](../armi/arco.md) | 2 |
-
 
 ## Vedi anche
 

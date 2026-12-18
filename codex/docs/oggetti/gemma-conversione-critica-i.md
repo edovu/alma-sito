@@ -10,7 +10,6 @@ Gemma di **[Conversione critica](../abilita/conversione-critica.md)** +1. Fascia
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Conversione critica](../abilita/conversione-critica.md).
-- Serve per creare le gemme master: [Gemma master Spada Lunga IV](gemma-master-spada-lunga-iv.md) (×5).
 
 ## Mercato
 

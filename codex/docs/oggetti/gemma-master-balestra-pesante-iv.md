@@ -1,11 +1,11 @@
 # Gemma master Balestra pesante IV
 
-Gemma **master** di [Balestra pesante](../armi/balestra-pesante.md): [Bonus critico](../abilita/bonus-critico.md) +3, [Concentrazione](../abilita/concentrazione.md) +2.
+Gemma **master** di [Balestra pesante](../armi/balestra-pesante.md): [Oscurità](../abilita/oscurita.md) +2, [Recupero](../abilita/recupero.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Concentrazione II](gemma-concentrazione-ii.md) ×5, [Gemma Bonus critico III](gemma-bonus-critico-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Oscurità II](gemma-oscurita-ii.md) ×10, [Gemma Recupero III](gemma-recupero-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

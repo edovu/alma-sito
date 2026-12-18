@@ -74,27 +74,6 @@
 | Gemma Status up II | 2 | 200 | Gioiello scorrisangue ×14<br>Brachydios: Melma ×50<br>Yama Tsukami: Radice ×14 | 833.600 |
 | Gemma Status up III | 3 | 300 | Gioiello lapislazuli ×35<br>Brachydios: Gemma ×161<br>Yama Tsukami: Gemma ×63 | 2.500.000 |
 
-### Gemme master e god
-
-Valgono solo con un'arma della loro classe.
-
-| Gemma | Classe d'arma | Punti |
-|---|---|---|
-| [Gemma god Spada e Scudo](../oggetti/gemma-god-spada-e-scudo.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
-| [Gemma master Spada e Scudo I](../oggetti/gemma-master-spada-e-scudo-i.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
-| [Gemma god Doppie Lame](../oggetti/gemma-god-doppie-lame.md) | [Duals (Doppie lame)](../armi/duals.md) | 3 |
-| [Gemma master Doppie Lame IV](../oggetti/gemma-master-doppie-lame-iv.md) | [Duals (Doppie lame)](../armi/duals.md) | 3 |
-| [Gemma god Falcione](../oggetti/gemma-god-falcione.md) | [Falcione](../armi/falcione.md) | 3 |
-| [Gemma master Falcione I](../oggetti/gemma-master-falcione-i.md) | [Falcione](../armi/falcione.md) | 3 |
-| [Gemma god Lama caricata](../oggetti/gemma-god-lama-caricata.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
-| [Gemma master Lama caricata IV](../oggetti/gemma-master-lama-caricata-iv.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
-| [Gemma god Spadascia](../oggetti/gemma-god-spadascia.md) | [Spadascia](../armi/spadascia.md) | 3 |
-| [Gemma master Spadascia II](../oggetti/gemma-master-spadascia-ii.md) | [Spadascia](../armi/spadascia.md) | 3 |
-| [Gemma god Lancia-fucile](../oggetti/gemma-god-lancia-fucile.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
-| [Gemma master Lancia-fucile IV](../oggetti/gemma-master-lancia-fucile-iv.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
-| [Gemma god Balestra leggera](../oggetti/gemma-god-balestra-leggera.md) | [Balestra leggera](../armi/balestra-leggera.md) | 3 |
-| [Gemma master Balestra leggera II](../oggetti/gemma-master-balestra-leggera-ii.md) | [Balestra leggera](../armi/balestra-leggera.md) | 3 |
-
 ### Abilità combinate
 
 | Combinata | Livelli dati |

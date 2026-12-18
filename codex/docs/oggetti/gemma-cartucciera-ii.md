@@ -10,7 +10,6 @@ Gemma di **[Cartucciera](../abilita/cartucciera.md)** +2. Fascia: base.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **2 punti** di [Cartucciera](../abilita/cartucciera.md).
-- Serve per creare le gemme master: [Gemma master Lancia-fucile I](gemma-master-lancia-fucile-i.md) (×5), [Gemma master Balestra leggera I](gemma-master-balestra-leggera-i.md) (×5).
 
 ## Mercato
 

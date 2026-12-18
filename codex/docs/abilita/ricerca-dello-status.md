@@ -54,25 +54,6 @@
 |---|---|---|---|---|
 | Gemma Ricerca dello status I | 1 | 60 | Gioiello suiko ×4<br>Khezu: Fluido ×17 | 20.200 |
 
-### Gemme master e god
-
-Valgono solo con un'arma della loro classe.
-
-| Gemma | Classe d'arma | Punti |
-|---|---|---|
-| [Gemma god Spada e Scudo](../oggetti/gemma-god-spada-e-scudo.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 1 |
-| [Gemma master Spada e Scudo V](../oggetti/gemma-master-spada-e-scudo-v.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 1 |
-| [Gemma god Doppie Lame](../oggetti/gemma-god-doppie-lame.md) | [Duals (Doppie lame)](../armi/duals.md) | 1 |
-| [Gemma master Doppie Lame IV](../oggetti/gemma-master-doppie-lame-iv.md) | [Duals (Doppie lame)](../armi/duals.md) | 1 |
-| [Gemma god Falcione](../oggetti/gemma-god-falcione.md) | [Falcione](../armi/falcione.md) | 1 |
-| [Gemma master Falcione V](../oggetti/gemma-master-falcione-v.md) | [Falcione](../armi/falcione.md) | 1 |
-| [Gemma god Lama caricata](../oggetti/gemma-god-lama-caricata.md) | [Lama caricata](../armi/lama-caricata.md) | 1 |
-| [Gemma master Lama caricata IV](../oggetti/gemma-master-lama-caricata-iv.md) | [Lama caricata](../armi/lama-caricata.md) | 1 |
-| [Gemma god Lancia-fucile](../oggetti/gemma-god-lancia-fucile.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 1 |
-| [Gemma master Lancia-fucile V](../oggetti/gemma-master-lancia-fucile-v.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 1 |
-| [Gemma god Balestra leggera](../oggetti/gemma-god-balestra-leggera.md) | [Balestra leggera](../armi/balestra-leggera.md) | 1 |
-| [Gemma master Balestra leggera II](../oggetti/gemma-master-balestra-leggera-ii.md) | [Balestra leggera](../armi/balestra-leggera.md) | 1 |
-
 ### Abilità combinate
 
 | Combinata | Livelli dati |

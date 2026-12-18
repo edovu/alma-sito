@@ -46,6 +46,25 @@
 | Gemma Oscurità I | 1 | 120 | Gioiello akito ×4<br>Gore Magala: Scaglia ×28 | 42.600 |
 | Gemma Oscurità II | 2 | 250 | Gioiello lucedisol ×14<br>Shagaru Magala: Mantello ×50<br>Rajang furioso: Pelle ×14 | 385.500 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Lancia](../oggetti/gemma-god-lancia.md) | [Lancia](../armi/lancia.md) | 2 |
+| [Gemma master Lancia IV](../oggetti/gemma-master-lancia-iv.md) | [Lancia](../armi/lancia.md) | 2 |
+| [Gemma god Spada Lunga](../oggetti/gemma-god-spada-lunga.md) | [Spada lunga](../armi/spada-lunga.md) | 2 |
+| [Gemma master Spada Lunga IV](../oggetti/gemma-master-spada-lunga-iv.md) | [Spada lunga](../armi/spada-lunga.md) | 2 |
+| [Gemma god Falcione](../oggetti/gemma-god-falcione.md) | [Falcione](../armi/falcione.md) | 2 |
+| [Gemma master Falcione V](../oggetti/gemma-master-falcione-v.md) | [Falcione](../armi/falcione.md) | 2 |
+| [Gemma god Balestra leggera](../oggetti/gemma-god-balestra-leggera.md) | [Balestra leggera](../armi/balestra-leggera.md) | 2 |
+| [Gemma master Balestra leggera V](../oggetti/gemma-master-balestra-leggera-v.md) | [Balestra leggera](../armi/balestra-leggera.md) | 2 |
+| [Gemma god Balestra pesante](../oggetti/gemma-god-balestra-pesante.md) | [Balestra pesante](../armi/balestra-pesante.md) | 2 |
+| [Gemma master Balestra pesante IV](../oggetti/gemma-master-balestra-pesante-iv.md) | [Balestra pesante](../armi/balestra-pesante.md) | 2 |
+| [Gemma god Tonfa](../oggetti/gemma-god-tonfa.md) | [Tonfa](../armi/tonfa.md) | 2 |
+| [Gemma master Tonfa IV](../oggetti/gemma-master-tonfa-iv.md) | [Tonfa](../armi/tonfa.md) | 2 |
+
 
 ## Vedi anche
 

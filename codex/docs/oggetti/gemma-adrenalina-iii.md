@@ -10,7 +10,7 @@ Gemma di **[Adrenalina](../abilita/adrenalina.md)** +3. Fascia: medio.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Adrenalina](../abilita/adrenalina.md).
-- Serve per creare le gemme master: [Gemma master Martello V](gemma-master-martello-v.md) (×5), [Gemma master Tonfa V](gemma-master-tonfa-v.md) (×5).
+- Serve per creare le gemme master: [Gemma master Spadone I](gemma-master-spadone-i.md) (×10), [Gemma master Spada e Scudo I](gemma-master-spada-e-scudo-i.md) (×10), [Gemma master Doppie Lame I](gemma-master-doppie-lame-i.md) (×10), [Gemma master Martello I](gemma-master-martello-i.md) (×10), [Gemma master Corno da caccia I](gemma-master-corno-da-caccia-i.md) (×10), [Gemma master Lancia I](gemma-master-lancia-i.md) (×10), [Gemma master Spada Lunga I](gemma-master-spada-lunga-i.md) (×10), [Gemma master Falcione I](gemma-master-falcione-i.md) (×10), [Gemma master Lama caricata I](gemma-master-lama-caricata-i.md) (×10), [Gemma master Spadascia I](gemma-master-spadascia-i.md) (×10), [Gemma master Lancia-fucile I](gemma-master-lancia-fucile-i.md) (×10), [Gemma master Balestra leggera I](gemma-master-balestra-leggera-i.md) (×10), [Gemma master Balestra pesante I](gemma-master-balestra-pesante-i.md) (×10), [Gemma master Arco I](gemma-master-arco-i.md) (×10), [Gemma master Tonfa I](gemma-master-tonfa-i.md) (×10).
 
 ## Mercato
 

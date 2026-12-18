@@ -1,6 +1,6 @@
 # Gemma god Spada e Scudo
 
-Gemma **god** di [Spada e scudo](../armi/spada-e-scudo.md): [Medicina](../abilita/medicina.md) +3, [Occhio critico](../abilita/occhio-critico.md) +3, [Attacco su](../abilita/attacco-su.md) +3, [Status up](../abilita/status-up.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1, [Scherma](../abilita/scherma.md) +3, [Recupero](../abilita/recupero.md) +3, [Evasione](../abilita/evasione.md) +3, [Guardia](../abilita/guardia.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +3.
+Gemma **god** di [Spada e scudo](../armi/spada-e-scudo.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Anormalità](../abilita/anormalita.md) +3, [Scherma](../abilita/scherma.md) +3, [Recupero](../abilita/recupero.md) +3, [Guardia](../abilita/guardia.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
 
 ## Dove si ottiene
 

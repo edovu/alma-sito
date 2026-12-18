@@ -1,11 +1,11 @@
 # Gemma master Lancia I
 
-Gemma **master** di [Lancia](../armi/lancia.md): [Guardia](../abilita/guardia.md) +3, [Difesa su](../abilita/difesa-su.md) +3.
+Gemma **master** di [Lancia](../armi/lancia.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Difesa su III](gemma-difesa-su-iii.md) ×5, [Gemma Guardia III](gemma-guardia-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Attacco forte III](gemma-attacco-forte-iii.md) ×10, [Gemma Adrenalina III](gemma-adrenalina-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

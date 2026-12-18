@@ -1,11 +1,11 @@
 # Gemma master Lancia-fucile I
 
-Gemma **master** di [Lancia-fucile](../armi/lancia-fucile.md): [Artiglieria](../abilita/artiglieria.md) +3, [Cartucciera](../abilita/cartucciera.md) +2.
+Gemma **master** di [Lancia-fucile](../armi/lancia-fucile.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Artiglieria III](gemma-artiglieria-iii.md) ×5, [Gemma Cartucciera II](gemma-cartucciera-ii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Attacco forte III](gemma-attacco-forte-iii.md) ×10, [Gemma Adrenalina III](gemma-adrenalina-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

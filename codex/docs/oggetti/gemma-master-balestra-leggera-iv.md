@@ -1,11 +1,11 @@
 # Gemma master Balestra leggera IV
 
-Gemma **master** di [Balestra leggera](../armi/balestra-leggera.md): [Evasione](../abilita/evasione.md) +3, [Peso piuma](../abilita/peso-piuma.md) +1.
+Gemma **master** di [Balestra leggera](../armi/balestra-leggera.md): [Anormalità](../abilita/anormalita.md) +3, [Recupero](../abilita/recupero.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Peso piuma I](gemma-peso-piuma-i.md) ×5, [Gemma Evasione III](gemma-evasione-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Anormalità III](gemma-anormalita-iii.md) ×10, [Gemma Recupero III](gemma-recupero-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

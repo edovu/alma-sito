@@ -1,11 +1,11 @@
 # Gemma master Lancia-fucile V
 
-Gemma **master** di [Lancia-fucile](../armi/lancia-fucile.md): [Ricerca dello status](../abilita/ricerca-dello-status.md) +1, [Colpo doppio](../abilita/colpo-doppio.md) +3.
+Gemma **master** di [Lancia-fucile](../armi/lancia-fucile.md): [Guardia](../abilita/guardia.md) +3, [Scherma](../abilita/scherma.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Ricerca dello status I](gemma-ricerca-dello-status-i.md) ×5, [Gemma Colpo doppio III](gemma-colpo-doppio-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Scherma III](gemma-scherma-iii.md) ×10, [Gemma Guardia III](gemma-guardia-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

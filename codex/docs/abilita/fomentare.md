@@ -40,6 +40,17 @@
 | Gemma Fomentare I | 1 | 120 | Gioiello akito ×4<br>Qurupeco: Piuma ×28 | 42.600 |
 | Gemma Fomentare II | 2 | 250 | Gioiello lucedisol ×14<br>Gobul: Esca ×50<br>Tigrex: Zanna ×14 | 385.500 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Martello](../oggetti/gemma-god-martello.md) | [Martello](../armi/martello.md) | 2 |
+| [Gemma master Martello V](../oggetti/gemma-master-martello-v.md) | [Martello](../armi/martello.md) | 2 |
+| [Gemma god Corno da caccia](../oggetti/gemma-god-corno-da-caccia.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 2 |
+| [Gemma master Corno da caccia V](../oggetti/gemma-master-corno-da-caccia-v.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 2 |
+
 
 ## Vedi anche
 

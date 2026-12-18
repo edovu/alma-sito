@@ -1,11 +1,11 @@
 # Gemma master Lancia-fucile IV
 
-Gemma **master** di [Lancia-fucile](../armi/lancia-fucile.md): [Status up](../abilita/status-up.md) +3, [Medicina](../abilita/medicina.md) +3.
+Gemma **master** di [Lancia-fucile](../armi/lancia-fucile.md): [Sovraccarico](../abilita/sovraccarico.md) +3, [Recupero](../abilita/recupero.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Status up III](gemma-status-up-iii.md) ×5, [Gemma Medicina III](gemma-medicina-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Sovraccarico III](gemma-sovraccarico-iii.md) ×10, [Gemma Recupero III](gemma-recupero-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

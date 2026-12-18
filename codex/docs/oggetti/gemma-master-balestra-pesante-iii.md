@@ -1,11 +1,11 @@
 # Gemma master Balestra pesante III
 
-Gemma **master** di [Balestra pesante](../armi/balestra-pesante.md): [Guardia](../abilita/guardia.md) +3, [Difesa su](../abilita/difesa-su.md) +3.
+Gemma **master** di [Balestra pesante](../armi/balestra-pesante.md): [Furia](../abilita/furia.md) +3, [Pazienza](../abilita/pazienza.md) +1.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Difesa su III](gemma-difesa-su-iii.md) ×5, [Gemma Guardia III](gemma-guardia-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Pazienza I](gemma-pazienza-i.md) ×10, [Gemma Furia III](gemma-furia-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

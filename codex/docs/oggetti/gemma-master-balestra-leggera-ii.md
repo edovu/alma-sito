@@ -1,11 +1,11 @@
 # Gemma master Balestra leggera II
 
-Gemma **master** di [Balestra leggera](../armi/balestra-leggera.md): [Status up](../abilita/status-up.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
+Gemma **master** di [Balestra leggera](../armi/balestra-leggera.md): [Lampo](../abilita/lampo.md) +2, [Lupo solitario](../abilita/lupo-solitario.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Status up III](gemma-status-up-iii.md) ×5, [Gemma Ricerca dello status I](gemma-ricerca-dello-status-i.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Lupo solitario III](gemma-lupo-solitario-iii.md) ×10, [Gemma Lampo II](gemma-lampo-ii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

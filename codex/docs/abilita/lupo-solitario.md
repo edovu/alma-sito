@@ -77,12 +77,36 @@ Valgono solo con un'arma della loro classe.
 
 | Gemma | Classe d'arma | Punti |
 |---|---|---|
+| [Gemma god Spadone](../oggetti/gemma-god-spadone.md) | [Spadone](../armi/spadone.md) | 3 |
+| [Gemma master Spadone II](../oggetti/gemma-master-spadone-ii.md) | [Spadone](../armi/spadone.md) | 3 |
+| [Gemma god Spada e Scudo](../oggetti/gemma-god-spada-e-scudo.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
+| [Gemma master Spada e Scudo II](../oggetti/gemma-master-spada-e-scudo-ii.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
+| [Gemma god Doppie Lame](../oggetti/gemma-god-doppie-lame.md) | [Duals (Doppie lame)](../armi/duals.md) | 3 |
+| [Gemma master Doppie Lame II](../oggetti/gemma-master-doppie-lame-ii.md) | [Duals (Doppie lame)](../armi/duals.md) | 3 |
+| [Gemma god Martello](../oggetti/gemma-god-martello.md) | [Martello](../armi/martello.md) | 3 |
+| [Gemma master Martello II](../oggetti/gemma-master-martello-ii.md) | [Martello](../armi/martello.md) | 3 |
+| [Gemma god Corno da caccia](../oggetti/gemma-god-corno-da-caccia.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 3 |
+| [Gemma master Corno da caccia II](../oggetti/gemma-master-corno-da-caccia-ii.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 3 |
+| [Gemma god Lancia](../oggetti/gemma-god-lancia.md) | [Lancia](../armi/lancia.md) | 3 |
+| [Gemma master Lancia II](../oggetti/gemma-master-lancia-ii.md) | [Lancia](../armi/lancia.md) | 3 |
 | [Gemma god Spada Lunga](../oggetti/gemma-god-spada-lunga.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
-| [Gemma master Spada Lunga IV](../oggetti/gemma-master-spada-lunga-iv.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
+| [Gemma master Spada Lunga II](../oggetti/gemma-master-spada-lunga-ii.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
+| [Gemma god Falcione](../oggetti/gemma-god-falcione.md) | [Falcione](../armi/falcione.md) | 3 |
+| [Gemma master Falcione II](../oggetti/gemma-master-falcione-ii.md) | [Falcione](../armi/falcione.md) | 3 |
+| [Gemma god Lama caricata](../oggetti/gemma-god-lama-caricata.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
+| [Gemma master Lama caricata II](../oggetti/gemma-master-lama-caricata-ii.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
+| [Gemma god Spadascia](../oggetti/gemma-god-spadascia.md) | [Spadascia](../armi/spadascia.md) | 3 |
+| [Gemma master Spadascia II](../oggetti/gemma-master-spadascia-ii.md) | [Spadascia](../armi/spadascia.md) | 3 |
+| [Gemma god Lancia-fucile](../oggetti/gemma-god-lancia-fucile.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
+| [Gemma master Lancia-fucile II](../oggetti/gemma-master-lancia-fucile-ii.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
+| [Gemma god Balestra leggera](../oggetti/gemma-god-balestra-leggera.md) | [Balestra leggera](../armi/balestra-leggera.md) | 3 |
+| [Gemma master Balestra leggera II](../oggetti/gemma-master-balestra-leggera-ii.md) | [Balestra leggera](../armi/balestra-leggera.md) | 3 |
 | [Gemma god Balestra pesante](../oggetti/gemma-god-balestra-pesante.md) | [Balestra pesante](../armi/balestra-pesante.md) | 3 |
-| [Gemma master Balestra pesante V](../oggetti/gemma-master-balestra-pesante-v.md) | [Balestra pesante](../armi/balestra-pesante.md) | 3 |
+| [Gemma master Balestra pesante II](../oggetti/gemma-master-balestra-pesante-ii.md) | [Balestra pesante](../armi/balestra-pesante.md) | 3 |
 | [Gemma god Arco](../oggetti/gemma-god-arco.md) | [Arco](../armi/arco.md) | 3 |
-| [Gemma master Arco V](../oggetti/gemma-master-arco-v.md) | [Arco](../armi/arco.md) | 3 |
+| [Gemma master Arco II](../oggetti/gemma-master-arco-ii.md) | [Arco](../armi/arco.md) | 3 |
+| [Gemma god Tonfa](../oggetti/gemma-god-tonfa.md) | [Tonfa](../armi/tonfa.md) | 3 |
+| [Gemma master Tonfa II](../oggetti/gemma-master-tonfa-ii.md) | [Tonfa](../armi/tonfa.md) | 3 |
 
 
 ## Vedi anche

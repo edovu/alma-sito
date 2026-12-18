@@ -1,11 +1,11 @@
 # Gemma master Doppie Lame V
 
-Gemma **master** di [Duals (Doppie lame)](../armi/duals.md): [Evasione](../abilita/evasione.md) +3, [Peso piuma](../abilita/peso-piuma.md) +1.
+Gemma **master** di [Duals (Doppie lame)](../armi/duals.md): [Anormalità](../abilita/anormalita.md) +3, [Scherma](../abilita/scherma.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Peso piuma I](gemma-peso-piuma-i.md) ×5, [Gemma Evasione III](gemma-evasione-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Anormalità III](gemma-anormalita-iii.md) ×10, [Gemma Scherma III](gemma-scherma-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

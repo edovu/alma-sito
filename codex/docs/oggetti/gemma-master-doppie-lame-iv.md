@@ -1,11 +1,11 @@
 # Gemma master Doppie Lame IV
 
-Gemma **master** di [Duals (Doppie lame)](../armi/duals.md): [Status up](../abilita/status-up.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
+Gemma **master** di [Duals (Doppie lame)](../armi/duals.md): [Allenato](../abilita/allenato.md) +2, [Recupero](../abilita/recupero.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Status up III](gemma-status-up-iii.md) ×5, [Gemma Ricerca dello status I](gemma-ricerca-dello-status-i.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Allenato II](gemma-allenato-ii.md) ×10, [Gemma Recupero III](gemma-recupero-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

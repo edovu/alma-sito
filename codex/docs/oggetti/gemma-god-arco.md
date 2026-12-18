@@ -1,6 +1,6 @@
 # Gemma god Arco
 
-Gemma **god** di [Arco](../armi/arco.md): [Balistica](../abilita/balistica.md) +2, [Concentrazione](../abilita/concentrazione.md) +2, [Bonus critico](../abilita/bonus-critico.md) +3, [Occhio critico](../abilita/occhio-critico.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Opportunista](../abilita/opportunista.md) +3, [Punto debole](../abilita/punto-debole.md) +3, [Stamina su](../abilita/stamina-su.md) +2, [Ripresa](../abilita/ripresa.md) +3, [Tutto per tutto](../abilita/tutto-per-tutto.md) +3.
+Gemma **god** di [Arco](../armi/arco.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Anormalità](../abilita/anormalita.md) +3, [Scherma](../abilita/scherma.md) +3, [Sovraccarico](../abilita/sovraccarico.md) +3, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
 
 ## Dove si ottiene
 

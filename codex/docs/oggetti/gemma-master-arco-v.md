@@ -1,11 +1,11 @@
 # Gemma master Arco V
 
-Gemma **master** di [Arco](../armi/arco.md): [Tutto per tutto](../abilita/tutto-per-tutto.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3.
+Gemma **master** di [Arco](../armi/arco.md): [Anormalità](../abilita/anormalita.md) +3, [Scherma](../abilita/scherma.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Lupo solitario III](gemma-lupo-solitario-iii.md) ×5, [Gemma Tutto per tutto III](gemma-tutto-per-tutto-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Anormalità III](gemma-anormalita-iii.md) ×10, [Gemma Scherma III](gemma-scherma-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

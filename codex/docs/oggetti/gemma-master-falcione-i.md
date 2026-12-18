@@ -1,11 +1,11 @@
 # Gemma master Falcione I
 
-Gemma **master** di [Falcione](../armi/falcione.md): [Colpo doppio](../abilita/colpo-doppio.md) +3, [Status up](../abilita/status-up.md) +3.
+Gemma **master** di [Falcione](../armi/falcione.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Status up III](gemma-status-up-iii.md) ×5, [Gemma Colpo doppio III](gemma-colpo-doppio-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Attacco forte III](gemma-attacco-forte-iii.md) ×10, [Gemma Adrenalina III](gemma-adrenalina-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

@@ -1,11 +1,11 @@
 # Gemma master Lancia III
 
-Gemma **master** di [Lancia](../armi/lancia.md): [Pazienza](../abilita/pazienza.md) +1, [Vita su](../abilita/vita-su.md) +3.
+Gemma **master** di [Lancia](../armi/lancia.md): [Furia](../abilita/furia.md) +3, [Pazienza](../abilita/pazienza.md) +1.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Pazienza I](gemma-pazienza-i.md) ×5, [Gemma Vita su III](gemma-vita-su-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Pazienza I](gemma-pazienza-i.md) ×10, [Gemma Furia III](gemma-furia-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

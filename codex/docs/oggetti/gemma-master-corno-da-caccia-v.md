@@ -1,11 +1,11 @@
 # Gemma master Corno da caccia V
 
-Gemma **master** di [Corno da caccia](../armi/corno-da-caccia.md): [Maestro del Ko](../abilita/maestro-del-ko.md) +1, [Instancabile](../abilita/instancabile.md) +3.
+Gemma **master** di [Corno da caccia](../armi/corno-da-caccia.md): [Fomentare](../abilita/fomentare.md) +2, [Scherma](../abilita/scherma.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Maestro del Ko I](gemma-maestro-del-ko-i.md) ×5, [Gemma Instancabile III](gemma-instancabile-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Scherma III](gemma-scherma-iii.md) ×10, [Gemma Fomentare II](gemma-fomentare-ii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

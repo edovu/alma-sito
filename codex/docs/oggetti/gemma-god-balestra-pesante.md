@@ -1,6 +1,6 @@
 # Gemma god Balestra pesante
 
-Gemma **god** di [Balestra pesante](../armi/balestra-pesante.md): [Balistica](../abilita/balistica.md) +2, [Concentrazione](../abilita/concentrazione.md) +2, [Bonus critico](../abilita/bonus-critico.md) +3, [Attacco perforante](../abilita/attacco-perforante.md) +3, [Artiglieria](../abilita/artiglieria.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Attacco forte](../abilita/attacco-forte.md) +3, [Difesa su](../abilita/difesa-su.md) +3, [Guardia](../abilita/guardia.md) +3.
+Gemma **god** di [Balestra pesante](../armi/balestra-pesante.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Oscurità](../abilita/oscurita.md) +2, [Scherma](../abilita/scherma.md) +3, [Sovraccarico](../abilita/sovraccarico.md) +3, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
 
 ## Dove si ottiene
 

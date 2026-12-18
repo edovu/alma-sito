@@ -10,7 +10,6 @@ Gemma di **[Opportunista](../abilita/opportunista.md)** +3. Fascia: medio.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Opportunista](../abilita/opportunista.md).
-- Serve per creare le gemme master: [Gemma master Spada Lunga III](gemma-master-spada-lunga-iii.md) (×5), [Gemma master Arco III](gemma-master-arco-iii.md) (×5).
 
 ## Mercato
 

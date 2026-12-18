@@ -1,11 +1,11 @@
 # Gemma master Spadascia III
 
-Gemma **master** di [Spadascia](../armi/spadascia.md): [Attacco su](../abilita/attacco-su.md) +3, [Bonus critico](../abilita/bonus-critico.md) +3.
+Gemma **master** di [Spadascia](../armi/spadascia.md): [Furia](../abilita/furia.md) +3, [Pazienza](../abilita/pazienza.md) +1.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Bonus critico III](gemma-bonus-critico-iii.md) ×5, [Gemma Attacco su III](gemma-attacco-su-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Pazienza I](gemma-pazienza-i.md) ×10, [Gemma Furia III](gemma-furia-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

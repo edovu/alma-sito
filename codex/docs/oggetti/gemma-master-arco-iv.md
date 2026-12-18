@@ -1,11 +1,11 @@
 # Gemma master Arco IV
 
-Gemma **master** di [Arco](../armi/arco.md): [Stamina su](../abilita/stamina-su.md) +2, [Ripresa](../abilita/ripresa.md) +3.
+Gemma **master** di [Arco](../armi/arco.md): [Sovraccarico](../abilita/sovraccarico.md) +3, [Recupero](../abilita/recupero.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Stamina su II](gemma-stamina-su-ii.md) ×5, [Gemma Ripresa III](gemma-ripresa-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Sovraccarico III](gemma-sovraccarico-iii.md) ×10, [Gemma Recupero III](gemma-recupero-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

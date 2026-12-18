@@ -77,29 +77,6 @@
 | Gemma Instancabile II | 2 | 200 | Gioiello scorrisangue ×14<br>Barioth: Zanna ×50<br>Diablos: Coda ×14 | 833.600 |
 | Gemma Instancabile III | 3 | 300 | Gioiello lapislazuli ×35<br>Barioth: Gemma ×161<br>Diablos: Gemma ×63 | 2.500.000 |
 
-### Gemme master e god
-
-Valgono solo con un'arma della loro classe.
-
-| Gemma | Classe d'arma | Punti |
-|---|---|---|
-| [Gemma god Spadone](../oggetti/gemma-god-spadone.md) | [Spadone](../armi/spadone.md) | 3 |
-| [Gemma master Spadone IV](../oggetti/gemma-master-spadone-iv.md) | [Spadone](../armi/spadone.md) | 3 |
-| [Gemma god Doppie Lame](../oggetti/gemma-god-doppie-lame.md) | [Duals (Doppie lame)](../armi/duals.md) | 3 |
-| [Gemma master Doppie Lame II](../oggetti/gemma-master-doppie-lame-ii.md) | [Duals (Doppie lame)](../armi/duals.md) | 3 |
-| [Gemma god Martello](../oggetti/gemma-god-martello.md) | [Martello](../armi/martello.md) | 3 |
-| [Gemma master Martello IV](../oggetti/gemma-master-martello-iv.md) | [Martello](../armi/martello.md) | 3 |
-| [Gemma god Corno da caccia](../oggetti/gemma-god-corno-da-caccia.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 3 |
-| [Gemma master Corno da caccia V](../oggetti/gemma-master-corno-da-caccia-v.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 3 |
-| [Gemma god Falcione](../oggetti/gemma-god-falcione.md) | [Falcione](../armi/falcione.md) | 3 |
-| [Gemma master Falcione IV](../oggetti/gemma-master-falcione-iv.md) | [Falcione](../armi/falcione.md) | 3 |
-| [Gemma god Spadascia](../oggetti/gemma-god-spadascia.md) | [Spadascia](../armi/spadascia.md) | 3 |
-| [Gemma master Spadascia IV](../oggetti/gemma-master-spadascia-iv.md) | [Spadascia](../armi/spadascia.md) | 3 |
-| [Gemma god Balestra leggera](../oggetti/gemma-god-balestra-leggera.md) | [Balestra leggera](../armi/balestra-leggera.md) | 3 |
-| [Gemma master Balestra leggera V](../oggetti/gemma-master-balestra-leggera-v.md) | [Balestra leggera](../armi/balestra-leggera.md) | 3 |
-| [Gemma god Tonfa](../oggetti/gemma-god-tonfa.md) | [Tonfa](../armi/tonfa.md) | 3 |
-| [Gemma master Tonfa V](../oggetti/gemma-master-tonfa-v.md) | [Tonfa](../armi/tonfa.md) | 3 |
-
 
 ## Vedi anche
 

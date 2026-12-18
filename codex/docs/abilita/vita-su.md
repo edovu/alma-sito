@@ -91,19 +91,6 @@
 | Gemma Vita su II | 2 | 200 | Gioiello scorrisangue ×14<br>Gammoth: Zanna ×50<br>Astalos: Membrana ×14 | 833.600 |
 | Gemma Vita su III | 3 | 300 | Gioiello lapislazuli ×35<br>Gammoth: Gemma ×161<br>Astalos: Gemma ×63 | 2.500.000 |
 
-### Gemme master e god
-
-Valgono solo con un'arma della loro classe.
-
-| Gemma | Classe d'arma | Punti |
-|---|---|---|
-| [Gemma god Spadone](../oggetti/gemma-god-spadone.md) | [Spadone](../armi/spadone.md) | 3 |
-| [Gemma master Spadone V](../oggetti/gemma-master-spadone-v.md) | [Spadone](../armi/spadone.md) | 3 |
-| [Gemma god Corno da caccia](../oggetti/gemma-god-corno-da-caccia.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 3 |
-| [Gemma master Corno da caccia III](../oggetti/gemma-master-corno-da-caccia-iii.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 3 |
-| [Gemma god Lancia](../oggetti/gemma-god-lancia.md) | [Lancia](../armi/lancia.md) | 3 |
-| [Gemma master Lancia III](../oggetti/gemma-master-lancia-iii.md) | [Lancia](../armi/lancia.md) | 3 |
-
 ### Abilità combinate
 
 | Combinata | Livelli dati |

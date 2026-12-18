@@ -10,7 +10,6 @@ Gemma di **[Attacco perforante](../abilita/attacco-perforante.md)** +3. Fascia: 
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Attacco perforante](../abilita/attacco-perforante.md).
-- Serve per creare le gemme master: [Gemma master Lancia II](gemma-master-lancia-ii.md) (×5), [Gemma master Spadascia I](gemma-master-spadascia-i.md) (×5), [Gemma master Balestra pesante II](gemma-master-balestra-pesante-ii.md) (×5), [Gemma master Tonfa III](gemma-master-tonfa-iii.md) (×5).
 
 ## Mercato
 

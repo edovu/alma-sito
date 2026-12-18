@@ -102,25 +102,6 @@
 | Gemma Attacco su II | 2 | 250 | Gioiello lapislazuli ×14<br>Deviljho: Zanna ×63<br>Amatsu: Pleura ×21 | 1.188.500 |
 | Gemma Attacco su III | 3 | 350 | Gioiello lapislazuli ×35<br>Deviljho: Gemma ×161<br>Amatsu: Gemma ×63 | 3.500.000 |
 
-### Gemme master e god
-
-Valgono solo con un'arma della loro classe.
-
-| Gemma | Classe d'arma | Punti |
-|---|---|---|
-| [Gemma god Spada e Scudo](../oggetti/gemma-god-spada-e-scudo.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
-| [Gemma master Spada e Scudo III](../oggetti/gemma-master-spada-e-scudo-iii.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
-| [Gemma god Corno da caccia](../oggetti/gemma-god-corno-da-caccia.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 3 |
-| [Gemma master Corno da caccia IV](../oggetti/gemma-master-corno-da-caccia-iv.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 3 |
-| [Gemma god Spada Lunga](../oggetti/gemma-god-spada-lunga.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
-| [Gemma master Spada Lunga II](../oggetti/gemma-master-spada-lunga-ii.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
-| [Gemma god Falcione](../oggetti/gemma-god-falcione.md) | [Falcione](../armi/falcione.md) | 3 |
-| [Gemma master Falcione III](../oggetti/gemma-master-falcione-iii.md) | [Falcione](../armi/falcione.md) | 3 |
-| [Gemma god Spadascia](../oggetti/gemma-god-spadascia.md) | [Spadascia](../armi/spadascia.md) | 3 |
-| [Gemma master Spadascia III](../oggetti/gemma-master-spadascia-iii.md) | [Spadascia](../armi/spadascia.md) | 3 |
-| [Gemma god Tonfa](../oggetti/gemma-god-tonfa.md) | [Tonfa](../armi/tonfa.md) | 3 |
-| [Gemma master Tonfa I](../oggetti/gemma-master-tonfa-i.md) | [Tonfa](../armi/tonfa.md) | 3 |
-
 ### Abilità combinate
 
 | Combinata | Livelli dati |

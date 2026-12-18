@@ -1,11 +1,11 @@
 # Gemma master Corno da caccia I
 
-Gemma **master** di [Corno da caccia](../armi/corno-da-caccia.md): [Incoraggiare](../abilita/incoraggiare.md) +2, [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) +1.
+Gemma **master** di [Corno da caccia](../armi/corno-da-caccia.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Maestro d'orchestra I](gemma-maestro-d-orchestra-i.md) ×5, [Gemma Incoraggiare II](gemma-incoraggiare-ii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Attacco forte III](gemma-attacco-forte-iii.md) ×10, [Gemma Adrenalina III](gemma-adrenalina-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

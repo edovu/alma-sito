@@ -10,7 +10,6 @@ Gemma di **[Stamina su](../abilita/stamina-su.md)** +2. Fascia: alto.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **2 punti** di [Stamina su](../abilita/stamina-su.md).
-- Serve per creare le gemme master: [Gemma master Spadone IV](gemma-master-spadone-iv.md) (×5), [Gemma master Doppie Lame I](gemma-master-doppie-lame-i.md) (×5), [Gemma master Martello IV](gemma-master-martello-iv.md) (×5), [Gemma master Lancia V](gemma-master-lancia-v.md) (×5), [Gemma master Lama caricata V](gemma-master-lama-caricata-v.md) (×5), [Gemma master Arco IV](gemma-master-arco-iv.md) (×5).
 
 ## Mercato
 

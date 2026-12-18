@@ -37,19 +37,6 @@
 |---|---|---|---|---|
 | Gemma Peso piuma I | 1 | 60 | Gioiello suiko ×4<br>Hypnocatrice: Becco ×17 | 20.200 |
 
-### Gemme master e god
-
-Valgono solo con un'arma della loro classe.
-
-| Gemma | Classe d'arma | Punti |
-|---|---|---|
-| [Gemma god Doppie Lame](../oggetti/gemma-god-doppie-lame.md) | [Duals (Doppie lame)](../armi/duals.md) | 1 |
-| [Gemma master Doppie Lame V](../oggetti/gemma-master-doppie-lame-v.md) | [Duals (Doppie lame)](../armi/duals.md) | 1 |
-| [Gemma god Falcione](../oggetti/gemma-god-falcione.md) | [Falcione](../armi/falcione.md) | 1 |
-| [Gemma master Falcione II](../oggetti/gemma-master-falcione-ii.md) | [Falcione](../armi/falcione.md) | 1 |
-| [Gemma god Balestra leggera](../oggetti/gemma-god-balestra-leggera.md) | [Balestra leggera](../armi/balestra-leggera.md) | 1 |
-| [Gemma master Balestra leggera IV](../oggetti/gemma-master-balestra-leggera-iv.md) | [Balestra leggera](../armi/balestra-leggera.md) | 1 |
-
 
 ## Vedi anche
 

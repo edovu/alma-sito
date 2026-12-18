@@ -1,11 +1,11 @@
 # Gemma master Arco II
 
-Gemma **master** di [Arco](../armi/arco.md): [Occhio critico](../abilita/occhio-critico.md) +3, [Bonus critico](../abilita/bonus-critico.md) +3.
+Gemma **master** di [Arco](../armi/arco.md): [Lampo](../abilita/lampo.md) +2, [Lupo solitario](../abilita/lupo-solitario.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Bonus critico III](gemma-bonus-critico-iii.md) ×5, [Gemma Occhio critico III](gemma-occhio-critico-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Lupo solitario III](gemma-lupo-solitario-iii.md) ×10, [Gemma Lampo II](gemma-lampo-ii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

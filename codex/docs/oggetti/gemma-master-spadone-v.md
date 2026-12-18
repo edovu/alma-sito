@@ -1,11 +1,11 @@
 # Gemma master Spadone V
 
-Gemma **master** di [Spadone](../armi/spadone.md): [Vita su](../abilita/vita-su.md) +3, [Guardia](../abilita/guardia.md) +3.
+Gemma **master** di [Spadone](../armi/spadone.md): [Guardia](../abilita/guardia.md) +3, [Scherma](../abilita/scherma.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Vita su III](gemma-vita-su-iii.md) ×5, [Gemma Guardia III](gemma-guardia-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Scherma III](gemma-scherma-iii.md) ×10, [Gemma Guardia III](gemma-guardia-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

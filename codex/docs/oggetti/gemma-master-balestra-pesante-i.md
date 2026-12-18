@@ -1,11 +1,11 @@
 # Gemma master Balestra pesante I
 
-Gemma **master** di [Balestra pesante](../armi/balestra-pesante.md): [Balistica](../abilita/balistica.md) +2, [Artiglieria](../abilita/artiglieria.md) +3.
+Gemma **master** di [Balestra pesante](../armi/balestra-pesante.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Artiglieria III](gemma-artiglieria-iii.md) ×5, [Gemma Balistica II](gemma-balistica-ii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Attacco forte III](gemma-attacco-forte-iii.md) ×10, [Gemma Adrenalina III](gemma-adrenalina-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

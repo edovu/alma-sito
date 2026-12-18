@@ -1,6 +1,6 @@
 # Gemma god Corno da caccia
 
-Gemma **god** di [Corno da caccia](../armi/corno-da-caccia.md): [Incoraggiare](../abilita/incoraggiare.md) +2, [Attacco su](../abilita/attacco-su.md) +3, [Maestro del Ko](../abilita/maestro-del-ko.md) +1, [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) +1, [Amicizia](../abilita/amicizia.md) +3, [Medicina](../abilita/medicina.md) +3, [Vita su](../abilita/vita-su.md) +3, [Difesa su](../abilita/difesa-su.md) +3, [Instancabile](../abilita/instancabile.md) +3, [Recupero](../abilita/recupero.md) +3.
+Gemma **god** di [Corno da caccia](../armi/corno-da-caccia.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Anormalità](../abilita/anormalita.md) +3, [Scherma](../abilita/scherma.md) +3, [Fomentare](../abilita/fomentare.md) +2, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
 
 ## Dove si ottiene
 

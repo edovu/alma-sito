@@ -1,11 +1,11 @@
 # Gemma master Spada e Scudo III
 
-Gemma **master** di [Spada e scudo](../armi/spada-e-scudo.md): [Attacco su](../abilita/attacco-su.md) +3, [Scherma](../abilita/scherma.md) +3.
+Gemma **master** di [Spada e scudo](../armi/spada-e-scudo.md): [Furia](../abilita/furia.md) +3, [Pazienza](../abilita/pazienza.md) +1.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Attacco su III](gemma-attacco-su-iii.md) ×5, [Gemma Scherma III](gemma-scherma-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Pazienza I](gemma-pazienza-i.md) ×10, [Gemma Furia III](gemma-furia-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

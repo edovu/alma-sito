@@ -65,19 +65,6 @@ Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che
 | Gemma Tutto per tutto II | 2 | 250 | Gioiello lapislazuli ×14<br>Amatsu: Pleura ×63<br>Rathalos argentato: Corazza ×21 | 1.188.500 |
 | Gemma Tutto per tutto III | 3 | 350 | Gioiello lapislazuli ×35<br>Amatsu: Gemma ×161<br>Rathalos argentato: Gemma ×63 | 3.500.000 |
 
-### Gemme master e god
-
-Valgono solo con un'arma della loro classe.
-
-| Gemma | Classe d'arma | Punti |
-|---|---|---|
-| [Gemma god Martello](../oggetti/gemma-god-martello.md) | [Martello](../armi/martello.md) | 3 |
-| [Gemma master Martello V](../oggetti/gemma-master-martello-v.md) | [Martello](../armi/martello.md) | 3 |
-| [Gemma god Lama caricata](../oggetti/gemma-god-lama-caricata.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
-| [Gemma master Lama caricata V](../oggetti/gemma-master-lama-caricata-v.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
-| [Gemma god Arco](../oggetti/gemma-god-arco.md) | [Arco](../armi/arco.md) | 3 |
-| [Gemma master Arco V](../oggetti/gemma-master-arco-v.md) | [Arco](../armi/arco.md) | 3 |
-
 
 ## Vedi anche
 

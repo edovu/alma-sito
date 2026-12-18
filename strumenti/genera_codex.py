@@ -801,7 +801,7 @@ for c in sorted(classi):
     _mg = sorted([g for g in MG if MG_CLASSE[g["id"]] == c], key=lambda g: (g["fascia"] == "god", g["id"]))
     if _mg:
         p += ["", "## Gemme master e god", "",
-              f"Dal livello 400. Valgono **solo con un'arma {classi[c]}**; le master si creano con 5 gemme per ciascuna delle loro abilità, la god con le 5 master. Non si vendono.", "",
+              f"Dal livello 400. Valgono **solo con un'arma {classi[c]}**; le master si creano con 10 gemme per ciascuna delle loro abilità, la god con le 5 master. Non si vendono.", "",
               table(["Gemma", "Abilità", "Gemme richieste", "Zenny"],
                     [(glink(g["id"]), mg_abilita(g), "<br>".join(mg_ricetta(g)), num(g["prezzo"])) for g in _mg])]
     write(f"armi/{CSLUG[c]}.md", "\n".join(p))
@@ -1147,7 +1147,7 @@ FASCE = [("base", "Fascia base", "le gemme più semplici: la I dal livello 60, l
          ("essenza II", "Gemme essenza II", "dal livello 350, potenziando la gemma essenza; danno +1 livello dell'essenza, fino al suo massimo, solo se l'essenza è già attiva con i pezzi indossati. "
           "Non esistono per le essenze che hanno già il massimo a 1"),
          ("master", "Gemme master", "dal livello 400; per ogni classe d'arma 5 gemme con 2 abilità ciascuna; valgono solo con un'arma della loro classe; "
-          "si creano con 5 gemme per ciascuna delle loro abilità e non si vendono"),
+          "si creano con 10 gemme per ciascuna delle loro abilità e non si vendono"),
          ("god", "Gemme god", "dal livello 400; una per classe d'arma, con tutte e 10 le abilità delle sue master; vale solo con un'arma della sua classe; "
           "si crea con le 5 master della classe e non si vende")]
 

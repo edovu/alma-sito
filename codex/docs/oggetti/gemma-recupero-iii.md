@@ -10,7 +10,7 @@ Gemma di **[Recupero](../abilita/recupero.md)** +3. Fascia: base.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Recupero](../abilita/recupero.md).
-- Serve per creare le gemme master: [Gemma master Spada e Scudo V](gemma-master-spada-e-scudo-v.md) (×5), [Gemma master Corno da caccia II](gemma-master-corno-da-caccia-ii.md) (×5), [Gemma master Tonfa IV](gemma-master-tonfa-iv.md) (×5).
+- Serve per creare le gemme master: [Gemma master Spadone IV](gemma-master-spadone-iv.md) (×10), [Gemma master Spada e Scudo IV](gemma-master-spada-e-scudo-iv.md) (×10), [Gemma master Doppie Lame IV](gemma-master-doppie-lame-iv.md) (×10), [Gemma master Martello IV](gemma-master-martello-iv.md) (×10), [Gemma master Corno da caccia IV](gemma-master-corno-da-caccia-iv.md) (×10), [Gemma master Lancia IV](gemma-master-lancia-iv.md) (×10), [Gemma master Spada Lunga IV](gemma-master-spada-lunga-iv.md) (×10), [Gemma master Falcione IV](gemma-master-falcione-iv.md) (×10), [Gemma master Lama caricata IV](gemma-master-lama-caricata-iv.md) (×10), [Gemma master Spadascia IV](gemma-master-spadascia-iv.md) (×10), [Gemma master Lancia-fucile IV](gemma-master-lancia-fucile-iv.md) (×10), [Gemma master Balestra leggera IV](gemma-master-balestra-leggera-iv.md) (×10), [Gemma master Balestra pesante IV](gemma-master-balestra-pesante-iv.md) (×10), [Gemma master Arco IV](gemma-master-arco-iv.md) (×10), [Gemma master Tonfa IV](gemma-master-tonfa-iv.md) (×10).
 
 ## Mercato
 

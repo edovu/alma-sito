@@ -1,11 +1,11 @@
 # Gemma master Spada e Scudo IV
 
-Gemma **master** di [Spada e scudo](../armi/spada-e-scudo.md): [Occhio critico](../abilita/occhio-critico.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +3.
+Gemma **master** di [Spada e scudo](../armi/spada-e-scudo.md): [Anormalità](../abilita/anormalita.md) +3, [Recupero](../abilita/recupero.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Occhio critico III](gemma-occhio-critico-iii.md) ×5, [Gemma Colpo doppio III](gemma-colpo-doppio-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Anormalità III](gemma-anormalita-iii.md) ×10, [Gemma Recupero III](gemma-recupero-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

@@ -10,7 +10,7 @@ Gemma di **[Scherma](../abilita/scherma.md)** +3. Fascia: medio.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Scherma](../abilita/scherma.md).
-- Serve per creare le gemme master: [Gemma master Spada e Scudo III](gemma-master-spada-e-scudo-iii.md) (×5), [Gemma master Spada Lunga II](gemma-master-spada-lunga-ii.md) (×5), [Gemma master Lancia-fucile II](gemma-master-lancia-fucile-ii.md) (×5).
+- Serve per creare le gemme master: [Gemma master Spadone V](gemma-master-spadone-v.md) (×10), [Gemma master Spada e Scudo V](gemma-master-spada-e-scudo-v.md) (×10), [Gemma master Doppie Lame V](gemma-master-doppie-lame-v.md) (×10), [Gemma master Martello V](gemma-master-martello-v.md) (×10), [Gemma master Corno da caccia V](gemma-master-corno-da-caccia-v.md) (×10), [Gemma master Lancia V](gemma-master-lancia-v.md) (×10), [Gemma master Spada Lunga V](gemma-master-spada-lunga-v.md) (×10), [Gemma master Falcione V](gemma-master-falcione-v.md) (×10), [Gemma master Lama caricata V](gemma-master-lama-caricata-v.md) (×10), [Gemma master Spadascia V](gemma-master-spadascia-v.md) (×10), [Gemma master Lancia-fucile V](gemma-master-lancia-fucile-v.md) (×10), [Gemma master Balestra leggera V](gemma-master-balestra-leggera-v.md) (×10), [Gemma master Balestra pesante V](gemma-master-balestra-pesante-v.md) (×10), [Gemma master Arco V](gemma-master-arco-v.md) (×10), [Gemma master Tonfa V](gemma-master-tonfa-v.md) (×10).
 
 ## Mercato
 

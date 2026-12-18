@@ -16,8 +16,9 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 - Nuove gemme: **Compensazione**, **Tenacia**, **Benedizione**, **Evasione assoluta** (I / II / III), essenze di **Avidità**, **Saggezza** e **Fortuna**
 - **Gemme delle essenze II** (livello 350): **+1 livello** dell'essenza (la I vale un pezzo del set), solo se i pezzi la attivano già
-- **Gemme master e god** (livello 400): per ogni classe d'arma 5 master da 2 abilità e una god con tutte e 10; valgono solo con un'arma della loro classe
-- Le master si creano con 5 gemme per ciascuna delle loro abilità, la god con le sue 5 master; non si vendono al Market
+- **Gemme master e god** (livello 400): per ogni classe d'arma 5 master da 2 abilità e una god con tutte le loro abilità; valgono solo con un'arma della loro classe
+- Master I, II e III uguali per tutte le armi: **Attacco Forte + Adrenalina**, **Lampo + Lupo solitario**, **Furia + Pazienza**; la IV e la V cambiano con l'arma (Allenato, Oscurità, Anormalità, Guardia, Fomentare o Sovraccarico, con Recupero o Scherma)
+- Le master si creano con 10 gemme per ciascuna delle loro abilità, la god con le sue 5 master; non si vendono al Market
 
 ### Menu
 

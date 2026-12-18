@@ -38,17 +38,6 @@ Il tiro del critico è Lucky.
 |---|---|---|---|---|
 | Gemma Colpo fortunato I | 1 | 120 | Gioiello akito ×4<br>Kirin: Criniera ×33<br>Kirin: Pelliccia ×11 | 128.500 |
 
-### Gemme master e god
-
-Valgono solo con un'arma della loro classe.
-
-| Gemma | Classe d'arma | Punti |
-|---|---|---|
-| [Gemma god Spada Lunga](../oggetti/gemma-god-spada-lunga.md) | [Spada lunga](../armi/spada-lunga.md) | 1 |
-| [Gemma master Spada Lunga V](../oggetti/gemma-master-spada-lunga-v.md) | [Spada lunga](../armi/spada-lunga.md) | 1 |
-| [Gemma god Spadascia](../oggetti/gemma-god-spadascia.md) | [Spadascia](../armi/spadascia.md) | 1 |
-| [Gemma master Spadascia V](../oggetti/gemma-master-spadascia-v.md) | [Spadascia](../armi/spadascia.md) | 1 |
-
 
 ## Vedi anche
 

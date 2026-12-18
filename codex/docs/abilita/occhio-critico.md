@@ -94,29 +94,6 @@
 | Gemma Occhio critico II | 2 | 250 | Gioiello lapislazuli ×14<br>Lunastra: Criniera ×63<br>Ukanlos: Zanna ×21 | 1.188.500 |
 | Gemma Occhio critico III | 3 | 350 | Gioiello lapislazuli ×35<br>Lunastra: Gemma ×161<br>Ukanlos: Gemma ×63 | 3.500.000 |
 
-### Gemme master e god
-
-Valgono solo con un'arma della loro classe.
-
-| Gemma | Classe d'arma | Punti |
-|---|---|---|
-| [Gemma god Spadone](../oggetti/gemma-god-spadone.md) | [Spadone](../armi/spadone.md) | 3 |
-| [Gemma master Spadone III](../oggetti/gemma-master-spadone-iii.md) | [Spadone](../armi/spadone.md) | 3 |
-| [Gemma god Spada e Scudo](../oggetti/gemma-god-spada-e-scudo.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
-| [Gemma master Spada e Scudo IV](../oggetti/gemma-master-spada-e-scudo-iv.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
-| [Gemma god Doppie Lame](../oggetti/gemma-god-doppie-lame.md) | [Duals (Doppie lame)](../armi/duals.md) | 3 |
-| [Gemma master Doppie Lame III](../oggetti/gemma-master-doppie-lame-iii.md) | [Duals (Doppie lame)](../armi/duals.md) | 3 |
-| [Gemma god Lancia](../oggetti/gemma-god-lancia.md) | [Lancia](../armi/lancia.md) | 3 |
-| [Gemma master Lancia IV](../oggetti/gemma-master-lancia-iv.md) | [Lancia](../armi/lancia.md) | 3 |
-| [Gemma god Spada Lunga](../oggetti/gemma-god-spada-lunga.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
-| [Gemma master Spada Lunga I](../oggetti/gemma-master-spada-lunga-i.md) | [Spada lunga](../armi/spada-lunga.md) | 3 |
-| [Gemma god Falcione](../oggetti/gemma-god-falcione.md) | [Falcione](../armi/falcione.md) | 3 |
-| [Gemma master Falcione III](../oggetti/gemma-master-falcione-iii.md) | [Falcione](../armi/falcione.md) | 3 |
-| [Gemma god Balestra leggera](../oggetti/gemma-god-balestra-leggera.md) | [Balestra leggera](../armi/balestra-leggera.md) | 3 |
-| [Gemma master Balestra leggera III](../oggetti/gemma-master-balestra-leggera-iii.md) | [Balestra leggera](../armi/balestra-leggera.md) | 3 |
-| [Gemma god Arco](../oggetti/gemma-god-arco.md) | [Arco](../armi/arco.md) | 3 |
-| [Gemma master Arco II](../oggetti/gemma-master-arco-ii.md) | [Arco](../armi/arco.md) | 3 |
-
 ### Abilità combinate
 
 | Combinata | Livelli dati |

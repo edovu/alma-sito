@@ -10,7 +10,6 @@ Gemma di **[Incessante](../abilita/incessante.md)** +3. Fascia: medio.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Incessante](../abilita/incessante.md).
-- Serve per creare le gemme master: [Gemma master Lancia V](gemma-master-lancia-v.md) (×5), [Gemma master Spada Lunga V](gemma-master-spada-lunga-v.md) (×5), [Gemma master Spadascia IV](gemma-master-spadascia-iv.md) (×5), [Gemma master Tonfa II](gemma-master-tonfa-ii.md) (×5).
 
 ## Mercato
 

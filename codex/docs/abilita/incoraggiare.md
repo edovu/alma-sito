@@ -39,15 +39,6 @@
 | Gemma Incoraggiare I | 1 | 60 | Gioiello suiko ×4<br>Seltas: Carapace ×17 | 20.200 |
 | Gemma Incoraggiare II | 2 | 200 | Gioiello scorrisangue ×14<br>Najarala: Scaglia ×50<br>Rathian rosa: Punta ×14 | 833.600 |
 
-### Gemme master e god
-
-Valgono solo con un'arma della loro classe.
-
-| Gemma | Classe d'arma | Punti |
-|---|---|---|
-| [Gemma god Corno da caccia](../oggetti/gemma-god-corno-da-caccia.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 2 |
-| [Gemma master Corno da caccia I](../oggetti/gemma-master-corno-da-caccia-i.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 2 |
-
 ### Abilità combinate
 
 | Combinata | Livelli dati |

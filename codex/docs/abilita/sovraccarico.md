@@ -44,6 +44,19 @@
 | Gemma Sovraccarico II | 2 | 250 | Gioiello lucedisol ×14<br>Shen Gaoren: Corazza ×50<br>Fatalis: Occhio ×14 | 385.500 |
 | Gemma Sovraccarico III | 3 | 350 | Gioiello lapislazuli ×35<br>Shen Gaoren: Gemma ×161<br>Fatalis: Gemma ×63 | 3.500.000 |
 
+### Gemme master e god
+
+Valgono solo con un'arma della loro classe.
+
+| Gemma | Classe d'arma | Punti |
+|---|---|---|
+| [Gemma god Lancia-fucile](../oggetti/gemma-god-lancia-fucile.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
+| [Gemma master Lancia-fucile IV](../oggetti/gemma-master-lancia-fucile-iv.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
+| [Gemma god Balestra pesante](../oggetti/gemma-god-balestra-pesante.md) | [Balestra pesante](../armi/balestra-pesante.md) | 3 |
+| [Gemma master Balestra pesante V](../oggetti/gemma-master-balestra-pesante-v.md) | [Balestra pesante](../armi/balestra-pesante.md) | 3 |
+| [Gemma god Arco](../oggetti/gemma-god-arco.md) | [Arco](../armi/arco.md) | 3 |
+| [Gemma master Arco IV](../oggetti/gemma-master-arco-iv.md) | [Arco](../armi/arco.md) | 3 |
+
 
 ## Vedi anche
 

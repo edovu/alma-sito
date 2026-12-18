@@ -68,23 +68,6 @@
 | Gemma Medicina II | 2 | 200 | Gioiello scorrisangue ×14<br>Chameleos: Coda ×50<br>Khezu rosso: Pelle ×14 | 833.600 |
 | Gemma Medicina III | 3 | 300 | Gioiello lapislazuli ×35<br>Chameleos: Gemma ×161<br>Khezu rosso: Gemma ×63 | 2.500.000 |
 
-### Gemme master e god
-
-Valgono solo con un'arma della loro classe.
-
-| Gemma | Classe d'arma | Punti |
-|---|---|---|
-| [Gemma god Spada e Scudo](../oggetti/gemma-god-spada-e-scudo.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
-| [Gemma master Spada e Scudo I](../oggetti/gemma-master-spada-e-scudo-i.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
-| [Gemma god Corno da caccia](../oggetti/gemma-god-corno-da-caccia.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 3 |
-| [Gemma master Corno da caccia IV](../oggetti/gemma-master-corno-da-caccia-iv.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 3 |
-| [Gemma god Falcione](../oggetti/gemma-god-falcione.md) | [Falcione](../armi/falcione.md) | 3 |
-| [Gemma master Falcione V](../oggetti/gemma-master-falcione-v.md) | [Falcione](../armi/falcione.md) | 3 |
-| [Gemma god Spadascia](../oggetti/gemma-god-spadascia.md) | [Spadascia](../armi/spadascia.md) | 3 |
-| [Gemma master Spadascia II](../oggetti/gemma-master-spadascia-ii.md) | [Spadascia](../armi/spadascia.md) | 3 |
-| [Gemma god Lancia-fucile](../oggetti/gemma-god-lancia-fucile.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
-| [Gemma master Lancia-fucile IV](../oggetti/gemma-master-lancia-fucile-iv.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
-
 ### Abilità combinate
 
 | Combinata | Livelli dati |

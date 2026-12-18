@@ -1,11 +1,11 @@
 # Gemma master Martello V
 
-Gemma **master** di [Martello](../armi/martello.md): [Tutto per tutto](../abilita/tutto-per-tutto.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
+Gemma **master** di [Martello](../armi/martello.md): [Fomentare](../abilita/fomentare.md) +2, [Scherma](../abilita/scherma.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Adrenalina III](gemma-adrenalina-iii.md) ×5, [Gemma Tutto per tutto III](gemma-tutto-per-tutto-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Scherma III](gemma-scherma-iii.md) ×10, [Gemma Fomentare II](gemma-fomentare-ii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

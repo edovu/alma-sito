@@ -1,11 +1,11 @@
 # Gemma master Doppie Lame I
 
-Gemma **master** di [Duals (Doppie lame)](../armi/duals.md): [Colpo doppio](../abilita/colpo-doppio.md) +3, [Stamina su](../abilita/stamina-su.md) +2.
+Gemma **master** di [Duals (Doppie lame)](../armi/duals.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Colpo doppio III](gemma-colpo-doppio-iii.md) ×5, [Gemma Stamina su II](gemma-stamina-su-ii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Attacco forte III](gemma-attacco-forte-iii.md) ×10, [Gemma Adrenalina III](gemma-adrenalina-iii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

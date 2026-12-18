@@ -1,11 +1,11 @@
 # Gemma master Doppie Lame II
 
-Gemma **master** di [Duals (Doppie lame)](../armi/duals.md): [Instancabile](../abilita/instancabile.md) +3, [Ripresa](../abilita/ripresa.md) +3.
+Gemma **master** di [Duals (Doppie lame)](../armi/duals.md): [Lampo](../abilita/lampo.md) +2, [Lupo solitario](../abilita/lupo-solitario.md) +3.
 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** (Crea gemma → Master e god) dal livello **400**.
-- Costo: [Gemma Instancabile III](gemma-instancabile-iii.md) ×5, [Gemma Ripresa III](gemma-ripresa-iii.md) ×5; 33.333.333 zenny.
+- Costo: [Gemma Lupo solitario III](gemma-lupo-solitario-iii.md) ×10, [Gemma Lampo II](gemma-lampo-ii.md) ×10; 33.333.333 zenny.
 
 ## A cosa serve
 

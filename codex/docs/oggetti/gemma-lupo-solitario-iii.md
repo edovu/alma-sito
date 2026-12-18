@@ -10,7 +10,7 @@ Gemma di **[Lupo solitario](../abilita/lupo-solitario.md)** +3. Fascia: base.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Lupo solitario](../abilita/lupo-solitario.md).
-- Serve per creare le gemme master: [Gemma master Spada Lunga IV](gemma-master-spada-lunga-iv.md) (×5), [Gemma master Balestra pesante V](gemma-master-balestra-pesante-v.md) (×5), [Gemma master Arco V](gemma-master-arco-v.md) (×5).
+- Serve per creare le gemme master: [Gemma master Spadone II](gemma-master-spadone-ii.md) (×10), [Gemma master Spada e Scudo II](gemma-master-spada-e-scudo-ii.md) (×10), [Gemma master Doppie Lame II](gemma-master-doppie-lame-ii.md) (×10), [Gemma master Martello II](gemma-master-martello-ii.md) (×10), [Gemma master Corno da caccia II](gemma-master-corno-da-caccia-ii.md) (×10), [Gemma master Lancia II](gemma-master-lancia-ii.md) (×10), [Gemma master Spada Lunga II](gemma-master-spada-lunga-ii.md) (×10), [Gemma master Falcione II](gemma-master-falcione-ii.md) (×10), [Gemma master Lama caricata II](gemma-master-lama-caricata-ii.md) (×10), [Gemma master Spadascia II](gemma-master-spadascia-ii.md) (×10), [Gemma master Lancia-fucile II](gemma-master-lancia-fucile-ii.md) (×10), [Gemma master Balestra leggera II](gemma-master-balestra-leggera-ii.md) (×10), [Gemma master Balestra pesante II](gemma-master-balestra-pesante-ii.md) (×10), [Gemma master Arco II](gemma-master-arco-ii.md) (×10), [Gemma master Tonfa II](gemma-master-tonfa-ii.md) (×10).
 
 ## Mercato
 

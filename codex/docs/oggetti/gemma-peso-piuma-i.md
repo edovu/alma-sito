@@ -10,7 +10,6 @@ Gemma di **[Peso piuma](../abilita/peso-piuma.md)** +1. Fascia: base.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Peso piuma](../abilita/peso-piuma.md).
-- Serve per creare le gemme master: [Gemma master Doppie Lame V](gemma-master-doppie-lame-v.md) (×5), [Gemma master Falcione II](gemma-master-falcione-ii.md) (×5), [Gemma master Balestra leggera IV](gemma-master-balestra-leggera-iv.md) (×5).
 
 ## Mercato
 

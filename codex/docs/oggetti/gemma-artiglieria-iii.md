@@ -10,7 +10,6 @@ Gemma di **[Artiglieria](../abilita/artiglieria.md)** +3. Fascia: base.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Artiglieria](../abilita/artiglieria.md).
-- Serve per creare le gemme master: [Gemma master Lama caricata I](gemma-master-lama-caricata-i.md) (×5), [Gemma master Lancia-fucile I](gemma-master-lancia-fucile-i.md) (×5), [Gemma master Balestra pesante I](gemma-master-balestra-pesante-i.md) (×5).
 
 ## Mercato
 

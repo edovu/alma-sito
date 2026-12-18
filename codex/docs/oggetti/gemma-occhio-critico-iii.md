@@ -10,7 +10,6 @@ Gemma di **[Occhio critico](../abilita/occhio-critico.md)** +3. Fascia: alto.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Occhio critico](../abilita/occhio-critico.md).
-- Serve per creare le gemme master: [Gemma master Spadone III](gemma-master-spadone-iii.md) (×5), [Gemma master Spada e Scudo IV](gemma-master-spada-e-scudo-iv.md) (×5), [Gemma master Doppie Lame III](gemma-master-doppie-lame-iii.md) (×5), [Gemma master Lancia IV](gemma-master-lancia-iv.md) (×5), [Gemma master Spada Lunga I](gemma-master-spada-lunga-i.md) (×5), [Gemma master Falcione III](gemma-master-falcione-iii.md) (×5), [Gemma master Balestra leggera III](gemma-master-balestra-leggera-iii.md) (×5), [Gemma master Arco II](gemma-master-arco-ii.md) (×5).
 
 ## Mercato
 
