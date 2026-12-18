@@ -40,16 +40,16 @@
 | Gemma Fomentare I | 1 | 120 | Gioiello akito ×4<br>Qurupeco: Piuma ×28 | 42.600 |
 | Gemma Fomentare II | 2 | 250 | Gioiello lucedisol ×14<br>Gobul: Esca ×50<br>Tigrex: Zanna ×14 | 385.500 |
 
-### Gemme master e god
+### Gemme Maestro e Dio
 
 Valgono solo con un'arma della loro classe.
 
 | Gemma | Classe d'arma | Punti |
 |---|---|---|
-| [Gemma god Martello](../oggetti/gemma-god-martello.md) | [Martello](../armi/martello.md) | 2 |
-| [Gemma master Martello V](../oggetti/gemma-master-martello-v.md) | [Martello](../armi/martello.md) | 2 |
-| [Gemma god Corno da caccia](../oggetti/gemma-god-corno-da-caccia.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 2 |
-| [Gemma master Corno da caccia V](../oggetti/gemma-master-corno-da-caccia-v.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 2 |
+| [Gemma Dio del Martello](../oggetti/gemma-dio-del-martello.md) | [Martello](../armi/martello.md) | 2 |
+| [Gemma Maestro del Martello V](../oggetti/gemma-maestro-del-martello-v.md) | [Martello](../armi/martello.md) | 2 |
+| [Gemma Dio del Corno da caccia](../oggetti/gemma-dio-del-corno-da-caccia.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 2 |
+| [Gemma Maestro del Corno da caccia V](../oggetti/gemma-maestro-del-corno-da-caccia-v.md) | [Corno da caccia](../armi/corno-da-caccia.md) | 2 |
 
 
 ## Vedi anche

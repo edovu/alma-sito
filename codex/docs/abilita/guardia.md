@@ -78,22 +78,22 @@
 | Gemma Guardia II | 2 | 200 | Gioiello scorrisangue ×14<br>Uragaan: Mento ×50<br>Gravios nero: Midollo ×14 | 833.600 |
 | Gemma Guardia III | 3 | 300 | Gioiello lapislazuli ×35<br>Uragaan: Gemma ×161<br>Gravios nero: Gemma ×63 | 2.500.000 |
 
-### Gemme master e god
+### Gemme Maestro e Dio
 
 Valgono solo con un'arma della loro classe.
 
 | Gemma | Classe d'arma | Punti |
 |---|---|---|
-| [Gemma god Spadone](../oggetti/gemma-god-spadone.md) | [Spadone](../armi/spadone.md) | 3 |
-| [Gemma master Spadone V](../oggetti/gemma-master-spadone-v.md) | [Spadone](../armi/spadone.md) | 3 |
-| [Gemma god Spada e Scudo](../oggetti/gemma-god-spada-e-scudo.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
-| [Gemma master Spada e Scudo V](../oggetti/gemma-master-spada-e-scudo-v.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
-| [Gemma god Lancia](../oggetti/gemma-god-lancia.md) | [Lancia](../armi/lancia.md) | 3 |
-| [Gemma master Lancia V](../oggetti/gemma-master-lancia-v.md) | [Lancia](../armi/lancia.md) | 3 |
-| [Gemma god Lama caricata](../oggetti/gemma-god-lama-caricata.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
-| [Gemma master Lama caricata V](../oggetti/gemma-master-lama-caricata-v.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
-| [Gemma god Lancia-fucile](../oggetti/gemma-god-lancia-fucile.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
-| [Gemma master Lancia-fucile V](../oggetti/gemma-master-lancia-fucile-v.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
+| [Gemma Dio dello Spadone](../oggetti/gemma-dio-dello-spadone.md) | [Spadone](../armi/spadone.md) | 3 |
+| [Gemma Maestro dello Spadone V](../oggetti/gemma-maestro-dello-spadone-v.md) | [Spadone](../armi/spadone.md) | 3 |
+| [Gemma Dio della Spada e Scudo](../oggetti/gemma-dio-della-spada-e-scudo.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
+| [Gemma Maestro della Spada e Scudo V](../oggetti/gemma-maestro-della-spada-e-scudo-v.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
+| [Gemma Dio della Lancia](../oggetti/gemma-dio-della-lancia.md) | [Lancia](../armi/lancia.md) | 3 |
+| [Gemma Maestro della Lancia V](../oggetti/gemma-maestro-della-lancia-v.md) | [Lancia](../armi/lancia.md) | 3 |
+| [Gemma Dio della Lama caricata](../oggetti/gemma-dio-della-lama-caricata.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
+| [Gemma Maestro della Lama caricata V](../oggetti/gemma-maestro-della-lama-caricata-v.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
+| [Gemma Dio della Lancia-fucile](../oggetti/gemma-dio-della-lancia-fucile.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
+| [Gemma Maestro della Lancia-fucile V](../oggetti/gemma-maestro-della-lancia-fucile-v.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
 
 
 ## Vedi anche

@@ -10,7 +10,7 @@ Gemma di **[Oscurità](../abilita/oscurita.md)** +2. Fascia: combinata.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **2 punti** di [Oscurità](../abilita/oscurita.md).
-- Serve per creare le gemme master: [Gemma master Lancia IV](gemma-master-lancia-iv.md) (×10), [Gemma master Spada Lunga IV](gemma-master-spada-lunga-iv.md) (×10), [Gemma master Falcione V](gemma-master-falcione-v.md) (×10), [Gemma master Balestra leggera V](gemma-master-balestra-leggera-v.md) (×10), [Gemma master Balestra pesante IV](gemma-master-balestra-pesante-iv.md) (×10), [Gemma master Tonfa IV](gemma-master-tonfa-iv.md) (×10).
+- Serve per creare le gemme Maestro: [Gemma Maestro della Lancia IV](gemma-maestro-della-lancia-iv.md) (×10), [Gemma Maestro della Spada Lunga IV](gemma-maestro-della-spada-lunga-iv.md) (×10), [Gemma Maestro del Falcione V](gemma-maestro-del-falcione-v.md) (×10), [Gemma Maestro della Balestra leggera V](gemma-maestro-della-balestra-leggera-v.md) (×10), [Gemma Maestro della Balestra pesante IV](gemma-maestro-della-balestra-pesante-iv.md) (×10), [Gemma Maestro delle Tonfa IV](gemma-maestro-delle-tonfa-iv.md) (×10).
 
 ## Mercato
 

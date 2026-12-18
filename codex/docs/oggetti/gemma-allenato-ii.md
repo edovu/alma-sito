@@ -10,7 +10,7 @@ Gemma di **[Allenato](../abilita/allenato.md)** +2. Fascia: combinata.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **2 punti** di [Allenato](../abilita/allenato.md).
-- Serve per creare le gemme master: [Gemma master Spadone IV](gemma-master-spadone-iv.md) (×10), [Gemma master Doppie Lame IV](gemma-master-doppie-lame-iv.md) (×10), [Gemma master Martello IV](gemma-master-martello-iv.md) (×10), [Gemma master Lama caricata IV](gemma-master-lama-caricata-iv.md) (×10), [Gemma master Spadascia IV](gemma-master-spadascia-iv.md) (×10).
+- Serve per creare le gemme Maestro: [Gemma Maestro dello Spadone IV](gemma-maestro-dello-spadone-iv.md) (×10), [Gemma Maestro delle Doppie Lame IV](gemma-maestro-delle-doppie-lame-iv.md) (×10), [Gemma Maestro del Martello IV](gemma-maestro-del-martello-iv.md) (×10), [Gemma Maestro della Lama caricata IV](gemma-maestro-della-lama-caricata-iv.md) (×10), [Gemma Maestro della Spadascia IV](gemma-maestro-della-spadascia-iv.md) (×10).
 
 ## Mercato
 

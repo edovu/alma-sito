@@ -16,14 +16,14 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 - Nuove gemme: **Compensazione**, **Tenacia**, **Benedizione**, **Evasione assoluta** (I / II / III), essenze di **Avidità**, **Saggezza** e **Fortuna**
 - **Gemme delle essenze II** (livello 350): **+1 livello** dell'essenza (la I vale un pezzo del set), solo se i pezzi la attivano già
-- **Gemme master e god** (livello 400): per ogni classe d'arma 5 master da 2 abilità e una god con tutte le loro abilità; valgono solo con un'arma della loro classe
-- Master I, II e III uguali per tutte le armi: **Attacco Forte + Adrenalina**, **Lampo + Lupo solitario**, **Furia + Pazienza**; la IV e la V cambiano con l'arma (Allenato, Oscurità, Anormalità, Guardia, Fomentare o Sovraccarico, con Recupero o Scherma)
-- Le master si creano con 10 gemme per ciascuna delle loro abilità, la god con le sue 5 master; non si vendono al Market
+- **Gemme Maestro e Dio** (livello 400): per ogni classe d'arma 5 Maestro da 2 abilità e una Dio con tutte le loro abilità; valgono solo con un'arma della loro classe
+- Maestro I, II e III uguali per tutte le armi: **Attacco Forte + Adrenalina**, **Lampo + Lupo solitario**, **Furia + Pazienza**; la IV e la V cambiano con l'arma (Allenato, Oscurità, Anormalità, Guardia, Fomentare o Sovraccarico, con Recupero o Scherma)
+- Le Maestro si creano con 10 gemme per ciascuna delle loro abilità, la Dio con le sue 5 Maestro; non si vendono al Market
 
 ### Menu
 
 - **Equipaggiamento → Gemme**: nuovo tasto **🏠 Home** che riporta subito alla scelta del pezzo
-- **Fabbro → Crea gemma**: gemme divise in **Abilità**, **Essenze** e **Master e god** (per classe d'arma)
+- **Fabbro → Crea gemma**: gemme divise in **Abilità**, **Essenze** e **Maestro e Dio** (per classe d'arma)
 
 ## Versione 0.11.3
 

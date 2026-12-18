@@ -10,7 +10,7 @@ Gemma di **[Fomentare](../abilita/fomentare.md)** +2. Fascia: combinata.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **2 punti** di [Fomentare](../abilita/fomentare.md).
-- Serve per creare le gemme master: [Gemma master Martello V](gemma-master-martello-v.md) (×10), [Gemma master Corno da caccia V](gemma-master-corno-da-caccia-v.md) (×10).
+- Serve per creare le gemme Maestro: [Gemma Maestro del Martello V](gemma-maestro-del-martello-v.md) (×10), [Gemma Maestro del Corno da caccia V](gemma-maestro-del-corno-da-caccia-v.md) (×10).
 
 ## Mercato
 

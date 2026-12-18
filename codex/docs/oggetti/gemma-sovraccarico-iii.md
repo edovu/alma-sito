@@ -10,7 +10,7 @@ Gemma di **[Sovraccarico](../abilita/sovraccarico.md)** +3. Fascia: combinata.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Sovraccarico](../abilita/sovraccarico.md).
-- Serve per creare le gemme master: [Gemma master Lancia-fucile IV](gemma-master-lancia-fucile-iv.md) (×10), [Gemma master Balestra pesante V](gemma-master-balestra-pesante-v.md) (×10), [Gemma master Arco IV](gemma-master-arco-iv.md) (×10).
+- Serve per creare le gemme Maestro: [Gemma Maestro della Lancia-fucile IV](gemma-maestro-della-lancia-fucile-iv.md) (×10), [Gemma Maestro della Balestra pesante V](gemma-maestro-della-balestra-pesante-v.md) (×10), [Gemma Maestro dell'Arco IV](gemma-maestro-dell-arco-iv.md) (×10).
 
 ## Mercato
 

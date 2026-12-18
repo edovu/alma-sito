@@ -10,7 +10,7 @@ Gemma di **[Anormalità](../abilita/anormalita.md)** +3. Fascia: combinata.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **3 punti** di [Anormalità](../abilita/anormalita.md).
-- Serve per creare le gemme master: [Gemma master Spada e Scudo IV](gemma-master-spada-e-scudo-iv.md) (×10), [Gemma master Doppie Lame V](gemma-master-doppie-lame-v.md) (×10), [Gemma master Corno da caccia IV](gemma-master-corno-da-caccia-iv.md) (×10), [Gemma master Spada Lunga V](gemma-master-spada-lunga-v.md) (×10), [Gemma master Falcione IV](gemma-master-falcione-iv.md) (×10), [Gemma master Spadascia V](gemma-master-spadascia-v.md) (×10), [Gemma master Balestra leggera IV](gemma-master-balestra-leggera-iv.md) (×10), [Gemma master Arco V](gemma-master-arco-v.md) (×10), [Gemma master Tonfa V](gemma-master-tonfa-v.md) (×10).
+- Serve per creare le gemme Maestro: [Gemma Maestro della Spada e Scudo IV](gemma-maestro-della-spada-e-scudo-iv.md) (×10), [Gemma Maestro delle Doppie Lame V](gemma-maestro-delle-doppie-lame-v.md) (×10), [Gemma Maestro del Corno da caccia IV](gemma-maestro-del-corno-da-caccia-iv.md) (×10), [Gemma Maestro della Spada Lunga V](gemma-maestro-della-spada-lunga-v.md) (×10), [Gemma Maestro del Falcione IV](gemma-maestro-del-falcione-iv.md) (×10), [Gemma Maestro della Spadascia V](gemma-maestro-della-spadascia-v.md) (×10), [Gemma Maestro della Balestra leggera IV](gemma-maestro-della-balestra-leggera-iv.md) (×10), [Gemma Maestro dell'Arco V](gemma-maestro-dell-arco-v.md) (×10), [Gemma Maestro delle Tonfa V](gemma-maestro-delle-tonfa-v.md) (×10).
 
 ## Mercato
 
