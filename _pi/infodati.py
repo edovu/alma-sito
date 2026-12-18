@@ -61,6 +61,10 @@ def durata(s):
     return f"{s // 60} min {s % 60:02d} s" if s >= 60 else f"{s} s"
 
 
+def pl(n, uno, tanti):
+    return f"{n} {uno if n == 1 else tanti}"
+
+
 def pos(c, n):
     return f"ciclo {c} #{n}"
 
@@ -298,7 +302,7 @@ def report(con, g):
     inizio = D["prima"] or (cacce[0]["ciclo"], cacce[0]["numero"]); fine = (cacce[-1]["ciclo"], cacce[-1]["numero"])
     dp = ((fine[0] - 1) * MOSTRI_PER_CICLO + fine[1]) - ((inizio[0] - 1) * MOSTRI_PER_CICLO + inizio[1])
     frasi = [f'La gilda è {"partita" if not vivo else "partita"} dal <b>{pos(*inizio)}</b> ed {"è arrivata" if not vivo else "ora è"} al <b>{pos(*fine)}</b>'
-             f' ({"+" if dp >= 0 else "−"}{abs(dp)} posizioni), con <b>{R["uccisioni"]}</b> uccisioni e <b>{R["fughe"]}</b> fughe.']
+             f' ({"+" if dp >= 0 else "−"}{pl(abs(dp), "posizione", "posizioni")}), con <b>{R["uccisioni"]}</b> {"uccisione" if R["uccisioni"] == 1 else "uccisioni"} e <b>{R["fughe"]}</b> {"fuga" if R["fughe"] == 1 else "fughe"}.']
     salti = [e for e in D["eventi"] if e["tipo"] == "Salto"]
     for e in salti:
         frasi.append(f'Alle {ora(e["ts"])} c\'è stato un salto: {E(e["testo"][:1].lower() + e["testo"][1:])}.')
@@ -306,8 +310,8 @@ def report(con, g):
         frasi.append(f'Il punto più lontano del giorno è stato il {pos(R["record"]["ciclo"], R["record"]["numero"])}.')
     if ordine:
         p0 = P[ordine[0]]
-        frasi.append(f'Il danno più alto è di <b>{N(ordine[0])}</b> ({pct(100 * p0["danno"] / tot)} del totale, {len(p0["cacce"])} cacce)'
-                     + (f'; {p0["quasi_soli"]} uccisioni quasi da solo' if p0["quasi_soli"] else "") + ".")
+        frasi.append(f'Il danno più alto è di <b>{N(ordine[0])}</b> ({pct(100 * p0["danno"] / tot)} del totale, {pl(len(p0["cacce"]), "caccia", "cacce")})'
+                     + (f'; {pl(p0["quasi_soli"], "uccisione", "uccisioni")} quasi da solo' if p0["quasi_soli"] else "") + ".")
     peggio = Counter((h["ciclo"], h["numero"], h["mostro"]) for h in cacce if h["esito"] == "fuga").most_common(1)
     if peggio and peggio[0][1] > 1:
         (c, n, m), v = peggio[0]
