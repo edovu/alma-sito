@@ -136,16 +136,28 @@ def dati_giorno(con, g):
 
 
 def level_up(con, da, al):
-    """Salite di livello del giorno: dalla tabella build (il bot chiama AlmaStats.build(giocatore, livello)
-    a ogni salita). Per ogni cacciatore: livello prima del giorno (o il primo del giorno - 1) e ultimo del giorno."""
+    """Salite di livello del giorno, dalla tabella build: il bot chiama AlmaStats.build(nome, livello, utente=<id Discord>)
+    a ogni salita. Il cacciatore si riconosce dall'id Discord (dettagli.utente), che collega anche il nome a quello
+    degli attacchi (attacchi.utente); senza id, dal nome. Livello di partenza: l'ultimo prima del giorno, se c'è,
+    altrimenti il primo del giorno meno 1."""
+    q = ("select ts, giocatore, livello, json_extract(dettagli, '$.utente') as u from build "
+         "where livello is not null and ts>=? and ts<? order by ts, id")
     out = {}
-    for r in con.execute("select ts, giocatore, livello from build where livello is not null and ts>=? and ts<? order by ts, id", (da, al)):
-        n = r["giocatore"]
-        if n not in out:
-            p = con.execute("select livello from build where giocatore=? and livello is not null and ts<? order by ts desc, id desc limit 1", (n, da)).fetchone()
-            out[n] = dict(da=p[0] if p else r["livello"] - 1, a=r["livello"], ts=r["ts"])
-        out[n]["a"] = max(out[n]["a"], r["livello"]); out[n]["ts"] = r["ts"]
-    return {n: v for n, v in out.items() if v["a"] > v["da"]}
+    for r in con.execute(q, (da, al)):
+        u = str(r["u"]) if r["u"] is not None else None
+        k = ("u", u) if u else ("n", r["giocatore"])
+        if k not in out:
+            if u:
+                p = con.execute("select livello from build where livello is not null and json_extract(dettagli, '$.utente') in (?, ?) "
+                                "and ts<? order by ts desc, id desc limit 1", (u, int(u) if u.isdigit() else u, da)).fetchone()
+                nome = con.execute("select giocatore from attacchi where utente=? order by ts desc, id desc limit 1", (u,)).fetchone()
+            else:
+                p = con.execute("select livello from build where giocatore=? and livello is not null and ts<? order by ts desc, id desc limit 1",
+                                (r["giocatore"], da)).fetchone()
+                nome = None
+            out[k] = dict(nome=nome[0] if nome else r["giocatore"], da=p[0] if p else r["livello"] - 1, a=r["livello"], ts=r["ts"])
+        out[k]["a"] = max(out[k]["a"], r["livello"]); out[k]["ts"] = r["ts"]
+    return {v["nome"]: v for v in out.values() if v["a"] > v["da"]}
 
 
 def ultimi_giorni(con, g, n=14):
