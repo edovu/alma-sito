@@ -25,7 +25,7 @@
 
 ## Esempi e consigli
 
-Il colpo vale **(1 + 0,35 × stamina consumata) × il valore dell'abilità** (dalla 0.12; prima 1 + 0,5 × stamina e ×0,9 / 1 / 1,1):
+Il colpo vale **(1 + 0,35 × stamina consumata) × il valore dell'abilità** (dalla 0.11.5; prima 1 + 0,5 × stamina e ×0,9 / 1 / 1,1):
 
 | Stamina consumata | Livello 1 (×0,6) | Livello 2 (×0,7) | Livello 3 (×0,9) |
 |---|---|---|---|

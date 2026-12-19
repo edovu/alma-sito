@@ -2,7 +2,7 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
-## Versione 0.12
+## Versione 0.11.5
 
 ### Esperienza
 

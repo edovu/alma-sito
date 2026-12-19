@@ -580,7 +580,7 @@ D.CONFIG={
     const cl=w?CLASSE[w.type]:[1,1,''], wa=w?w.atk:1;
     let mod=cl[0],modMax=cl[1]; if(e.s31&&w&&(w.type===1||w.type===4)){mod*=1.1;modMax*=1.1}  // 0.11: Carica su ×1,1
     let raw=atk*wa*mod;
-    if(e.s25){raw*=1.05}  // 0.11: Anima Rossa sempre ×1,05 (0.12: con anche l'Anima Blu si alternano; qui il colpo rosso)
+    if(e.s25){raw*=1.05}  // 0.11: Anima Rossa sempre ×1,05 (0.11.5: con anche l'Anima Blu si alternano; qui il colpo rosso)
     if(e.s11){raw*=1.05}  // 0.11: Amicizia ×1,05 (+X per ogni altro giocatore che ha colpito il mostro)
     if(e.s67){raw*=1.05}  // 0.11: Essenza del Glavenus danno ×1,05
     // 0.11: Compensazione moltiplica il danno base per 1,5 (0.11.2) e il critico vale sempre ×1
@@ -643,7 +643,7 @@ const RECIPES={
   t1:{osso:1},t2:{cristallo:2},t3:{cristallo:2,zanna:1}
 };
 /* ===== versione della pagina: se sul server ce n'è una più nuova, chiede di aggiornare ===== */
-const FORGIA_VER='2026.12.18-2300-f0293a';
+const FORGIA_VER='2026.12.19-1238-7d8684';
 (function(){
   const ok=!FORGIA_VER.startsWith('__')&&location.protocol.startsWith('http');
   document.addEventListener('DOMContentLoaded',()=>{const el=document.getElementById('verLbl');if(el)el.textContent=ok||!FORGIA_VER.startsWith('__')?'versione '+FORGIA_VER:''});

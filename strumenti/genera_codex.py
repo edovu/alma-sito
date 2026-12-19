@@ -1067,7 +1067,7 @@ for a in abil:
         p += ["", f"!!! warning \"Attenzione\"", f"    {a['malus'][0].upper()}{a['malus'][1:]}."]
     if a["id"] == 81:
         p += ["", "## Esempi e consigli", "",
-              "Il colpo vale **(1 + 0,35 × stamina consumata) × il valore dell'abilità** (dalla 0.12; prima 1 + 0,5 × stamina e ×0,9 / 1 / 1,1):", "",
+              "Il colpo vale **(1 + 0,35 × stamina consumata) × il valore dell'abilità** (dalla 0.11.5; prima 1 + 0,5 × stamina e ×0,9 / 1 / 1,1):", "",
               table(["Stamina consumata", "Livello 1 (×0,6)", "Livello 2 (×0,7)", "Livello 3 (×0,9)"],
                     [(st, *("×" + f"{(1 + 0.35 * st) * v:.2f}".rstrip("0").rstrip(".").replace(".", ",") for v in (0.6, 0.7, 0.9))) for st in (1, 3, 5, 10, 20)]), "",
               "Con Tutto per tutto ogni attacco usa **tutta la stamina**, che torna piena al mostro successivo: si fa quindi **un solo colpo per mostro**, "
@@ -1883,7 +1883,7 @@ Ogni attacco costa 1 stamina; il primo attacco con un'arma diversa dalla precede
 
 ## Esperienza e livelli
 
-- **I colpi non danno esperienza** (dalla 0.12): l'esperienza arriva **quando il mostro muore**. Tutti quelli che l'hanno colpito ricevono l'esperienza dell'uccisione (aumentata del 10% nella 0.12), la stessa per tutti. Se qualcuno ha rotto la [testa](../guida/03-stati-e-danni.md#parti-del-mostro), il bonus si aggiunge dopo.
+- **I colpi non danno esperienza** (dalla 0.11.5): l'esperienza arriva **quando il mostro muore**. Tutti quelli che l'hanno colpito ricevono l'esperienza dell'uccisione (aumentata del 10% nella 0.11.5), la stessa per tutti. Se qualcuno ha rotto la [testa](../guida/03-stati-e-danni.md#parti-del-mostro), il bonus si aggiunge dopo.
 - **Livello del mostro:** ogni mostro ha un **livello per l'esperienza**, che sale di **50 livelli per ciclo**: ciclo 1 dal 100 al 150, ciclo 4 dal 250 al 300, ciclo 5 dal 300 al 350, e dal ciclo 8 (mostro 100) è sempre 500. Vale per l'uccisione e la Ricerca:
     - se sei **sopra** il mostro, prendi tutta l'esperienza solo fino al **suo livello**; poi cala, fino al **10%** quando lo superi di **50 livelli** (esempio: un cacciatore al 250 prende tutta l'esperienza dal ciclo 4, uno al 300 dal ciclo 5; al 300 nei cicli 1-3 prende il 10%);
     - se sei molto **sotto** il mostro, prendi al massimo l'esperienza di un mostro adatto al tuo livello.
@@ -1909,7 +1909,7 @@ write("profilo/index.md", "\n".join(s))
 # --- livello giusto per ogni ciclo (foglio esperienza_livelli, calcolato con alma/balance.py)
 XPL = sheet("esperienza_livelli")
 s = ["# Livelli per ciclo", "",
-     "Ogni mostro della caccia ha un **livello per l'esperienza**, che sale di **50 livelli per ciclo** (dalla 0.12: il ciclo 4 va dal 250 al 300, il ciclo 5 dal 300 al 350; dal ciclo 8 è sempre 500). "
+     "Ogni mostro della caccia ha un **livello per l'esperienza**, che sale di **50 livelli per ciclo** (dalla 0.11.5: il ciclo 4 va dal 250 al 300, il ciclo 5 dal 300 al 350; dal ciclo 8 è sempre 500). "
      "L'esperienza che prendi da un mostro, con l'uccisione e la Ricerca (i colpi non ne danno), "
      "dipende da quanto il tuo livello è vicino al suo:", "",
      "- **Esperienza piena** se il tuo livello è nell'intervallo della tabella.",

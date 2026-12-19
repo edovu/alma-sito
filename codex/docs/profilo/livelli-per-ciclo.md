@@ -1,6 +1,6 @@
 # Livelli per ciclo
 
-Ogni mostro della caccia ha un **livello per l'esperienza**, che sale di **50 livelli per ciclo** (dalla 0.12: il ciclo 4 va dal 250 al 300, il ciclo 5 dal 300 al 350; dal ciclo 8 è sempre 500). L'esperienza che prendi da un mostro, con l'uccisione e la Ricerca (i colpi non ne danno), dipende da quanto il tuo livello è vicino al suo:
+Ogni mostro della caccia ha un **livello per l'esperienza**, che sale di **50 livelli per ciclo** (dalla 0.11.5: il ciclo 4 va dal 250 al 300, il ciclo 5 dal 300 al 350; dal ciclo 8 è sempre 500). L'esperienza che prendi da un mostro, con l'uccisione e la Ricerca (i colpi non ne danno), dipende da quanto il tuo livello è vicino al suo:
 
 - **Esperienza piena** se il tuo livello è nell'intervallo della tabella.
 - Molto **sotto** prendi al massimo l'esperienza di un mostro adatto al tuo livello.

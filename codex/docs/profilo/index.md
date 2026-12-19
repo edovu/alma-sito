@@ -567,7 +567,7 @@ Ogni attacco costa 1 stamina; il primo attacco con un'arma diversa dalla precede
 
 ## Esperienza e livelli
 
-- **I colpi non danno esperienza** (dalla 0.12): l'esperienza arriva **quando il mostro muore**. Tutti quelli che l'hanno colpito ricevono l'esperienza dell'uccisione (aumentata del 10% nella 0.12), la stessa per tutti. Se qualcuno ha rotto la [testa](../guida/03-stati-e-danni.md#parti-del-mostro), il bonus si aggiunge dopo.
+- **I colpi non danno esperienza** (dalla 0.11.5): l'esperienza arriva **quando il mostro muore**. Tutti quelli che l'hanno colpito ricevono l'esperienza dell'uccisione (aumentata del 10% nella 0.11.5), la stessa per tutti. Se qualcuno ha rotto la [testa](../guida/03-stati-e-danni.md#parti-del-mostro), il bonus si aggiunge dopo.
 - **Livello del mostro:** ogni mostro ha un **livello per l'esperienza**, che sale di **50 livelli per ciclo**: ciclo 1 dal 100 al 150, ciclo 4 dal 250 al 300, ciclo 5 dal 300 al 350, e dal ciclo 8 (mostro 100) è sempre 500. Vale per l'uccisione e la Ricerca:
     - se sei **sopra** il mostro, prendi tutta l'esperienza solo fino al **suo livello**; poi cala, fino al **10%** quando lo superi di **50 livelli** (esempio: un cacciatore al 250 prende tutta l'esperienza dal ciclo 4, uno al 300 dal ciclo 5; al 300 nei cicli 1-3 prende il 10%);
     - se sei molto **sotto** il mostro, prendi al massimo l'esperienza di un mostro adatto al tuo livello.
