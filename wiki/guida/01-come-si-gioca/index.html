@@ -51,7 +51,7 @@
       
     
     
-      <link rel="stylesheet" href="../../stile.css?v=f1600667">
+      <link rel="stylesheet" href="../../stile.css?v=ecec43c9">
     
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -12890,7 +12890,10 @@ Le risposte del bot sono visibili <strong>solo a te</strong> e si cancellano da 
 <li>I mostri compaiono <strong>uno alla volta</strong>, in ordine dal <a href="../../mostri/">mostro</a> 1 al 100. Dopo il 100 parte il <strong>ciclo</strong> successivo, con mostri più forti, fino al ciclo 10 (che poi si ripete). Il messaggio della caccia ha come titolo il nome del mostro e sotto, in corsivo, <em><abbr title="dopo il mostro 100 la caccia passa al ciclo successivo e riparte dal mostro 1, più forte e con bottino migliore (fino al ciclo 10, che poi si ripete)">Ciclo</abbr> X · Mostro N</em>.</li>
 <li>Sotto al mostro ci sono quattro bottoni:<ul>
 <li><strong>Attacca</strong>: un clic è un attacco.</li>
-<li><strong>Oggetti</strong>: usa i <a href="../../mercato/#consumabili">consumabili</a> comprati al Market.</li>
+<li><strong>Oggetti</strong>: usa i <a href="../../mercato/#consumabili">consumabili</a> comprati al Market, anche prima del primo colpo.</li>
+</ul>
+</li>
+<li>Sotto gli stati del mostro compaiono anche i <strong>Buff</strong> di squadra del Corno da caccia (per esempio <em>Buff: Atk +20% · Aff +20%</em>).<ul>
 <li><strong>Segnala</strong>: tagga il ruolo della caccia, una volta per mostro.</li>
 <li><strong>Ricerca</strong>: si attiva quando il mostro muore, <strong>solo per chi non l'ha attaccato</strong>. Dà l'esperienza dell'uccisione più quella di 2 colpi di stamina, zenny e qualche materiale, una volta per mostro.</li>
 </ul>
@@ -12917,6 +12920,7 @@ Le risposte del bot sono visibili <strong>solo a te</strong> e si cancellano da 
 <li><strong>zenny</strong>;</li>
 <li>i <strong>materiali</strong> del mostro: comune, non comune e raro si tirano ognuno a parte, e nei cicli alti possono uscire più volte (vedi le <a href="../../mostri/#rarita-dei-materiali-per-ciclo">probabilità per ciclo</a>).</li>
 </ul>
+<p>Esperienza, zenny e materiali arrivano a ognuno in un <strong>messaggio privato</strong>, con l'esperienza <strong>davvero ottenuta</strong> (dopo i limiti di livello). Se non arriva, premi 🎁 <strong>Le mie ricompense</strong> sotto il messaggio della vittoria.</p>
 <p>A volte esce anche il <strong>ticket mostri</strong> del suo grado (5%: per esempio il Ticket mostri 41-60 dai mostri 41-60) o un <strong>ticket sfida</strong> (1% ogni 4 gradi del mostro, fino al 25%). Se qualcuno ha rotto una <a href="../03-stati-e-danni/#parti-del-mostro">parte del mostro</a>, ci sono materiali o esperienza e zenny in più. Dopo circa 45 secondi compare il mostro successivo.</p>
 <h3 id="le-armi">Le armi<a class="headerlink" href="#le-armi" title="Permanent link">&para;</a></h3>
 <p>Ci sono <a href="../../armi/">15 classi d'arma</a>, ognuna con la sua combo di attacchi sullo stesso mostro. Per esempio:</p>
@@ -12972,7 +12976,7 @@ I buff dello stesso tipo non si sommano (conta il più forte); riusarne uno ne r
 <li>Non sposta mai la caccia della Gilda.</li>
 <li>Quando viene sconfitto o scappa, dopo <strong>5 minuti</strong> i suoi messaggi spariscono dal canale (il mostro, la sconfitta o fuga, i materiali, la chiamata a raccolta), così non coprono la caccia della Gilda.</li>
 <li>Il ciclo si sceglie da 1 fino al record della Gilda per quel mostro: su un mostro mai raggiunto non si posta una missione. Per esempio, con il record al mostro 10 del ciclo 2, il mostro 10 si sceglie fino al ciclo 2 e il mostro 11 solo al ciclo 1.</li>
-<li>Una missione alla volta; ogni giocatore può postarne <strong>una ogni ora</strong>.</li>
+<li>Una missione alla volta; ogni giocatore può postarne <strong>una ogni 10 minuti</strong> (dalla 0.11.6; prima una ogni ora).</li>
 </ul>
 <p>I ticket mostri si ottengono uccidendo i mostri della caccia (10%), aprendo i <a href="../../spedizioni/#box-di-gilda">Box di gilda</a>, che danno 2 ticket del loro grado (il leggendario 3), o al <a href="../../mercato/#ticket-mostri">Market</a>. I <strong>vecchi ticket di un solo mostro</strong> (fino alla 0.10.7) servono ancora per una missione su quel mostro, ma non si trovano più: al 🛒 Market il bottone 🔄 <strong>Converti ticket</strong> li cambia gratis, uno per uno, nel ticket del loro grado (Teostra, il mostro 55, diventa un Ticket mostri 41-60). Nello stesso pannello <strong>Posta una missione</strong> c'è il bottone 🎁 <strong>Apri box</strong> (col numero di box che hai), dove scegli il box, vedi cosa contiene e la probabilità di un talismano, e lo apri.</p>
 <h2 id="il-sacco-abbandonato">Il sacco abbandonato<a class="headerlink" href="#il-sacco-abbandonato" title="Permanent link">&para;</a></h2>
@@ -13084,7 +13088,7 @@ dà zenny e oggetti (materiali, piante, minerali). Il sacco sparisce quando è v
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
-        <script src="../../js/selettore.js?v=f1600667"></script>
+        <script src="../../js/selettore.js?v=ecec43c9"></script>
       
     
   </body>
