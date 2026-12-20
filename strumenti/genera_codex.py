@@ -592,7 +592,7 @@ s = ["# Armi", "",
      "## I rami", "",
      "Tutte le classi hanno gli stessi rami e ogni ramo è **indipendente** (dalla 0.11.7): il **grado I si crea da zero** con i materiali del ramo, "
      "senza consumare un'arma di un altro ramo, e poi si migliora un grado alla volta fino all'**VIII**. "
-     "I gradi **VII e VIII** chiedono i materiali del VI (×1,4 e ×1,96) e un [Ticket sfida VI](../oggetti/ticket-sfida-vi.md), che cade dal **ciclo 10**.", "",
+     "I gradi **VII e VIII** chiedono i materiali del VI (×1,4 e ×1,96) e, tranne Osso, Ferro e Brutale, un [Ticket sfida VI](../oggetti/ticket-sfida-vi.md), che cade dal **ciclo 8**.", "",
      "Ogni riquadro è un ramo, con il nome che ha nell'arma. Nella pagina di ogni classe cliccando su un ramo si vedono le sue armi.", "",
      albero_svg(1), "",
      "L'attacco e gli effetti di un ramo sono **uguali in tutte le classi**: cambia la combo.", "",
@@ -1755,7 +1755,7 @@ s = ["# Villaggio", "",
      "- Nella **Cassetta delle lettere** la consegna è una riga sola; il bottone 📦 **La mia consegna** mostra solo a te cosa hai ricevuto.", "",
      "## Mensa ed Elezione", "",
      "Dal menu `/villaggio` la Gilda può far **salire** o **scendere** la caccia di un ciclo, con il **ticket sfida del ciclo in corso** "
-     "(I nel ciclo 1, II nei cicli 2-3, III nei 4-5, IV nei 6-7, V negli 8-9, VI nel 10).", "",
+     "(I nel ciclo 1, II nei cicli 2-3, III nei 4-5, IV nei 6-7, VI dall'8).", "",
      "- **Mensa**: ogni **5 ticket** donati, dal mostro successivo la caccia passa al **mostro 1 del ciclo sopra**, mai oltre il ciclo del record della Gilda né oltre il 10. "
      "Se la caccia finisce in un ciclo che vuole un altro tipo di ticket, i ticket donati tornano a chi li aveva dati.",
      "- **Elezione**: dal ciclo 2, con **1 ticket** sfida del ciclo indici un voto di **15 minuti** nel canale della caccia: 🟢 per scendere di un ciclo, 🔴 per restare. "

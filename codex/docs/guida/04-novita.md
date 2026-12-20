@@ -7,14 +7,15 @@ Le note delle ultime versioni del bot, dalla più recente.
 ### Armi
 
 - Nuovi gradi **VII** e **VIII** per ogni ramo e classe
-- VII e VIII chiedono più materiali del VI e il nuovo **Ticket sfida VI**, che cade dal **ciclo 10**
+- VII e VIII chiedono più materiali del VI e il nuovo **Ticket sfida VI**, che cade dal **ciclo 8** (non serve per **Osso**, **Ferro** e **Brutale**)
 - I potenziamenti restano **dentro il ramo**: il grado I di ogni ramo si crea da zero, senza consumare un'arma di un altro ramo
 - **Fulmine** diventa **Tuono** e **Fatalis** diventa **Antico**
 
 ### Danni rifatti (tutti i gradi, anche le armi che hai già)
 
-- **Osso** 1,10 → 2,14 · **Ferro** 1,21 → 2,47 · **Brutale** 1,33 → 2,71 · **Status** 1,15 → 2,34 (I → VIII)
+- **Osso** 1,10 → 2,14 · **Ferro** 1,21 → 2,47 · **Brutale** 1,33 → 2,71 (I → VIII)
 - **Fiamma** 2,40 → 10,70 · **Gelo, Marea, Tuono, Drago** 2,10 → 9,36 · **Antico** 2,30 → 10,60
+- **Status** 1,89 → 8,43: crescono come le armi elementali, con il **10%** di attacco in meno
 
 ### Effetti dei rami
 

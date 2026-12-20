@@ -114,7 +114,7 @@ Mostro di **grado 44** su 100. Livello consigliato: **70** al ciclo 1, **496** a
 | [Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) | non comune | 180% (sicuro + 80% di 2 pezzi in più) |
 | [Yian Kut-Ku blu: Gemma](../oggetti/yian-kut-ku-blu-gemma.md) | raro | 60% |
 | [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
-| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 11% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (51%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (25%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,3%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) o [Ticket sfida VI](../oggetti/ticket-sfida-vi.md) (1,6%) | ticket sfida | 11% |
 
 </div>
 
@@ -128,7 +128,7 @@ Mostro di **grado 44** su 100. Livello consigliato: **70** al ciclo 1, **496** a
 | [Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) | non comune | 200% (sicuro + 2 pezzi in più) |
 | [Yian Kut-Ku blu: Gemma](../oggetti/yian-kut-ku-blu-gemma.md) | raro | 65% |
 | [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket | 10% |
-| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 11% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (51%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (25%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,3%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) o [Ticket sfida VI](../oggetti/ticket-sfida-vi.md) (1,6%) | ticket sfida | 11% |
 
 </div>
 

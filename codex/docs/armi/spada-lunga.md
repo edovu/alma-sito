@@ -43,8 +43,8 @@ Si parte da un grado I qualsiasi, per esempio **Spada lunga Osso I**. Ogni ramo 
 | Spada Lunga Osso IV | +46% | — | — | — | — | — | Remobra: Pelle ×17<br>Cristallo terra ×11 | 2.648 | Spada Lunga Osso III |
 | Spada Lunga Osso V | +61% | — | — | — | — | — | Hornetaur: Carapace ×21<br>Cristallo terra ×14 | 3.818 | Spada Lunga Osso IV |
 | Spada Lunga Osso VI | +77% | — | — | — | — | — | Cephalos: Scaglia ×26<br>Cristallo terra ×16<br>Ticket sfida I ×1 | 5.091 | Spada Lunga Osso V |
-| Spada Lunga Osso VII | +95% | — | — | — | — | — | Cephalos: Scaglia ×36<br>Cristallo terra ×22<br>Ticket sfida VI ×1 | 6.364 | Spada Lunga Osso VI |
-| Spada Lunga Osso VIII | +114% | — | — | — | — | — | Cephalos: Scaglia ×51<br>Cristallo terra ×31<br>Ticket sfida VI ×1 | 7.637 | Spada Lunga Osso VII |
+| Spada Lunga Osso VII | +95% | — | — | — | — | — | Cephalos: Scaglia ×36<br>Cristallo terra ×22 | 6.364 | Spada Lunga Osso VI |
+| Spada Lunga Osso VIII | +114% | — | — | — | — | — | Cephalos: Scaglia ×51<br>Cristallo terra ×31 | 7.637 | Spada Lunga Osso VII |
 
 </div>
 
@@ -62,8 +62,8 @@ Si parte da un grado I qualsiasi, per esempio **Spada lunga Osso I**. Ogni ramo 
 | Spada Lunga Ferro IV | +64% | — | — | — | — | — | Grancorno ×57<br>Scarabeo farfalla ×57<br>Minerale di dragonite ×29 | 35.361 | Spada Lunga Ferro III |
 | Spada Lunga Ferro V | +82% | — | — | — | — | — | Tarassaco prismatico ×70<br>Insetto drago ×70<br>Minerale di carbalite ×36 | 47.423 | Spada Lunga Ferro IV |
 | Spada Lunga Ferro VI | +101% | — | — | — | — | — | Erba lunare ×85<br>Insetto drago ×85<br>Ticket sfida II ×1 | 60.344 | Spada Lunga Ferro V |
-| Spada Lunga Ferro VII | +123% | — | — | — | — | — | Erba lunare ×119<br>Insetto drago ×119<br>Ticket sfida VI ×1 | 73.265 | Spada Lunga Ferro VI |
-| Spada Lunga Ferro VIII | +146% | — | — | — | — | — | Erba lunare ×167<br>Insetto drago ×167<br>Ticket sfida VI ×1 | 86.186 | Spada Lunga Ferro VII |
+| Spada Lunga Ferro VII | +123% | — | — | — | — | — | Erba lunare ×119<br>Insetto drago ×119 | 73.265 | Spada Lunga Ferro VI |
+| Spada Lunga Ferro VIII | +146% | — | — | — | — | — | Erba lunare ×167<br>Insetto drago ×167 | 86.186 | Spada Lunga Ferro VII |
 
 </div>
 
@@ -81,8 +81,8 @@ Si parte da un grado I qualsiasi, per esempio **Spada lunga Osso I**. Ogni ramo 
 | Spada Lunga Brutale IV | +81% | -20% | — | — | — | — | Nargacuga: Pelle ×79<br>Nargacuga: Zanna ×157<br>Minerale di fucium ×46 | 83.543 | Spada Lunga Brutale III |
 | Spada Lunga Brutale V | +100% | -20% | — | — | — | — | Diablos nera: Corno ×123<br>Diablos nera: Guscio ×245<br>Minerale di eltalite ×70 | 111.442 | Spada Lunga Brutale IV |
 | Spada Lunga Brutale VI | +121% | -20% | — | — | — | — | Monoblos bianco: Gemma ×55<br>Monoblos bianco: Corno ×179<br>Ticket sfida III ×1 | 141.294 | Spada Lunga Brutale V |
-| Spada Lunga Brutale VII | +145% | -20% | — | — | — | — | Monoblos bianco: Gemma ×77<br>Monoblos bianco: Corno ×251<br>Ticket sfida VI ×1 | 171.146 | Spada Lunga Brutale VI |
-| Spada Lunga Brutale VIII | +171% | -20% | — | — | — | — | Monoblos bianco: Gemma ×108<br>Monoblos bianco: Corno ×351<br>Ticket sfida VI ×1 | 200.998 | Spada Lunga Brutale VII |
+| Spada Lunga Brutale VII | +145% | -20% | — | — | — | — | Monoblos bianco: Gemma ×77<br>Monoblos bianco: Corno ×251 | 171.146 | Spada Lunga Brutale VI |
+| Spada Lunga Brutale VIII | +171% | -20% | — | — | — | — | Monoblos bianco: Gemma ×108<br>Monoblos bianco: Corno ×351 | 200.998 | Spada Lunga Brutale VII |
 
 </div>
 
@@ -109,18 +109,18 @@ Si parte da un grado I qualsiasi, per esempio **Spada lunga Osso I**. Ogni ramo 
 
 <p class="blocco-titolo">Ramo Status</p>
 
-*Il Ferro -5% di attacco; avvelena sempre il mostro al primo colpo del giocatore, poi la % (dal 10 al 50) vale per paralisi e sonno.*
+*Il Tuono ×0,9 di attacco; avvelena sempre il mostro al primo colpo del giocatore, poi la % (dal 10 al 50) vale per paralisi e sonno.*
 
 | Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
-| Spada Lunga Status I | +15% | — | — | — | 10% | — | Iodrome: Pelle ×8<br>Minerale di dragonite ×5 | 26.657 | — |
-| Spada Lunga Status II | +27% | — | — | — | 16% | — | Gypceros: Cresta ×24<br>Gypceros: Pelle ×48<br>Minerale di fucium ×11 | 78.221 | Spada Lunga Status I |
-| Spada Lunga Status III | +41% | — | — | — | 21% | — | Nerscylla: Seta ×53<br>Nerscylla: Carapace ×106<br>Minerale di firestone ×29 | 141.294 | Spada Lunga Status II |
-| Spada Lunga Status IV | +56% | — | — | — | 27% | — | Malfestio: Piuma ×92<br>Malfestio: Becco ×184<br>Minerale di ultimas ×49 | 212.868 | Spada Lunga Status III |
-| Spada Lunga Status V | +73% | — | — | — | 33% | — | Chameleos: Gemma ×144<br>Chameleos: Coda ×288<br>Minerale di ultimas ×75 | 291.383 | Spada Lunga Status IV |
-| Spada Lunga Status VI | +91% | — | — | — | 39% | — | Najarala: Gemma ×228<br>Najarala: Scaglia ×455<br>Ticket sfida IV ×1 | 375.850 | Spada Lunga Status V |
-| Spada Lunga Status VII | +112% | — | — | — | 44% | — | Najarala: Gemma ×319<br>Najarala: Scaglia ×637<br>Ticket sfida VI ×1 | 460.317 | Spada Lunga Status VI |
-| Spada Lunga Status VIII | +134% | — | — | — | 50% | — | Najarala: Gemma ×447<br>Najarala: Scaglia ×892<br>Ticket sfida VI ×1 | 544.784 | Spada Lunga Status VII |
+| Spada Lunga Status I | +89% | — | — | — | 10% | — | Iodrome: Pelle ×8<br>Minerale di dragonite ×5 | 26.657 | — |
+| Spada Lunga Status II | +134% | — | — | — | 16% | — | Gypceros: Cresta ×24<br>Gypceros: Pelle ×48<br>Minerale di fucium ×11 | 78.221 | Spada Lunga Status I |
+| Spada Lunga Status III | +190% | — | — | — | 21% | — | Nerscylla: Seta ×53<br>Nerscylla: Carapace ×106<br>Minerale di firestone ×29 | 141.294 | Spada Lunga Status II |
+| Spada Lunga Status IV | +259% | — | — | — | 27% | — | Malfestio: Piuma ×92<br>Malfestio: Becco ×184<br>Minerale di ultimas ×49 | 212.868 | Spada Lunga Status III |
+| Spada Lunga Status V | +344% | — | — | — | 33% | — | Chameleos: Gemma ×144<br>Chameleos: Coda ×288<br>Minerale di ultimas ×75 | 291.383 | Spada Lunga Status IV |
+| Spada Lunga Status VI | +450% | — | — | — | 39% | — | Najarala: Gemma ×228<br>Najarala: Scaglia ×455<br>Ticket sfida IV ×1 | 375.850 | Spada Lunga Status V |
+| Spada Lunga Status VII | +581% | — | — | — | 44% | — | Najarala: Gemma ×319<br>Najarala: Scaglia ×637<br>Ticket sfida VI ×1 | 460.317 | Spada Lunga Status VI |
+| Spada Lunga Status VIII | +743% | — | — | — | 50% | — | Najarala: Gemma ×447<br>Najarala: Scaglia ×892<br>Ticket sfida VI ×1 | 544.784 | Spada Lunga Status VII |
 
 </div>
 

@@ -1134,8 +1134,7 @@ Ogni mostro ha tre materiali: uno comune, uno non comune e uno raro. Quando il m
 | 2–3 | [Ticket sfida I](../oggetti/ticket-sfida-i.md) (67%), [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (33%) |
 | 4–5 | [Ticket sfida I](../oggetti/ticket-sfida-i.md) (57%), [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (29%), [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (14%) |
 | 6–7 | [Ticket sfida I](../oggetti/ticket-sfida-i.md) (53%), [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (27%), [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%), [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,7%) |
-| 8–9 | [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%), [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%), [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%), [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%), [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) |
-| 10 e oltre | [Ticket sfida I](../oggetti/ticket-sfida-i.md) (51%), [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (25%), [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%), [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,3%), [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%), [Ticket sfida VI](../oggetti/ticket-sfida-vi.md) (1,6%) |
+| 8 e oltre | [Ticket sfida I](../oggetti/ticket-sfida-i.md) (51%), [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (25%), [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%), [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,3%), [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%), [Ticket sfida VI](../oggetti/ticket-sfida-vi.md) (1,6%) |
 
 Chi colpisce il mostro può trovare anche un [Box di gilda](../spedizioni/index.md#box-di-gilda), in base al proprio livello.
 
