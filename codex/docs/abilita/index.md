@@ -14,7 +14,7 @@ Ci sono **83 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 |---|---|---|---|---|
 | [Adrenalina](adrenalina.md) | Condizionale | sotto il 50% della propria vita: danni +5/10/15% | max 3 | [Gemma Adrenalina](../oggetti/gemma-adrenalina-i.md) |
 | [Allenato](allenato.md) | Combinata | dà livelli di Concentrazione, Carica su | max 2; solo Spadone, Martello, Doppie lame | [Gemma Allenato](../oggetti/gemma-allenato-i.md) |
-| [Amicizia](amicizia.md) | Condizionale | tutte le armi: danno ×(1,05 + 0,03/0,05/0,1 per ogni altro giocatore che ha già colpito il mostro) | max 3 | [Gemma Amicizia](../oggetti/gemma-amicizia-i.md) |
+| [Amicizia](amicizia.md) | Condizionale | tutte le armi: danno ×(1,05 + 0,02/0,03/0,05 per ogni altro giocatore che ha già colpito il mostro) | max 3 | [Gemma Amicizia](../oggetti/gemma-amicizia-i.md) |
 | [Anormalità](anormalita.md) | Combinata | dà livelli di Status up, Medicina, Ricerca dello status | max 3 | [Gemma Anormalità](../oggetti/gemma-anormalita-i.md) |
 | [Artiglieria](artiglieria.md) | Arma | Lancia-fucile: danno base degli spari ×1,2/1,4/1,7; Balestra pesante: danni ×1,2/1,4/1,7 | max 3; solo Lancia-fucile, Balestra pesante | [Gemma Artiglieria](../oggetti/gemma-artiglieria-i.md) |
 | [Attacco forte](attacco-forte.md) | Offensiva | attacco = (attacco base + 25 per ogni 100 livelli completi) × 1,25/1,3/1,35 (+0,01 per ogni livello di Attacco su); sostituisce Attacco su | max 3 | [Gemma Attacco forte](../oggetti/gemma-attacco-forte-i.md) |

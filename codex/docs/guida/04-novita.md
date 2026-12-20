@@ -2,6 +2,25 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.11.6
+
+### Villaggio
+
+- Le **Barriere** ora allungano il raid di **20 minuti** per livello (prima 2)
+- Nel canale del **villaggio** i messaggi si cancellano dopo **10 minuti**, tranne i primi due in alto
+
+### Caccia
+
+- Sotto gli status del mostro ora compaiono anche i **Buff** di squadra del Corno da caccia, per esempio **Buff: Atk +20% · Aff +20%**
+- Gli **oggetti** si possono usare anche **prima del primo colpo** su un mostro
+- Puoi postare una **missione** ogni **10 minuti** (prima ogni ora)
+- **Amicizia** ora dà **+2% / +3% / +5%** per ogni compagno che ha colpito il mostro (prima +3% / +5% / +10%)
+- A fine caccia **esperienza**, **zenny** e **materiali** arrivano a ognuno in un **messaggio privato**, con l'esperienza **davvero ottenuta** (dopo i limiti di livello). Se non ti arriva, premi **🎁 Le mie ricompense** sotto il messaggio della vittoria
+
+### Market
+
+- **Ticket esperienza**: **3 al giorno**, **100.000** zenny l'uno, **+25.000** esperienza. Si può usare fino a **metà del livello** del giocatore più alto del server
+
 ## Versione 0.11.5
 
 ### Esperienza
@@ -241,41 +260,3 @@ Le note delle ultime versioni del bot, dalla più recente.
 - Nelle spedizioni i gioielli escono più spesso: 30% invece di 20%
 - Dalla **Giungla** in poi ogni spedizione dà 2 tipi di gioiello: **Giungla** e **Picchi innevati** suiko e akito, **Vulcano** e **Torre antica** akito e lucedisol, dal **Crepaccio del drago** in poi scorrisangue e lapislazuli
 - Al **Market** puoi comprare fino a 15 gioielli al giorno per tipo (prima 10)
-
-## Versione 0.10.8
-
-### Villaggio
-
-- **Miniera** e **Fattoria** consegnano più spesso: la Fattoria ogni 15 mostri uccisi (prima 33), la Miniera ogni 25 (prima 50). Se cadono sullo stesso mostro arrivano insieme in un'unica consegna
-- Ogni consegna dà da 1 a 2 materiali al livello 1 dell'edificio, e ogni livello in più alza di 1 sia il minimo che il massimo (livello 3: da 3 a 4)
-- Nella **Cassetta delle lettere** la consegna occupa una riga sola invece di un nome per giocatore. Il bottone 📦 **La mia consegna** mostra solo a te cosa hai ricevuto. I materiali arrivano comunque da soli nell'inventario, anche a chi non è presente
-
-### Spedizioni
-
-- Gli oggetti rari delle spedizioni escono più spesso: 20% invece di 8% (per esempio i gioielli)
-
-### Esperienza
-
-- Chi è molto sotto il livello del mostro non prende più tutta l'esperienza dell'uccisione: al massimo prende quella di un mostro adatto al suo livello +20%. Un livello 3 che aiuta a uccidere il mostro 50 prende 72 punti invece di 1593 (prima saliva di 4 livelli in un colpo). Vale anche per la **Ricerca**. Chi è vicino al livello del mostro non perde niente
-
-### Abilità
-
-- **Tutto per tutto** più debole: il colpo fa danno x (1 + 0,5 x stamina consumata) x il valore dell'abilità (x0,9 / x1 / x1,1), invece di danno x stamina consumata x il valore. Con 10 stamina e l'abilità al livello 2 il colpo passa da x10 a x6
-
-### Ticket mostro
-
-- I ticket ora sono per gradi di mostri: **Ticket mostri 1-20**, **21-40**, **41-60**, **61-80** e **81-100**. Con un ticket evochi il mostro che vuoi del suo grado, fino al record della Gilda: se il record è il mostro 10 del ciclo 2, il mostro 11 si evoca solo al ciclo 1
-- Dai mostri sconfitti e dai **Box di gilda** arrivano solo i nuovi ticket del grado
-- Al 🛒 **Market** il bottone 🔄 **Converti ticket** cambia tutti i ticket di un solo mostro che hai nel ticket del loro grado, uno per uno (Teostra, il mostro 55, diventa un Ticket mostri 41-60). Finché non li converti continuano a evocare il loro mostro
-- **/evoca** ha l'opzione **mostro** per scegliere il numero del mostro da evocare
-
-### Market
-
-- Al Market si comprano i **gioielli** per gemme e amuleti, dal loro livello e al massimo 10 al giorno per tipo: **Gioiello suiko** 15.000 zenny, **akito** 35.000, **lucedisol** 80.000, **scorrisangue** 150.000, **lapislazuli** 210.000
-- Nuovo bottone ♻️ **Ricicla**: ricicli un'arma o un'armatura che non ti serve (per esempio fatta due volte per sbaglio) e ti torna il 75% dei materiali e degli zenny che è costata, compresi i gradi da cui l'hai migliorata. Il pezzo che indossi non si ricicla, le altre copie sì
-
-### Forgia
-
-- Nel **Profilo** il bottone 🔗 **Collega la Forgia** ti dà un codice personale e un link: aperto il link, la Forgia del sito legge da sola il tuo inventario ogni volta che la apri, senza caricare il file
-- Il codice lo vedi solo tu e il bot non lo conserva: se lo perdi o finisce in giro premi **Nuovo codice** e quello di prima smette di funzionare. Chi ha il codice vede il tuo inventario ma non può cambiarlo
-- Il bottone 📤 **Esporta per la Forgia** con il file resta

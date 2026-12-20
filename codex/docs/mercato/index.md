@@ -25,7 +25,7 @@ Al mercato si **comprano** consumabili, gioielli e ticket, si **vendono** materi
 | [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket mostri | posta una missione | 50.000 zenny | 1 | 2 (se ne hai meno di 5) |
 | [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket mostri | posta una missione | 75.000 zenny | 1 | 2 (se ne hai meno di 5) |
 | [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket mostri | posta una missione | 100.000 zenny | 1 | 2 (se ne hai meno di 5) |
-| [Ticket esperienza](../oggetti/ticket-esperienza.md) | ticket | +20.000 esperienza appena comprato (senza i limiti dei mostri) | 200.000 zenny | 1 (solo sotto il 120) | 1 |
+| [Ticket esperienza](../oggetti/ticket-esperienza.md) | ticket | +25.000 esperienza appena comprato (senza i limiti dei mostri) | 100.000 zenny | fino a metà del livello più alto | 3 |
 
 ### Consumabili
 
@@ -230,7 +230,7 @@ Prezzo fisso, al massimo **2 al giorno per tipo** e solo se ne hai **meno di 5**
 
 ### Ticket esperienza
 
-Uno al giorno, solo **sotto il livello 120**: dà subito **+20.000 esperienza**, senza i limiti dell'esperienza dei mostri.
+**Tre al giorno**, a **100.000 zenny** l'uno, solo fino a **metà del livello del giocatore più alto** del server: ognuno dà subito **+25.000 esperienza**, senza i limiti dell'esperienza dei mostri (dalla 0.11.6).
 
 ## Vendere
 

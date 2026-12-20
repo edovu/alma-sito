@@ -13,6 +13,10 @@ DOCS = os.path.join(OUT, "docs")
 wb = openpyxl.load_workbook(DB, read_only=True, data_only=True)
 
 
+def _ore_min(m):
+    h, m = divmod(m, 60)
+    return (f"{h} or{'a' if h == 1 else 'e'}" if h else "") + (f" e {m} minuti" if h and m else f"{m} minuti" if m else "")
+
 def sheet(name):
     rows = list(wb[name].iter_rows(values_only=True))
     head = rows[0]
@@ -1387,7 +1391,7 @@ def descrizione(o):
         a, b = map(int, re.search(r"(\d+)-(\d+)", o["nome"]).groups())
         return f"Posta una [missione](../guida/01-come-si-gioca.md#le-missioni) su un mostro a scelta tra il {a} e il {b} ([{MOSTRI[a]}](../mostri/{MSLUG[a]}.md) … [{MOSTRI[b]}](../mostri/{MSLUG[b]}.md)), fino al record della Gilda."
     if t == "ticket esperienza":
-        return "Dà subito **+20.000 esperienza** appena comprato, senza i limiti dell'esperienza dei mostri, e lo annuncia in chat."
+        return "Dà subito **+25.000 esperienza** appena comprato, senza i limiti dell'esperienza dei mostri, e lo annuncia in chat."
     r = CONS_MKT.get(i)
     return f"Consumabile da usare in caccia: **{r[2]}** (durata: {r[3]})." if r else "Consumabile."
 
@@ -1499,7 +1503,7 @@ def limiti_ogg(o):
     if t == "ticket mostri":
         out.append("Al Mercato si comprano solo se ne hai **meno di 5**. Si scelgono solo i mostri già raggiunti dalla Gilda.")
     if t == "ticket esperienza":
-        out.append("Solo **sotto il livello 120**; si usa appena comprato.")
+        out.append("Solo fino a **metà del livello del giocatore più alto** del server; si usa appena comprato (dalla 0.11.6; prima uno al giorno sotto il livello 120).")
     if t == "box":
         out.append("Con **50 talismani** in borsa i box che danno talismani non si aprono.")
     return out
@@ -1643,7 +1647,7 @@ for r in TICK_MKT.values():
     righe.append((olink(r[0], "../oggetti/", r[1]), "ticket mostri", "posta una missione", f"{num(r[8])} zenny", r[5], f"{r[6]} (se ne hai meno di 5)"))
 _te = MKT_ID.get(1430)
 if _te:
-    righe.append((olink(1430, "../oggetti/", _te[1]), "ticket", _te[2], f"{num(_te[8])} zenny", "1 (solo sotto il 120)", _te[6]))
+    righe.append((olink(1430, "../oggetti/", _te[1]), "ticket", _te[2], f"{num(_te[8])} zenny", "fino a metà del livello più alto", _te[6]))
 s = ["# Mercato", "",
      "Al mercato si **comprano** consumabili, gioielli e ticket, si **vendono** materiali, risorse, gioielli, gemme e talismani, "
      "si **riciclano** armi e armature e si **convertono** i vecchi ticket di un solo mostro.", "",
@@ -1661,7 +1665,7 @@ s += ["### Gioielli", "",
       "### Ticket mostri", "",
       "Prezzo fisso, al massimo **2 al giorno per tipo** e solo se ne hai **meno di 5**. Si posta una missione su un mostro a scelta del gruppo, fino al record della Gilda.", "",
       "### Ticket esperienza", "",
-      "Uno al giorno, solo **sotto il livello 120**: dà subito **+20.000 esperienza**, senza i limiti dell'esperienza dei mostri.", "",
+      "**Tre al giorno**, a **100.000 zenny** l'uno, solo fino a **metà del livello del giocatore più alto** del server: ognuno dà subito **+25.000 esperienza**, senza i limiti dell'esperienza dei mostri (dalla 0.11.6).", "",
       "## Vendere", "",
       "- **Si vendono:** materiali dei mostri, risorse, gioielli e oggetti delle spedizioni, [gemme](../gemme/index.md) e [talismani](../talismani/index.md). Il prezzo è nella pagina di ogni [oggetto](../oggetti/index.md).",
       "- **Non si vendono:** armi e armature (ma si [riciclano](#riciclare-armi-e-armature)), ticket, Box di gilda e consumabili.",
@@ -1684,7 +1688,7 @@ EDIFICI = ["Capo", "Fabbro", "Barriere", "Miniera", "Fattoria", "Calderone", "Es
 EFFETTI_EDIFICI = {  # dal codice del bot 0.10.8
     "Capo": "Nessun altro edificio può superare il suo livello. Dal livello 1 attiva i **raid** al villaggio; più è alto, più vita ha il mostro del raid.",
     "Fabbro": "Ogni livello aumenta di 1 il danno che ogni difensore fa al mostro del raid.",
-    "Barriere": "Ogni livello allunga il raid di 2 minuti (la base è 1 ora), così c'è più tempo per difendersi.",
+    "Barriere": "Ogni livello allunga il raid di **20 minuti** (la base è 1 ora; prima della 0.11.6 erano 2 minuti), così c'è più tempo per difendersi.",
     "Miniera": "Ogni **22 mostri** uccisi dalla Gilda consegna a ogni cacciatore registrato (anche se non è presente) **3 minerali o oggetti gacha diversi** a caso tra quelli sbloccati dal suo livello: da **L+1 a L+2** pezzi ciascuno, con L il livello della Miniera (livello 1: 2-3, livello 3: 4-5). Al livello 0 non consegna niente.",
     "Fattoria": "Ogni **11 mostri** uccisi dalla Gilda consegna a ogni cacciatore registrato (anche se non è presente) **3 oggetti diversi** tra piante, semi e insetti, a caso tra quelli sbloccati dal suo livello: da **L+1 a L+2** pezzi ciascuno, con L il livello della Fattoria (livello 1: 2-3, livello 3: 4-5). Al livello 0 non consegna niente.",
     "Calderone": "Livelli da 1 a **5**. Ogni **33 mostri** uccisi dalla Gilda consegna a ogni cacciatore **1 materiale di mostro** a caso per livello del Calderone (×1-2 ciascuno; comune 60%, non comune 30%, raro 10%), dei mostri 1-20 al livello 1, 1-40 al 2 e così via. Permette anche di **scambiare materiali**: vedi [Calderone](#scambiare-materiali-al-calderone).",
@@ -1716,7 +1720,7 @@ RAID_VITA = [3, 6, 10, 15, 20, 25, 30, 40, 55, 70]
 def valore_edificio(nome, lv):
     return {"Capo": f"vita del mostro dei raid {RAID_VITA[lv - 1] if lv <= len(RAID_VITA) else '—'}; altri edifici fino al livello {lv}",
             "Fabbro": f"+{lv} danno per colpo nei raid",
-            "Barriere": f"raid di {60 + 2 * lv} minuti",
+            "Barriere": f"raid di {_ore_min(60 + 20 * lv)}",
             "Miniera": f"{lv + 1}-{lv + 2} pezzi per oggetto",
             "Fattoria": f"{lv + 1}-{lv + 2} pezzi per oggetto",
             "Calderone": f"{lv} material{'e' if lv == 1 else 'i'} a consegna; scambi con i mostri 1-{20 * lv}"}.get(nome, "")
@@ -1750,7 +1754,7 @@ s = ["# Villaggio", "",
      "Con il Capo almeno al livello 1, ogni tanto un mostro **attacca il villaggio**: tra le **7 e le 23**, da 5 a 8 ore dopo il raid precedente, "
      "e solo se qualcuno ha attaccato o fatto una ricerca negli ultimi 15 minuti. Se la pausa finisce di notte, il raid parte la mattina, dopo il primo mostro ucciso.", "",
      "- Il bottone **Difendi** dà un colpo a testa per raid: il danno è il tuo livello diviso 50 (minimo 1) più il livello del [Fabbro](fabbro.md).",
-     "- La vita del mostro dipende dal [Capo](capo.md); il raid dura **1 ora** più 2 minuti per ogni livello delle [Barriere](barriere.md).",
+     "- La vita del mostro dipende dal [Capo](capo.md); il raid dura **1 ora** più **20 minuti** per ogni livello delle [Barriere](barriere.md) (dalla 0.11.6).",
      "- Se il mostro non viene sconfitto in tempo: **15%** che se ne vada senza danni; altrimenti, se c'è un'[esca](esca.md) pronta, la distrugge; "
      "altrimenti un edificio a caso di livello 2 o più perde un livello."]
 write("villaggio/index.md", "\n".join(s))
@@ -1839,7 +1843,7 @@ for o in VISIBILI:
         SBL[o["livello"]]["Miniera"].append(olink(o["id"], "../oggetti/"))
 for r in list(CONSUMABILI) + list(GIOI_MKT.values()):
     SBL[r[5]]["Mercato"].append(olink(r[0], "../oggetti/", r[1]))
-SBL[1]["Mercato"] += ["[ticket mostri](mercato-ticket)", "[Ticket esperienza](../oggetti/ticket-esperienza.md) (fino al livello 119)"]
+SBL[1]["Mercato"] += ["[ticket mostri](mercato-ticket)", "[Ticket esperienza](../oggetti/ticket-esperienza.md)"]
 SBL[1]["Mercato"] = [x.replace("(mercato-ticket)", "(../mercato/index.md#ticket-mostri)") for x in SBL[1]["Mercato"]]
 _FN = {"base": "fascia base", "medio": "fascia media", "alto": "fascia alta", "combinata": "combinate", "essenza": "essenza", "essenza II": "essenza II", "maestro": "Maestro e Dio"}
 _gem = collections.defaultdict(set)

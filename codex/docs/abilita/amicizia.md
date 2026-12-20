@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | tutte le armi: danno ×(1,05 + 0,03 per ogni altro giocatore che ha già colpito il mostro) |
-| 2 | tutte le armi: danno ×(1,05 + 0,05 per ogni altro giocatore che ha già colpito il mostro) |
-| 3 | tutte le armi: danno ×(1,05 + 0,1 per ogni altro giocatore che ha già colpito il mostro) |
+| 1 | tutte le armi: danno ×(1,05 + 0,02 per ogni altro giocatore che ha già colpito il mostro) |
+| 2 | tutte le armi: danno ×(1,05 + 0,03 per ogni altro giocatore che ha già colpito il mostro) |
+| 3 | tutte le armi: danno ×(1,05 + 0,05 per ogni altro giocatore che ha già colpito il mostro) |
 
 ## Dove si trova
 

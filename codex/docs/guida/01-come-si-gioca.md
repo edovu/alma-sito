@@ -24,7 +24,8 @@ Le risposte del bot sono visibili **solo a te** e si cancellano da sole: dopo **
 - I mostri compaiono **uno alla volta**, in ordine dal [mostro](../mostri/index.md) 1 al 100. Dopo il 100 parte il **ciclo** successivo, con mostri più forti, fino al ciclo 10 (che poi si ripete). Il messaggio della caccia ha come titolo il nome del mostro e sotto, in corsivo, *Ciclo X · Mostro N*.
 - Sotto al mostro ci sono quattro bottoni:
     - **Attacca**: un clic è un attacco.
-    - **Oggetti**: usa i [consumabili](../mercato/index.md#consumabili) comprati al Market.
+    - **Oggetti**: usa i [consumabili](../mercato/index.md#consumabili) comprati al Market, anche prima del primo colpo.
+- Sotto gli stati del mostro compaiono anche i **Buff** di squadra del Corno da caccia (per esempio *Buff: Atk +20% · Aff +20%*).
     - **Segnala**: tagga il ruolo della caccia, una volta per mostro.
     - **Ricerca**: si attiva quando il mostro muore, **solo per chi non l'ha attaccato**. Dà l'esperienza dell'uccisione più quella di 2 colpi di stamina, zenny e qualche materiale, una volta per mostro.
 
@@ -49,6 +50,8 @@ Quando il mostro muore, chi l'ha colpito riceve:
 - l'**esperienza dell'uccisione**, uguale per tutti, ma al massimo il 120% dell'esperienza del tuo livello e al massimo **1 livello** per uccisione (vedi [Esperienza e livelli](../profilo/index.md#esperienza-e-livelli));
 - **zenny**;
 - i **materiali** del mostro: comune, non comune e raro si tirano ognuno a parte, e nei cicli alti possono uscire più volte (vedi le [probabilità per ciclo](../mostri/index.md#rarita-dei-materiali-per-ciclo)).
+
+Esperienza, zenny e materiali arrivano a ognuno in un **messaggio privato**, con l'esperienza **davvero ottenuta** (dopo i limiti di livello). Se non arriva, premi 🎁 **Le mie ricompense** sotto il messaggio della vittoria.
 
 A volte esce anche il **ticket mostri** del suo grado (5%: per esempio il Ticket mostri 41-60 dai mostri 41-60) o un **ticket sfida** (1% ogni 4 gradi del mostro, fino al 25%). Se qualcuno ha rotto una [parte del mostro](03-stati-e-danni.md#parti-del-mostro), ci sono materiali o esperienza e zenny in più. Dopo circa 45 secondi compare il mostro successivo.
 
@@ -85,7 +88,7 @@ Dal bottone 🎟️ **Posta una missione** della Bacheca: scegli il ticket, poi 
 - Non sposta mai la caccia della Gilda.
 - Quando viene sconfitto o scappa, dopo **5 minuti** i suoi messaggi spariscono dal canale (il mostro, la sconfitta o fuga, i materiali, la chiamata a raccolta), così non coprono la caccia della Gilda.
 - Il ciclo si sceglie da 1 fino al record della Gilda per quel mostro: su un mostro mai raggiunto non si posta una missione. Per esempio, con il record al mostro 10 del ciclo 2, il mostro 10 si sceglie fino al ciclo 2 e il mostro 11 solo al ciclo 1.
-- Una missione alla volta; ogni giocatore può postarne **una ogni ora**.
+- Una missione alla volta; ogni giocatore può postarne **una ogni 10 minuti** (dalla 0.11.6; prima una ogni ora).
 
 I ticket mostri si ottengono uccidendo i mostri della caccia (10%), aprendo i [Box di gilda](../spedizioni/index.md#box-di-gilda), che danno 2 ticket del loro grado (il leggendario 3), o al [Market](../mercato/index.md#ticket-mostri). I **vecchi ticket di un solo mostro** (fino alla 0.10.7) servono ancora per una missione su quel mostro, ma non si trovano più: al 🛒 Market il bottone 🔄 **Converti ticket** li cambia gratis, uno per uno, nel ticket del loro grado (Teostra, il mostro 55, diventa un Ticket mostri 41-60). Nello stesso pannello **Posta una missione** c'è il bottone 🎁 **Apri box** (col numero di box che hai), dove scegli il box, vedi cosa contiene e la probabilità di un talismano, e lo apri.
 

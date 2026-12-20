@@ -1,6 +1,6 @@
 # Ticket esperienza
 
-Dà subito **+20.000 esperienza** appena comprato, senza i limiti dell'esperienza dei mostri, e lo annuncia in chat.
+Dà subito **+25.000 esperienza** appena comprato, senza i limiti dell'esperienza dei mostri, e lo annuncia in chat.
 
 ## Dove si ottiene
 
@@ -12,13 +12,13 @@ Non serve per costruire niente: si può vendere.
 
 ## Mercato
 
-- **Compra:** 200.000 zenny (prezzo fisso), dal livello 1.
+- **Compra:** 100.000 zenny (prezzo fisso), dal livello 1.
 - **Vendi:** non si vende.
 
 ## Limiti
 
-- Al Mercato se ne comprano al massimo **1 al giorno**.
-- Solo **sotto il livello 120**; si usa appena comprato.
+- Al Mercato se ne comprano al massimo **3 al giorno**.
+- Solo fino a **metà del livello del giocatore più alto** del server; si usa appena comprato (dalla 0.11.6; prima uno al giorno sotto il livello 120).
 
 ---
 

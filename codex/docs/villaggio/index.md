@@ -41,7 +41,7 @@ Dal menu `/villaggio` la Gilda può far **salire** o **scendere** la caccia di u
 Con il Capo almeno al livello 1, ogni tanto un mostro **attacca il villaggio**: tra le **7 e le 23**, da 5 a 8 ore dopo il raid precedente, e solo se qualcuno ha attaccato o fatto una ricerca negli ultimi 15 minuti. Se la pausa finisce di notte, il raid parte la mattina, dopo il primo mostro ucciso.
 
 - Il bottone **Difendi** dà un colpo a testa per raid: il danno è il tuo livello diviso 50 (minimo 1) più il livello del [Fabbro](fabbro.md).
-- La vita del mostro dipende dal [Capo](capo.md); il raid dura **1 ora** più 2 minuti per ogni livello delle [Barriere](barriere.md).
+- La vita del mostro dipende dal [Capo](capo.md); il raid dura **1 ora** più **20 minuti** per ogni livello delle [Barriere](barriere.md) (dalla 0.11.6).
 - Se il mostro non viene sconfitto in tempo: **15%** che se ne vada senza danni; altrimenti, se c'è un'[esca](esca.md) pronta, la distrugge; altrimenti un edificio a caso di livello 2 o più perde un livello.
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->
