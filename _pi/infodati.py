@@ -219,6 +219,19 @@ def asse_ore(w, h, m, x):
     return "".join(s)
 
 
+def patch_del_giorno(D):
+    """Eventi "Patch X.Y" del giorno, ognuno con il confronto con la versione precedente ("0.11.6 → 0.11.7")."""
+    out = []
+    for e in D["eventi"]:
+        if not e["tipo"].startswith("Patch "):
+            continue
+        v = e["tipo"][6:].strip()
+        r = D["con"].execute("select tipo from eventi where tipo like 'Patch %' and tipo<>? and ts<? order by ts desc, id desc limit 1",
+                             (e["tipo"], e["ts"])).fetchone()
+        out.append(dict(e, versione=v, confronto=f'{r[0][6:].strip()} → {v}' if r else v))
+    return out
+
+
 def grafico_posizione(D):
     cacce = D["cacce"]
     if not cacce:
@@ -236,6 +249,13 @@ def grafico_posizione(D):
     p0 = (D["prima"][0] - 1) * MOSTRI_PER_CICLO + D["prima"][1] if D["prima"] else cacce[0]["posizione"]
     s.append(f'<line x1="{ML}" x2="{W - MR}" y1="{y(p0):.1f}" y2="{y(p0):.1f}" class="partenza"><title>Partenza del giorno: {pos((p0 - 1) // MOSTRI_PER_CICLO + 1, (p0 - 1) % MOSTRI_PER_CICLO + 1)}</title></line>'
              f'<text x="{W - MR - 4}" y="{y(p0) - 5:.1f}" text-anchor="end" class="asse">partenza</text>')
+    ultimo_x, riga = -999, 0
+    for e in patch_del_giorno(D):
+        X = x(e["ts"]); dx, ancora = (4, "start") if X < W - MR - 110 else (-4, "end")
+        riga = riga + 1 if X - ultimo_x < 130 else 0; ultimo_x = X
+        s.append(f'<line x1="{X:.1f}" x2="{X:.1f}" y1="{MT}" y2="{H - 28}" class="patch"><title>{ora(e["ts"])} · patch {E(e["confronto"])}'
+                 + (f': {E(e["testo"])}' if e["testo"] else "") + '</title></line>'
+                 f'<text x="{X + dx:.1f}" y="{H - 34 - 13 * riga}" text-anchor="{ancora}" class="asse pv">{E(e["confronto"])}</text>')
     punti = " ".join(f'{x(h["ts"]):.1f},{y(h["posizione"]):.1f}' for h in cacce)
     s.append(f'<polyline points="{punti}" class="linea"/>')
     for h in cacce:
@@ -319,6 +339,7 @@ th{color:var(--mu);font-weight:600}th:first-child,td:first-child,td.l,th.l{text-
 .graf{width:100%;min-width:520px;height:auto;display:block}.griglia{stroke:var(--li);stroke-width:1}.asse{fill:var(--mu);font-size:11px}
 .linea{fill:none;stroke:var(--li2);stroke-width:2;stroke-linejoin:round}.fuga{fill:var(--ko);stroke:var(--bg);stroke-width:1.5}
 .partenza{stroke:#b9bfc6;stroke-width:1.5}.record{fill:var(--ac);stroke:var(--bg);stroke-width:2}.rec{fill:var(--ac);font-weight:700}
+.patch{stroke:var(--ok);stroke-width:5;opacity:.22}.pv{fill:var(--ok);font-weight:600}
 .sel{fill:var(--ac);opacity:.12}.graf.piccolo{min-width:300px}
 .riga{display:grid;grid-template-columns:minmax(0,2fr) minmax(14rem,1fr);gap:1rem;align-items:start}
 .due{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1rem;align-items:start}
@@ -457,7 +478,8 @@ def report(con, g):
         a.append(f'<p>Ritmo: {nf(R["uccisioni"] / ore_att, 1)} uccisioni per ora di gioco ({pl(ore_att, "ora", "ore")} con almeno una caccia).</p>')
     s.append('<h2>Dove è arrivata la gilda</h2><div class="riga"><div><div class="tab">' + grafico_posizione(D) + '</div>'
              + '<p class="leg"><i style="background:var(--li2)"></i>posizione (ciclo e mostro)<i style="background:var(--ko);border-radius:50%"></i>fuga'
-             + '<i style="background:var(--ac);border-radius:50%"></i>record del giorno<i style="background:#b9bfc6;height:3px;vertical-align:3px"></i>partenza</p></div>'
+             + '<i style="background:var(--ac);border-radius:50%"></i>record del giorno<i style="background:#b9bfc6;height:3px;vertical-align:3px"></i>partenza'
+             + ('<i style="background:var(--ok);opacity:.35;width:5px"></i>patch' if patch_del_giorno(D) else '') + '</p></div>'
              + '<div class="lato"><h3>In breve</h3>' + "".join(a) + '</div></div>')
 
     # cacce per ora e per giorno, con l'analisi
