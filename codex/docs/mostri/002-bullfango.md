@@ -142,7 +142,7 @@ Mostro di **grado 2** su 100. Livello consigliato: **3** al ciclo 1, **493** al 
 | [Bullfango: Zanna](../oggetti/bullfango-zanna.md) | non comune | 200% (sicuro + 2 pezzi in più) |
 | [Bullfango: Criniera](../oggetti/bullfango-criniera.md) | raro | 100% |
 | [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket | 10% |
-| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 1% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (51%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (25%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,3%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) o [Ticket sfida VI](../oggetti/ticket-sfida-vi.md) (1,6%) | ticket sfida | 1% |
 
 </div>
 

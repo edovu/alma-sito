@@ -10,7 +10,7 @@ Materiale **raro** del [Shen Gaoren](../mostri/097-shen-gaoren.md), il mostro di
 
 ## A cosa serve
 
-- **Armi:** Drago VI (tutte le classi, ×980)
+- **Armi:** Drago VI (tutte le classi, ×980); Drago VII (tutte le classi, ×1.372); Drago VIII (tutte le classi, ×1.921)
 - **Armature:** [Set Shen Gaoren](../armature/set-shen-gaoren.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
 - **Gemme:** [Gemma Sovraccarico III](gemma-sovraccarico-iii.md) ×161
 - **Villaggio:** [Barriere](../villaggio/barriere.md) livello 10 ×1.575 (totale della gilda)

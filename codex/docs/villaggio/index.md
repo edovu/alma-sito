@@ -30,7 +30,7 @@ Il villaggio è della **gilda**: i cacciatori lo fanno crescere **donando materi
 
 ## Mensa ed Elezione
 
-Dal menu `/villaggio` la Gilda può far **salire** o **scendere** la caccia di un ciclo, con il **ticket sfida del ciclo in corso** (I nel ciclo 1, II nei cicli 2-3, III nei 4-5, IV nei 6-7, V dall'8).
+Dal menu `/villaggio` la Gilda può far **salire** o **scendere** la caccia di un ciclo, con il **ticket sfida del ciclo in corso** (I nel ciclo 1, II nei cicli 2-3, III nei 4-5, IV nei 6-7, V negli 8-9, VI nel 10).
 
 - **Mensa**: ogni **5 ticket** donati, dal mostro successivo la caccia passa al **mostro 1 del ciclo sopra**, mai oltre il ciclo del record della Gilda né oltre il 10. Se la caccia finisce in un ciclo che vuole un altro tipo di ticket, i ticket donati tornano a chi li aveva dati.
 - **Elezione**: dal ciclo 2, con **1 ticket** sfida del ciclo indici un voto di **15 minuti** nel canale della caccia: 🟢 per scendere di un ciclo, 🔴 per restare. Vince la maggioranza; con un pareggio o nessun voto si resta. Se passa, si riparte dal **mostro 1 del ciclo sotto**.

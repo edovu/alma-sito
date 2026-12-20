@@ -142,7 +142,7 @@ Mostro di **grado 84** su 100. Livello consigliato: **126** al ciclo 1, **499** 
 | [Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) | non comune | 200% (sicuro + 2 pezzi in più) |
 | [Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) | raro | 100% |
 | [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
-| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 21% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (51%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (25%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,3%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) o [Ticket sfida VI](../oggetti/ticket-sfida-vi.md) (1,6%) | ticket sfida | 21% |
 
 </div>
 

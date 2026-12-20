@@ -10,7 +10,7 @@ Materiale **non comune** del [Shen Gaoren](../mostri/097-shen-gaoren.md), il mos
 
 ## A cosa serve
 
-- **Armi:** Drago VI (tutte le classi, ×1.960)
+- **Armi:** Drago VI (tutte le classi, ×1.960); Drago VII (tutte le classi, ×2.744); Drago VIII (tutte le classi, ×3.842)
 - **Armature:** [Set Shen Gaoren](../armature/set-shen-gaoren.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
 - **Gemme:** [Gemma Sovraccarico II](gemma-sovraccarico-ii.md) ×50
 - **Villaggio:** [Barriere](../villaggio/barriere.md) livello 9 ×1.603 (totale della gilda)

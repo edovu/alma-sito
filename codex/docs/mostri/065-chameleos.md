@@ -142,7 +142,7 @@ Mostro di **grado 65** su 100. Livello consigliato: **100** al ciclo 1, **498** 
 | [Chameleos: Coda](../oggetti/chameleos-coda.md) | non comune | 200% (sicuro + 2 pezzi in più) |
 | [Chameleos: Gemma](../oggetti/chameleos-gemma.md) | raro | 100% |
 | [Ticket mostri 61-80](../oggetti/ticket-mostri-61-80.md) | ticket | 10% |
-| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 17% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (51%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (25%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,3%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) o [Ticket sfida VI](../oggetti/ticket-sfida-vi.md) (1,6%) | ticket sfida | 17% |
 
 </div>
 

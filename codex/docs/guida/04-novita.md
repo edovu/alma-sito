@@ -2,6 +2,33 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.11.7
+
+### Armi
+
+- Nuovi gradi **VII** e **VIII** per ogni ramo e classe
+- VII e VIII chiedono più materiali del VI e il nuovo **Ticket sfida VI**, che cade dal **ciclo 10**
+- I potenziamenti restano **dentro il ramo**: il grado I di ogni ramo si crea da zero, senza consumare un'arma di un altro ramo
+- **Fulmine** diventa **Tuono** e **Fatalis** diventa **Antico**
+
+### Danni rifatti (tutti i gradi, anche le armi che hai già)
+
+- **Osso** 1,10 → 2,14 · **Ferro** 1,21 → 2,47 · **Brutale** 1,33 → 2,71 · **Status** 1,15 → 2,34 (I → VIII)
+- **Fiamma** 2,40 → 10,70 · **Gelo, Marea, Tuono, Drago** 2,10 → 9,36 · **Antico** 2,30 → 10,60
+
+### Effetti dei rami
+
+- **Status**: probabilità di status dal **10%** al **50%** (I-VIII)
+- **Tuono**: ignora il **15%** della difesa del mostro
+- **Marea**: critico **+0,2**
+- **Gelo**: affinità **25%**
+- **Drago**: **1 / 2 / 3** slot gemma (I-III, IV-VI, VII-VIII)
+- **Antico**: affinità **10%**, critico **+0,1**, ignora il **10%** della difesa, **1** slot gemma (**2** dal VI)
+
+### Correzioni
+
+- **Codice build (FG1)**: se ti manca un'arma, un'armatura o un amuleto di grado alto, Alma crea anche i gradi prima (se hai materiali e zenny per tutti)
+
 ## Versione 0.11.6
 
 ### Villaggio
@@ -20,6 +47,10 @@ Le note delle ultime versioni del bot, dalla più recente.
 ### Market
 
 - **Ticket esperienza**: **3 al giorno**, **100.000** zenny l'uno, **+25.000** esperienza. Si può usare fino a **metà del livello** del giocatore più alto del server
+
+### Correzioni
+
+- **/set carica**: le gemme già incastonate nell'equipaggiamento attuale ora contano per il set (prima risultavano 0 e non venivano rimesse)
 
 ## Versione 0.11.5
 
@@ -233,30 +264,3 @@ Le note delle ultime versioni del bot, dalla più recente.
 ### Market
 
 - Si comprano i **Ticket mostri** dei gradi: 1-20 a 25.000, 21-40 a 30.000, 41-60 a 50.000, 61-80 a 75.000 e 81-100 a 100.000 zenny. Max 3 al giorno per tipo, solo se ne hai meno di 5
-
-## Versione 0.10.9
-
-### Armature
-
-- Abilità delle armature dei mostri 1-100 ridistribuite: nello stesso set ogni pezzo ha un'abilità diversa, e la stessa abilità non sta più sempre nello stesso pezzo
-- I set con un'essenza hanno abilità che vanno d'accordo con l'essenza. **Teostra** ha **Tutto per tutto**, **Stamina su** e **Ripresa**, **Tigrex** ha **Guardia** e **Zinogre** ha **Incessante**
-- Nei tier alti alcune abilità si evolvono in un'abilità composta: **Occhio critico** e **Bonus critico** diventano **Lampo**, **Attacco su** diventa **Furia**, **Vita su** e **Difesa su** diventano **Fortezza**, **Attacco perforante** e **Indebolito** diventano **Oscurità**
-- Tier 1: abilità composte solo nei set dei mostri 95-100
-- Tier 2: le abilità possono già salire di un punto, e dal mostro 81 un pezzo diventa già composto
-- Tier 3: ogni pezzo ha almeno 1 slot gemma
-- Tier 4: ogni pezzo ha almeno un'abilità da 2 punti
-- Tier 5: dal mostro 41 ogni pezzo ha 2 abilità, e dal mostro 81 una delle due è composta o già al massimo
-- I pezzi che hai già prendono da soli le nuove abilità; difesa, materiali ed essenze non cambiano
-
-### Gemme
-
-- Le gemme di **livello I** si fanno al livello 60 (difesa, supporto, utilità) o al 120 (danno, critico e abilità composte)
-- Le gemme di **livello II** si fanno al livello 200 o al 250, con la stessa divisione
-- Nuove gemme di **livello III** da 3 punti, dal livello 300 o 350: si fanno migliorando la gemma II al **Fabbro**. Non c'è la gemma III per le abilità che arrivano solo a 2 punti
-- Le gemme I al 120 usano il **Gioiello akito** invece del lucedisol
-
-### Gioielli
-
-- Nelle spedizioni i gioielli escono più spesso: 30% invece di 20%
-- Dalla **Giungla** in poi ogni spedizione dà 2 tipi di gioiello: **Giungla** e **Picchi innevati** suiko e akito, **Vulcano** e **Torre antica** akito e lucedisol, dal **Crepaccio del drago** in poi scorrisangue e lapislazuli
-- Al **Market** puoi comprare fino a 15 gioielli al giorno per tipo (prima 10)

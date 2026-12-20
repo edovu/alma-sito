@@ -142,7 +142,7 @@ Mostro di **grado 88** su 100. Livello consigliato: **131** al ciclo 1, **499** 
 | [Kushala Daora ruggine: Piastra](../oggetti/kushala-daora-ruggine-piastra.md) | non comune | 200% (sicuro + 2 pezzi in più) |
 | [Kushala Daora ruggine: Gemma](../oggetti/kushala-daora-ruggine-gemma.md) | raro | 100% |
 | [Ticket mostri 81-100](../oggetti/ticket-mostri-81-100.md) | ticket | 10% |
-| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (52%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (26%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,5%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) | ticket sfida | 22% |
+| [Ticket sfida I](../oggetti/ticket-sfida-i.md) (51%) o [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (25%) o [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%) o [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,3%) o [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%) o [Ticket sfida VI](../oggetti/ticket-sfida-vi.md) (1,6%) | ticket sfida | 22% |
 
 </div>
 

@@ -10,7 +10,7 @@ Materiale **raro** del [Shagaru Magala](../mostri/092-shagaru-magala.md), il mos
 
 ## A cosa serve
 
-- **Armi:** Ghiaccio VI (tutte le classi, ×921)
+- **Armi:** Ghiaccio VI (tutte le classi, ×921); Ghiaccio VII (tutte le classi, ×1.289); Ghiaccio VIII (tutte le classi, ×1.805)
 - **Armature:** [Set Shagaru Magala](../armature/set-shagaru-magala.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
 - **Gemme:** [Gemma Punto debole III](gemma-punto-debole-iii.md) ×63, [Gemma Fortezza III](gemma-fortezza-iii.md) ×63
 - **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 10 ×1.575 (totale della gilda)

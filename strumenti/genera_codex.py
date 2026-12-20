@@ -474,7 +474,7 @@ def ramo_base(v):
 
 TIPO_CLASSE = {**{k: "da taglio" for k in (1, 2, 3, 6, 7, 8, 9, 10, 11)}, 4: "contundente", 5: "contundente", 15: "da taglio e contundente",
                12: "a distanza", 13: "a distanza", 14: "a distanza"}
-ROMANI = {1: "I", 2: "II", 3: "III", 4: "IV", 5: "V", 6: "VI"}
+ROMANI = {1: "I", 2: "II", 3: "III", 4: "IV", 5: "V", 6: "VI", 7: "VII", 8: "VIII"}
 
 def rami_albero(c):
     """Rami della classe c come albero, dai dati: {ramo: (padre, versione del padre, [(altro padre, versione)])}."""
@@ -504,6 +504,7 @@ def albero_svg(c, link=False):
     for k in T:
         depth(k)
     riga, n = {}, [0]
+    chiusi = not any(pa for pa, _, _ in T.values())   # 0.11.7: rami indipendenti, nessuna freccia
     def posa(k):
         if not figli[k]:
             riga[k] = n[0]; n[0] += 1
@@ -514,11 +515,15 @@ def albero_svg(c, link=False):
     for k in T:
         if not T[k][0]:
             posa(k)
+    if chiusi:
+        for j, k in enumerate(T):
+            prof[k], riga[k] = j % 5, j // 5
+        n[0] = (len(T) + 4) // 5
     for k, (pa, _, altre) in T.items():   # un ramo con più strade (il Finale) sta a metà fra tutti i suoi rami di partenza
         if altre:
             ps = [pa] + [x for x, _ in altre if x in T]
             riga[k] = sum(riga[x] for x in ps) / len(ps)
-    W, H, DX, DY, M = 150, 46, 200, 62, 8
+    W, H, DX, DY, M = 150, 46, (170 if chiusi else 200), 62, 8
     # colori scritti nel disegno (così si vede bene anche se il foglio di stile è vecchio o in cache); stile.css li può ritoccare
     COL = {"iniziale": ("#eee8dc", "#8a7a5c"), "fattoria": ("#e3e1d8", "#7d7a6c"), "brutale": ("#e8d2bd", "#8f5f36"), "tuono": ("#f6e7a4", "#a8871a"),
            "status": ("#d9ebc4", "#5d8a33"), "acqua": ("#c9def5", "#3b6ea8"), "fuoco": ("#f6c7b6", "#b4472a"), "ghiaccio": ("#d3f0f2", "#3c99a3"),
@@ -527,8 +532,9 @@ def albero_svg(c, link=False):
     X = lambda k: M + prof[k] * DX
     Y = lambda k: M + riga[k] * DY
     larg = M * 2 + max(prof.values()) * DX + W; alt = M * 2 + (n[0] - 1) * DY + H
-    s = [f'<svg class="albero" viewBox="0 0 {larg} {alt}" width="{larg}" style="display:block;min-width:640px;max-width:100%;height:auto;font-family:Roboto,sans-serif" role="img" aria-labelledby="alb-t{c}">'
-         f'<title id="alb-t{c}">Albero dei potenziamenti delle armi: da quale versione di un ramo si passa al ramo successivo</title>'
+    TITOLO = "I rami delle armi: ognuno va dal grado I all'VIII" if chiusi else "Albero dei potenziamenti delle armi: da quale versione di un ramo si passa al ramo successivo"
+    s = [f'<svg class="albero" viewBox="0 0 {larg} {alt}" width="{larg}" style="display:block;min-width:{560 if chiusi else 640}px;max-width:100%;height:auto;font-family:Roboto,sans-serif" role="img" aria-labelledby="alb-t{c}">'
+         f'<title id="alb-t{c}">{TITOLO}</title>'
          '<defs><marker id="freccia" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">'
          '<path d="M0 0L10 5L0 10z" class="punta" fill="{GR}"/></marker></defs>']
     def arco(da, a, cls, etichetta=None):
@@ -550,12 +556,17 @@ def albero_svg(c, link=False):
         fi, st = COL.get(slug(k), COL["iniziale"])
         g = (f'<rect class="nodo r-{slug(k)}" fill="{fi}" stroke="{st}" stroke-width="{2.5 if slug(k) == "finale" else 1.5}" x="{x}" y="{y}" width="{W}" height="{H}" rx="7"/>'
              f'<text class="nome" fill="#2a2118" font-size="14" font-weight="700" x="{x + W / 2:.0f}" y="{y + 20}" text-anchor="middle">{k}</text>'
-             f'<text class="sotto" fill="#4a3f33" font-size="11.5" x="{x + W / 2:.0f}" y="{y + 37}" text-anchor="middle">{NOME.get(k, "")} I–VI</text>')
+             f'<text class="sotto" fill="#4a3f33" font-size="11.5" x="{x + W / 2:.0f}" y="{y + 37}" text-anchor="middle">{NOME.get(k, "")} I–{ROMANI[max(a["versione"] for a in armi if a["classe"] == c and a["ramo"] == k)]}</text>')
         if link:
             g = f'<a href="?ramo={slug(k)}#armi" data-imposta="ramo" data-v="{slug(k)}"><title>Mostra le armi del ramo {k}</title>{g}</a>'
         s.append(g)
     s.append("</svg>")
     return '<div class="albero-wrap" style="overflow-x:auto;margin:.8em 0 1.2em">' + "".join(s) + "</div>"
+
+def attacco_ramo(rm):
+    l = sorted([a for a in armi if a["classe"] == 1 and a["ramo"] == rm], key=lambda a: a["versione"])
+    f = lambda v: f"×{v:.2f}".replace(".", ",")
+    return f"{f(l[0]['attack'])} → {f(l[-1]['attack'])}" if l else "—"
 
 def frase_rami(c):
     """Descrizione a parole dell'albero, dai dati."""
@@ -573,20 +584,20 @@ def frase_rami(c):
     return "; ".join(parti)
 
 s = ["# Armi", "",
-     f"Ci sono **{len(classi)} classi d'arma**, ognuna con la sua combo. Ogni classe ha **{len(rami)} rami** di potenziamento e ogni ramo **6 versioni** (da I a VI). "
+     f"Ci sono **{len(classi)} classi d'arma**, ognuna con la sua combo. Ogni classe ha **{len(rami)} rami** di potenziamento e ogni ramo **8 gradi** (da I a VIII). "
      "Apri una classe per vedere come si calcolano i suoi danni e tutte le sue armi.", "",
      "## Le classi", "",
      table(["Classe", "Tipo", "Come funziona"], [(f"[{classi[c]}]({CSLUG[c]}.md)", TIPO_CLASSE[c], DESC_CLASSE[c]) for c in sorted(classi)]),
      "",
      "## I rami", "",
-     "Tutte le classi hanno gli stessi rami. Si parte dall'Iniziale e, arrivati a una certa versione, si passa a un ramo nuovo: "
-     + frase_rami(1) + ". La prima versione di un ramo elementale chiede 3 materiali di mostri diversi di quell'elemento.", "",
-     "### Albero dei potenziamenti", "",
-     "Ogni riquadro è un ramo (con il nome che ha nell'arma); la freccia dice da quale versione del ramo precedente si crea la prima arma del ramo. "
-     "Le frecce tratteggiate sono le altre strade per il Finale. Nella pagina di ogni classe cliccando su un ramo si vedono le sue armi.", "",
+     "Tutte le classi hanno gli stessi rami e ogni ramo è **indipendente** (dalla 0.11.7): il **grado I si crea da zero** con i materiali del ramo, "
+     "senza consumare un'arma di un altro ramo, e poi si migliora un grado alla volta fino all'**VIII**. "
+     "I gradi **VII e VIII** chiedono i materiali del VI (×1,4 e ×1,96) e un [Ticket sfida VI](../oggetti/ticket-sfida-vi.md), che cade dal **ciclo 10**.", "",
+     "Ogni riquadro è un ramo, con il nome che ha nell'arma. Nella pagina di ogni classe cliccando su un ramo si vedono le sue armi.", "",
      albero_svg(1), "",
-     table(["Ramo", "Nome nell'arma", "Caratteristica", "Si sblocca da", "Mostri"],
-           [(r["ramo"], r["nome nell'arma"], r["caratteristica"], ramo_base(r["parte da"]), r["mostri"]) for r in rami]),
+     "L'attacco e gli effetti di un ramo sono **uguali in tutte le classi**: cambia la combo.", "",
+     table(["Ramo", "Nome nell'arma", "Attacco I → VIII", "Caratteristica", "Mostri"],
+           [(r["ramo"], r["nome nell'arma"], attacco_ramo(r["ramo"]), r["caratteristica"], r["mostri"]) for r in rami]),
      "",
      "## Le voci di un'arma", "",
      "| Voce | Significato |", "|---|---|",
@@ -595,7 +606,8 @@ s = ["# Armi", "",
      "| Critico | danno in più dei colpi critici |",
      "| Slot | quante gemme si possono incastonare |",
      "| Status | probabilità di paralizzare o addormentare il mostro a ogni attacco (a ogni colpo con le Doppie lame); solo ramo Status, che avvelena sempre al primo colpo |",
-     "| Deriva da | l'arma da potenziare per ottenerla |", "",
+     "| Perforazione | parte della difesa del mostro che l'arma ignora (Tuono 15%, Antico 10%) |",
+     "| Deriva da | l'arma da migliorare (il grado prima, nello stesso ramo; il grado I si crea da zero) |", "",
      "!!! tip \"Prova i numeri\"", "    Nella [Forgia di Gemma](/forgia/) scegli arma, armatura e livello e vedi il danno esatto."]
 write("armi/index.md", "\n".join(s))
 
@@ -775,7 +787,7 @@ for c in sorted(classi):
          "3. **× la combo**: il moltiplicatore del colpo della combo (vedi [Combo](#combo)).",
          "4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per "
          + ("**×1,5** (la Spada e scudo ha il critico più forte)" if c == 2 else "**×1,2**") + " più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).",
-         "5. **− difesa del mostro**, poi i bonus finali (stati, veleno, essenze di squadra…).", ""]
+         "5. **− difesa del mostro** (le armi Tuono e Antico ne ignorano una parte: la *Perforazione*), poi i bonus finali (stati, veleno, essenze di squadra…).", ""]
     if _es:
         _v = _LV100["attacco"] * _es["attack"] * _c1
         p += [f"**Esempio:** al livello 100 (attacco {num(_LV100['attacco'])}) con **{_es['nome']}** (attacco ×{str(round(_es['attack'], 3)).replace('.', ',')}), "
@@ -783,8 +795,7 @@ for c in sorted(classi):
     p += ["Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). "
           "Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).", "",
           "## Combo", "", COMBO[c].strip(), "", "## Armi", "",
-          f"Si parte da **{classi[c]} {next(r['nome nell\'arma'] for r in rami)} I**. Clicca su un ramo dell'albero per vedere le sue armi qui sotto; "
-          "la freccia dice da quale versione si passa al ramo successivo (tratteggiate: le altre strade per il Finale).", "",
+          f"Si parte da un grado I qualsiasi, per esempio **{classi[c].split(' (')[0]} {next(r['nome nell\'arma'] for r in rami)} I**. Ogni ramo parte dal suo grado I, che si crea da zero, e arriva all'VIII. Clicca su un ramo per vedere le sue armi qui sotto.", "",
           albero_svg(c, link=True), "",
           selettore("ramo", "Ramo", [(slug(r["ramo"]), r["ramo"]) for r in rami if any(a["ramo"] == r["ramo"] for a in _mie)])]
     for r in rami:
@@ -797,10 +808,10 @@ for c in sorted(classi):
             da = ARMI_ID.get(a["upgrades_from"])
             altre = [ARMI_ID[x]["nome"] for x in EXTRA_DA.get(a["id"], []) if x in ARMI_ID]
             righe.append((a["nome"], piu_pct(a["attack"]), f"{a['affinity']:+d}%" if a["affinity"] else "—",
-                          piu_pct(a["crit"]), a["slot"] or "—", f"{num(a['status_%'])}%" if a["status_%"] else "—",
+                          piu_pct(a["crit"]), a["slot"] or "—", f"{num(a['status_%'])}%" if a["status_%"] else "—", f"{a['pierce']}%" if a.get("pierce") else "—",
                           "<br>".join(mats), num(a["prezzo"]), "<br>o ".join(([da["nome"]] if da else []) + altre) or "—"))
         testo = (f"*{r['caratteristica'][0].upper()}{r['caratteristica'][1:]}.*" + (f" Si sblocca dal ramo {ramo_base(r['parte da'])}." if r["parte da"] else "")
-                 + "\n\n" + table(["Arma", "Attacco", "Affinità", "Critico", "Slot", "Status", "Materiali", "Zenny", "Deriva da"], righe))
+                 + "\n\n" + table(["Arma", "Attacco", "Affinità", "Critico", "Slot", "Status", "Perf.", "Materiali", "Zenny", "Deriva da"], righe))
         p.append(blocco("ramo", slug(r["ramo"]), f"Ramo {r['ramo']}", testo))
     _mg = sorted([g for g in MG if MG_CLASSE[g["id"]] == c], key=lambda g: (g["fascia"] == "dio", g["id"]))
     if _mg:
@@ -1359,7 +1370,7 @@ def tipo_ogg(i):
         return "oggetto delle spedizioni"
     if i in (1408, 1409, 1410, 1411, 1412, 1418):
         return "box"
-    if 1413 <= i <= 1417:
+    if 1413 <= i <= 1417 or i == 1419:
         return "ticket sfida"
     if 1421 <= i <= 1425:
         return "ticket mostri"
@@ -1744,7 +1755,7 @@ s = ["# Villaggio", "",
      "- Nella **Cassetta delle lettere** la consegna è una riga sola; il bottone 📦 **La mia consegna** mostra solo a te cosa hai ricevuto.", "",
      "## Mensa ed Elezione", "",
      "Dal menu `/villaggio` la Gilda può far **salire** o **scendere** la caccia di un ciclo, con il **ticket sfida del ciclo in corso** "
-     "(I nel ciclo 1, II nei cicli 2-3, III nei 4-5, IV nei 6-7, V dall'8).", "",
+     "(I nel ciclo 1, II nei cicli 2-3, III nei 4-5, IV nei 6-7, V negli 8-9, VI nel 10).", "",
      "- **Mensa**: ogni **5 ticket** donati, dal mostro successivo la caccia passa al **mostro 1 del ciclo sopra**, mai oltre il ciclo del record della Gilda né oltre il 10. "
      "Se la caccia finisce in un ciclo che vuole un altro tipo di ticket, i ticket donati tornano a chi li aveva dati.",
      "- **Elezione**: dal ciclo 2, con **1 ticket** sfida del ciclo indici un voto di **15 minuti** nel canale della caccia: 🟢 per scendere di un ciclo, 🔴 per restare. "

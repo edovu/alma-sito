@@ -10,7 +10,7 @@ Materiale **non comune** del [Najarala](../mostri/067-najarala.md), il mostro di
 
 ## A cosa serve
 
-- **Armi:** Status VI (tutte le classi, ×455)
+- **Armi:** Status VI (tutte le classi, ×455); Status VII (tutte le classi, ×637); Status VIII (tutte le classi, ×892)
 - **Armature:** [Set Najarala](../armature/set-najarala.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
 - **Gemme:** [Gemma Incoraggiare II](gemma-incoraggiare-ii.md) ×50
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.

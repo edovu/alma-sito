@@ -10,7 +10,7 @@ Materiale **non comune** del [Rajang furioso](../mostri/093-rajang-furioso.md), 
 
 ## A cosa serve
 
-- **Armi:** Tuono VI (tutte le classi, ×1.593)
+- **Armi:** Tuono VI (tutte le classi, ×1.593); Tuono VII (tutte le classi, ×2.230); Tuono VIII (tutte le classi, ×3.122)
 - **Armature:** [Set Rajang furioso](../armature/set-rajang-furioso.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
 - **Gemme:** [Gemma Concentrazione II](gemma-concentrazione-ii.md) ×14, [Gemma Oscurità II](gemma-oscurita-ii.md) ×14, [Gemma Adrenalina II](gemma-adrenalina-ii.md) ×50
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
