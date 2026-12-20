@@ -107,6 +107,17 @@ input,button{font:inherit;color:inherit}
 .wrap,.hd{max-width:1500px}
 .grid.tri{grid-template-columns:232px minmax(0,1.15fr) minmax(0,1fr)}
 .fcard{align-self:start;position:sticky;top:12px}
+.lcol{display:grid;gap:20px;align-content:start;min-width:0}.lcol>.fcard{position:static}
+.mcard .mbody{padding:10px 14px 14px}
+.mcard .mstato{font-size:13px;margin:0 0 8px;padding:6px 8px;border-radius:6px;background:#21180f;color:var(--muted)}
+.mcard .mstato.ok{background:#1f3a1c;color:#9be08a}.mcard .mstato.no{background:#3a2216;color:#ffb08a}
+.mcard .msub{font-size:12px;color:var(--dim);margin:0 0 8px}
+.mcard ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.mcard li{display:grid;grid-template-columns:16px minmax(0,1fr) auto;gap:6px;align-items:center;font-size:13px;color:var(--muted);padding:3px 4px;border-radius:5px}
+.mcard li .ic{width:15px;height:15px;color:var(--sand)}
+.mcard li span{min-width:0;overflow-wrap:anywhere}.mcard li b{color:var(--ink);font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.mcard li.okm b{color:#9be08a}.mcard li.ko{background:#e553391a}.mcard li.ko b{color:#ff8a6b}
+.mcard .mnote{font-size:12px;color:var(--dim);margin:8px 0 0}.mcard .mnote a{color:var(--gold2)}
 .fcard>summary{list-style:none;cursor:pointer;font:700 15px Cinzel,serif;letter-spacing:.06em;padding:14px 16px;display:flex;align-items:center;gap:10px;color:var(--sand)}
 .fcard>summary::-webkit-details-marker{display:none}
 .fcard>summary .ic{color:var(--gold)}
@@ -127,7 +138,7 @@ input,button{font:inherit;color:inherit}
 .fcnt{font-size:12.5px;color:var(--dim);line-height:1.45}
 .fcnt b{color:var(--ink);font-weight:600}
 .fbody .btn{min-height:34px;justify-content:center}
-@media(max-width:1200px){.grid.tri{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.fcard{grid-column:1/-1;position:static}.fbody{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));align-items:end}.fcnt{grid-column:1/-1;order:9;margin:0}}
+@media(max-width:1200px){.grid.tri{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.lcol{grid-column:1/-1}.mcard ul{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));column-gap:16px}.fcard{grid-column:1/-1;position:static}.fbody{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));align-items:end}.fcnt{grid-column:1/-1;order:9;margin:0}}
 @media(max-width:900px){.grid.tri{grid-template-columns:minmax(0,1fr)}}
 /* difesa */
 .hero .hp .big{color:#e0796b}.hero .hp .big .ic{color:#e0796b}
@@ -409,6 +420,7 @@ textarea.code{min-height:96px;word-break:break-all}
     </div>
   </section>
   <div class="grid tri">
+    <div class="lcol">
     <details class="card fcard" id="filtri" open>
       <summary><svg class="ic"><use href="#i-filter"></use></svg>Filtri ricerca<span class="n" id="fN" hidden></span></summary>
       <div class="fbody">
@@ -424,6 +436,11 @@ textarea.code{min-height:96px;word-break:break-all}
         <button class="btn" type="button" id="fReset">Azzera filtri</button>
       </div>
     </details>
+    <details class="card fcard mcard" id="materiali" open>
+      <summary><svg class="ic"><use href="#i-ore"></use></svg>Materiali totali<span class="n" id="mN" hidden></span></summary>
+      <div class="mbody" id="mTot"></div>
+    </details>
+    </div>
     <section class="card" aria-labelledby="eqh">
       <h2 id="eqh"><svg class="ic"><use href="#i-chest"></use></svg>Equipaggiamento<small id="eqCount">7/7 pezzi · 9/9 gemme</small></h2>
       <div class="rules" id="rules" style="margin-top:14px"><b>Regole gemme (per ogni pezzo):</b> il pezzo decide quanti slot ha (max 3); il livello di ogni slot si adatta alle gemme già inserite. Una sola gemma può essere di liv 3, e dopo di lei gli slot scendono a liv 2 e poi liv 1. Senza liv 3 puoi avere fino a tre liv 2.
@@ -676,7 +693,7 @@ const RECIPES={
   t1:{osso:1},t2:{cristallo:2},t3:{cristallo:2,zanna:1}
 };
 /* ===== versione della pagina: se sul server ce n'è una più nuova, chiede di aggiornare ===== */
-const FORGIA_VER='2026.12.20-1225-a46f8b';
+const FORGIA_VER='2026.12.20-1232-a8beb4';
 (function(){
   const ok=!FORGIA_VER.startsWith('__')&&location.protocol.startsWith('http');
   document.addEventListener('DOMContentLoaded',()=>{const el=document.getElementById('verLbl');if(el)el.textContent=ok||!FORGIA_VER.startsWith('__')?'versione '+FORGIA_VER:''});
@@ -947,6 +964,42 @@ function totals(){
   return{sk,eff,src,dip,fuori,base,watk,satk,atk,mod,crit,w,def,sim};
 }
 
+/* ===== tutti i materiali per l'equipaggiamento intero: sommati tra i pezzi, con il controllo ===== */
+/* quante ne ha di una gemma: in borsa + già incastonate */
+function ownGemme(g){
+  if(!g)return null;const inc={};
+  for(const k in g.gemme_incastonate)for(const x of g.gemme_incastonate[k])inc['g'+x]=(inc['g'+x]||0)+1;
+  return (k,id)=>(g.gemme[id.slice(1)]||0)+(inc[id]||0);
+}
+const fmtC=x=>x>=1e6?(x/1e6).toLocaleString('it-IT',{maximumFractionDigits:2})+' mln':fmtN(x);   /* numeri grandi accorciati */
+function materialiTotali(){
+  const box=$('mTot');if(!box)return;
+  let g=null;try{g=FD&&GIOC?GIOC:null}catch(e){}
+  const tot={},daFare=[];let lvMax=0;
+  const add=(k,id,n,own)=>{const t={},passi=[];catena(k,id,n,own,t,passi);
+    for(const m in t)tot[m]=(tot[m]||0)+t[m];
+    for(const p of passi){daFare.push(p);if(p.it.lvReq)lvMax=Math.max(lvMax,p.it.lvReq)}};
+  for(const s of SLOTS){const it=find(s.k,state[s.k]);if(!it||it.random||it.mine)continue;add(s.k,it.id,1,g?quanti:null)}
+  const conta={};SLOTS.forEach(s=>(state.gems[s.k]||[]).filter(Boolean).forEach(id=>conta[id]=(conta[id]||0)+1));
+  const og=ownGemme(g);for(const id in conta)if(find('gem',id))add('gem',id,conta[id],og);
+  const ms=Object.keys(tot).sort((a,b)=>(a==='zenny')-(b==='zenny')||(MATS[a]||[a])[0].localeCompare((MATS[b]||[b])[0]));
+  const nGemme=daFare.filter(p=>p.it.id[0]==='g').reduce((a,p)=>a+p.n,0),nPezzi=daFare.reduce((a,p)=>a+p.n,0)-nGemme;
+  if(!ms.length){$('mN').hidden=true;
+    box.innerHTML=`<p class="mstato${g&&SLOTS.some(s=>state[s.k])?' ok':''}">${g&&SLOTS.some(s=>state[s.k])?'Hai già tutto questo equipaggiamento.':'Scegli i pezzi dell\'equipaggiamento: qui compaiono tutti i materiali che servono.'}</p>`;return}
+  const manca=g?ms.filter(m=>haveMat(g,m)<tot[m]):[];
+  const lvKo=g&&lvMax>g.livello;
+  let h='';
+  if(g)h+=`<p class="mstato ${manca.length||lvKo?'no':'ok'}">${manca.length||lvKo?`Non puoi ancora crearlo: mancano ${manca.length} material${manca.length===1?'e':'i'}${lvKo?` e serve il livello ${lvMax}`:''}.`:'Puoi creare tutto: hai i materiali per ogni pezzo insieme.'}</p>`;
+  h+=`<p class="msub">Al Fabbro: ${[nPezzi?nPezzi+(nPezzi===1?' pezzo':' pezzi'):'',nGemme?nGemme+(nGemme===1?' gemma':' gemme'):''].filter(Boolean).join(' e ')} da creare o migliorare (ogni tier conta), ${g?'partendo da quello che hai':'da zero'}. Lo stesso materiale usato da più pezzi è sommato.</p><ul>`;
+  for(const m of ms){const mm=MATS[m]||['Oggetto '+m,'i-hide'],need=tot[m],have=g?haveMat(g,m):null;
+    h+=`<li class="${g?(have>=need?'okm':'ko'):''}"${g?` title="Ne hai ${fmtN(have)}, ne servono ${fmtN(need)}"`:''}><svg class="ic"><use href="#${mm[1]}"/></svg><span>${mm[0]}</span><b>${g?fmtC(have)+' / '+fmtC(need):fmtC(need)}</b></li>`}
+  if(lvMax)h+=`<li class="${g?(lvKo?'ko':'okm'):''}"><svg class="ic"><use href="#i-hit"/></svg><span>Livello</span><b>${g?g.livello+' / '+lvMax:lvMax}</b></li>`;
+  h+='</ul>';
+  if(!g)h+=`<p class="mnote">Importa <a href="#inventario">il tuo cacciatore</a> per sapere se hai abbastanza materiali: i conti partiranno da quello che hai già.</p>`;
+  else if(SLOTS.some(s=>{const it=find(s.k,state[s.k]);return it&&(it.random||it.mine)}))h+=`<p class="mnote">I talismani casuali non si creano: si trovano nei box.</p>`;
+  box.innerHTML=h;
+  $('mN').hidden=!g||!manca.length;$('mN').textContent=manca.length;
+}
 /* ===== materiali delle gemme della build (0.11.6), raggruppati per gemma ===== */
 function tabellaGemme(){
   const box=$('gemMat');if(!box)return;
@@ -1016,7 +1069,7 @@ function render(note){
       });
     }
   });
-  tabellaGemme();
+  tabellaGemme();materialiTotali();
   const tot=SLOTS.reduce((a,s)=>a+slotCount(s.k),0);
   $('eqCount').textContent=`${SLOTS.filter(s=>state[s.k]).length}/${SLOTS.length} pezzi · ${allGems().length}/${tot} gemme`;
   if(FD)$('rules').innerHTML=`<b>Gemme:</b> ogni pezzo ha da 0 a 3 slot (il talismano base 1-3). Qualunque gemma entra in qualunque slot; il livello indicato serve solo per crearla al Fabbro. Le gemme essenza contano come pezzi del set solo se l'essenza è già attiva (almeno 2 pezzi).${dropped?`<br><span class="warn">${dropped} gemm${dropped>1?'e rimosse':'a rimossa'}: il pezzo ha meno slot.</span>`:''}`;
