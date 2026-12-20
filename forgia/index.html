@@ -734,7 +734,7 @@ const RECIPES={
   t1:{osso:1},t2:{cristallo:2},t3:{cristallo:2,zanna:1}
 };
 /* ===== versione della pagina: se sul server ce n'è una più nuova, chiede di aggiornare ===== */
-const FORGIA_VER='2026.12.20-2136-50426c';
+const FORGIA_VER='2026.12.20-2138-039d24';
 (function(){
   const ok=!FORGIA_VER.startsWith('__')&&location.protocol.startsWith('http');
   document.addEventListener('DOMContentLoaded',()=>{const el=document.getElementById('verLbl');if(el)el.textContent=ok||!FORGIA_VER.startsWith('__')?'versione '+FORGIA_VER:''});
@@ -1295,6 +1295,9 @@ function leggiGiocatore(t){
   for(const a of (Array.isArray(d.amuleti)?d.amuleti:[]).slice(0,200)){
     out.amuleti.push({id:Math.floor(+a.id)||0,base:a.base==null?null:Math.floor(+a.base),rarita:Math.floor(+a.rarita)||0,
       slot_gemme:Math.max(0,Math.min(3,Math.floor(+a.slot_gemme)||0)),abilita:intMap(a.abilita),bloccato:a.bloccato?1:0})}
+  const vv=d.villaggio,vc=d.villaggio_consegnato;out.villaggio={};out.villaggio_consegnato={};
+  if(vv&&typeof vv==='object'&&!Array.isArray(vv))for(const k in vv){const v=Math.floor(+vv[k]);if(/^[a-z]{2,20}$/.test(k)&&v>=0&&v<=50)out.villaggio[k]=v}
+  if(vc&&typeof vc==='object'&&!Array.isArray(vc))for(const k in vc)if(/^[a-z]{2,20}$/.test(k))out.villaggio_consegnato[k]=intMap(vc[k]);
   return {d:out};
 }
 const nMat=id=>(FD.MATS&&FD.MATS[id])?FD.MATS[id][0]:'Oggetto '+id;
@@ -1411,8 +1414,9 @@ function scObiettivi(g){
   for(const [id,n] of SC.gemme){const it=find('gem',id);if(!it||!(n>0))continue;
     const og=ownGemme(g),t={};catena('gem',id,n,og?((k,x)=>x===id?0:og(k,x)):null,t,[]);somma(nuovo(n+' × '+it.name),t)}
   for(const nome in SC.vill){const [da,a]=SC.vill[nome];if(!ED[nome]||!(a>da))continue;
-    const o=nuovo(`${nome}: dal livello ${da+1} al ${a} (${SC.quota}% della gilda)`);
-    for(let l=da+1;l<=a;l++)somma(o,ED[nome][l]||{},SC.quota/100)}
+    const o=nuovo(`${nome}: ${a===da+1?'livello '+a:'dal livello '+(da+1)+' al '+a} (${SC.quota}% della gilda)`);
+    const cons=(g&&g.villaggio_consegnato&&g.villaggio_consegnato[nome.toLowerCase()])||{};
+    for(let l=da+1;l<=a;l++){const r={};for(const m in ED[nome][l]||{})r[m]=Math.max(0,ED[nome][l][m]-(l===da+1?(cons[m]||0):0));somma(o,r,SC.quota/100)}}
   return ob;
 }
 function scFonte(f){
@@ -1427,6 +1431,8 @@ function mostraScorte(){
   const c=$('scCorpo');if(!c)return;
   let g=null;try{g=FD&&GIOC?GIOC:null}catch(e){}
   $('scData').textContent=g?'cacciatore '+g.nome:'';
+  const VB=g&&g.villaggio&&Object.keys(g.villaggio).length?g.villaggio:null;
+  if(VB)for(const n in ED){const v=VB[n.toLowerCase()];if(v==null)continue;const x=SC.vill[n]||[v,v];x[0]=Math.min(v,edMax(n));if(x[1]<x[0])x[1]=x[0];SC.vill[n]=x}
   const gemOpts=()=>{let h='',grp='';for(const x of [...DATA.gem].sort((a,b)=>(a.group||'').localeCompare(b.group||'')||a.name.localeCompare(b.name))){
     if(x.group!==grp){if(grp)h+='</optgroup>';grp=x.group;h+=`<optgroup label="${escHtml(grp)}">`}h+=`<option value="${x.id}">${escHtml(x.name)}</option>`}return h+'</optgroup>'};
   let h=`<div class="sc-ob">
@@ -1441,9 +1447,9 @@ function mostraScorte(){
     <div class="sc-box"><h3>Villaggio</h3>
       <table class="sc-v"><tbody>${Object.keys(ED).map(n=>{const mx=edMax(n),[da,a]=SC.vill[n]||[0,0];
         const opt=(v0,v1,sel)=>Array.from({length:v1-v0+1},(_,i)=>v0+i).map(v=>`<option value="${v}"${v===sel?' selected':''}>${v}</option>`).join('');
-        return `<tr><td>${n}</td><td>ora <select data-scv="${n}" data-i="0" aria-label="${n}: livello attuale">${opt(0,mx,da)}</select></td><td>fino al <select data-scv="${n}" data-i="1" aria-label="${n}: livello da preparare">${opt(da,mx,Math.max(a,da))}</select></td></tr>`}).join('')}</tbody></table>
+        return `<tr><td>${n}</td><td>ora ${VB&&VB[n.toLowerCase()]!=null?`<b title="Dal bot">${da}</b>`:`<select data-scv="${n}" data-i="0" aria-label="${n}: livello attuale">${opt(0,mx,da)}</select>`}</td><td>fino al <select data-scv="${n}" data-i="1" aria-label="${n}: livello da preparare">${opt(da,mx,Math.max(a,da))}</select></td></tr>`}).join('')}</tbody></table>
       <label style="display:flex;gap:8px;align-items:center;margin-top:8px;font-size:14px">La tua parte <select id="scQuota">${[[34,'34% (il massimo per giocatore)'],[100,'100% (tutto)'],[50,'50%'],[25,'25%'],[10,'10%']].map(([v,l])=>`<option value="${v}"${v===SC.quota?' selected':''}>${l}</option>`).join('')}</select></label>
-      <p class="hint">I costi sono quelli della gilda intera; ogni giocatore ne può consegnare al massimo il 34% per materiale. Il livello attuale lo vedi in <code>/villaggio</code>.</p></div>
+      <p class="hint">I costi sono quelli della gilda intera; ogni giocatore ne può consegnare al massimo il 34% per materiale. ${VB?'Livelli attuali e consegne già fatte per il livello in corso vengono dal bot.':'Il livello attuale lo vedi in <code>/villaggio</code> (con il cacciatore collegato arriva da solo).'}</p></div>
   </div>`;
   const ob=scObiettivi(g),tot={};for(const o of ob)for(const m in o.tot)tot[m]=(tot[m]||0)+o.tot[m];
   const ms=Object.keys(tot).sort((a,b)=>(a==='zenny')-(b==='zenny')||(MATS[a]||[a])[0].localeCompare((MATS[b]||[b])[0]));
