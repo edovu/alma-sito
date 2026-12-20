@@ -10,7 +10,7 @@ Minerale della **Miniera**, disponibile dal livello 230 del cacciatore.
 
 ## A cosa serve
 
-- **Armi:** Brutale IV (tutte le classi, ×46); Tuono II (tutte le classi, ×46); Status II (tutte le classi, ×11)
+- **Armi:** Brutale IV (tutte le classi, ×46); Tuono II (tutte le classi, ×46); Status II (tutte le classi, ×46)
 
 ## Mercato
 

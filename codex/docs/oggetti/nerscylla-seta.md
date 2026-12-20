@@ -10,7 +10,7 @@ Materiale **non comune** del [Nerscylla](../mostri/037-nerscylla.md), il mostro 
 
 ## A cosa serve
 
-- **Armi:** Status III (tutte le classi, ×53)
+- **Armi:** Status I (tutte le classi, ×28); Status III (tutte le classi, ×186)
 - **Armature:** [Set Nerscylla](../armature/set-nerscylla.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

@@ -120,14 +120,14 @@ Si parte da un grado I qualsiasi, per esempio **Spadascia Osso I**. Ogni ramo pa
 
 | Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
-| Spadascia Status I | +89% | — | — | — | 10% | — | Iodrome: Pelle ×8<br>Minerale di dragonite ×5 | 26.657 | — |
-| Spadascia Status II | +134% | — | — | — | 16% | — | Gypceros: Cresta ×24<br>Gypceros: Pelle ×48<br>Minerale di fucium ×11 | 78.221 | Spadascia Status I |
-| Spadascia Status III | +190% | — | — | — | 21% | — | Nerscylla: Seta ×53<br>Nerscylla: Carapace ×106<br>Minerale di firestone ×29 | 141.294 | Spadascia Status II |
-| Spadascia Status IV | +259% | — | — | — | 27% | — | Malfestio: Piuma ×92<br>Malfestio: Becco ×184<br>Minerale di ultimas ×49 | 212.868 | Spadascia Status III |
-| Spadascia Status V | +344% | — | — | — | 33% | — | Chameleos: Gemma ×144<br>Chameleos: Coda ×288<br>Minerale di ultimas ×75 | 291.383 | Spadascia Status IV |
-| Spadascia Status VI | +450% | — | — | — | 39% | — | Najarala: Gemma ×228<br>Najarala: Scaglia ×455<br>Ticket sfida IV ×1 | 375.850 | Spadascia Status V |
-| Spadascia Status VII | +581% | — | — | — | 44% | — | Najarala: Gemma ×319<br>Najarala: Scaglia ×637<br>Ticket sfida VI ×1 | 460.317 | Spadascia Status VI |
-| Spadascia Status VIII | +743% | — | — | — | 50% | — | Najarala: Gemma ×447<br>Najarala: Scaglia ×892<br>Ticket sfida VI ×1 | 544.784 | Spadascia Status VII |
+| Spadascia Status I | +89% | — | — | — | 10% | — | Iodrome: Gemma ×14<br>Gypceros: Cresta ×28<br>Nerscylla: Seta ×28 | 26.657 | — |
+| Spadascia Status II | +134% | — | — | — | 16% | — | Gypceros: Cresta ×84<br>Gypceros: Pelle ×168<br>Minerale di fucium ×46 | 78.221 | Spadascia Status I |
+| Spadascia Status III | +190% | — | — | — | 21% | — | Nerscylla: Seta ×186<br>Nerscylla: Carapace ×371<br>Minerale di firestone ×102 | 141.294 | Spadascia Status II |
+| Spadascia Status IV | +259% | — | — | — | 27% | — | Malfestio: Piuma ×322<br>Malfestio: Becco ×644<br>Minerale di ultimas ×172 | 212.868 | Spadascia Status III |
+| Spadascia Status V | +344% | — | — | — | 33% | — | Chameleos: Gemma ×557<br>Chameleos: Coda ×1.110<br>Minerale di ultimas ×263 | 291.383 | Spadascia Status IV |
+| Spadascia Status VI | +450% | — | — | — | 39% | — | Najarala: Gemma ×798<br>Najarala: Scaglia ×1.593<br>Ticket sfida IV ×1 | 375.850 | Spadascia Status V |
+| Spadascia Status VII | +581% | — | — | — | 44% | — | Najarala: Gemma ×1.117<br>Najarala: Scaglia ×2.230<br>Ticket sfida VI ×1 | 460.317 | Spadascia Status VI |
+| Spadascia Status VIII | +743% | — | — | — | 50% | — | Najarala: Gemma ×1.564<br>Najarala: Scaglia ×3.122<br>Ticket sfida VI ×1 | 544.784 | Spadascia Status VII |
 
 </div>
 

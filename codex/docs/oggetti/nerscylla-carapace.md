@@ -10,7 +10,7 @@ Materiale **comune** del [Nerscylla](../mostri/037-nerscylla.md), il mostro di g
 
 ## A cosa serve
 
-- **Armi:** Status III (tutte le classi, ×106)
+- **Armi:** Status III (tutte le classi, ×371)
 - **Armature:** [Set Nerscylla](../armature/set-nerscylla.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo)
 - **Gemme:** [Gemma Ripresa I](gemma-ripresa-i.md) ×17
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
