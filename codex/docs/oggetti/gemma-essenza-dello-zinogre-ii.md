@@ -5,7 +5,7 @@ Gemma di **[Essenza dello Zinogre](../abilita/essenza-dello-zinogre.md)** +2 (ge
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza dello Zinogre](gemma-essenza-dello-zinogre.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×14, [Zinogre: Pelo](zinogre-pelo.md) ×63, [Zinogre: Gemma](zinogre-gemma.md) ×21; 3.500.000 zenny.
+- Costo: [Gemma Essenza dello Zinogre](gemma-essenza-dello-zinogre.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Zinogre: Pelo](zinogre-pelo.md) ×63, [Zinogre: Gemma](zinogre-gemma.md) ×21; 3.500.000 zenny.
 
 ## A cosa serve
 

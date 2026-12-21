@@ -10,9 +10,9 @@ Materiale **comune** del [Deviljho](../mostri/085-deviljho.md), il mostro di gra
 
 ## A cosa serve
 
-- **Armi:** Drago III (tutte le classi, ×616)
-- **Armature:** [Set Deviljho](../armature/set-deviljho.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo)
-- **Villaggio:** [Calderone](../villaggio/calderone.md) livello 5 ×1.338 (totale della gilda)
+- **Armi:** Drago III (tutte le classi, ×524)
+- **Armature:** [Set Deviljho](../armature/set-deviljho.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
+- **Villaggio:** [Calderone](../villaggio/calderone.md) livello 5 ×1.115 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

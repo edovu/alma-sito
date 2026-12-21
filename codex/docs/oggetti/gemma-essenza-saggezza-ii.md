@@ -5,7 +5,7 @@ Gemma di **[Saggezza](../abilita/saggezza.md)** +2 (gemma essenza II: +1 livello
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza Saggezza](gemma-essenza-saggezza.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×14, [Fiore eterno](fiore-eterno.md) ×63, [Fiore del drago](fiore-del-drago.md) ×21; 3.500.000 zenny.
+- Costo: [Gemma Essenza Saggezza](gemma-essenza-saggezza.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Fiore eterno](fiore-eterno.md) ×63, [Fiore del drago](fiore-del-drago.md) ×21; 3.500.000 zenny.
 
 ## A cosa serve
 

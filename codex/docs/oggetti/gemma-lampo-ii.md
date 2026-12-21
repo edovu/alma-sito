@@ -5,7 +5,7 @@ Gemma di **[Lampo](../abilita/lampo.md)** +2. Fascia: combinata.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **250**, potenziando la gemma del grado prima.
-- Costo: [Gemma Lampo I](gemma-lampo-i.md) ×1, [Gioiello lucedisol](gioiello-lucedisol.md) ×14, [Rathalos argentato: Corazza](rathalos-argentato-corazza.md) ×50, [Kushala Daora ruggine: Piastra](kushala-daora-ruggine-piastra.md) ×14; 385.500 zenny.
+- Costo: [Gemma Lampo I](gemma-lampo-i.md) ×1, [Gioiello lucedisol](gioiello-lucedisol.md) ×8, [Rathalos argentato: Corazza](rathalos-argentato-corazza.md) ×50, [Kushala Daora ruggine: Piastra](kushala-daora-ruggine-piastra.md) ×14; 385.500 zenny.
 
 ## A cosa serve
 

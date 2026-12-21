@@ -9,8 +9,8 @@ Insetto della **Fattoria**, disponibile dal livello 90 del cacciatore.
 
 ## A cosa serve
 
-- **Armi:** Fattoria III (tutte le classi, ×25)
-- **Armature:** [Set Fortuna](../armature/set-fortuna.md) (T4 ×103 a pezzo); [Set Avidità](../armature/set-avidita.md) (T2 ×18 a pezzo)
+- **Armi:** Fattoria III (tutte le classi, ×21)
+- **Armature:** [Set Fortuna](../armature/set-fortuna.md) (T4 ×93 a pezzo); [Set Avidità](../armature/set-avidita.md) (T2 ×18 a pezzo)
 
 ## Mercato
 

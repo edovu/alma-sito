@@ -5,7 +5,7 @@ Gemma di **[Difesa su](../abilita/difesa-su.md)** +2. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **200**, potenziando la gemma del grado prima.
-- Costo: [Gemma Difesa su I](gemma-difesa-su-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×14, [Gravios: Carapace](gravios-carapace.md) ×50, [Chameleos: Coda](chameleos-coda.md) ×14; 833.600 zenny.
+- Costo: [Gemma Difesa su I](gemma-difesa-su-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Gravios: Carapace](gravios-carapace.md) ×50, [Chameleos: Coda](chameleos-coda.md) ×14; 833.600 zenny.
 
 ## A cosa serve
 

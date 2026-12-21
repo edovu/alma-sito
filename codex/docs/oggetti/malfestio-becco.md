@@ -10,8 +10,8 @@ Materiale **comune** del [Malfestio](../mostri/047-malfestio.md), il mostro di g
 
 ## A cosa serve
 
-- **Armi:** Status IV (tutte le classi, ×644)
-- **Armature:** [Set Malfestio](../armature/set-malfestio.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo)
+- **Armi:** Status IV (tutte le classi, ×515)
+- **Armature:** [Set Malfestio](../armature/set-malfestio.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
 - **Gemme:** [Gemma Concentrazione I](gemma-concentrazione-i.md) ×28
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

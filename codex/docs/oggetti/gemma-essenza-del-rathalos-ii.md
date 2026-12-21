@@ -5,7 +5,7 @@ Gemma di **[Essenza del Rathalos](../abilita/essenza-del-rathalos.md)** +2 (gemm
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza del Rathalos](gemma-essenza-del-rathalos.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×14, [Rathalos: Corazza](rathalos-corazza.md) ×63, [Rathalos: Gemma](rathalos-gemma.md) ×21; 3.500.000 zenny.
+- Costo: [Gemma Essenza del Rathalos](gemma-essenza-del-rathalos.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Rathalos: Corazza](rathalos-corazza.md) ×63, [Rathalos: Gemma](rathalos-gemma.md) ×21; 3.500.000 zenny.
 
 ## A cosa serve
 

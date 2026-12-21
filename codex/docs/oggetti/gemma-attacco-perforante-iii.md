@@ -5,7 +5,7 @@ Gemma di **[Attacco perforante](../abilita/attacco-perforante.md)** +3. Fascia: 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Attacco perforante II](gemma-attacco-perforante-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Monoblos bianco: Gemma](monoblos-bianco-gemma.md) ×161, [Uragaan: Gemma](uragaan-gemma.md) ×63; 3.500.000 zenny.
+- Costo: [Gemma Attacco perforante II](gemma-attacco-perforante-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Monoblos bianco: Gemma](monoblos-bianco-gemma.md) ×161, [Uragaan: Gemma](uragaan-gemma.md) ×63; 3.500.000 zenny.
 
 ## A cosa serve
 

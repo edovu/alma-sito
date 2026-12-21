@@ -37,8 +37,8 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Fomentare I | 1 | 120 | Gioiello akito ×4<br>Qurupeco: Piuma ×28 | 42.600 |
-| Gemma Fomentare II | 2 | 250 | Gioiello lucedisol ×14<br>Gobul: Esca ×50<br>Tigrex: Zanna ×14 | 385.500 |
+| Gemma Fomentare I | 1 | 120 | Gioiello akito ×3<br>Qurupeco: Piuma ×28 | 42.600 |
+| Gemma Fomentare II | 2 | 250 | Gioiello lucedisol ×8<br>Gobul: Esca ×50<br>Tigrex: Zanna ×14 | 385.500 |
 
 ### Gemme Maestro e Dio
 

@@ -5,7 +5,7 @@ Gemma di **[Fortuna](../abilita/fortuna.md)** +1 (gemma essenza: conta come un p
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**.
-- Costo: [Gioiello lapislazuli](gioiello-lapislazuli.md) ×6, [Fiore mirastelle](fiore-mirastelle.md) ×28, [Scarabeo farfalla](scarabeo-farfalla.md) ×9; 833.600 zenny.
+- Costo: [Gioiello lapislazuli](gioiello-lapislazuli.md) ×5, [Fiore mirastelle](fiore-mirastelle.md) ×28, [Scarabeo farfalla](scarabeo-farfalla.md) ×9; 833.600 zenny.
 
 ## A cosa serve
 

@@ -5,7 +5,7 @@ Gemma di **[Scherma](../abilita/scherma.md)** +3. Fascia: medio.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Scherma II](gemma-scherma-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Seregios: Gemma](seregios-gemma.md) ×161, [Diablos nera: Gemma](diablos-nera-gemma.md) ×63; 3.500.000 zenny.
+- Costo: [Gemma Scherma II](gemma-scherma-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Seregios: Gemma](seregios-gemma.md) ×161, [Diablos nera: Gemma](diablos-nera-gemma.md) ×63; 3.500.000 zenny.
 
 ## A cosa serve
 

@@ -62,11 +62,11 @@ Armatura di **rango C**, 5 pezzi. Essenza: [Saggezza](../abilita/saggezza.md).
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Saggezza | 439 | 1 | [Recupero](../abilita/recupero.md) 2 | [Radice antica](../oggetti/radice-antica.md) ×103<br>[Loto celeste](../oggetti/loto-celeste.md) ×103<br>[Seme armatura](../oggetti/seme-armatura.md) ×30 | 101.650 |
-| Cotta Saggezza | 439 | 2 | [Vita su](../abilita/vita-su.md) 2 | [Radice antica](../oggetti/radice-antica.md) ×103<br>[Loto celeste](../oggetti/loto-celeste.md) ×103<br>[Seme armatura](../oggetti/seme-armatura.md) ×30 | 101.650 |
-| Bracciali Saggezza | 439 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | [Radice antica](../oggetti/radice-antica.md) ×103<br>[Loto celeste](../oggetti/loto-celeste.md) ×103<br>[Seme armatura](../oggetti/seme-armatura.md) ×30 | 101.650 |
-| Spira Saggezza | 439 | 1 | [Instancabile](../abilita/instancabile.md) 1 | [Radice antica](../oggetti/radice-antica.md) ×103<br>[Loto celeste](../oggetti/loto-celeste.md) ×103<br>[Seme armatura](../oggetti/seme-armatura.md) ×30 | 101.650 |
-| Schinieri Saggezza | 439 | 1 | [Evasione](../abilita/evasione.md) 1 | [Radice antica](../oggetti/radice-antica.md) ×103<br>[Loto celeste](../oggetti/loto-celeste.md) ×103<br>[Seme armatura](../oggetti/seme-armatura.md) ×30 | 101.650 |
+| Elmo Saggezza | 439 | 1 | [Recupero](../abilita/recupero.md) 2 | [Radice antica](../oggetti/radice-antica.md) ×93<br>[Loto celeste](../oggetti/loto-celeste.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×27 | 101.650 |
+| Cotta Saggezza | 439 | 2 | [Vita su](../abilita/vita-su.md) 2 | [Radice antica](../oggetti/radice-antica.md) ×93<br>[Loto celeste](../oggetti/loto-celeste.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×27 | 101.650 |
+| Bracciali Saggezza | 439 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | [Radice antica](../oggetti/radice-antica.md) ×93<br>[Loto celeste](../oggetti/loto-celeste.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×27 | 101.650 |
+| Spira Saggezza | 439 | 1 | [Instancabile](../abilita/instancabile.md) 1 | [Radice antica](../oggetti/radice-antica.md) ×93<br>[Loto celeste](../oggetti/loto-celeste.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×27 | 101.650 |
+| Schinieri Saggezza | 439 | 1 | [Evasione](../abilita/evasione.md) 1 | [Radice antica](../oggetti/radice-antica.md) ×93<br>[Loto celeste](../oggetti/loto-celeste.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×27 | 101.650 |
 | **Totale** | **2.195** | **6** |  |  |  |
 
 </div>
@@ -77,11 +77,11 @@ Armatura di **rango C**, 5 pezzi. Essenza: [Saggezza](../abilita/saggezza.md).
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Saggezza | 564 | 2 | [Recupero](../abilita/recupero.md) 2 | [Fiore eterno](../oggetti/fiore-eterno.md) ×300<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×300<br>[Seme armatura](../oggetti/seme-armatura.md) ×90 | 219.550 |
-| Cotta Saggezza | 564 | 2 | [Vita su](../abilita/vita-su.md) 2 | [Fiore eterno](../oggetti/fiore-eterno.md) ×300<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×300<br>[Seme armatura](../oggetti/seme-armatura.md) ×90 | 219.550 |
-| Bracciali Saggezza | 564 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | [Fiore eterno](../oggetti/fiore-eterno.md) ×300<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×300<br>[Seme armatura](../oggetti/seme-armatura.md) ×90 | 219.550 |
-| Spira Saggezza | 564 | 1 | [Instancabile](../abilita/instancabile.md) 1 | [Fiore eterno](../oggetti/fiore-eterno.md) ×300<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×300<br>[Seme armatura](../oggetti/seme-armatura.md) ×90 | 219.550 |
-| Schinieri Saggezza | 564 | 1 | [Evasione](../abilita/evasione.md) 1 | [Fiore eterno](../oggetti/fiore-eterno.md) ×300<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×300<br>[Seme armatura](../oggetti/seme-armatura.md) ×90 | 219.550 |
+| Elmo Saggezza | 564 | 2 | [Recupero](../abilita/recupero.md) 2 | [Fiore eterno](../oggetti/fiore-eterno.md) ×225<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×225<br>[Seme armatura](../oggetti/seme-armatura.md) ×68 | 219.550 |
+| Cotta Saggezza | 564 | 2 | [Vita su](../abilita/vita-su.md) 2 | [Fiore eterno](../oggetti/fiore-eterno.md) ×225<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×225<br>[Seme armatura](../oggetti/seme-armatura.md) ×68 | 219.550 |
+| Bracciali Saggezza | 564 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | [Fiore eterno](../oggetti/fiore-eterno.md) ×225<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×225<br>[Seme armatura](../oggetti/seme-armatura.md) ×68 | 219.550 |
+| Spira Saggezza | 564 | 1 | [Instancabile](../abilita/instancabile.md) 1 | [Fiore eterno](../oggetti/fiore-eterno.md) ×225<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×225<br>[Seme armatura](../oggetti/seme-armatura.md) ×68 | 219.550 |
+| Schinieri Saggezza | 564 | 1 | [Evasione](../abilita/evasione.md) 1 | [Fiore eterno](../oggetti/fiore-eterno.md) ×225<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×225<br>[Seme armatura](../oggetti/seme-armatura.md) ×68 | 219.550 |
 | **Totale** | **2.820** | **8** |  |  |  |
 
 </div>

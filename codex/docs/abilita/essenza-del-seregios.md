@@ -27,8 +27,8 @@ Potenzia Status up: +1 livello (2 pezzi) / +2 (3 pezzi) / +2 (5 pezzi); i livell
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Essenza del Seregios | 1 | 300 | Gioiello lapislazuli ×6<br>Seregios: Scaglia ×28<br>Seregios: Gemma ×9 | 833.600 |
-| Gemma Essenza del Seregios II | 2 | 350 | Gioiello lapislazuli ×14<br>Seregios: Scaglia ×63<br>Seregios: Gemma ×21 | 3.500.000 |
+| Gemma Essenza del Seregios | 1 | 300 | Gioiello lapislazuli ×5<br>Seregios: Scaglia ×28<br>Seregios: Gemma ×9 | 833.600 |
+| Gemma Essenza del Seregios II | 2 | 350 | Gioiello lapislazuli ×8<br>Seregios: Scaglia ×63<br>Seregios: Gemma ×21 | 3.500.000 |
 
 La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati; la gemma essenza II dà invece +1 livello dell'essenza, con la stessa condizione e fino al massimo.
 

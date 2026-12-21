@@ -5,7 +5,7 @@ Gemma di **[Colpo disarmato](../abilita/colpo-disarmato.md)** +2. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **200**, potenziando la gemma del grado prima.
-- Costo: [Gemma Colpo disarmato I](gemma-colpo-disarmato-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×14, [Rajang: Pelliccia](rajang-pelliccia.md) ×50, [Valstrax: Scaglia](valstrax-scaglia.md) ×14; 833.600 zenny.
+- Costo: [Gemma Colpo disarmato I](gemma-colpo-disarmato-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Rajang: Pelliccia](rajang-pelliccia.md) ×50, [Valstrax: Scaglia](valstrax-scaglia.md) ×14; 833.600 zenny.
 
 ## A cosa serve
 

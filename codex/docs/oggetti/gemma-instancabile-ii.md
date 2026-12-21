@@ -5,7 +5,7 @@ Gemma di **[Instancabile](../abilita/instancabile.md)** +2. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **200**, potenziando la gemma del grado prima.
-- Costo: [Gemma Instancabile I](gemma-instancabile-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×14, [Barioth: Zanna](barioth-zanna.md) ×50, [Diablos: Coda](diablos-coda.md) ×14; 833.600 zenny.
+- Costo: [Gemma Instancabile I](gemma-instancabile-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Barioth: Zanna](barioth-zanna.md) ×50, [Diablos: Coda](diablos-coda.md) ×14; 833.600 zenny.
 
 ## A cosa serve
 

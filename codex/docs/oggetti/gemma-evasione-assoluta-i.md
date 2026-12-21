@@ -5,7 +5,7 @@ Gemma di **[Evasione assoluta](../abilita/evasione-assoluta.md)** +1. Fascia: co
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **120**.
-- Costo: [Gioiello akito](gioiello-akito.md) ×4, [Nargacuga: Zanna](nargacuga-zanna.md) ×28; 42.600 zenny.
+- Costo: [Gioiello akito](gioiello-akito.md) ×3, [Nargacuga: Zanna](nargacuga-zanna.md) ×28; 42.600 zenny.
 
 ## A cosa serve
 

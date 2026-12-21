@@ -11,7 +11,7 @@ Seme della **Fattoria**, disponibile dal livello 1 del cacciatore. Si usa anche 
 
 ## A cosa serve
 
-- **Villaggio:** [Esca](../villaggio/esca.md) (ogni esca) ×10, [Esca](../villaggio/esca.md) (ogni esca) ×10, [Esca](../villaggio/esca.md) (ogni esca) ×12, [Esca](../villaggio/esca.md) (ogni esca) ×13, [Esca](../villaggio/esca.md) (ogni esca) ×13, [Esca](../villaggio/esca.md) (ogni esca) ×14, [Esca](../villaggio/esca.md) (ogni esca) ×14, [Esca](../villaggio/esca.md) (ogni esca) ×15, [Esca](../villaggio/esca.md) (ogni esca) ×15, [Esca](../villaggio/esca.md) (ogni esca) ×15 (totale della gilda)
+- **Villaggio:** [Esca](../villaggio/esca.md) (ogni esca) ×9, [Esca](../villaggio/esca.md) (ogni esca) ×9, [Esca](../villaggio/esca.md) (ogni esca) ×10, [Esca](../villaggio/esca.md) (ogni esca) ×11, [Esca](../villaggio/esca.md) (ogni esca) ×11, [Esca](../villaggio/esca.md) (ogni esca) ×11, [Esca](../villaggio/esca.md) (ogni esca) ×11, [Esca](../villaggio/esca.md) (ogni esca) ×12, [Esca](../villaggio/esca.md) (ogni esca) ×12, [Esca](../villaggio/esca.md) (ogni esca) ×11 (totale della gilda)
 - Si usa in caccia: attacco +5%.
 
 ## Mercato

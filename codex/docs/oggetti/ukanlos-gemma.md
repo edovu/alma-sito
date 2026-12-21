@@ -10,10 +10,10 @@ Materiale **raro** del [Ukanlos](../mostri/091-ukanlos.md), il mostro di grado 9
 
 ## A cosa serve
 
-- **Armi:** Ghiaccio V (tutte le classi, ×606)
-- **Armature:** [Set Ukanlos](../armature/set-ukanlos.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armi:** Ghiaccio V (tutte le classi, ×454)
+- **Armature:** [Set Ukanlos](../armature/set-ukanlos.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - **Gemme:** [Gemma Occhio critico III](gemma-occhio-critico-iii.md) ×63, [Gemma Punto debole III](gemma-punto-debole-iii.md) ×161, [Gemma Anormalità III](gemma-anormalita-iii.md) ×63, [Gemma Fortezza III](gemma-fortezza-iii.md) ×161
-- **Villaggio:** [Barriere](../villaggio/barriere.md) livello 9 ×1.445, [Miniera](../villaggio/miniera.md) livello 10 ×1.575 (totale della gilda)
+- **Villaggio:** [Barriere](../villaggio/barriere.md) livello 9 ×1.108, [Miniera](../villaggio/miniera.md) livello 10 ×1.181 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

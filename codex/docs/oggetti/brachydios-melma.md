@@ -10,10 +10,10 @@ Materiale **non comune** del [Brachydios](../mostri/082-brachydios.md), il mostr
 
 ## A cosa serve
 
-- **Armi:** Fuoco II (tutte le classi, ×105)
-- **Armature:** [Set Brachydios](../armature/set-brachydios.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
+- **Armi:** Fuoco II (tutte le classi, ×94)
+- **Armature:** [Set Brachydios](../armature/set-brachydios.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
 - **Gemme:** [Gemma Status up II](gemma-status-up-ii.md) ×50
-- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 6 ×964, [Miniera](../villaggio/miniera.md) livello 7 ×1.199 (totale della gilda)
+- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 6 ×787, [Miniera](../villaggio/miniera.md) livello 7 ×959 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

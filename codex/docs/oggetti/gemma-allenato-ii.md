@@ -5,7 +5,7 @@ Gemma di **[Allenato](../abilita/allenato.md)** +2. Fascia: combinata.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **250**, potenziando la gemma del grado prima.
-- Costo: [Gemma Allenato I](gemma-allenato-i.md) ×1, [Gioiello lucedisol](gioiello-lucedisol.md) ×14, [Uragaan: Mento](uragaan-mento.md) ×50, [Gravios nero: Midollo](gravios-nero-midollo.md) ×14; 385.500 zenny.
+- Costo: [Gemma Allenato I](gemma-allenato-i.md) ×1, [Gioiello lucedisol](gioiello-lucedisol.md) ×8, [Uragaan: Mento](uragaan-mento.md) ×50, [Gravios nero: Midollo](gravios-nero-midollo.md) ×14; 385.500 zenny.
 
 ## A cosa serve
 

@@ -5,7 +5,7 @@ Gemma di **[Evasione assoluta](../abilita/evasione-assoluta.md)** +3. Fascia: co
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Evasione assoluta II](gemma-evasione-assoluta-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Amatsu: Gemma](amatsu-gemma.md) ×161, [Lunastra: Gemma](lunastra-gemma.md) ×63; 3.500.000 zenny.
+- Costo: [Gemma Evasione assoluta II](gemma-evasione-assoluta-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Amatsu: Gemma](amatsu-gemma.md) ×161, [Lunastra: Gemma](lunastra-gemma.md) ×63; 3.500.000 zenny.
 
 ## A cosa serve
 

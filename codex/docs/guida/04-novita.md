@@ -2,6 +2,34 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.11.8
+
+### Villaggio
+
+- **Fattoria** e **Miniera** consegnano ogni **11 mostri meno il loro livello**: al livello 10 a **ogni caccia**
+- **Calderone**: ogni **15 mostri meno il suo livello** (al livello 5 ogni **10**)
+- Ogni oggetto di Fattoria e Miniera arriva in quantità **livello +3 / +4** (prima +1 / +2)
+- Fattoria e Miniera consegnano anche **1-2 gioielli**: suiko dal livello **2**, akito **4**, lucedisol **6**, scorrisangue **8**, lapislazuli **10**
+- Costi per salire di livello ridotti: **−10%** al livello 1 fino a **−25%** al livello 10
+
+### Spedizioni
+
+- 5 luoghi nuovi con le piante e i minerali alti: **Faglia di brace** (310), **Lago di ossidiana** (350), **Abisso cristallino** (390), **Cima dell'aurora** (440), **Giardino eterno** (490)
+
+### Market
+
+- I **gioielli** (da suiko a lapislazuli) non hanno più un limite al giorno
+
+### Materiali ridotti
+
+- **Gemme**: al massimo **10 gioielli** (4 → 3, 6 → 5, 14 → 8, 35 → 10)
+- **Armi**: **−5%** al grado I fino a **−40%** al grado VIII
+- **Armature**: tier 4 **−10%**, tier 5 **−25%**
+
+### Nomi
+
+- **Minerale di firestone** diventa **Pietra focaia**, **Minerale di allfire** diventa **Allfire Stone**, **Minerale di ultimas** diventa **Pietra Ultimas**
+
 ## Versione 0.11.7
 
 ### Armi

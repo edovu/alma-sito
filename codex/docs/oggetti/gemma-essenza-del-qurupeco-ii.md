@@ -5,7 +5,7 @@ Gemma di **[Essenza del Qurupeco](../abilita/essenza-del-qurupeco.md)** +2 (gemm
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza del Qurupeco](gemma-essenza-del-qurupeco.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×14, [Qurupeco: Sacca](qurupeco-sacca.md) ×63, [Qurupeco: Gemma](qurupeco-gemma.md) ×21; 3.500.000 zenny.
+- Costo: [Gemma Essenza del Qurupeco](gemma-essenza-del-qurupeco.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Qurupeco: Sacca](qurupeco-sacca.md) ×63, [Qurupeco: Gemma](qurupeco-gemma.md) ×21; 3.500.000 zenny.
 
 ## A cosa serve
 

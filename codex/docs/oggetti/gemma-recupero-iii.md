@@ -5,7 +5,7 @@ Gemma di **[Recupero](../abilita/recupero.md)** +3. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**, potenziando la gemma del grado prima.
-- Costo: [Gemma Recupero II](gemma-recupero-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Mizutsune: Gemma](mizutsune-gemma.md) ×161, [Glavenus: Gemma](glavenus-gemma.md) ×63; 2.500.000 zenny.
+- Costo: [Gemma Recupero II](gemma-recupero-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Mizutsune: Gemma](mizutsune-gemma.md) ×161, [Glavenus: Gemma](glavenus-gemma.md) ×63; 2.500.000 zenny.
 
 ## A cosa serve
 

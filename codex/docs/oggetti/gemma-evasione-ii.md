@@ -5,7 +5,7 @@ Gemma di **[Evasione](../abilita/evasione.md)** +2. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **200**, potenziando la gemma del grado prima.
-- Costo: [Gemma Evasione I](gemma-evasione-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×14, [Nargacuga: Pelle](nargacuga-pelle.md) ×50, [Agnaktor: Corazza](agnaktor-corazza.md) ×14; 833.600 zenny.
+- Costo: [Gemma Evasione I](gemma-evasione-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Nargacuga: Pelle](nargacuga-pelle.md) ×50, [Agnaktor: Corazza](agnaktor-corazza.md) ×14; 833.600 zenny.
 
 ## A cosa serve
 

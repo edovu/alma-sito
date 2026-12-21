@@ -10,7 +10,7 @@ Pianta della **Fattoria**, disponibile dal livello 180 del cacciatore.
 
 ## A cosa serve
 
-- **Armi:** Fattoria V (tutte le classi, ×70)
+- **Armi:** Fattoria V (tutte le classi, ×52)
 - **Armature:** [Set Avidità](../armature/set-avidita.md) (T3 ×49 a pezzo); [Set Saggezza](../armature/set-saggezza.md) (T2 ×18 a pezzo)
 
 ## Mercato

@@ -5,7 +5,7 @@ Gemma di **[Occhio critico](../abilita/occhio-critico.md)** +2. Fascia: alto.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **250**, potenziando la gemma del grado prima.
-- Costo: [Gemma Occhio critico I](gemma-occhio-critico-i.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×14, [Lunastra: Criniera](lunastra-criniera.md) ×63, [Ukanlos: Zanna](ukanlos-zanna.md) ×21; 1.188.500 zenny.
+- Costo: [Gemma Occhio critico I](gemma-occhio-critico-i.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Lunastra: Criniera](lunastra-criniera.md) ×63, [Ukanlos: Zanna](ukanlos-zanna.md) ×21; 1.188.500 zenny.
 
 ## A cosa serve
 

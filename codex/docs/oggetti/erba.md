@@ -10,7 +10,7 @@ Pianta della **Fattoria**, disponibile dal livello 1 del cacciatore.
 
 ## A cosa serve
 
-- **Armature:** [Set Remobra](../armature/set-remobra.md) (T1 ×6 a pezzo, T2 ×10 a pezzo, T3 ×30 a pezzo, T4 ×58 a pezzo, T5 ×180 a pezzo); [Set Fortuna](../armature/set-fortuna.md) (T1 ×12 a pezzo)
+- **Armature:** [Set Remobra](../armature/set-remobra.md) (T1 ×6 a pezzo, T2 ×10 a pezzo, T3 ×30 a pezzo, T4 ×52 a pezzo, T5 ×135 a pezzo); [Set Fortuna](../armature/set-fortuna.md) (T1 ×12 a pezzo)
 
 ## Mercato
 

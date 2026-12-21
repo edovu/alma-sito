@@ -5,7 +5,7 @@ Gemma di **[Concentrazione](../abilita/concentrazione.md)** +2. Fascia: medio.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **250**, potenziando la gemma del grado prima.
-- Costo: [Gemma Concentrazione I](gemma-concentrazione-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×14, [Shagaru Magala: Mantello](shagaru-magala-mantello.md) ×50, [Rajang furioso: Pelle](rajang-furioso-pelle.md) ×14; 833.600 zenny.
+- Costo: [Gemma Concentrazione I](gemma-concentrazione-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Shagaru Magala: Mantello](shagaru-magala-mantello.md) ×50, [Rajang furioso: Pelle](rajang-furioso-pelle.md) ×14; 833.600 zenny.
 
 ## A cosa serve
 

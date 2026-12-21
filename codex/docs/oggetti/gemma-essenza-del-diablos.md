@@ -5,7 +5,7 @@ Gemma di **[Essenza del Diablos](../abilita/essenza-del-diablos.md)** +1 (gemma 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**.
-- Costo: [Gioiello lapislazuli](gioiello-lapislazuli.md) ×6, [Diablos: Coda](diablos-coda.md) ×28, [Diablos: Gemma](diablos-gemma.md) ×9; 833.600 zenny.
+- Costo: [Gioiello lapislazuli](gioiello-lapislazuli.md) ×5, [Diablos: Coda](diablos-coda.md) ×28, [Diablos: Gemma](diablos-gemma.md) ×9; 833.600 zenny.
 
 ## A cosa serve
 

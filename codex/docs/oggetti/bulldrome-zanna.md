@@ -10,9 +10,9 @@ Materiale **comune** del [Bulldrome](../mostri/018-bulldrome.md), il mostro di g
 
 ## A cosa serve
 
-- **Armature:** [Set Bulldrome](../armature/set-bulldrome.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo)
+- **Armature:** [Set Bulldrome](../armature/set-bulldrome.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
 - **Gemme:** [Gemma Vita su I](gemma-vita-su-i.md) ×17
-- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 2 ×163 (totale della gilda)
+- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 2 ×144 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

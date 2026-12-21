@@ -10,7 +10,7 @@ Insetto della **Fattoria**, disponibile dal livello 180 del cacciatore.
 
 ## A cosa serve
 
-- **Armi:** Fattoria V (tutte le classi, ×70); Fattoria VI (tutte le classi, ×85); Fattoria VII (tutte le classi, ×119); Fattoria VIII (tutte le classi, ×167)
+- **Armi:** Fattoria V (tutte le classi, ×52); Fattoria VI (tutte le classi, ×59); Fattoria VII (tutte le classi, ×77); Fattoria VIII (tutte le classi, ×100)
 - **Armature:** [Set Avidità](../armature/set-avidita.md) (T3 ×49 a pezzo); [Set Saggezza](../armature/set-saggezza.md) (T2 ×18 a pezzo)
 
 ## Mercato

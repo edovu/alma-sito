@@ -5,7 +5,7 @@ Gemma di **[Evasione assoluta](../abilita/evasione-assoluta.md)** +2. Fascia: co
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **250**, potenziando la gemma del grado prima.
-- Costo: [Gemma Evasione assoluta I](gemma-evasione-assoluta-i.md) ×1, [Gioiello lucedisol](gioiello-lucedisol.md) ×14, [Amatsu: Pleura](amatsu-pleura.md) ×50, [Lunastra: Criniera](lunastra-criniera.md) ×14; 385.500 zenny.
+- Costo: [Gemma Evasione assoluta I](gemma-evasione-assoluta-i.md) ×1, [Gioiello lucedisol](gioiello-lucedisol.md) ×8, [Amatsu: Pleura](amatsu-pleura.md) ×50, [Lunastra: Criniera](lunastra-criniera.md) ×14; 385.500 zenny.
 
 ## A cosa serve
 

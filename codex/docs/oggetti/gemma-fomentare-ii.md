@@ -5,7 +5,7 @@ Gemma di **[Fomentare](../abilita/fomentare.md)** +2. Fascia: combinata.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **250**, potenziando la gemma del grado prima.
-- Costo: [Gemma Fomentare I](gemma-fomentare-i.md) ×1, [Gioiello lucedisol](gioiello-lucedisol.md) ×14, [Gobul: Esca](gobul-esca.md) ×50, [Tigrex: Zanna](tigrex-zanna.md) ×14; 385.500 zenny.
+- Costo: [Gemma Fomentare I](gemma-fomentare-i.md) ×1, [Gioiello lucedisol](gioiello-lucedisol.md) ×8, [Gobul: Esca](gobul-esca.md) ×50, [Tigrex: Zanna](tigrex-zanna.md) ×14; 385.500 zenny.
 
 ## A cosa serve
 

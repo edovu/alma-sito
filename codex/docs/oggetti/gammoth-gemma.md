@@ -10,8 +10,8 @@ Materiale **raro** del [Gammoth](../mostri/056-gammoth.md), il mostro di grado 5
 
 ## A cosa serve
 
-- **Armi:** Ghiaccio I (tutte le classi, ×28)
-- **Armature:** [Set Gammoth](../armature/set-gammoth.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armi:** Ghiaccio I (tutte le classi, ×27)
+- **Armature:** [Set Gammoth](../armature/set-gammoth.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - **Gemme:** [Gemma Vita su III](gemma-vita-su-iii.md) ×161
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

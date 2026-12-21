@@ -38,8 +38,8 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Kickboxer I | 1 | 120 | Gioiello akito ×4<br>Congalala smeraldo: Pelliccia ×28 | 42.600 |
-| Gemma Kickboxer II | 2 | 250 | Gioiello lucedisol ×14<br>Blangonga rame: Pelle ×50<br>Gore Magala: Corno ×14 | 385.500 |
+| Gemma Kickboxer I | 1 | 120 | Gioiello akito ×3<br>Congalala smeraldo: Pelliccia ×28 | 42.600 |
+| Gemma Kickboxer II | 2 | 250 | Gioiello lucedisol ×8<br>Blangonga rame: Pelle ×50<br>Gore Magala: Corno ×14 | 385.500 |
 
 
 ## Vedi anche

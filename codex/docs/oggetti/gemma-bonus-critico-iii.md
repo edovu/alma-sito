@@ -5,7 +5,7 @@ Gemma di **[Bonus critico](../abilita/bonus-critico.md)** +3. Fascia: alto.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Bonus critico II](gemma-bonus-critico-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Akantor: Gemma](akantor-gemma.md) ×161, [Lunastra: Gemma](lunastra-gemma.md) ×63; 3.500.000 zenny.
+- Costo: [Gemma Bonus critico II](gemma-bonus-critico-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Akantor: Gemma](akantor-gemma.md) ×161, [Lunastra: Gemma](lunastra-gemma.md) ×63; 3.500.000 zenny.
 
 ## A cosa serve
 

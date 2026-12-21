@@ -27,8 +27,8 @@ Potenzia Lupo solitario: +1 livello (2 pezzi) / +1 (3 pezzi) / +2 (5 pezzi); i l
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Essenza del Valstrax | 1 | 300 | Gioiello lapislazuli ×6<br>Valstrax: Scaglia ×28<br>Valstrax: Gemma ×9 | 833.600 |
-| Gemma Essenza del Valstrax II | 2 | 350 | Gioiello lapislazuli ×14<br>Valstrax: Scaglia ×63<br>Valstrax: Gemma ×21 | 3.500.000 |
+| Gemma Essenza del Valstrax | 1 | 300 | Gioiello lapislazuli ×5<br>Valstrax: Scaglia ×28<br>Valstrax: Gemma ×9 | 833.600 |
+| Gemma Essenza del Valstrax II | 2 | 350 | Gioiello lapislazuli ×8<br>Valstrax: Scaglia ×63<br>Valstrax: Gemma ×21 | 3.500.000 |
 
 La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati; la gemma essenza II dà invece +1 livello dell'essenza, con la stessa condizione e fino al massimo.
 

@@ -60,9 +60,9 @@ markdown_extensions:
 extra:
   homepage: /
 extra_css:
-  - stile.css?v=adf8bbe4
+  - stile.css?v=565d18dd
 extra_javascript:
-  - js/selettore.js?v=adf8bbe4
+  - js/selettore.js?v=565d18dd
 nav:
   - Home: index.md
   - Guida:
@@ -86,6 +86,11 @@ nav:
           - "Foresta antica": spedizioni/foresta-antica.md
           - "Caverna di cristallo": spedizioni/caverna-di-cristallo.md
           - "Santuario celeste": spedizioni/santuario-celeste.md
+          - "Faglia di brace": spedizioni/faglia-di-brace.md
+          - "Lago di ossidiana": spedizioni/lago-di-ossidiana.md
+          - "Abisso cristallino": spedizioni/abisso-cristallino.md
+          - "Cima dell'aurora": spedizioni/cima-dell-aurora.md
+          - "Giardino eterno": spedizioni/giardino-eterno.md
       - Villaggio:
           - villaggio/index.md
           - "Capo": villaggio/capo.md

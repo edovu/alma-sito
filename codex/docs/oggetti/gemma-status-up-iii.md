@@ -5,7 +5,7 @@ Gemma di **[Status up](../abilita/status-up.md)** +3. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**, potenziando la gemma del grado prima.
-- Costo: [Gemma Status up II](gemma-status-up-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Brachydios: Gemma](brachydios-gemma.md) ×161, [Yama Tsukami: Gemma](yama-tsukami-gemma.md) ×63; 2.500.000 zenny.
+- Costo: [Gemma Status up II](gemma-status-up-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Brachydios: Gemma](brachydios-gemma.md) ×161, [Yama Tsukami: Gemma](yama-tsukami-gemma.md) ×63; 2.500.000 zenny.
 
 ## A cosa serve
 

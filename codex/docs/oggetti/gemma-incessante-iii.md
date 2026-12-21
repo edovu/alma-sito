@@ -5,7 +5,7 @@ Gemma di **[Incessante](../abilita/incessante.md)** +3. Fascia: medio.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Incessante II](gemma-incessante-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Zinogre: Gemma](zinogre-gemma.md) ×161, [Gravios: Gemma](gravios-gemma.md) ×63; 3.500.000 zenny.
+- Costo: [Gemma Incessante II](gemma-incessante-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Zinogre: Gemma](zinogre-gemma.md) ×161, [Gravios: Gemma](gravios-gemma.md) ×63; 3.500.000 zenny.
 
 ## A cosa serve
 

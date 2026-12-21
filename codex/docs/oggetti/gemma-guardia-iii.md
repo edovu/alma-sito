@@ -5,7 +5,7 @@ Gemma di **[Guardia](../abilita/guardia.md)** +3. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**, potenziando la gemma del grado prima.
-- Costo: [Gemma Guardia II](gemma-guardia-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Uragaan: Gemma](uragaan-gemma.md) ×161, [Gravios nero: Gemma](gravios-nero-gemma.md) ×63; 2.500.000 zenny.
+- Costo: [Gemma Guardia II](gemma-guardia-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Uragaan: Gemma](uragaan-gemma.md) ×161, [Gravios nero: Gemma](gravios-nero-gemma.md) ×63; 2.500.000 zenny.
 
 ## A cosa serve
 

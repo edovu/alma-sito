@@ -10,10 +10,10 @@ Materiale **raro** del [Khezu rosso](../mostri/066-khezu-rosso.md), il mostro di
 
 ## A cosa serve
 
-- **Armi:** Tuono V (tutte le classi, ×557)
-- **Armature:** [Set Khezu rosso](../armature/set-khezu-rosso.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armi:** Tuono V (tutte le classi, ×418)
+- **Armature:** [Set Khezu rosso](../armature/set-khezu-rosso.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - **Gemme:** [Gemma Medicina III](gemma-medicina-iii.md) ×63
-- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 7 ×1.077 (totale della gilda)
+- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 7 ×862 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

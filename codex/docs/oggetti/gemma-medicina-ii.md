@@ -5,7 +5,7 @@ Gemma di **[Medicina](../abilita/medicina.md)** +2. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **200**, potenziando la gemma del grado prima.
-- Costo: [Gemma Medicina I](gemma-medicina-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×14, [Chameleos: Coda](chameleos-coda.md) ×50, [Khezu rosso: Pelle](khezu-rosso-pelle.md) ×14; 833.600 zenny.
+- Costo: [Gemma Medicina I](gemma-medicina-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Chameleos: Coda](chameleos-coda.md) ×50, [Khezu rosso: Pelle](khezu-rosso-pelle.md) ×14; 833.600 zenny.
 
 ## A cosa serve
 

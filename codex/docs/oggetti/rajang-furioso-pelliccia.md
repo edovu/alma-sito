@@ -10,7 +10,7 @@ Materiale **comune** del [Rajang furioso](../mostri/093-rajang-furioso.md), il m
 
 ## A cosa serve
 
-- **Armature:** [Set Rajang furioso](../armature/set-rajang-furioso.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo)
+- **Armature:** [Set Rajang furioso](../armature/set-rajang-furioso.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

@@ -36,8 +36,8 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Allenato I | 1 | 120 | Gioiello akito ×4<br>Monoblos: Guscio ×28 | 42.600 |
-| Gemma Allenato II | 2 | 250 | Gioiello lucedisol ×14<br>Uragaan: Mento ×50<br>Gravios nero: Midollo ×14 | 385.500 |
+| Gemma Allenato I | 1 | 120 | Gioiello akito ×3<br>Monoblos: Guscio ×28 | 42.600 |
+| Gemma Allenato II | 2 | 250 | Gioiello lucedisol ×8<br>Uragaan: Mento ×50<br>Gravios nero: Midollo ×14 | 385.500 |
 
 ### Gemme Maestro e Dio
 

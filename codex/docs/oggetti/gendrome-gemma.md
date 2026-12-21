@@ -10,7 +10,7 @@ Materiale **raro** del [Gendrome](../mostri/015-gendrome.md), il mostro di grado
 
 ## A cosa serve
 
-- **Armature:** [Set Gendrome](../armature/set-gendrome.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armature:** [Set Gendrome](../armature/set-gendrome.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

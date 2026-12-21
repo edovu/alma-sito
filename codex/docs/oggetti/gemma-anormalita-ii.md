@@ -5,7 +5,7 @@ Gemma di **[Anormalità](../abilita/anormalita.md)** +2. Fascia: combinata.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **250**, potenziando la gemma del grado prima.
-- Costo: [Gemma Anormalità I](gemma-anormalita-i.md) ×1, [Gioiello lucedisol](gioiello-lucedisol.md) ×14, [Lunastra: Criniera](lunastra-criniera.md) ×50, [Ukanlos: Zanna](ukanlos-zanna.md) ×14; 385.500 zenny.
+- Costo: [Gemma Anormalità I](gemma-anormalita-i.md) ×1, [Gioiello lucedisol](gioiello-lucedisol.md) ×8, [Lunastra: Criniera](lunastra-criniera.md) ×50, [Ukanlos: Zanna](ukanlos-zanna.md) ×14; 385.500 zenny.
 
 ## A cosa serve
 

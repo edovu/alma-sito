@@ -10,10 +10,10 @@ Materiale **non comune** del [Shagaru Magala](../mostri/092-shagaru-magala.md), 
 
 ## A cosa serve
 
-- **Armi:** Ghiaccio VI (tutte le classi, ×1.838); Ghiaccio VII (tutte le classi, ×2.573); Ghiaccio VIII (tutte le classi, ×3.602)
-- **Armature:** [Set Shagaru Magala](../armature/set-shagaru-magala.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
+- **Armi:** Ghiaccio VI (tutte le classi, ×1.287); Ghiaccio VII (tutte le classi, ×1.672); Ghiaccio VIII (tutte le classi, ×2.161)
+- **Armature:** [Set Shagaru Magala](../armature/set-shagaru-magala.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
 - **Gemme:** [Gemma Concentrazione II](gemma-concentrazione-ii.md) ×50, [Gemma Punto debole II](gemma-punto-debole-ii.md) ×21, [Gemma Oscurità II](gemma-oscurita-ii.md) ×50, [Gemma Fortezza II](gemma-fortezza-ii.md) ×14
-- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 9 ×1.603, [Calderone](../villaggio/calderone.md) livello 5 ×1.485 (totale della gilda)
+- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 9 ×1.229, [Calderone](../villaggio/calderone.md) livello 5 ×1.238 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

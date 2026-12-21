@@ -5,7 +5,7 @@ Gemma di **[Attacco su](../abilita/attacco-su.md)** +3. Fascia: alto.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Attacco su II](gemma-attacco-su-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Deviljho: Gemma](deviljho-gemma.md) ×161, [Amatsu: Gemma](amatsu-gemma.md) ×63; 3.500.000 zenny.
+- Costo: [Gemma Attacco su II](gemma-attacco-su-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Deviljho: Gemma](deviljho-gemma.md) ×161, [Amatsu: Gemma](amatsu-gemma.md) ×63; 3.500.000 zenny.
 
 ## A cosa serve
 

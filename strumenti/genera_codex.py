@@ -1653,7 +1653,7 @@ righe = []
 for r in CONSUMABILI:
     righe.append((olink(r[0], "../oggetti/", r[1]), "consumabile", r[2], f"{num(r[8])} zenny" if r[8] is not None else "5.000 × (8 × ciclo − 5)", r[5], r[6]))
 for r in GIOI_MKT.values():
-    righe.append((olink(r[0], "../oggetti/", r[1]), "gioiello", r[2], f"{num(r[8])} zenny", r[5], r[6]))
+    righe.append((olink(r[0], "../oggetti/", r[1]), "gioiello", r[2], f"{num(r[8])} zenny", r[5], r[6] or "senza limite"))
 for r in TICK_MKT.values():
     righe.append((olink(r[0], "../oggetti/", r[1]), "ticket mostri", "posta una missione", f"{num(r[8])} zenny", r[5], f"{r[6]} (se ne hai meno di 5)"))
 _te = MKT_ID.get(1430)
@@ -1672,7 +1672,8 @@ for k, l in enumerate(LIVP):
     s.append(blocco("prezzo", l, f"Livello {l}", table(["Consumabile", f"Prezzo al livello {l}"],
                                                        [(r[1], num(r[8 + k]) + " zenny") for r in CONSUMABILI if r[8] is not None])))
 s += ["### Gioielli", "",
-      "Prezzo fisso, uguale a ogni livello, al massimo **15 al giorno per tipo**. Comprati, vanno tra i materiali.", "",
+      "Prezzo fisso, uguale a ogni livello, **senza limite al giorno** (dalla 0.11.8; prima 15 per tipo), con i bottoni da 1, 5 e 10. Comprati, vanno tra i materiali. "
+      "Si trovano anche nelle spedizioni e nelle consegne di [Fattoria e Miniera](../villaggio/index.md#consegne-di-miniera-fattoria-e-calderone).", "",
       "### Ticket mostri", "",
       "Prezzo fisso, al massimo **2 al giorno per tipo** e solo se ne hai **meno di 5**. Si posta una missione su un mostro a scelta del gruppo, fino al record della Gilda.", "",
       "### Ticket esperienza", "",
@@ -1700,9 +1701,9 @@ EFFETTI_EDIFICI = {  # dal codice del bot 0.10.8
     "Capo": "Nessun altro edificio può superare il suo livello. Dal livello 1 attiva i **raid** al villaggio; più è alto, più vita ha il mostro del raid.",
     "Fabbro": "Ogni livello aumenta di 1 il danno che ogni difensore fa al mostro del raid.",
     "Barriere": "Ogni livello allunga il raid di **20 minuti** (la base è 1 ora; prima della 0.11.6 erano 2 minuti), così c'è più tempo per difendersi.",
-    "Miniera": "Ogni **22 mostri** uccisi dalla Gilda consegna a ogni cacciatore registrato (anche se non è presente) **3 minerali o oggetti gacha diversi** a caso tra quelli sbloccati dal suo livello: da **L+1 a L+2** pezzi ciascuno, con L il livello della Miniera (livello 1: 2-3, livello 3: 4-5). Al livello 0 non consegna niente.",
-    "Fattoria": "Ogni **11 mostri** uccisi dalla Gilda consegna a ogni cacciatore registrato (anche se non è presente) **3 oggetti diversi** tra piante, semi e insetti, a caso tra quelli sbloccati dal suo livello: da **L+1 a L+2** pezzi ciascuno, con L il livello della Fattoria (livello 1: 2-3, livello 3: 4-5). Al livello 0 non consegna niente.",
-    "Calderone": "Livelli da 1 a **5**. Ogni **33 mostri** uccisi dalla Gilda consegna a ogni cacciatore **1 materiale di mostro** a caso per livello del Calderone (×1-2 ciascuno; comune 60%, non comune 30%, raro 10%), dei mostri 1-20 al livello 1, 1-40 al 2 e così via. Permette anche di **scambiare materiali**: vedi [Calderone](#scambiare-materiali-al-calderone).",
+    "Miniera": "Consegna ogni **11 mostri meno il suo livello** uccisi dalla Gilda (10 al livello 1, **ogni mostro** al livello 10): a ogni cacciatore registrato (anche se non è presente) **3 minerali o oggetti gacha diversi** a caso tra quelli sbloccati dal suo livello, da **L+3 a L+4** pezzi ciascuno, con L il livello della Miniera (livello 1: 4-5, livello 3: 6-7), più **1-2 gioielli** (vedi sotto). Al livello 0 non consegna niente.",
+    "Fattoria": "Consegna ogni **11 mostri meno il suo livello** uccisi dalla Gilda (10 al livello 1, **ogni mostro** al livello 10): a ogni cacciatore registrato (anche se non è presente) **3 oggetti diversi** tra piante, semi e insetti a caso tra quelli sbloccati dal suo livello, da **L+3 a L+4** pezzi ciascuno, con L il livello della Fattoria (livello 1: 4-5, livello 3: 6-7), più **1-2 gioielli** (vedi sotto). Al livello 0 non consegna niente.",
+    "Calderone": "Livelli da 1 a **5**. Ogni **15 mostri meno il suo livello** uccisi dalla Gilda (14 al livello 1, 10 al livello 5) consegna a ogni cacciatore **1 materiale di mostro** a caso per livello del Calderone (×1-2 ciascuno; comune 60%, non comune 30%, raro 10%), dei mostri 1-20 al livello 1, 1-40 al 2 e così via. Permette anche di **scambiare materiali**: vedi [Calderone](#scambiare-materiali-al-calderone).",
     "Esca": "Non ha livelli: si costruiscono **esche**, fino a **10 pronte**. Se un raid non viene respinto, il mostro si avventa su un'esca: l'attacco è parato del tutto e l'esca viene distrutta.",
 }
 req = collections.defaultdict(lambda: collections.defaultdict(list))
@@ -1720,21 +1721,34 @@ BREVE_EDIFICI = {
     "Capo": "attiva i raid e decide la vita del loro mostro; nessun edificio lo supera",
     "Fabbro": "più danno ai mostri dei raid",
     "Barriere": "raid più lunghi, più tempo per difendersi",
-    "Miniera": "consegna minerali a tutti ogni 22 mostri uccisi",
-    "Fattoria": "consegna piante, semi e insetti a tutti ogni 11 mostri uccisi",
-    "Calderone": "consegna materiali di mostri ogni 33 mostri uccisi e permette di scambiarli",
+    "Miniera": "consegna minerali e gioielli a tutti ogni 11 mostri uccisi meno il suo livello",
+    "Fattoria": "consegna piante, semi, insetti e gioielli a tutti ogni 11 mostri uccisi meno il suo livello",
+    "Calderone": "consegna materiali di mostri ogni 15 mostri uccisi meno il suo livello e permette di scambiarli",
     "Esca": "para un raid perso; fino a 10 esche pronte",
 }
 RAID_VITA = [3, 6, 10, 15, 20, 25, 30, 40, 55, 70]
+
+
+GIOIELLI_VILL = [(2, "suiko"), (4, "akito"), (6, "lucedisol"), (8, "scorrisangue"), (10, "lapislazuli")]
+
+
+def _ogni(base, lv):
+    n = max(base - lv, 1)
+    return "mostro" if n == 1 else f"{n} mostri"
+
+
+def _gioielli(lv):
+    g = [n for l, n in GIOIELLI_VILL if lv >= l]
+    return f"; +1-2 gioielli ({', '.join(g)})" if g else ""
 
 
 def valore_edificio(nome, lv):
     return {"Capo": f"vita del mostro dei raid {RAID_VITA[lv - 1] if lv <= len(RAID_VITA) else '—'}; altri edifici fino al livello {lv}",
             "Fabbro": f"+{lv} danno per colpo nei raid",
             "Barriere": f"raid di {_ore_min(60 + 20 * lv)}",
-            "Miniera": f"{lv + 1}-{lv + 2} pezzi per oggetto",
-            "Fattoria": f"{lv + 1}-{lv + 2} pezzi per oggetto",
-            "Calderone": f"{lv} material{'e' if lv == 1 else 'i'} a consegna; scambi con i mostri 1-{20 * lv}"}.get(nome, "")
+            "Miniera": f"ogni {_ogni(11, lv)}; {lv + 3}-{lv + 4} pezzi per oggetto{_gioielli(lv)}",
+            "Fattoria": f"ogni {_ogni(11, lv)}; {lv + 3}-{lv + 4} pezzi per oggetto{_gioielli(lv)}",
+            "Calderone": f"ogni {_ogni(15, lv)}; {lv} material{'e' if lv == 1 else 'i'} a consegna; scambi con i mostri 1-{20 * lv}"}.get(nome, "")
 
 
 s = ["# Villaggio", "",
@@ -1750,7 +1764,10 @@ s = ["# Villaggio", "",
      "- Un edificio costruito **non torna mai al livello 0**: un raid perso lo fa scendere al massimo fino al livello 1.",
      "- L'**Esca** fa eccezione: costo fisso e basso, pronta subito, basta un giocatore, anche durante un'altra costruzione e qualunque sia il livello del Capo.", "",
      "## Consegne di Miniera, Fattoria e Calderone", "",
-     "- La **Fattoria** consegna ogni **11** mostri uccisi dalla Gilda, la **Miniera** ogni **22**, il **Calderone** ogni **33**. Se cadono sulla stessa uccisione arrivano in **un'unica consegna**.",
+     "- **Fattoria** e **Miniera** consegnano ogni **11 mostri meno il loro livello** uccisi dalla Gilda (10 al livello 1, **ogni mostro** al livello 10), il **Calderone** ogni **15 meno il suo livello** (10 al livello 5). Se cadono sulla stessa uccisione arrivano in **un'unica consegna** (dalla 0.11.8; prima ogni 11, 22 e 33).",
+     "- Fattoria e Miniera danno da **L+3 a L+4** pezzi di ogni oggetto (L = livello dell'edificio) e in più **1-2 gioielli** a caso tra quelli sbloccati: "
+     f"{olink(1403, '../oggetti/', 'suiko')} dal livello **2**, {olink(1404, '../oggetti/', 'akito')} dal **4**, {olink(1405, '../oggetti/', 'lucedisol')} dal **6**, "
+     f"{olink(1406, '../oggetti/', 'scorrisangue')} dall'**8**, {olink(1407, '../oggetti/', 'lapislazuli')} dal **10**.",
      "- Ogni cacciatore registrato riceve oggetti a caso tra quelli **sbloccati dal suo livello**, anche se non è presente; vanno **da soli nell'inventario**.",
      "- Nella **Cassetta delle lettere** la consegna è una riga sola; il bottone 📦 **La mia consegna** mostra solo a te cosa hai ricevuto.", "",
      "## Mensa ed Elezione", "",

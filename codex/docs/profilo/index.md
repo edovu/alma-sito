@@ -540,16 +540,16 @@ Cosa si sblocca salendo di livello.
 | 280 | **Spedizione:** [Santuario celeste](../spedizioni/santuario-celeste.md)<br>**Fattoria:** [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) |
 | 300 | **Miniera:** [Pietra nera](../oggetti/pietra-nera.md)<br>**Gemme:** III fascia base, essenza |
 | 301 | **Talismani:** [casuali Leggendario](../talismani/index.md#dai-box-di-gilda) dai Box di gilda (5%) |
-| 310 | **Miniera:** [Minerale di firestone](../oggetti/minerale-di-firestone.md) |
+| 310 | **Spedizione:** [Faglia di brace](../spedizioni/faglia-di-brace.md)<br>**Miniera:** [Pietra focaia](../oggetti/pietra-focaia.md) |
 | 320 | **Fattoria:** [Fiore del drago](../oggetti/fiore-del-drago.md) |
-| 350 | **Miniera:** [Minerale di allfire](../oggetti/minerale-di-allfire.md)<br>**Gemme:** III fascia media, III fascia alta, III combinate, essenza II<br>**Talismani:** [Amuleto della leggenda](../talismani/index.md#talismani-base) (3 slot) |
+| 350 | **Spedizione:** [Lago di ossidiana](../spedizioni/lago-di-ossidiana.md)<br>**Miniera:** [Allfire Stone](../oggetti/allfire-stone.md)<br>**Gemme:** III fascia media, III fascia alta, III combinate, essenza II<br>**Talismani:** [Amuleto della leggenda](../talismani/index.md#talismani-base) (3 slot) |
 | 370 | **Fattoria:** [Radice antica](../oggetti/radice-antica.md) |
-| 390 | **Miniera:** [Minerale di ultimas](../oggetti/minerale-di-ultimas.md) |
+| 390 | **Spedizione:** [Abisso cristallino](../spedizioni/abisso-cristallino.md)<br>**Miniera:** [Pietra Ultimas](../oggetti/pietra-ultimas.md) |
 | 400 | **Gemme:** Maestro e Dio |
 | 420 | **Fattoria:** [Loto celeste](../oggetti/loto-celeste.md) |
-| 440 | **Miniera:** [Cristallo dell'aurora](../oggetti/cristallo-dell-aurora.md) |
+| 440 | **Spedizione:** [Cima dell'aurora](../spedizioni/cima-dell-aurora.md)<br>**Miniera:** [Cristallo dell'aurora](../oggetti/cristallo-dell-aurora.md) |
 | 480 | **Fattoria:** [Fiore eterno](../oggetti/fiore-eterno.md) |
-| 490 | **Miniera:** [Cristallo eterno](../oggetti/cristallo-eterno.md) |
+| 490 | **Spedizione:** [Giardino eterno](../spedizioni/giardino-eterno.md)<br>**Miniera:** [Cristallo eterno](../oggetti/cristallo-eterno.md) |
 
 ## Le statistiche del cacciatore
 

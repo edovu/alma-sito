@@ -5,7 +5,7 @@ Gemma di **[Amicizia](../abilita/amicizia.md)** +2. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **200**, potenziando la gemma del grado prima.
-- Costo: [Gemma Amicizia I](gemma-amicizia-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×14, [Rathian dorata: Ala](rathian-dorata-ala.md) ×50, [Deviljho: Zanna](deviljho-zanna.md) ×14; 833.600 zenny.
+- Costo: [Gemma Amicizia I](gemma-amicizia-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Rathian dorata: Ala](rathian-dorata-ala.md) ×50, [Deviljho: Zanna](deviljho-zanna.md) ×14; 833.600 zenny.
 
 ## A cosa serve
 

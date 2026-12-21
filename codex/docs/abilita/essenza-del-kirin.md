@@ -27,7 +27,7 @@ Il tiro di Colpo doppio è Lucky (non aggiunge livelli).
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Essenza del Kirin | 1 | 300 | Gioiello lapislazuli ×6<br>Kirin: Pelliccia ×28<br>Kirin: Gemma ×9 | 833.600 |
+| Gemma Essenza del Kirin | 1 | 300 | Gioiello lapislazuli ×5<br>Kirin: Pelliccia ×28<br>Kirin: Gemma ×9 | 833.600 |
 
 La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati.
 

@@ -10,8 +10,8 @@ Materiale **comune** del [Valstrax](../mostri/078-valstrax.md), il mostro di gra
 
 ## A cosa serve
 
-- **Armi:** Drago II (tutte le classi, ×336)
-- **Armature:** [Set Valstrax](../armature/set-valstrax.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo)
+- **Armi:** Drago II (tutte le classi, ×302)
+- **Armature:** [Set Valstrax](../armature/set-valstrax.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

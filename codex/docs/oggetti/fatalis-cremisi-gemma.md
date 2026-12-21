@@ -10,8 +10,8 @@ Materiale **raro** del [Fatalis cremisi](../mostri/099-fatalis-cremisi.md), il m
 
 ## A cosa serve
 
-- **Armi:** Finale III (tutte le classi, ×954); Finale IV (tutte le classi, ×1.242)
-- **Armature:** [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armi:** Finale III (tutte le classi, ×811); Finale IV (tutte le classi, ×994)
+- **Armature:** [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

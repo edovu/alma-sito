@@ -5,7 +5,7 @@ Gemma di **[Essenza del Rajang](../abilita/essenza-del-rajang.md)** +2 (gemma es
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza del Rajang](gemma-essenza-del-rajang.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×14, [Rajang: Pelliccia](rajang-pelliccia.md) ×63, [Rajang: Gemma](rajang-gemma.md) ×21; 3.500.000 zenny.
+- Costo: [Gemma Essenza del Rajang](gemma-essenza-del-rajang.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Rajang: Pelliccia](rajang-pelliccia.md) ×63, [Rajang: Gemma](rajang-gemma.md) ×21; 3.500.000 zenny.
 
 ## A cosa serve
 

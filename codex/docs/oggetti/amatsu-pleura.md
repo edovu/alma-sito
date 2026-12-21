@@ -10,10 +10,10 @@ Materiale **non comune** del [Amatsu](../mostri/086-amatsu.md), il mostro di gra
 
 ## A cosa serve
 
-- **Armi:** Acqua VI (tutte le classi, ×1.715); Acqua VII (tutte le classi, ×2.401); Acqua VIII (tutte le classi, ×3.361)
-- **Armature:** [Set Amatsu](../armature/set-amatsu.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
+- **Armi:** Acqua VI (tutte le classi, ×1.200); Acqua VII (tutte le classi, ×1.561); Acqua VIII (tutte le classi, ×2.017)
+- **Armature:** [Set Amatsu](../armature/set-amatsu.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
 - **Gemme:** [Gemma Attacco su II](gemma-attacco-su-ii.md) ×21, [Gemma Furia II](gemma-furia-ii.md) ×14, [Gemma Tutto per tutto II](gemma-tutto-per-tutto-ii.md) ×63, [Gemma Evasione assoluta II](gemma-evasione-assoluta-ii.md) ×50
-- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 8 ×1.416 (totale della gilda)
+- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 8 ×1.109 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

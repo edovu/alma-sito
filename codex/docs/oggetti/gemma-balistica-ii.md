@@ -5,7 +5,7 @@ Gemma di **[Balistica](../abilita/balistica.md)** +2. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **200**, potenziando la gemma del grado prima.
-- Costo: [Gemma Balistica I](gemma-balistica-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×14, [Plesioth verde: Squama](plesioth-verde-squama.md) ×50, [Blangonga rame: Pelle](blangonga-rame-pelle.md) ×14; 833.600 zenny.
+- Costo: [Gemma Balistica I](gemma-balistica-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Plesioth verde: Squama](plesioth-verde-squama.md) ×50, [Blangonga rame: Pelle](blangonga-rame-pelle.md) ×14; 833.600 zenny.
 
 ## A cosa serve
 

@@ -48,9 +48,9 @@ La [Fattoria](../villaggio/fattoria.md) e la [Miniera](../villaggio/miniera.md) 
 | [Minerale di fucium](minerale-di-fucium.md) | 230 |
 | [Minerale di eltalite](minerale-di-eltalite.md) | 270 |
 | [Pietra nera](pietra-nera.md) | 300 |
-| [Minerale di firestone](minerale-di-firestone.md) | 310 |
-| [Minerale di allfire](minerale-di-allfire.md) | 350 |
-| [Minerale di ultimas](minerale-di-ultimas.md) | 390 |
+| [Pietra focaia](pietra-focaia.md) | 310 |
+| [Allfire Stone](allfire-stone.md) | 350 |
+| [Pietra Ultimas](pietra-ultimas.md) | 390 |
 | [Cristallo dell'aurora](cristallo-dell-aurora.md) | 440 |
 | [Cristallo eterno](cristallo-eterno.md) | 490 |
 

@@ -10,7 +10,7 @@ Materiale **raro** del [Yian Kut-Ku blu](../mostri/044-yian-kut-ku-blu.md), il m
 
 ## A cosa serve
 
-- **Armature:** [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armature:** [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

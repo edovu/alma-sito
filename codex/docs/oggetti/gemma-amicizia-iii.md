@@ -5,7 +5,7 @@ Gemma di **[Amicizia](../abilita/amicizia.md)** +3. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**, potenziando la gemma del grado prima.
-- Costo: [Gemma Amicizia II](gemma-amicizia-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Rathian dorata: Gemma](rathian-dorata-gemma.md) ×161, [Deviljho: Gemma](deviljho-gemma.md) ×63; 2.500.000 zenny.
+- Costo: [Gemma Amicizia II](gemma-amicizia-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Rathian dorata: Gemma](rathian-dorata-gemma.md) ×161, [Deviljho: Gemma](deviljho-gemma.md) ×63; 2.500.000 zenny.
 
 ## A cosa serve
 

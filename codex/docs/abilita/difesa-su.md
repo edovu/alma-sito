@@ -84,9 +84,9 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Difesa su I | 1 | 60 | Gioiello suiko ×4<br>Barroth: Guscio ×17 | 20.200 |
-| Gemma Difesa su II | 2 | 200 | Gioiello scorrisangue ×14<br>Gravios: Carapace ×50<br>Chameleos: Coda ×14 | 833.600 |
-| Gemma Difesa su III | 3 | 300 | Gioiello lapislazuli ×35<br>Gravios: Gemma ×161<br>Chameleos: Gemma ×63 | 2.500.000 |
+| Gemma Difesa su I | 1 | 60 | Gioiello suiko ×3<br>Barroth: Guscio ×17 | 20.200 |
+| Gemma Difesa su II | 2 | 200 | Gioiello scorrisangue ×8<br>Gravios: Carapace ×50<br>Chameleos: Coda ×14 | 833.600 |
+| Gemma Difesa su III | 3 | 300 | Gioiello lapislazuli ×10<br>Gravios: Gemma ×161<br>Chameleos: Gemma ×63 | 2.500.000 |
 
 ### Abilità combinate
 

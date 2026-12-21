@@ -46,7 +46,7 @@ Una volta per caccia, un colpo letale lascia a 1 di vita.
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Tenacia I | 1 | 120 | Gioiello akito ×4<br>Gammoth: Pelliccia ×28 | 55.900 |
+| Gemma Tenacia I | 1 | 120 | Gioiello akito ×3<br>Gammoth: Pelliccia ×28 | 55.900 |
 
 
 ## Vedi anche

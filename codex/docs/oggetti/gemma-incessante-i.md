@@ -5,7 +5,7 @@ Gemma di **[Incessante](../abilita/incessante.md)** +1. Fascia: medio.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **120**.
-- Costo: [Gioiello akito](gioiello-akito.md) ×4, [Astalos: Scaglia](astalos-scaglia.md) ×28; 55.900 zenny.
+- Costo: [Gioiello akito](gioiello-akito.md) ×3, [Astalos: Scaglia](astalos-scaglia.md) ×28; 55.900 zenny.
 
 ## A cosa serve
 

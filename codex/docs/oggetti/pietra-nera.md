@@ -5,6 +5,7 @@ Minerale della **Miniera**, disponibile dal livello 300 del cacciatore.
 ## Dove si ottiene
 
 - Consegne della [Miniera](../villaggio/miniera.md) del villaggio, dal livello 300 del cacciatore.
+- Spedizione [Faglia di brace](../spedizioni/faglia-di-brace.md) (dal livello 310): 70% a viaggio, ×2–5.
 
 ## A cosa serve
 

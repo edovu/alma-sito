@@ -10,7 +10,7 @@ Materiale **raro** del [Rathalos argentato](../mostri/087-rathalos-argentato.md)
 
 ## A cosa serve
 
-- **Armature:** [Set Rathalos argentato](../armature/set-rathalos-argentato.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armature:** [Set Rathalos argentato](../armature/set-rathalos-argentato.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - **Gemme:** [Gemma Opportunista III](gemma-opportunista-iii.md) ×161, [Gemma Tutto per tutto III](gemma-tutto-per-tutto-iii.md) ×63
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

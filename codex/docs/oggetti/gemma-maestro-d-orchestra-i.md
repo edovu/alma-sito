@@ -5,7 +5,7 @@ Gemma di **[Maestro d'orchestra](../abilita/maestro-d-orchestra.md)** +1. Fascia
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **60**.
-- Costo: [Gioiello suiko](gioiello-suiko.md) ×4, [Rathian: Scaglia](rathian-scaglia.md) ×17; 20.200 zenny.
+- Costo: [Gioiello suiko](gioiello-suiko.md) ×3, [Rathian: Scaglia](rathian-scaglia.md) ×17; 20.200 zenny.
 
 ## A cosa serve
 

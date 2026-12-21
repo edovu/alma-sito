@@ -5,7 +5,7 @@ Gemma di **[Essenza del Teostra](../abilita/essenza-del-teostra.md)** +2 (gemma 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza del Teostra](gemma-essenza-del-teostra.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×14, [Teostra: Criniera](teostra-criniera.md) ×63, [Teostra: Gemma](teostra-gemma.md) ×21; 3.500.000 zenny.
+- Costo: [Gemma Essenza del Teostra](gemma-essenza-del-teostra.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Teostra: Criniera](teostra-criniera.md) ×63, [Teostra: Gemma](teostra-gemma.md) ×21; 3.500.000 zenny.
 
 ## A cosa serve
 

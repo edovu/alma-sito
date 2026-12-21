@@ -10,9 +10,9 @@ Materiale **comune** del [Hornetaur](../mostri/012-hornetaur.md), il mostro di g
 
 ## A cosa serve
 
-- **Armi:** Iniziale V (tutte le classi, ×21)
-- **Armature:** [Set Hornetaur](../armature/set-hornetaur.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo)
-- **Villaggio:** [Capo](../villaggio/capo.md) livello 2 ×163 (totale della gilda)
+- **Armi:** Iniziale V (tutte le classi, ×16)
+- **Armature:** [Set Hornetaur](../armature/set-hornetaur.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
+- **Villaggio:** [Capo](../villaggio/capo.md) livello 2 ×144 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

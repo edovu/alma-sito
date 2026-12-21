@@ -5,7 +5,7 @@ Gemma di **[Attacco perforante](../abilita/attacco-perforante.md)** +1. Fascia: 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **120**.
-- Costo: [Gioiello akito](gioiello-akito.md) ×4, [Monoblos: Guscio](monoblos-guscio.md) ×28; 55.900 zenny.
+- Costo: [Gioiello akito](gioiello-akito.md) ×3, [Monoblos: Guscio](monoblos-guscio.md) ×28; 55.900 zenny.
 
 ## A cosa serve
 

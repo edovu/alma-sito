@@ -10,8 +10,8 @@ Materiale **comune** del [Vespoid](../mostri/007-vespoid.md), il mostro di grado
 
 ## A cosa serve
 
-- **Armature:** [Set Vespoid](../armature/set-vespoid.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo); [Set Regina Vespoid](../armature/set-regina-vespoid.md) (T1 ×6 a pezzo, T2 ×10 a pezzo, T3 ×30 a pezzo, T4 ×73 a pezzo, T5 ×240 a pezzo)
-- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 1 ×54 (totale della gilda)
+- **Armature:** [Set Vespoid](../armature/set-vespoid.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo); [Set Regina Vespoid](../armature/set-regina-vespoid.md) (T1 ×6 a pezzo, T2 ×10 a pezzo, T3 ×30 a pezzo, T4 ×66 a pezzo, T5 ×180 a pezzo)
+- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 1 ×49 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

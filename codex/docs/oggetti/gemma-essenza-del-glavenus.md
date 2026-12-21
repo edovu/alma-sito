@@ -5,7 +5,7 @@ Gemma di **[Essenza del Glavenus](../abilita/essenza-del-glavenus.md)** +1 (gemm
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**.
-- Costo: [Gioiello lapislazuli](gioiello-lapislazuli.md) ×6, [Glavenus: Coda](glavenus-coda.md) ×28, [Glavenus: Gemma](glavenus-gemma.md) ×9; 833.600 zenny.
+- Costo: [Gioiello lapislazuli](gioiello-lapislazuli.md) ×5, [Glavenus: Coda](glavenus-coda.md) ×28, [Glavenus: Gemma](glavenus-gemma.md) ×9; 833.600 zenny.
 
 ## A cosa serve
 

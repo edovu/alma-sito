@@ -5,7 +5,7 @@ Gemma di **[Furia](../abilita/furia.md)** +1. Fascia: combinata.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **120**.
-- Costo: [Gioiello akito](gioiello-akito.md) ×4, [Zinogre: Artiglio](zinogre-artiglio.md) ×28; 42.600 zenny.
+- Costo: [Gioiello akito](gioiello-akito.md) ×3, [Zinogre: Artiglio](zinogre-artiglio.md) ×28; 42.600 zenny.
 
 ## A cosa serve
 

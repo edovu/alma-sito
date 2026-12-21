@@ -5,7 +5,7 @@ Gemma di **[Essenza del Rajang](../abilita/essenza-del-rajang.md)** +1 (gemma es
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**.
-- Costo: [Gioiello lapislazuli](gioiello-lapislazuli.md) ×6, [Rajang: Pelliccia](rajang-pelliccia.md) ×28, [Rajang: Gemma](rajang-gemma.md) ×9; 833.600 zenny.
+- Costo: [Gioiello lapislazuli](gioiello-lapislazuli.md) ×5, [Rajang: Pelliccia](rajang-pelliccia.md) ×28, [Rajang: Gemma](rajang-gemma.md) ×9; 833.600 zenny.
 
 ## A cosa serve
 

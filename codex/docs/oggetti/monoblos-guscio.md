@@ -10,7 +10,7 @@ Materiale **comune** del [Monoblos](../mostri/041-monoblos.md), il mostro di gra
 
 ## A cosa serve
 
-- **Armature:** [Set Monoblos](../armature/set-monoblos.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo)
+- **Armature:** [Set Monoblos](../armature/set-monoblos.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
 - **Gemme:** [Gemma Attacco perforante I](gemma-attacco-perforante-i.md) ×28, [Gemma Allenato I](gemma-allenato-i.md) ×28
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

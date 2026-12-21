@@ -41,8 +41,8 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Evasione potente I | 1 | 60 | Gioiello suiko ×4<br>Yian Kut-Ku: Scaglia ×17 | 20.200 |
-| Gemma Evasione potente II | 2 | 200 | Gioiello scorrisangue ×14<br>Nargacuga: Pelle ×50<br>Agnaktor: Corazza ×14 | 833.600 |
+| Gemma Evasione potente I | 1 | 60 | Gioiello suiko ×3<br>Yian Kut-Ku: Scaglia ×17 | 20.200 |
+| Gemma Evasione potente II | 2 | 200 | Gioiello scorrisangue ×8<br>Nargacuga: Pelle ×50<br>Agnaktor: Corazza ×14 | 833.600 |
 
 ### Abilità combinate
 

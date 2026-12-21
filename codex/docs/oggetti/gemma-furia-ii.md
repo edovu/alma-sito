@@ -5,7 +5,7 @@ Gemma di **[Furia](../abilita/furia.md)** +2. Fascia: combinata.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **250**, potenziando la gemma del grado prima.
-- Costo: [Gemma Furia I](gemma-furia-i.md) ×1, [Gioiello lucedisol](gioiello-lucedisol.md) ×14, [Deviljho: Zanna](deviljho-zanna.md) ×50, [Amatsu: Pleura](amatsu-pleura.md) ×14; 385.500 zenny.
+- Costo: [Gemma Furia I](gemma-furia-i.md) ×1, [Gioiello lucedisol](gioiello-lucedisol.md) ×8, [Deviljho: Zanna](deviljho-zanna.md) ×50, [Amatsu: Pleura](amatsu-pleura.md) ×14; 385.500 zenny.
 
 ## A cosa serve
 

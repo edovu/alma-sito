@@ -35,7 +35,7 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Peso piuma I | 1 | 60 | Gioiello suiko ×4<br>Hypnocatrice: Becco ×17 | 20.200 |
+| Gemma Peso piuma I | 1 | 60 | Gioiello suiko ×3<br>Hypnocatrice: Becco ×17 | 20.200 |
 
 
 ## Vedi anche

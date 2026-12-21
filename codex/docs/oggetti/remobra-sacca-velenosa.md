@@ -10,7 +10,7 @@ Materiale **raro** del [Remobra](../mostri/010-remobra.md), il mostro di grado 1
 
 ## A cosa serve
 
-- **Armature:** [Set Remobra](../armature/set-remobra.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armature:** [Set Remobra](../armature/set-remobra.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

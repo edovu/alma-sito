@@ -10,9 +10,9 @@ Materiale **comune** del [Rathalos](../mostri/049-rathalos.md), il mostro di gra
 
 ## A cosa serve
 
-- **Armature:** [Set Rathalos](../armature/set-rathalos.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo)
+- **Armature:** [Set Rathalos](../armature/set-rathalos.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
 - **Gemme:** [Gemma Opportunista I](gemma-opportunista-i.md) ×28
-- **Villaggio:** [Capo](../villaggio/capo.md) livello 4 ×562 (totale della gilda)
+- **Villaggio:** [Capo](../villaggio/capo.md) livello 4 ×478 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

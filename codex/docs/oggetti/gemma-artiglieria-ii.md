@@ -5,7 +5,7 @@ Gemma di **[Artiglieria](../abilita/artiglieria.md)** +2. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **200**, potenziando la gemma del grado prima.
-- Costo: [Gemma Artiglieria I](gemma-artiglieria-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×14, [Agnaktor: Corazza](agnaktor-corazza.md) ×50, [Teostra: Criniera](teostra-criniera.md) ×14; 833.600 zenny.
+- Costo: [Gemma Artiglieria I](gemma-artiglieria-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Agnaktor: Corazza](agnaktor-corazza.md) ×50, [Teostra: Criniera](teostra-criniera.md) ×14; 833.600 zenny.
 
 ## A cosa serve
 

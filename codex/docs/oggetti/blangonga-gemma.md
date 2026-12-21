@@ -10,7 +10,7 @@ Materiale **raro** del [Blangonga](../mostri/035-blangonga.md), il mostro di gra
 
 ## A cosa serve
 
-- **Armature:** [Set Blangonga](../armature/set-blangonga.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armature:** [Set Blangonga](../armature/set-blangonga.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

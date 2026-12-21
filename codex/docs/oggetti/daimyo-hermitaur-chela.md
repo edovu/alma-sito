@@ -10,9 +10,9 @@ Materiale **non comune** del [Daimyo Hermitaur](../mostri/028-daimyo-hermitaur.m
 
 ## A cosa serve
 
-- **Armi:** Acqua I (tutte le classi, ×42)
-- **Armature:** [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
-- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 3 ×400 (totale della gilda)
+- **Armi:** Acqua I (tutte le classi, ×40)
+- **Armature:** [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
+- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 3 ×347 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

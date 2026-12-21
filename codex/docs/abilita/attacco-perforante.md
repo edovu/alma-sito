@@ -60,9 +60,9 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Attacco perforante I | 1 | 120 | Gioiello akito ×4<br>Monoblos: Guscio ×28 | 55.900 |
-| Gemma Attacco perforante II | 2 | 250 | Gioiello scorrisangue ×14<br>Monoblos bianco: Corno ×50<br>Uragaan: Mento ×14 | 833.600 |
-| Gemma Attacco perforante III | 3 | 350 | Gioiello lapislazuli ×35<br>Monoblos bianco: Gemma ×161<br>Uragaan: Gemma ×63 | 3.500.000 |
+| Gemma Attacco perforante I | 1 | 120 | Gioiello akito ×3<br>Monoblos: Guscio ×28 | 55.900 |
+| Gemma Attacco perforante II | 2 | 250 | Gioiello scorrisangue ×8<br>Monoblos bianco: Corno ×50<br>Uragaan: Mento ×14 | 833.600 |
+| Gemma Attacco perforante III | 3 | 350 | Gioiello lapislazuli ×10<br>Monoblos bianco: Gemma ×161<br>Uragaan: Gemma ×63 | 3.500.000 |
 
 ### Abilità combinate
 

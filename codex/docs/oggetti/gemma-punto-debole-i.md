@@ -5,7 +5,7 @@ Gemma di **[Punto debole](../abilita/punto-debole.md)** +1. Fascia: alto.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **120**.
-- Costo: [Gioiello akito](gioiello-akito.md) ×4, [Glavenus: Scaglia](glavenus-scaglia.md) ×33, [Glavenus: Coda](glavenus-coda.md) ×11; 128.500 zenny.
+- Costo: [Gioiello akito](gioiello-akito.md) ×3, [Glavenus: Scaglia](glavenus-scaglia.md) ×33, [Glavenus: Coda](glavenus-coda.md) ×11; 128.500 zenny.
 
 ## A cosa serve
 

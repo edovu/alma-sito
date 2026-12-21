@@ -72,9 +72,9 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Recupero I | 1 | 60 | Gioiello suiko ×4<br>Ludroth Reale: Scaglia ×17 | 20.200 |
-| Gemma Recupero II | 2 | 200 | Gioiello scorrisangue ×14<br>Mizutsune: Scaglia ×50<br>Glavenus: Coda ×14 | 833.600 |
-| Gemma Recupero III | 3 | 300 | Gioiello lapislazuli ×35<br>Mizutsune: Gemma ×161<br>Glavenus: Gemma ×63 | 2.500.000 |
+| Gemma Recupero I | 1 | 60 | Gioiello suiko ×3<br>Ludroth Reale: Scaglia ×17 | 20.200 |
+| Gemma Recupero II | 2 | 200 | Gioiello scorrisangue ×8<br>Mizutsune: Scaglia ×50<br>Glavenus: Coda ×14 | 833.600 |
+| Gemma Recupero III | 3 | 300 | Gioiello lapislazuli ×10<br>Mizutsune: Gemma ×161<br>Glavenus: Gemma ×63 | 2.500.000 |
 
 ### Gemme Maestro e Dio
 

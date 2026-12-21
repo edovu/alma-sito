@@ -16,6 +16,6 @@
 
 ---
 
-[← Caverna di cristallo](caverna-di-cristallo.md)
+[← Caverna di cristallo](caverna-di-cristallo.md) · [Faglia di brace →](faglia-di-brace.md)
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

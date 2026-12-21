@@ -10,7 +10,7 @@ Materiale **comune** del [Gore Magala](../mostri/074-gore-magala.md), il mostro 
 
 ## A cosa serve
 
-- **Armature:** [Set Gore Magala](../armature/set-gore-magala.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo)
+- **Armature:** [Set Gore Magala](../armature/set-gore-magala.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
 - **Gemme:** [Gemma Oscurità I](gemma-oscurita-i.md) ×28
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

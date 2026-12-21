@@ -5,7 +5,7 @@ Gemma di **[Colpo disarmato](../abilita/colpo-disarmato.md)** +3. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**, potenziando la gemma del grado prima.
-- Costo: [Gemma Colpo disarmato II](gemma-colpo-disarmato-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Rajang: Gemma](rajang-gemma.md) ×161, [Valstrax: Gemma](valstrax-gemma.md) ×63; 2.500.000 zenny.
+- Costo: [Gemma Colpo disarmato II](gemma-colpo-disarmato-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Rajang: Gemma](rajang-gemma.md) ×161, [Valstrax: Gemma](valstrax-gemma.md) ×63; 2.500.000 zenny.
 
 ## A cosa serve
 

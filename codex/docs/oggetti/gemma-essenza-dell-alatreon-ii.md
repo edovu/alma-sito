@@ -5,7 +5,7 @@ Gemma di **[Essenza dell'Alatreon](../abilita/essenza-dell-alatreon.md)** +2 (ge
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza dell'Alatreon](gemma-essenza-dell-alatreon.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×14, [Alatreon: Placca](alatreon-placca.md) ×63, [Alatreon: Gemma](alatreon-gemma.md) ×21; 3.500.000 zenny.
+- Costo: [Gemma Essenza dell'Alatreon](gemma-essenza-dell-alatreon.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Alatreon: Placca](alatreon-placca.md) ×63, [Alatreon: Gemma](alatreon-gemma.md) ×21; 3.500.000 zenny.
 
 ## A cosa serve
 

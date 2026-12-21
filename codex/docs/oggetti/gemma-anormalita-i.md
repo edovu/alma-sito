@@ -5,7 +5,7 @@ Gemma di **[Anormalità](../abilita/anormalita.md)** +1. Fascia: combinata.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **120**.
-- Costo: [Gioiello akito](gioiello-akito.md) ×4, [Chameleos: Pelle](chameleos-pelle.md) ×28; 42.600 zenny.
+- Costo: [Gioiello akito](gioiello-akito.md) ×3, [Chameleos: Pelle](chameleos-pelle.md) ×28; 42.600 zenny.
 
 ## A cosa serve
 

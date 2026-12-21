@@ -11,17 +11,13 @@ Gioiello: serve al Fabbro per creare gemme e talismani.
 
 ## A cosa serve
 
-- **Gemme:** [Gemma Lampo II](gemma-lampo-ii.md) ×14, [Gemma Furia II](gemma-furia-ii.md) ×14, [Gemma Anormalità II](gemma-anormalita-ii.md) ×14, [Gemma Oscurità II](gemma-oscurita-ii.md) ×14, [Gemma Allenato II](gemma-allenato-ii.md) ×14, [Gemma Kickboxer II](gemma-kickboxer-ii.md) ×14, [Gemma Sovraccarico II](gemma-sovraccarico-ii.md) ×14, [Gemma Fomentare II](gemma-fomentare-ii.md) ×14, [Gemma Fortezza II](gemma-fortezza-ii.md) ×14, [Gemma Evasione assoluta II](gemma-evasione-assoluta-ii.md) ×14
+- **Gemme:** [Gemma Lampo II](gemma-lampo-ii.md) ×8, [Gemma Furia II](gemma-furia-ii.md) ×8, [Gemma Anormalità II](gemma-anormalita-ii.md) ×8, [Gemma Oscurità II](gemma-oscurita-ii.md) ×8, [Gemma Allenato II](gemma-allenato-ii.md) ×8, [Gemma Kickboxer II](gemma-kickboxer-ii.md) ×8, [Gemma Sovraccarico II](gemma-sovraccarico-ii.md) ×8, [Gemma Fomentare II](gemma-fomentare-ii.md) ×8, [Gemma Fortezza II](gemma-fortezza-ii.md) ×8, [Gemma Evasione assoluta II](gemma-evasione-assoluta-ii.md) ×8
 - **Talismani:** [Amuleto del veterano](../talismani/index.md#talismani-base) ×10
 
 ## Mercato
 
 - **Compra:** 80.000 zenny (prezzo fisso), dal livello 150.
 - **Vendi:** 2.000 zenny.
-
-## Limiti
-
-- Al Mercato se ne comprano al massimo **15 al giorno** per tipo.
 
 ---
 

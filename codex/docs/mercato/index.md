@@ -15,11 +15,11 @@ Al mercato si **comprano** consumabili, gioielli e ticket, si **vendono** materi
 | [Mega cote](../oggetti/mega-cote.md) | consumabile | affinità +20 | 1.500 zenny | 200 | 3 |
 | [Pozione](../oggetti/pozione.md) | consumabile | recupera 30% della vita max | 930 zenny | 1 | 5 |
 | [Bomba botte](../oggetti/bomba-botte.md) | consumabile | danno pari allo 0,5% della vita max del mostro (ignora difesa) | 1.100 zenny | 50 | 5 |
-| [Gioiello suiko](../oggetti/gioiello-suiko.md) | gioiello | materiale per gemme e amuleti (livello 60) | 15.000 zenny | 60 | 15 |
-| [Gioiello akito](../oggetti/gioiello-akito.md) | gioiello | materiale per gemme (livello 120) | 35.000 zenny | 120 | 15 |
-| [Gioiello lucedisol](../oggetti/gioiello-lucedisol.md) | gioiello | materiale per gemme e amuleti (livello 150-250) | 80.000 zenny | 150 | 15 |
-| [Gioiello scorrisangue](../oggetti/gioiello-scorrisangue.md) | gioiello | materiale per gemme (livello 200-250) | 150.000 zenny | 180 | 15 |
-| [Gioiello lapislazuli](../oggetti/gioiello-lapislazuli.md) | gioiello | materiale per gemme e amuleti (livello 250-350) | 210.000 zenny | 180 | 15 |
+| [Gioiello suiko](../oggetti/gioiello-suiko.md) | gioiello | materiale per gemme e amuleti (livello 60) | 15.000 zenny | 60 | senza limite |
+| [Gioiello akito](../oggetti/gioiello-akito.md) | gioiello | materiale per gemme (livello 120) | 35.000 zenny | 120 | senza limite |
+| [Gioiello lucedisol](../oggetti/gioiello-lucedisol.md) | gioiello | materiale per gemme e amuleti (livello 150-250) | 80.000 zenny | 150 | senza limite |
+| [Gioiello scorrisangue](../oggetti/gioiello-scorrisangue.md) | gioiello | materiale per gemme (livello 200-250) | 150.000 zenny | 180 | senza limite |
+| [Gioiello lapislazuli](../oggetti/gioiello-lapislazuli.md) | gioiello | materiale per gemme e amuleti (livello 250-350) | 210.000 zenny | 180 | senza limite |
 | [Ticket mostri 1-20](../oggetti/ticket-mostri-1-20.md) | ticket mostri | posta una missione | 25.000 zenny | 1 | 2 (se ne hai meno di 5) |
 | [Ticket mostri 21-40](../oggetti/ticket-mostri-21-40.md) | ticket mostri | posta una missione | 30.000 zenny | 1 | 2 (se ne hai meno di 5) |
 | [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md) | ticket mostri | posta una missione | 50.000 zenny | 1 | 2 (se ne hai meno di 5) |
@@ -222,7 +222,7 @@ Il prezzo dei consumabili **cresce con il tuo livello** (la Palla pittura invece
 
 ### Gioielli
 
-Prezzo fisso, uguale a ogni livello, al massimo **15 al giorno per tipo**. Comprati, vanno tra i materiali.
+Prezzo fisso, uguale a ogni livello, **senza limite al giorno** (dalla 0.11.8; prima 15 per tipo), con i bottoni da 1, 5 e 10. Comprati, vanno tra i materiali. Si trovano anche nelle spedizioni e nelle consegne di [Fattoria e Miniera](../villaggio/index.md#consegne-di-miniera-fattoria-e-calderone).
 
 ### Ticket mostri
 

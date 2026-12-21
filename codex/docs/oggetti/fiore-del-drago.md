@@ -5,12 +5,14 @@ Pianta della **Fattoria**, disponibile dal livello 320 del cacciatore.
 ## Dove si ottiene
 
 - Consegne della [Fattoria](../villaggio/fattoria.md) del villaggio, dal livello 320 del cacciatore.
+- Spedizione [Faglia di brace](../spedizioni/faglia-di-brace.md) (dal livello 310): 40% a viaggio, ×2–4.
+- Spedizione [Lago di ossidiana](../spedizioni/lago-di-ossidiana.md) (dal livello 350): 70% a viaggio, ×2–5.
 
 ## A cosa serve
 
-- **Armature:** [Set Avidità](../armature/set-avidita.md) (T5 ×300 a pezzo); [Set Saggezza](../armature/set-saggezza.md) (T5 ×300 a pezzo)
+- **Armature:** [Set Avidità](../armature/set-avidita.md) (T5 ×225 a pezzo); [Set Saggezza](../armature/set-saggezza.md) (T5 ×225 a pezzo)
 - **Gemme:** [Gemma Essenza Avidità](gemma-essenza-avidita.md) ×9, [Gemma Essenza Avidità II](gemma-essenza-avidita-ii.md) ×21, [Gemma Essenza Saggezza](gemma-essenza-saggezza.md) ×9, [Gemma Essenza Saggezza II](gemma-essenza-saggezza-ii.md) ×21
-- **Villaggio:** [Capo](../villaggio/capo.md) livello 5 ×150, [Fattoria](../villaggio/fattoria.md) livello 5 ×150 (totale della gilda)
+- **Villaggio:** [Capo](../villaggio/capo.md) livello 5 ×125, [Fattoria](../villaggio/fattoria.md) livello 5 ×125 (totale della gilda)
 
 ## Mercato
 

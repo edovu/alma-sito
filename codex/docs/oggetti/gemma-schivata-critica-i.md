@@ -5,7 +5,7 @@ Gemma di **[Schivata critica](../abilita/schivata-critica.md)** +1. Fascia: base
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **60**.
-- Costo: [Gioiello suiko](gioiello-suiko.md) ×4, [Yian Kut-Ku: Scaglia](yian-kut-ku-scaglia.md) ×17; 20.200 zenny.
+- Costo: [Gioiello suiko](gioiello-suiko.md) ×3, [Yian Kut-Ku: Scaglia](yian-kut-ku-scaglia.md) ×17; 20.200 zenny.
 
 ## A cosa serve
 

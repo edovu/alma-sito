@@ -5,7 +5,7 @@ Gemma di **[Fortezza](../abilita/fortezza.md)** +1. Fascia: combinata.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **120**.
-- Costo: [Gioiello akito](gioiello-akito.md) ×4, [Gammoth: Pelliccia](gammoth-pelliccia.md) ×28; 42.600 zenny.
+- Costo: [Gioiello akito](gioiello-akito.md) ×3, [Gammoth: Pelliccia](gammoth-pelliccia.md) ×28; 42.600 zenny.
 
 ## A cosa serve
 

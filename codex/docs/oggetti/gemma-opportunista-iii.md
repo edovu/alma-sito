@@ -5,7 +5,7 @@ Gemma di **[Opportunista](../abilita/opportunista.md)** +3. Fascia: medio.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Opportunista II](gemma-opportunista-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Rathalos argentato: Gemma](rathalos-argentato-gemma.md) ×161, [Kushala Daora ruggine: Gemma](kushala-daora-ruggine-gemma.md) ×63; 3.500.000 zenny.
+- Costo: [Gemma Opportunista II](gemma-opportunista-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Rathalos argentato: Gemma](rathalos-argentato-gemma.md) ×161, [Kushala Daora ruggine: Gemma](kushala-daora-ruggine-gemma.md) ×63; 3.500.000 zenny.
 
 ## A cosa serve
 

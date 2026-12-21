@@ -10,8 +10,8 @@ Materiale **non comune** del [Malfestio](../mostri/047-malfestio.md), il mostro 
 
 ## A cosa serve
 
-- **Armi:** Status IV (tutte le classi, ×322)
-- **Armature:** [Set Malfestio](../armature/set-malfestio.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
+- **Armi:** Status IV (tutte le classi, ×258)
+- **Armature:** [Set Malfestio](../armature/set-malfestio.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

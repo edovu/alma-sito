@@ -31,8 +31,8 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Essenza del Teostra | 1 | 300 | Gioiello lapislazuli ×6<br>Teostra: Criniera ×28<br>Teostra: Gemma ×9 | 833.600 |
-| Gemma Essenza del Teostra II | 2 | 350 | Gioiello lapislazuli ×14<br>Teostra: Criniera ×63<br>Teostra: Gemma ×21 | 3.500.000 |
+| Gemma Essenza del Teostra | 1 | 300 | Gioiello lapislazuli ×5<br>Teostra: Criniera ×28<br>Teostra: Gemma ×9 | 833.600 |
+| Gemma Essenza del Teostra II | 2 | 350 | Gioiello lapislazuli ×8<br>Teostra: Criniera ×63<br>Teostra: Gemma ×21 | 3.500.000 |
 
 La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati; la gemma essenza II dà invece +1 livello dell'essenza, con la stessa condizione e fino al massimo.
 

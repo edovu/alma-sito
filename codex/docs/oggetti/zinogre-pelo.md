@@ -10,8 +10,8 @@ Materiale **non comune** del [Zinogre](../mostri/063-zinogre.md), il mostro di g
 
 ## A cosa serve
 
-- **Armi:** Tuono IV (tutte le classi, ×322)
-- **Armature:** [Set Zinogre](../armature/set-zinogre.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
+- **Armi:** Tuono IV (tutte le classi, ×258)
+- **Armature:** [Set Zinogre](../armature/set-zinogre.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
 - **Gemme:** [Gemma Incessante II](gemma-incessante-ii.md) ×50, [Gemma Essenza dello Zinogre](gemma-essenza-dello-zinogre.md) ×28, [Gemma Ripresa II](gemma-ripresa-ii.md) ×14, [Gemma Essenza dello Zinogre II](gemma-essenza-dello-zinogre-ii.md) ×63
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

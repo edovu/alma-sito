@@ -10,9 +10,9 @@ Materiale **non comune** del [Gravios](../mostri/064-gravios.md), il mostro di g
 
 ## A cosa serve
 
-- **Armature:** [Set Gravios](../armature/set-gravios.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
+- **Armature:** [Set Gravios](../armature/set-gravios.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
 - **Gemme:** [Gemma Incessante II](gemma-incessante-ii.md) ×14, [Gemma Difesa su II](gemma-difesa-su-ii.md) ×50
-- **Villaggio:** [Barriere](../villaggio/barriere.md) livello 7 ×1.199, [Miniera](../villaggio/miniera.md) livello 5 ×845 (totale della gilda)
+- **Villaggio:** [Barriere](../villaggio/barriere.md) livello 7 ×959, [Miniera](../villaggio/miniera.md) livello 5 ×704 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

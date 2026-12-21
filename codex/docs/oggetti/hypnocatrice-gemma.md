@@ -10,7 +10,7 @@ Materiale **raro** del [Hypnocatrice](../mostri/030-hypnocatrice.md), il mostro 
 
 ## A cosa serve
 
-- **Armature:** [Set Hypnocatrice](../armature/set-hypnocatrice.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armature:** [Set Hypnocatrice](../armature/set-hypnocatrice.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

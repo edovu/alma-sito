@@ -5,7 +5,7 @@ Gemma di **[Ricerca dello status](../abilita/ricerca-dello-status.md)** +1. Fasc
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **60**.
-- Costo: [Gioiello suiko](gioiello-suiko.md) ×4, [Khezu: Fluido](khezu-fluido.md) ×17; 20.200 zenny.
+- Costo: [Gioiello suiko](gioiello-suiko.md) ×3, [Khezu: Fluido](khezu-fluido.md) ×17; 20.200 zenny.
 
 ## A cosa serve
 

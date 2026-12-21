@@ -33,7 +33,7 @@ Danno base (attacco × arma, prima della difesa del mostro) ×1,5; i critici non
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Compensazione I | 1 | 120 | Gioiello akito ×4<br>Akantor: Scaglia ×33<br>Akantor: Mascella ×11 | 128.500 |
+| Gemma Compensazione I | 1 | 120 | Gioiello akito ×3<br>Akantor: Scaglia ×33<br>Akantor: Mascella ×11 | 128.500 |
 
 
 ## Vedi anche

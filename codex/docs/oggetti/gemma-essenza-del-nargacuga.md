@@ -5,7 +5,7 @@ Gemma di **[Essenza del Nargacuga](../abilita/essenza-del-nargacuga.md)** +1 (ge
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**.
-- Costo: [Gioiello lapislazuli](gioiello-lapislazuli.md) ×6, [Nargacuga: Pelle](nargacuga-pelle.md) ×28, [Nargacuga: Gemma](nargacuga-gemma.md) ×9; 833.600 zenny.
+- Costo: [Gioiello lapislazuli](gioiello-lapislazuli.md) ×5, [Nargacuga: Pelle](nargacuga-pelle.md) ×28, [Nargacuga: Gemma](nargacuga-gemma.md) ×9; 833.600 zenny.
 
 ## A cosa serve
 

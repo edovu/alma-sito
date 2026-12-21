@@ -10,9 +10,9 @@ Materiale **comune** del [Remobra](../mostri/010-remobra.md), il mostro di grado
 
 ## A cosa serve
 
-- **Armi:** Iniziale IV (tutte le classi, ×17)
-- **Armature:** [Set Remobra](../armature/set-remobra.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo)
-- **Villaggio:** [Barriere](../villaggio/barriere.md) livello 1 ×54 (totale della gilda)
+- **Armi:** Iniziale IV (tutte le classi, ×14)
+- **Armature:** [Set Remobra](../armature/set-remobra.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
+- **Villaggio:** [Barriere](../villaggio/barriere.md) livello 1 ×49 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

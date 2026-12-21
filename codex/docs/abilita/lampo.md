@@ -55,8 +55,8 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Lampo I | 1 | 120 | Gioiello akito ×4<br>Astalos: Scaglia ×28 | 42.600 |
-| Gemma Lampo II | 2 | 250 | Gioiello lucedisol ×14<br>Rathalos argentato: Corazza ×50<br>Kushala Daora ruggine: Piastra ×14 | 385.500 |
+| Gemma Lampo I | 1 | 120 | Gioiello akito ×3<br>Astalos: Scaglia ×28 | 42.600 |
+| Gemma Lampo II | 2 | 250 | Gioiello lucedisol ×8<br>Rathalos argentato: Corazza ×50<br>Kushala Daora ruggine: Piastra ×14 | 385.500 |
 
 ### Gemme Maestro e Dio
 

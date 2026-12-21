@@ -10,10 +10,10 @@ Materiale **non comune** del [Uragaan](../mostri/080-uragaan.md), il mostro di g
 
 ## A cosa serve
 
-- **Armi:** Fuoco I (tutte le classi, ×42)
-- **Armature:** [Set Uragaan](../armature/set-uragaan.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
+- **Armi:** Fuoco I (tutte le classi, ×40)
+- **Armature:** [Set Uragaan](../armature/set-uragaan.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
 - **Gemme:** [Gemma Attacco perforante II](gemma-attacco-perforante-ii.md) ×14, [Gemma Allenato II](gemma-allenato-ii.md) ×50, [Gemma Guardia II](gemma-guardia-ii.md) ×50
-- **Villaggio:** [Barriere](../villaggio/barriere.md) livello 6 ×964 (totale della gilda)
+- **Villaggio:** [Barriere](../villaggio/barriere.md) livello 6 ×787 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

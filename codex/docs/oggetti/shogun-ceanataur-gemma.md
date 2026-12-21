@@ -10,7 +10,7 @@ Materiale **raro** del [Shogun Ceanataur](../mostri/031-shogun-ceanataur.md), il
 
 ## A cosa serve
 
-- **Armature:** [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armature:** [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

@@ -10,9 +10,9 @@ Materiale **raro** del [Glavenus](../mostri/059-glavenus.md), il mostro di grado
 
 ## A cosa serve
 
-- **Armature:** [Set Glavenus](../armature/set-glavenus.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armature:** [Set Glavenus](../armature/set-glavenus.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - **Gemme:** [Gemma Recupero III](gemma-recupero-iii.md) ×63, [Gemma Essenza del Glavenus](gemma-essenza-del-glavenus.md) ×9, [Gemma Essenza del Glavenus II](gemma-essenza-del-glavenus-ii.md) ×21
-- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 6 ×865 (totale della gilda)
+- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 6 ×706 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

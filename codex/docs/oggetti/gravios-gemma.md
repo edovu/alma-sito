@@ -10,9 +10,9 @@ Materiale **raro** del [Gravios](../mostri/064-gravios.md), il mostro di grado 6
 
 ## A cosa serve
 
-- **Armature:** [Set Gravios](../armature/set-gravios.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armature:** [Set Gravios](../armature/set-gravios.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - **Gemme:** [Gemma Incessante III](gemma-incessante-iii.md) ×63, [Gemma Difesa su III](gemma-difesa-su-iii.md) ×161
-- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 7 ×1.077 (totale della gilda)
+- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 7 ×862 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

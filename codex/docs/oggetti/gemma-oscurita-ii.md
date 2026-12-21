@@ -5,7 +5,7 @@ Gemma di **[Oscurità](../abilita/oscurita.md)** +2. Fascia: combinata.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **250**, potenziando la gemma del grado prima.
-- Costo: [Gemma Oscurità I](gemma-oscurita-i.md) ×1, [Gioiello lucedisol](gioiello-lucedisol.md) ×14, [Shagaru Magala: Mantello](shagaru-magala-mantello.md) ×50, [Rajang furioso: Pelle](rajang-furioso-pelle.md) ×14; 385.500 zenny.
+- Costo: [Gemma Oscurità I](gemma-oscurita-i.md) ×1, [Gioiello lucedisol](gioiello-lucedisol.md) ×8, [Shagaru Magala: Mantello](shagaru-magala-mantello.md) ×50, [Rajang furioso: Pelle](rajang-furioso-pelle.md) ×14; 385.500 zenny.
 
 ## A cosa serve
 

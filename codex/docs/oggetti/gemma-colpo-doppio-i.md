@@ -5,7 +5,7 @@ Gemma di **[Colpo doppio](../abilita/colpo-doppio.md)** +1. Fascia: alto.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **120**.
-- Costo: [Gioiello akito](gioiello-akito.md) ×4, [Rathalos azzurro: Scaglia](rathalos-azzurro-scaglia.md) ×33, [Rathalos azzurro: Corazza](rathalos-azzurro-corazza.md) ×11; 128.500 zenny.
+- Costo: [Gioiello akito](gioiello-akito.md) ×3, [Rathalos azzurro: Scaglia](rathalos-azzurro-scaglia.md) ×33, [Rathalos azzurro: Corazza](rathalos-azzurro-corazza.md) ×11; 128.500 zenny.
 
 ## A cosa serve
 

@@ -5,7 +5,7 @@ Gemma di **[Kickboxer](../abilita/kickboxer.md)** +2. Fascia: combinata.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **250**, potenziando la gemma del grado prima.
-- Costo: [Gemma Kickboxer I](gemma-kickboxer-i.md) ×1, [Gioiello lucedisol](gioiello-lucedisol.md) ×14, [Blangonga rame: Pelle](blangonga-rame-pelle.md) ×50, [Gore Magala: Corno](gore-magala-corno.md) ×14; 385.500 zenny.
+- Costo: [Gemma Kickboxer I](gemma-kickboxer-i.md) ×1, [Gioiello lucedisol](gioiello-lucedisol.md) ×8, [Blangonga rame: Pelle](blangonga-rame-pelle.md) ×50, [Gore Magala: Corno](gore-magala-corno.md) ×14; 385.500 zenny.
 
 ## A cosa serve
 

@@ -10,7 +10,7 @@ Materiale **comune** del [Lao-Shan Lung](../mostri/095-lao-shan-lung.md), il mos
 
 ## A cosa serve
 
-- **Armature:** [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo)
+- **Armature:** [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

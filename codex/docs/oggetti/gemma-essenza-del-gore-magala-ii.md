@@ -5,7 +5,7 @@ Gemma di **[Essenza del Gore Magala](../abilita/essenza-del-gore-magala.md)** +2
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza del Gore Magala](gemma-essenza-del-gore-magala.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×14, [Gore Magala: Corno](gore-magala-corno.md) ×63, [Gore Magala: Gemma](gore-magala-gemma.md) ×21; 3.500.000 zenny.
+- Costo: [Gemma Essenza del Gore Magala](gemma-essenza-del-gore-magala.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Gore Magala: Corno](gore-magala-corno.md) ×63, [Gore Magala: Gemma](gore-magala-gemma.md) ×21; 3.500.000 zenny.
 
 ## A cosa serve
 

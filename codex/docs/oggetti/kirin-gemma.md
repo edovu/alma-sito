@@ -10,7 +10,7 @@ Materiale **raro** del [Kirin](../mostri/050-kirin.md), il mostro di grado 50.
 
 ## A cosa serve
 
-- **Armature:** [Set Kirin](../armature/set-kirin.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armature:** [Set Kirin](../armature/set-kirin.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - **Gemme:** [Gemma Essenza del Kirin](gemma-essenza-del-kirin.md) ×9
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

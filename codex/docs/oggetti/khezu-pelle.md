@@ -10,8 +10,8 @@ Materiale **non comune** del [Khezu](../mostri/029-khezu.md), il mostro di grado
 
 ## A cosa serve
 
-- **Armi:** Tuono I (tutte le classi, ×28)
-- **Armature:** [Set Khezu](../armature/set-khezu.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
+- **Armi:** Tuono I (tutte le classi, ×27)
+- **Armature:** [Set Khezu](../armature/set-khezu.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

@@ -5,7 +5,7 @@ Gemma di **[Lupo solitario](../abilita/lupo-solitario.md)** +3. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**, potenziando la gemma del grado prima.
-- Costo: [Gemma Lupo solitario II](gemma-lupo-solitario-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Valstrax: Gemma](valstrax-gemma.md) ×161, [Monoblos bianco: Gemma](monoblos-bianco-gemma.md) ×63; 2.500.000 zenny.
+- Costo: [Gemma Lupo solitario II](gemma-lupo-solitario-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Valstrax: Gemma](valstrax-gemma.md) ×161, [Monoblos bianco: Gemma](monoblos-bianco-gemma.md) ×63; 2.500.000 zenny.
 
 ## A cosa serve
 

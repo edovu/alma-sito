@@ -10,7 +10,7 @@ Materiale **comune** del [Teostra](../mostri/055-teostra.md), il mostro di grado
 
 ## A cosa serve
 
-- **Armature:** [Set Teostra](../armature/set-teostra.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo)
+- **Armature:** [Set Teostra](../armature/set-teostra.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
 - **Gemme:** [Gemma Bonus critico I](gemma-bonus-critico-i.md) ×33, [Gemma Tutto per tutto I](gemma-tutto-per-tutto-i.md) ×33
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

@@ -17,6 +17,11 @@ Il tuo **Palico** va in spedizione a raccogliere materiali mentre tu cacci. Ogni
 | [Foresta antica](foresta-antica.md) | 200 | [Box di gilda leggendario](../oggetti/box-di-gilda-leggendario.md) (2%) |
 | [Caverna di cristallo](caverna-di-cristallo.md) | 240 | [Box di gilda leggendario](../oggetti/box-di-gilda-leggendario.md) (2%) |
 | [Santuario celeste](santuario-celeste.md) | 280 | [Box di gilda leggendario](../oggetti/box-di-gilda-leggendario.md) (2%) |
+| [Faglia di brace](faglia-di-brace.md) | 310 | [Box di gilda leggendario](../oggetti/box-di-gilda-leggendario.md) (2%) |
+| [Lago di ossidiana](lago-di-ossidiana.md) | 350 | [Box di gilda leggendario](../oggetti/box-di-gilda-leggendario.md) (2%) |
+| [Abisso cristallino](abisso-cristallino.md) | 390 | [Box di gilda leggendario](../oggetti/box-di-gilda-leggendario.md) (2%) |
+| [Cima dell'aurora](cima-dell-aurora.md) | 440 | [Box di gilda leggendario](../oggetti/box-di-gilda-leggendario.md) (2%) |
+| [Giardino eterno](giardino-eterno.md) | 490 | [Box di gilda leggendario](../oggetti/box-di-gilda-leggendario.md) (2%) |
 
 ## Come funziona
 

@@ -5,7 +5,7 @@ Gemma di **[Essenza del Garuga](../abilita/essenza-del-garuga.md)** +1 (gemma es
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**.
-- Costo: [Gioiello lapislazuli](gioiello-lapislazuli.md) ×6, [Yian Garuga: Orecchio](yian-garuga-orecchio.md) ×28, [Yian Garuga: Gemma](yian-garuga-gemma.md) ×9; 833.600 zenny.
+- Costo: [Gioiello lapislazuli](gioiello-lapislazuli.md) ×5, [Yian Garuga: Orecchio](yian-garuga-orecchio.md) ×28, [Yian Garuga: Gemma](yian-garuga-gemma.md) ×9; 833.600 zenny.
 
 ## A cosa serve
 

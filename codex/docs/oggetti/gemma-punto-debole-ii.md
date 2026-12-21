@@ -5,7 +5,7 @@ Gemma di **[Punto debole](../abilita/punto-debole.md)** +2. Fascia: alto.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **250**, potenziando la gemma del grado prima.
-- Costo: [Gemma Punto debole I](gemma-punto-debole-i.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×14, [Ukanlos: Zanna](ukanlos-zanna.md) ×63, [Shagaru Magala: Mantello](shagaru-magala-mantello.md) ×21; 1.188.500 zenny.
+- Costo: [Gemma Punto debole I](gemma-punto-debole-i.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Ukanlos: Zanna](ukanlos-zanna.md) ×63, [Shagaru Magala: Mantello](shagaru-magala-mantello.md) ×21; 1.188.500 zenny.
 
 ## A cosa serve
 

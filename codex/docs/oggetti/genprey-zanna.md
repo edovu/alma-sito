@@ -10,7 +10,7 @@ Materiale **non comune** del [Genprey](../mostri/004-genprey.md), il mostro di g
 
 ## A cosa serve
 
-- **Armature:** [Set Genprey](../armature/set-genprey.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
+- **Armature:** [Set Genprey](../armature/set-genprey.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

@@ -33,7 +33,7 @@ Il corno attiva la melodia potenziata (boost) invece di quella normale.
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Maestro d'orchestra I | 1 | 60 | Gioiello suiko ×4<br>Rathian: Scaglia ×17 | 20.200 |
+| Gemma Maestro d'orchestra I | 1 | 60 | Gioiello suiko ×3<br>Rathian: Scaglia ×17 | 20.200 |
 
 ### Abilità combinate
 

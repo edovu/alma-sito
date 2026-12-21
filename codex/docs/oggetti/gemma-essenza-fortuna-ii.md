@@ -5,7 +5,7 @@ Gemma di **[Fortuna](../abilita/fortuna.md)** +2 (gemma essenza II: +1 livello d
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza Fortuna](gemma-essenza-fortuna.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×14, [Fiore mirastelle](fiore-mirastelle.md) ×63, [Scarabeo farfalla](scarabeo-farfalla.md) ×21; 3.500.000 zenny.
+- Costo: [Gemma Essenza Fortuna](gemma-essenza-fortuna.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Fiore mirastelle](fiore-mirastelle.md) ×63, [Scarabeo farfalla](scarabeo-farfalla.md) ×21; 3.500.000 zenny.
 
 ## A cosa serve
 

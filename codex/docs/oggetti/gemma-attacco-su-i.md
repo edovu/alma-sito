@@ -5,7 +5,7 @@ Gemma di **[Attacco su](../abilita/attacco-su.md)** +1. Fascia: alto.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **120**.
-- Costo: [Gioiello akito](gioiello-akito.md) ×4, [Tigrex: Scaglia](tigrex-scaglia.md) ×33, [Tigrex: Zanna](tigrex-zanna.md) ×11; 128.500 zenny.
+- Costo: [Gioiello akito](gioiello-akito.md) ×3, [Tigrex: Scaglia](tigrex-scaglia.md) ×33, [Tigrex: Zanna](tigrex-zanna.md) ×11; 128.500 zenny.
 
 ## A cosa serve
 

@@ -5,7 +5,7 @@ Gemma di **[Guardia](../abilita/guardia.md)** +2. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **200**, potenziando la gemma del grado prima.
-- Costo: [Gemma Guardia I](gemma-guardia-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×14, [Uragaan: Mento](uragaan-mento.md) ×50, [Gravios nero: Midollo](gravios-nero-midollo.md) ×14; 833.600 zenny.
+- Costo: [Gemma Guardia I](gemma-guardia-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Uragaan: Mento](uragaan-mento.md) ×50, [Gravios nero: Midollo](gravios-nero-midollo.md) ×14; 833.600 zenny.
 
 ## A cosa serve
 

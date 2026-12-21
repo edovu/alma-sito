@@ -5,7 +5,7 @@ Gemma di **[Anormalità](../abilita/anormalita.md)** +3. Fascia: combinata.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Anormalità II](gemma-anormalita-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Lunastra: Gemma](lunastra-gemma.md) ×161, [Ukanlos: Gemma](ukanlos-gemma.md) ×63; 3.500.000 zenny.
+- Costo: [Gemma Anormalità II](gemma-anormalita-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Lunastra: Gemma](lunastra-gemma.md) ×161, [Ukanlos: Gemma](ukanlos-gemma.md) ×63; 3.500.000 zenny.
 
 ## A cosa serve
 

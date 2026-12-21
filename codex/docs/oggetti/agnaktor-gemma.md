@@ -10,7 +10,7 @@ Materiale **raro** del [Agnaktor](../mostri/054-agnaktor.md), il mostro di grado
 
 ## A cosa serve
 
-- **Armature:** [Set Agnaktor](../armature/set-agnaktor.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armature:** [Set Agnaktor](../armature/set-agnaktor.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - **Gemme:** [Gemma Artiglieria III](gemma-artiglieria-iii.md) ×161, [Gemma Evasione III](gemma-evasione-iii.md) ×63, [Gemma Schivata critica III](gemma-schivata-critica-iii.md) ×63
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

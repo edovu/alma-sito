@@ -5,7 +5,7 @@ Gemma di **[Conversione critica](../abilita/conversione-critica.md)** +1. Fascia
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **120**.
-- Costo: [Gioiello akito](gioiello-akito.md) ×4, [Daimyo Hermitaur prugna: Guscio](daimyo-hermitaur-prugna-guscio.md) ×28; 55.900 zenny.
+- Costo: [Gioiello akito](gioiello-akito.md) ×3, [Daimyo Hermitaur prugna: Guscio](daimyo-hermitaur-prugna-guscio.md) ×28; 55.900 zenny.
 
 ## A cosa serve
 

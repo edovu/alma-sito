@@ -5,7 +5,7 @@ Gemma di **[Essenza del Kirin](../abilita/essenza-del-kirin.md)** +1 (gemma esse
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**.
-- Costo: [Gioiello lapislazuli](gioiello-lapislazuli.md) ×6, [Kirin: Pelliccia](kirin-pelliccia.md) ×28, [Kirin: Gemma](kirin-gemma.md) ×9; 833.600 zenny.
+- Costo: [Gioiello lapislazuli](gioiello-lapislazuli.md) ×5, [Kirin: Pelliccia](kirin-pelliccia.md) ×28, [Kirin: Gemma](kirin-gemma.md) ×9; 833.600 zenny.
 
 ## A cosa serve
 

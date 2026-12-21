@@ -5,7 +5,7 @@ Gemma di **[Occhio critico](../abilita/occhio-critico.md)** +1. Fascia: alto.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **120**.
-- Costo: [Gioiello akito](gioiello-akito.md) ×4, [Rathian rosa: Scaglia](rathian-rosa-scaglia.md) ×33, [Rathian rosa: Punta](rathian-rosa-punta.md) ×11; 128.500 zenny.
+- Costo: [Gioiello akito](gioiello-akito.md) ×3, [Rathian rosa: Scaglia](rathian-rosa-scaglia.md) ×33, [Rathian rosa: Punta](rathian-rosa-punta.md) ×11; 128.500 zenny.
 
 ## A cosa serve
 

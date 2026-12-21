@@ -10,7 +10,7 @@ Materiale **raro** del [Gypceros](../mostri/025-gypceros.md), il mostro di grado
 
 ## A cosa serve
 
-- **Armature:** [Set Gypceros](../armature/set-gypceros.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armature:** [Set Gypceros](../armature/set-gypceros.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

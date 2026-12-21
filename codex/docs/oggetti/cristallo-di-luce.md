@@ -10,7 +10,7 @@ Minerale della **Miniera**, disponibile dal livello 10 del cacciatore.
 
 ## A cosa serve
 
-- **Armature:** [Set Insetto Tuono](../armature/set-insetto-tuono.md) (T1 ×6 a pezzo, T2 ×10 a pezzo, T3 ×30 a pezzo, T4 ×58 a pezzo, T5 ×180 a pezzo)
+- **Armature:** [Set Insetto Tuono](../armature/set-insetto-tuono.md) (T1 ×6 a pezzo, T2 ×10 a pezzo, T3 ×30 a pezzo, T4 ×52 a pezzo, T5 ×135 a pezzo)
 
 ## Mercato
 

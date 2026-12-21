@@ -5,7 +5,7 @@ Gemma di **[Scherma](../abilita/scherma.md)** +2. Fascia: medio.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **250**, potenziando la gemma del grado prima.
-- Costo: [Gemma Scherma I](gemma-scherma-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×14, [Seregios: Scaglia](seregios-scaglia.md) ×50, [Diablos nera: Corno](diablos-nera-corno.md) ×14; 833.600 zenny.
+- Costo: [Gemma Scherma I](gemma-scherma-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Seregios: Scaglia](seregios-scaglia.md) ×50, [Diablos nera: Corno](diablos-nera-corno.md) ×14; 833.600 zenny.
 
 ## A cosa serve
 

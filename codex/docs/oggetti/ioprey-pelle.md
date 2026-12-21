@@ -10,7 +10,7 @@ Materiale **non comune** del [Ioprey](../mostri/011-ioprey.md), il mostro di gra
 
 ## A cosa serve
 
-- **Armature:** [Set Ioprey](../armature/set-ioprey.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
+- **Armature:** [Set Ioprey](../armature/set-ioprey.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

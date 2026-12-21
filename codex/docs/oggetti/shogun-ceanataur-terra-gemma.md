@@ -10,8 +10,8 @@ Materiale **raro** del [Shogun Ceanataur terra](../mostri/070-shogun-ceanataur-t
 
 ## A cosa serve
 
-- **Armature:** [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
-- **Villaggio:** [Barriere](../villaggio/barriere.md) livello 6 ×865 (totale della gilda)
+- **Armature:** [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
+- **Villaggio:** [Barriere](../villaggio/barriere.md) livello 6 ×706 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

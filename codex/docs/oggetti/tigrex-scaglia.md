@@ -10,8 +10,8 @@ Materiale **comune** del [Tigrex](../mostri/043-tigrex.md), il mostro di grado 4
 
 ## A cosa serve
 
-- **Armi:** Brutale III (tutte le classi, ×27)
-- **Armature:** [Set Tigrex](../armature/set-tigrex.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo)
+- **Armi:** Brutale III (tutte le classi, ×23)
+- **Armature:** [Set Tigrex](../armature/set-tigrex.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
 - **Gemme:** [Gemma Attacco su I](gemma-attacco-su-i.md) ×33
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

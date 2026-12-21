@@ -5,7 +5,7 @@ Gemma di **[Essenza del Seregios](../abilita/essenza-del-seregios.md)** +1 (gemm
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**.
-- Costo: [Gioiello lapislazuli](gioiello-lapislazuli.md) ×6, [Seregios: Scaglia](seregios-scaglia.md) ×28, [Seregios: Gemma](seregios-gemma.md) ×9; 833.600 zenny.
+- Costo: [Gioiello lapislazuli](gioiello-lapislazuli.md) ×5, [Seregios: Scaglia](seregios-scaglia.md) ×28, [Seregios: Gemma](seregios-gemma.md) ×9; 833.600 zenny.
 
 ## A cosa serve
 

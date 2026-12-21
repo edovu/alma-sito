@@ -10,8 +10,8 @@ Materiale **non comune** del [Gypceros](../mostri/025-gypceros.md), il mostro di
 
 ## A cosa serve
 
-- **Armi:** Status I (tutte le classi, ×28); Status II (tutte le classi, ×84)
-- **Armature:** [Set Gypceros](../armature/set-gypceros.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
+- **Armi:** Status I (tutte le classi, ×27); Status II (tutte le classi, ×76)
+- **Armature:** [Set Gypceros](../armature/set-gypceros.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

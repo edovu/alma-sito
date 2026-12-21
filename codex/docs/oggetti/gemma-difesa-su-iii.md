@@ -5,7 +5,7 @@ Gemma di **[Difesa su](../abilita/difesa-su.md)** +3. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**, potenziando la gemma del grado prima.
-- Costo: [Gemma Difesa su II](gemma-difesa-su-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Gravios: Gemma](gravios-gemma.md) ×161, [Chameleos: Gemma](chameleos-gemma.md) ×63; 2.500.000 zenny.
+- Costo: [Gemma Difesa su II](gemma-difesa-su-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Gravios: Gemma](gravios-gemma.md) ×161, [Chameleos: Gemma](chameleos-gemma.md) ×63; 2.500.000 zenny.
 
 ## A cosa serve
 

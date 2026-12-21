@@ -62,9 +62,9 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Incessante I | 1 | 120 | Gioiello akito ×4<br>Astalos: Scaglia ×28 | 55.900 |
-| Gemma Incessante II | 2 | 250 | Gioiello scorrisangue ×14<br>Zinogre: Pelo ×50<br>Gravios: Carapace ×14 | 833.600 |
-| Gemma Incessante III | 3 | 350 | Gioiello lapislazuli ×35<br>Zinogre: Gemma ×161<br>Gravios: Gemma ×63 | 3.500.000 |
+| Gemma Incessante I | 1 | 120 | Gioiello akito ×3<br>Astalos: Scaglia ×28 | 55.900 |
+| Gemma Incessante II | 2 | 250 | Gioiello scorrisangue ×8<br>Zinogre: Pelo ×50<br>Gravios: Carapace ×14 | 833.600 |
+| Gemma Incessante III | 3 | 350 | Gioiello lapislazuli ×10<br>Zinogre: Gemma ×161<br>Gravios: Gemma ×63 | 3.500.000 |
 
 ### Abilità combinate
 

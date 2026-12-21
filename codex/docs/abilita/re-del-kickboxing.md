@@ -35,7 +35,7 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Re del Kickboxing I | 1 | 120 | Gioiello akito ×4<br>Brachydios: Scaglia ×28 | 42.600 |
+| Gemma Re del Kickboxing I | 1 | 120 | Gioiello akito ×3<br>Brachydios: Scaglia ×28 | 42.600 |
 
 
 ## Vedi anche

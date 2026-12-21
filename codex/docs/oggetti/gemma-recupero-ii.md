@@ -5,7 +5,7 @@ Gemma di **[Recupero](../abilita/recupero.md)** +2. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **200**, potenziando la gemma del grado prima.
-- Costo: [Gemma Recupero I](gemma-recupero-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×14, [Mizutsune: Scaglia](mizutsune-scaglia.md) ×50, [Glavenus: Coda](glavenus-coda.md) ×14; 833.600 zenny.
+- Costo: [Gemma Recupero I](gemma-recupero-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Mizutsune: Scaglia](mizutsune-scaglia.md) ×50, [Glavenus: Coda](glavenus-coda.md) ×14; 833.600 zenny.
 
 ## A cosa serve
 

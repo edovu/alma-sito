@@ -10,8 +10,8 @@ Materiale **non comune** del [Gypceros porpora](../mostri/051-gypceros-porpora.m
 
 ## A cosa serve
 
-- **Armature:** [Set Gypceros porpora](../armature/set-gypceros-porpora.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
-- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 5 ×845 (totale della gilda)
+- **Armature:** [Set Gypceros porpora](../armature/set-gypceros-porpora.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
+- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 5 ×704 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

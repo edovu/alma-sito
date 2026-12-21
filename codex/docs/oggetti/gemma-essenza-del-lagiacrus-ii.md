@@ -5,7 +5,7 @@ Gemma di **[Essenza del Lagiacrus](../abilita/essenza-del-lagiacrus.md)** +2 (ge
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza del Lagiacrus](gemma-essenza-del-lagiacrus.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×14, [Lagiacrus: Artiglio](lagiacrus-artiglio.md) ×63, [Lagiacrus: Gemma](lagiacrus-gemma.md) ×21; 3.500.000 zenny.
+- Costo: [Gemma Essenza del Lagiacrus](gemma-essenza-del-lagiacrus.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Lagiacrus: Artiglio](lagiacrus-artiglio.md) ×63, [Lagiacrus: Gemma](lagiacrus-gemma.md) ×21; 3.500.000 zenny.
 
 ## A cosa serve
 

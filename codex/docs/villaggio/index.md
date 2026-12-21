@@ -9,9 +9,9 @@ Il villaggio è della **gilda**: i cacciatori lo fanno crescere **donando materi
 | [Capo](capo.md) | attiva i raid e decide la vita del loro mostro; nessun edificio lo supera |
 | [Fabbro](fabbro.md) | più danno ai mostri dei raid |
 | [Barriere](barriere.md) | raid più lunghi, più tempo per difendersi |
-| [Miniera](miniera.md) | consegna minerali a tutti ogni 22 mostri uccisi |
-| [Fattoria](fattoria.md) | consegna piante, semi e insetti a tutti ogni 11 mostri uccisi |
-| [Calderone](calderone.md) | consegna materiali di mostri ogni 33 mostri uccisi e permette di scambiarli |
+| [Miniera](miniera.md) | consegna minerali e gioielli a tutti ogni 11 mostri uccisi meno il suo livello |
+| [Fattoria](fattoria.md) | consegna piante, semi, insetti e gioielli a tutti ogni 11 mostri uccisi meno il suo livello |
+| [Calderone](calderone.md) | consegna materiali di mostri ogni 15 mostri uccisi meno il suo livello e permette di scambiarli |
 | [Esca](esca.md) | para un raid perso; fino a 10 esche pronte |
 
 ## Come si costruisce
@@ -24,7 +24,8 @@ Il villaggio è della **gilda**: i cacciatori lo fanno crescere **donando materi
 
 ## Consegne di Miniera, Fattoria e Calderone
 
-- La **Fattoria** consegna ogni **11** mostri uccisi dalla Gilda, la **Miniera** ogni **22**, il **Calderone** ogni **33**. Se cadono sulla stessa uccisione arrivano in **un'unica consegna**.
+- **Fattoria** e **Miniera** consegnano ogni **11 mostri meno il loro livello** uccisi dalla Gilda (10 al livello 1, **ogni mostro** al livello 10), il **Calderone** ogni **15 meno il suo livello** (10 al livello 5). Se cadono sulla stessa uccisione arrivano in **un'unica consegna** (dalla 0.11.8; prima ogni 11, 22 e 33).
+- Fattoria e Miniera danno da **L+3 a L+4** pezzi di ogni oggetto (L = livello dell'edificio) e in più **1-2 gioielli** a caso tra quelli sbloccati: [suiko](../oggetti/gioiello-suiko.md) dal livello **2**, [akito](../oggetti/gioiello-akito.md) dal **4**, [lucedisol](../oggetti/gioiello-lucedisol.md) dal **6**, [scorrisangue](../oggetti/gioiello-scorrisangue.md) dall'**8**, [lapislazuli](../oggetti/gioiello-lapislazuli.md) dal **10**.
 - Ogni cacciatore registrato riceve oggetti a caso tra quelli **sbloccati dal suo livello**, anche se non è presente; vanno **da soli nell'inventario**.
 - Nella **Cassetta delle lettere** la consegna è una riga sola; il bottone 📦 **La mia consegna** mostra solo a te cosa hai ricevuto.
 

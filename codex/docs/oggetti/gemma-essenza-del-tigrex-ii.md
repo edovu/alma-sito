@@ -5,7 +5,7 @@ Gemma di **[Essenza del Tigrex](../abilita/essenza-del-tigrex.md)** +2 (gemma es
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza del Tigrex](gemma-essenza-del-tigrex.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×14, [Tigrex: Zanna](tigrex-zanna.md) ×63, [Tigrex: Gemma](tigrex-gemma.md) ×21; 3.500.000 zenny.
+- Costo: [Gemma Essenza del Tigrex](gemma-essenza-del-tigrex.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Tigrex: Zanna](tigrex-zanna.md) ×63, [Tigrex: Gemma](tigrex-gemma.md) ×21; 3.500.000 zenny.
 
 ## A cosa serve
 

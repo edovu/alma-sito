@@ -5,7 +5,7 @@ Gemma di **[Schivata critica](../abilita/schivata-critica.md)** +3. Fascia: base
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**, potenziando la gemma del grado prima.
-- Costo: [Gemma Schivata critica II](gemma-schivata-critica-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Nargacuga: Gemma](nargacuga-gemma.md) ×161, [Agnaktor: Gemma](agnaktor-gemma.md) ×63; 2.500.000 zenny.
+- Costo: [Gemma Schivata critica II](gemma-schivata-critica-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Nargacuga: Gemma](nargacuga-gemma.md) ×161, [Agnaktor: Gemma](agnaktor-gemma.md) ×63; 2.500.000 zenny.
 
 ## A cosa serve
 

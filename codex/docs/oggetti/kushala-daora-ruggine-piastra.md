@@ -10,8 +10,8 @@ Materiale **non comune** del [Kushala Daora ruggine](../mostri/088-kushala-daora
 
 ## A cosa serve
 
-- **Armi:** Ghiaccio I (tutte le classi, ×56); Ghiaccio II (tutte le classi, ×126)
-- **Armature:** [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
+- **Armi:** Ghiaccio I (tutte le classi, ×53); Ghiaccio II (tutte le classi, ×113)
+- **Armature:** [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
 - **Gemme:** [Gemma Opportunista II](gemma-opportunista-ii.md) ×14, [Gemma Lampo II](gemma-lampo-ii.md) ×14, [Gemma Stamina su II](gemma-stamina-su-ii.md) ×63
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

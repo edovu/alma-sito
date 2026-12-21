@@ -27,8 +27,8 @@ Potenzia Furia: +1 livello (fino al 3°, anche senza Furia) e Attacco forte +0 /
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Essenza del Rajang | 1 | 300 | Gioiello lapislazuli ×6<br>Rajang: Pelliccia ×28<br>Rajang: Gemma ×9 | 833.600 |
-| Gemma Essenza del Rajang II | 2 | 350 | Gioiello lapislazuli ×14<br>Rajang: Pelliccia ×63<br>Rajang: Gemma ×21 | 3.500.000 |
+| Gemma Essenza del Rajang | 1 | 300 | Gioiello lapislazuli ×5<br>Rajang: Pelliccia ×28<br>Rajang: Gemma ×9 | 833.600 |
+| Gemma Essenza del Rajang II | 2 | 350 | Gioiello lapislazuli ×8<br>Rajang: Pelliccia ×63<br>Rajang: Gemma ×21 | 3.500.000 |
 
 La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati; la gemma essenza II dà invece +1 livello dell'essenza, con la stessa condizione e fino al massimo.
 

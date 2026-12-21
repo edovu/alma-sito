@@ -5,7 +5,7 @@ Gemma di **[Status up](../abilita/status-up.md)** +2. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **200**, potenziando la gemma del grado prima.
-- Costo: [Gemma Status up I](gemma-status-up-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×14, [Brachydios: Melma](brachydios-melma.md) ×50, [Yama Tsukami: Radice](yama-tsukami-radice.md) ×14; 833.600 zenny.
+- Costo: [Gemma Status up I](gemma-status-up-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Brachydios: Melma](brachydios-melma.md) ×50, [Yama Tsukami: Radice](yama-tsukami-radice.md) ×14; 833.600 zenny.
 
 ## A cosa serve
 

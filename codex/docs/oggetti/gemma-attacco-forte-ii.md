@@ -5,7 +5,7 @@ Gemma di **[Attacco forte](../abilita/attacco-forte.md)** +2. Fascia: alto.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **250**, potenziando la gemma del grado prima.
-- Costo: [Gemma Attacco forte I](gemma-attacco-forte-i.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×14, [Lao-Shan Lung: Roccia](lao-shan-lung-roccia.md) ×63, [Nakarkos: Nucleo](nakarkos-nucleo.md) ×21; 1.188.500 zenny.
+- Costo: [Gemma Attacco forte I](gemma-attacco-forte-i.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Lao-Shan Lung: Roccia](lao-shan-lung-roccia.md) ×63, [Nakarkos: Nucleo](nakarkos-nucleo.md) ×21; 1.188.500 zenny.
 
 ## A cosa serve
 

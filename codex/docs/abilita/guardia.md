@@ -74,9 +74,9 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Guardia I | 1 | 60 | Gioiello suiko ×4<br>Daimyo Hermitaur: Guscio ×17 | 20.200 |
-| Gemma Guardia II | 2 | 200 | Gioiello scorrisangue ×14<br>Uragaan: Mento ×50<br>Gravios nero: Midollo ×14 | 833.600 |
-| Gemma Guardia III | 3 | 300 | Gioiello lapislazuli ×35<br>Uragaan: Gemma ×161<br>Gravios nero: Gemma ×63 | 2.500.000 |
+| Gemma Guardia I | 1 | 60 | Gioiello suiko ×3<br>Daimyo Hermitaur: Guscio ×17 | 20.200 |
+| Gemma Guardia II | 2 | 200 | Gioiello scorrisangue ×8<br>Uragaan: Mento ×50<br>Gravios nero: Midollo ×14 | 833.600 |
+| Gemma Guardia III | 3 | 300 | Gioiello lapislazuli ×10<br>Uragaan: Gemma ×161<br>Gravios nero: Gemma ×63 | 2.500.000 |
 
 ### Gemme Maestro e Dio
 

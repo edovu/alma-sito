@@ -10,7 +10,7 @@ Insetto della **Fattoria**, disponibile dal livello 35 del cacciatore.
 
 ## A cosa serve
 
-- **Armi:** Fattoria I (tutte le classi, ×10); Fattoria II (tutte le classi, ×16)
+- **Armi:** Fattoria I (tutte le classi, ×10); Fattoria II (tutte le classi, ×14)
 - **Armature:** [Set Fortuna](../armature/set-fortuna.md) (T3 ×49 a pezzo)
 
 ## Mercato

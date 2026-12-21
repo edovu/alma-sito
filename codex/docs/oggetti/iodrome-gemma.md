@@ -10,8 +10,8 @@ Materiale **raro** del [Iodrome](../mostri/020-iodrome.md), il mostro di grado 2
 
 ## A cosa serve
 
-- **Armi:** Status I (tutte le classi, ×14)
-- **Armature:** [Set Iodrome](../armature/set-iodrome.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armi:** Status I (tutte le classi, ×13)
+- **Armature:** [Set Iodrome](../armature/set-iodrome.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

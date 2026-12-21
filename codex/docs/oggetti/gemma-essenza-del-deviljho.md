@@ -5,7 +5,7 @@ Gemma di **[Essenza del Deviljho](../abilita/essenza-del-deviljho.md)** +1 (gemm
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**.
-- Costo: [Gioiello lapislazuli](gioiello-lapislazuli.md) ×6, [Deviljho: Zanna](deviljho-zanna.md) ×28, [Deviljho: Gemma](deviljho-gemma.md) ×9; 833.600 zenny.
+- Costo: [Gioiello lapislazuli](gioiello-lapislazuli.md) ×5, [Deviljho: Zanna](deviljho-zanna.md) ×28, [Deviljho: Gemma](deviljho-gemma.md) ×9; 833.600 zenny.
 
 ## A cosa serve
 

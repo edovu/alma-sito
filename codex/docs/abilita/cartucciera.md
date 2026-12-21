@@ -39,8 +39,8 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Cartucciera I | 1 | 60 | Gioiello suiko ×4<br>Cephadrome: Scaglia ×17 | 20.200 |
-| Gemma Cartucciera II | 2 | 200 | Gioiello scorrisangue ×14<br>Lavasioth: Corazza ×50<br>Rathalos: Corazza ×14 | 833.600 |
+| Gemma Cartucciera I | 1 | 60 | Gioiello suiko ×3<br>Cephadrome: Scaglia ×17 | 20.200 |
+| Gemma Cartucciera II | 2 | 200 | Gioiello scorrisangue ×8<br>Lavasioth: Corazza ×50<br>Rathalos: Corazza ×14 | 833.600 |
 
 ### Abilità combinate
 

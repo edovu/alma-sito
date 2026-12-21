@@ -5,7 +5,7 @@ Gemma di **[Compensazione](../abilita/compensazione.md)** +1. Fascia: alto.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **120**.
-- Costo: [Gioiello akito](gioiello-akito.md) ×4, [Akantor: Scaglia](akantor-scaglia.md) ×33, [Akantor: Mascella](akantor-mascella.md) ×11; 128.500 zenny.
+- Costo: [Gioiello akito](gioiello-akito.md) ×3, [Akantor: Scaglia](akantor-scaglia.md) ×33, [Akantor: Mascella](akantor-mascella.md) ×11; 128.500 zenny.
 
 ## A cosa serve
 

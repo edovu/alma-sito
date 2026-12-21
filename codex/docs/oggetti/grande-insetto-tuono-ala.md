@@ -10,8 +10,8 @@ Materiale **comune** del [Grande Insetto Tuono](../mostri/016-grande-insetto-tuo
 
 ## A cosa serve
 
-- **Armature:** [Set Insetto Tuono](../armature/set-insetto-tuono.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo)
-- **Villaggio:** [Capo](../villaggio/capo.md) livello 1 ×54 (totale della gilda)
+- **Armature:** [Set Insetto Tuono](../armature/set-insetto-tuono.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
+- **Villaggio:** [Capo](../villaggio/capo.md) livello 1 ×49 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

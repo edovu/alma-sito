@@ -5,7 +5,7 @@ Gemma di **[Essenza del Mizutsune](../abilita/essenza-del-mizutsune.md)** +2 (ge
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza del Mizutsune](gemma-essenza-del-mizutsune.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×14, [Mizutsune: Scaglia](mizutsune-scaglia.md) ×63, [Mizutsune: Gemma](mizutsune-gemma.md) ×21; 3.500.000 zenny.
+- Costo: [Gemma Essenza del Mizutsune](gemma-essenza-del-mizutsune.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Mizutsune: Scaglia](mizutsune-scaglia.md) ×63, [Mizutsune: Gemma](mizutsune-gemma.md) ×21; 3.500.000 zenny.
 
 ## A cosa serve
 

@@ -5,7 +5,7 @@ Gemma di **[Vita su](../abilita/vita-su.md)** +2. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **200**, potenziando la gemma del grado prima.
-- Costo: [Gemma Vita su I](gemma-vita-su-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×14, [Gammoth: Zanna](gammoth-zanna.md) ×50, [Astalos: Membrana](astalos-membrana.md) ×14; 833.600 zenny.
+- Costo: [Gemma Vita su I](gemma-vita-su-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Gammoth: Zanna](gammoth-zanna.md) ×50, [Astalos: Membrana](astalos-membrana.md) ×14; 833.600 zenny.
 
 ## A cosa serve
 

@@ -10,8 +10,8 @@ Materiale **non comune** del [Monoblos bianco](../mostri/079-monoblos-bianco.md)
 
 ## A cosa serve
 
-- **Armi:** Brutale VI (tutte le classi, ×179); Brutale VII (tutte le classi, ×251); Brutale VIII (tutte le classi, ×351)
-- **Armature:** [Set Monoblos bianco](../armature/set-monoblos-bianco.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
+- **Armi:** Brutale VI (tutte le classi, ×125); Brutale VII (tutte le classi, ×163); Brutale VIII (tutte le classi, ×211)
+- **Armature:** [Set Monoblos bianco](../armature/set-monoblos-bianco.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
 - **Gemme:** [Gemma Attacco perforante II](gemma-attacco-perforante-ii.md) ×50, [Gemma Lupo solitario II](gemma-lupo-solitario-ii.md) ×14
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

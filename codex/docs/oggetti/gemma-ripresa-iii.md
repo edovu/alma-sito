@@ -5,7 +5,7 @@ Gemma di **[Ripresa](../abilita/ripresa.md)** +3. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**, potenziando la gemma del grado prima.
-- Costo: [Gemma Ripresa II](gemma-ripresa-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Lagiacrus: Gemma](lagiacrus-gemma.md) ×161, [Zinogre: Gemma](zinogre-gemma.md) ×63; 2.500.000 zenny.
+- Costo: [Gemma Ripresa II](gemma-ripresa-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Lagiacrus: Gemma](lagiacrus-gemma.md) ×161, [Zinogre: Gemma](zinogre-gemma.md) ×63; 2.500.000 zenny.
 
 ## A cosa serve
 

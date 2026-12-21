@@ -41,7 +41,7 @@ Spadone e Martello: cariche/colpi ×1,1; Lama caricata: scarica +0,25; Spadascia
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Carica su I | 1 | 120 | Gioiello akito ×4<br>Diablos: Guscio ×28 | 55.900 |
+| Gemma Carica su I | 1 | 120 | Gioiello akito ×3<br>Diablos: Guscio ×28 | 55.900 |
 
 ### Abilità combinate
 

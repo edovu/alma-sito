@@ -10,7 +10,7 @@ Materiale **raro** del [Seltas Regina](../mostri/046-seltas-regina.md), il mostr
 
 ## A cosa serve
 
-- **Armature:** [Set Seltas Regina](../armature/set-seltas-regina.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armature:** [Set Seltas Regina](../armature/set-seltas-regina.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

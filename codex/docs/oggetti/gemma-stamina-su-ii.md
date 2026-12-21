@@ -5,7 +5,7 @@ Gemma di **[Stamina su](../abilita/stamina-su.md)** +2. Fascia: alto.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **250**, potenziando la gemma del grado prima.
-- Costo: [Gemma Stamina su I](gemma-stamina-su-i.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×14, [Kushala Daora ruggine: Piastra](kushala-daora-ruggine-piastra.md) ×63, [Akantor: Mascella](akantor-mascella.md) ×21; 1.188.500 zenny.
+- Costo: [Gemma Stamina su I](gemma-stamina-su-i.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Kushala Daora ruggine: Piastra](kushala-daora-ruggine-piastra.md) ×63, [Akantor: Mascella](akantor-mascella.md) ×21; 1.188.500 zenny.
 
 ## A cosa serve
 

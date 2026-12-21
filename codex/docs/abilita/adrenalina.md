@@ -50,9 +50,9 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Adrenalina I | 1 | 120 | Gioiello akito ×4<br>Khezu rosso: Fluido ×28 | 55.900 |
-| Gemma Adrenalina II | 2 | 250 | Gioiello scorrisangue ×14<br>Rajang furioso: Pelle ×50<br>Alatreon: Placca ×14 | 833.600 |
-| Gemma Adrenalina III | 3 | 350 | Gioiello lapislazuli ×35<br>Rajang furioso: Gemma ×161<br>Alatreon: Gemma ×63 | 3.500.000 |
+| Gemma Adrenalina I | 1 | 120 | Gioiello akito ×3<br>Khezu rosso: Fluido ×28 | 55.900 |
+| Gemma Adrenalina II | 2 | 250 | Gioiello scorrisangue ×8<br>Rajang furioso: Pelle ×50<br>Alatreon: Placca ×14 | 833.600 |
+| Gemma Adrenalina III | 3 | 350 | Gioiello lapislazuli ×10<br>Rajang furioso: Gemma ×161<br>Alatreon: Gemma ×63 | 3.500.000 |
 
 ### Gemme Maestro e Dio
 

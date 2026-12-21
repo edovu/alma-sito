@@ -10,8 +10,8 @@ Materiale **raro** del [Najarala](../mostri/067-najarala.md), il mostro di grado
 
 ## A cosa serve
 
-- **Armi:** Status VI (tutte le classi, ×798); Status VII (tutte le classi, ×1.117); Status VIII (tutte le classi, ×1.564)
-- **Armature:** [Set Najarala](../armature/set-najarala.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armi:** Status VI (tutte le classi, ×559); Status VII (tutte le classi, ×726); Status VIII (tutte le classi, ×938)
+- **Armature:** [Set Najarala](../armature/set-najarala.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

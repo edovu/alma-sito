@@ -5,7 +5,7 @@ Gemma di **[Adrenalina](../abilita/adrenalina.md)** +1. Fascia: medio.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **120**.
-- Costo: [Gioiello akito](gioiello-akito.md) ×4, [Khezu rosso: Fluido](khezu-rosso-fluido.md) ×28; 55.900 zenny.
+- Costo: [Gioiello akito](gioiello-akito.md) ×3, [Khezu rosso: Fluido](khezu-rosso-fluido.md) ×28; 55.900 zenny.
 
 ## A cosa serve
 

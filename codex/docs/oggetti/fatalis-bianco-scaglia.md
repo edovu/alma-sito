@@ -10,7 +10,7 @@ Materiale **comune** del [Fatalis bianco](../mostri/100-fatalis-bianco.md), il m
 
 ## A cosa serve
 
-- **Armature:** [Set Fatalis bianco](../armature/set-fatalis-bianco.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo)
+- **Armature:** [Set Fatalis bianco](../armature/set-fatalis-bianco.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

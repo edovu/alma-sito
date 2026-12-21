@@ -10,7 +10,7 @@ Materiale **comune** del [Ioprey](../mostri/011-ioprey.md), il mostro di grado 1
 
 ## A cosa serve
 
-- **Armature:** [Set Ioprey](../armature/set-ioprey.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo); [Set Iodrome](../armature/set-iodrome.md) (T1 ×6 a pezzo, T2 ×10 a pezzo, T3 ×30 a pezzo, T4 ×73 a pezzo, T5 ×240 a pezzo)
+- **Armature:** [Set Ioprey](../armature/set-ioprey.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo); [Set Iodrome](../armature/set-iodrome.md) (T1 ×6 a pezzo, T2 ×10 a pezzo, T3 ×30 a pezzo, T4 ×66 a pezzo, T5 ×180 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

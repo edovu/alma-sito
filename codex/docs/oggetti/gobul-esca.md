@@ -10,8 +10,8 @@ Materiale **non comune** del [Gobul](../mostri/042-gobul.md), il mostro di grado
 
 ## A cosa serve
 
-- **Armi:** Acqua III (tutte le classi, ×217)
-- **Armature:** [Set Gobul](../armature/set-gobul.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
+- **Armi:** Acqua III (tutte le classi, ×184)
+- **Armature:** [Set Gobul](../armature/set-gobul.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
 - **Gemme:** [Gemma Fomentare II](gemma-fomentare-ii.md) ×50
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

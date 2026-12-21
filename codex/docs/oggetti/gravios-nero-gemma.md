@@ -10,9 +10,9 @@ Materiale **raro** del [Gravios nero](../mostri/081-gravios-nero.md), il mostro 
 
 ## A cosa serve
 
-- **Armature:** [Set Gravios nero](../armature/set-gravios-nero.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armature:** [Set Gravios nero](../armature/set-gravios-nero.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - **Gemme:** [Gemma Guardia III](gemma-guardia-iii.md) ×63
-- **Villaggio:** [Barriere](../villaggio/barriere.md) livello 8 ×1.275, [Miniera](../villaggio/miniera.md) livello 7 ×1.077 (totale della gilda)
+- **Villaggio:** [Barriere](../villaggio/barriere.md) livello 8 ×999, [Miniera](../villaggio/miniera.md) livello 7 ×862 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

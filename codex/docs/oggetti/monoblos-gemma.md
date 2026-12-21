@@ -10,7 +10,7 @@ Materiale **raro** del [Monoblos](../mostri/041-monoblos.md), il mostro di grado
 
 ## A cosa serve
 
-- **Armature:** [Set Monoblos](../armature/set-monoblos.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armature:** [Set Monoblos](../armature/set-monoblos.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

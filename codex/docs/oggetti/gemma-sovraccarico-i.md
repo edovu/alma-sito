@@ -5,7 +5,7 @@ Gemma di **[Sovraccarico](../abilita/sovraccarico.md)** +1. Fascia: combinata.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **120**.
-- Costo: [Gioiello akito](gioiello-akito.md) ×4, [Lagiacrus: Scaglia](lagiacrus-scaglia.md) ×28; 42.600 zenny.
+- Costo: [Gioiello akito](gioiello-akito.md) ×3, [Lagiacrus: Scaglia](lagiacrus-scaglia.md) ×28; 42.600 zenny.
 
 ## A cosa serve
 

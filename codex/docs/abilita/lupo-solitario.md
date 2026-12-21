@@ -67,9 +67,9 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Lupo solitario I | 1 | 60 | Gioiello suiko ×4<br>Iodrome: Pelle ×17 | 20.200 |
-| Gemma Lupo solitario II | 2 | 200 | Gioiello scorrisangue ×14<br>Valstrax: Scaglia ×50<br>Monoblos bianco: Corno ×14 | 833.600 |
-| Gemma Lupo solitario III | 3 | 300 | Gioiello lapislazuli ×35<br>Valstrax: Gemma ×161<br>Monoblos bianco: Gemma ×63 | 2.500.000 |
+| Gemma Lupo solitario I | 1 | 60 | Gioiello suiko ×3<br>Iodrome: Pelle ×17 | 20.200 |
+| Gemma Lupo solitario II | 2 | 200 | Gioiello scorrisangue ×8<br>Valstrax: Scaglia ×50<br>Monoblos bianco: Corno ×14 | 833.600 |
+| Gemma Lupo solitario III | 3 | 300 | Gioiello lapislazuli ×10<br>Valstrax: Gemma ×161<br>Monoblos bianco: Gemma ×63 | 2.500.000 |
 
 ### Gemme Maestro e Dio
 

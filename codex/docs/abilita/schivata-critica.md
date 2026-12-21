@@ -40,9 +40,9 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Schivata critica I | 1 | 60 | Gioiello suiko ×4<br>Yian Kut-Ku: Scaglia ×17 | 20.200 |
-| Gemma Schivata critica II | 2 | 200 | Gioiello scorrisangue ×14<br>Nargacuga: Pelle ×50<br>Agnaktor: Corazza ×14 | 833.600 |
-| Gemma Schivata critica III | 3 | 300 | Gioiello lapislazuli ×35<br>Nargacuga: Gemma ×161<br>Agnaktor: Gemma ×63 | 2.500.000 |
+| Gemma Schivata critica I | 1 | 60 | Gioiello suiko ×3<br>Yian Kut-Ku: Scaglia ×17 | 20.200 |
+| Gemma Schivata critica II | 2 | 200 | Gioiello scorrisangue ×8<br>Nargacuga: Pelle ×50<br>Agnaktor: Corazza ×14 | 833.600 |
+| Gemma Schivata critica III | 3 | 300 | Gioiello lapislazuli ×10<br>Nargacuga: Gemma ×161<br>Agnaktor: Gemma ×63 | 2.500.000 |
 
 ### Abilità combinate
 

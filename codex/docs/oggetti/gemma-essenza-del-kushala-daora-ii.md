@@ -5,7 +5,7 @@ Gemma di **[Essenza del Kushala Daora](../abilita/essenza-del-kushala-daora.md)*
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza del Kushala Daora](gemma-essenza-del-kushala-daora.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×14, [Kushala Daora: Membrana](kushala-daora-membrana.md) ×63, [Kushala Daora: Gemma](kushala-daora-gemma.md) ×21; 3.500.000 zenny.
+- Costo: [Gemma Essenza del Kushala Daora](gemma-essenza-del-kushala-daora.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Kushala Daora: Membrana](kushala-daora-membrana.md) ×63, [Kushala Daora: Gemma](kushala-daora-gemma.md) ×21; 3.500.000 zenny.
 
 ## A cosa serve
 

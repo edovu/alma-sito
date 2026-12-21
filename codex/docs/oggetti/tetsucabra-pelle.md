@@ -10,10 +10,10 @@ Materiale **comune** del [Tetsucabra](../mostri/032-tetsucabra.md), il mostro di
 
 ## A cosa serve
 
-- **Armi:** Brutale II (tutte le classi, ×12)
-- **Armature:** [Set Tetsucabra](../armature/set-tetsucabra.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo)
+- **Armi:** Brutale II (tutte le classi, ×11)
+- **Armature:** [Set Tetsucabra](../armature/set-tetsucabra.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
 - **Gemme:** [Gemma Pazienza I](gemma-pazienza-i.md) ×17
-- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 3 ×419 (totale della gilda)
+- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 3 ×363 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

@@ -10,9 +10,9 @@ Materiale **non comune** del [Teostra](../mostri/055-teostra.md), il mostro di g
 
 ## A cosa serve
 
-- **Armature:** [Set Teostra](../armature/set-teostra.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
+- **Armature:** [Set Teostra](../armature/set-teostra.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
 - **Gemme:** [Gemma Bonus critico I](gemma-bonus-critico-i.md) ×11, [Gemma Artiglieria II](gemma-artiglieria-ii.md) ×14, [Gemma Essenza del Teostra](gemma-essenza-del-teostra.md) ×28, [Gemma Tutto per tutto I](gemma-tutto-per-tutto-i.md) ×11, [Gemma Essenza del Teostra II](gemma-essenza-del-teostra-ii.md) ×63
-- **Villaggio:** [Capo](../villaggio/capo.md) livello 6 ×964 (totale della gilda)
+- **Villaggio:** [Capo](../villaggio/capo.md) livello 6 ×787 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

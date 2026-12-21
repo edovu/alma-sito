@@ -5,7 +5,7 @@ Gemma di **[Instancabile](../abilita/instancabile.md)** +3. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**, potenziando la gemma del grado prima.
-- Costo: [Gemma Instancabile II](gemma-instancabile-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Barioth: Gemma](barioth-gemma.md) ×161, [Diablos: Gemma](diablos-gemma.md) ×63; 2.500.000 zenny.
+- Costo: [Gemma Instancabile II](gemma-instancabile-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Barioth: Gemma](barioth-gemma.md) ×161, [Diablos: Gemma](diablos-gemma.md) ×63; 2.500.000 zenny.
 
 ## A cosa serve
 

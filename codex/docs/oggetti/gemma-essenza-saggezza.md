@@ -5,7 +5,7 @@ Gemma di **[Saggezza](../abilita/saggezza.md)** +1 (gemma essenza: conta come un
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**.
-- Costo: [Gioiello lapislazuli](gioiello-lapislazuli.md) ×6, [Fiore eterno](fiore-eterno.md) ×28, [Fiore del drago](fiore-del-drago.md) ×9; 833.600 zenny.
+- Costo: [Gioiello lapislazuli](gioiello-lapislazuli.md) ×5, [Fiore eterno](fiore-eterno.md) ×28, [Fiore del drago](fiore-del-drago.md) ×9; 833.600 zenny.
 
 ## A cosa serve
 

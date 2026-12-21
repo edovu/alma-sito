@@ -5,7 +5,7 @@ Gemma di **[Oscurità](../abilita/oscurita.md)** +1. Fascia: combinata.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **120**.
-- Costo: [Gioiello akito](gioiello-akito.md) ×4, [Gore Magala: Scaglia](gore-magala-scaglia.md) ×28; 42.600 zenny.
+- Costo: [Gioiello akito](gioiello-akito.md) ×3, [Gore Magala: Scaglia](gore-magala-scaglia.md) ×28; 42.600 zenny.
 
 ## A cosa serve
 

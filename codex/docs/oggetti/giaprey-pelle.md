@@ -10,8 +10,8 @@ Materiale **non comune** del [Giaprey](../mostri/001-giaprey.md), il mostro di g
 
 ## A cosa serve
 
-- **Armature:** [Set Giaprey](../armature/set-giaprey.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
-- **Villaggio:** [Esca](../villaggio/esca.md) (ogni esca) ×5, [Esca](../villaggio/esca.md) (ogni esca) ×5, [Esca](../villaggio/esca.md) (ogni esca) ×6, [Esca](../villaggio/esca.md) (ogni esca) ×7, [Esca](../villaggio/esca.md) (ogni esca) ×7, [Esca](../villaggio/esca.md) (ogni esca) ×7, [Esca](../villaggio/esca.md) (ogni esca) ×7, [Esca](../villaggio/esca.md) (ogni esca) ×8, [Esca](../villaggio/esca.md) (ogni esca) ×8, [Esca](../villaggio/esca.md) (ogni esca) ×8 (totale della gilda)
+- **Armature:** [Set Giaprey](../armature/set-giaprey.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
+- **Villaggio:** [Esca](../villaggio/esca.md) (ogni esca) ×4, [Esca](../villaggio/esca.md) (ogni esca) ×4, [Esca](../villaggio/esca.md) (ogni esca) ×5, [Esca](../villaggio/esca.md) (ogni esca) ×6, [Esca](../villaggio/esca.md) (ogni esca) ×6, [Esca](../villaggio/esca.md) (ogni esca) ×6, [Esca](../villaggio/esca.md) (ogni esca) ×6, [Esca](../villaggio/esca.md) (ogni esca) ×6, [Esca](../villaggio/esca.md) (ogni esca) ×6, [Esca](../villaggio/esca.md) (ogni esca) ×6 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

@@ -11,7 +11,7 @@ Seme della **Fattoria**, disponibile dal livello 10 del cacciatore. Si usa anche
 
 ## A cosa serve
 
-- **Armature:** [Set Fortuna](../armature/set-fortuna.md) (T4 ×30 a pezzo, T5 ×90 a pezzo); [Set Avidità](../armature/set-avidita.md) (T4 ×30 a pezzo, T5 ×90 a pezzo); [Set Saggezza](../armature/set-saggezza.md) (T4 ×30 a pezzo, T5 ×90 a pezzo)
+- **Armature:** [Set Fortuna](../armature/set-fortuna.md) (T4 ×27 a pezzo, T5 ×68 a pezzo); [Set Avidità](../armature/set-avidita.md) (T4 ×27 a pezzo, T5 ×68 a pezzo); [Set Saggezza](../armature/set-saggezza.md) (T4 ×27 a pezzo, T5 ×68 a pezzo)
 - Si usa in caccia: difesa +10%.
 
 ## Mercato

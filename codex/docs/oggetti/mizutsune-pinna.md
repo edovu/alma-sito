@@ -10,8 +10,8 @@ Materiale **comune** del [Mizutsune](../mostri/058-mizutsune.md), il mostro di g
 
 ## A cosa serve
 
-- **Armi:** Acqua IV (tutte le classi, ×725)
-- **Armature:** [Set Mizutsune](../armature/set-mizutsune.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×103 a pezzo, T5 ×300 a pezzo)
+- **Armi:** Acqua IV (tutte le classi, ×580)
+- **Armature:** [Set Mizutsune](../armature/set-mizutsune.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

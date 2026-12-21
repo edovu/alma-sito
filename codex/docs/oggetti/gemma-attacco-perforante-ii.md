@@ -5,7 +5,7 @@ Gemma di **[Attacco perforante](../abilita/attacco-perforante.md)** +2. Fascia: 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **250**, potenziando la gemma del grado prima.
-- Costo: [Gemma Attacco perforante I](gemma-attacco-perforante-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×14, [Monoblos bianco: Corno](monoblos-bianco-corno.md) ×50, [Uragaan: Mento](uragaan-mento.md) ×14; 833.600 zenny.
+- Costo: [Gemma Attacco perforante I](gemma-attacco-perforante-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Monoblos bianco: Corno](monoblos-bianco-corno.md) ×50, [Uragaan: Mento](uragaan-mento.md) ×14; 833.600 zenny.
 
 ## A cosa serve
 

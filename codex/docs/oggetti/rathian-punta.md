@@ -10,8 +10,8 @@ Materiale **non comune** del [Rathian](../mostri/039-rathian.md), il mostro di g
 
 ## A cosa serve
 
-- **Armature:** [Set Rathian](../armature/set-rathian.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
-- **Villaggio:** [Capo](../villaggio/capo.md) livello 4 ×544 (totale della gilda)
+- **Armature:** [Set Rathian](../armature/set-rathian.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
+- **Villaggio:** [Capo](../villaggio/capo.md) livello 4 ×462 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

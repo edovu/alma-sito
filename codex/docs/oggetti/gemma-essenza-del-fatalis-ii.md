@@ -5,7 +5,7 @@ Gemma di **[Essenza del Fatalis](../abilita/essenza-del-fatalis.md)** +2 (gemma 
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza del Fatalis](gemma-essenza-del-fatalis.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×14, [Fatalis: Occhio](fatalis-occhio.md) ×63, [Fatalis: Gemma](fatalis-gemma.md) ×21; 3.500.000 zenny.
+- Costo: [Gemma Essenza del Fatalis](gemma-essenza-del-fatalis.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Fatalis: Occhio](fatalis-occhio.md) ×63, [Fatalis: Gemma](fatalis-gemma.md) ×21; 3.500.000 zenny.
 
 ## A cosa serve
 

@@ -41,9 +41,9 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Attacco forte I | 1 | 120 | Gioiello akito ×4<br>Diablos nera: Guscio ×33<br>Diablos nera: Corno ×11 | 128.500 |
-| Gemma Attacco forte II | 2 | 250 | Gioiello lapislazuli ×14<br>Lao-Shan Lung: Roccia ×63<br>Nakarkos: Nucleo ×21 | 1.188.500 |
-| Gemma Attacco forte III | 3 | 350 | Gioiello lapislazuli ×35<br>Lao-Shan Lung: Gemma ×161<br>Nakarkos: Gemma ×63 | 3.500.000 |
+| Gemma Attacco forte I | 1 | 120 | Gioiello akito ×3<br>Diablos nera: Guscio ×33<br>Diablos nera: Corno ×11 | 128.500 |
+| Gemma Attacco forte II | 2 | 250 | Gioiello lapislazuli ×8<br>Lao-Shan Lung: Roccia ×63<br>Nakarkos: Nucleo ×21 | 1.188.500 |
+| Gemma Attacco forte III | 3 | 350 | Gioiello lapislazuli ×10<br>Lao-Shan Lung: Gemma ×161<br>Nakarkos: Gemma ×63 | 3.500.000 |
 
 ### Gemme Maestro e Dio
 

@@ -5,7 +5,7 @@ Gemma di **[Essenza del Valstrax](../abilita/essenza-del-valstrax.md)** +2 (gemm
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza del Valstrax](gemma-essenza-del-valstrax.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×14, [Valstrax: Scaglia](valstrax-scaglia.md) ×63, [Valstrax: Gemma](valstrax-gemma.md) ×21; 3.500.000 zenny.
+- Costo: [Gemma Essenza del Valstrax](gemma-essenza-del-valstrax.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Valstrax: Scaglia](valstrax-scaglia.md) ×63, [Valstrax: Gemma](valstrax-gemma.md) ×21; 3.500.000 zenny.
 
 ## A cosa serve
 

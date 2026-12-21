@@ -90,9 +90,9 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Occhio critico I | 1 | 120 | Gioiello akito ×4<br>Rathian rosa: Scaglia ×33<br>Rathian rosa: Punta ×11 | 128.500 |
-| Gemma Occhio critico II | 2 | 250 | Gioiello lapislazuli ×14<br>Lunastra: Criniera ×63<br>Ukanlos: Zanna ×21 | 1.188.500 |
-| Gemma Occhio critico III | 3 | 350 | Gioiello lapislazuli ×35<br>Lunastra: Gemma ×161<br>Ukanlos: Gemma ×63 | 3.500.000 |
+| Gemma Occhio critico I | 1 | 120 | Gioiello akito ×3<br>Rathian rosa: Scaglia ×33<br>Rathian rosa: Punta ×11 | 128.500 |
+| Gemma Occhio critico II | 2 | 250 | Gioiello lapislazuli ×8<br>Lunastra: Criniera ×63<br>Ukanlos: Zanna ×21 | 1.188.500 |
+| Gemma Occhio critico III | 3 | 350 | Gioiello lapislazuli ×10<br>Lunastra: Gemma ×161<br>Ukanlos: Gemma ×63 | 3.500.000 |
 
 ### Abilità combinate
 

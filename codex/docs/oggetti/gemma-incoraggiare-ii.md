@@ -5,7 +5,7 @@ Gemma di **[Incoraggiare](../abilita/incoraggiare.md)** +2. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **200**, potenziando la gemma del grado prima.
-- Costo: [Gemma Incoraggiare I](gemma-incoraggiare-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×14, [Najarala: Scaglia](najarala-scaglia.md) ×50, [Rathian rosa: Punta](rathian-rosa-punta.md) ×14; 833.600 zenny.
+- Costo: [Gemma Incoraggiare I](gemma-incoraggiare-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Najarala: Scaglia](najarala-scaglia.md) ×50, [Rathian rosa: Punta](rathian-rosa-punta.md) ×14; 833.600 zenny.
 
 ## A cosa serve
 

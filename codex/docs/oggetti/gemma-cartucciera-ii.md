@@ -5,7 +5,7 @@ Gemma di **[Cartucciera](../abilita/cartucciera.md)** +2. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **200**, potenziando la gemma del grado prima.
-- Costo: [Gemma Cartucciera I](gemma-cartucciera-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×14, [Lavasioth: Corazza](lavasioth-corazza.md) ×50, [Rathalos: Corazza](rathalos-corazza.md) ×14; 833.600 zenny.
+- Costo: [Gemma Cartucciera I](gemma-cartucciera-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Lavasioth: Corazza](lavasioth-corazza.md) ×50, [Rathalos: Corazza](rathalos-corazza.md) ×14; 833.600 zenny.
 
 ## A cosa serve
 

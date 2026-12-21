@@ -33,7 +33,7 @@ Niente critici; danni ×(1 + affinità totale / 100), anche oltre 100.
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Conversione critica I | 1 | 120 | Gioiello akito ×4<br>Daimyo Hermitaur prugna: Guscio ×28 | 55.900 |
+| Gemma Conversione critica I | 1 | 120 | Gioiello akito ×3<br>Daimyo Hermitaur prugna: Guscio ×28 | 55.900 |
 
 
 ## Vedi anche

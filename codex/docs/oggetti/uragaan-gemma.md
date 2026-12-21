@@ -10,9 +10,9 @@ Materiale **raro** del [Uragaan](../mostri/080-uragaan.md), il mostro di grado 8
 
 ## A cosa serve
 
-- **Armature:** [Set Uragaan](../armature/set-uragaan.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armature:** [Set Uragaan](../armature/set-uragaan.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - **Gemme:** [Gemma Attacco perforante III](gemma-attacco-perforante-iii.md) ×63, [Gemma Guardia III](gemma-guardia-iii.md) ×161
-- **Villaggio:** [Barriere](../villaggio/barriere.md) livello 7 ×1.077, [Miniera](../villaggio/miniera.md) livello 6 ×865 (totale della gilda)
+- **Villaggio:** [Barriere](../villaggio/barriere.md) livello 7 ×862, [Miniera](../villaggio/miniera.md) livello 6 ×706 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

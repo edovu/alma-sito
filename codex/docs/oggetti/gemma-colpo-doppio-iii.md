@@ -5,7 +5,7 @@ Gemma di **[Colpo doppio](../abilita/colpo-doppio.md)** +3. Fascia: alto.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Colpo doppio II](gemma-colpo-doppio-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Alatreon: Gemma](alatreon-gemma.md) ×161, [Lao-Shan Lung: Gemma](lao-shan-lung-gemma.md) ×63; 3.500.000 zenny.
+- Costo: [Gemma Colpo doppio II](gemma-colpo-doppio-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Alatreon: Gemma](alatreon-gemma.md) ×161, [Lao-Shan Lung: Gemma](lao-shan-lung-gemma.md) ×63; 3.500.000 zenny.
 
 ## A cosa serve
 

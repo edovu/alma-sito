@@ -5,7 +5,7 @@ Gemma di **[Medicina](../abilita/medicina.md)** +3. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **300**, potenziando la gemma del grado prima.
-- Costo: [Gemma Medicina II](gemma-medicina-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Chameleos: Gemma](chameleos-gemma.md) ×161, [Khezu rosso: Gemma](khezu-rosso-gemma.md) ×63; 2.500.000 zenny.
+- Costo: [Gemma Medicina II](gemma-medicina-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Chameleos: Gemma](chameleos-gemma.md) ×161, [Khezu rosso: Gemma](khezu-rosso-gemma.md) ×63; 2.500.000 zenny.
 
 ## A cosa serve
 

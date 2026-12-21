@@ -5,7 +5,7 @@ Gemma di **[Attacco forte](../abilita/attacco-forte.md)** +1. Fascia: alto.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **120**.
-- Costo: [Gioiello akito](gioiello-akito.md) ×4, [Diablos nera: Guscio](diablos-nera-guscio.md) ×33, [Diablos nera: Corno](diablos-nera-corno.md) ×11; 128.500 zenny.
+- Costo: [Gioiello akito](gioiello-akito.md) ×3, [Diablos nera: Guscio](diablos-nera-guscio.md) ×33, [Diablos nera: Corno](diablos-nera-corno.md) ×11; 128.500 zenny.
 
 ## A cosa serve
 

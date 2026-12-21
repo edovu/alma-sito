@@ -10,7 +10,7 @@ Si creano al Fabbro. **Non hanno abilità proprie**: servono per i loro **slot**
 |---|---|---|---|---|---|
 | Amuleto del cacciatore | 1 | 60 | Gioiello suiko ×5<br>Yian Kut-Ku: Scaglia ×20<br>Minerale di ferro ×20 | 20.200 | 910 |
 | Amuleto del veterano | 2 | 200 | Amuleto del cacciatore ×1<br>Gioiello lucedisol ×10<br>Rathalos: Corazza ×20<br>Minerale di carbalite ×20 | 385.500 | 4.100 |
-| Amuleto della leggenda | 3 | 350 | Amuleto del veterano ×1<br>Gioiello lapislazuli ×15<br>Fatalis: Gemma ×10<br>Minerale di allfire ×30 | 3.961.600 | 13.000 |
+| Amuleto della leggenda | 3 | 350 | Amuleto del veterano ×1<br>Gioiello lapislazuli ×15<br>Fatalis: Gemma ×10<br>Allfire Stone ×30 | 3.961.600 | 13.000 |
 
 ## Talismani casuali
 

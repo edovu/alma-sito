@@ -10,10 +10,10 @@ Materiale **non comune** del [Rathian dorata](../mostri/084-rathian-dorata.md), 
 
 ## A cosa serve
 
-- **Armi:** Fuoco III (tutte le classi, ×249)
-- **Armature:** [Set Rathian dorata](../armature/set-rathian-dorata.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×53 a pezzo, T5 ×180 a pezzo)
+- **Armi:** Fuoco III (tutte le classi, ×212)
+- **Armature:** [Set Rathian dorata](../armature/set-rathian-dorata.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
 - **Gemme:** [Gemma Amicizia II](gemma-amicizia-ii.md) ×50
-- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 6 ×964, [Fattoria](../villaggio/fattoria.md) livello 7 ×1.199 (totale della gilda)
+- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 6 ×787, [Fattoria](../villaggio/fattoria.md) livello 7 ×959 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

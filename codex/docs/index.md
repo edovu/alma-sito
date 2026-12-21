@@ -40,7 +40,7 @@ Il **Codex** è il manuale di **Alma**, il bot di caccia della Gilda su Discord:
 -   :material-map-marker-path: **[Spedizioni](spedizioni/index.md)**
 
     ---
-    Il Palico e i 11 luoghi da esplorare.
+    Il Palico e i 16 luoghi da esplorare.
 
 -   :material-home-group: **[Villaggio](villaggio/index.md)**
 

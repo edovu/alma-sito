@@ -39,8 +39,8 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Concentrazione I | 1 | 120 | Gioiello akito ×4<br>Malfestio: Becco ×28 | 55.900 |
-| Gemma Concentrazione II | 2 | 250 | Gioiello scorrisangue ×14<br>Shagaru Magala: Mantello ×50<br>Rajang furioso: Pelle ×14 | 833.600 |
+| Gemma Concentrazione I | 1 | 120 | Gioiello akito ×3<br>Malfestio: Becco ×28 | 55.900 |
+| Gemma Concentrazione II | 2 | 250 | Gioiello scorrisangue ×8<br>Shagaru Magala: Mantello ×50<br>Rajang furioso: Pelle ×14 | 833.600 |
 
 ### Abilità combinate
 

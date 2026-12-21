@@ -5,7 +5,7 @@ Gemma di **[Tutto per tutto](../abilita/tutto-per-tutto.md)** +2. Fascia: alto.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **250**, potenziando la gemma del grado prima.
-- Costo: [Gemma Tutto per tutto I](gemma-tutto-per-tutto-i.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×14, [Amatsu: Pleura](amatsu-pleura.md) ×63, [Rathalos argentato: Corazza](rathalos-argentato-corazza.md) ×21; 1.188.500 zenny.
+- Costo: [Gemma Tutto per tutto I](gemma-tutto-per-tutto-i.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Amatsu: Pleura](amatsu-pleura.md) ×63, [Rathalos argentato: Corazza](rathalos-argentato-corazza.md) ×21; 1.188.500 zenny.
 
 ## A cosa serve
 

@@ -5,7 +5,7 @@ Gemma di **[Status up](../abilita/status-up.md)** +1. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **60**.
-- Costo: [Gioiello suiko](gioiello-suiko.md) ×4, [Gypceros: Pelle](gypceros-pelle.md) ×17; 20.200 zenny.
+- Costo: [Gioiello suiko](gioiello-suiko.md) ×3, [Gypceros: Pelle](gypceros-pelle.md) ×17; 20.200 zenny.
 
 ## A cosa serve
 

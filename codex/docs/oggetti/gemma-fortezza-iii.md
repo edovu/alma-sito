@@ -5,7 +5,7 @@ Gemma di **[Fortezza](../abilita/fortezza.md)** +3. Fascia: combinata.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Fortezza II](gemma-fortezza-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×35, [Ukanlos: Gemma](ukanlos-gemma.md) ×161, [Shagaru Magala: Gemma](shagaru-magala-gemma.md) ×63; 3.500.000 zenny.
+- Costo: [Gemma Fortezza II](gemma-fortezza-ii.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×10, [Ukanlos: Gemma](ukanlos-gemma.md) ×161, [Shagaru Magala: Gemma](shagaru-magala-gemma.md) ×63; 3.500.000 zenny.
 
 ## A cosa serve
 

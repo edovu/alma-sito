@@ -10,8 +10,8 @@ Materiale **raro** del [Ceanataur](../mostri/013-ceanataur.md), il mostro di gra
 
 ## A cosa serve
 
-- **Armi:** Acqua I (tutte le classi, ×21)
-- **Armature:** [Set Ceanataur](../armature/set-ceanataur.md) (T4 ×10 a pezzo, T5 ×40 a pezzo)
+- **Armi:** Acqua I (tutte le classi, ×20)
+- **Armature:** [Set Ceanataur](../armature/set-ceanataur.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato
