@@ -325,11 +325,12 @@ def grafico_ore(D):
 
 # ---------------------------------------------------------------- pagine
 CSS = """
-:root{color-scheme:light dark;--bg:#fff;--fg:#1c1f23;--mu:#5b636d;--li:#e1e4e8;--pa:#f6f7f9;--ac:#b5651d;--ok:#3a9a6b;--ko:#c0392b;--li2:#2f6fb5}
-@media(prefers-color-scheme:dark){:root{--bg:#17191c;--fg:#eceff1;--mu:#a1a8b0;--li:#33373d;--pa:#1f2226;--ac:#e0a944;--ok:#5cc08e;--ko:#ef6a5a;--li2:#6aa7ee}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+:root{color-scheme:light dark;--bg:#f6eedc;--fg:#2a2118;--mu:#6b5235;--li:#d9c7a3;--pa:#efe3c8;--ac:#9a5416;--ok:#3a8a5b;--ko:#b4472a;--li2:#2b6f6b;--ti:#6b3f12}
+@media(prefers-color-scheme:dark){:root{--bg:#15100b;--fg:#f1e6cf;--mu:#b19d80;--li:#4a3926;--pa:#251c13;--ac:#e0a944;--ok:#5cc08e;--ko:#e0674a;--li2:#4fb3ad;--ti:#f5cf7a}}
+h1,h2,h3,header b{font-family:Cinzel,'Trajan Pro',Georgia,serif;letter-spacing:.02em;color:var(--ti)}header{background:linear-gradient(180deg,#2a1c0f,#18110b);border-bottom:1px solid #4a3926;max-width:none!important;padding-left:max(1rem,calc(50% - 29rem))!important;padding-right:max(1rem,calc(50% - 29rem))!important}header b{color:#f5cf7a}header a{color:#c9a46a}.carta,.lato{background:linear-gradient(180deg,var(--pa),var(--bg))}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 Barlow,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 header,main{max-width:60rem;margin:auto;padding:.7rem 1rem}header{display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;align-items:baseline;border-bottom:1px solid var(--li)}
-header b{margin-right:auto}a{color:var(--li2)}h1{font-size:1.6rem;line-height:1.2;margin:1rem 0 .2rem}h2{font-size:1.15rem;margin:2rem 0 .4rem}
+header b{margin-right:auto}a{color:var(--ac)}h1{font-size:1.6rem;line-height:1.2;margin:1rem 0 .2rem}h2{font-size:1.15rem;margin:2rem 0 .4rem}
 .sub{color:var(--mu);margin:0 0 1rem}.nav{display:flex;gap:1rem;flex-wrap:wrap;margin:.4rem 0 1rem}.live{color:var(--ok);font-weight:600}
 .carte{display:grid;grid-template-columns:repeat(auto-fill,minmax(10.5rem,1fr));gap:.6rem}.carta{background:var(--pa);border:1px solid var(--li);border-radius:8px;padding:.55rem .75rem}
 .carta .n{font-size:1.45rem;font-weight:700;line-height:1.2}.carta .t{font-size:.8rem;color:var(--mu)}.carta .d{font-size:.78rem;color:var(--mu)}
@@ -338,7 +339,7 @@ header b{margin-right:auto}a{color:var(--li2)}h1{font-size:1.6rem;line-height:1.
 th{color:var(--mu);font-weight:600}th:first-child,td:first-child,td.l,th.l{text-align:left}tbody tr:nth-child(even){background:var(--pa)}
 .graf{width:100%;min-width:520px;height:auto;display:block}.griglia{stroke:var(--li);stroke-width:1}.asse{fill:var(--mu);font-size:11px}
 .linea{fill:none;stroke:var(--li2);stroke-width:2;stroke-linejoin:round}.fuga{fill:var(--ko);stroke:var(--bg);stroke-width:1.5}
-.partenza{stroke:#b9bfc6;stroke-width:1.5}.record{fill:var(--ac);stroke:var(--bg);stroke-width:2}.rec{fill:var(--ac);font-weight:700}
+.partenza{stroke:var(--mu);stroke-width:1.5}.record{fill:var(--ac);stroke:var(--bg);stroke-width:2}.rec{fill:var(--ac);font-weight:700}
 .patch{stroke:var(--ok);stroke-width:5;opacity:.22}.pv{fill:var(--ok);font-weight:600}
 .sel{fill:var(--ac);opacity:.12}.graf.piccolo{min-width:300px}
 .riga{display:grid;grid-template-columns:minmax(0,2fr) minmax(14rem,1fr);gap:1rem;align-items:start}
@@ -349,7 +350,7 @@ th{color:var(--mu);font-weight:600}th:first-child,td:first-child,td.l,th.l{text-
 .lato h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mu);margin:0 0 .3rem}
 .riga>*,.due>*{min-width:0}@media(max-width:52rem){.riga,.due{grid-template-columns:1fr}}.b-ucc{fill:var(--ok)}.b-fuga{fill:var(--ko)}
 .leg{font-size:.8rem;color:var(--mu)}.leg i{display:inline-block;width:.8rem;height:.8rem;border-radius:2px;margin:0 .3rem 0 .8rem;vertical-align:-1px}
-.e-ok{color:var(--ok)}.e-ko{color:var(--ko)}.nota{font-size:.8rem;color:var(--mu)}details summary{cursor:pointer;color:var(--li2);margin:.4rem 0}
+.e-ok{color:var(--ok)}.e-ko{color:var(--ko)}.nota{font-size:.8rem;color:var(--mu)}details summary{cursor:pointer;color:var(--ac);margin:.4rem 0}
 """
 
 
@@ -457,7 +458,7 @@ def report(con, g):
     # posizione: grafico e, a fianco, l'analisi a parole
     a = []
     pi_ = (inizio[0] - 1) * MOSTRI_PER_CICLO + inizio[1]
-    a.append(f'<p>Partenza dal <b>{pos(*inizio)}</b> (linea grigia), {"ora" if vivo else "fine giornata"} al <b>{pos(*fine)}</b>: '
+    a.append(f'<p>Partenza dal <b>{pos(*inizio)}</b> (linea sottile), {"ora" if vivo else "fine giornata"} al <b>{pos(*fine)}</b>: '
              + (f'<span class="su">+{pl(dp, "posizione", "posizioni")}</span>' if dp > 0 else f'<span class="giu">−{pl(-dp, "posizione", "posizioni")}</span>' if dp < 0 else "stessa posizione") + '.</p>')
     sopra = rec["posizione"] - pi_
     a.append(f'<p><b>Record del giorno</b>: {pos(rec["ciclo"], rec["numero"])} alle {ora(rec["ts"])}'
@@ -478,7 +479,7 @@ def report(con, g):
         a.append(f'<p>Ritmo: {nf(R["uccisioni"] / ore_att, 1)} uccisioni per ora di gioco ({pl(ore_att, "ora", "ore")} con almeno una caccia).</p>')
     s.append('<h2>Dove è arrivata la gilda</h2><div class="riga"><div><div class="tab">' + grafico_posizione(D) + '</div>'
              + '<p class="leg"><i style="background:var(--li2)"></i>posizione (ciclo e mostro)<i style="background:var(--ko);border-radius:50%"></i>fuga'
-             + '<i style="background:var(--ac);border-radius:50%"></i>record del giorno<i style="background:#b9bfc6;height:3px;vertical-align:3px"></i>partenza'
+             + '<i style="background:var(--ac);border-radius:50%"></i>record del giorno<i style="background:var(--mu);height:3px;vertical-align:3px"></i>partenza'
              + ('<i style="background:var(--ok);opacity:.35;width:5px"></i>patch' if patch_del_giorno(D) else '') + '</p></div>'
              + '<div class="lato"><h3>In breve</h3>' + "".join(a) + '</div></div>')
 

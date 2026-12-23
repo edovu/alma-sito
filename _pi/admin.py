@@ -174,11 +174,12 @@ BOT = BotFinto() if FINTO else Bot()
 
 # ---------------------------------------------------------------- pagine
 CSS = """
-:root{color-scheme:light dark;--bg:#fff;--fg:#1c1f23;--mu:#5b636d;--li:#e1e4e8;--pa:#f6f7f9;--ac:#b5651d;--ok:#3a9a6b;--ko:#c0392b;--li2:#2f6fb5}
-@media(prefers-color-scheme:dark){:root{--bg:#17191c;--fg:#eceff1;--mu:#a1a8b0;--li:#33373d;--pa:#1f2226;--ac:#e0a944;--ok:#5cc08e;--ko:#ef6a5a;--li2:#6aa7ee}}
+:root{color-scheme:light dark;--bg:#f6eedc;--fg:#2a2118;--mu:#6b5235;--li:#d9c7a3;--pa:#efe3c8;--ac:#9a5416;--ok:#3a8a5b;--ko:#b4472a;--li2:#2b6f6b;--ti:#6b3f12}
+@media(prefers-color-scheme:dark){:root{--bg:#15100b;--fg:#f1e6cf;--mu:#b19d80;--li:#4a3926;--pa:#251c13;--ac:#e0a944;--ok:#5cc08e;--ko:#e0674a;--li2:#4fb3ad;--ti:#f5cf7a}}
+h1,h2,h3,header b{font-family:Cinzel,'Trajan Pro',Georgia,serif;letter-spacing:.02em;color:var(--ti)}header{background:linear-gradient(180deg,#2a1c0f,#18110b);border-bottom:1px solid #4a3926;max-width:none!important;padding-left:max(1rem,calc(50% - 29rem))!important;padding-right:max(1rem,calc(50% - 29rem))!important}header b{color:#f5cf7a}header a{color:#c9a46a}.carta,.lato{background:linear-gradient(180deg,var(--pa),var(--bg))}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 header,main{max-width:64rem;margin:auto;padding:.7rem 1rem}header{display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;align-items:baseline;border-bottom:1px solid var(--li)}
-header b{margin-right:auto}a{color:var(--li2)}h1{font-size:1.5rem;margin:1rem 0 .3rem}h2{font-size:1.1rem;margin:1.8rem 0 .4rem}
+header b{margin-right:auto}a{color:var(--ac)}h1{font-size:1.5rem;margin:1rem 0 .3rem}h2{font-size:1.1rem;margin:1.8rem 0 .4rem}
 .sub{color:var(--mu);margin:0 0 1rem}.tab{overflow-x:auto}table{border-collapse:collapse;font-size:.85rem;width:100%}
 th,td{text-align:left;padding:.35rem .5rem;border-bottom:1px solid var(--li);vertical-align:top}th{color:var(--mu);font-weight:600}
 tbody tr:nth-child(even){background:var(--pa)}input[type=text],input[type=search]{font:inherit;padding:.25rem .4rem;border:1px solid var(--li);border-radius:5px;background:var(--bg);color:var(--fg);width:100%;min-width:6rem}
