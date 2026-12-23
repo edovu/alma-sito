@@ -25,7 +25,7 @@ body{margin:0;background:
   color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
 svg.ic{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(3vw,14px) 48px}
-header.top{position:relative;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#2a1c0f,#18110b);overflow:hidden}
+header.top{position:relative;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#2a1c0f,#18110b);overflow:visible;z-index:20}header.top .dunes{overflow:hidden}
 header.top .dunes{position:absolute;inset:auto 0 0 0;height:100%;width:100%;opacity:.55;pointer-events:none}
 .hd{position:relative;max-width:1240px;margin:0 auto;padding:22px max(3vw,14px);display:flex;gap:16px;align-items:center;flex-wrap:wrap}
 .crest{width:54px;height:54px;color:var(--gold)}
@@ -304,7 +304,11 @@ textarea.json{width:100%;min-height:120px;margin-top:10px;background:#120d08;col
 a.btn{text-decoration:none;color:inherit}
 .home{color:var(--muted);text-decoration:none;font:600 14px Barlow Condensed,sans-serif;letter-spacing:.04em;display:inline-flex;align-items:center;gap:6px;min-height:44px}
 .home:hover{color:var(--gold2)}
-.setname{flex-wrap:wrap}
+.setname{flex-wrap:wrap}@media(max-width:560px){.setname .txt{flex:1 1 100%;order:-1}.setname .home{order:-2}}
+.setname .btn{min-height:36px;padding:0 11px;font-size:14px;gap:6px}.setname .btn .ic{width:16px;height:16px}.setname .txt{min-height:36px}
+.menu{position:relative}.menu>summary{list-style:none}.menu>summary::-webkit-details-marker{display:none}.menu .car{font-size:11px;opacity:.75;margin-left:2px}
+.menu-l{position:absolute;top:calc(100% + 4px);left:0;z-index:30;min-width:250px;white-space:nowrap;background:var(--panel);border:1px solid var(--line2);border-radius:8px;padding:4px;box-shadow:0 10px 26px rgba(0,0,0,.55)}
+.menu-l a{display:flex;align-items:center;gap:8px;padding:9px 10px;border-radius:5px;color:var(--ink);text-decoration:none;font:600 14px Barlow Condensed,sans-serif;letter-spacing:.03em}.menu-l a:hover,.menu-l a:focus{background:var(--panel2);color:var(--gold2)}.menu-l .ic{width:16px;height:16px}
 textarea.txt{width:100%;resize:vertical;font:14px/1.4 ui-monospace,monospace}
 textarea.code{min-height:96px;word-break:break-all}
 .dlg-b .err{color:#ff8a6b;font-size:14px;margin:8px 0 0;min-height:1em}
@@ -390,13 +394,13 @@ textarea.code{min-height:96px;word-break:break-all}
     <div class="setname">
       <a class="home" href="/" title="Torna alla homepage">&#8592; Homepage</a>
       <input id="setName" class="txt" value="Il mio set" aria-label="Nome del gearset">
-      <a class="btn" id="importBtn" href="#inventario"><svg class="ic"><use href="#i-import"></use></svg>Il mio cacciatore</a>
-      <a class="btn" id="mtBtn" href="#talismani"><svg class="ic"><use href="#i-charm"></use></svg>I miei talismani</a>
+      <details class="menu" id="cacMenu"><summary class="btn" id="importBtn"><svg class="ic"><use href="#i-import"></use></svg>Il mio cacciatore<span class="car" aria-hidden="true">&#9662;</span></summary>
+        <div class="menu-l"><a href="#inventario"><svg class="ic"><use href="#i-import"></use></svg>Inventario e import dal bot</a><a id="mtBtn" href="#talismani"><svg class="ic"><use href="#i-charm"></use></svg>I miei talismani</a></div></details>
       <a class="btn" id="csBtn" href="#cerca"><svg class="ic"><use href="#i-filter"></use></svg>Cerca set</a>
       <a class="btn" id="scBtn" href="#scorte"><svg class="ic"><use href="#i-ore"></use></svg>Scorte</a>
       <button class="btn" id="expBtn" type="button"><svg class="ic"><use href="#i-copy"></use></svg>Esporta build</button>
       <button class="btn" id="impBuildBtn" type="button"><svg class="ic"><use href="#i-import"></use></svg>Importa build</button>
-      <a class="btn pri" id="bachecaBtn" href="#bacheca"><svg class="ic"><use href="#i-hit"></use></svg>Bacheca</a>
+      <a class="btn" id="bachecaBtn" href="#bacheca"><svg class="ic"><use href="#i-hit"></use></svg>Bacheca</a>
     </div>
   </div>
 </header>
@@ -455,6 +459,7 @@ textarea.code{min-height:96px;word-break:break-all}
       <h2 id="mth"><svg class="ic"><use href="#i-charm"></use></svg>I miei talismani<small id="mtN"></small></h2>
       <div class="ibar">
         <span class="note" style="margin:0;flex:1;min-width:220px">Aggiungi i talismani che hai trovato nei box: rarità, slot e abilità. Nella Forgia li scegli nel talismano, sotto <b>Il mio talismano</b>. Restano solo in questo browser.</span>
+        <a class="btn" href="#inventario">&#8592; Il mio cacciatore</a>
         <a class="btn" href="#">&#8592; Torna alla Forgia</a>
       </div>
       <div id="mtCorpo"></div>
@@ -468,6 +473,7 @@ textarea.code{min-height:96px;word-break:break-all}
         <button class="btn" id="iAggiorna" type="button" hidden>Aggiorna dal bot</button>
         <button class="btn" id="iApplica" type="button">Carica il mio equipaggiamento</button>
         <button class="btn" id="iDimentica" type="button">Dimentica i dati</button>
+        <a class="btn" href="#talismani"><svg class="ic"><use href="#i-charm"></use></svg>I miei talismani</a>
         <a class="btn" href="#" style="margin-left:auto">&#8592; Torna alla Forgia</a>
       </div>
       <div id="iCorpo"></div>
@@ -748,7 +754,7 @@ const RECIPES={
   t1:{osso:1},t2:{cristallo:2},t3:{cristallo:2,zanna:1}
 };
 /* ===== versione della pagina: se sul server ce n'è una più nuova, chiede di aggiornare ===== */
-const FORGIA_VER='2026.12.23-2026-57559c';
+const FORGIA_VER='2026.12.23-2033-05307a';
 (function(){
   const ok=!FORGIA_VER.startsWith('__')&&location.protocol.startsWith('http');
   document.addEventListener('DOMContentLoaded',()=>{const el=document.getElementById('verLbl');if(el)el.textContent=ok||!FORGIA_VER.startsWith('__')?'versione '+FORGIA_VER:''});
@@ -1785,6 +1791,8 @@ function vista(){
   if(b){if(!$('bCodice').value)$('bCodice').value=codiceBuild(),controllaCodice(true);caricaBacheca();window.scrollTo(0,0)}
 }
 window.addEventListener('hashchange',vista);
+/* menu Il mio cacciatore: si chiude scegliendo una voce o cliccando fuori */
+{const m=$('cacMenu');if(m){m.querySelectorAll('.menu-l a').forEach(x=>x.addEventListener('click',()=>m.open=false));document.addEventListener('click',e=>{if(m.open&&!m.contains(e.target))m.open=false})}}
 /* ===== collegamento al bot con il codice personale ===== */
 const CK='forgia-codice',API_G='/forgia/api/giocatore';
 const codice=()=>{try{return localStorage.getItem(CK)||''}catch(e){return ''}};
