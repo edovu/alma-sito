@@ -2,6 +2,17 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.12.3
+
+### Corno da caccia
+
+- Nuova **nota gialla** 🟡: con la bianca, tutta la squadra ha il **10%** di recuperare **1 stamina** a ogni attacco; con due gialle il **15%**
+- Gialla con rossa o blu vale come rossa o blu con la bianca
+- Nuova **nota viola** 🟣: solo dopo il primo recital, **10%** di probabilità; dà **+10** a ogni potenziamento attivo della squadra (anche la stamina)
+- **Spartito di difesa** diventa **Spartito della stamina**: rende più probabile la nota gialla (non più la bianca)
+- Il secondo recital fa **+10% di danno** per ogni nota diversa suonata nei 4 colpi (non potenzia più le melodie)
+- Danni: note **x1,3** (era 1,4), recital **x2** (era 2,2)
+
 ## Versione 0.12.2
 
 ### Raid al Villaggio

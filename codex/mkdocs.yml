@@ -61,9 +61,9 @@ markdown_extensions:
 extra:
   homepage: /
 extra_css:
-  - stile.css?v=3788bfdb
+  - stile.css?v=6d6c97eb
 extra_javascript:
-  - js/selettore.js?v=3788bfdb
+  - js/selettore.js?v=6d6c97eb
 nav:
   - Home: index.md
   - Guida:
@@ -404,7 +404,7 @@ nav:
               - "Maestro del Ko": abilita/maestro-del-ko.md
               - "Spartito d'affinità": abilita/spartito-d-affinita.md
               - "Spartito d'attacco": abilita/spartito-d-attacco.md
-              - "Spartito di difesa": abilita/spartito-di-difesa.md
+              - "Spartito della stamina": abilita/spartito-della-stamina.md
           - Combinata:
               - "Allenato": abilita/allenato.md
               - "Anormalità": abilita/anormalita.md

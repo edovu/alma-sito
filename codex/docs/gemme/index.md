@@ -91,7 +91,7 @@ Ci sono **662 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli 
 | Gemma Schivata critica III | [Schivata critica](../abilita/schivata-critica.md) | 3 | 300 | Gemma Schivata critica II ×1<br>Gioiello lapislazuli ×10<br>Nargacuga: Gemma ×161<br>Agnaktor: Gemma ×63 | 2.500.000 | 15.000 |
 | Gemma Spartito d'affinità | [Spartito d'affinità](../abilita/spartito-d-affinita.md) | 1 | 60 | Gioiello suiko ×3<br>Rathian: Scaglia ×17 | 20.200 | — |
 | Gemma Spartito d'attacco | [Spartito d'attacco](../abilita/spartito-d-attacco.md) | 1 | 60 | Gioiello suiko ×3<br>Rathian: Scaglia ×17 | 20.200 | — |
-| Gemma Spartito di difesa | [Spartito di difesa](../abilita/spartito-di-difesa.md) | 1 | 60 | Gioiello suiko ×3<br>Rathian: Scaglia ×17 | 20.200 | — |
+| Gemma Spartito della stamina | [Spartito della stamina](../abilita/spartito-della-stamina.md) | 1 | 60 | Gioiello suiko ×3<br>Rathian: Scaglia ×17 | 20.200 | — |
 | Gemma Status up I | [Status up](../abilita/status-up.md) | 1 | 60 | Gioiello suiko ×3<br>Gypceros: Pelle ×17 | 20.200 | 910 |
 | Gemma Status up II | [Status up](../abilita/status-up.md) | 2 | 200 | Gemma Status up I ×1<br>Gioiello scorrisangue ×8<br>Brachydios: Melma ×50<br>Yama Tsukami: Radice ×14 | 833.600 | 6.000 |
 | Gemma Status up III | [Status up](../abilita/status-up.md) | 3 | 300 | Gemma Status up II ×1<br>Gioiello lapislazuli ×10<br>Brachydios: Gemma ×161<br>Yama Tsukami: Gemma ×63 | 2.500.000 | 15.000 |
@@ -634,7 +634,7 @@ Ci sono **662 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli 
 | Occhio critico 2 · Medicina 2 | Elmo Yian Garuga, Spira Gypceros porpora |
 | Occhio critico 2 · Opportunista 2 | Elmo Lavasioth |
 | Occhio critico 2 · Punto debole 2 | Cotta Astalos, Schinieri Barioth |
-| Occhio critico 2 · Spartito di difesa 1 | Bracciali Re Shakalaka |
+| Occhio critico 2 · Spartito della stamina 1 | Bracciali Re Shakalaka |
 | Occhio critico 2 · Status up 2 | Schinieri Monoblos |
 | Occhio critico 3 | Cotta Grande Insetto Tuono, Elmo Velociprey |
 | Occhio critico 3 · Amicizia 2 | Schinieri Rathian rosa |

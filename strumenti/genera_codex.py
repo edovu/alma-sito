@@ -234,7 +234,7 @@ for _c, _n in list(classi.items()):
 CLASSE = {1: (1.6, 2.5, "cariche 1,6 / 1,8 / 2,0; supercarica 2,5 senza critico"),
           2: (1.2, 1.4, "1,2 / 1,2 / 1,4; critico di base ×1,45"),
           3: (1.5, 2.9, "totale per n colpi 1,5 / 2,0 / 2,4 / 2,7 / 2,9"),
-          4: (1.5, 2.0, "1,5 / 1,5 / 2,0"), 5: (1.4, 2.2, "note 1,4; recital 2,2 (due volte)"), 6: (1.2, 1.6, "1,2 / 1,2 / 1,6 / 1,2 / 1,2 / 1,6"),
+          4: (1.5, 2.0, "1,5 / 1,5 / 2,0"), 5: (1.3, 2.0, "note 1,3; recital 2 (due volte)"), 6: (1.2, 1.6, "1,2 / 1,2 / 1,6 / 1,2 / 1,2 / 1,6"),
           7: (1.54, 1.68, "1,54 ×3, poi 1,68 ×3"), 8: (1.5, 1.65, "+5% dal 4° colpo, +10% con tre estratti"), 9: (1.4, 3.0, "scarica 2,8; colpo finale dell'ascia 3"),
           10: (1.4, 2.24, "+60% al 3° colpo, +25% dal 4° al 6°"), 11: (1.5, 1.5, "spari che ignorano la difesa; esplosivo al 3° colpo"),
           12: (1.1, 1.1, "+0,1 per ogni stato sul mostro"), 13: (1.5, 2.25, "un colpo ogni 3 da ×1,1 a ×1,5 in più"),
@@ -487,7 +487,7 @@ DESC_CLASSE = {
     2: "Combo di tre colpi sempre più forti con oli che applicano stati; i critici fanno più danni che con le altre armi.",
     3: "Catene di colpi multipli che fanno sanguinare ed esplodere il mostro.",
     4: "Combo di colpi sempre più forti che mandano il mostro KO.",
-    5: "Due note e un recital, due volte: il recital è il colpo più forte e dà un buff a tutta la squadra (attacco, critico o difesa secondo le note); il secondo vale di più se hai suonato note diverse.",
+    5: "Due note e un recital, due volte: il recital è il colpo più forte e suona una melodia per tutta la squadra (attacco, affinità, difesa o recupero stamina secondo le note); il secondo fa più danno se hai suonato note diverse.",
     6: "Perfora la difesa del mostro e ne riduce i colpi; il critico avvelena.",
     7: "Due giri da tre colpi, il secondo più forte; il critico fa sanguinare.",
     8: "Danno alto a ogni colpo: tre colpi raccolgono gli estratti, tre li sfruttano; ogni colpo avvelena.",
@@ -699,30 +699,34 @@ COMBO = {
 - **Critico**: manda il mostro KO.
 - Il KO vale la **soglia di tolleranza**: dopo il primo, il mostro resiste ai colpi da KO finché non ne riceve 3, poi 6, 12… (vedi [stati](../guida/03-stati-e-danni.md)).
 - [Maestro del Ko](../abilita/maestro-del-ko.md) +15% di probabilità di KO, [Concentrazione](../abilita/concentrazione.md) +5%/+15% di danno, [Carica su](../abilita/carica-su.md) ×1,1 su ogni colpo.""",
- 5: """**Due note e un recital**, due volte: il recital dà un bonus a tutta la squadra.
+ 5: """**Due note e un recital**, due volte: il recital suona una **melodia** che vale per tutta la squadra fino alla fine del mostro (dalla 0.12.3).
 
 | Colpo | Danno | Effetto |
 |---|---|---|
-| 1, 2 | ×1,4 | una nota a caso: rossa, blu o bianca |
-| 3 – recital | ×2,2 | bonus per tutta la squadra fino alla fine del mostro |
-| 4, 5 | ×1,4 | di nuovo una nota a caso |
-| 6 – secondo recital | ×2,2 | bonus delle ultime due note, **+10% per ogni nota diversa** suonata nei 6 colpi (×1,1 / ×1,2 / ×1,3) |
+| 1, 2 | ×1,3 | una nota a caso: rossa 🔴, blu 🔵, bianca ⚪ o gialla 🟡 (25% ciascuna) |
+| 3 – recital | ×2 | melodia delle due note per tutta la squadra |
+| 4, 5 | ×1,3 | di nuovo una nota a caso; il 10% delle volte esce la nota viola 🟣 |
+| 6 – secondo recital | ×2 | melodia delle ultime due note; il colpo fa **+10% di danno per ogni nota diversa** suonata nei 4 colpi del ciclo (×1,1 … ×1,4) |
 
-| Note | Bonus di squadra |
+| Note | Melodia per la squadra |
 |---|---|
 | due rosse | attacco +15% |
 | due blu | affinità +15 |
-| rossa e bianca | attacco +10% |
-| blu e bianca | affinità +10 |
-| rossa e blu | attacco +10% e affinità +10 |
 | due bianche | difesa +10% |
+| due gialle | 15% di recuperare 1 stamina a ogni attacco |
+| rossa e bianca, rossa e gialla | attacco +10% |
+| blu e bianca, blu e gialla | affinità +10 |
+| gialla e bianca | 10% di recuperare 1 stamina a ogni attacco |
+| rossa e blu | attacco +10% e affinità +10 |
 
 - L'ordine delle note non conta.
-- I bonus **non si sommano**: per ogni tipo (attacco, affinità, difesa) resta il più forte fino alla fine del mostro; tipi diversi convivono.
+- Le melodie **non si sommano**: per ogni tipo (attacco, affinità, difesa, stamina) resta la più forte fino alla fine del mostro; tipi diversi convivono.
+- **Recupero stamina** (gialla): funziona come [Ripresa](../abilita/ripresa.md), mai oltre la stamina massima né oltre 6; vale in caccia e nella Guild War.
+- **Nota viola** 🟣: esce solo dopo il primo recital (colpi 4 e 5 e cicli successivi), con il 10% di probabilità. Quando esce dà **+10 a tutte le melodie attive** della squadra (anche il recupero stamina: dal 10% al 20%). Nella melodia non conta: viola e rossa valgono come una rossa sola.
 - **Critico**: manda il mostro KO (con la soglia di tolleranza, vedi [stati](../guida/03-stati-e-danni.md)).
-- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) +10% a ogni bonus (dalla 0.12.1; nella 0.12 +5%, prima lo raddoppiava): una nota da +10% a +20%, due uguali da +15% a +25%; con [Maestro del Ko](../abilita/maestro-del-ko.md) anche il recital manda il mostro KO.
+- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) +10 a ogni melodia (dalla 0.12.1); con [Maestro del Ko](../abilita/maestro-del-ko.md) anche il recital manda il mostro KO.
 - [Incoraggiare](../abilita/incoraggiare.md) ×1,2 / ×1,4 sul colpo del recital, +0,2 sul secondo recital.
-- Gli **spartiti** ([d'attacco](../abilita/spartito-d-attacco.md), [di difesa](../abilita/spartito-di-difesa.md), [d'affinità](../abilita/spartito-d-affinita.md)) rendono la loro nota più probabile: esce il 60% delle volte invece del 33%.""",
+- Gli **spartiti** ([d'attacco](../abilita/spartito-d-attacco.md) per la rossa, [della stamina](../abilita/spartito-della-stamina.md) per la gialla, dalla 0.12.3 al posto dello Spartito di difesa, [d'affinità](../abilita/spartito-d-affinita.md) per la blu) fanno pesare la loro nota **3 contro 1**: con uno spartito la sua nota esce il 50% delle volte invece del 25%, con due le due note il 37,5% e le altre il 12,5%.""",
  6: """Giro di **6 colpi** che passano la difesa del mostro.
 
 | Colpo | Danno | Difesa del mostro |
@@ -1139,8 +1143,8 @@ for a in abil:
               "- **Spadone** ×1,6 (carica 1);",
               "- **Spada lunga** ×1,54;",
               "- ×1,5: Doppie lame, Martello, Falcione, Lancia-fucile, Balestra pesante (senza colpo potenziato), Arco;",
-              "- ×1,4: Lama caricata, Spadascia, Corno;",
-              "- **Tonfa** ×1,3;",
+              "- ×1,4: Lama caricata, Spadascia;",
+              "- ×1,3: Tonfa, Corno;",
               "- ×1,2: Spada e scudo, Lancia (+30% se è il primo colpo sul mostro);",
               "- **Balestra leggera** ×1,1 (+0,1 per ogni stato sul mostro).", "",
               "Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×1,08–1,35."]

@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Corno: ogni bonus del recital +10% (0.12.1; 0.12 +5%, prima lo raddoppiava): una nota o rossa e blu da +10% a +20%, due note uguali da +15% a +25%.
+Corno: +10 a ogni melodia del recital (0.12.1; 0.12 +5%, prima la raddoppiava): attacco +10% → +20%, due rosse +15% → +25%, recupero stamina 10% → 20%.
 
 ## Dove si trova
 

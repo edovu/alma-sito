@@ -91,7 +91,7 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma fusa Occhio critico 2 · Attacco su 1 | 2 | 1 |  | 0 |
-| Gemma fusa Occhio critico 2 · Spartito di difesa 1 | 2 | 1 |  | 0 |
+| Gemma fusa Occhio critico 2 · Spartito della stamina 1 | 2 | 1 |  | 0 |
 | Gemma fusa Occhio critico 2 · Difesa su 2 | 2 | 1 |  | 0 |
 | Gemma fusa Occhio critico 2 · Attacco su 2 | 2 | 1 |  | 0 |
 | Gemma fusa Occhio critico 2 · Medicina 2 | 2 | 1 |  | 0 |

@@ -1,8 +1,8 @@
-# Spartito di difesa
+# Spartito della stamina
 
 <div class="infobox" markdown>
 
-<p class="infobox-titolo">Spartito di difesa</p>
+<p class="infobox-titolo">Spartito della stamina</p>
 
 | | |
 |---|---|
@@ -13,11 +13,11 @@
 
 </div>
 
-**Spartito di difesa** è un'abilità della categoria *Arma* (funzionano solo con alcune classi d'arma).
+**Spartito della stamina** è un'abilità della categoria *Arma* (funzionano solo con alcune classi d'arma).
 
 ## Effetto
 
-La nota bianca (difesa) esce il 60% delle volte invece del 33%; con due spartiti le due note circa 43% e la terza 14%.
+La nota gialla (recupero stamina) esce più spesso: pesa 3 contro 1 (50% invece del 25%; con due spartiti le due note 37,5% e le altre 12,5%).
 
 ## Dove si trova
 
@@ -32,7 +32,7 @@ La nota bianca (difesa) esce il 60% delle volte invece del 33%; con due spartiti
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Spartito di difesa | 1 | 60 | Gioiello suiko ×3<br>Rathian: Scaglia ×17 | 20.200 |
+| Gemma Spartito della stamina | 1 | 60 | Gioiello suiko ×3<br>Rathian: Scaglia ×17 | 20.200 |
 
 
 ## Vedi anche

@@ -1,6 +1,6 @@
-# Gemma Spartito di difesa
+# Gemma Spartito della stamina
 
-Gemma di **[Spartito di difesa](../abilita/spartito-di-difesa.md)** +1. Fascia: base.
+Gemma di **[Spartito della stamina](../abilita/spartito-della-stamina.md)** +1. Fascia: base.
 
 ## Dove si ottiene
 
@@ -9,7 +9,7 @@ Gemma di **[Spartito di difesa](../abilita/spartito-di-difesa.md)** +1. Fascia: 
 
 ## A cosa serve
 
-- Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Spartito di difesa](../abilita/spartito-di-difesa.md).
+- Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **1 punto** di [Spartito della stamina](../abilita/spartito-della-stamina.md).
 
 ## Mercato
 

@@ -1,6 +1,6 @@
 # Corno da caccia
 
-Arma contundente. Due note e un recital, due volte: il recital è il colpo più forte e dà un buff a tutta la squadra (attacco, critico o difesa secondo le note); il secondo vale di più se hai suonato note diverse.
+Arma contundente. Due note e un recital, due volte: il recital è il colpo più forte e suona una melodia per tutta la squadra (attacco, affinità, difesa o recupero stamina secondo le note); il secondo fa più danno se hai suonato note diverse.
 
 ## Come si calcola il danno
 
@@ -10,36 +10,40 @@ Arma contundente. Due note e un recital, due volte: il recital è il colpo più 
 4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,2** più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
 5. **− difesa del mostro** (le armi Tuono e Antico ne ignorano una parte: la *Perforazione*), poi i bonus finali (stati, veleno, essenze di squadra…).
 
-**Esempio:** al livello 100 (attacco 115) con **Corno da caccia Osso VI** (attacco ×1,772), il primo colpo della combo (×1,4) vale 115 × 1,772 × 1,4 ≈ **285**, prima di critico e difesa del mostro.
+**Esempio:** al livello 100 (attacco 115) con **Corno da caccia Osso VI** (attacco ×1,772), il primo colpo della combo (×1,3) vale 115 × 1,772 × 1,3 ≈ **265**, prima di critico e difesa del mostro.
 
 Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
 ## Combo
 
-**Due note e un recital**, due volte: il recital dà un bonus a tutta la squadra.
+**Due note e un recital**, due volte: il recital suona una **melodia** che vale per tutta la squadra fino alla fine del mostro (dalla 0.12.3).
 
 | Colpo | Danno | Effetto |
 |---|---|---|
-| 1, 2 | ×1,4 | una nota a caso: rossa, blu o bianca |
-| 3 – recital | ×2,2 | bonus per tutta la squadra fino alla fine del mostro |
-| 4, 5 | ×1,4 | di nuovo una nota a caso |
-| 6 – secondo recital | ×2,2 | bonus delle ultime due note, **+10% per ogni nota diversa** suonata nei 6 colpi (×1,1 / ×1,2 / ×1,3) |
+| 1, 2 | ×1,3 | una nota a caso: rossa 🔴, blu 🔵, bianca ⚪ o gialla 🟡 (25% ciascuna) |
+| 3 – recital | ×2 | melodia delle due note per tutta la squadra |
+| 4, 5 | ×1,3 | di nuovo una nota a caso; il 10% delle volte esce la nota viola 🟣 |
+| 6 – secondo recital | ×2 | melodia delle ultime due note; il colpo fa **+10% di danno per ogni nota diversa** suonata nei 4 colpi del ciclo (×1,1 … ×1,4) |
 
-| Note | Bonus di squadra |
+| Note | Melodia per la squadra |
 |---|---|
 | due rosse | attacco +15% |
 | due blu | affinità +15 |
-| rossa e bianca | attacco +10% |
-| blu e bianca | affinità +10 |
-| rossa e blu | attacco +10% e affinità +10 |
 | due bianche | difesa +10% |
+| due gialle | 15% di recuperare 1 stamina a ogni attacco |
+| rossa e bianca, rossa e gialla | attacco +10% |
+| blu e bianca, blu e gialla | affinità +10 |
+| gialla e bianca | 10% di recuperare 1 stamina a ogni attacco |
+| rossa e blu | attacco +10% e affinità +10 |
 
 - L'ordine delle note non conta.
-- I bonus **non si sommano**: per ogni tipo (attacco, affinità, difesa) resta il più forte fino alla fine del mostro; tipi diversi convivono.
+- Le melodie **non si sommano**: per ogni tipo (attacco, affinità, difesa, stamina) resta la più forte fino alla fine del mostro; tipi diversi convivono.
+- **Recupero stamina** (gialla): funziona come [Ripresa](../abilita/ripresa.md), mai oltre la stamina massima né oltre 6; vale in caccia e nella Guild War.
+- **Nota viola** 🟣: esce solo dopo il primo recital (colpi 4 e 5 e cicli successivi), con il 10% di probabilità. Quando esce dà **+10 a tutte le melodie attive** della squadra (anche il recupero stamina: dal 10% al 20%). Nella melodia non conta: viola e rossa valgono come una rossa sola.
 - **Critico**: manda il mostro KO (con la soglia di tolleranza, vedi [stati](../guida/03-stati-e-danni.md)).
-- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) +10% a ogni bonus (dalla 0.12.1; nella 0.12 +5%, prima lo raddoppiava): una nota da +10% a +20%, due uguali da +15% a +25%; con [Maestro del Ko](../abilita/maestro-del-ko.md) anche il recital manda il mostro KO.
+- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) +10 a ogni melodia (dalla 0.12.1); con [Maestro del Ko](../abilita/maestro-del-ko.md) anche il recital manda il mostro KO.
 - [Incoraggiare](../abilita/incoraggiare.md) ×1,2 / ×1,4 sul colpo del recital, +0,2 sul secondo recital.
-- Gli **spartiti** ([d'attacco](../abilita/spartito-d-attacco.md), [di difesa](../abilita/spartito-di-difesa.md), [d'affinità](../abilita/spartito-d-affinita.md)) rendono la loro nota più probabile: esce il 60% delle volte invece del 33%.
+- Gli **spartiti** ([d'attacco](../abilita/spartito-d-attacco.md) per la rossa, [della stamina](../abilita/spartito-della-stamina.md) per la gialla, dalla 0.12.3 al posto dello Spartito di difesa, [d'affinità](../abilita/spartito-d-affinita.md) per la blu) fanno pesare la loro nota **3 contro 1**: con uno spartito la sua nota esce il 50% delle volte invece del 25%, con due le due note il 37,5% e le altre il 12,5%.
 
 ## Armi
 

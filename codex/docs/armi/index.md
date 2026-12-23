@@ -10,7 +10,7 @@ Ci sono **15 classi d'arma**, ognuna con la sua combo. Ogni classe ha **10 rami*
 | [Spada e scudo](spada-e-scudo.md) | da taglio | Combo di tre colpi sempre più forti con oli che applicano stati; i critici fanno più danni che con le altre armi. |
 | [Duals (Doppie lame)](duals.md) | da taglio | Catene di colpi multipli che fanno sanguinare ed esplodere il mostro. |
 | [Martello](martello.md) | contundente | Combo di colpi sempre più forti che mandano il mostro KO. |
-| [Corno da caccia](corno-da-caccia.md) | contundente | Due note e un recital, due volte: il recital è il colpo più forte e dà un buff a tutta la squadra (attacco, critico o difesa secondo le note); il secondo vale di più se hai suonato note diverse. |
+| [Corno da caccia](corno-da-caccia.md) | contundente | Due note e un recital, due volte: il recital è il colpo più forte e suona una melodia per tutta la squadra (attacco, affinità, difesa o recupero stamina secondo le note); il secondo fa più danno se hai suonato note diverse. |
 | [Lancia](lancia.md) | da taglio | Perfora la difesa del mostro e ne riduce i colpi; il critico avvelena. |
 | [Spada lunga](spada-lunga.md) | da taglio | Due giri da tre colpi, il secondo più forte; il critico fa sanguinare. |
 | [Falcione](falcione.md) | da taglio | Danno alto a ogni colpo: tre colpi raccolgono gli estratti, tre li sfruttano; ogni colpo avvelena. |

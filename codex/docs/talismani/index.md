@@ -93,7 +93,7 @@ Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità
 | [Spaccamostri](../abilita/spaccamostri.md) | media | 3 |
 | [Spartito d'affinità](../abilita/spartito-d-affinita.md) | base | 1 |
 | [Spartito d'attacco](../abilita/spartito-d-attacco.md) | base | 1 |
-| [Spartito di difesa](../abilita/spartito-di-difesa.md) | base | 1 |
+| [Spartito della stamina](../abilita/spartito-della-stamina.md) | base | 1 |
 | [Stamina su](../abilita/stamina-su.md) | alta | 3 |
 | [Status up](../abilita/status-up.md) | base | 3 |
 | [Tenacia](../abilita/tenacia.md) | media | 1 |

@@ -17,7 +17,7 @@
 
 ## Effetto
 
-La nota blu (critico) esce il 60% delle volte invece del 33%; con due spartiti le due note circa 43% e la terza 14%.
+La nota blu (affinità) esce più spesso: pesa 3 contro 1 (50% invece del 25%; con due spartiti le due note 37,5% e le altre 12,5%).
 
 ## Dove si trova
 
