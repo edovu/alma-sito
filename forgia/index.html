@@ -115,7 +115,7 @@ input,button{font:inherit;color:inherit}
 .mcard ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
 .mcard li{display:grid;grid-template-columns:16px minmax(0,1fr) auto;gap:6px;align-items:center;font-size:13px;color:var(--muted);padding:3px 4px;border-radius:5px}
 .mcard li .ic{width:15px;height:15px;color:var(--sand)}
-.mcard li span,.mcard li a.mwiki{min-width:0;overflow-wrap:anywhere}.mcard li a.mwiki{color:inherit;text-decoration:none;border-bottom:1px dotted currentColor}.mcard li a.mwiki:hover{color:var(--sand)}.mcard li b{color:var(--ink);font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.mcard li span,.mcard li a.mwiki{min-width:0;overflow-wrap:anywhere}.mcard li a.mwiki{color:inherit;text-decoration:none;border-bottom:1px dotted currentColor}.mcard li a.mwiki:hover{color:var(--sand)}a.mwiki{color:inherit;text-decoration:none;border-bottom:1px dotted currentColor}a.mwiki:hover{color:var(--sand)}.mcard li b{color:var(--ink);font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
 .mcard li.okm b{color:#9be08a}.mcard li.ko{background:#e553391a}.mcard li.ko b{color:#ff8a6b}
 .mcard .mnote{font-size:12px;color:var(--dim);margin:8px 0 0}.mcard .mnote a{color:var(--gold2)}
 .fcard>summary{list-style:none;cursor:pointer;font:700 15px Cinzel,serif;letter-spacing:.06em;padding:14px 16px;display:flex;align-items:center;gap:10px;color:var(--sand)}
@@ -734,7 +734,7 @@ const RECIPES={
   t1:{osso:1},t2:{cristallo:2},t3:{cristallo:2,zanna:1}
 };
 /* ===== versione della pagina: se sul server ce n'è una più nuova, chiede di aggiornare ===== */
-const FORGIA_VER='2026.12.23-1739-b21986';
+const FORGIA_VER='2026.12.23-1742-4ee1f1';
 (function(){
   const ok=!FORGIA_VER.startsWith('__')&&location.protocol.startsWith('http');
   document.addEventListener('DOMContentLoaded',()=>{const el=document.getElementById('verLbl');if(el)el.textContent=ok||!FORGIA_VER.startsWith('__')?'versione '+FORGIA_VER:''});
@@ -1013,6 +1013,7 @@ function ownGemme(g){
   for(const k in g.gemme_incastonate)for(const x of g.gemme_incastonate[k])inc['g'+x]=(inc['g'+x]||0)+1;
   return (k,id)=>(g.gemme[id.slice(1)]||0)+(inc[id]||0);
 }
+const matA=(m,txt)=>{const mm=MATS[m];txt=txt==null?(mm?mm[0]:'Oggetto '+m):txt;return mm&&mm[2]?`<a class="mwiki" href="/wiki/oggetti/${mm[2]}/" target="_blank" rel="noopener" title="Apri nel Codex">${txt}</a>`:txt};  /* nome del materiale con link al Codex */
 const fmtC=x=>x>=1e6?(x/1e6).toLocaleString('it-IT',{maximumFractionDigits:2})+' mln':fmtN(x);   /* numeri grandi accorciati */
 function materialiTotali(){
   const box=$('mTot');if(!box)return;
@@ -1060,12 +1061,12 @@ function tabellaGemme(){
     const sub=!passi.length?(g?'ce le hai già':''):passi.map(p=>p.n+' × '+escHtml(p.it.name.replace('Gemma ',''))).join(' → ');
     righe+=`<tr class="gh"><td colspan="${g?3:2}">${escHtml(it.name)} × ${n}${g?` <span class="d">· ne hai ${ha}</span>`:''}${sub?` <span class="d">· da creare: ${sub}</span>`:''}</td></tr>`;
     for(const m in tot){TOT[m]=(TOT[m]||0)+tot[m];const mm=MATS[m]||['Oggetto '+m,'i-hide'],have=g?haveMat(g,m):0;
-      righe+=`<tr><td><svg class="ic"><use href="#${mm[1]}"/></svg>${mm[0]}</td><td class="n">${fmtN(tot[m])}</td>${g?`<td class="n ${have>=tot[m]?'okm':'ko'}">${fmtN(have)}</td>`:''}</tr>`}
+      righe+=`<tr><td><svg class="ic"><use href="#${mm[1]}"/></svg>${matA(m)}</td><td class="n">${fmtN(tot[m])}</td>${g?`<td class="n ${have>=tot[m]?'okm':'ko'}">${fmtN(have)}</td>`:''}</tr>`}
   }
   if(ids.length>1&&Object.keys(TOT).length){
     righe+=`<tr class="gh"><td colspan="${g?3:2}">Totale di tutte le gemme</td></tr>`;
     for(const m in TOT){const mm=MATS[m]||['Oggetto '+m,'i-hide'],have=g?haveMat(g,m):0;
-      righe+=`<tr class="tt"><td><svg class="ic"><use href="#${mm[1]}"/></svg>${mm[0]}</td><td class="n">${fmtN(TOT[m])}</td>${g?`<td class="n ${have>=TOT[m]?'okm':'ko'}">${fmtN(have)}</td>`:''}</tr>`}
+      righe+=`<tr class="tt"><td><svg class="ic"><use href="#${mm[1]}"/></svg>${matA(m)}</td><td class="n">${fmtN(TOT[m])}</td>${g?`<td class="n ${have>=TOT[m]?'okm':'ko'}">${fmtN(have)}</td>`:''}</tr>`}
   }
   box.innerHTML=`<h3>Materiali delle gemme</h3><p class="hint">${g?'Conti fatti su quello che hai (in borsa e già incastonate): per ogni gemma, i materiali delle gemme da creare e dei gradi prima che ti mancano.':'Conti da zero: per ogni gemma anche i gradi prima (per una III servono la I e la II). Con <a href="#inventario">Il mio cacciatore</a> i conti partono da quello che hai.'}</p>
     <div class="wrap"><table><thead><tr><th>Materiale</th><th style="text-align:right">Servono</th>${g?'<th style="text-align:right">Ne hai</th>':''}</tr></thead><tbody>${righe}</tbody></table></div>`;
@@ -1462,7 +1463,7 @@ function mostraScorte(){
       for(const o of ob){const q=pct(o.tot);if(q!=null)h+=`<div class="sc-obr"><span>${escHtml(o.nome)}</span><div class="sc-bar"><i style="width:${q}%"></i></div><span>${q}%</span></div>`}}
     else h+=`<p class="note" style="margin:0">${ob.map(o=>escHtml(o.nome)).join(' · ')}. Importa <a href="#inventario">il tuo cacciatore</a> per vedere quanto hai già e cosa ti manca.</p>`;
     h+='<ul class="sc-mats">'+ms.map(m=>{const mm=MATS[m]||['Oggetto '+m,'i-hide'];
-      return `<li class="${g?(manca(m)?'ko':'okm'):''}"><svg class="ic"><use href="#${mm[1]}"/></svg><span>${mm[0]}</span><b>${g?fmtC(haveMat(g,m))+' / '+fmtC(tot[m]):fmtC(tot[m])}</b></li>`}).join('')+'</ul>';
+      return `<li class="${g?(manca(m)?'ko':'okm'):''}"><svg class="ic"><use href="#${mm[1]}"/></svg><span>${matA(m)}</span><b>${g?fmtC(haveMat(g,m))+' / '+fmtC(tot[m]):fmtC(tot[m])}</b></li>`}).join('')+'</ul>';
   }
   h+='</div>';
   /* dove farmare: le fonti dei materiali che mancano, ordinate per quanti ne coprono */
@@ -1476,7 +1477,7 @@ function mostraScorte(){
     else{
       h+=`<p class="hint">Prima i posti che danno <b>più materiali diversi</b> tra quelli che ${g?'ti mancano':'servono'}. Le probabilità di ogni mostro sono nella sua pagina del Codex.</p><div class="sc-fonti">`;
       const vis=SC.tutte?L:L.slice(0,12);
-      for(const F of vis)h+=`<div class="sc-f"><h4><a href="${F.url}" target="_blank" rel="noopener">${escHtml(F.tit)}</a></h4><div class="d">${escHtml(F.d)}</div><ul>${F.mats.map(x=>`<li><span>${escHtml((MATS[x.m]||[x.m])[0])}${x.rar?' <span class="note" style="margin:0">('+escHtml(x.rar)+')</span>':''}</span><b${g?'':' class="tutto"'}>${g?'mancano ':''}${fmtC(x.q)}</b></li>`).join('')}</ul></div>`;
+      for(const F of vis)h+=`<div class="sc-f"><h4><a href="${F.url}" target="_blank" rel="noopener">${escHtml(F.tit)}</a></h4><div class="d">${escHtml(F.d)}</div><ul>${F.mats.map(x=>`<li><span>${matA(x.m,escHtml((MATS[x.m]||[x.m])[0]))}${x.rar?' <span class="note" style="margin:0">('+escHtml(x.rar)+')</span>':''}</span><b${g?'':' class="tutto"'}>${g?'mancano ':''}${fmtC(x.q)}</b></li>`).join('')}</ul></div>`;
       h+='</div>';
       if(L.length>12)h+=`<button class="btn" type="button" id="scTutte" style="margin-top:10px">${SC.tutte?'Mostra solo le prime 12':'Mostra tutte le '+L.length+' fonti'}</button>`;
     }
