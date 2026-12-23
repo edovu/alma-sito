@@ -326,7 +326,7 @@ s = ["# Spedizioni", "",
      "- Il Palico può avere un equipaggiamento suo, dal **Miaosmith**: vedi [sotto](#miaosmith).", "",
      "## Box di gilda", "",
      "Si aprono con `/apri box` o con il bottone 🎁 **Box di gilda** della Bacheca. Ogni box dà **2 ticket mostri** del suo gruppo (il leggendario **3**), "
-     "**2 oggetti comuni e 1 non comune** a caso tra quelli delle spedizioni dove si trova, e a volte un [talismano casuale](../talismani/index.md#dai-box-di-gilda). "
+     "**2 oggetti comuni e 1 non comune** a caso tra quelli delle spedizioni dove si trova (dalla 0.12.1 solo dei luoghi che hai già sbloccato con il tuo livello), e a volte un [talismano casuale](../talismani/index.md#dai-box-di-gilda). "
      "I box non si vendono.", "",
      "Anche chi colpisce un mostro della caccia che viene ucciso (non dalle missioni) può trovare un box, in base al **proprio livello**: "
      "si tira per ogni box che il tuo Palico può già trovare, uno per uno. Il più alto sbloccato esce all'**1%**, quello prima al **2%**, gli altri al **3%**.", "",
@@ -730,7 +730,7 @@ COMBO = {
 
 - **Sorpresa**: il primo colpo in assoluto che il mostro riceve fa +30% di danno (non cambia la difesa).
 - **Critico**: ignora un altro **20%** della difesa che resta e **avvelena** (dalla 0.12; prima 30% senza veleno).
-- La difesa del mostro non scende mai sotto zero: con [Attacco perforante](../abilita/attacco-perforante.md) al livello 3 o più il 1° colpo può ignorarla del tutto.
+- La difesa del mostro non scende mai sotto zero: con [Attacco perforante](../abilita/attacco-perforante.md) al livello 3 o più (−20 punti sulla quota che conta) il 1° colpo può ignorarla del tutto.
 - Finché usi la Lancia, i contrattacchi del mostro fanno il 7% di danni in meno.""",
  7: """**Due giri da 3 colpi**, ognuno ×1,4: il primo giro **+10%**, il secondo **+20%** (dalla 0.12).
 
@@ -1124,9 +1124,9 @@ for a in abil:
         p += ["", f"!!! warning \"Attenzione\"", f"    {a['malus'][0].upper()}{a['malus'][1:]}."]
     if a["id"] == 81:
         p += ["", "## Esempi e consigli", "",
-              "Il colpo vale **(1 + 0,5 × stamina consumata) × il valore dell'abilità** (dalla 0.12; prima 1 + 0,35 × stamina e ×0,6 / 0,7 / 0,9):", "",
+              "Il colpo vale **(1 + 0,4 × stamina consumata) × il valore dell'abilità** (dalla 0.12.1; nella 0.12 era 1 + 0,5 × stamina, prima 1 + 0,35 × stamina e ×0,6 / 0,7 / 0,9):", "",
               table(["Stamina consumata", "Livello 1 (×0,8)", "Livello 2 (×0,9)", "Livello 3 (×1)"],
-                    [(st, *("×" + f"{(1 + 0.5 * st) * v:.2f}".rstrip("0").rstrip(".").replace(".", ",") for v in (0.8, 0.9, 1.0))) for st in (1, 3, 4, 5, 6)]), "",
+                    [(st, *("×" + f"{(1 + 0.4 * st) * v:.2f}".rstrip("0").rstrip(".").replace(".", ",") for v in (0.8, 0.9, 1.0))) for st in (1, 3, 4, 5, 6)]), "",
               "Con Tutto per tutto ogni attacco usa **tutta la stamina** (da 3 a 6), che torna piena al mostro successivo: si fa quindi **un solo colpo per mostro**, "
               "ed è sempre il **primo colpo della combo** dell'arma. Conviene un'arma con un primo colpo forte "
               "(vedi le [combo delle armi](../armi/index.md)):", "",
@@ -1137,7 +1137,7 @@ for a in abil:
               "- ×1,3: Spadone, Lama caricata, Lancia-fucile;",
               "- ×1,2: Spada e scudo, Balestra leggera, Arco;",
               "- **Balestra pesante** ×1,15 (senza colpo potenziato).", "",
-              "Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×1,2–1,5."]
+              "Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×1,12–1,4."]
     p += ["", "## Dove si trova", ""]
     trovato = False
     if ESS_SET.get(i):
@@ -1886,6 +1886,7 @@ s = ["# Villaggio", "",
      "- Il bottone **Difendi** dà un colpo a testa per raid: il danno è il tuo livello diviso 50 (minimo 1) più il livello del [Fabbro](fabbro.md).",
      "- La vita del mostro è **5 volte** quella di base del [Capo](capo.md), **+10% ogni 2 livelli** del Capo; il raid dura **2 ore** (dalla 0.12; prima 1 ora più 20 minuti per livello delle Barriere, ogni 5-8 ore).",
      "- La [Balista](balista.md) colpisce il mostro da sola ogni ora. Il messaggio del raid resta nel canale, con il risultato, fino al raid successivo.",
+     "- Il bottone **Segnala** (dalla 0.12.1, una volta per raid) chiama i cacciatori a difendere il villaggio.",
      "- Se il mostro non viene sconfitto in tempo: **15%** che se ne vada senza danni; altrimenti, se c'è un'[esca](esca.md) pronta, la distrugge; "
      "altrimenti un edificio a caso di livello 2 o più perde un livello."]
 write("villaggio/index.md", "\n".join(s))

@@ -2,6 +2,35 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.12.1
+
+### Gruppi di Caccia
+
+- L'invito arriva al giocatore: viene **taggato** in alma-village e riceve un messaggio privato con **Accetta** / **Rifiuta** (dal bottone *Vedi l'invito* o alla prima apertura di un menu)
+- Gli inviti durano **24 ore** (prima 48); nel menu Gruppo si possono anche **rifiutare**
+
+### Villaggio
+
+- **Raid**: bottone **Segnala** per chiamare i cacciatori (una volta per raid)
+- Il **Manichino** si sposta nella bacheca di **alma-village**
+
+### Abilità
+
+- **Conversione critica**: senza critici non scattano più nemmeno gli effetti del critico delle armi (KO, cariche, oli, status...)
+- **Tutto per tutto**: danno x (1 + **0,4** x stamina usata), prima 0,5
+
+### Box di gilda
+
+- Gli oggetti di spedizione nei box vengono solo dai luoghi **già sbloccati** dal tuo livello: niente più pietre di livello molto più alto
+
+### Profilo
+
+- Il **Gruppo di Caccia** (col ruolo di capo o vice) compare sotto il nome
+
+### Miaosmith
+
+- Simboli diversi: 🟢 indossato · 🔵 creato
+
 ## Versione 0.12 (parte 2)
 
 ### Caccia

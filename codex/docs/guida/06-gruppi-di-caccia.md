@@ -4,10 +4,10 @@ Dalla **0.12** i cacciatori possono unirsi in **Gruppi di Caccia** da 4. Il grup
 
 ## Il gruppo
 
-- Si apre dal bottone **Gruppo** della bacheca di **alma-village**.
+- Si apre dal bottone **Gruppo** della bacheca di **alma-village**. Il gruppo (con il ruolo di capo o vice) compare nel **profilo**, sotto il nome.
 - Si crea dal **livello 100** pagando **250.000 zenny**; al massimo **4 membri**.
 - Un gruppo alla volta: chi esce aspetta **24 ore** prima di entrare in un altro.
-- Il **capo** sceglie un **vice**; capo e vice invitano (gli inviti scadono dopo **48 ore**). Il capo cambia nome, sigla (3-4 lettere), emblema, colore, motto, livello minimo e l'avviso "cerchiamo membri".
+- Il **capo** sceglie un **vice**; capo e vice invitano: dalla 0.12.1 l'invitato viene **taggato** in alma-village e, dal bottone *Vedi l'invito* (o alla prima apertura di un menu), riceve un messaggio privato con **Accetta** / **Rifiuta**. Gli inviti scadono dopo **24 ore** e si possono rifiutare anche dal menu Gruppo. Il capo cambia nome, sigla (3-4 lettere), emblema, colore, motto, livello minimo e l'avviso "cerchiamo membri".
 - Se il capo esce, comanda il membro più anziano; un gruppo vuoto si scioglie.
 
 ## Taverna

@@ -19,11 +19,11 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | le riduzioni di difesa del mostro fatte dalla tua arma (Lancia, fatica e ryuki inflitti da te) sono più forti di 0,05 |
-| 2 | le riduzioni di difesa del mostro fatte dalla tua arma (Lancia, fatica e ryuki inflitti da te) sono più forti di 0,1 |
-| 3 | le riduzioni di difesa del mostro fatte dalla tua arma (Lancia, fatica e ryuki inflitti da te) sono più forti di 0,2 |
-| 4 *(con essenza)* | le riduzioni di difesa del mostro fatte dalla tua arma (Lancia, fatica e ryuki inflitti da te) sono più forti di 0,25 |
-| 5 *(con essenza)* | le riduzioni di difesa del mostro fatte dalla tua arma (Lancia, fatica e ryuki inflitti da te) sono più forti di 0,3 |
+| 1 | Gli attacchi che ignorano la difesa (Lancia) e quelli che abbassano le difese del nemico (Fatica e Ryuki, inflitti da te) sono più forti di 5% |
+| 2 | Gli attacchi che ignorano la difesa (Lancia) e quelli che abbassano le difese del nemico (Fatica e Ryuki, inflitti da te) sono più forti di 10% |
+| 3 | Gli attacchi che ignorano la difesa (Lancia) e quelli che abbassano le difese del nemico (Fatica e Ryuki, inflitti da te) sono più forti di 20% |
+| 4 *(con essenza)* | Gli attacchi che ignorano la difesa (Lancia) e quelli che abbassano le difese del nemico (Fatica e Ryuki, inflitti da te) sono più forti di 25% |
+| 5 *(con essenza)* | Gli attacchi che ignorano la difesa (Lancia) e quelli che abbassano le difese del nemico (Fatica e Ryuki, inflitti da te) sono più forti di 30% |
 
 ## Dove si trova
 

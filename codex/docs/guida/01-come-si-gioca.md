@@ -7,8 +7,8 @@ Ogni cacciatore sale di livello, crea armi e armature, manda il suo Palico in sp
 
 Ci sono due bacheche fisse, con bottoni che aprono gli stessi menu dei [comandi](02-comandi.md) (dalla 0.12 divise così):
 
-- nel canale della caccia, la **Bacheca della Gilda**: 🧰 **Set**, **Spedizione**, **Posta una missione**, 🎁 **Box di gilda** e **Manichino**, le cose che servono durante la caccia;
-- nel canale **alma-village**: **Fabbro**, **Market**, **Spedizione**, 🎁 **Box di gilda**, 📋 **Codice build**, 🧰 **Set**, **Villaggio**, **Profilo**, **Miaosmith** (l'equipaggiamento del Palico, vedi [Spedizioni](../spedizioni/index.md#miaosmith)) e **Gruppo** (i [Gruppi di Caccia](06-gruppi-di-caccia.md)). Lì ci sono anche i **raid** e una copia della Cassetta delle lettere; il canale non viene mai ripulito.
+- nel canale della caccia, la **Bacheca della Gilda**: 🧰 **Set**, **Spedizione**, **Posta una missione** e 🎁 **Box di gilda**, le cose che servono durante la caccia;
+- nel canale **alma-village**: **Fabbro**, **Market**, **Spedizione**, 🎁 **Box di gilda**, 📋 **Codice build**, 🧰 **Set**, **Villaggio**, **Profilo**, **Miaosmith** (l'equipaggiamento del Palico, vedi [Spedizioni](../spedizioni/index.md#miaosmith)), **Gruppo** (i [Gruppi di Caccia](06-gruppi-di-caccia.md)) e, dalla 0.12.1, **Manichino**. Lì ci sono anche i **raid** e una copia della Cassetta delle lettere; il canale non viene mai ripulito.
 
 - **Codice build**: incolla il codice **FG1** di una build fatta nella [Forgia di Gemma](/forgia/) (o usa `/build`). Per ogni pezzo Alma te lo fa indossare se lo hai; se no lo **migliora** dall'oggetto precedente che possiedi o lo **crea** al Fabbro se è un oggetto base (gemme comprese). I talismani casuali devono essere già tuoi. Se anche una sola cosa non si può avere, **non cambia niente**. Un pezzo vuoto nel codice lascia quello che indossi; il livello del codice non conta.
 - **Set**: salva l'equipaggiamento che indossi in uno di **10 set** e richiamalo quando vuoi (anche con `/set`). Caricando un set, un pezzo che non hai più resta quello che indossi.

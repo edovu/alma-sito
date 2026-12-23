@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Niente critici; danni ×(1 + affinità totale / 100), anche oltre 100.
+Niente critici, e quindi nemmeno gli effetti del critico delle armi (KO, cariche, oli, status…; 0.12.1); danni ×(1 + affinità totale / 100), anche oltre 100.
 
 ## Dove si trova
 
