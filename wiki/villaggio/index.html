@@ -45,7 +45,7 @@
       
     
     
-      <link rel="stylesheet" href="../stile.css?v=ac06c800">
+      <link rel="stylesheet" href="../stile.css?v=3788bfdb">
     
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -13139,7 +13139,7 @@
 </tr>
 <tr>
 <td><a href="balista/">Balista</a></td>
-<td>colpisce da sola il mostro del raid ogni ora</td>
+<td>colpisce da sola il mostro del raid: 4 colpi, uno ogni 30 minuti</td>
 </tr>
 <tr>
 <td><a href="miniera/">Miniera</a></td>
@@ -13184,9 +13184,9 @@
 <h2 id="raid">Raid<a class="headerlink" href="#raid" title="Permanent link">&para;</a></h2>
 <p>Con il Capo almeno al livello 1, ogni tanto un mostro <strong>attacca il villaggio</strong> nel canale <strong>alma-village</strong>: tra le <strong>7 e le 23</strong> (l'ultimo parte alle 21), da <strong>3 a 6 ore</strong> dopo la fine del raid precedente, e solo se qualcuno ha attaccato o fatto una ricerca negli ultimi 15 minuti. Se la pausa finisce di notte, il raid parte la mattina, dopo il primo mostro ucciso.</p>
 <ul>
-<li>Il bottone <strong>Difendi</strong> dà un colpo a testa per raid: il danno è il tuo livello diviso 50 (minimo 1) più il livello del <a href="fabbro/">Fabbro</a>.</li>
+<li>Il bottone <strong>Difendi</strong> dà un colpo a testa per raid: il danno è <strong>1 ogni 25 livelli</strong> (minimo 1, 20 al livello 500) più <strong>3 per livello</strong> del <a href="fabbro/">Fabbro</a> (dalla 0.12.2; prima 1 ogni 50 livelli più 1 per livello).</li>
 <li>La vita del mostro è <strong>5 volte</strong> quella di base del <a href="capo/">Capo</a>, <strong>+10% ogni 2 livelli</strong> del Capo; il raid dura <strong>2 ore</strong> (dalla 0.12; prima 1 ora più 20 minuti per livello delle Barriere, ogni 5-8 ore).</li>
-<li>La <a href="balista/">Balista</a> colpisce il mostro da sola ogni ora. Il messaggio del raid resta nel canale, con il risultato, fino al raid successivo.</li>
+<li>La <a href="balista/">Balista</a> colpisce il mostro da sola appena compare e poi ogni 30 minuti (4 colpi). Il messaggio del raid resta nel canale, con il risultato, fino al raid successivo.</li>
 <li>Il bottone <strong>Segnala</strong> (dalla 0.12.1, una volta per raid) chiama i cacciatori a difendere il villaggio.</li>
 <li>Se il mostro non viene sconfitto in tempo: <strong>15%</strong> che se ne vada senza danni; altrimenti, se c'è un'<a href="esca/">esca</a> pronta, la distrugge; altrimenti un edificio a caso di livello 2 o più perde un livello.</li>
 </ul>
@@ -13293,7 +13293,7 @@
     
       <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
-        <script src="../js/selettore.js?v=ac06c800"></script>
+        <script src="../js/selettore.js?v=3788bfdb"></script>
       
     
   </body>
