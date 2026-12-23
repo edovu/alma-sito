@@ -1,6 +1,6 @@
 # Gemme
 
-Le 661 gemme, per abilità. Regole e fasce nella pagina [Gemme](../gemme/index.md).
+Le 662 gemme, per abilità. Regole e fasce nella pagina [Gemme](../gemme/index.md).
 
 | Abilità | Gemme | Livello richiesto |
 |---|---|---|
@@ -88,7 +88,7 @@ Le 661 gemme, per abilità. Regole e fasce nella pagina [Gemme](../gemme/index.m
 | [Spartito d'affinità](../abilita/spartito-d-affinita.md) | [Gemma Spartito d'affinità](gemma-spartito-d-affinita.md) | 60 |
 | [Spartito d'attacco](../abilita/spartito-d-attacco.md) | [Gemma Spartito d'attacco](gemma-spartito-d-attacco.md) | 60 |
 | [Spartito di difesa](../abilita/spartito-di-difesa.md) | [Gemma Spartito di difesa](gemma-spartito-di-difesa.md) | 60 |
-| [Stamina su](../abilita/stamina-su.md) | [Gemma Stamina su I](gemma-stamina-su-i.md), [Gemma Stamina su II](gemma-stamina-su-ii.md), [Gemma fusa Stamina su 2](gemma-fusa-stamina-su-2.md), [Gemma fusa Stamina su 2 · Pazienza 1](gemma-fusa-stamina-su-2-pazienza-1.md) | 120 / 250 / 1 / 1 |
+| [Stamina su](../abilita/stamina-su.md) | [Gemma Stamina su I](gemma-stamina-su-i.md), [Gemma Stamina su II](gemma-stamina-su-ii.md), [Gemma fusa Stamina su 2](gemma-fusa-stamina-su-2.md), [Gemma fusa Stamina su 2 · Pazienza 1](gemma-fusa-stamina-su-2-pazienza-1.md), [Gemma Stamina su III](gemma-stamina-su-iii.md) | 120 / 250 / 1 / 1 / 350 |
 | [Status up](../abilita/status-up.md) | [Gemma Status up I](gemma-status-up-i.md), [Gemma Status up II](gemma-status-up-ii.md), [Gemma fusa Status up 2 · Instancabile 1](gemma-fusa-status-up-2-instancabile-1.md), [Gemma fusa Status up 2 · Spartito d'attacco 1](gemma-fusa-status-up-2-spartito-d-attacco-1.md), [Gemma fusa Status up 2 · Incessante 2](gemma-fusa-status-up-2-incessante-2.md), [Gemma fusa Status up 2 · Ricerca dello status 1](gemma-fusa-status-up-2-ricerca-dello-status-1.md), [Gemma fusa Status up 2 · Oscurità 2](gemma-fusa-status-up-2-oscurita-2.md), [Gemma fusa Status up 2 · Ripresa 2](gemma-fusa-status-up-2-ripresa-2.md), [Gemma fusa Status up 2 · Fortezza 2](gemma-fusa-status-up-2-fortezza-2.md), [Gemma Status up III](gemma-status-up-iii.md), [Gemma fusa Status up 3](gemma-fusa-status-up-3.md), [Gemma fusa Status up 3 · Attacco paralisi 1](gemma-fusa-status-up-3-attacco-paralisi-1.md) | 60 / 200 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 300 / 1 / 1 |
 | [Tenacia](../abilita/tenacia.md) | [Gemma Tenacia I](gemma-tenacia-i.md) | 120 |
 | [Tutto per tutto](../abilita/tutto-per-tutto.md) | [Gemma Tutto per tutto I](gemma-tutto-per-tutto-i.md), [Gemma Tutto per tutto II](gemma-tutto-per-tutto-ii.md), [Gemma fusa Tutto per tutto 2 · Spaccamostri 1](gemma-fusa-tutto-per-tutto-2-spaccamostri-1.md), [Gemma Tutto per tutto III](gemma-tutto-per-tutto-iii.md), [Gemma fusa Tutto per tutto 3 · Lampo 2](gemma-fusa-tutto-per-tutto-3-lampo-2.md) | 120 / 250 / 1 / 350 / 1 |

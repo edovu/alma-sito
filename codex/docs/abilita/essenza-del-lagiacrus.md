@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Potenzia Stamina su: +1 livello (2 pezzi) / +2 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2; dà anche Ripresa 1.
+Potenzia Stamina su: +2 livelli (2 pezzi) / +3 (3 pezzi) / +5 (5 pezzi); i livelli bonus si sommano a pezzi e gemme, fino al livello 5; dà anche Ripresa 1 / 2 / 2.
 
 ## Dove si trova
 

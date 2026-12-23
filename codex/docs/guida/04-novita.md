@@ -2,11 +2,24 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.12.2
+
+### Raid al Villaggio
+
+- **Balista**: spara appena compare il raid e poi ogni **30 minuti**: **4 colpi** in tutto (prima 2)
+- Danno della Balista: **3 x 2^livello** (6 / 12 / 24 / 48 / 96)
+- Danno dei cacciatori: **1 ogni 25 livelli** (20 al livello 500; prima ogni 50) + **3 per livello del Fabbro** (30 al 10; prima 1)
+
+### Miaosmith
+
+- Nuovo set del Palico: **Visore notturno** (solo elmo): le spedizioni notturne danno il bottino **x6** invece di x5
+- Si crea con Erba lunare, Cristallo puro e Minerale di eltalite; sciogliendolo si ottiene la **Gemma del gatto Visore notturno**
+
 ## Versione 0.12.1
 
 ### Gruppi di Caccia
 
-- L'invito arriva al giocatore: viene **taggato** in alma-village e riceve un messaggio privato con **Accetta** / **Rifiuta** (dal bottone *Vedi l'invito* o alla prima apertura di un menu)
+- L'invitato viene **taggato** in alma-village e riceve un messaggio privato con **Accetta** / **Rifiuta**
 - Gli inviti durano **24 ore** (prima 48); nel menu Gruppo si possono anche **rifiutare**
 
 ### Villaggio
@@ -16,12 +29,14 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 ### Abilità
 
-- **Conversione critica**: senza critici non scattano più nemmeno gli effetti del critico delle armi (KO, cariche, oli, status...)
+- **Conversione critica**: niente più effetti del critico delle armi
 - **Tutto per tutto**: danno x (1 + **0,35** x stamina usata), come prima della stamina a 6 (era 0,5)
 - **Indebolito**: solo se il mostro ha un debuff della difesa (**Fatica** o **Ryuki**)
 - **Attacco perforante**: solo sui colpi che ignorano la difesa (**Lancia** e armi **Tuono**)
 - **Maestro d'orchestra**: **+10%** a ogni effetto del recital del Corno (era +5%)
 - **Essenza del Teostra**: ultimo colpo x**1,25 / 1,5 / 2** (era 1,5 / 2 / 2,5)
+- **Stamina su**: +1 / +2 / +3 / +4 / +6 stamina; nuova **Gemma Stamina su III**
+- **Essenza del Lagiacrus**: Stamina su **+2 / +3 / +5** e Ripresa **1 / 2 / 2**
 
 ### Armi
 

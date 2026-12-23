@@ -315,7 +315,7 @@ s = ["# Spedizioni", "",
      "",
      "## Come funziona", "",
      "- Il Palico si manda con `/spedizione` o dal bottone **Spedizione** della Bacheca, e sta via **20 minuti**.",
-     "- **Spedizione notturna** (dalla 0.12): il Palico sta via **8 ore** e il bottino si tira **5 volte**. Comoda per la notte o quando non giochi.",
+     "- **Spedizione notturna** (dalla 0.12): il Palico sta via **8 ore** e il bottino si tira **5 volte** (6 col [Visore notturno](#miaosmith), dalla 0.12.2). Comoda per la notte o quando non giochi.",
      "- **Un viaggio alla volta**: prima di ripartire va riscattato il bottino. Puoi richiamarlo durante il viaggio, ma il viaggio va perso.",
      "- Al ritorno il tuo nome compare nella **Cassetta delle lettere** sotto la Bacheca (dalla 0.12 ce n'è una copia anche in **alma-village**): **Riscatta** (lì o nel menu Spedizione) consegna il bottino.",
      "- Ogni oggetto del luogo si tira **a parte** con la sua probabilità: da un viaggio tornano più oggetti, in quantità variabili.",
@@ -337,7 +337,7 @@ s = ["# Spedizioni", "",
      "Dalla 0.12 la probabilità di box dei luoghi è il **25%** a viaggio (prima 5%, 4%, 3% o 2% secondo il luogo), e anche un "
      "[sacco abbandonato](../guida/01-come-si-gioca.md) può dare un box (15%).", ""]
 _CAT_SET = [("Arboricolo", "piante e insetti", 1601), ("Scavatore", "minerali", 1602), ("Gioielliere", "gioielli", 1603),
-            ("Razziatore", "Box di gilda", 1604), ("Velocista", None, 1605)]
+            ("Razziatore", "Box di gilda", 1604), ("Velocista", None, 1605), ("Visore notturno", "notte", 1606)]
 _CAT_PEZZI = {  # dal codice del bot 0.12 (alma/miaosmith.py PIECES): set -> [(pezzo, {materiale: qta}, zenny)]
     "Arboricolo": [("Elmo", {1008: 60, 1009: 60, 1206: 30}, 60000), ("Cotta", {1007: 80, 1010: 80, 1206: 40}, 90000)],
     "Scavatore": [("Elmo", {1120: 60, 1121: 60, 1106: 30}, 60000), ("Cotta", {1122: 80, 1112: 80, 1106: 40}, 90000)],
@@ -345,21 +345,25 @@ _CAT_PEZZI = {  # dal codice del bot 0.12 (alma/miaosmith.py PIECES): set -> [(p
     "Razziatore": [("Elmo", {1418: 4}, 60000), ("Cotta", {1418: 6}, 90000)],
     "Velocista": [("Elmo", {1008: 40, 1120: 40, 1206: 20, 1406: 15, 1418: 2}, 60000),
                   ("Cotta", {1009: 50, 1121: 50, 1206: 25, 1407: 20, 1418: 3}, 90000)],
+    "Visore notturno": [("Elmo", {1008: 60, 1112: 60, 1122: 30}, 60000)],  # 0.12.2: un solo pezzo
 }
 _ONOME = {o["id"]: o["nome"] for o in oggetti}
 _cat = []
 for _n, _cosa, _g in _CAT_SET:
     for _pz, _mat, _z in _CAT_PEZZI[_n]:
-        _cat.append((f"{_pz} {_n}", "spedizioni −5 minuti" if _cosa is None else f"{_cosa} +150%",
+        _cat.append((_n if _cosa == "notte" else f"{_pz} {_n}",
+                     "spedizioni −5 minuti" if _cosa is None else "spedizioni notturne: bottino ×6 invece di ×5" if _cosa == "notte" else f"{_cosa} +150%",
                      "<br>".join(f"{olink(k, '../oggetti/', _ONOME.get(k, k))} ×{q}" for k, q in _mat.items()), num(_z), olink(_g, "../oggetti/", _ONOME.get(_g, _g))))
 s += ["## Miaosmith", "",
       "Dalla 0.12, nel menu **Spedizione** (o dal bottone **Miaosmith** della bacheca di alma-village), il Palico indossa un **elmo** e una **cotta**. "
-      "Ci sono **5 set** e ogni pezzo dà **1 punto** dell'abilità del suo set:", "",
+      "Ci sono **6 set** e ogni pezzo dà **1 punto** dell'abilità del suo set:", "",
       "- **Arboricolo**, **Scavatore**, **Gioielliere**, **Razziatore**: per ogni punto, i ritrovamenti del loro tipo pesano **+150%**. "
       "La probabilità totale del luogo resta la stessa: gli altri ritrovamenti diventano un po' meno probabili.",
-      "- **Velocista**: ogni punto toglie **5 minuti** alla spedizione (mai sotto i 5 minuti).", "",
+      "- **Velocista**: ogni punto toglie **5 minuti** alla spedizione (mai sotto i 5 minuti).",
+      "- **Visore notturno** (dalla 0.12.2): un set di **un solo pezzo**, l'elmo. Le spedizioni notturne tirano il bottino **6 volte** invece di 5; "
+      "è **+1 al massimo**, anche aggiungendo la sua gemma del gatto.", "",
       "Ogni pezzo ha **2 slot** per le **gemme del gatto**: ogni gemma vale 1 punto della sua abilità, ma dalle gemme il Palico prende **al massimo 1 punto** per abilità. "
-      "Una gemma del gatto si ottiene **sciogliendo** un pezzo (8 materiali rari di 3 mostri tra l'1 e il 30 e 20.000 zenny); le gemme incastonate tornano nell'inventario. "
+      "Una gemma del gatto si ottiene **sciogliendo** un pezzo (8 materiali rari di 3 mostri tra l'1 e il 30, per il Visore notturno dei mostri 31-33, e 20.000 zenny); le gemme incastonate tornano nell'inventario. "
       "Un solo esemplare per pezzo.", "",
       table(["Pezzo", "Effetto (per punto)", "Materiali", "Zenny", "Sciolto dà"], _cat)]
 write("spedizioni/index.md", "\n".join(s))
@@ -1648,7 +1652,7 @@ for g in gemme:
     write(f"oggetti/{GSLUG[g['id']]}.md", "\n".join(p))
 _GATTO = {1601: ("Arboricolo", "piante e insetti +150% di peso"), 1602: ("Scavatore", "minerali +150% di peso"),
           1603: ("Gioielliere", "gioielli +150% di peso"), 1604: ("Razziatore", "Box di gilda +150% di peso"),
-          1605: ("Velocista", "spedizioni −5 minuti")}
+          1605: ("Velocista", "spedizioni −5 minuti"), 1606: ("Visore notturno", "spedizioni notturne: bottino ×6 invece di ×5, al massimo +1")}
 for _i, (_set, _eff) in _GATTO.items():
     if _i not in OSLUG:
         continue
@@ -1656,7 +1660,8 @@ for _i, (_set, _eff) in _GATTO.items():
         f"# {ogg_nome.get(_i, _i)}", "",
         f"Gemma del gatto (dalla 0.12): **1 punto** dell'abilità del Palico **{_set}** ({_eff}).", "",
         "## Dove si ottiene", "",
-        f"- **Sciogliendo** l'elmo o la cotta {_set} al [Miaosmith](../spedizioni/index.md#miaosmith): 8 materiali rari di 3 mostri tra l'1 e il 30 e 20.000 zenny.", "",
+        (f"- **Sciogliendo** il {_set} (elmo) al [Miaosmith](../spedizioni/index.md#miaosmith): 8 materiali rari dei mostri 31, 32 e 33 e 20.000 zenny (dalla 0.12.2)." if _i == 1606 else
+         f"- **Sciogliendo** l'elmo o la cotta {_set} al [Miaosmith](../spedizioni/index.md#miaosmith): 8 materiali rari di 3 mostri tra l'1 e il 30 e 20.000 zenny."), "",
         "## A cosa serve", "",
         "- Si incastona in uno dei **2 slot** dei pezzi del Palico (Miaosmith). Dalle gemme il Palico prende al massimo **1 punto** per abilità.", "",
         "## Mercato", "", "- **Vendi:** non si vende.", "",
@@ -1798,8 +1803,8 @@ import csv
 EDIFICI = ["Capo", "Fabbro", "Balista", "Miniera", "Fattoria", "Calderone", "Esca"]
 EFFETTI_EDIFICI = {  # dal codice del bot 0.10.8
     "Capo": "Nessun altro edificio può superare il suo livello. Dal livello 1 attiva i **raid** al villaggio; più è alto, più vita ha il mostro del raid (dalla 0.12: 5 volte la vita di base, +10% ogni 2 livelli del Capo).",
-    "Fabbro": "Ogni livello aumenta di 1 il danno che ogni difensore fa al mostro del raid.",
-    "Balista": "Livelli da 1 a **5** (dalla 0.12, al posto delle Barriere). Durante un raid colpisce **da sola** il mostro **ogni ora** (2 colpi in un raid di 2 ore) con **livello × 2^livello** danni: 2, 8, 24, 64, 160. I livelli 4 e 5 chiedono anche una gemma rara di mostro.",
+    "Fabbro": "Ogni livello aumenta di **3** il danno che ogni difensore fa al mostro del raid (dalla 0.12.2; prima di 1): +30 al livello 10.",
+    "Balista": "Livelli da 1 a **5** (dalla 0.12, al posto delle Barriere). Durante un raid colpisce **da sola** il mostro appena compare e poi **ogni 30 minuti**: **4 colpi** (minuti 0, 30, 60 e 90) da **3 × 2^livello** danni: 6, 12, 24, 48, 96 (dalla 0.12.2; nella 0.12 livello × 2^livello ogni ora). I livelli 4 e 5 chiedono anche una gemma rara di mostro.",
     "Miniera": "Consegna ogni **11 mostri meno il suo livello** uccisi dalla Gilda (10 al livello 1, **ogni mostro** al livello 10): a ogni cacciatore registrato (anche se non è presente) **3 minerali o oggetti gacha diversi** a caso tra quelli sbloccati dal suo livello, da **L+3 a L+4** pezzi ciascuno, con L il livello della Miniera (livello 1: 4-5, livello 3: 6-7), più **1-2 gioielli** (vedi sotto). Al livello 0 non consegna niente.",
     "Fattoria": "Consegna ogni **11 mostri meno il suo livello** uccisi dalla Gilda (10 al livello 1, **ogni mostro** al livello 10): a ogni cacciatore registrato (anche se non è presente) **3 oggetti diversi** tra piante, semi e insetti a caso tra quelli sbloccati dal suo livello, da **L+3 a L+4** pezzi ciascuno, con L il livello della Fattoria (livello 1: 4-5, livello 3: 6-7), più **1-2 gioielli** (vedi sotto). Al livello 0 non consegna niente.",
     "Calderone": "Livelli da 1 a **5**. Ogni **15 mostri meno il suo livello** uccisi dalla Gilda (14 al livello 1, 10 al livello 5) consegna a ogni cacciatore **1 materiale di mostro** a caso per livello del Calderone (×1-2 ciascuno; comune 60%, non comune 30%, raro 10%), dei mostri 1-20 al livello 1, 1-40 al 2 e così via. Permette anche di **scambiare materiali**: vedi [Calderone](#scambiare-materiali-al-calderone).",
@@ -1819,7 +1824,7 @@ def ogg_link(i, nome):
 BREVE_EDIFICI = {
     "Capo": "attiva i raid e decide la vita del loro mostro; nessun edificio lo supera",
     "Fabbro": "più danno ai mostri dei raid",
-    "Balista": "colpisce da sola il mostro del raid ogni ora",
+    "Balista": "colpisce da sola il mostro del raid: 4 colpi, uno ogni 30 minuti",
     "Miniera": "consegna minerali e gioielli a tutti ogni 11 mostri uccisi meno il suo livello",
     "Fattoria": "consegna piante, semi, insetti e gioielli a tutti ogni 11 mostri uccisi meno il suo livello",
     "Calderone": "consegna materiali di mostri ogni 15 mostri uccisi meno il suo livello e permette di scambiarli",
@@ -1848,8 +1853,8 @@ def _raid_vita(lv):
 
 def valore_edificio(nome, lv):
     return {"Capo": f"vita del mostro dei raid {_raid_vita(lv)}; altri edifici fino al livello {lv}",
-            "Fabbro": f"+{lv} danno per colpo nei raid",
-            "Balista": f"{lv * 2 ** lv} danni ogni ora di raid",
+            "Fabbro": f"+{3 * lv} danno per colpo nei raid",
+            "Balista": f"{3 * 2 ** lv} danni a colpo, 4 colpi per raid",
             "Miniera": f"ogni {_ogni(11, lv)}; {lv + 3}-{lv + 4} pezzi per oggetto{_gioielli(lv)}",
             "Fattoria": f"ogni {_ogni(11, lv)}; {lv + 3}-{lv + 4} pezzi per oggetto{_gioielli(lv)}",
             "Calderone": f"ogni {_ogni(15, lv)}; {lv} material{'e' if lv == 1 else 'i'} a consegna; scambi con i mostri 1-{20 * lv}"}.get(nome, "")
@@ -1885,9 +1890,9 @@ s = ["# Villaggio", "",
      "## Raid", "",
      "Con il Capo almeno al livello 1, ogni tanto un mostro **attacca il villaggio** nel canale **alma-village**: tra le **7 e le 23** (l'ultimo parte alle 21), da **3 a 6 ore** dopo la fine del raid precedente, "
      "e solo se qualcuno ha attaccato o fatto una ricerca negli ultimi 15 minuti. Se la pausa finisce di notte, il raid parte la mattina, dopo il primo mostro ucciso.", "",
-     "- Il bottone **Difendi** dà un colpo a testa per raid: il danno è il tuo livello diviso 50 (minimo 1) più il livello del [Fabbro](fabbro.md).",
+     "- Il bottone **Difendi** dà un colpo a testa per raid: il danno è **1 ogni 25 livelli** (minimo 1, 20 al livello 500) più **3 per livello** del [Fabbro](fabbro.md) (dalla 0.12.2; prima 1 ogni 50 livelli più 1 per livello).",
      "- La vita del mostro è **5 volte** quella di base del [Capo](capo.md), **+10% ogni 2 livelli** del Capo; il raid dura **2 ore** (dalla 0.12; prima 1 ora più 20 minuti per livello delle Barriere, ogni 5-8 ore).",
-     "- La [Balista](balista.md) colpisce il mostro da sola ogni ora. Il messaggio del raid resta nel canale, con il risultato, fino al raid successivo.",
+     "- La [Balista](balista.md) colpisce il mostro da sola appena compare e poi ogni 30 minuti (4 colpi). Il messaggio del raid resta nel canale, con il risultato, fino al raid successivo.",
      "- Il bottone **Segnala** (dalla 0.12.1, una volta per raid) chiama i cacciatori a difendere il villaggio.",
      "- Se il mostro non viene sconfitto in tempo: **15%** che se ne vada senza danni; altrimenti, se c'è un'[esca](esca.md) pronta, la distrugge; "
      "altrimenti un edificio a caso di livello 2 o più perde un livello."]

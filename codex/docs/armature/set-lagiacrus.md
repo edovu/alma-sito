@@ -3,7 +3,7 @@
 Armatura di **rango B**, con i materiali del [Lagiacrus](../mostri/062-lagiacrus.md) (grado 62), 5 pezzi. Essenza: [Essenza del Lagiacrus](../abilita/essenza-del-lagiacrus.md).
 
 !!! abstract "Essenza del Lagiacrus"
-    Potenzia Stamina su: +1 livello (2 pezzi) / +2 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2; dà anche Ripresa 1. Livello 1 con 2 pezzi, 2 con 3-4, 3 con 5.
+    Potenzia Stamina su: +2 livelli (2 pezzi) / +3 (3 pezzi) / +5 (5 pezzi); i livelli bonus si sommano a pezzi e gemme, fino al livello 5; dà anche Ripresa 1 / 2 / 2. Livello 1 con 2 pezzi, 2 con 3-4, 3 con 5.
 
 ## Pezzi
 

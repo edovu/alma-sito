@@ -8,7 +8,7 @@ Il villaggio è della **gilda**: i cacciatori lo fanno crescere **donando materi
 |---|---|
 | [Capo](capo.md) | attiva i raid e decide la vita del loro mostro; nessun edificio lo supera |
 | [Fabbro](fabbro.md) | più danno ai mostri dei raid |
-| [Balista](balista.md) | colpisce da sola il mostro del raid ogni ora |
+| [Balista](balista.md) | colpisce da sola il mostro del raid: 4 colpi, uno ogni 30 minuti |
 | [Miniera](miniera.md) | consegna minerali e gioielli a tutti ogni 11 mostri uccisi meno il suo livello |
 | [Fattoria](fattoria.md) | consegna piante, semi, insetti e gioielli a tutti ogni 11 mostri uccisi meno il suo livello |
 | [Calderone](calderone.md) | consegna materiali di mostri ogni 15 mostri uccisi meno il suo livello e permette di scambiarli |
@@ -41,9 +41,9 @@ Dal menu `/villaggio` la Gilda può far **salire** o **scendere** la caccia di u
 
 Con il Capo almeno al livello 1, ogni tanto un mostro **attacca il villaggio** nel canale **alma-village**: tra le **7 e le 23** (l'ultimo parte alle 21), da **3 a 6 ore** dopo la fine del raid precedente, e solo se qualcuno ha attaccato o fatto una ricerca negli ultimi 15 minuti. Se la pausa finisce di notte, il raid parte la mattina, dopo il primo mostro ucciso.
 
-- Il bottone **Difendi** dà un colpo a testa per raid: il danno è il tuo livello diviso 50 (minimo 1) più il livello del [Fabbro](fabbro.md).
+- Il bottone **Difendi** dà un colpo a testa per raid: il danno è **1 ogni 25 livelli** (minimo 1, 20 al livello 500) più **3 per livello** del [Fabbro](fabbro.md) (dalla 0.12.2; prima 1 ogni 50 livelli più 1 per livello).
 - La vita del mostro è **5 volte** quella di base del [Capo](capo.md), **+10% ogni 2 livelli** del Capo; il raid dura **2 ore** (dalla 0.12; prima 1 ora più 20 minuti per livello delle Barriere, ogni 5-8 ore).
-- La [Balista](balista.md) colpisce il mostro da sola ogni ora. Il messaggio del raid resta nel canale, con il risultato, fino al raid successivo.
+- La [Balista](balista.md) colpisce il mostro da sola appena compare e poi ogni 30 minuti (4 colpi). Il messaggio del raid resta nel canale, con il risultato, fino al raid successivo.
 - Il bottone **Segnala** (dalla 0.12.1, una volta per raid) chiama i cacciatori a difendere il villaggio.
 - Se il mostro non viene sconfitto in tempo: **15%** che se ne vada senza danni; altrimenti, se c'è un'[esca](esca.md) pronta, la distrugge; altrimenti un edificio a caso di livello 2 o più perde un livello.
 

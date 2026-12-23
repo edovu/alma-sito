@@ -10,6 +10,7 @@ Gemma di **[Stamina su](../abilita/stamina-su.md)** +2. Fascia: alto.
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **2 punti** di [Stamina su](../abilita/stamina-su.md).
+- Si potenzia in [Gemma Stamina su III](gemma-stamina-su-iii.md).
 
 ## Mercato
 

@@ -1,6 +1,6 @@
 # Gemme
 
-Ci sono **661 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli **slot** di armi, pezzi di armatura e talismani.
+Ci sono **662 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli **slot** di armi, pezzi di armatura e talismani.
 
 ## Come funzionano
 
@@ -20,7 +20,7 @@ Ci sono **661 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli 
 |---|---|---|
 | [Fascia base](#fascia-base) | 64 | le gemme più semplici: la I dal livello 60, la II dal 200, la III dal 300 |
 | [Fascia media](#fascia-media) | 29 | la I dal livello 120, la II dal 250, la III dal 350 |
-| [Fascia alta](#fascia-alta) | 25 | le abilità più forti: la I dal livello 120, la II dal 250, la III dal 350 |
+| [Fascia alta](#fascia-alta) | 26 | le abilità più forti: la I dal livello 120, la II dal 250, la III dal 350 |
 | [Gemme delle abilità combinate](#gemme-delle-abilita-combinate) | 26 | la I dal livello 120, la II dal 250, la III dal 350; danno livelli di più abilità insieme |
 | [Gemme essenza](#gemme-essenza) | 23 | dal livello 300; contano come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati (almeno 2) |
 | [Gemme essenza II](#gemme-essenza-ii) | 22 | dal livello 350, potenziando la gemma essenza; danno +1 livello dell'essenza, fino al suo massimo, solo se l'essenza è già attiva con i pezzi indossati. Non esistono per le essenze che hanno già il massimo a 1 |
@@ -163,6 +163,7 @@ Ci sono **661 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli 
 | Gemma Punto debole III | [Punto debole](../abilita/punto-debole.md) | 3 | 350 | Gemma Punto debole II ×1<br>Gioiello lapislazuli ×10<br>Ukanlos: Gemma ×161<br>Shagaru Magala: Gemma ×63 | 3.500.000 | 20.000 |
 | Gemma Stamina su I | [Stamina su](../abilita/stamina-su.md) | 1 | 120 | Gioiello akito ×3<br>Plesioth: Scaglia ×33<br>Plesioth: Pinna ×11 | 128.500 | 2.300 |
 | Gemma Stamina su II | [Stamina su](../abilita/stamina-su.md) | 2 | 250 | Gemma Stamina su I ×1<br>Gioiello lapislazuli ×8<br>Kushala Daora ruggine: Piastra ×63<br>Akantor: Mascella ×21 | 1.188.500 | 7.400 |
+| Gemma Stamina su III | [Stamina su](../abilita/stamina-su.md) | 3 | 350 | Gemma Stamina su II ×1<br>Gioiello lapislazuli ×10<br>Akantor: Mascella ×161<br>Lunastra: Criniera ×63 | 3.500.000 | 20.000 |
 | Gemma Tutto per tutto I | [Tutto per tutto](../abilita/tutto-per-tutto.md) | 1 | 120 | Gioiello akito ×3<br>Teostra: Scaglia ×33<br>Teostra: Criniera ×11 | 128.500 | 2.300 |
 | Gemma Tutto per tutto II | [Tutto per tutto](../abilita/tutto-per-tutto.md) | 2 | 250 | Gemma Tutto per tutto I ×1<br>Gioiello lapislazuli ×8<br>Amatsu: Pleura ×63<br>Rathalos argentato: Corazza ×21 | 1.188.500 | 7.400 |
 | Gemma Tutto per tutto III | [Tutto per tutto](../abilita/tutto-per-tutto.md) | 3 | 350 | Gemma Tutto per tutto II ×1<br>Gioiello lapislazuli ×10<br>Amatsu: Gemma ×161<br>Rathalos argentato: Gemma ×63 | 3.500.000 | 20.000 |

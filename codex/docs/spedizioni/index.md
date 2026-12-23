@@ -26,7 +26,7 @@ Il tuo **Palico** va in spedizione a raccogliere materiali mentre tu cacci. Ogni
 ## Come funziona
 
 - Il Palico si manda con `/spedizione` o dal bottone **Spedizione** della Bacheca, e sta via **20 minuti**.
-- **Spedizione notturna** (dalla 0.12): il Palico sta via **8 ore** e il bottino si tira **5 volte**. Comoda per la notte o quando non giochi.
+- **Spedizione notturna** (dalla 0.12): il Palico sta via **8 ore** e il bottino si tira **5 volte** (6 col [Visore notturno](#miaosmith), dalla 0.12.2). Comoda per la notte o quando non giochi.
 - **Un viaggio alla volta**: prima di ripartire va riscattato il bottino. Puoi richiamarlo durante il viaggio, ma il viaggio va perso.
 - Al ritorno il tuo nome compare nella **Cassetta delle lettere** sotto la Bacheca (dalla 0.12 ce n'è una copia anche in **alma-village**): **Riscatta** (lì o nel menu Spedizione) consegna il bottino.
 - Ogni oggetto del luogo si tira **a parte** con la sua probabilità: da un viaggio tornano più oggetti, in quantità variabili.
@@ -55,12 +55,13 @@ Dalla 0.12 la probabilità di box dei luoghi è il **25%** a viaggio (prima 5%, 
 
 ## Miaosmith
 
-Dalla 0.12, nel menu **Spedizione** (o dal bottone **Miaosmith** della bacheca di alma-village), il Palico indossa un **elmo** e una **cotta**. Ci sono **5 set** e ogni pezzo dà **1 punto** dell'abilità del suo set:
+Dalla 0.12, nel menu **Spedizione** (o dal bottone **Miaosmith** della bacheca di alma-village), il Palico indossa un **elmo** e una **cotta**. Ci sono **6 set** e ogni pezzo dà **1 punto** dell'abilità del suo set:
 
 - **Arboricolo**, **Scavatore**, **Gioielliere**, **Razziatore**: per ogni punto, i ritrovamenti del loro tipo pesano **+150%**. La probabilità totale del luogo resta la stessa: gli altri ritrovamenti diventano un po' meno probabili.
 - **Velocista**: ogni punto toglie **5 minuti** alla spedizione (mai sotto i 5 minuti).
+- **Visore notturno** (dalla 0.12.2): un set di **un solo pezzo**, l'elmo. Le spedizioni notturne tirano il bottino **6 volte** invece di 5; è **+1 al massimo**, anche aggiungendo la sua gemma del gatto.
 
-Ogni pezzo ha **2 slot** per le **gemme del gatto**: ogni gemma vale 1 punto della sua abilità, ma dalle gemme il Palico prende **al massimo 1 punto** per abilità. Una gemma del gatto si ottiene **sciogliendo** un pezzo (8 materiali rari di 3 mostri tra l'1 e il 30 e 20.000 zenny); le gemme incastonate tornano nell'inventario. Un solo esemplare per pezzo.
+Ogni pezzo ha **2 slot** per le **gemme del gatto**: ogni gemma vale 1 punto della sua abilità, ma dalle gemme il Palico prende **al massimo 1 punto** per abilità. Una gemma del gatto si ottiene **sciogliendo** un pezzo (8 materiali rari di 3 mostri tra l'1 e il 30, per il Visore notturno dei mostri 31-33, e 20.000 zenny); le gemme incastonate tornano nell'inventario. Un solo esemplare per pezzo.
 
 | Pezzo | Effetto (per punto) | Materiali | Zenny | Sciolto dà |
 |---|---|---|---|---|
@@ -74,5 +75,6 @@ Ogni pezzo ha **2 slot** per le **gemme del gatto**: ogni gemma vale 1 punto del
 | Cotta Razziatore | Box di gilda +150% | [Box di gilda leggendario](../oggetti/box-di-gilda-leggendario.md) ×6 | 90.000 | [Gemma del gatto Razziatore](../oggetti/gemma-del-gatto-razziatore.md) |
 | Elmo Velocista | spedizioni −5 minuti | [Erba lunare](../oggetti/erba-lunare.md) ×40<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×40<br>[Insetto drago](../oggetti/insetto-drago.md) ×20<br>[Gioiello scorrisangue](../oggetti/gioiello-scorrisangue.md) ×15<br>[Box di gilda leggendario](../oggetti/box-di-gilda-leggendario.md) ×2 | 60.000 | [Gemma del gatto Velocista](../oggetti/gemma-del-gatto-velocista.md) |
 | Cotta Velocista | spedizioni −5 minuti | [Fungo dorato](../oggetti/fungo-dorato.md) ×50<br>[Minerale di fucium](../oggetti/minerale-di-fucium.md) ×50<br>[Insetto drago](../oggetti/insetto-drago.md) ×25<br>[Gioiello lapislazuli](../oggetti/gioiello-lapislazuli.md) ×20<br>[Box di gilda leggendario](../oggetti/box-di-gilda-leggendario.md) ×3 | 90.000 | [Gemma del gatto Velocista](../oggetti/gemma-del-gatto-velocista.md) |
+| Visore notturno | spedizioni notturne: bottino ×6 invece di ×5 | [Erba lunare](../oggetti/erba-lunare.md) ×60<br>[Cristallo puro](../oggetti/cristallo-puro.md) ×60<br>[Minerale di eltalite](../oggetti/minerale-di-eltalite.md) ×30 | 60.000 | [Gemma del gatto Visore notturno](../oggetti/gemma-del-gatto-visore-notturno.md) |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Categoria | Statistica |
-| Livello massimo | 2 (fino a 4 con [Essenza del Lagiacrus](essenza-del-lagiacrus.md)) |
+| Livello massimo | 3 (fino a 5 con [Essenza del Lagiacrus](essenza-del-lagiacrus.md)) |
 | Armi | tutte |
 | Si trova su | armature, gemme |
 
@@ -21,8 +21,9 @@
 |---|---|
 | 1 | stamina massima +1, ma il danno di ogni attacco è ×0,9 (a qualunque livello) |
 | 2 | stamina massima +2, ma il danno di ogni attacco è ×0,9 (a qualunque livello) |
-| 3 *(con essenza)* | stamina massima +3, ma il danno di ogni attacco è ×0,9 (a qualunque livello) |
+| 3 | stamina massima +3, ma il danno di ogni attacco è ×0,9 (a qualunque livello) |
 | 4 *(con essenza)* | stamina massima +4, ma il danno di ogni attacco è ×0,9 (a qualunque livello) |
+| 5 *(con essenza)* | stamina massima +6, ma il danno di ogni attacco è ×0,9 (a qualunque livello) |
 
 ## Dove si trova
 
@@ -67,6 +68,7 @@
 | Gemma fusa Stamina su 2 · Pazienza 1 | 2 | 1 |  | 0 |
 | Gemma Stamina su I | 1 | 120 | Gioiello akito ×3<br>Plesioth: Scaglia ×33<br>Plesioth: Pinna ×11 | 128.500 |
 | Gemma Stamina su II | 2 | 250 | Gioiello lapislazuli ×8<br>Kushala Daora ruggine: Piastra ×63<br>Akantor: Mascella ×21 | 1.188.500 |
+| Gemma Stamina su III | 3 | 350 | Gioiello lapislazuli ×10<br>Akantor: Mascella ×161<br>Lunastra: Criniera ×63 | 3.500.000 |
 
 
 ## Vedi anche
