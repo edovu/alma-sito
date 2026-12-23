@@ -22,16 +22,17 @@ theme:
     - content.tooltips
   icon:
     logo: material/book-open-page-variant
+  font: false
   palette:
     - scheme: slate
-      primary: brown
-      accent: amber
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-sunny
         name: Tema chiaro
     - scheme: default
-      primary: brown
-      accent: amber
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-night
         name: Tema scuro
@@ -60,9 +61,9 @@ markdown_extensions:
 extra:
   homepage: /
 extra_css:
-  - stile.css?v=3c83323b
+  - stile.css?v=70802fcb
 extra_javascript:
-  - js/selettore.js?v=3c83323b
+  - js/selettore.js?v=70802fcb
 nav:
   - Home: index.md
   - Guida:

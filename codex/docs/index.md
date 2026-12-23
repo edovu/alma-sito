@@ -45,7 +45,7 @@ Il **Codex** è il manuale di **Alma**, il bot di caccia della Gilda su Discord:
 -   :material-home-group: **[Villaggio](villaggio/index.md)**
 
     ---
-    Gli edifici della Gilda, le esche e i raid.
+    Gli edifici della Gilda, la Balista e i raid.
 
 -   :material-storefront: **[Mercato](mercato/index.md)**
 

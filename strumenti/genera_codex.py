@@ -280,7 +280,7 @@ write("index.md", "\n".join([
     card("account-circle", "Giocatori", "profilo/index.md", "Statistiche per livello, sblocchi, esperienza e profilo."),
     card("sword-cross", "Stati e danni", "guida/03-stati-e-danni.md", "Come si calcola un colpo, gli stati del mostro e il contrattacco."),
     card("map-marker-path", "Spedizioni", "spedizioni/index.md", f"Il Palico e i {len(luoghi)} luoghi da esplorare."),
-    card("home-group", "Villaggio", "villaggio/index.md", "Gli edifici della Gilda, le esche e i raid."),
+    card("home-group", "Villaggio", "villaggio/index.md", "Gli edifici della Gilda, la Balista e i raid."),
     card("storefront", "Mercato", "mercato/index.md", "Cosa si compra, cosa si vende e a quanto."),
     card("trophy", "Achievement", "achievement/index.md", "Obiettivi, titoli e trofei."),
     "</div>", "",
@@ -2207,16 +2207,17 @@ theme:
     - content.tooltips
   icon:
     logo: material/book-open-page-variant
+  font: false
   palette:
     - scheme: slate
-      primary: brown
-      accent: amber
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-sunny
         name: Tema chiaro
     - scheme: default
-      primary: brown
-      accent: amber
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-night
         name: Tema scuro
@@ -2331,6 +2332,56 @@ write("stile.css", """/* tabelle */
 /* schede della home */
 .md-typeset .grid.cards > ul > li { transition: border-color .2s, box-shadow .2s; }
 .md-typeset .grid.cards > ul > li:hover { border-color: var(--md-accent-fg-color); }
+/* ===== tema: gli stessi colori e caratteri della Forgia e della homepage ===== */
+:root { --md-text-font-family: Barlow, system-ui, -apple-system, "Segoe UI", sans-serif; --md-code-font-family: ui-monospace, monospace;
+  --alma-titoli: Cinzel, "Trajan Pro", Georgia, serif; }
+[data-md-color-scheme="slate"] {
+  --md-hue: 30;
+  --md-default-bg-color: #15100b; --md-default-fg-color: #f1e6cf;
+  --md-default-fg-color--light: #c9b597; --md-default-fg-color--lighter: #4a3926; --md-default-fg-color--lightest: #ffffff0a;
+  --md-primary-fg-color: #2a1c0f; --md-primary-fg-color--light: #3a2816; --md-primary-fg-color--dark: #18110b; --md-primary-bg-color: #f5cf7a; --md-primary-bg-color--light: #c9a46a;
+  --md-accent-fg-color: #e0a944; --md-accent-fg-color--transparent: #e0a9441a;
+  --md-typeset-color: #f1e6cf; --md-typeset-a-color: #e0a944; --md-typeset-mark-color: #e0a94433;
+  --md-code-bg-color: #251c13; --md-code-fg-color: #f1e6cf;
+  --md-footer-bg-color: #18110b; --md-footer-bg-color--dark: #120d08; --md-footer-fg-color: #b19d80; --md-footer-fg-color--light: #b19d80; --md-footer-fg-color--lighter: #7d6a52;
+  --md-shadow-z1: 0 4px 12px #0006; --md-shadow-z2: 0 8px 24px #0008; --md-shadow-z3: 0 12px 30px #000a;
+  --md-admonition-bg-color: #1d160f; --md-admonition-fg-color: #f1e6cf;
+  --md-typeset-table-color: #4a3926; --md-typeset-table-color--light: #ffffff08;
+}
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #f6eedc; --md-default-fg-color: #2a2118; --md-default-fg-color--light: #6b5235; --md-default-fg-color--lighter: #c9b597; --md-default-fg-color--lightest: #2a21180d;
+  --md-primary-fg-color: #2a1c0f; --md-primary-fg-color--light: #3a2816; --md-primary-fg-color--dark: #18110b; --md-primary-bg-color: #f5cf7a; --md-primary-bg-color--light: #c9a46a;
+  --md-accent-fg-color: #b5651d; --md-accent-fg-color--transparent: #b5651d1a;
+  --md-typeset-color: #2a2118; --md-typeset-a-color: #9a5416;
+  --md-code-bg-color: #efe3c8; --md-code-fg-color: #2a2118;
+  --md-footer-bg-color: #2a1c0f; --md-footer-bg-color--dark: #18110b;
+}
+.md-header { background: linear-gradient(180deg, #2a1c0f, #18110b); border-bottom: 1px solid #4a3926; box-shadow: none; }
+.md-tabs { background: #18110b; border-bottom: 1px solid #4a3926; }
+.md-header__title, .md-tabs__link { font-family: var(--alma-titoli); letter-spacing: .03em; }
+.md-tabs__link--active, .md-tabs__link:hover { color: #f5cf7a; }
+.md-header__topic:first-child { font-weight: 700; color: #f5cf7a; }
+.md-search__form { background: #ffffff12; border: 1px solid #4a3926; border-radius: 6px; }
+.md-typeset h1, .md-typeset h2, .md-typeset h3 { font-family: var(--alma-titoli); letter-spacing: .02em; }
+[data-md-color-scheme="slate"] .md-typeset h1 { color: #f5cf7a; font-weight: 700; text-shadow: 0 2px 0 #000; }
+[data-md-color-scheme="slate"] .md-typeset h2, [data-md-color-scheme="slate"] .md-typeset h3 { color: #c9a46a; }
+[data-md-color-scheme="default"] .md-typeset h1 { color: #6b3f12; font-weight: 700; }
+[data-md-color-scheme="default"] .md-typeset h2, [data-md-color-scheme="default"] .md-typeset h3 { color: #7a5226; }
+.md-typeset a { text-decoration: none; border-bottom: 1px dotted currentColor; }
+.md-typeset a:hover { color: var(--md-accent-fg-color); }
+.md-typeset .headerlink, .md-typeset .md-button, .md-typeset .grid.cards a, .md-typeset .albero a { border-bottom: 0; }
+.md-nav__link--active, .md-nav__link:hover { color: var(--md-accent-fg-color); }
+/* tabelle e riquadri come le schede della Forgia */
+.md-typeset table:not([class]) { border: 1px solid var(--md-default-fg-color--lighter); border-radius: 8px; overflow: hidden; }
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) { background: linear-gradient(180deg, #251c13, #1f170f); }
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) th { background: #2f2418; color: #c9a46a; }
+[data-md-color-scheme="default"] .md-typeset table:not([class]) th { background: #ead9b6; color: #6b3f12; }
+.md-typeset table:not([class]) td { border-top: 1px solid var(--md-default-fg-color--lighter); }
+.md-typeset .infobox { border-color: var(--md-default-fg-color--lighter); border-radius: 10px; }
+[data-md-color-scheme="slate"] .md-typeset .infobox { background: linear-gradient(180deg, #251c13, #1f170f); box-shadow: 0 10px 30px #0008, inset 0 1px 0 #ffffff0d; }
+.md-typeset .infobox-titolo { font-family: var(--alma-titoli); color: #e0a944; }
+[data-md-color-scheme="default"] .md-typeset .infobox-titolo { color: #9a5416; }
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li { background: linear-gradient(180deg, #251c13, #1f170f); border-color: #4a3926; border-radius: 10px; }
 """)
 
 write("js/selettore.js", """// menu a tendina del Codex: mostra solo i blocchi (o le righe) col valore scelto.
