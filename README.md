@@ -122,12 +122,12 @@ annulla; ogni riga del catalogo può tornare al valore del repo). Ogni modifica 
 l'ha fatta. Il servizio `alma-admin` (`_pi/admin.py`, solo libreria standard) non tocca il database: parla con l'API interna
 del bot (solo `127.0.0.1`, chiave `ALMA_ADMIN_TOKEN`). Il login lo fa nginx; da fuori si entra con utente e password.
 
-**Serve il bot con l'API della dashboard** (in preparazione nella sessione del bot): fino ad allora non installarla.
+Serve il bot **0.12** o successivo (ha l'API della dashboard).
 
 1. Chiave condivisa tra bot e dashboard (la generi sul Pi e non la scrivi da nessun'altra parte):
    ```
    T=$(openssl rand -hex 32)
-   echo "ALMA_ADMIN_TOKEN=$T" >> ~/Desktop/alma-bot/.env
+   printf '\nALMA_ADMIN_TOKEN=%s\n' "$T" >> ~/Desktop/alma-bot/.env
    echo "ALMA_ADMIN_TOKEN=$T" | sudo tee /etc/alma-admin.env > /dev/null && sudo chmod 600 /etc/alma-admin.env
    unset T
    sudo systemctl restart alma-bot
