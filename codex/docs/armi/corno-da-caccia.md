@@ -37,7 +37,7 @@ Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-d
 - L'ordine delle note non conta.
 - I bonus **non si sommano**: per ogni tipo (attacco, affinità, difesa) resta il più forte fino alla fine del mostro; tipi diversi convivono.
 - **Critico**: manda il mostro KO (con la soglia di tolleranza, vedi [stati](../guida/03-stati-e-danni.md)).
-- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) +5% a ogni bonus (dalla 0.12; prima lo raddoppiava); con [Maestro del Ko](../abilita/maestro-del-ko.md) anche il recital manda il mostro KO.
+- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) +10% a ogni bonus (dalla 0.12.1; nella 0.12 +5%, prima lo raddoppiava): una nota da +10% a +20%, due uguali da +15% a +25%; con [Maestro del Ko](../abilita/maestro-del-ko.md) anche il recital manda il mostro KO.
 - [Incoraggiare](../abilita/incoraggiare.md) ×1,2 / ×1,4 sul colpo del recital, +0,2 sul secondo recital.
 - Gli **spartiti** ([d'attacco](../abilita/spartito-d-attacco.md), [di difesa](../abilita/spartito-di-difesa.md), [d'affinità](../abilita/spartito-d-affinita.md)) rendono la loro nota più probabile: esce il 60% delle volte invece del 33%.
 

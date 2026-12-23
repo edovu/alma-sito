@@ -20,6 +20,8 @@ Le note delle ultime versioni del bot, dalla più recente.
 - **Tutto per tutto**: danno x (1 + **0,35** x stamina usata), come prima della stamina a 6 (era 0,5)
 - **Indebolito**: solo se il mostro ha un debuff della difesa (**Fatica** o **Ryuki**)
 - **Attacco perforante**: solo sui colpi che ignorano la difesa (**Lancia** e armi **Tuono**)
+- **Maestro d'orchestra**: **+10%** a ogni effetto del recital del Corno (era +5%)
+- **Essenza del Teostra**: ultimo colpo x**1,25 / 1,5 / 2** (era 1,5 / 2 / 2,5)
 
 ### Armi
 
