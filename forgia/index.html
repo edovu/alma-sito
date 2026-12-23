@@ -223,6 +223,8 @@ input,button{font:inherit;color:inherit}
 .sc-v{width:100%;border-collapse:collapse;font-size:13.5px}.sc-v td{padding:3px 4px;vertical-align:middle}.sc-v td:first-child{color:var(--ink)}
 .sc-v select{min-height:34px;padding:4px 6px}
 .sc-res{padding:14px 16px;border-bottom:1px solid var(--line)}
+.cs-r{grid-template-columns:minmax(0,1fr) 205px 38px}@media(max-width:560px){.cs-r{grid-template-columns:minmax(0,1fr) 120px 38px}}.cs-r:last-child{grid-template-columns:minmax(0,1fr) auto}.cs-l{display:flex;gap:8px;align-items:center;font-size:14px;margin:4px 0 8px;flex-wrap:wrap}.cs-b{margin:0 16px 12px;border:1px solid var(--line2);border-radius:8px;background:linear-gradient(180deg,var(--panel),#1a140c);padding:10px 12px}.cs-h{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.cs-h>b{font:700 18px Cinzel,serif;color:var(--gold2)}.cs-h>span{flex:1;min-width:220px;color:var(--muted);font-size:14px}.cs-h>span b{color:var(--ink);font-size:16px}.cs-pz{list-style:none;margin:8px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:4px 14px}.cs-pz li{font-size:14px;line-height:1.35}.cs-p{display:inline-block;min-width:86px;color:var(--dim);font:600 12px Barlow Condensed,sans-serif;text-transform:uppercase;letter-spacing:.04em}.cs-g{display:block;color:var(--sand);font-size:12.5px;padding-left:86px}.cs-g::before{content:'◆ ';color:var(--dim);font-size:10px}.cs-ab{display:flex;flex-wrap:wrap;gap:4px}.chip.cs-req{border-color:var(--gold);color:var(--gold2)}
+
 .sc-res h3,.sc-dove h3{margin:0 0 8px;font:700 16px Cinzel,serif;color:var(--gold2)}
 .sc-bar{height:10px;border-radius:5px;background:#2a2016;overflow:hidden;margin:4px 0 2px}.sc-bar i{display:block;height:100%;background:linear-gradient(90deg,#4caf50,#9be08a)}
 .sc-obr{display:grid;grid-template-columns:minmax(0,1fr) 110px 48px;gap:8px;align-items:center;font-size:13.5px;margin:3px 0}
@@ -390,6 +392,7 @@ textarea.code{min-height:96px;word-break:break-all}
       <input id="setName" class="txt" value="Il mio set" aria-label="Nome del gearset">
       <a class="btn" id="importBtn" href="#inventario"><svg class="ic"><use href="#i-import"></use></svg>Il mio cacciatore</a>
       <a class="btn" id="mtBtn" href="#talismani"><svg class="ic"><use href="#i-charm"></use></svg>I miei talismani</a>
+      <a class="btn" id="csBtn" href="#cerca"><svg class="ic"><use href="#i-filter"></use></svg>Cerca set</a>
       <a class="btn" id="scBtn" href="#scorte"><svg class="ic"><use href="#i-ore"></use></svg>Scorte</a>
       <button class="btn" id="expBtn" type="button"><svg class="ic"><use href="#i-copy"></use></svg>Esporta build</button>
       <button class="btn" id="impBuildBtn" type="button"><svg class="ic"><use href="#i-import"></use></svg>Importa build</button>
@@ -425,6 +428,16 @@ textarea.code{min-height:96px;word-break:break-all}
           <p class="note" style="margin:0">Il codice si ottiene con <b>Esporta build</b>. Puoi eliminare solo le build pubblicate da questo browser.</p>
         </div>
       </form>
+    </div>
+  </section>
+  <section id="cerca" hidden aria-labelledby="csh">
+    <div class="card">
+      <h2 id="csh"><svg class="ic"><use href="#i-filter"></use></svg>Cerca set</h2>
+      <div class="ibar">
+        <span class="note" style="margin:0;flex:1;min-width:220px">Scegli le abilità e il livello che ti servono: la Forgia cerca pezzi, talismano e gemme che le danno <b>tutte</b> e ti propone le build <b>più letali</b>, poi riempie gli slot avanzati con le gemme di danno. È una ricerca veloce, non prova ogni combinazione possibile.</span>
+        <a class="btn" href="#">&#8592; Torna alla Forgia</a>
+      </div>
+      <div id="csCorpo"></div>
     </div>
   </section>
   <section id="scorte" hidden aria-labelledby="sch">
@@ -735,7 +748,7 @@ const RECIPES={
   t1:{osso:1},t2:{cristallo:2},t3:{cristallo:2,zanna:1}
 };
 /* ===== versione della pagina: se sul server ce n'è una più nuova, chiede di aggiornare ===== */
-const FORGIA_VER='2026.12.23-2000-880e34';
+const FORGIA_VER='2026.12.23-2026-57559c';
 (function(){
   const ok=!FORGIA_VER.startsWith('__')&&location.protocol.startsWith('http');
   document.addEventListener('DOMContentLoaded',()=>{const el=document.getElementById('verLbl');if(el)el.textContent=ok||!FORGIA_VER.startsWith('__')?'versione '+FORGIA_VER:''});
@@ -1538,11 +1551,234 @@ function mostraTalismani(){
   c.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{const t=MT.find(x=>x.id===b.dataset.del);if(!t||!confirm('Eliminare '+(t.nome||'questo talismano')+'?'))return;
     MT=MT.filter(x=>x!==t);salvaMT();if(state.charm==='mt_'+t.id)state.charm=null;syncMT();mostraTalismani();render();toast('Talismano eliminato')});
 }
+/* ===== Cerca set: scegli le abilità, la Forgia trova la build più letale che le ha tutte ===== */
+const CSK='forgia-cerca';
+const CS={req:[],arma:'attuale',tier:5,fuse:true,mie:false,tal:'tutti'};
+try{Object.assign(CS,JSON.parse(localStorage.getItem(CSK)||'{}'))}catch(e){}
+const salvaCS=()=>{try{localStorage.setItem(CSK,JSON.stringify(CS))}catch(e){}};
+let csRis=null,csInCorso=false;
+const PEZZI=['head','chest','arms','waist','legs'];
+const csMX=k=>(SKILLS[k]&&SKILLS[k].max)||CONFIG.skillMax||3;
+const csEss=k=>SKILLS[k]&&SKILLS[k].cat==='Set';
+const csBoostDi=k=>Object.keys(CONFIG.BOOST||{}).find(e=>CONFIG.BOOST[e]===k);
+const csMaxLv=k=>csMX(k)+(csBoostDi(k)?2:0);
+const csUnPezzo=e=>(CONFIG.UN_PEZZO||[]).includes(e);
+const csLvE=(e,n)=>{const l=n>=5?3:n>=3?2:n>=2?1:0;return csUnPezzo(e)&&n>=1?Math.max(1,l):l};
+const csBoostVal=(e,l)=>l?((CONFIG.BOOST_LV||{})[e]||((CONFIG.BOOST_FAST||[]).includes(e)?[1,2,2]:[1,1,2]))[l-1]:0;
+/* valuta una build senza toccare quella della Forgia */
+function csValuta(b){
+  const bak={};for(const s of SLOTS){bak[s.k]=state[s.k];state[s.k]=b[s.k]||null}
+  const bg=state.gems;state.gems=b.gems;let t;
+  try{t=totals()}finally{for(const s of SLOTS)state[s.k]=bak[s.k];state.gems=bg}
+  return t;
+}
+const csDanno=t=>t&&t.sim?t.sim.medio:0;
+const csOk=(t,req)=>req.every(([k,l])=>(t.eff[k]||0)>=l);
+const csPausa=()=>new Promise(r=>setTimeout(r,0));
+
+async function cercaSet(prog){
+  const lv=state.lv,req=CS.req.filter(([k])=>SKILLS[k]);
+  let G=null;try{G=FD&&CS.mie&&GIOC?GIOC:null}catch(e){}
+  const ownG=G?ownGemme(G):null;
+  /* armi da provare */
+  let armi=[];
+  if(CS.arma==='attuale'){const w=find('weapon',state.weapon);if(w)armi=[w]}
+  else{
+    const tutte=DATA.weapon.filter(w=>String(w.type)===String(CS.arma)&&(!G||quanti('weapon',w.id)));
+    const s=w=>CONFIG.sim(lv,w,{},0).medio;
+    tutte.sort((a,b)=>s(b)-s(a));
+    const top=s(tutte[0]||{atk:0});armi=tutte.slice(0,3);
+    const conSlot=tutte.filter(w=>w.slots>0&&s(w)>=top*0.9&&!armi.includes(w)).sort((a,b)=>b.slots-a.slots||s(b)-s(a))[0];
+    if(conSlot)armi.push(conSlot);
+  }
+  if(!armi.length)return {err:'Nessuna arma da provare.'};
+  const reqK=new Set(req.map(r=>r[0]));
+  const target=Object.fromEntries(req);
+  /* abilità che contano per le richieste: dirette, combinate che le danno, essenze che le potenziano */
+  const utile=k=>reqK.has(k)||(FD.COMB&&FD.COMB[k]&&Object.values(FD.COMB[k]).some(m=>Object.keys(m).some(x=>reqK.has(x))));
+  const tuttiRisultati=[];let provate=0,vicine=null;
+  for(const w of armi){
+    /* peso di ogni abilità sul danno (per punto, al livello 1), con quest'arma */
+    const base=CONFIG.sim(lv,w,{},0).medio||1,peso={};
+    for(const k in SKILLS){let e={[k]:1};if(FD.COMB&&FD.COMB[k])e=Object.assign({[k]:1},FD.COMB[k]['1']||{});peso[k]=CONFIG.sim(lv,w,e,0).medio/base-1}
+    const dmgDi=sk=>Object.entries(sk||{}).reduce((a,[k,v])=>a+(peso[k]||0)*Math.min(v,csMX(k)),0);
+    /* gemme ammesse */
+    const gemme=DATA.gem.filter(g=>(g.lvReq||0)<=lv&&(!g.wc||g.wc===w.type)&&(CS.fuse||!g.fusa)&&(!ownG||ownG(g.id)>0));
+    const bestGem={};for(const g of gemme)for(const [k,v] of Object.entries(g.skills||{}))bestGem[k]=Math.max(bestGem[k]||0,v);
+    const essGem={};for(const g of gemme)if(g.ess&&!g.ess2)essGem[g.ess]=g;
+    const gemDanno=gemme.filter(g=>!g.ess).map(g=>[g,dmgDi(g.skills)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,30).map(x=>x[0]);
+    const slotW=gemDanno.length?dmgDi(gemDanno[0].skills)*100:1;
+    /* pezzi candidati per ogni parte */
+    const rilev=it=>{let r=0;for(const [k,v] of Object.entries(it.skills||{}))if(utile(k))r+=reqK.has(k)?Math.min(v,target[k]):1;
+      if(it.ess&&(reqK.has(it.ess)||reqK.has((CONFIG.BOOST||{})[it.ess])))r+=2;return r};
+    const cand={};
+    for(const k of PEZZI){
+      const L=DATA[k].filter(it=>(it.tier||5)<=CS.tier&&(!G||quanti(k,it.id)));
+      const sc=it=>rilev(it)*10+Math.min(it.slots,3)*3+dmgDi(it.skills)*100+(it.def||0)*0.002;
+      const a=L.filter(it=>rilev(it)>0).sort((x,y)=>sc(y)-sc(x)).slice(0,28);
+      const b=L.filter(it=>!a.includes(it)).sort((x,y)=>(Math.min(y.slots,3)*slotW+dmgDi(y.skills)*100)-(Math.min(x.slots,3)*slotW+dmgDi(x.skills)*100)||(y.def||0)-(x.def||0)).slice(0,8);
+      cand[k]=a.concat(b);
+    }
+    try{syncMT()}catch(e){}
+    cand.charm=DATA.charm.filter(c=>!c.random&&!c.nuovo&&(CS.tal!=='miei'||c.mine)&&(c.mine||(c.lvReq||0)<=lv&&(!G||quanti('charm',c.id)))).concat([null]);
+    /* stima: quanti slot di gemme servono ancora */
+    const stima=p=>{
+      const pts={},ess={};
+      for(const it of p.it)if(it){for(const [k,v] of Object.entries(it.skills||{}))pts[k]=(pts[k]||0)+v;if(it.ess)ess[it.ess]=(ess[it.ess]||0)+1}
+      if(FD.COMB)for(const c in FD.COMB)if(pts[c]){const m=FD.COMB[c][String(Math.min(pts[c],csMX(c)))]||{};for(const k in m)pts[k]=(pts[k]||0)+m[k]}
+      let need=0;
+      for(const [k,l] of req){
+        if(csEss(k)){const n=ess[k]||0,thr=csUnPezzo(k)?1:2,serve=l>=3?5:l>=2?3:csUnPezzo(k)?1:2;
+          need+=n>=thr?Math.max(0,serve-n)*(essGem[k]?1:4):(thr-n)*4+(serve-thr)*(essGem[k]?1:4);continue}
+        const e=csBoostDi(k),bo=e?csBoostVal(e,csLvE(e,ess[e]||0)):0,d=Math.max(0,l-bo-(pts[k]||0));
+        if(d)need+=bestGem[k]?Math.ceil(d/bestGem[k]):d*4;
+      }
+      return need;
+    };
+    let beam=[{it:[],slots:Math.min(w.slots||0,3),dmg:dmgDi(w.skills),def:0}];
+    const ordine=PEZZI.concat(['charm']);
+    for(const k of ordine){
+      const nb=[];
+      for(const p of beam)for(const it of cand[k]){
+        const q={it:p.it.concat([it]),slots:p.slots+(it?Math.min(it.slots||0,3):0),dmg:p.dmg+(it?dmgDi(it.skills):0),def:p.def+(it&&it.def||0)};
+        const gap=stima(q)-q.slots;q.sc=(gap>0?-gap*50:-gap*slotW)+q.dmg*100+q.def*0.0005;nb.push(q)}
+      nb.sort((a,b)=>b.sc-a.sc);beam=nb.slice(0,220);
+      await csPausa();
+    }
+    /* riempie gli slot: prima le abilità richieste, poi il danno */
+    const fatte=[];
+    for(let i=0;i<beam.length;i++){
+      const p=beam[i];provate++;
+      const b={weapon:w.id,gems:{}};ordine.forEach((k,j)=>b[k]=p.it[j]?p.it[j].id:null);
+      const posti=[];for(const s of SLOTS){const it=b[s.k]&&find(s.k,b[s.k]);const n=it?Math.min(it.slots||0,3):0;b.gems[s.k]=Array(n).fill(null);for(let j=0;j<n;j++)posti.push([s.k,j])}
+      const usate={};const libero=()=>posti.find(([k,j])=>!b.gems[k][j]);
+      const metti=g=>{const x=libero();if(!x)return false;b.gems[x[0]][x[1]]=g.id;usate[g.id]=(usate[g.id]||0)+1;return true};
+      const puo=g=>!ownG||(usate[g.id]||0)<ownG(g.id);
+      let t=csValuta(b);
+      for(let giro=0;giro<4&&!csOk(t,req)&&libero();giro++){
+        /* essenze richieste: gemme essenza (contano come pezzi) e gemme essenza II (+1 livello) */
+        for(const [k,l] of req)if(csEss(k))while((t.eff[k]||0)<l&&libero()){
+          const prove=gemme.filter(g=>g.ess===k&&puo(g));let best=null,bt=null;
+          for(const g of prove){const x=libero();b.gems[x[0]][x[1]]=g.id;const tt=csValuta(b);b.gems[x[0]][x[1]]=null;if((tt.eff[k]||0)>(t.eff[k]||0)&&(!bt||(tt.eff[k]>bt.eff[k])||(!g.ess2&&best.ess2)))best=g,bt=tt}
+          if(!best)break;metti(best);t=bt;
+        }
+        /* le altre: la gemma che copre più punti mancanti */
+        const d={};for(const [k,l] of req)if(!csEss(k))d[k]=Math.max(0,l-(t.eff[k]||0));
+        while(Object.values(d).some(x=>x>0)&&libero()){
+          let best=null,bg=0,bs=0;
+          for(const g of gemme){if(g.ess||!puo(g))continue;let gain=0;for(const k in d)if(d[k]>0&&g.skills[k])gain+=Math.min(g.skills[k],d[k]);
+            if(!gain)continue;const s2=dmgDi(g.skills);if(gain>bg||gain===bg&&s2>bs)best=g,bg=gain,bs=s2}
+          if(!best)break;metti(best);for(const k in d)if(best.skills[k])d[k]=Math.max(0,d[k]-best.skills[k]);
+        }
+        t=csValuta(b);
+      }
+      if(!csOk(t,req)){const manca=req.reduce((a,[k,l])=>a+Math.max(0,l-(t.eff[k]||0)),0);if(!vicine||manca<vicine.manca)vicine={manca,t};continue}
+      fatte.push({b,t,lib:posti.filter(([k,j])=>!b.gems[k][j]).length});
+      if(i%20===19){prog(`${w.name}: ${i+1}/${beam.length}`);await csPausa()}
+    }
+    fatte.sort((a,b)=>csDanno(b.t)*(1+0.04*b.lib)-csDanno(a.t)*(1+0.04*a.lib));
+    const visti=new Set();
+    for(const f of fatte.slice(0,24)){
+      const b=f.b;let t=f.t;
+      const posti=[];for(const s of SLOTS)(b.gems[s.k]||[]).forEach((g,j)=>{if(!g)posti.push([s.k,j])});
+      const usate={};for(const s of SLOTS)for(const g of b.gems[s.k]||[])if(g)usate[g]=(usate[g]||0)+1;
+      for(const [k,j] of posti){
+        let best=null,bt=t;
+        for(const g of gemDanno){if(ownG&&(usate[g.id]||0)>=ownG(g.id))continue;b.gems[k][j]=g.id;const tt=csValuta(b);
+          if(csOk(tt,req)&&csDanno(tt)>csDanno(bt)+0.5)best=g,bt=tt}
+        b.gems[k][j]=best?best.id:null;if(best){usate[best.id]=(usate[best.id]||0)+1;t=bt}
+      }
+      const chiave=JSON.stringify(b);if(visti.has(chiave))continue;visti.add(chiave);
+      tuttiRisultati.push({b,t,lib:posti.filter(([k,j])=>!b.gems[k][j]).length});
+      await csPausa();
+    }
+    prog(`${w.name}: fatto`);await csPausa();
+  }
+  tuttiRisultati.sort((a,b)=>csDanno(b.t)-csDanno(a.t)||b.t.def-a.t.def);
+  return {ris:tuttiRisultati.slice(0,8),provate,vicine,lv};
+}
+
+function csOpzioniAbilita(sel){
+  const cat={};for(const [k,s] of Object.entries(SKILLS)){if(s.cat==='Negativa')continue;(cat[s.cat||'Altre']=cat[s.cat||'Altre']||[]).push([k,s.name])}
+  return Object.keys(cat).sort().map(c=>`<optgroup label="${escHtml(c)}">${cat[c].sort((a,b)=>a[1].localeCompare(b[1])).map(([k,n])=>`<option value="${k}"${k===sel?' selected':''}>${escHtml(n)}</option>`).join('')}</optgroup>`).join('');
+}
+function mostraCerca(){
+  const c=$('csCorpo');if(!c)return;
+  let g=null;try{g=FD&&GIOC?GIOC:null}catch(e){}
+  const wAtt=find('weapon',state.weapon);
+  const classi=[];const vis=new Set();for(const w of DATA.weapon)if(!vis.has(w.type)){vis.add(w.type);classi.push([w.type,w.group])}
+  CS.req=CS.req.filter(([k])=>SKILLS[k]);
+  try{syncMT()}catch(e){}
+  const miei=DATA.charm.filter(x=>x.mine&&!x.nuovo),nMiei=miei.length,nBot=miei.filter(x=>x.fonte==='dal bot').length;
+  let h=`<div class="sc-ob">
+    <div class="sc-box" style="grid-column:span 2"><h3>Abilità che vuoi</h3>
+      ${CS.req.length?'':'<p class="hint" style="margin:0 0 6px">Aggiungi le abilità e il livello minimo che deve avere la build.</p>'}
+      ${CS.req.map(([k,l],i)=>`<div class="sc-g cs-r"><select data-csk="${i}" aria-label="Abilità">${csOpzioniAbilita(k)}</select>
+        <select data-csl="${i}" aria-label="Livello">${Array.from({length:csMaxLv(k)},(_,j)=>j+1).map(v=>`<option value="${v}"${v===l?' selected':''}>livello ${v}${v>csMX(k)?' (con essenza)':''}</option>`).join('')}</select>
+        <button class="btn" type="button" data-csx="${i}" aria-label="Togli">&#10005;</button></div>`).join('')}
+      <div class="sc-g cs-r"><select id="csNuova" aria-label="Abilità da aggiungere"><option value="">Scegli un'abilità…</option>${csOpzioniAbilita('')}</select><button class="btn" type="button" id="csAgg">Aggiungi</button></div>
+    </div>
+    <div class="sc-box"><h3>Limiti</h3>
+      <label class="cs-l">Arma <select id="csArma">${wAtt?`<option value="attuale"${CS.arma==='attuale'?' selected':''}>quella della Forgia (${escHtml(wAtt.name)})</option>`:''}
+        ${classi.map(([t,n])=>`<option value="${t}"${String(CS.arma)===String(t)?' selected':''}>la migliore: ${escHtml(n)}</option>`).join('')}</select></label>
+      <label class="cs-l">Talismano <select id="csTal"><option value="tutti"${CS.tal!=='miei'?' selected':''}>il migliore, base o tuo</option><option value="miei"${CS.tal==='miei'?' selected':''}>solo i miei talismani</option></select></label>
+      <p class="hint" style="margin:-4px 0 8px">${nMiei?`Tra i tuoi: ${nMiei} talismani (${nBot} dal bot, ${nMiei-nBot} scritti da te).`:`Non hai ancora talismani tuoi: importa <a href="#inventario">il tuo cacciatore</a> o aggiungili in <a href="#talismani">I miei talismani</a>.`}</p>
+      <label class="cs-l">Armature fino al <select id="csTier">${[1,2,3,4,5].map(v=>`<option value="${v}"${v===CS.tier?' selected':''}>T${v}</option>`).join('')}</select></label>
+      <label class="ck"><input type="checkbox" id="csFuse"${CS.fuse?' checked':''}><span>Usa anche le gemme fuse</span></label>
+      <label class="ck"><input type="checkbox" id="csMie"${CS.mie&&g?' checked':''}${g?'':' disabled'}><span>Solo quello che ho${g?'':' <span class="note" style="margin:0">(serve <a href="#inventario">il tuo cacciatore</a>)</span>'}</span></label>
+      <p class="hint">Livello del cacciatore: <b>${state.lv}</b> (quello della Forgia): conta per gemme e talismani.</p>
+    </div>
+  </div>
+  <div class="ibar" style="margin-top:10px"><button class="btn pri" type="button" id="csVai"${CS.req.length&&!csInCorso?'':' disabled'}><svg class="ic"><use href="#i-filter"></use></svg>${csInCorso?'Cerco…':'Cerca le build'}</button><span class="note" id="csProg" style="margin:0"></span></div>
+  <div id="csRis"></div>`;
+  c.innerHTML=h;
+  const ag=()=>{salvaCS();mostraCerca()};
+  c.querySelectorAll('[data-csk]').forEach(el=>el.onchange=()=>{const r=CS.req[+el.dataset.csk];r[0]=el.value;r[1]=Math.min(r[1],csMaxLv(el.value));ag()});
+  c.querySelectorAll('[data-csl]').forEach(el=>el.onchange=()=>{CS.req[+el.dataset.csl][1]=+el.value;ag()});
+  c.querySelectorAll('[data-csx]').forEach(el=>el.onclick=()=>{CS.req.splice(+el.dataset.csx,1);ag()});
+  $('csAgg').onclick=()=>{const k=$('csNuova').value;if(!k)return;const e=CS.req.find(r=>r[0]===k);if(e)e[1]=Math.min(csMaxLv(k),e[1]+1);else CS.req.push([k,1]);ag()};
+  $('csNuova').onchange=()=>$('csAgg').click();
+  $('csArma').onchange=e=>{CS.arma=e.target.value;ag()};
+  $('csTier').onchange=e=>{CS.tier=+e.target.value;ag()};
+  $('csTal').onchange=e=>{CS.tal=e.target.value;ag()};
+  $('csFuse').onchange=e=>{CS.fuse=e.target.checked;ag()};
+  $('csMie').onchange=e=>{CS.mie=e.target.checked;ag()};
+  $('csVai').onclick=async()=>{
+    csInCorso=true;$('csVai').disabled=true;$('csVai').lastChild.textContent='Cerco…';$('csRis').innerHTML='';
+    const t0=performance.now();let r;
+    try{r=await cercaSet(s=>{const p=$('csProg');if(p)p.textContent=s})}catch(e){r={err:String(e&&e.message||e)}}
+    r.ms=Math.round(performance.now()-t0);csRis=r;csInCorso=false;mostraCerca();
+  };
+  csMostraRisultati();
+}
+function csMostraRisultati(){
+  const c=$('csRis');if(!c||!csRis)return;const r=csRis;
+  if(r.err){c.innerHTML=`<p class="note">${escHtml(r.err)}</p>`;return}
+  const f=x=>Math.round(x).toLocaleString('it-IT');
+  if(!r.ris.length){
+    let h=`<div class="sc-res"><h3>Nessuna build trovata</h3><p class="note" style="margin:0">Con questi limiti la Forgia non trova una combinazione con tutte le abilità al livello chiesto (${r.provate} combinazioni provate). Prova ad abbassare qualche livello, togliere un'abilità, alzare il tier o il livello del cacciatore.</p>`;
+    if(r.vicine)h+=`<p class="hint">La più vicina: ${CS.req.map(([k,l])=>`${escHtml(SKILLS[k].name)} ${Math.min(r.vicine.t.eff[k]||0,l)}/${l}`).join(' · ')}</p>`;
+    c.innerHTML=h+'</div>';return}
+  const req=new Set(CS.req.map(x=>x[0]));
+  c.innerHTML=`<p class="hint" style="margin:12px 16px">${r.ris.length} build, dalla più letale (danno medio di un colpo a difesa 0, come nel riquadro Attacco). ${r.provate} combinazioni provate in ${(r.ms/1000).toLocaleString('it-IT',{maximumFractionDigits:1})} s.</p>`+
+  r.ris.map((x,i)=>{const b=x.b,t=x.t;
+    const righe=SLOTS.map(s=>{const it=b[s.k]&&find(s.k,b[s.k]);if(!it)return '';const gs=(b.gems[s.k]||[]).map(id=>id?escHtml(find('gem',id).name):'<i>slot libero</i>');
+      return `<li><span class="cs-p">${s.label}</span><b>${escHtml(it.name)}</b>${gs.map(x=>`<span class="cs-g">${x}</span>`).join('')}</li>`}).join('');
+    const ab=Object.keys(t.eff).filter(k=>t.eff[k]>0).sort((a,b)=>req.has(b)-req.has(a)||t.eff[b]-t.eff[a]).map(k=>`<span class="chip ${req.has(k)?'cs-req':SKILLS[k].cls}">${escHtml(SKILLS[k].name)} ${t.eff[k]}</span>`).join('');
+    return `<div class="cs-b"><div class="cs-h"><b>#${i+1}</b><span>danno medio <b>${f(t.sim.medio)}</b> ${t.sim.critHit!==t.sim.normal?` · normale ${f(t.sim.normal)} · critico ${f(t.sim.critHit)} (${Math.round(Math.max(0,Math.min(100,t.sim.prob||0)))}%)`:''} · difesa ${f(t.def)}${x.lib?` · ${x.lib} slot liberi`:''}</span>
+      <button class="btn pri" type="button" data-csu="${i}">Usa nella Forgia</button></div><ul class="cs-pz">${righe}</ul><div class="cs-ab">${ab}</div></div>`}).join('');
+  c.querySelectorAll('[data-csu]').forEach(el=>el.onclick=()=>{const b=r.ris[+el.dataset.csu].b;
+    for(const s of SLOTS){state[s.k]=b[s.k]||null;state.gems[s.k]=(b.gems[s.k]||[]).slice()}
+    save();location.hash='';render();toast('Build caricata nella Forgia')});
+}
+
 function vista(){
   const b=location.hash==='#bacheca',inv=location.hash.startsWith('#inventario'),tal=location.hash==='#talismani',sco=location.hash==='#scorte';
+  const cer=location.hash==='#cerca';
   if(inv&&location.hash!=='#inventario'){const m=/[?&]c=([^&]*)/.exec(location.hash);history.replaceState(null,'',location.pathname+location.search+'#inventario');
     if(m){let c='';try{c=decodeURIComponent(m[1])}catch(e){}if(c)collega(c,false)}}
-  $('bacheca').hidden=!b;$('inventario').hidden=!inv;$('talismani').hidden=!tal;$('scorte').hidden=!sco;document.querySelector('.grid').hidden=b||inv||tal||sco;$('foot').hidden=b||inv||tal||sco;
+  $('bacheca').hidden=!b;$('inventario').hidden=!inv;$('talismani').hidden=!tal;$('scorte').hidden=!sco;$('cerca').hidden=!cer;document.querySelector('.grid').hidden=b||inv||tal||sco||cer;$('foot').hidden=b||inv||tal||sco||cer;
+  if(cer){mostraCerca();window.scrollTo(0,0)}
   if(sco){mostraScorte();window.scrollTo(0,0)}
   if(tal){mostraTalismani();window.scrollTo(0,0)}
   if(inv){mostraInventario();window.scrollTo(0,0)}
