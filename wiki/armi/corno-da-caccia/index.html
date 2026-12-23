@@ -45,7 +45,7 @@
       
     
     
-      <link rel="stylesheet" href="../../stile.css?v=3788bfdb">
+      <link rel="stylesheet" href="../../stile.css?v=6d6c97eb">
     
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -11289,14 +11289,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../abilita/spartito-di-difesa/" class="md-nav__link">
+      <a href="../../abilita/spartito-della-stamina/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Spartito di difesa
+    Spartito della stamina
   
 
     
@@ -13199,7 +13199,7 @@
 
 
 <h1 id="corno-da-caccia">Corno da caccia<a class="headerlink" href="#corno-da-caccia" title="Permanent link">&para;</a></h1>
-<p>Arma contundente. Due note e un recital, due volte: il recital è il colpo più forte e dà un buff a tutta la squadra (attacco, critico o difesa secondo le note); il secondo vale di più se hai suonato note diverse.</p>
+<p>Arma contundente. Due note e un recital, due volte: il recital è il colpo più forte e suona una melodia per tutta la squadra (attacco, affinità, difesa o recupero stamina secondo le note); il secondo fa più danno se hai suonato note diverse.</p>
 <h2 id="come-si-calcola-il-danno">Come si calcola il danno<a class="headerlink" href="#come-si-calcola-il-danno" title="Permanent link">&para;</a></h2>
 <ol>
 <li><strong>Attacco del cacciatore</strong>: l'attacco del tuo livello (vedi <a href="../../profilo/#statistiche-per-livello">Giocatori</a>), aumentato dalle abilità d'attacco.</li>
@@ -13208,10 +13208,10 @@
 <li><strong>Critico</strong>: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per <strong>×1,2</strong> più il <em>Critico</em> dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).</li>
 <li><strong>− difesa del mostro</strong> (le armi Tuono e Antico ne ignorano una parte: la <em>Perforazione</em>), poi i bonus finali (stati, veleno, essenze di squadra…).</li>
 </ol>
-<p><strong>Esempio:</strong> al livello 100 (attacco 115) con <strong>Corno da caccia Osso VI</strong> (attacco ×1,772), il primo colpo della combo (×1,4) vale 115 × 1,772 × 1,4 ≈ <strong>285</strong>, prima di critico e difesa del mostro.</p>
+<p><strong>Esempio:</strong> al livello 100 (attacco 115) con <strong>Corno da caccia Osso VI</strong> (attacco ×1,772), il primo colpo della combo (×1,3) vale 115 × 1,772 × 1,3 ≈ <strong>265</strong>, prima di critico e difesa del mostro.</p>
 <p>Tutti i passaggi, con le abilità, sono in <a href="../../guida/03-stati-e-danni/#come-si-calcola-un-colpo">Stati e danni</a>. Per i numeri esatti con il tuo equipaggiamento usa la <a href="/forgia/">Forgia di Gemma</a>.</p>
 <h2 id="combo">Combo<a class="headerlink" href="#combo" title="Permanent link">&para;</a></h2>
-<p><strong>Due note e un recital</strong>, due volte: il recital dà un bonus a tutta la squadra.</p>
+<p><strong>Due note e un recital</strong>, due volte: il recital suona una <strong>melodia</strong> che vale per tutta la squadra fino alla fine del mostro (dalla 0.12.3).</p>
 <table>
 <thead>
 <tr>
@@ -13223,23 +13223,23 @@
 <tbody>
 <tr>
 <td>1, 2</td>
-<td>×1,4</td>
-<td>una nota a caso: rossa, blu o bianca</td>
+<td>×1,3</td>
+<td>una nota a caso: rossa 🔴, blu 🔵, bianca ⚪ o gialla 🟡 (25% ciascuna)</td>
 </tr>
 <tr>
 <td>3 – recital</td>
-<td>×2,2</td>
-<td>bonus per tutta la squadra fino alla fine del mostro</td>
+<td>×2</td>
+<td>melodia delle due note per tutta la squadra</td>
 </tr>
 <tr>
 <td>4, 5</td>
-<td>×1,4</td>
-<td>di nuovo una nota a caso</td>
+<td>×1,3</td>
+<td>di nuovo una nota a caso; il 10% delle volte esce la nota viola 🟣</td>
 </tr>
 <tr>
 <td>6 – secondo recital</td>
-<td>×2,2</td>
-<td>bonus delle ultime due note, <strong>+10% per ogni nota diversa</strong> suonata nei 6 colpi (×1,1 / ×1,2 / ×1,3)</td>
+<td>×2</td>
+<td>melodia delle ultime due note; il colpo fa <strong>+10% di danno per ogni nota diversa</strong> suonata nei 4 colpi del ciclo (×1,1 … ×1,4)</td>
 </tr>
 </tbody>
 </table>
@@ -13247,7 +13247,7 @@
 <thead>
 <tr>
 <th>Note</th>
-<th>Bonus di squadra</th>
+<th>Melodia per la squadra</th>
 </tr>
 </thead>
 <tbody>
@@ -13260,30 +13260,40 @@
 <td>affinità +15</td>
 </tr>
 <tr>
-<td>rossa e bianca</td>
+<td>due bianche</td>
+<td>difesa +10%</td>
+</tr>
+<tr>
+<td>due gialle</td>
+<td>15% di recuperare 1 stamina a ogni attacco</td>
+</tr>
+<tr>
+<td>rossa e bianca, rossa e gialla</td>
 <td>attacco +10%</td>
 </tr>
 <tr>
-<td>blu e bianca</td>
+<td>blu e bianca, blu e gialla</td>
 <td>affinità +10</td>
+</tr>
+<tr>
+<td>gialla e bianca</td>
+<td>10% di recuperare 1 stamina a ogni attacco</td>
 </tr>
 <tr>
 <td>rossa e blu</td>
 <td>attacco +10% e affinità +10</td>
 </tr>
-<tr>
-<td>due bianche</td>
-<td>difesa +10%</td>
-</tr>
 </tbody>
 </table>
 <ul>
 <li>L'ordine delle note non conta.</li>
-<li>I bonus <strong>non si sommano</strong>: per ogni tipo (attacco, affinità, difesa) resta il più forte fino alla fine del mostro; tipi diversi convivono.</li>
+<li>Le melodie <strong>non si sommano</strong>: per ogni tipo (attacco, affinità, difesa, stamina) resta la più forte fino alla fine del mostro; tipi diversi convivono.</li>
+<li><strong>Recupero stamina</strong> (gialla): funziona come <a href="../../abilita/ripresa/">Ripresa</a>, mai oltre la stamina massima né oltre 6; vale in caccia e nella Guild War.</li>
+<li><strong>Nota viola</strong> 🟣: esce solo dopo il primo recital (colpi 4 e 5 e cicli successivi), con il 10% di probabilità. Quando esce dà <strong>+10 a tutte le melodie attive</strong> della squadra (anche il recupero stamina: dal 10% al 20%). Nella melodia non conta: viola e rossa valgono come una rossa sola.</li>
 <li><strong>Critico</strong>: manda il mostro KO (con la soglia di tolleranza, vedi <a href="../../guida/03-stati-e-danni/">stati</a>).</li>
-<li><a href="../../abilita/maestro-d-orchestra/">Maestro d'orchestra</a> +10% a ogni bonus (dalla 0.12.1; nella 0.12 +5%, prima lo raddoppiava): una nota da +10% a +20%, due uguali da +15% a +25%; con <a href="../../abilita/maestro-del-ko/">Maestro del Ko</a> anche il recital manda il mostro KO.</li>
+<li><a href="../../abilita/maestro-d-orchestra/">Maestro d'orchestra</a> +10 a ogni melodia (dalla 0.12.1); con <a href="../../abilita/maestro-del-ko/">Maestro del Ko</a> anche il recital manda il mostro KO.</li>
 <li><a href="../../abilita/incoraggiare/">Incoraggiare</a> ×1,2 / ×1,4 sul colpo del recital, +0,2 sul secondo recital.</li>
-<li>Gli <strong>spartiti</strong> (<a href="../../abilita/spartito-d-attacco/">d'attacco</a>, <a href="../../abilita/spartito-di-difesa/">di difesa</a>, <a href="../../abilita/spartito-d-affinita/">d'affinità</a>) rendono la loro nota più probabile: esce il 60% delle volte invece del 33%.</li>
+<li>Gli <strong>spartiti</strong> (<a href="../../abilita/spartito-d-attacco/">d'attacco</a> per la rossa, <a href="../../abilita/spartito-della-stamina/">della stamina</a> per la gialla, dalla 0.12.3 al posto dello Spartito di difesa, <a href="../../abilita/spartito-d-affinita/">d'affinità</a> per la blu) fanno pesare la loro nota <strong>3 contro 1</strong>: con uno spartito la sua nota esce il 50% delle volte invece del 25%, con due le due note il 37,5% e le altre il 12,5%.</li>
 </ul>
 <h2 id="armi">Armi<a class="headerlink" href="#armi" title="Permanent link">&para;</a></h2>
 <p>Si parte da un grado I qualsiasi, per esempio <strong>Corno da caccia Osso I</strong>. Ogni ramo parte dal suo grado I, che si crea da zero, e arriva all'VIII. Clicca su un ramo per vedere le sue armi qui sotto.</p>
@@ -14624,7 +14634,7 @@
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
-        <script src="../../js/selettore.js?v=3788bfdb"></script>
+        <script src="../../js/selettore.js?v=6d6c97eb"></script>
       
     
   </body>
