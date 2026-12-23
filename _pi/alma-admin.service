@@ -1,0 +1,21 @@
+# Dashboard (/admin/): parametri e catalogo del bot senza riavviarlo. Installazione: vedi README del repository.
+[Unit]
+Description=Alma - Dashboard (parametri e catalogo)
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /var/www/alma/_pi/admin.py
+# ALMA_ADMIN_TOKEN=... (lo stesso valore del .env del bot): file solo per root, letto da systemd
+EnvironmentFile=/etc/alma-admin.env
+DynamicUser=yes
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+MemoryMax=100M
+
+[Install]
+WantedBy=multi-user.target

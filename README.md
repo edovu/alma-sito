@@ -6,6 +6,7 @@
 | `/forgia/` | Forgia di Gemma, simulatore di set (file unico con i dati) |
 | `/forgia/#bacheca` | Bacheca della Forgia: build condivise dai giocatori (servizio `_pi/bacheca.py`) |
 | `/infodati/` | Infodati: il report di ogni giorno (`/infodati/AAAA-MM-GG`, `/infodati/oggi`), dal database di alma-stats (servizio `_pi/infodati.py`) |
+| `/admin/` | Dashboard: parametri e catalogo del bot senza riavviarlo, **con login** (servizio `_pi/admin.py`) |
 | `/forgia/#inventario` | Il mio cacciatore: i dati del giocatore, chiesti al bot con il codice personale (`/forgia/api/giocatore`) |
 | `/wiki/` | Codex di Alma: **pagine pubblicate**, costruite in automatico da `codex/` |
 | `codex/` | sorgenti del Codex (Markdown): **qui si modifica** |
@@ -111,3 +112,46 @@ Prova senza server: `ALMA_STATS_DB=/var/lib/alma-stats/alma_stats.db python3 _pi
 **Nomi dei giocatori.** Il report mostra i nomi come nel canale di log. Per nasconderli (diventano "Cacciatore 1, 2…"):
 `sudo systemctl edit alma-infodati`, aggiungi `[Service]` e `Environment=INFODATI_NOMI=nessuno`, poi
 `sudo systemctl restart alma-infodati`. I testi degli errori non vengono mai mostrati, solo quanti sono.
+
+
+## Dashboard: parametri e catalogo senza riavviare il bot (una volta sola, sul Pi)
+
+`/admin/` cambia i **parametri** del gioco (consegne del villaggio, durata della caccia, raid…) e le **righe del catalogo**
+(prezzi, quantità, drop…) mentre il bot gira: valgono subito e restano **solo sul Pi** (un aggiornamento del bot non le
+annulla; ogni riga del catalogo può tornare al valore del repo). Ogni modifica finisce nello **Storico** con il nome di chi
+l'ha fatta. Il servizio `alma-admin` (`_pi/admin.py`, solo libreria standard) non tocca il database: parla con l'API interna
+del bot (solo `127.0.0.1`, chiave `ALMA_ADMIN_TOKEN`). Il login lo fa nginx; da fuori si entra con utente e password.
+
+**Serve il bot con l'API della dashboard** (in preparazione nella sessione del bot): fino ad allora non installarla.
+
+1. Chiave condivisa tra bot e dashboard (la generi sul Pi e non la scrivi da nessun'altra parte):
+   ```
+   T=$(openssl rand -hex 32)
+   echo "ALMA_ADMIN_TOKEN=$T" >> ~/Desktop/alma-bot/.env
+   echo "ALMA_ADMIN_TOKEN=$T" | sudo tee /etc/alma-admin.env > /dev/null && sudo chmod 600 /etc/alma-admin.env
+   unset T
+   sudo systemctl restart alma-bot
+   ```
+2. Utente e password del login (ripeti senza `-c` per aggiungere altre persone; una password lunga):
+   ```
+   sudo apt install -y apache2-utils
+   sudo htpasswd -c /etc/nginx/alma-admin.htpasswd NOME
+   sudo chown root:www-data /etc/nginx/alma-admin.htpasswd && sudo chmod 640 /etc/nginx/alma-admin.htpasswd
+   ```
+3. Servizio e nginx:
+   ```
+   cd /var/www/alma
+   sudo cp _pi/alma-admin.service /etc/systemd/system/
+   sudo systemctl daemon-reload && sudo systemctl enable --now alma-admin
+   sudo cp _pi/nginx-alma.conf /etc/nginx/sites-available/alma && sudo nginx -t && sudo systemctl reload nginx
+   ```
+
+Dopo un `git pull` che cambia `_pi/admin.py`: `sudo systemctl restart alma-admin`.
+
+Sicurezza: la pagina passa solo da HTTPS (Tailscale Funnel); nginx limita le richieste (anche i login sbagliati) a 30 al
+minuto; i moduli sono firmati, quindi un altro sito non può far partire modifiche a tuo nome. Per togliere l'accesso a
+qualcuno: `sudo htpasswd -D /etc/nginx/alma-admin.htpasswd NOME`.
+
+Prova senza bot, con dati finti: `ADMIN_FINTO=1 ADMIN_FINTO_CATALOGO=~/Desktop/alma-bot/catalogo python3 _pi/admin.py`
+e apri `http://127.0.0.1:8093/admin/`.
+
