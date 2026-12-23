@@ -19,11 +19,11 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | dopo ogni attacco, prima del contrattacco (anche se non c'è), recuperi 0,5% della vita massima |
-| 2 | dopo ogni attacco, prima del contrattacco (anche se non c'è), recuperi 1% della vita massima |
-| 3 | dopo ogni attacco, prima del contrattacco (anche se non c'è), recuperi 2% della vita massima |
-| 4 *(con essenza)* | dopo ogni attacco, prima del contrattacco (anche se non c'è), recuperi 3% della vita massima |
-| 5 *(con essenza)* | dopo ogni attacco, prima del contrattacco (anche se non c'è), recuperi 4% della vita massima |
+| 1 | dopo ogni attacco, prima del contrattacco, cura 1% del danno inflitto (non oltre la vita massima); con l'Essenza del Kirin anche la squadra |
+| 2 | dopo ogni attacco, prima del contrattacco, cura 2% del danno inflitto (non oltre la vita massima); con l'Essenza del Kirin anche la squadra |
+| 3 | dopo ogni attacco, prima del contrattacco, cura 3% del danno inflitto (non oltre la vita massima); con l'Essenza del Kirin anche la squadra |
+| 4 *(con essenza)* | dopo ogni attacco, prima del contrattacco, cura 4% del danno inflitto (non oltre la vita massima); con l'Essenza del Kirin anche la squadra |
+| 5 *(con essenza)* | dopo ogni attacco, prima del contrattacco, cura 5% del danno inflitto (non oltre la vita massima); con l'Essenza del Kirin anche la squadra |
 
 ## Dove si trova
 
@@ -34,7 +34,6 @@
 | [Set Conga](../armature/set-conga.md) | D | Cinta (1 → 3) |
 | [Set Hermitaur](../armature/set-hermitaur.md) | D | Cinta (1 → 3) |
 | [Set Ioprey](../armature/set-ioprey.md) | D | Guanti (1 → 3) |
-| [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Cinta (1) |
 | [Set Iodrome](../armature/set-iodrome.md) | D | Guanti (1 → 2) |
 | [Set Barroth](../armature/set-barroth.md) | C | Stivali (1 → 2) |
 | [Set Gypceros](../armature/set-gypceros.md) | C | Torso (1 → 2) |
@@ -43,35 +42,43 @@
 | [Set Khezu](../armature/set-khezu.md) | C | Cinta (1 → 2) |
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Cinta (1) |
 | [Set Avidità](../armature/set-avidita.md) | C | Elmo (1 → 2) |
-| [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Elmo (1 → 2) |
+| [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Elmo (2) |
 | [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Stivali (1 → 3) |
 | [Set Nerscylla](../armature/set-nerscylla.md) | C | Elmo (1 → 2) |
-| [Set Rathian](../armature/set-rathian.md) | C | Elmo (1) |
-| [Set Plesioth](../armature/set-plesioth.md) | C | Torso (1 → 3) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Torso (1 → 2) |
 | [Set Basarios](../armature/set-basarios.md) | C | Elmo (1 → 2) |
 | [Set Malfestio](../armature/set-malfestio.md) | C | Stivali (1) |
-| [Set Lavasioth](../armature/set-lavasioth.md) | C | Torso (1) |
 | [Set Saggezza](../armature/set-saggezza.md) | C | Elmo (1 → 2) |
-| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Elmo (1 → 3) |
-| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Cinta (1) |
-| [Set Gammoth](../armature/set-gammoth.md) | B | Guanti (1 → 3) |
+| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Elmo (1 → 2) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Guanti (1 → 2) |
 | [Set Mizutsune](../armature/set-mizutsune.md) | B | Torso (1 → 3) |
 | [Set Gravios](../armature/set-gravios.md) | B | Stivali (2) |
 | [Set Chameleos](../armature/set-chameleos.md) | B | Guanti (1) |
-| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Stivali (1 → 3) |
-| [Set Najarala](../armature/set-najarala.md) | B | Elmo (1 → 2) |
-| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Cinta (1 → 3) |
-| [Set Rajang](../armature/set-rajang.md) | A | Elmo (1 → 2) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Guanti (1 → 2) |
-| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Cinta (1 → 3) |
-| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Torso (1 → 2) |
+| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Stivali (1 → 2) |
+| [Set Najarala](../armature/set-najarala.md) | B | Elmo (1 → 3) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Cinta (1 → 2) |
+| [Set Rajang](../armature/set-rajang.md) | A | Elmo (2) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Guanti (1 → 3) |
+| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Cinta (1 → 2) |
+| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Torso (1 → 3) |
 | [Set Ukanlos](../armature/set-ukanlos.md) | S | Torso (2) |
-| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Cinta (1 → 3) |
+| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Cinta (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Recupero 2 · Amicizia 1 | 2 | 1 |  | 0 |
+| Gemma fusa Recupero 2 · Attacco su 1 | 2 | 1 |  | 0 |
+| Gemma fusa Recupero 2 · Evasione assoluta 2 | 2 | 1 |  | 0 |
+| Gemma fusa Recupero 2 · Lupo solitario 1 | 2 | 1 |  | 0 |
+| Gemma fusa Recupero 2 · Scherma 1 | 2 | 1 |  | 0 |
+| Gemma fusa Recupero 2 · Ricerca dello status 1 | 2 | 1 |  | 0 |
+| Gemma fusa Recupero 2 | 2 | 1 |  | 0 |
+| Gemma fusa Recupero 3 | 3 | 1 |  | 0 |
+| Gemma fusa Recupero 3 · Attacco veleno 1 | 3 | 1 |  | 0 |
+| Gemma fusa Recupero 3 · Colpo fortunato 1 | 3 | 1 |  | 0 |
+| Gemma fusa Recupero 3 · Stamina su 2 | 3 | 1 |  | 0 |
 | Gemma Recupero I | 1 | 60 | Gioiello suiko ×3<br>Ludroth Reale: Scaglia ×17 | 20.200 |
 | Gemma Recupero II | 2 | 200 | Gioiello scorrisangue ×8<br>Mizutsune: Scaglia ×50<br>Glavenus: Coda ×14 | 833.600 |
 | Gemma Recupero III | 3 | 300 | Gioiello lapislazuli ×10<br>Mizutsune: Gemma ×161<br>Glavenus: Gemma ×63 | 2.500.000 |

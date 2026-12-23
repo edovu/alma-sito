@@ -21,7 +21,7 @@ Armatura di **rango B**, con i materiali del [Mizutsune](../mostri/058-mizutsune
 | Cotta Mizutsune | 63 | 1 | [Recupero](../abilita/recupero.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×10 | 2.910 |
 | Bracciali Mizutsune | 63 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×10 | 2.910 |
 | Spira Mizutsune | 63 | — | [Evasione](../abilita/evasione.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×10 | 2.910 |
-| Schinieri Mizutsune | 63 | — | [Colpo doppio](../abilita/colpo-doppio.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×10 | 2.910 |
+| Schinieri Mizutsune | 63 | — | [Spartito d'affinità](../abilita/spartito-d-affinita.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×10 | 2.910 |
 | **Totale** | **315** | **3** |  |  |  |
 
 </div>
@@ -36,7 +36,7 @@ Armatura di **rango B**, con i materiali del [Mizutsune](../mostri/058-mizutsune
 | Cotta Mizutsune | 224 | 1 | [Recupero](../abilita/recupero.md) 2 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×18<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×4 | 21.650 |
 | Bracciali Mizutsune | 224 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 2 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×18<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×4 | 21.650 |
 | Spira Mizutsune | 224 | 1 | [Evasione](../abilita/evasione.md) 2 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×18<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×4 | 21.650 |
-| Schinieri Mizutsune | 224 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×18<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×4 | 21.650 |
+| Schinieri Mizutsune | 224 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Spartito d'affinità](../abilita/spartito-d-affinita.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×18<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×4 | 21.650 |
 | **Totale** | **1.120** | **5** |  |  |  |
 
 </div>
@@ -51,7 +51,7 @@ Armatura di **rango B**, con i materiali del [Mizutsune](../mostri/058-mizutsune
 | Cotta Mizutsune | 338 | 2 | [Recupero](../abilita/recupero.md) 2 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×49<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.380 |
 | Bracciali Mizutsune | 338 | 1 | [Fomentare](../abilita/fomentare.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×49<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.380 |
 | Spira Mizutsune | 338 | 1 | [Evasione](../abilita/evasione.md) 2 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×49<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.380 |
-| Schinieri Mizutsune | 338 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Medicina](../abilita/medicina.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×49<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.380 |
+| Schinieri Mizutsune | 338 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Spartito d'affinità](../abilita/spartito-d-affinita.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×49<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.380 |
 | **Totale** | **1.690** | **7** |  |  |  |
 
 </div>
@@ -62,11 +62,11 @@ Armatura di **rango B**, con i materiali del [Mizutsune](../mostri/058-mizutsune
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Mizutsune | 441 | 2 | [Scherma](../abilita/scherma.md) 2 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×93<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×48<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×32 | 103.350 |
-| Cotta Mizutsune | 441 | 2 | [Recupero](../abilita/recupero.md) 3 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×93<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×48<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×32 | 103.350 |
-| Bracciali Mizutsune | 441 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Evasione potente](../abilita/evasione-potente.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×93<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×48<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×32 | 103.350 |
-| Spira Mizutsune | 441 | 1 | [Evasione](../abilita/evasione.md) 3 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×93<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×48<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×32 | 103.350 |
-| Schinieri Mizutsune | 441 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Medicina](../abilita/medicina.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×93<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×48<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×32 | 103.350 |
+| Elmo Mizutsune | 441 | 2 | [Scherma](../abilita/scherma.md) 2 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×74<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×38<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 103.350 |
+| Cotta Mizutsune | 441 | 2 | [Recupero](../abilita/recupero.md) 3 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×74<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×38<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 103.350 |
+| Bracciali Mizutsune | 441 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Evasione potente](../abilita/evasione-potente.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×74<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×38<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 103.350 |
+| Spira Mizutsune | 441 | 1 | [Evasione](../abilita/evasione.md) 3 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×74<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×38<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 103.350 |
+| Schinieri Mizutsune | 441 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Spartito d'affinità](../abilita/spartito-d-affinita.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×74<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×38<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 103.350 |
 | **Totale** | **2.205** | **9** |  |  |  |
 
 </div>
@@ -77,11 +77,11 @@ Armatura di **rango B**, con i materiali del [Mizutsune](../mostri/058-mizutsune
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Mizutsune | 565 | 2 | [Scherma](../abilita/scherma.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×225<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×135<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×30<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×90 | 221.620 |
-| Cotta Mizutsune | 565 | 3 | [Recupero](../abilita/recupero.md) 3<br>[Guardia](../abilita/guardia.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×225<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×135<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×30<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×90 | 221.620 |
-| Bracciali Mizutsune | 565 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Evasione potente](../abilita/evasione-potente.md) 2 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×225<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×135<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×30<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×90 | 221.620 |
-| Spira Mizutsune | 565 | 2 | [Evasione](../abilita/evasione.md) 3<br>[Instancabile](../abilita/instancabile.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×225<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×135<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×30<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×90 | 221.620 |
-| Schinieri Mizutsune | 565 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Medicina](../abilita/medicina.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×225<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×135<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×30<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×90 | 221.620 |
+| Elmo Mizutsune | 565 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Fomentare](../abilita/fomentare.md) 2 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×180<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×108<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 221.620 |
+| Cotta Mizutsune | 565 | 3 | [Difesa su](../abilita/difesa-su.md) 2<br>[Ripresa](../abilita/ripresa.md) 2 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×180<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×108<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 221.620 |
+| Bracciali Mizutsune | 565 | 2 | [Fomentare](../abilita/fomentare.md) 2<br>[Evasione potente](../abilita/evasione-potente.md) 2 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×180<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×108<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 221.620 |
+| Spira Mizutsune | 565 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Evasione](../abilita/evasione.md) 2 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×180<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×108<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 221.620 |
+| Schinieri Mizutsune | 565 | 2 | [Anormalità](../abilita/anormalita.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×180<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×108<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 221.620 |
 | **Totale** | **2.825** | **11** |  |  |  |
 
 </div>

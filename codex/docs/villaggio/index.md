@@ -1,6 +1,6 @@
 # Villaggio
 
-Il villaggio è della **gilda**: i cacciatori lo fanno crescere **donando materiali**. Ci sono **7 edifici**, ognuno dal livello 0 al **10** (il Calderone fino al **5**; l'Esca conta le esche pronte, fino a 10). Stato e donazioni da `/villaggio` o dal bottone **Villaggio** della Bacheca. Apri un edificio per i valori e i materiali di ogni livello.
+Il villaggio è della **gilda**: i cacciatori lo fanno crescere **donando materiali**. Ci sono **7 edifici**, ognuno dal livello 0 al **10** (il Calderone fino al **5**; l'Esca conta le esche pronte, fino a 10). Stato e donazioni da `/villaggio` o dal bottone **Villaggio** della bacheca di alma-village. Apri un edificio per i valori e i materiali di ogni livello.
 
 ## Edifici
 
@@ -8,7 +8,7 @@ Il villaggio è della **gilda**: i cacciatori lo fanno crescere **donando materi
 |---|---|
 | [Capo](capo.md) | attiva i raid e decide la vita del loro mostro; nessun edificio lo supera |
 | [Fabbro](fabbro.md) | più danno ai mostri dei raid |
-| [Barriere](barriere.md) | raid più lunghi, più tempo per difendersi |
+| [Balista](balista.md) | colpisce da sola il mostro del raid ogni ora |
 | [Miniera](miniera.md) | consegna minerali e gioielli a tutti ogni 11 mostri uccisi meno il suo livello |
 | [Fattoria](fattoria.md) | consegna piante, semi, insetti e gioielli a tutti ogni 11 mostri uccisi meno il suo livello |
 | [Calderone](calderone.md) | consegna materiali di mostri ogni 15 mostri uccisi meno il suo livello e permette di scambiarli |
@@ -39,10 +39,11 @@ Dal menu `/villaggio` la Gilda può far **salire** o **scendere** la caccia di u
 
 ## Raid
 
-Con il Capo almeno al livello 1, ogni tanto un mostro **attacca il villaggio**: tra le **7 e le 23**, da 5 a 8 ore dopo il raid precedente, e solo se qualcuno ha attaccato o fatto una ricerca negli ultimi 15 minuti. Se la pausa finisce di notte, il raid parte la mattina, dopo il primo mostro ucciso.
+Con il Capo almeno al livello 1, ogni tanto un mostro **attacca il villaggio** nel canale **alma-village**: tra le **7 e le 23** (l'ultimo parte alle 21), da **3 a 6 ore** dopo la fine del raid precedente, e solo se qualcuno ha attaccato o fatto una ricerca negli ultimi 15 minuti. Se la pausa finisce di notte, il raid parte la mattina, dopo il primo mostro ucciso.
 
 - Il bottone **Difendi** dà un colpo a testa per raid: il danno è il tuo livello diviso 50 (minimo 1) più il livello del [Fabbro](fabbro.md).
-- La vita del mostro dipende dal [Capo](capo.md); il raid dura **1 ora** più **20 minuti** per ogni livello delle [Barriere](barriere.md) (dalla 0.11.6).
+- La vita del mostro è **5 volte** quella di base del [Capo](capo.md), **+10% ogni 2 livelli** del Capo; il raid dura **2 ore** (dalla 0.12; prima 1 ora più 20 minuti per livello delle Barriere, ogni 5-8 ore).
+- La [Balista](balista.md) colpisce il mostro da sola ogni ora. Il messaggio del raid resta nel canale, con il risultato, fino al raid successivo.
 - Se il mostro non viene sconfitto in tempo: **15%** che se ne vada senza danni; altrimenti, se c'è un'[esca](esca.md) pronta, la distrugge; altrimenti un edificio a caso di livello 2 o più perde un livello.
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

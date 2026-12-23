@@ -10,8 +10,8 @@ Materiale **non comune** del [Tetsucabra](../mostri/032-tetsucabra.md), il mostr
 
 ## A cosa serve
 
-- **Armature:** [Set Tetsucabra](../armature/set-tetsucabra.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
-- **Villaggio:** [Calderone](../villaggio/calderone.md) livello 2 ×308 (totale della gilda)
+- **Armature:** [Set Tetsucabra](../armature/set-tetsucabra.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
+- **Villaggio:** [Calderone](../villaggio/calderone.md) livello 2 ×246 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

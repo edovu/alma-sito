@@ -37,37 +37,45 @@
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Cinta (1) |
 | [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Elmo (1 → 2) |
 | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Stivali (1) |
-| [Set Rathalos](../armature/set-rathalos.md) | C | Guanti (2) |
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Elmo (1) |
 | [Set Gammoth](../armature/set-gammoth.md) | B | Torso (1) |
 | [Set Astalos](../armature/set-astalos.md) | B | Stivali (1) |
-| [Set Mizutsune](../armature/set-mizutsune.md) | B | Elmo (1 → 3) |
+| [Set Mizutsune](../armature/set-mizutsune.md) | B | Elmo (1 → 2) |
 | [Set Diablos](../armature/set-diablos.md) | B | Elmo (2) |
-| [Set Zinogre](../armature/set-zinogre.md) | B | Stivali (1 → 2) |
-| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Elmo (1) |
+| [Set Zinogre](../armature/set-zinogre.md) | B | Stivali (2) |
+| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Elmo (1 → 3) |
 | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Guanti (1 → 2) |
 | [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Torso (1 → 3) |
 | [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Stivali (2) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Cinta (1 → 2) |
-| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Stivali (1 → 2) |
+| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Stivali (1 → 3) |
 | [Set Rajang](../armature/set-rajang.md) | A | Cinta (2) |
-| [Set Valstrax](../armature/set-valstrax.md) | A | Elmo (1) |
+| [Set Valstrax](../armature/set-valstrax.md) | A | Elmo (2) |
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Elmo (1 → 2) |
-| [Set Uragaan](../armature/set-uragaan.md) | A | Stivali (1 → 2) |
-| [Set Amatsu](../armature/set-amatsu.md) | A | Guanti (1) |
-| [Set Akantor](../armature/set-akantor.md) | A | Stivali (2) |
+| [Set Uragaan](../armature/set-uragaan.md) | A | Stivali (1 → 3) |
+| [Set Amatsu](../armature/set-amatsu.md) | A | Guanti (3) |
+| [Set Akantor](../armature/set-akantor.md) | A | Stivali (2 → 3) |
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Elmo (2) |
 | [Set Alatreon](../armature/set-alatreon.md) | S | Cinta (2) |
-| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Guanti (1 → 2) |
-| [Set Nakarkos](../armature/set-nakarkos.md) | S | Torso (1 → 2) |
+| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Guanti (1 → 3) |
+| [Set Nakarkos](../armature/set-nakarkos.md) | S | Torso (1 → 3) |
 | [Set Fatalis](../armature/set-fatalis.md) | S | Guanti (2) |
-| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Stivali (1) |
-| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Guanti (1 → 2) |
+| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Stivali (2) |
+| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Guanti (1 → 3) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Scherma 2 | 2 | 1 |  | 0 |
+| Gemma fusa Scherma 2 · Stamina su 1 | 2 | 1 |  | 0 |
+| Gemma fusa Scherma 3 · Evasione 2 | 3 | 1 |  | 0 |
+| Gemma fusa Scherma 3 · Instancabile 2 | 3 | 1 |  | 0 |
+| Gemma fusa Scherma 3 · Colpo doppio 2 | 3 | 1 |  | 0 |
+| Gemma fusa Scherma 3 · Oscurità 2 | 3 | 1 |  | 0 |
+| Gemma fusa Scherma 3 · Tenacia 1 | 3 | 1 |  | 0 |
+| Gemma fusa Scherma 3 · Conversione critica 1 | 3 | 1 |  | 0 |
+| Gemma fusa Scherma 3 · Colpo fortunato 1 | 3 | 1 |  | 0 |
 | Gemma Scherma I | 1 | 120 | Gioiello akito ×3<br>Yian Kut-Ku blu: Scaglia ×28 | 55.900 |
 | Gemma Scherma II | 2 | 250 | Gioiello scorrisangue ×8<br>Seregios: Scaglia ×50<br>Diablos nera: Corno ×14 | 833.600 |
 | Gemma Scherma III | 3 | 350 | Gioiello lapislazuli ×10<br>Seregios: Gemma ×161<br>Diablos nera: Gemma ×63 | 3.500.000 |

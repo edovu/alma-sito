@@ -10,7 +10,7 @@ Materiale **non comune** del [Rathian rosa](../mostri/068-rathian-rosa.md), il m
 
 ## A cosa serve
 
-- **Armature:** [Set Rathian rosa](../armature/set-rathian-rosa.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
+- **Armature:** [Set Rathian rosa](../armature/set-rathian-rosa.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
 - **Gemme:** [Gemma Occhio critico I](gemma-occhio-critico-i.md) ×11, [Gemma Incoraggiare II](gemma-incoraggiare-ii.md) ×14
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

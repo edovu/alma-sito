@@ -39,24 +39,25 @@
 | [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Cinta (1 → 2) |
 | [Set Gypceros](../armature/set-gypceros.md) | C | Cinta (2) |
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Guanti (1 → 2) |
+| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Stivali (2) |
 | [Set Qurupeco](../armature/set-qurupeco.md) | C | Torso (2) |
 | [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Torso (1 → 2) |
 | [Set Nerscylla](../armature/set-nerscylla.md) | C | Guanti (1 → 2) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Elmo (2) |
 | [Set Rathian](../armature/set-rathian.md) | C | Elmo (1 → 2) |
 | [Set Plesioth](../armature/set-plesioth.md) | C | Stivali (1 → 2) |
+| [Set Basarios](../armature/set-basarios.md) | C | Cinta (1) |
 | [Set Malfestio](../armature/set-malfestio.md) | C | Elmo (2) |
 | [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Cinta (1 → 3) |
-| [Set Mizutsune](../armature/set-mizutsune.md) | B | Stivali (1) |
 | [Set Chameleos](../armature/set-chameleos.md) | B | Torso (1 → 2) |
-| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Stivali (1) |
+| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Stivali (3) |
 | [Set Najarala](../armature/set-najarala.md) | B | Stivali (1 → 2) |
 | [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Torso (1 → 3) |
-| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Guanti (1 → 2) |
-| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Cinta (1) |
+| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Guanti (1 → 3) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Cinta (1 → 3) |
 | [Set Seregios](../armature/set-seregios.md) | A | Stivali (2) |
 | [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Elmo (1 → 2) |
-| [Set Deviljho](../armature/set-deviljho.md) | A | Stivali (1) |
+| [Set Deviljho](../armature/set-deviljho.md) | A | Stivali (3) |
 | [Set Lunastra](../armature/set-lunastra.md) | A | Cinta (1 → 2) |
 | [Set Alatreon](../armature/set-alatreon.md) | S | Stivali (1 → 2) |
 
@@ -64,6 +65,17 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Medicina 2 | 2 | 1 |  | 0 |
+| Gemma fusa Medicina 2 · Anormalità 2 | 2 | 1 |  | 0 |
+| Gemma fusa Medicina 2 · Difesa su 1 | 2 | 1 |  | 0 |
+| Gemma fusa Medicina 2 · Difesa su 2 · Maledizione 1 | 2 | 1 |  | 0 |
+| Gemma fusa Medicina 2 · Incoraggiare 2 | 2 | 1 |  | 0 |
+| Gemma fusa Medicina 2 · Furia 2 | 2 | 1 |  | 0 |
+| Gemma fusa Medicina 3 | 3 | 1 |  | 0 |
+| Gemma fusa Medicina 3 · Recupero 2 | 3 | 1 |  | 0 |
+| Gemma fusa Medicina 3 · Instancabile 2 | 3 | 1 |  | 0 |
+| Gemma fusa Medicina 3 · Evasione 2 | 3 | 1 |  | 0 |
+| Gemma fusa Medicina 3 · Guardia 2 | 3 | 1 |  | 0 |
 | Gemma Medicina I | 1 | 60 | Gioiello suiko ×3<br>Regina Vespoid: Carapace ×17 | 20.200 |
 | Gemma Medicina II | 2 | 200 | Gioiello scorrisangue ×8<br>Chameleos: Coda ×50<br>Khezu rosso: Pelle ×14 | 833.600 |
 | Gemma Medicina III | 3 | 300 | Gioiello lapislazuli ×10<br>Chameleos: Gemma ×161<br>Khezu rosso: Gemma ×63 | 2.500.000 |

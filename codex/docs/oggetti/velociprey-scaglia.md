@@ -11,7 +11,7 @@ Materiale **comune** del [Velociprey](../mostri/006-velociprey.md), il mostro di
 ## A cosa serve
 
 - **Armi:** Iniziale III (tutte le classi, ×6)
-- **Armature:** [Set Velociprey](../armature/set-velociprey.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo); [Set Velocidrome](../armature/set-velocidrome.md) (T1 ×6 a pezzo, T2 ×10 a pezzo, T3 ×30 a pezzo, T4 ×66 a pezzo, T5 ×180 a pezzo)
+- **Armature:** [Set Velociprey](../armature/set-velociprey.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo); [Set Velocidrome](../armature/set-velocidrome.md) (T1 ×6 a pezzo, T2 ×10 a pezzo, T3 ×30 a pezzo, T4 ×53 a pezzo, T5 ×144 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

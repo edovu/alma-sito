@@ -1,6 +1,6 @@
 # Spada lunga
 
-Arma da taglio. Più attacchi metti a segno sul mostro, più fai danni.
+Arma da taglio. Due giri da tre colpi, il secondo più forte; il critico fa sanguinare.
 
 ## Come si calcola il danno
 
@@ -10,15 +10,20 @@ Arma da taglio. Più attacchi metti a segno sul mostro, più fai danni.
 4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,2** più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
 5. **− difesa del mostro** (le armi Tuono e Antico ne ignorano una parte: la *Perforazione*), poi i bonus finali (stati, veleno, essenze di squadra…).
 
-**Esempio:** al livello 100 (attacco 115) con **Spada Lunga Osso VI** (attacco ×1,772), il primo colpo della combo (×1,4) vale 115 × 1,772 × 1,4 ≈ **285**, prima di critico e difesa del mostro.
+**Esempio:** al livello 100 (attacco 115) con **Spada Lunga Osso VI** (attacco ×1,772), il primo colpo della combo (×1,54) vale 115 × 1,772 × 1,54 ≈ **314**, prima di critico e difesa del mostro.
 
 Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
 ## Combo
 
-Ogni colpo vale **×1,4, più 0,05 per ogni attacco** che hai già fatto con la Spada lunga su quel mostro, fino a 20 attacchi (×2,4).
+**Due giri da 3 colpi**, ognuno ×1,4: il primo giro **+10%**, il secondo **+20%** (dalla 0.12).
 
-- **Critico**: conta come **2 attacchi**.
+| Colpo | Danno |
+|---|---|
+| 1, 2, 3 | ×1,54 |
+| 4, 5, 6 | ×1,68 |
+
+- **Critico**: sanguinamento (+1 stack).
 - Contro un mostro KO: un altro +10%.
 
 ## Armi

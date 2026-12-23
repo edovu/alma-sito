@@ -4,14 +4,14 @@ Box di gilda: contiene **3 [Ticket mostri 81-100](ticket-mostri-81-100.md)**, 2 
 
 ## Dove si ottiene
 
-- Spedizione [Foresta antica](../spedizioni/foresta-antica.md) (dal livello 200): 2% a viaggio, ×1.
-- Spedizione [Caverna di cristallo](../spedizioni/caverna-di-cristallo.md) (dal livello 240): 2% a viaggio, ×1.
-- Spedizione [Santuario celeste](../spedizioni/santuario-celeste.md) (dal livello 280): 2% a viaggio, ×1.
-- Spedizione [Faglia di brace](../spedizioni/faglia-di-brace.md) (dal livello 310): 2% a viaggio, ×1.
-- Spedizione [Lago di ossidiana](../spedizioni/lago-di-ossidiana.md) (dal livello 350): 2% a viaggio, ×1.
-- Spedizione [Abisso cristallino](../spedizioni/abisso-cristallino.md) (dal livello 390): 2% a viaggio, ×1.
-- Spedizione [Cima dell'aurora](../spedizioni/cima-dell-aurora.md) (dal livello 440): 2% a viaggio, ×1.
-- Spedizione [Giardino eterno](../spedizioni/giardino-eterno.md) (dal livello 490): 2% a viaggio, ×1.
+- Spedizione [Foresta antica](../spedizioni/foresta-antica.md) (dal livello 200): 25% a viaggio, ×1.
+- Spedizione [Caverna di cristallo](../spedizioni/caverna-di-cristallo.md) (dal livello 240): 25% a viaggio, ×1.
+- Spedizione [Santuario celeste](../spedizioni/santuario-celeste.md) (dal livello 280): 25% a viaggio, ×1.
+- Spedizione [Faglia di brace](../spedizioni/faglia-di-brace.md) (dal livello 310): 25% a viaggio, ×1.
+- Spedizione [Lago di ossidiana](../spedizioni/lago-di-ossidiana.md) (dal livello 350): 25% a viaggio, ×1.
+- Spedizione [Abisso cristallino](../spedizioni/abisso-cristallino.md) (dal livello 390): 25% a viaggio, ×1.
+- Spedizione [Cima dell'aurora](../spedizioni/cima-dell-aurora.md) (dal livello 440): 25% a viaggio, ×1.
+- Spedizione [Giardino eterno](../spedizioni/giardino-eterno.md) (dal livello 490): 25% a viaggio, ×1.
 - Dai mostri della caccia, in base al tuo livello: vedi [Box di gilda](../spedizioni/index.md#box-di-gilda).
 
 ## A cosa serve

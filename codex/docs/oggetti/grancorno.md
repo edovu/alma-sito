@@ -10,7 +10,7 @@ Pianta della **Fattoria**, disponibile dal livello 150 del cacciatore.
 ## A cosa serve
 
 - **Armi:** Fattoria IV (tutte le classi, ×46)
-- **Armature:** [Set Fortuna](../armature/set-fortuna.md) (T4 ×93 a pezzo); [Set Avidità](../armature/set-avidita.md) (T2 ×18 a pezzo); [Set Saggezza](../armature/set-saggezza.md) (T1 ×12 a pezzo)
+- **Armature:** [Set Fortuna](../armature/set-fortuna.md) (T4 ×74 a pezzo); [Set Avidità](../armature/set-avidita.md) (T2 ×18 a pezzo); [Set Saggezza](../armature/set-saggezza.md) (T1 ×12 a pezzo)
 
 ## Mercato
 

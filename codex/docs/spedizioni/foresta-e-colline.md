@@ -10,7 +10,7 @@
 | [Seme potenza](../oggetti/seme-potenza.md) | non comune | 40% | 2–4 |
 | [Minerale di ferro](../oggetti/minerale-di-ferro.md) | non comune | 40% | 2–4 |
 | [Spazzatura](../oggetti/spazzatura.md) | raro | 20% | 1–2 |
-| [Box di gilda bronzo](../oggetti/box-di-gilda-bronzo.md) | box | 5% | 1 |
+| [Box di gilda bronzo](../oggetti/box-di-gilda-bronzo.md) | box | 25% | 1 |
 
 ---
 

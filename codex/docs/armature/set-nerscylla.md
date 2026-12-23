@@ -12,7 +12,7 @@ Armatura di **rango C**, con i materiali del [Nerscylla](../mostri/037-nerscylla
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Nerscylla | 43 | — | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×10 | 1.600 |
+| Elmo Nerscylla | 43 | — | [Attacco sonno](../abilita/attacco-sonno.md) 1 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×10 | 1.600 |
 | Cotta Nerscylla | 43 | 1 | [Status up](../abilita/status-up.md) 1 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×10 | 1.600 |
 | Bracciali Nerscylla | 43 | — | [Medicina](../abilita/medicina.md) 1 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×10 | 1.600 |
 | Spira Nerscylla | 43 | — | [Opportunista](../abilita/opportunista.md) 1 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×10 | 1.600 |
@@ -27,7 +27,7 @@ Armatura di **rango C**, con i materiali del [Nerscylla](../mostri/037-nerscylla
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Nerscylla | 209 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×18<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×4 | 19.310 |
+| Elmo Nerscylla | 209 | 1 | [Attacco sonno](../abilita/attacco-sonno.md) 1 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×18<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×4 | 19.310 |
 | Cotta Nerscylla | 209 | 1 | [Status up](../abilita/status-up.md) 2 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×18<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×4 | 19.310 |
 | Bracciali Nerscylla | 209 | 1 | [Medicina](../abilita/medicina.md) 2 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×18<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×4 | 19.310 |
 | Spira Nerscylla | 209 | — | [Opportunista](../abilita/opportunista.md) 2 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×18<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×4 | 19.310 |
@@ -42,7 +42,7 @@ Armatura di **rango C**, con i materiali del [Nerscylla](../mostri/037-nerscylla
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Nerscylla | 328 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Recupero](../abilita/recupero.md) 1 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×49<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.490 |
+| Elmo Nerscylla | 328 | 1 | [Attacco sonno](../abilita/attacco-sonno.md) 1<br>[Recupero](../abilita/recupero.md) 1 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×49<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.490 |
 | Cotta Nerscylla | 328 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×49<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.490 |
 | Bracciali Nerscylla | 328 | 1 | [Medicina](../abilita/medicina.md) 2 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×49<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.490 |
 | Spira Nerscylla | 328 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×49<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.490 |
@@ -57,11 +57,11 @@ Armatura di **rango C**, con i materiali del [Nerscylla](../mostri/037-nerscylla
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Nerscylla | 434 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Recupero](../abilita/recupero.md) 2 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×93<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×48<br>[Nerscylla: Gemma](../oggetti/nerscylla-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×32 | 98.920 |
-| Cotta Nerscylla | 434 | 2 | [Anormalità](../abilita/anormalita.md) 1 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×93<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×48<br>[Nerscylla: Gemma](../oggetti/nerscylla-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×32 | 98.920 |
-| Bracciali Nerscylla | 434 | 1 | [Medicina](../abilita/medicina.md) 2 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×93<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×48<br>[Nerscylla: Gemma](../oggetti/nerscylla-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×32 | 98.920 |
-| Spira Nerscylla | 434 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×93<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×48<br>[Nerscylla: Gemma](../oggetti/nerscylla-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×32 | 98.920 |
-| Schinieri Nerscylla | 434 | 1 | [Indebolito](../abilita/indebolito.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×93<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×48<br>[Nerscylla: Gemma](../oggetti/nerscylla-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×32 | 98.920 |
+| Elmo Nerscylla | 434 | 2 | [Attacco sonno](../abilita/attacco-sonno.md) 1<br>[Recupero](../abilita/recupero.md) 2 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×74<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×38<br>[Nerscylla: Gemma](../oggetti/nerscylla-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 98.920 |
+| Cotta Nerscylla | 434 | 2 | [Anormalità](../abilita/anormalita.md) 1 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×74<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×38<br>[Nerscylla: Gemma](../oggetti/nerscylla-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 98.920 |
+| Bracciali Nerscylla | 434 | 1 | [Medicina](../abilita/medicina.md) 2 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×74<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×38<br>[Nerscylla: Gemma](../oggetti/nerscylla-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 98.920 |
+| Spira Nerscylla | 434 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×74<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×38<br>[Nerscylla: Gemma](../oggetti/nerscylla-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 98.920 |
+| Schinieri Nerscylla | 434 | 1 | [Indebolito](../abilita/indebolito.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×74<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×38<br>[Nerscylla: Gemma](../oggetti/nerscylla-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 98.920 |
 | **Totale** | **2.170** | **7** |  |  |  |
 
 </div>
@@ -72,11 +72,11 @@ Armatura di **rango C**, con i materiali del [Nerscylla](../mostri/037-nerscylla
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Nerscylla | 562 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Recupero](../abilita/recupero.md) 2 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×225<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×135<br>[Nerscylla: Gemma](../oggetti/nerscylla-gemma.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×90 | 216.210 |
-| Cotta Nerscylla | 562 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×225<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×135<br>[Nerscylla: Gemma](../oggetti/nerscylla-gemma.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×90 | 216.210 |
-| Bracciali Nerscylla | 562 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×225<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×135<br>[Nerscylla: Gemma](../oggetti/nerscylla-gemma.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×90 | 216.210 |
-| Spira Nerscylla | 562 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×225<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×135<br>[Nerscylla: Gemma](../oggetti/nerscylla-gemma.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×90 | 216.210 |
-| Schinieri Nerscylla | 562 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×225<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×135<br>[Nerscylla: Gemma](../oggetti/nerscylla-gemma.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×90 | 216.210 |
+| Elmo Nerscylla | 562 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Attacco sonno](../abilita/attacco-sonno.md) 1 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×180<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×108<br>[Nerscylla: Gemma](../oggetti/nerscylla-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 216.210 |
+| Cotta Nerscylla | 562 | 2 | [Anormalità](../abilita/anormalita.md) 2<br>[Ripresa](../abilita/ripresa.md) 2 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×180<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×108<br>[Nerscylla: Gemma](../oggetti/nerscylla-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 216.210 |
+| Bracciali Nerscylla | 562 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Concentrazione](../abilita/concentrazione.md) 2 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×180<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×108<br>[Nerscylla: Gemma](../oggetti/nerscylla-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 216.210 |
+| Spira Nerscylla | 562 | 1 | [Furia](../abilita/furia.md) 2<br>[Vita su](../abilita/vita-su.md) 2 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×180<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×108<br>[Nerscylla: Gemma](../oggetti/nerscylla-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 216.210 |
+| Schinieri Nerscylla | 562 | 2 | [Difesa su](../abilita/difesa-su.md) 2<br>[Indebolito](../abilita/indebolito.md) 2 | [Nerscylla: Carapace](../oggetti/nerscylla-carapace.md) ×180<br>[Nerscylla: Seta](../oggetti/nerscylla-seta.md) ×108<br>[Nerscylla: Gemma](../oggetti/nerscylla-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 216.210 |
 | **Totale** | **2.810** | **9** |  |  |  |
 
 </div>

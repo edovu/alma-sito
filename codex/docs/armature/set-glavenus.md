@@ -19,7 +19,7 @@ Armatura di **rango B**, con i materiali del [Glavenus](../mostri/059-glavenus.m
 | Cotta Glavenus | 64 | 1 | [Indebolito](../abilita/indebolito.md) 1 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×10 | 2.980 |
 | Bracciali Glavenus | 64 | 1 | [Opportunista](../abilita/opportunista.md) 1 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×10 | 2.980 |
 | Spira Glavenus | 64 | — | [Attacco su](../abilita/attacco-su.md) 1 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×10 | 2.980 |
-| Schinieri Glavenus | 64 | — | [Punto debole](../abilita/punto-debole.md) 1 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×10 | 2.980 |
+| Schinieri Glavenus | 64 | — | [Spaccamostri](../abilita/spaccamostri.md) 1 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×10 | 2.980 |
 | **Totale** | **320** | **3** |  |  |  |
 
 </div>
@@ -34,7 +34,7 @@ Armatura di **rango B**, con i materiali del [Glavenus](../mostri/059-glavenus.m
 | Cotta Glavenus | 224 | 1 | [Indebolito](../abilita/indebolito.md) 2 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×18<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×4 | 21.760 |
 | Bracciali Glavenus | 224 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×18<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×4 | 21.760 |
 | Spira Glavenus | 224 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×18<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×4 | 21.760 |
-| Schinieri Glavenus | 224 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×18<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×4 | 21.760 |
+| Schinieri Glavenus | 224 | 1 | [Spaccamostri](../abilita/spaccamostri.md) 2 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×18<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×4 | 21.760 |
 | **Totale** | **1.120** | **5** |  |  |  |
 
 </div>
@@ -49,7 +49,7 @@ Armatura di **rango B**, con i materiali del [Glavenus](../mostri/059-glavenus.m
 | Cotta Glavenus | 339 | 2 | [Indebolito](../abilita/indebolito.md) 2 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×49<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.570 |
 | Bracciali Glavenus | 339 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×49<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.570 |
 | Spira Glavenus | 339 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×49<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.570 |
-| Schinieri Glavenus | 339 | 1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×49<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.570 |
+| Schinieri Glavenus | 339 | 1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Spaccamostri](../abilita/spaccamostri.md) 1 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×49<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.570 |
 | **Totale** | **1.695** | **7** |  |  |  |
 
 </div>
@@ -60,11 +60,11 @@ Armatura di **rango B**, con i materiali del [Glavenus](../mostri/059-glavenus.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Glavenus | 442 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×93<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×48<br>[Glavenus: Gemma](../oggetti/glavenus-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×32 | 103.560 |
-| Cotta Glavenus | 442 | 2 | [Indebolito](../abilita/indebolito.md) 2 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×93<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×48<br>[Glavenus: Gemma](../oggetti/glavenus-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×32 | 103.560 |
-| Bracciali Glavenus | 442 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×93<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×48<br>[Glavenus: Gemma](../oggetti/glavenus-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×32 | 103.560 |
-| Spira Glavenus | 442 | 1 | [Attacco su](../abilita/attacco-su.md) 3 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×93<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×48<br>[Glavenus: Gemma](../oggetti/glavenus-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×32 | 103.560 |
-| Schinieri Glavenus | 442 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×93<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×48<br>[Glavenus: Gemma](../oggetti/glavenus-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×32 | 103.560 |
+| Elmo Glavenus | 442 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×74<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×38<br>[Glavenus: Gemma](../oggetti/glavenus-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 103.560 |
+| Cotta Glavenus | 442 | 2 | [Indebolito](../abilita/indebolito.md) 2 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×74<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×38<br>[Glavenus: Gemma](../oggetti/glavenus-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 103.560 |
+| Bracciali Glavenus | 442 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×74<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×38<br>[Glavenus: Gemma](../oggetti/glavenus-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 103.560 |
+| Spira Glavenus | 442 | 1 | [Attacco su](../abilita/attacco-su.md) 3 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×74<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×38<br>[Glavenus: Gemma](../oggetti/glavenus-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 103.560 |
+| Schinieri Glavenus | 442 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Spaccamostri](../abilita/spaccamostri.md) 1 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×74<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×38<br>[Glavenus: Gemma](../oggetti/glavenus-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 103.560 |
 | **Totale** | **2.210** | **9** |  |  |  |
 
 </div>
@@ -75,11 +75,11 @@ Armatura di **rango B**, con i materiali del [Glavenus](../mostri/059-glavenus.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Glavenus | 565 | 2 | [Oscurità](../abilita/oscurita.md) 1<br>[Status up](../abilita/status-up.md) 2 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×225<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×135<br>[Glavenus: Gemma](../oggetti/glavenus-gemma.md) ×30<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×90 | 221.870 |
-| Cotta Glavenus | 565 | 3 | [Indebolito](../abilita/indebolito.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×225<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×135<br>[Glavenus: Gemma](../oggetti/glavenus-gemma.md) ×30<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×90 | 221.870 |
-| Bracciali Glavenus | 565 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×225<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×135<br>[Glavenus: Gemma](../oggetti/glavenus-gemma.md) ×30<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×90 | 221.870 |
-| Spira Glavenus | 565 | 2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Pazienza](../abilita/pazienza.md) 1 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×225<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×135<br>[Glavenus: Gemma](../oggetti/glavenus-gemma.md) ×30<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×90 | 221.870 |
-| Schinieri Glavenus | 565 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×225<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×135<br>[Glavenus: Gemma](../oggetti/glavenus-gemma.md) ×30<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×90 | 221.870 |
+| Elmo Glavenus | 565 | 2 | [Status up](../abilita/status-up.md) 2<br>[Oscurità](../abilita/oscurita.md) 2 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×180<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×108<br>[Glavenus: Gemma](../oggetti/glavenus-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 221.870 |
+| Cotta Glavenus | 565 | 3 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Indebolito](../abilita/indebolito.md) 2 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×180<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×108<br>[Glavenus: Gemma](../oggetti/glavenus-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 221.870 |
+| Bracciali Glavenus | 565 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Kickboxer](../abilita/kickboxer.md) 2 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×180<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×108<br>[Glavenus: Gemma](../oggetti/glavenus-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 221.870 |
+| Spira Glavenus | 565 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Concentrazione](../abilita/concentrazione.md) 2 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×180<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×108<br>[Glavenus: Gemma](../oggetti/glavenus-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 221.870 |
+| Schinieri Glavenus | 565 | 2 | [Fortezza](../abilita/fortezza.md) 2<br>[Spaccamostri](../abilita/spaccamostri.md) 2 | [Glavenus: Scaglia](../oggetti/glavenus-scaglia.md) ×180<br>[Glavenus: Coda](../oggetti/glavenus-coda.md) ×108<br>[Glavenus: Gemma](../oggetti/glavenus-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 221.870 |
 | **Totale** | **2.825** | **11** |  |  |  |
 
 </div>

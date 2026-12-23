@@ -10,7 +10,7 @@ Materiale **non comune** del [Rajang](../mostri/077-rajang.md), il mostro di gra
 
 ## A cosa serve
 
-- **Armature:** [Set Rajang](../armature/set-rajang.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
+- **Armature:** [Set Rajang](../armature/set-rajang.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
 - **Gemme:** [Gemma Colpo disarmato II](gemma-colpo-disarmato-ii.md) ×50, [Gemma Essenza del Rajang](gemma-essenza-del-rajang.md) ×28, [Gemma Essenza del Rajang II](gemma-essenza-del-rajang-ii.md) ×63
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

@@ -10,8 +10,8 @@ Materiale **comune** del [Gendrome](../mostri/015-gendrome.md), il mostro di gra
 
 ## A cosa serve
 
-- **Armature:** [Set Gendrome](../armature/set-gendrome.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
-- **Gemme:** [Gemma Maestro del Ko I](gemma-maestro-del-ko-i.md) ×17
+- **Armature:** [Set Gendrome](../armature/set-gendrome.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo)
+- **Gemme:** [Gemma Maestro del Ko I](gemma-maestro-del-ko-i.md) ×17, [Gemma Attacco paralisi](gemma-attacco-paralisi.md) ×17
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

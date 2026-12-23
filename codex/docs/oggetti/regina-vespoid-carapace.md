@@ -10,8 +10,8 @@ Materiale **comune** del [Regina Vespoid](../mostri/024-regina-vespoid.md), il m
 
 ## A cosa serve
 
-- **Armature:** [Set Regina Vespoid](../armature/set-regina-vespoid.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
-- **Gemme:** [Gemma Medicina I](gemma-medicina-i.md) ×17
+- **Armature:** [Set Regina Vespoid](../armature/set-regina-vespoid.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo)
+- **Gemme:** [Gemma Medicina I](gemma-medicina-i.md) ×17, [Gemma Attacco veleno](gemma-attacco-veleno.md) ×17
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

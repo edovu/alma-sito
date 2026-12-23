@@ -2,6 +2,80 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.12 (parte 2)
+
+### Caccia
+
+- Nomi dei cicli: **Missioni del villaggio**, **Gilda basso grado**, **Missioni del Capovillaggio**, **Gilda alto grado**, **Gilda grado maestro**, **Hardcore**, **Apex**, **Extreme**, **Zenith**, **Musou**
+- Dal ciclo 6 il nome va nel mostro: **Hardcore Rathian**
+- Danno minimo: un colpo sotto l'1% della vita del mostro fa almeno lo **0,7%**
+- **Palla pittura**: solo negli ultimi **2 minuti**, una volta; se il mostro scappa torna **subito** com'era e tutti possono attaccarlo di nuovo
+
+### Miaosmith
+
+- Nel menu **Spedizione**: elmo e cotta per il Palico
+- **Arboricolo** piante e insetti, **Scavatore** minerali, **Gioielliere** gioielli, **Razziatore** box: **+150%** per pezzo
+- **Velocista**: spedizione **-5 minuti** per pezzo
+- Materiali dei luoghi **200-300**; 2 slot per le **gemme del gatto**, che si ottengono sciogliendo un pezzo (materiali rari dei mostri 1-30), al massimo **1 punto** per abilità
+
+### Armature
+
+- Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità
+- Abilità **combinate** in più a ogni gradino (T3 15-20%, T4 25-35%, T5 40-50% dei pezzi)
+- Abilità nuove (Spaccamostri, Spartiti, Attacco veleno...) sulle armature a tema
+- T5 **31-60**: 2 abilità da 2, senza quelle Maestro/Dio semplici; T5 **61-100**: 3 + 2
+- Armature **T4** e **T5**: materiali **-20%**
+
+### Villaggio
+
+- Edifici: materiali **-20%** a ogni livello
+- **Raid** in **alma-village**: **2 ore** (7-23), uno ogni **3-6 ore**, vita **x5** +10% ogni 2 livelli del Capo; il messaggio resta
+- **Balista** al posto delle Barriere (max 5): ogni ora colpisce da sola per **livello x 2^livello** danni
+- Copia della cassetta delle lettere (Fattoria, Miniera, Palico) in **alma-village**
+
+### Bacheche
+
+- **alma-village**: Fabbro, Market, Spedizione, Box, Codice build, Set, Villaggio, Profilo, **Miaosmith**, Gruppo
+- **Caccia**: Set, Spedizione, Posta una missione, Box di gilda, Manichino; le finestre durano **90 secondi**
+
+## Versione 0.12
+
+### Stamina e armi
+
+- Stamina **3**, +1 ai livelli **31, 61, 91** (massimo **6**): vita dei mostri ricalcolata
+- Nuovi cicli d'attacco per **Corno**, **Lancia**, **Spada Lunga**, **Falcione**, **Lama caricata**, **Lancia-fucile**, **Balestra pesante**, **Arco** e **Tonfa**
+
+### Status e abilità
+
+- **Veleno** 0,1% della vita per stack (max 5); **sanguinamento** 1% del colpo per stack (max 10)
+- **Paralisi** +5 affinità; **fatica** 2 attacchi
+- **Recupero** cura una % del danno inflitto; **Concentrazione** dà danno a Spadone e Martello
+- Nuove abilità **solo gemme**: Rompiparti, Attacco status, Attacco furtivo, Punteggio e Attacco paralisi/veleno/fatica/sonno
+- Essenze più ricche: Nargacuga, Tigrex, Valstrax, Alatreon, Zinogre
+
+### Bottino
+
+- Spedizione **Notturna**: 8 ore, bottino x5; box dai luoghi **25%**
+- **Ticket sfida** 25% da ogni mostro; i sacchi danno anche box e ticket (15%)
+- Talismani nei box: **+10%** a ogni box aperto senza
+- Fuga: si torna indietro di **25-35** mostri
+
+### Gruppi di Caccia
+
+- Dal livello **100**, **250.000** zenny, al massimo **4** membri: bottone **Gruppo** in bacheca
+- **Punti Gilda** da Guild War e Festival, da spendere in **Taverna**: bonus di 24 ore per tutto il gruppo (zenny, mercato, missioni, fabbro, spedizioni, danno, difesa, esperienza)
+
+### Guild War
+
+- Ogni **2 giorni**, aperture **15-16** e **21-22**, un canale per gruppo
+- Livello 250, arma **Ferro VI** della tua classe, **5 abilità** tra 10 estratte
+- Scala di mostri: più gradini superi, più Punti Gilda
+
+### Festival Rosso / Blu
+
+- Un weekend: squadre **Rossa** e **Blu**, punti a ogni mostro ucciso
+- Vincenti **100** Punti Gilda e **5 box**, perdenti 50 e 1 box (con almeno 10 mostri)
+
 ## Versione 0.11.8
 
 ### Villaggio
@@ -19,6 +93,7 @@ Le note delle ultime versioni del bot, dalla più recente.
 ### Market
 
 - I **gioielli** (da suiko a lapislazuli) non hanno più un limite al giorno
+- **Ticket esperienza**: non più 25.000 esperienza, ma quella per salire dal livello massimo per usarlo (metà del giocatore più alto) al successivo: ogni ticket vale **almeno 1 livello**
 
 ### Materiali ridotti
 

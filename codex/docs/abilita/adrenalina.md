@@ -33,23 +33,26 @@
 | [Set Velociprey](../armature/set-velociprey.md) | D | Guanti (1 → 2) |
 | [Set Hermitaur](../armature/set-hermitaur.md) | D | Stivali (1 → 3) |
 | [Set Khezu](../armature/set-khezu.md) | C | Stivali (1 → 2) |
-| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Elmo (1) |
 | [Set Rathian](../armature/set-rathian.md) | C | Stivali (1) |
-| [Set Basarios](../armature/set-basarios.md) | C | Guanti (1) |
-| [Set Gammoth](../armature/set-gammoth.md) | B | Elmo (1) |
 | [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Torso (1 → 3) |
-| [Set Gore Magala](../armature/set-gore-magala.md) | A | Cinta (1 → 3) |
+| [Set Gore Magala](../armature/set-gore-magala.md) | A | Cinta (1 → 2) |
 | [Set Rajang](../armature/set-rajang.md) | A | Guanti (1 → 3) |
-| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Stivali (1 → 2) |
-| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Cinta (1) |
-| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Elmo (1 → 3) |
+| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Stivali (1 → 3) |
+| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Cinta (2) |
+| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Elmo (1 → 2) |
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Stivali (1 → 3) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Stivali (1 → 2) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Stivali (1 → 3) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Adrenalina 2 · Peso piuma 1 | 2 | 1 |  | 0 |
+| Gemma fusa Adrenalina 2 · Occhio critico 1 | 2 | 1 |  | 0 |
+| Gemma fusa Adrenalina 3 | 3 | 1 |  | 0 |
+| Gemma fusa Adrenalina 3 · Tenacia 1 | 3 | 1 |  | 0 |
+| Gemma fusa Adrenalina 3 · Stamina su 2 | 3 | 1 |  | 0 |
+| Gemma fusa Adrenalina 3 · Lampo 2 | 3 | 1 |  | 0 |
 | Gemma Adrenalina I | 1 | 120 | Gioiello akito ×3<br>Khezu rosso: Fluido ×28 | 55.900 |
 | Gemma Adrenalina II | 2 | 250 | Gioiello scorrisangue ×8<br>Rajang furioso: Pelle ×50<br>Alatreon: Placca ×14 | 833.600 |
 | Gemma Adrenalina III | 3 | 350 | Gioiello lapislazuli ×10<br>Rajang furioso: Gemma ×161<br>Alatreon: Gemma ×63 | 3.500.000 |

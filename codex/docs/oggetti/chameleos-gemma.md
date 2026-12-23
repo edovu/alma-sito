@@ -11,7 +11,7 @@ Materiale **raro** del [Chameleos](../mostri/065-chameleos.md), il mostro di gra
 ## A cosa serve
 
 - **Armi:** Status V (tutte le classi, ×418); Drago I (tutte le classi, ×40)
-- **Armature:** [Set Chameleos](../armature/set-chameleos.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
+- **Armature:** [Set Chameleos](../armature/set-chameleos.md) (T4 ×7 a pezzo, T5 ×24 a pezzo)
 - **Gemme:** [Gemma Medicina III](gemma-medicina-iii.md) ×161, [Gemma Difesa su III](gemma-difesa-su-iii.md) ×63
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

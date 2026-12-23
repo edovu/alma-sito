@@ -10,7 +10,7 @@ Materiale **non comune** del [Seregios](../mostri/075-seregios.md), il mostro di
 
 ## A cosa serve
 
-- **Armature:** [Set Seregios](../armature/set-seregios.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
+- **Armature:** [Set Seregios](../armature/set-seregios.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
 - **Gemme:** [Gemma Indebolito II](gemma-indebolito-ii.md) ×14, [Gemma Scherma II](gemma-scherma-ii.md) ×50, [Gemma Essenza del Seregios](gemma-essenza-del-seregios.md) ×28, [Gemma Essenza del Seregios II](gemma-essenza-del-seregios-ii.md) ×63
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

@@ -10,7 +10,7 @@ Materiale **comune** del [Rathalos azzurro](../mostri/069-rathalos-azzurro.md), 
 
 ## A cosa serve
 
-- **Armature:** [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
+- **Armature:** [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo)
 - **Gemme:** [Gemma Colpo doppio I](gemma-colpo-doppio-i.md) ×33
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

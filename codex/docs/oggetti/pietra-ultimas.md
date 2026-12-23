@@ -11,7 +11,7 @@ Minerale della **Miniera**, disponibile dal livello 390 del cacciatore.
 ## A cosa serve
 
 - **Armi:** Tuono IV (tutte le classi, ×138); Tuono V (tutte le classi, ×197); Status IV (tutte le classi, ×138); Status V (tutte le classi, ×197); Acqua IV (tutte le classi, ×154); Fuoco IV (tutte le classi, ×154); Ghiaccio III (tutte le classi, ×110); Ghiaccio IV (tutte le classi, ×166); Drago III (tutte le classi, ×131)
-- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 6 ×140, [Fabbro](../villaggio/fabbro.md) livello 7 ×153, [Barriere](../villaggio/barriere.md) livello 6 ×140, [Barriere](../villaggio/barriere.md) livello 7 ×153, [Miniera](../villaggio/miniera.md) livello 6 ×140, [Miniera](../villaggio/miniera.md) livello 7 ×153, [Calderone](../villaggio/calderone.md) livello 4 ×151 (totale della gilda)
+- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 6 ×112, [Fabbro](../villaggio/fabbro.md) livello 7 ×122, [Miniera](../villaggio/miniera.md) livello 6 ×112, [Miniera](../villaggio/miniera.md) livello 7 ×122, [Calderone](../villaggio/calderone.md) livello 4 ×121 (totale della gilda)
 
 ## Mercato
 

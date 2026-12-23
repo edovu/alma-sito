@@ -10,7 +10,7 @@ Materiale **raro** del [Astalos](../mostri/057-astalos.md), il mostro di grado 5
 
 ## A cosa serve
 
-- **Armature:** [Set Astalos](../armature/set-astalos.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
+- **Armature:** [Set Astalos](../armature/set-astalos.md) (T4 ×7 a pezzo, T5 ×24 a pezzo)
 - **Gemme:** [Gemma Vita su III](gemma-vita-su-iii.md) ×63
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

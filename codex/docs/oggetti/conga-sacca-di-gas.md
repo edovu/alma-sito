@@ -10,7 +10,7 @@ Materiale **raro** del [Conga](../mostri/003-conga.md), il mostro di grado 3.
 
 ## A cosa serve
 
-- **Armature:** [Set Conga](../armature/set-conga.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
+- **Armature:** [Set Conga](../armature/set-conga.md) (T4 ×7 a pezzo, T5 ×24 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

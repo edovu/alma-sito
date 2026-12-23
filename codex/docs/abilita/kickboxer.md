@@ -28,16 +28,20 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Conga](../armature/set-conga.md) | D | Guanti (1) |
+| [Set Conga](../armature/set-conga.md) | D | Guanti (1 → 2) |
 | [Set Congalala](../armature/set-congalala.md) | C | Torso (1) |
 | [Set Blangonga](../armature/set-blangonga.md) | C | Guanti (1) |
-| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Elmo (1) |
-| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Cinta (1) |
+| [Set Glavenus](../armature/set-glavenus.md) | B | Guanti (2) |
+| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Elmo (1 → 2) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Cinta (1 → 2) |
+| [Set Rajang](../armature/set-rajang.md) | A | Stivali (2) |
+| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Torso (2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Kickboxer 2 | 2 | 1 |  | 0 |
 | Gemma Kickboxer I | 1 | 120 | Gioiello akito ×3<br>Congalala smeraldo: Pelliccia ×28 | 42.600 |
 | Gemma Kickboxer II | 2 | 250 | Gioiello lucedisol ×8<br>Blangonga rame: Pelle ×50<br>Gore Magala: Corno ×14 | 385.500 |
 

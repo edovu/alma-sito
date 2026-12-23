@@ -28,21 +28,28 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Giaprey](../armature/set-giaprey.md) | D | Elmo (1) |
-| [Set Ceanataur](../armature/set-ceanataur.md) | D | Guanti (1) |
-| [Set Velocidrome](../armature/set-velocidrome.md) | D | Guanti (1) |
-| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Guanti (1) |
-| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Elmo (1) |
-| [Set Kirin](../armature/set-kirin.md) | C | Elmo (1), Torso (1) |
-| [Set Nargacuga](../armature/set-nargacuga.md) | B | Elmo (1), Cinta (1) |
-| [Set Astalos](../armature/set-astalos.md) | B | Torso (1), Cinta (1) |
-| [Set Barioth](../armature/set-barioth.md) | B | Stivali (1) |
-| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Cinta (1), Stivali (1) |
-| [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Elmo (1) |
-| [Set Seregios](../armature/set-seregios.md) | A | Guanti (1) |
-| [Set Valstrax](../armature/set-valstrax.md) | A | Cinta (1) |
-| [Set Brachydios](../armature/set-brachydios.md) | A | Torso (1) |
-| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Elmo (1), Torso (1) |
+| [Set Giaprey](../armature/set-giaprey.md) | D | Elmo (1 → 2), Torso (2), Cinta (2) |
+| [Set Ceanataur](../armature/set-ceanataur.md) | D | Guanti (1 → 2), Cinta (2) |
+| [Set Velocidrome](../armature/set-velocidrome.md) | D | Guanti (1 → 2) |
+| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Elmo (2) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Guanti (1), Cinta (2) |
+| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Elmo (1), Cinta (2) |
+| [Set Rathian](../armature/set-rathian.md) | C | Stivali (2) |
+| [Set Monoblos](../armature/set-monoblos.md) | C | Elmo (2), Stivali (1) |
+| [Set Basarios](../armature/set-basarios.md) | C | Stivali (2) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Elmo (2), Torso (2), Cinta (2) |
+| [Set Kirin](../armature/set-kirin.md) | C | Elmo (1), Torso (2), Cinta (2) |
+| [Set Nargacuga](../armature/set-nargacuga.md) | B | Elmo (2), Cinta (1) |
+| [Set Teostra](../armature/set-teostra.md) | B | Cinta (2) |
+| [Set Astalos](../armature/set-astalos.md) | B | Torso (1), Cinta (2) |
+| [Set Barioth](../armature/set-barioth.md) | B | Guanti (2), Stivali (1) |
+| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Cinta (1 → 2), Stivali (1 → 2) |
+| [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Elmo (1 → 2) |
+| [Set Seregios](../armature/set-seregios.md) | A | Guanti (2) |
+| [Set Valstrax](../armature/set-valstrax.md) | A | Cinta (1 → 2), Stivali (2) |
+| [Set Brachydios](../armature/set-brachydios.md) | A | Torso (2) |
+| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Elmo (1 → 2), Torso (1 → 2) |
+| [Set Lunastra](../armature/set-lunastra.md) | A | Elmo (2) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Cinta (1 → 2) |
 | [Set Alatreon](../armature/set-alatreon.md) | S | Guanti (2) |
 | [Set Nakarkos](../armature/set-nakarkos.md) | S | Elmo (1 → 2) |
@@ -55,6 +62,17 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Lampo 2 | 2 | 1 |  | 0 |
+| Gemma fusa Lampo 2 · Vita su 1 | 2 | 1 |  | 0 |
+| Gemma fusa Lampo 2 · Peso piuma 1 | 2 | 1 |  | 0 |
+| Gemma fusa Lampo 2 · Tutto per tutto 2 | 2 | 1 |  | 0 |
+| Gemma fusa Lampo 2 · Evasione 2 | 2 | 1 |  | 0 |
+| Gemma fusa Lampo 2 · Ripresa 2 | 2 | 1 |  | 0 |
+| Gemma fusa Lampo 2 · Evasione potente 2 | 2 | 1 |  | 0 |
+| Gemma fusa Lampo 2 · Stamina su 2 | 2 | 1 |  | 0 |
+| Gemma fusa Lampo 2 · Pazienza 1 | 2 | 1 |  | 0 |
+| Gemma fusa Lampo 2 · Carica su 1 | 2 | 1 |  | 0 |
+| Gemma fusa Lampo 2 · Indebolito 2 | 2 | 1 |  | 0 |
 | Gemma Lampo I | 1 | 120 | Gioiello akito ×3<br>Astalos: Scaglia ×28 | 42.600 |
 | Gemma Lampo II | 2 | 250 | Gioiello lucedisol ×8<br>Rathalos argentato: Corazza ×50<br>Kushala Daora ruggine: Piastra ×14 | 385.500 |
 

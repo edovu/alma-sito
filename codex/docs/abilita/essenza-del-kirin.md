@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Il tiro di Colpo doppio è Lucky (non aggiunge livelli).
+Il tiro di Colpo doppio è fortunato e il secondo colpo fa il 10% in più; Recupero cura anche la squadra.
 
 ## Dove si trova
 

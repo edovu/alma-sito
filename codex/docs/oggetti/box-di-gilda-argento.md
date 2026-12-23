@@ -4,8 +4,8 @@ Box di gilda: contiene **2 [Ticket mostri 21-40](ticket-mostri-21-40.md)**, 2 og
 
 ## Dove si ottiene
 
-- Spedizione [Deserto](../spedizioni/deserto.md) (dal livello 35): 5% a viaggio, ×1.
-- Spedizione [Giungla](../spedizioni/giungla.md) (dal livello 60): 5% a viaggio, ×1.
+- Spedizione [Deserto](../spedizioni/deserto.md) (dal livello 35): 25% a viaggio, ×1.
+- Spedizione [Giungla](../spedizioni/giungla.md) (dal livello 60): 25% a viaggio, ×1.
 - Dai mostri della caccia, in base al tuo livello: vedi [Box di gilda](../spedizioni/index.md#box-di-gilda).
 
 ## A cosa serve

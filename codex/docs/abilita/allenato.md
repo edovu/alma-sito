@@ -28,14 +28,17 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Cinta (2) |
+| [Set Qurupeco](../armature/set-qurupeco.md) | C | Stivali (2) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Guanti (1) |
-| [Set Diablos](../armature/set-diablos.md) | B | Stivali (1) |
-| [Set Uragaan](../armature/set-uragaan.md) | A | Elmo (1) |
+| [Set Diablos](../armature/set-diablos.md) | B | Stivali (2) |
+| [Set Uragaan](../armature/set-uragaan.md) | A | Elmo (2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Allenato 2 · Benedizione 1 | 2 | 1 |  | 0 |
 | Gemma Allenato I | 1 | 120 | Gioiello akito ×3<br>Monoblos: Guscio ×28 | 42.600 |
 | Gemma Allenato II | 2 | 250 | Gioiello lucedisol ×8<br>Uragaan: Mento ×50<br>Gravios nero: Midollo ×14 | 385.500 |
 

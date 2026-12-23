@@ -11,7 +11,7 @@ Minerale della **Miniera**, disponibile dal livello 440 del cacciatore.
 ## A cosa serve
 
 - **Armi:** Acqua V (tutte le classi, ×215); Fuoco V (tutte le classi, ×234); Ghiaccio V (tutte le classi, ×234); Drago IV (tutte le classi, ×199); Drago V (tutte le classi, ×268); Finale I (tutte le classi, ×160)
-- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 8 ×163, [Fabbro](../villaggio/fabbro.md) livello 9 ×170, [Fabbro](../villaggio/fabbro.md) livello 10 ×175, [Barriere](../villaggio/barriere.md) livello 8 ×163, [Barriere](../villaggio/barriere.md) livello 9 ×170, [Barriere](../villaggio/barriere.md) livello 10 ×175, [Miniera](../villaggio/miniera.md) livello 8 ×163, [Miniera](../villaggio/miniera.md) livello 9 ×170, [Miniera](../villaggio/miniera.md) livello 10 ×175, [Calderone](../villaggio/calderone.md) livello 5 ×172 (totale della gilda)
+- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 8 ×130, [Fabbro](../villaggio/fabbro.md) livello 9 ×136, [Fabbro](../villaggio/fabbro.md) livello 10 ×140, [Miniera](../villaggio/miniera.md) livello 8 ×130, [Miniera](../villaggio/miniera.md) livello 9 ×136, [Miniera](../villaggio/miniera.md) livello 10 ×140, [Calderone](../villaggio/calderone.md) livello 5 ×138 (totale della gilda)
 
 ## Mercato
 

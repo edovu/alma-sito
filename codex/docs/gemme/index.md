@@ -1,6 +1,6 @@
 # Gemme
 
-Ci sono **265 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli **slot** di armi, pezzi di armatura e talismani.
+Ci sono **661 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli **slot** di armi, pezzi di armatura e talismani.
 
 ## Come funzionano
 
@@ -18,14 +18,15 @@ Ci sono **265 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli 
 
 | Fascia | Gemme | Quando |
 |---|---|---|
-| [Fascia base](#fascia-base) | 55 | le gemme più semplici: la I dal livello 60, la II dal 200, la III dal 300 |
-| [Fascia media](#fascia-media) | 24 | la I dal livello 120, la II dal 250, la III dal 350 |
+| [Fascia base](#fascia-base) | 64 | le gemme più semplici: la I dal livello 60, la II dal 200, la III dal 300 |
+| [Fascia media](#fascia-media) | 29 | la I dal livello 120, la II dal 250, la III dal 350 |
 | [Fascia alta](#fascia-alta) | 25 | le abilità più forti: la I dal livello 120, la II dal 250, la III dal 350 |
 | [Gemme delle abilità combinate](#gemme-delle-abilita-combinate) | 26 | la I dal livello 120, la II dal 250, la III dal 350; danno livelli di più abilità insieme |
 | [Gemme essenza](#gemme-essenza) | 23 | dal livello 300; contano come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati (almeno 2) |
 | [Gemme essenza II](#gemme-essenza-ii) | 22 | dal livello 350, potenziando la gemma essenza; danno +1 livello dell'essenza, fino al suo massimo, solo se l'essenza è già attiva con i pezzi indossati. Non esistono per le essenze che hanno già il massimo a 1 |
 | [Gemme Maestro](#gemme-maestro) | 75 | dal livello 400; per ogni classe d'arma 5 gemme con 2 abilità ciascuna; valgono solo con un'arma della loro classe; si creano con 10 gemme per ciascuna delle loro abilità e non si vendono |
 | [Gemme Dio](#gemme-dio) | 15 | dal livello 400; una per classe d'arma, con tutte e 10 le abilità delle sue Maestro; vale solo con un'arma della sua classe; si crea con le 5 Maestro della classe e non si vende |
+| [Gemme fuse](#gemme-fuse) | 382 | dalla 0.12; si ottengono dal Fabbro **sciogliendo** un pezzo d'armatura **T5** (non indossato): la gemma ha le stesse abilità del pezzo, tranne quella del set. Pezzi con le stesse abilità danno la stessa gemma. Non si creano e non si vendono |
 
 ## Fascia base
 
@@ -39,6 +40,12 @@ Ci sono **265 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli 
 | Gemma Artiglieria I | [Artiglieria](../abilita/artiglieria.md) | 1 | 60 | Gioiello suiko ×3<br>Blangonga: Artiglio ×17 | 20.200 | 910 |
 | Gemma Artiglieria II | [Artiglieria](../abilita/artiglieria.md) | 2 | 200 | Gemma Artiglieria I ×1<br>Gioiello scorrisangue ×8<br>Agnaktor: Corazza ×50<br>Teostra: Criniera ×14 | 833.600 | 6.000 |
 | Gemma Artiglieria III | [Artiglieria](../abilita/artiglieria.md) | 3 | 300 | Gemma Artiglieria II ×1<br>Gioiello lapislazuli ×10<br>Agnaktor: Gemma ×161<br>Teostra: Gemma ×63 | 2.500.000 | 15.000 |
+| Gemma Attacco Status I | [Attacco Status](../abilita/attacco-status.md) | 1 | 60 | Gioiello suiko ×3<br>Gypceros: Pelle ×17 | 20.200 | — |
+| Gemma Attacco Status II | [Attacco Status](../abilita/attacco-status.md) | 2 | 200 | Gemma Attacco Status I ×1<br>Gioiello scorrisangue ×8<br>Brachydios: Melma ×50<br>Yama Tsukami: Radice ×14 | 833.600 | — |
+| Gemma Attacco fatica | [Attacco fatica](../abilita/attacco-fatica.md) | 1 | 60 | Gioiello suiko ×3<br>Khezu: Fluido ×17 | 20.200 | — |
+| Gemma Attacco paralisi | [Attacco paralisi](../abilita/attacco-paralisi.md) | 1 | 60 | Gioiello suiko ×3<br>Gendrome: Pelle ×17 | 20.200 | — |
+| Gemma Attacco sonno | [Attacco sonno](../abilita/attacco-sonno.md) | 1 | 60 | Gioiello suiko ×3<br>Tetsucabra: Pelle ×17 | 20.200 | — |
+| Gemma Attacco veleno | [Attacco veleno](../abilita/attacco-veleno.md) | 1 | 60 | Gioiello suiko ×3<br>Regina Vespoid: Carapace ×17 | 20.200 | — |
 | Gemma Balistica I | [Balistica](../abilita/balistica.md) | 1 | 60 | Gioiello suiko ×3<br>Shogun Ceanataur: Guscio ×17 | 20.200 | 910 |
 | Gemma Balistica II | [Balistica](../abilita/balistica.md) | 2 | 200 | Gemma Balistica I ×1<br>Gioiello scorrisangue ×8<br>Plesioth verde: Squama ×50<br>Blangonga rame: Pelle ×14 | 833.600 | 6.000 |
 | Gemma Cartucciera I | [Cartucciera](../abilita/cartucciera.md) | 1 | 60 | Gioiello suiko ×3<br>Cephadrome: Scaglia ×17 | 20.200 | 910 |
@@ -82,6 +89,9 @@ Ci sono **265 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli 
 | Gemma Schivata critica I | [Schivata critica](../abilita/schivata-critica.md) | 1 | 60 | Gioiello suiko ×3<br>Yian Kut-Ku: Scaglia ×17 | 20.200 | 910 |
 | Gemma Schivata critica II | [Schivata critica](../abilita/schivata-critica.md) | 2 | 200 | Gemma Schivata critica I ×1<br>Gioiello scorrisangue ×8<br>Nargacuga: Pelle ×50<br>Agnaktor: Corazza ×14 | 833.600 | 6.000 |
 | Gemma Schivata critica III | [Schivata critica](../abilita/schivata-critica.md) | 3 | 300 | Gemma Schivata critica II ×1<br>Gioiello lapislazuli ×10<br>Nargacuga: Gemma ×161<br>Agnaktor: Gemma ×63 | 2.500.000 | 15.000 |
+| Gemma Spartito d'affinità | [Spartito d'affinità](../abilita/spartito-d-affinita.md) | 1 | 60 | Gioiello suiko ×3<br>Rathian: Scaglia ×17 | 20.200 | — |
+| Gemma Spartito d'attacco | [Spartito d'attacco](../abilita/spartito-d-attacco.md) | 1 | 60 | Gioiello suiko ×3<br>Rathian: Scaglia ×17 | 20.200 | — |
+| Gemma Spartito di difesa | [Spartito di difesa](../abilita/spartito-di-difesa.md) | 1 | 60 | Gioiello suiko ×3<br>Rathian: Scaglia ×17 | 20.200 | — |
 | Gemma Status up I | [Status up](../abilita/status-up.md) | 1 | 60 | Gioiello suiko ×3<br>Gypceros: Pelle ×17 | 20.200 | 910 |
 | Gemma Status up II | [Status up](../abilita/status-up.md) | 2 | 200 | Gemma Status up I ×1<br>Gioiello scorrisangue ×8<br>Brachydios: Melma ×50<br>Yama Tsukami: Radice ×14 | 833.600 | 6.000 |
 | Gemma Status up III | [Status up](../abilita/status-up.md) | 3 | 300 | Gemma Status up II ×1<br>Gioiello lapislazuli ×10<br>Brachydios: Gemma ×161<br>Yama Tsukami: Gemma ×63 | 2.500.000 | 15.000 |
@@ -98,6 +108,8 @@ Ci sono **265 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli 
 | Gemma Adrenalina I | [Adrenalina](../abilita/adrenalina.md) | 1 | 120 | Gioiello akito ×3<br>Khezu rosso: Fluido ×28 | 55.900 | 1.500 |
 | Gemma Adrenalina II | [Adrenalina](../abilita/adrenalina.md) | 2 | 250 | Gemma Adrenalina I ×1<br>Gioiello scorrisangue ×8<br>Rajang furioso: Pelle ×50<br>Alatreon: Placca ×14 | 833.600 | 6.100 |
 | Gemma Adrenalina III | [Adrenalina](../abilita/adrenalina.md) | 3 | 350 | Gemma Adrenalina II ×1<br>Gioiello lapislazuli ×10<br>Rajang furioso: Gemma ×161<br>Alatreon: Gemma ×63 | 3.500.000 | 20.000 |
+| Gemma Attacco furtivo I | [Attacco furtivo](../abilita/attacco-furtivo.md) | 1 | 120 | Gioiello akito ×3<br>Astalos: Scaglia ×28 | 55.900 | — |
+| Gemma Attacco furtivo II | [Attacco furtivo](../abilita/attacco-furtivo.md) | 2 | 250 | Gemma Attacco furtivo I ×1<br>Gioiello scorrisangue ×8<br>Zinogre: Pelo ×50<br>Gravios: Carapace ×14 | 833.600 | — |
 | Gemma Attacco perforante I | [Attacco perforante](../abilita/attacco-perforante.md) | 1 | 120 | Gioiello akito ×3<br>Monoblos: Guscio ×28 | 55.900 | 1.500 |
 | Gemma Attacco perforante II | [Attacco perforante](../abilita/attacco-perforante.md) | 2 | 250 | Gemma Attacco perforante I ×1<br>Gioiello scorrisangue ×8<br>Monoblos bianco: Corno ×50<br>Uragaan: Mento ×14 | 833.600 | 6.100 |
 | Gemma Attacco perforante III | [Attacco perforante](../abilita/attacco-perforante.md) | 3 | 350 | Gemma Attacco perforante II ×1<br>Gioiello lapislazuli ×10<br>Monoblos bianco: Gemma ×161<br>Uragaan: Gemma ×63 | 3.500.000 | 20.000 |
@@ -118,6 +130,9 @@ Ci sono **265 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli 
 | Gemma Scherma I | [Scherma](../abilita/scherma.md) | 1 | 120 | Gioiello akito ×3<br>Yian Kut-Ku blu: Scaglia ×28 | 55.900 | 1.500 |
 | Gemma Scherma II | [Scherma](../abilita/scherma.md) | 2 | 250 | Gemma Scherma I ×1<br>Gioiello scorrisangue ×8<br>Seregios: Scaglia ×50<br>Diablos nera: Corno ×14 | 833.600 | 6.100 |
 | Gemma Scherma III | [Scherma](../abilita/scherma.md) | 3 | 350 | Gemma Scherma II ×1<br>Gioiello lapislazuli ×10<br>Seregios: Gemma ×161<br>Diablos nera: Gemma ×63 | 3.500.000 | 20.000 |
+| Gemma Spaccamostri I | [Spaccamostri](../abilita/spaccamostri.md) | 1 | 120 | Gioiello akito ×3<br>Monoblos: Guscio ×28 | 55.900 | — |
+| Gemma Spaccamostri II | [Spaccamostri](../abilita/spaccamostri.md) | 2 | 250 | Gemma Spaccamostri I ×1<br>Gioiello scorrisangue ×8<br>Monoblos bianco: Corno ×50<br>Uragaan: Mento ×14 | 833.600 | — |
+| Gemma Spaccamostri III | [Spaccamostri](../abilita/spaccamostri.md) | 3 | 350 | Gemma Spaccamostri II ×1<br>Gioiello lapislazuli ×10<br>Monoblos bianco: Gemma ×161<br>Uragaan: Gemma ×63 | 3.500.000 | — |
 | Gemma Tenacia I | [Tenacia](../abilita/tenacia.md) | 1 | 120 | Gioiello akito ×3<br>Gammoth: Pelliccia ×28 | 55.900 | 1.500 |
 
 ## Fascia alta
@@ -347,5 +362,394 @@ Ci sono **265 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli 
 | [Gemma Dio della Balestra pesante](../oggetti/gemma-dio-della-balestra-pesante.md) | [Balestra pesante](../armi/balestra-pesante.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Oscurità](../abilita/oscurita.md) +2, [Scherma](../abilita/scherma.md) +3, [Sovraccarico](../abilita/sovraccarico.md) +3, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3 | [Gemma Maestro della Balestra pesante I](../oggetti/gemma-maestro-della-balestra-pesante-i.md) ×1<br>[Gemma Maestro della Balestra pesante II](../oggetti/gemma-maestro-della-balestra-pesante-ii.md) ×1<br>[Gemma Maestro della Balestra pesante III](../oggetti/gemma-maestro-della-balestra-pesante-iii.md) ×1<br>[Gemma Maestro della Balestra pesante IV](../oggetti/gemma-maestro-della-balestra-pesante-iv.md) ×1<br>[Gemma Maestro della Balestra pesante V](../oggetti/gemma-maestro-della-balestra-pesante-v.md) ×1 | 166.666.665 |
 | [Gemma Dio dell'Arco](../oggetti/gemma-dio-dell-arco.md) | [Arco](../armi/arco.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Anormalità](../abilita/anormalita.md) +3, [Scherma](../abilita/scherma.md) +3, [Sovraccarico](../abilita/sovraccarico.md) +3, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3 | [Gemma Maestro dell'Arco I](../oggetti/gemma-maestro-dell-arco-i.md) ×1<br>[Gemma Maestro dell'Arco II](../oggetti/gemma-maestro-dell-arco-ii.md) ×1<br>[Gemma Maestro dell'Arco III](../oggetti/gemma-maestro-dell-arco-iii.md) ×1<br>[Gemma Maestro dell'Arco IV](../oggetti/gemma-maestro-dell-arco-iv.md) ×1<br>[Gemma Maestro dell'Arco V](../oggetti/gemma-maestro-dell-arco-v.md) ×1 | 166.666.665 |
 | [Gemma Dio delle Tonfa](../oggetti/gemma-dio-delle-tonfa.md) | [Tonfa](../armi/tonfa.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Anormalità](../abilita/anormalita.md) +3, [Oscurità](../abilita/oscurita.md) +2, [Scherma](../abilita/scherma.md) +3, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3 | [Gemma Maestro delle Tonfa I](../oggetti/gemma-maestro-delle-tonfa-i.md) ×1<br>[Gemma Maestro delle Tonfa II](../oggetti/gemma-maestro-delle-tonfa-ii.md) ×1<br>[Gemma Maestro delle Tonfa III](../oggetti/gemma-maestro-delle-tonfa-iii.md) ×1<br>[Gemma Maestro delle Tonfa IV](../oggetti/gemma-maestro-delle-tonfa-iv.md) ×1<br>[Gemma Maestro delle Tonfa V](../oggetti/gemma-maestro-delle-tonfa-v.md) ×1 | 166.666.665 |
+
+## Gemme fuse
+
+*Dalla 0.12; si ottengono dal Fabbro **sciogliendo** un pezzo d'armatura **T5** (non indossato): la gemma ha le stesse abilità del pezzo, tranne quella del set. Pezzi con le stesse abilità danno la stessa gemma. Non si creano e non si vendono.*
+
+| Abilità della gemma | Si ottiene sciogliendo |
+|---|---|
+| Adrenalina 2 · Occhio critico 1 | Schinieri Khezu |
+| Adrenalina 2 · Peso piuma 1 | Bracciali Velociprey |
+| Adrenalina 3 | Elmo Conga, Schinieri Hermitaur |
+| Adrenalina 3 · Lampo 2 | Schinieri Shen Gaoren |
+| Adrenalina 3 · Stamina su 2 | Schinieri Yama Tsukami |
+| Adrenalina 3 · Tenacia 1 | Bracciali Rajang, Cotta Khezu rosso, Schinieri Rajang furioso |
+| Allenato 2 · Benedizione 1 | Schinieri Qurupeco |
+| Amicizia 2 | Cotta Velocidrome |
+| Amicizia 2 · Cartucciera 2 | Elmo Yian Kut-Ku blu |
+| Amicizia 2 · Lampo 2 | Elmo Monoblos, Spira Shogun Ceanataur |
+| Amicizia 2 · Punto debole 2 | Bracciali Teostra |
+| Amicizia 3 · Difesa su 2 | Bracciali Rathalos argentato |
+| Amicizia 3 · Oscurità 2 | Schinieri Gore Magala |
+| Amicizia 3 · Vita su 2 | Spira Brachydios |
+| Anormalità 2 | Bracciali Gendrome, Elmo Vespoid, Schinieri Iodrome, Spira Genprey |
+| Anormalità 2 · Attacco Status 2 | Schinieri Gypceros porpora |
+| Anormalità 2 · Colpo doppio 2 | Schinieri Mizutsune |
+| Anormalità 2 · Compensazione 1 | Spira Regina Vespoid |
+| Anormalità 2 · Difesa su 2 | Bracciali Gypceros, Elmo Plesioth |
+| Anormalità 2 · Ricerca dello status 1 | Schinieri Hypnocatrice |
+| Anormalità 2 · Ripresa 2 | Cotta Nerscylla, Elmo Rathian |
+| Anormalità 2 · Vita su 1 | Schinieri Gendrome |
+| Anormalità 2 · Vita su 2 | Bracciali Plesioth |
+| Anormalità 3 | Bracciali Genprey, Cotta Vespoid, Elmo Genprey |
+| Anormalità 3 · Amicizia 2 | Schinieri Najarala |
+| Anormalità 3 · Evasione potente 2 | Bracciali Plesioth verde |
+| Anormalità 3 · Guardia 2 | Cotta Chameleos |
+| Anormalità 3 · Instancabile 2 | Bracciali Chameleos, Cotta Najarala, Elmo Rathian dorata, Spira Lunastra |
+| Anormalità 3 · Medicina 2 | Schinieri Seregios |
+| Anormalità 3 · Opportunista 2 | Bracciali Rathian rosa |
+| Anormalità 3 · Ricerca dello status 1 | Cotta Rathian dorata, Elmo Chameleos |
+| Anormalità 3 · Ripresa 2 | Cotta Lunastra, Elmo Plesioth verde |
+| Anormalità 3 · Scherma 2 | Schinieri Congalala smeraldo, Spira Alatreon |
+| Artiglieria 3 · Vita su 2 | Spira Shen Gaoren |
+| Attacco Forte 3 · Scherma 2 | Schinieri Fatalis cremisi |
+| Attacco perforante 2 · Difesa su 1 | Spira Congalala |
+| Attacco perforante 2 · Evasione 2 | Bracciali Lavasioth |
+| Attacco perforante 2 · Indebolito 2 | Bracciali Agnaktor, Cotta Monoblos |
+| Attacco perforante 2 · Punto debole 2 | Elmo Agnaktor, Spira Seltas Regina |
+| Attacco perforante 2 · Ripresa 2 | Spira Daimyo Hermitaur prugna |
+| Attacco perforante 2 · Vita su 2 | Spira Blangonga |
+| Attacco perforante 3 | Cotta Cephalos |
+| Attacco perforante 3 · Guardia 2 | Bracciali Uragaan |
+| Attacco perforante 3 · Kickboxer 2 | Spira Blangonga rame |
+| Attacco perforante 3 · Stamina su 2 | Spira Rathian dorata |
+| Attacco su 2 · Colpo doppio 2 | Cotta Barioth |
+| Attacco su 2 · Difesa su 1 | Bracciali Regina Vespoid |
+| Attacco su 2 · Difesa su 2 | Schinieri Nargacuga |
+| Attacco su 2 · Instancabile 2 | Bracciali Kirin |
+| Attacco su 2 · Punto debole 2 | Bracciali Rathalos, Spira Yian Garuga |
+| Attacco su 2 · Tenacia 1 | Spira Basarios |
+| Attacco su 2 · Vita su 2 | Schinieri Gobul |
+| Attacco su 3 | Cotta Bullfango, Cotta Giadrome, Cotta Hornetaur, Spira Velocidrome |
+| Attacco su 3 · Amicizia 2 | Bracciali Shogun Ceanataur terra |
+| Attacco su 3 · Colpo doppio 2 | Elmo Lagiacrus |
+| Attacco su 3 · Conversione critica 1 | Spira Amatsu |
+| Attacco su 3 · Indebolito 2 | Elmo Rathalos azzurro |
+| Attacco su 3 · Kickboxer 2 | Elmo Congalala smeraldo |
+| Attacco su 3 · Oscurità 2 | Bracciali Shagaru Magala |
+| Attacco su 3 · Pazienza 1 | Bracciali Najarala |
+| Attacco su 3 · Ricerca dello status 1 | Cotta Seregios, Schinieri Lunastra |
+| Balistica 2 · Stamina su 2 | Bracciali Gravios |
+| Benedizione 1 | Elmo Fortuna |
+| Bonus critico 2 · Amicizia 2 | Cotta Agnaktor |
+| Bonus critico 2 · Attacco su 2 | Elmo Tetsucabra |
+| Bonus critico 2 · Difesa su 2 | Elmo Tigrex |
+| Bonus critico 2 · Furia 2 | Elmo Congalala |
+| Bonus critico 2 · Indebolito 2 | Cotta Glavenus, Schinieri Blangonga |
+| Bonus critico 2 · Instancabile 2 | Bracciali Barioth, Elmo Teostra |
+| Bonus critico 2 · Occhio critico 2 | Bracciali Shogun Ceanataur |
+| Bonus critico 2 · Punto debole 2 | Schinieri Rathalos |
+| Bonus critico 2 · Ripresa 1 | Cotta Seltas |
+| Bonus critico 2 · Spartito d'affinità 1 | Spira Yian Kut-Ku |
+| Bonus critico 3 · Allenato 2 | Elmo Uragaan |
+| Bonus critico 3 · Attacco paralisi 1 | Schinieri Zinogre |
+| Bonus critico 3 · Difesa su 2 | Schinieri Blangonga rame |
+| Bonus critico 3 · Evasione 2 | Bracciali Diablos |
+| Bonus critico 3 · Incessante 2 | Elmo Seregios |
+| Bonus critico 3 · Indebolito 2 | Schinieri Valstrax, Spira Monoblos bianco |
+| Bonus critico 3 · Medicina 2 | Schinieri Alatreon |
+| Bonus critico 3 · Punto debole 2 | Cotta Shagaru Magala, Spira Akantor |
+| Bonus critico 3 · Scherma 2 | Cotta Shogun Ceanataur terra |
+| Bonus critico 3 · Tenacia 1 | Bracciali Rathian dorata |
+| Cartucciera 2 · Sovraccarico 2 | Cotta Yian Kut-Ku |
+| Cartucciera 2 · Vita su 2 | Bracciali Yian Kut-Ku blu |
+| Colpo disarmato 2 · Re del Kickboxing 1 | Bracciali Blangonga |
+| Colpo disarmato 2 · Ripresa 2 | Schinieri Malfestio |
+| Colpo disarmato 3 · Re del Kickboxing 1 | Cotta Congalala |
+| Colpo doppio 2 · Attacco furtivo 2 | Cotta Nargacuga |
+| Colpo doppio 3 | Bracciali Vespoid, Spira Blango |
+| Colpo doppio 3 · Allenato 2 | Schinieri Diablos |
+| Colpo doppio 3 · Cartucciera 2 | Cotta Shen Gaoren |
+| Colpo doppio 3 · Fomentare 2 | Spira Uragaan |
+| Colpo doppio 3 · Indebolito 2 | Bracciali Nakarkos |
+| Concentrazione 2 · Attacco su 2 | Bracciali Monoblos, Spira Glavenus |
+| Concentrazione 2 · Bonus critico 2 | Cotta Seltas Regina |
+| Concentrazione 2 · Carica su 1 | Cotta Barroth |
+| Concentrazione 2 · Medicina 2 | Bracciali Nerscylla |
+| Concentrazione 2 · Opportunista 2 | Bracciali Gobul, Spira Tetsucabra |
+| Concentrazione 2 · Schivata critica 2 | Bracciali Tigrex |
+| Difesa su 1 | Bracciali Avidità, Bracciali Fortuna, Bracciali Saggezza |
+| Difesa su 2 | Elmo Bulldrome, Elmo Hornetaur |
+| Difesa su 2 · Fortezza 2 | Bracciali Ludroth Reale, Elmo Khezu, Schinieri Daimyo Hermitaur prugna, Schinieri Gammoth, Schinieri Lavasioth |
+| Difesa su 2 · Ripresa 2 | Bracciali Tetsucabra, Cotta Mizutsune, Spira Yian Kut-Ku blu |
+| Difesa su 3 | Cotta Blango |
+| Difesa su 3 · Evasione 2 | Schinieri Plesioth verde |
+| Difesa su 3 · Recupero 2 | Spira Yama Tsukami |
+| Difesa su 3 · Stamina su 2 | Schinieri Lao-Shan Lung, Spira Deviljho |
+| Evasione 1 | Schinieri Fortuna, Schinieri Saggezza |
+| Evasione 2 | Spira Hornetaur |
+| Evasione 2 · Attacco veleno 1 | Cotta Rathian |
+| Evasione 2 · Colpo doppio 2 | Spira Plesioth |
+| Evasione 2 · Ricerca dello status 1 | Cotta Malfestio |
+| Evasione 2 · Ripresa 1 | Bracciali Barroth |
+| Evasione 3 | Elmo Gypceros, Schinieri Giaprey, Schinieri Ioprey, Spira Cephalos |
+| Evasione 3 · Adrenalina 2 | Spira Kushala Daora ruggine |
+| Evasione 3 · Attacco Forte 1 | Spira Cephadrome |
+| Evasione 3 · Evasione assoluta 2 | Cotta Hypnocatrice |
+| Evasione 3 · Guardia 2 | Cotta Lao-Shan Lung |
+| Evasione 3 · Lampo 2 | Elmo Nakarkos |
+| Evasione 3 · Stamina su 2 | Bracciali Lunastra |
+| Evasione assoluta 2 | Cotta Re Shakalaka, Schinieri Re Shakalaka, Schinieri Velociprey |
+| Evasione assoluta 3 | Schinieri Genprey, Spira Velociprey |
+| Evasione assoluta 3 · Occhio critico 2 | Schinieri Chameleos |
+| Evasione potente 2 · Attacco furtivo 2 | Spira Chameleos |
+| Evasione potente 2 · Evasione assoluta 2 | Bracciali Gypceros porpora |
+| Fomentare 2 · Evasione 2 | Bracciali Kushala Daora |
+| Fomentare 2 · Evasione potente 2 | Bracciali Mizutsune |
+| Fomentare 2 · Instancabile 2 | Elmo Qurupeco |
+| Fomentare 2 · Stamina su 2 | Bracciali Qurupeco |
+| Fortezza 2 | Cotta Hermitaur, Schinieri Blango, Schinieri Bullfango, Spira Giadrome |
+| Fortezza 2 · Evasione 2 | Bracciali Daimyo Hermitaur |
+| Fortezza 2 · Evasione potente 2 | Cotta Basarios, Cotta Kushala Daora |
+| Fortezza 2 · Punto debole 1 | Schinieri Daimyo Hermitaur |
+| Fortezza 2 · Ripresa 2 | Elmo Basarios, Elmo Kushala Daora |
+| Fortezza 2 · Spaccamostri 2 | Schinieri Glavenus |
+| Fortezza 2 · Stamina su 2 | Spira Ludroth Reale |
+| Fortezza 2 · Tenacia 1 | Bracciali Rathian |
+| Fortezza 2 · Tutto per tutto 2 | Bracciali Basarios, Elmo Gammoth |
+| Fortezza 3 | Cotta Ceanataur |
+| Fortezza 3 · Attacco perforante 2 | Spira Rathian rosa |
+| Fortezza 3 · Attacco su 2 | Bracciali Khezu rosso, Bracciali Kushala Daora ruggine, Elmo Shen Gaoren, Spira Lao-Shan Lung |
+| Fortezza 3 · Bonus critico 2 | Elmo Ukanlos |
+| Fortezza 3 · Bonus critico 2 · Maledizione 1 | Cotta Deviljho |
+| Fortezza 3 · Cartucciera 2 | Elmo Gravios |
+| Fortezza 3 · Colpo doppio 2 | Elmo Yama Tsukami |
+| Fortezza 3 · Difesa su 2 | Spira Gravios nero |
+| Fortezza 3 · Evasione 2 | Bracciali Ukanlos, Cotta Gravios |
+| Fortezza 3 · Guardia 2 | Spira Khezu rosso |
+| Fortezza 3 · Indebolito 2 | Schinieri Shagaru Magala |
+| Fortezza 3 · Instancabile 2 | Elmo Kushala Daora ruggine |
+| Fortezza 3 · Occhio critico 2 | Schinieri Rathian dorata |
+| Fortezza 3 · Opportunista 2 | Bracciali Rajang furioso, Cotta Rajang |
+| Fortezza 3 · Ricerca dello status 1 | Elmo Rathian rosa |
+| Furia 2 | Schinieri Bulldrome |
+| Furia 2 · Colpo doppio 2 | Cotta Rathalos |
+| Furia 2 · Difesa su 2 | Bracciali Malfestio, Bracciali Seltas Regina |
+| Furia 2 · Evasione 2 | Spira Tigrex |
+| Furia 2 · Instancabile 2 | Bracciali Astalos |
+| Furia 2 · Ripresa 2 | Cotta Teostra, Spira Gammoth |
+| Furia 2 · Scherma 2 | Schinieri Giadrome |
+| Furia 2 · Stamina su 2 | Bracciali Yian Kut-Ku, Spira Barioth |
+| Furia 2 · Tenacia 1 | Cotta Tigrex |
+| Furia 2 · Vita su 2 | Spira Nerscylla, Spira Rathalos |
+| Furia 3 | Cotta Velociprey, Spira Vespoid |
+| Furia 3 · Bonus critico 2 | Schinieri Brachydios |
+| Furia 3 · Carica su 1 | Spira Diablos nera |
+| Furia 3 · Colpo doppio 2 | Bracciali Zinogre |
+| Furia 3 · Evasione 2 | Elmo Deviljho |
+| Furia 3 · Guardia 2 | Cotta Gore Magala, Cotta Yama Tsukami |
+| Furia 3 · Incessante 2 | Cotta Valstrax, Elmo Blangonga rame |
+| Furia 3 · Indebolito 2 | Bracciali Diablos nera, Spira Shogun Ceanataur terra |
+| Furia 3 · Occhio critico 2 | Bracciali Akantor, Bracciali Deviljho, Cotta Zinogre |
+| Furia 3 · Opportunista 2 | Cotta Fatalis cremisi |
+| Furia 3 · Recupero 2 | Cotta Ukanlos |
+| Furia 3 · Scherma 2 | Bracciali Fatalis, Elmo Rajang furioso, Spira Gore Magala, Spira Rajang |
+| Furia 3 · Scherma 2 · Pacifico 1 | Elmo Diablos |
+| Furia 3 · Stamina su 2 | Cotta Alatreon |
+| Furia 3 · Status up 2 | Schinieri Monoblos bianco |
+| Furia 3 · Vita su 2 | Schinieri Nakarkos, Spira Fatalis bianco, Spira Rathalos argentato |
+| Guardia 1 | Schinieri Avidità |
+| Guardia 2 | Schinieri Hornetaur |
+| Guardia 2 · Attacco Status 1 | Schinieri Gypceros |
+| Guardia 2 · Attacco sonno 1 | Elmo Hypnocatrice |
+| Guardia 2 · Ripresa 1 | Bracciali Khezu |
+| Guardia 2 · Status up 1 | Cotta Daimyo Hermitaur |
+| Guardia 3 | Bracciali Hermitaur, Elmo Blango, Elmo Bullfango |
+| Guardia 3 · Carica su 1 | Bracciali Blangonga rame, Spira Ukanlos |
+| Guardia 3 · Lampo 2 | Spira Shagaru Magala |
+| Guardia 3 · Schivata critica 2 | Schinieri Kushala Daora ruggine |
+| Incessante 2 · Lampo 2 | Cotta Kirin |
+| Incessante 3 | Bracciali Cephalos, Elmo Re Shakalaka |
+| Incessante 3 · Adrenalina 2 | Elmo Shagaru Magala |
+| Incessante 3 · Benedizione 1 | Bracciali Seltas |
+| Incessante 3 · Difesa su 2 | Schinieri Fatalis bianco |
+| Incessante 3 · Lampo 2 | Cotta Fatalis, Elmo Rathalos argentato, Spira Rathalos azzurro |
+| Incessante 3 · Stamina su 2 | Spira Zinogre |
+| Incoraggiare 2 · Maestro del Ko 1 | Elmo Gobul |
+| Indebolito 2 | Spira Grande Insetto Tuono |
+| Indebolito 2 · Difesa su 2 | Schinieri Nerscylla |
+| Indebolito 2 · Evasione assoluta 2 | Bracciali Nargacuga |
+| Indebolito 2 · Giocoliere 1 | Elmo Barioth |
+| Indebolito 2 · Occhio critico 1 | Spira Seltas |
+| Indebolito 2 · Oscurità 2 | Bracciali Cephadrome |
+| Indebolito 2 · Ricerca dello status 1 | Cotta Yian Garuga, Schinieri Regina Vespoid |
+| Indebolito 2 · Stamina su 2 | Elmo Astalos |
+| Instancabile 1 | Spira Saggezza |
+| Instancabile 2 | Cotta Avidità, Cotta Fortuna, Elmo Grande Insetto Tuono |
+| Instancabile 2 · Evasione 2 | Spira Mizutsune |
+| Instancabile 2 · Tutto per tutto 2 | Elmo Ludroth Reale |
+| Instancabile 3 | Bracciali Blango, Cotta Genprey, Schinieri Vespoid |
+| Instancabile 3 · Colpo fortunato 1 | Elmo Lao-Shan Lung |
+| Instancabile 3 · Giocoliere 1 | Elmo Alatreon |
+| Instancabile 3 · Guardia 2 | Spira Gravios |
+| Instancabile 3 · Indebolito 2 | Schinieri Rathalos argentato, Spira Fatalis |
+| Instancabile 3 · Lampo 2 | Bracciali Seregios, Schinieri Rathalos azzurro |
+| Instancabile 3 · Oscurità 2 | Spira Nakarkos |
+| Instancabile 3 · Tenacia 1 | Bracciali Yama Tsukami, Schinieri Amatsu, Schinieri Gravios nero |
+| Kickboxer 2 | Bracciali Conga |
+| Lampo 2 | Bracciali Ceanataur, Cotta Giaprey, Elmo Giaprey, Spira Ceanataur, Spira Giaprey |
+| Lampo 2 · Carica su 1 | Bracciali Fatalis cremisi |
+| Lampo 2 · Evasione 2 | Schinieri Basarios |
+| Lampo 2 · Evasione potente 2 | Spira Lavasioth |
+| Lampo 2 · Indebolito 2 | Elmo Fatalis bianco |
+| Lampo 2 · Pazienza 1 | Spira Valstrax |
+| Lampo 2 · Peso piuma 1 | Elmo Yian Kut-Ku |
+| Lampo 2 · Ripresa 2 | Cotta Lavasioth |
+| Lampo 2 · Stamina su 2 | Spira Kirin |
+| Lampo 2 · Tutto per tutto 2 | Schinieri Rathian, Spira Teostra |
+| Lampo 2 · Vita su 1 | Bracciali Velocidrome |
+| Lupo solitario 2 | Bracciali Hornetaur |
+| Lupo solitario 2 · Evasione assoluta 2 | Spira Bulldrome |
+| Lupo solitario 2 · Guardia 1 | Cotta Cephadrome |
+| Lupo solitario 3 | Bracciali Giaprey, Elmo Cephalos, Elmo Remobra |
+| Lupo solitario 3 · Colpo fortunato 1 | Spira Najarala |
+| Lupo solitario 3 · Incessante 2 | Cotta Amatsu, Schinieri Shogun Ceanataur terra |
+| Lupo solitario 3 · Lampo 2 | Bracciali Alatreon, Elmo Fatalis |
+| Lupo solitario 3 · Pacifico 1 · Tenacia 1 | Cotta Diablos |
+| Lupo solitario 3 · Recupero 2 | Spira Rajang furioso |
+| Lupo solitario 3 · Scherma 2 | Bracciali Rathalos azzurro, Elmo Valstrax |
+| Lupo solitario 3 · Spartito d'attacco 1 | Elmo Rajang |
+| Lupo solitario 3 · Stamina su 2 | Bracciali Brachydios |
+| Medicina 2 | Bracciali Grande Insetto Tuono, Elmo Iodrome, Spira Remobra |
+| Medicina 2 · Anormalità 2 | Elmo Malfestio, Spira Gypceros |
+| Medicina 2 · Difesa su 1 | Bracciali Hypnocatrice |
+| Medicina 2 · Difesa su 2 · Maledizione 1 | Schinieri Tetsucabra |
+| Medicina 2 · Furia 2 | Cotta Ludroth Reale |
+| Medicina 2 · Incoraggiare 2 | Cotta Qurupeco |
+| Medicina 3 | Cotta Ioprey |
+| Medicina 3 · Evasione 2 | Bracciali Congalala smeraldo |
+| Medicina 3 · Guardia 2 | Schinieri Deviljho |
+| Medicina 3 · Instancabile 2 | Cotta Rathian rosa |
+| Medicina 3 · Recupero 2 | Schinieri Khezu rosso, Spira Plesioth verde |
+| Occhio critico 2 · Anormalità 2 | Schinieri Plesioth |
+| Occhio critico 2 · Attacco su 1 | Spira Gendrome |
+| Occhio critico 2 · Attacco su 2 | Cotta Blangonga |
+| Occhio critico 2 · Colpo doppio 2 | Spira Astalos |
+| Occhio critico 2 · Difesa su 2 | Spira Kushala Daora, Spira Malfestio, Spira Nargacuga |
+| Occhio critico 2 · Fomentare 2 | Spira Gobul |
+| Occhio critico 2 · Indebolito 2 | Elmo Kirin |
+| Occhio critico 2 · Instancabile 2 | Schinieri Agnaktor |
+| Occhio critico 2 · Medicina 2 | Elmo Yian Garuga, Spira Gypceros porpora |
+| Occhio critico 2 · Opportunista 2 | Elmo Lavasioth |
+| Occhio critico 2 · Punto debole 2 | Cotta Astalos, Schinieri Barioth |
+| Occhio critico 2 · Spartito di difesa 1 | Bracciali Re Shakalaka |
+| Occhio critico 2 · Status up 2 | Schinieri Monoblos |
+| Occhio critico 3 | Cotta Grande Insetto Tuono, Elmo Velociprey |
+| Occhio critico 3 · Amicizia 2 | Schinieri Rathian rosa |
+| Occhio critico 3 · Attacco fatica 1 | Cotta Uragaan |
+| Occhio critico 3 · Carica su 1 | Bracciali Monoblos bianco |
+| Occhio critico 3 · Concentrazione 2 | Spira Diablos |
+| Occhio critico 3 · Guardia 2 | Cotta Plesioth verde |
+| Occhio critico 3 · Indebolito 2 | Elmo Gore Magala |
+| Occhio critico 3 · Kickboxer 2 | Schinieri Rajang |
+| Occhio critico 3 · Kickboxer 2 · Maledizione 1 | Cotta Rajang furioso |
+| Occhio critico 3 · Stamina su 2 | Schinieri Ukanlos |
+| Opportunista 2 | Elmo Giadrome, Schinieri Velocidrome |
+| Opportunista 2 · Anormalità 2 | Elmo Regina Vespoid, Spira Agnaktor |
+| Opportunista 2 · Compensazione 1 | Schinieri Yian Garuga |
+| Opportunista 2 · Difesa su 1 | Cotta Iodrome |
+| Opportunista 2 · Furia 2 | Elmo Blangonga, Schinieri Kushala Daora |
+| Opportunista 2 · Incessante 2 | Schinieri Shogun Ceanataur |
+| Opportunista 2 · Indebolito 2 | Elmo Rathalos |
+| Opportunista 2 · Kickboxer 2 | Bracciali Glavenus |
+| Opportunista 2 · Punto debole 2 | Schinieri Yian Kut-Ku blu |
+| Opportunista 2 · Stamina su 2 | Schinieri Teostra |
+| Opportunista 2 · Tenacia 1 | Schinieri Congalala |
+| Opportunista 2 · Vita su 2 | Cotta Tetsucabra |
+| Opportunista 3 | Bracciali Bullfango, Elmo Ceanataur, Schinieri Cephalos |
+| Opportunista 3 · Evasione 2 · Pacifico 1 | Cotta Diablos nera |
+| Opportunista 3 · Instancabile 2 | Cotta Blangonga rame |
+| Opportunista 3 · Ricerca dello status 1 | Cotta Congalala smeraldo |
+| Opportunista 3 · Scherma 2 | Elmo Monoblos bianco |
+| Opportunista 3 · Stamina su 2 | Elmo Akantor |
+| Oscurità 2 | Elmo Daimyo Hermitaur, Schinieri Conga |
+| Oscurità 2 · Carica su 1 | Cotta Akantor |
+| Oscurità 2 · Colpo doppio 2 | Cotta Gobul |
+| Oscurità 2 · Vita su 2 | Schinieri Seltas Regina |
+| Pazienza 1 · Guardia 1 | Bracciali Remobra |
+| Punto debole 2 | Schinieri Grande Insetto Tuono |
+| Punto debole 2 · Carica su 1 | Spira Monoblos |
+| Punto debole 2 · Colpo fortunato 1 | Schinieri Kirin |
+| Punto debole 2 · Evasione assoluta 2 | Cotta Gammoth, Elmo Daimyo Hermitaur prugna |
+| Punto debole 2 · Fomentare 2 | Elmo Mizutsune |
+| Punto debole 2 · Fortezza 2 | Schinieri Cephadrome |
+| Punto debole 2 · Furia 2 | Cotta Shogun Ceanataur |
+| Punto debole 2 · Indebolito 1 | Elmo Velocidrome |
+| Punto debole 2 · Indebolito 2 | Elmo Shogun Ceanataur |
+| Punto debole 2 · Lampo 2 | Elmo Nargacuga |
+| Punto debole 2 · Oscurità 2 | Bracciali Daimyo Hermitaur prugna, Bracciali Giadrome, Schinieri Astalos, Schinieri Seltas |
+| Punto debole 3 | Schinieri Ceanataur |
+| Punto debole 3 · Difesa su 2 | Elmo Fatalis cremisi |
+| Punto debole 3 · Indebolito 2 | Spira Seregios |
+| Punto debole 3 · Lampo 2 | Cotta Fatalis bianco, Cotta Rathalos argentato, Elmo Shogun Ceanataur terra |
+| Punto debole 3 · Oscurità 2 | Cotta Monoblos bianco |
+| Punto debole 3 · Tenacia 1 | Cotta Rathalos azzurro, Schinieri Fatalis |
+| Punto debole 3 · Vita su 2 | Bracciali Gore Magala, Bracciali Valstrax |
+| Recupero 2 | Elmo Avidità, Elmo Saggezza |
+| Recupero 2 · Amicizia 1 | Bracciali Iodrome |
+| Recupero 2 · Attacco su 1 | Schinieri Barroth |
+| Recupero 2 · Evasione assoluta 2 | Cotta Gypceros |
+| Recupero 2 · Lupo solitario 1 | Bracciali Congalala |
+| Recupero 2 · Ricerca dello status 1 | Spira Khezu |
+| Recupero 2 · Scherma 1 | Spira Daimyo Hermitaur |
+| Recupero 3 | Bracciali Ioprey, Spira Conga, Spira Hermitaur |
+| Recupero 3 · Attacco veleno 1 | Elmo Najarala |
+| Recupero 3 · Colpo fortunato 1 | Bracciali Gravios nero |
+| Recupero 3 · Stamina su 2 | Cotta Kushala Daora ruggine |
+| Ricerca dello status 1 | Schinieri Remobra |
+| Ripresa 2 | Elmo Gendrome |
+| Ripresa 2 · Attacco sonno 1 | Elmo Nerscylla |
+| Ripresa 2 · Colpo fortunato 1 | Bracciali Gammoth |
+| Ripresa 2 · Evasione assoluta 2 | Spira Re Shakalaka |
+| Ripresa 2 · Giocoliere 1 | Schinieri Ludroth Reale |
+| Ripresa 2 · Peso piuma 1 | Cotta Plesioth |
+| Ripresa 2 · Tenacia 1 | Elmo Gypceros porpora |
+| Ripresa 2 · Vita su 1 | Cotta Regina Vespoid |
+| Ripresa 3 · Indebolito 2 | Elmo Zinogre |
+| Ripresa 3 · Re del Kickboxing 1 | Elmo Brachydios |
+| Scherma 2 | Bracciali Bulldrome |
+| Scherma 2 · Stamina su 1 | Elmo Seltas |
+| Scherma 3 · Colpo doppio 2 | Bracciali Amatsu |
+| Scherma 3 · Colpo fortunato 1 | Bracciali Fatalis bianco |
+| Scherma 3 · Conversione critica 1 | Cotta Nakarkos |
+| Scherma 3 · Evasione 2 | Elmo Khezu rosso, Schinieri Uragaan |
+| Scherma 3 · Instancabile 2 | Schinieri Diablos nera |
+| Scherma 3 · Oscurità 2 | Schinieri Akantor |
+| Scherma 3 · Tenacia 1 | Bracciali Lao-Shan Lung |
+| Schivata critica 2 · Attacco fatica 1 | Cotta Bulldrome |
+| Schivata critica 2 · Recupero 1 | Spira Hypnocatrice |
+| Sovraccarico 2 · Ripresa 2 | Schinieri Yian Kut-Ku |
+| Sovraccarico 2 · Stamina su 2 | Cotta Yian Kut-Ku blu |
+| Sovraccarico 3 · Balistica 2 | Elmo Gravios nero |
+| Sovraccarico 3 · Difesa su 2 | Bracciali Shen Gaoren |
+| Sovraccarico 3 · Incessante 2 | Spira Lagiacrus |
+| Sovraccarico 3 · Instancabile 2 | Bracciali Lagiacrus |
+| Sovraccarico 3 · Recupero 2 | Schinieri Gravios |
+| Sovraccarico 3 · Stamina su 2 | Cotta Gravios nero, Cotta Lagiacrus |
+| Spaccamostri 3 · Lampo 2 | Cotta Brachydios |
+| Stamina su 2 | Cotta Gendrome |
+| Stamina su 2 · Pazienza 1 | Elmo Amatsu |
+| Status up 2 · Fortezza 2 | Cotta Daimyo Hermitaur prugna |
+| Status up 2 · Incessante 2 | Bracciali Yian Garuga |
+| Status up 2 · Instancabile 1 | Elmo Cephadrome |
+| Status up 2 · Oscurità 2 | Elmo Glavenus, Elmo Seltas Regina |
+| Status up 2 · Ricerca dello status 1 | Spira Rathian |
+| Status up 2 · Ripresa 2 | Cotta Gypceros porpora |
+| Status up 2 · Spartito d'attacco 1 | Spira Qurupeco |
+| Status up 3 | Cotta Remobra, Elmo Ioprey |
+| Status up 3 · Attacco paralisi 1 | Cotta Khezu |
+| Tutto per tutto 2 · Spaccamostri 1 | Elmo Barroth |
+| Tutto per tutto 3 · Lampo 2 | Elmo Lunastra |
+| Vita su 1 | Spira Avidità, Spira Fortuna |
+| Vita su 2 | Cotta Saggezza |
+| Vita su 2 · Difesa su 2 | Schinieri Tigrex |
+| Vita su 2 · Fortezza 2 | Spira Barroth |
+| Vita su 2 · Ricerca dello status 1 | Spira Iodrome |
+| Vita su 3 | Cotta Conga, Elmo Hermitaur, Spira Bullfango, Spira Ioprey |
+| Vita su 3 · Colpo doppio 2 | Spira Congalala smeraldo |
+| Vita su 3 · Lampo 2 | Spira Fatalis cremisi |
+| Vita su 3 · Ripresa 2 | Schinieri Lagiacrus |
+| Vita su 3 · Schivata critica 2 · Pacifico 1 | Elmo Diablos nera |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

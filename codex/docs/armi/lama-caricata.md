@@ -1,6 +1,6 @@
 # Lama caricata
 
-Arma da taglio. Carica scudo e lama e poi scarica; un critico sulla scarica la trasforma in ascia.
+Arma da taglio. Carica le fiale e poi scarica; un critico sulla scarica trasforma l'arma fino al colpo finale dell'ascia.
 
 ## Come si calcola il danno
 
@@ -16,16 +16,15 @@ Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-d
 
 ## Combo
 
-Giro di **3 colpi**: carica lo scudo, carica la lama, scarica.
+Giro di **3 colpi**: due caricano le fiale, il terzo è la **scarica elementale**.
 
 | Colpo | Danno | Effetto |
 |---|---|---|
-| 1 | ×1,3 | **scudo carico**: difesa +10% |
-| 2 | ×1,3 | **lama carica**: da qui +5% a tutti i colpi |
+| 1, 2 | ×1,3 | fiala caricata: difesa +10% |
 | 3 – scarica | ×2,6 | |
 
-- **Critico sulla scarica**: la lama diventa un'**ascia caricata** per 3 colpi, ognuno ×1,8 con 3-5 fiale (+2% ciascuna); il 3° colpo dell'ascia fa +15%. Poi lama e scudo si scaricano e si riparte dal colpo 1.
-- [Carica su](../abilita/carica-su.md) +0,25 alla scarica; [Cartucciera](../abilita/cartucciera.md) +0,25/+0,5 alla scarica.
+- **Critico sulla scarica**: l'arma si **trasforma** per 3 colpi: i primi 2 ×1,3 **+10%**, il 3° è il **colpo finale dell'ascia** (×3). Poi si riparte dal colpo 1 (dalla 0.12).
+- [Carica su](../abilita/carica-su.md) ×1,1 sui colpi dell'ascia (non sulla scarica); [Cartucciera](../abilita/cartucciera.md) +0,25/+0,5 alla scarica e al colpo finale.
 
 ## Armi
 

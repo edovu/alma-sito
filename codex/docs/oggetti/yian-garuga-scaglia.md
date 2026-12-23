@@ -10,7 +10,7 @@ Materiale **comune** del [Yian Garuga](../mostri/038-yian-garuga.md), il mostro 
 
 ## A cosa serve
 
-- **Armature:** [Set Yian Garuga](../armature/set-yian-garuga.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
+- **Armature:** [Set Yian Garuga](../armature/set-yian-garuga.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

@@ -10,8 +10,8 @@ Materiale **comune** del [Khezu](../mostri/029-khezu.md), il mostro di grado 29.
 
 ## A cosa serve
 
-- **Armature:** [Set Khezu](../armature/set-khezu.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
-- **Gemme:** [Gemma Ricerca dello status I](gemma-ricerca-dello-status-i.md) ×17
+- **Armature:** [Set Khezu](../armature/set-khezu.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo)
+- **Gemme:** [Gemma Ricerca dello status I](gemma-ricerca-dello-status-i.md) ×17, [Gemma Attacco fatica](gemma-attacco-fatica.md) ×17
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

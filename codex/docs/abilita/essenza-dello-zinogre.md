@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Potenzia Incessante: +1 livello (2 pezzi) / +2 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2.
+Potenzia Incessante: +1 livello (2 pezzi) / +2 (3 pezzi) / +2 (5 pezzi); con 5 pezzi anche Adrenalina 2.
 
 ## Dove si trova
 

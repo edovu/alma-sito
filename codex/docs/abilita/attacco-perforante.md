@@ -36,18 +36,17 @@
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Guanti (1 → 2) |
 | [Set Congalala](../armature/set-congalala.md) | C | Cinta (1 → 2) |
 | [Set Seltas](../armature/set-seltas.md) | C | Stivali (1 → 2) |
-| [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Elmo (1 → 3) |
+| [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Elmo (1 → 2) |
 | [Set Blangonga](../armature/set-blangonga.md) | C | Cinta (1 → 2) |
-| [Set Monoblos](../armature/set-monoblos.md) | C | Torso (1 → 3) |
-| [Set Gobul](../armature/set-gobul.md) | C | Torso (1) |
+| [Set Monoblos](../armature/set-monoblos.md) | C | Torso (1 → 2) |
 | [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Cinta (1 → 2), Stivali (1 → 2) |
-| [Set Lavasioth](../armature/set-lavasioth.md) | C | Guanti (1 → 3) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Guanti (1 → 2) |
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Cinta (1 → 3) |
-| [Set Agnaktor](../armature/set-agnaktor.md) | B | Elmo (1 → 3), Guanti (1 → 2) |
+| [Set Agnaktor](../armature/set-agnaktor.md) | B | Elmo (1 → 2), Guanti (1 → 2) |
 | [Set Astalos](../armature/set-astalos.md) | B | Stivali (1 → 2) |
 | [Set Glavenus](../armature/set-glavenus.md) | B | Elmo (1 → 3) |
 | [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Cinta (1 → 2) |
-| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Cinta (2) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Cinta (2 → 3) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Stivali (1 → 3) |
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Torso (1 → 2) |
 | [Set Uragaan](../armature/set-uragaan.md) | A | Guanti (1 → 3) |
@@ -60,6 +59,16 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Attacco perforante 2 · Difesa su 1 | 2 | 1 |  | 0 |
+| Gemma fusa Attacco perforante 2 · Vita su 2 | 2 | 1 |  | 0 |
+| Gemma fusa Attacco perforante 2 · Indebolito 2 | 2 | 1 |  | 0 |
+| Gemma fusa Attacco perforante 2 · Punto debole 2 | 2 | 1 |  | 0 |
+| Gemma fusa Attacco perforante 2 · Evasione 2 | 2 | 1 |  | 0 |
+| Gemma fusa Attacco perforante 2 · Ripresa 2 | 2 | 1 |  | 0 |
+| Gemma fusa Attacco perforante 3 | 3 | 1 |  | 0 |
+| Gemma fusa Attacco perforante 3 · Kickboxer 2 | 3 | 1 |  | 0 |
+| Gemma fusa Attacco perforante 3 · Guardia 2 | 3 | 1 |  | 0 |
+| Gemma fusa Attacco perforante 3 · Stamina su 2 | 3 | 1 |  | 0 |
 | Gemma Attacco perforante I | 1 | 120 | Gioiello akito ×3<br>Monoblos: Guscio ×28 | 55.900 |
 | Gemma Attacco perforante II | 2 | 250 | Gioiello scorrisangue ×8<br>Monoblos bianco: Corno ×50<br>Uragaan: Mento ×14 | 833.600 |
 | Gemma Attacco perforante III | 3 | 350 | Gioiello lapislazuli ×10<br>Monoblos bianco: Gemma ×161<br>Uragaan: Gemma ×63 | 3.500.000 |

@@ -1,6 +1,6 @@
 # Falcione
 
-Arma da taglio. Danno costante e alto a ogni colpo, con gli estratti che potenziano attacco, difesa e critico.
+Arma da taglio. Danno alto a ogni colpo: tre colpi raccolgono gli estratti, tre li sfruttano; ogni colpo avvelena.
 
 ## Come si calcola il danno
 
@@ -16,9 +16,10 @@ Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-d
 
 ## Combo
 
-Il Falcione raccoglie **estratti**: ogni colpo vale **×1,6**.
+Giro di **6 colpi**, ognuno **×1,6**: i primi 3 raccolgono gli **estratti**, gli ultimi 3 li sfruttano (dalla 0.12).
 
-- A ogni attacco ottieni un estratto, che dura 5 attacchi. Un estratto che **non hai** è **5 volte** più probabile di uno già attivo: con un estratto attivo, riprendere lo stesso capita 1 volta su 11; senza estratti, ogni colore è 1 su 3.
+- Colpi 1-3: ogni colpo prende un estratto che **non hai ancora** (al colpo 1 si ricomincia da zero), quindi dopo 3 colpi li hai tutti e tre.
+- Colpi 4-6: gli estratti valgono:
 
 | Estratto | Effetto |
 |---|---|
@@ -26,8 +27,8 @@ Il Falcione raccoglie **estratti**: ogni colpo vale **×1,6**.
 | giallo | difesa +5% contro i contrattacchi |
 | bianco | affinità +5 |
 
-- **Tutti e tre insieme**: diventano +10% ciascuno e durano 10 attacchi, e finché durano non arrivano estratti nuovi; in più, a ogni attacco, 33% di probabilità di un **estratto verde** che cura il **5%** della vita massima.
-- **Critico**: avvelena il mostro (uno stack di veleno in più).
+- **Tutti e tre insieme**: +10% ciascuno e, a ogni colpo 4-6, 33% di probabilità di un **estratto verde** che cura il **5%** della vita massima.
+- **Ogni colpo** avvelena il mostro (uno stack di veleno).
 
 ## Armi
 

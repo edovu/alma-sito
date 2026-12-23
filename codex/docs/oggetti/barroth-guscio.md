@@ -11,9 +11,9 @@ Materiale **comune** del [Barroth](../mostri/023-barroth.md), il mostro di grado
 ## A cosa serve
 
 - **Armi:** Brutale I (tutte le classi, ×8)
-- **Armature:** [Set Barroth](../armature/set-barroth.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
+- **Armature:** [Set Barroth](../armature/set-barroth.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo)
 - **Gemme:** [Gemma Difesa su I](gemma-difesa-su-i.md) ×17
-- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 2 ×121, [Barriere](../villaggio/barriere.md) livello 2 ×121, [Miniera](../villaggio/miniera.md) livello 2 ×121 (totale della gilda)
+- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 2 ×97, [Balista](../villaggio/balista.md) livello 2 ×97, [Miniera](../villaggio/miniera.md) livello 2 ×97 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

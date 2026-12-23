@@ -4,7 +4,7 @@ Box di gilda: contiene **2 [Ticket mostri 81-100](ticket-mostri-81-100.md)**, 2 
 
 ## Dove si ottiene
 
-- Spedizione [Crepaccio del drago](../spedizioni/crepaccio-del-drago.md) (dal livello 180): 2% a viaggio, ×1.
+- Spedizione [Crepaccio del drago](../spedizioni/crepaccio-del-drago.md) (dal livello 180): 25% a viaggio, ×1.
 - Dai mostri della caccia, in base al tuo livello: vedi [Box di gilda](../spedizioni/index.md#box-di-gilda).
 
 ## A cosa serve

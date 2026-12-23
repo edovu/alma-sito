@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | veleno (se il mostro è avvelenato) e sanguinamento (se ha almeno 1 stack): +1% della vita massima del mostro a ogni attacco, una volta sola |
-| 2 | veleno (se il mostro è avvelenato) e sanguinamento (se ha almeno 1 stack): +2% della vita massima del mostro a ogni attacco, una volta sola |
-| 3 | veleno (se il mostro è avvelenato) e sanguinamento (se ha almeno 1 stack): +5% della vita massima del mostro a ogni attacco, una volta sola |
+| 1 | veleno e sanguinamento ×1,3 |
+| 2 | veleno e sanguinamento ×1,5 |
+| 3 | veleno e sanguinamento ×2 |
 
 ## Dove si trova
 

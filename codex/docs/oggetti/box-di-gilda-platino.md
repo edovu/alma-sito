@@ -4,7 +4,7 @@ Box di gilda: contiene **2 [Ticket mostri 61-80](ticket-mostri-61-80.md)**, 2 og
 
 ## Dove si ottiene
 
-- Spedizione [Torre antica](../spedizioni/torre-antica.md) (dal livello 150): 3% a viaggio, ×1.
+- Spedizione [Torre antica](../spedizioni/torre-antica.md) (dal livello 150): 25% a viaggio, ×1.
 - Dai mostri della caccia, in base al tuo livello: vedi [Box di gilda](../spedizioni/index.md#box-di-gilda).
 
 ## A cosa serve

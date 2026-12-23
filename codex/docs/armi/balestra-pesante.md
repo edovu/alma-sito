@@ -1,6 +1,6 @@
 # Balestra pesante
 
-Arma a distanza. Più dura la caccia, più diventa forte.
+Arma a distanza. Ogni tre colpi uno è potenziato e fa sanguinare il mostro.
 
 ## Come si calcola il danno
 
@@ -16,12 +16,11 @@ Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-d
 
 ## Combo
 
-Diventa più forte più dura la caccia.
+Ogni colpo vale **×1,15**; giro di **3 colpi**, uno dei quali (a caso) è un **colpo potenziato** (dalla 0.12).
 
-- Danno ×1,15, più +0,04 per ogni minuto da quando il mostro è comparso, fino a 10 minuti (×1,55).
-- 10% di probabilità di un **colpo potenziato** che fa danno doppio.
+- **Colpo potenziato**: da ×1,1 a ×1,5 in più (a caso) e **3 stack di sanguinamento**.
 - **Critico**: della difesa del mostro conta solo il **60%**.
-- [Balistica](../abilita/balistica.md) conta 1,5/3 minuti in più; [Artiglieria](../abilita/artiglieria.md) e [Cartucciera](../abilita/cartucciera.md) aumentano il danno.
+- [Balistica](../abilita/balistica.md) alza il massimo del colpo potenziato (+0,1 per livello); [Artiglieria](../abilita/artiglieria.md) e [Cartucciera](../abilita/cartucciera.md) aumentano il danno.
 - Con [Tutto per tutto](../abilita/tutto-per-tutto.md) niente colpo potenziato.
 
 ## Armi

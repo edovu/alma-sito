@@ -12,7 +12,7 @@
 | [Insetto ercole](../oggetti/insetto-ercole.md) | non comune | 40% | 2–4 |
 | [Gioiello suiko](../oggetti/gioiello-suiko.md) | raro | 30% | 1–2 |
 | [Gioiello akito](../oggetti/gioiello-akito.md) | raro | 30% | 1–2 |
-| [Box di gilda argento](../oggetti/box-di-gilda-argento.md) | box | 5% | 1 |
+| [Box di gilda argento](../oggetti/box-di-gilda-argento.md) | box | 25% | 1 |
 
 ---
 

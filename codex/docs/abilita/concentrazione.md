@@ -19,8 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | Spadone: affinità +10·1 sulle cariche 1-3; Martello: affinità +10·1; Duals: probabilità di concatenare un colpo +10·1% |
-| 2 | Spadone: affinità +10·2 sulle cariche 1-3; Martello: affinità +10·2; Duals: probabilità di concatenare un colpo +10·2% |
+| 1 | Spadone e Martello: danni +5% (0.12; prima affinità); Duals: probabilità di concatenare un colpo +10/+20% |
+| 2 | Spadone e Martello: danni +15% (0.12; prima affinità); Duals: probabilità di concatenare un colpo +10/+20% |
 
 ## Dove si trova
 
@@ -31,14 +31,25 @@
 | [Set Barroth](../armature/set-barroth.md) | C | Torso (1 → 2) |
 | [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Cinta (1 → 2) |
 | [Set Qurupeco](../armature/set-qurupeco.md) | C | Stivali (1 → 2) |
+| [Set Nerscylla](../armature/set-nerscylla.md) | C | Guanti (2) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Guanti (1 → 2) |
-| [Set Diablos](../armature/set-diablos.md) | B | Cinta (1) |
+| [Set Gobul](../armature/set-gobul.md) | C | Guanti (2) |
+| [Set Tigrex](../armature/set-tigrex.md) | C | Guanti (2) |
+| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Torso (2) |
+| [Set Glavenus](../armature/set-glavenus.md) | B | Cinta (2) |
+| [Set Diablos](../armature/set-diablos.md) | B | Cinta (2) |
 | [Set Uragaan](../armature/set-uragaan.md) | A | Elmo (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Concentrazione 2 · Carica su 1 | 2 | 1 |  | 0 |
+| Gemma fusa Concentrazione 2 · Opportunista 2 | 2 | 1 |  | 0 |
+| Gemma fusa Concentrazione 2 · Medicina 2 | 2 | 1 |  | 0 |
+| Gemma fusa Concentrazione 2 · Attacco su 2 | 2 | 1 |  | 0 |
+| Gemma fusa Concentrazione 2 · Schivata critica 2 | 2 | 1 |  | 0 |
+| Gemma fusa Concentrazione 2 · Bonus critico 2 | 2 | 1 |  | 0 |
 | Gemma Concentrazione I | 1 | 120 | Gioiello akito ×3<br>Malfestio: Becco ×28 | 55.900 |
 | Gemma Concentrazione II | 2 | 250 | Gioiello scorrisangue ×8<br>Shagaru Magala: Mantello ×50<br>Rajang furioso: Pelle ×14 | 833.600 |
 

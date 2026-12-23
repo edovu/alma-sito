@@ -34,12 +34,13 @@
 | [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Guanti (1 → 2) |
 | [Set Gravios](../armature/set-gravios.md) | B | Stivali (1 → 3) |
 | [Set Gravios nero](../armature/set-gravios-nero.md) | A | Elmo (1) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Guanti (1), Cinta (1 → 3) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Guanti (1 → 2), Cinta (1 → 3) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Artiglieria 3 · Vita su 2 | 3 | 1 |  | 0 |
 | Gemma Artiglieria I | 1 | 60 | Gioiello suiko ×3<br>Blangonga: Artiglio ×17 | 20.200 |
 | Gemma Artiglieria II | 2 | 200 | Gioiello scorrisangue ×8<br>Agnaktor: Corazza ×50<br>Teostra: Criniera ×14 | 833.600 |
 | Gemma Artiglieria III | 3 | 300 | Gioiello lapislazuli ×10<br>Agnaktor: Gemma ×161<br>Teostra: Gemma ×63 | 2.500.000 |

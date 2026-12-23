@@ -29,34 +29,56 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Genprey](../armature/set-genprey.md) | D | Cinta (1) |
-| [Set Vespoid](../armature/set-vespoid.md) | D | Elmo (1) |
+| [Set Genprey](../armature/set-genprey.md) | D | Elmo (3), Guanti (3), Cinta (1 → 2) |
+| [Set Vespoid](../armature/set-vespoid.md) | D | Elmo (1 → 2), Torso (3) |
 | [Set Remobra](../armature/set-remobra.md) | D | Torso (1) |
-| [Set Gendrome](../armature/set-gendrome.md) | D | Guanti (1) |
+| [Set Gendrome](../armature/set-gendrome.md) | D | Guanti (1 → 2), Stivali (2) |
 | [Set Insetto Tuono](../armature/set-insetto-tuono.md) | D | Guanti (1) |
-| [Set Iodrome](../armature/set-iodrome.md) | D | Stivali (1) |
-| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Elmo (1), Cinta (1) |
-| [Set Gypceros](../armature/set-gypceros.md) | C | Guanti (1), Cinta (1) |
-| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Stivali (1) |
-| [Set Nerscylla](../armature/set-nerscylla.md) | C | Torso (1) |
-| [Set Rathian](../armature/set-rathian.md) | C | Cinta (1) |
-| [Set Plesioth](../armature/set-plesioth.md) | C | Guanti (1), Stivali (1) |
-| [Set Malfestio](../armature/set-malfestio.md) | C | Elmo (1) |
-| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Torso (1) |
-| [Set Chameleos](../armature/set-chameleos.md) | B | Elmo (1), Torso (1) |
-| [Set Najarala](../armature/set-najarala.md) | B | Torso (1), Stivali (1) |
-| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Guanti (1) |
-| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Stivali (1) |
-| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Elmo (1), Guanti (1) |
-| [Set Seregios](../armature/set-seregios.md) | A | Stivali (1) |
-| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Elmo (1), Torso (1) |
-| [Set Lunastra](../armature/set-lunastra.md) | A | Torso (1), Cinta (1) |
-| [Set Alatreon](../armature/set-alatreon.md) | S | Cinta (1 → 2) |
+| [Set Iodrome](../armature/set-iodrome.md) | D | Stivali (1 → 2) |
+| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Elmo (2), Cinta (1 → 2) |
+| [Set Gypceros](../armature/set-gypceros.md) | C | Guanti (1 → 2), Cinta (2) |
+| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Stivali (1 → 2) |
+| [Set Nerscylla](../armature/set-nerscylla.md) | C | Torso (1 → 2) |
+| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Torso (1) |
+| [Set Rathian](../armature/set-rathian.md) | C | Elmo (2), Cinta (1) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Elmo (2), Guanti (2), Stivali (1 → 2) |
+| [Set Malfestio](../armature/set-malfestio.md) | C | Elmo (1 → 2), Stivali (1) |
+| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Torso (1), Stivali (2) |
+| [Set Agnaktor](../armature/set-agnaktor.md) | B | Cinta (2) |
+| [Set Mizutsune](../armature/set-mizutsune.md) | B | Stivali (2) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Elmo (1 → 3), Torso (3), Guanti (3) |
+| [Set Najarala](../armature/set-najarala.md) | B | Torso (1 → 3), Stivali (3) |
+| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Guanti (1 → 3) |
+| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Stivali (3) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Elmo (1 → 3), Guanti (1 → 3) |
+| [Set Seregios](../armature/set-seregios.md) | A | Stivali (1 → 3) |
+| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Elmo (1 → 3), Torso (1 → 3) |
+| [Set Lunastra](../armature/set-lunastra.md) | A | Torso (1 → 3), Cinta (1 → 3) |
+| [Set Alatreon](../armature/set-alatreon.md) | S | Cinta (1 → 3) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Anormalità 2 | 2 | 1 |  | 0 |
+| Gemma fusa Anormalità 2 · Vita su 1 | 2 | 1 |  | 0 |
+| Gemma fusa Anormalità 2 · Compensazione 1 | 2 | 1 |  | 0 |
+| Gemma fusa Anormalità 2 · Difesa su 2 | 2 | 1 |  | 0 |
+| Gemma fusa Anormalità 2 · Ricerca dello status 1 | 2 | 1 |  | 0 |
+| Gemma fusa Anormalità 2 · Ripresa 2 | 2 | 1 |  | 0 |
+| Gemma fusa Anormalità 2 · Vita su 2 | 2 | 1 |  | 0 |
+| Gemma fusa Anormalità 2 · Attacco Status 2 | 2 | 1 |  | 0 |
+| Gemma fusa Anormalità 2 · Colpo doppio 2 | 2 | 1 |  | 0 |
+| Gemma fusa Anormalità 3 | 3 | 1 |  | 0 |
+| Gemma fusa Anormalità 3 · Ricerca dello status 1 | 3 | 1 |  | 0 |
+| Gemma fusa Anormalità 3 · Guardia 2 | 3 | 1 |  | 0 |
+| Gemma fusa Anormalità 3 · Instancabile 2 | 3 | 1 |  | 0 |
+| Gemma fusa Anormalità 3 · Amicizia 2 | 3 | 1 |  | 0 |
+| Gemma fusa Anormalità 3 · Opportunista 2 | 3 | 1 |  | 0 |
+| Gemma fusa Anormalità 3 · Scherma 2 | 3 | 1 |  | 0 |
+| Gemma fusa Anormalità 3 · Ripresa 2 | 3 | 1 |  | 0 |
+| Gemma fusa Anormalità 3 · Evasione potente 2 | 3 | 1 |  | 0 |
+| Gemma fusa Anormalità 3 · Medicina 2 | 3 | 1 |  | 0 |
 | Gemma Anormalità I | 1 | 120 | Gioiello akito ×3<br>Chameleos: Pelle ×28 | 42.600 |
 | Gemma Anormalità II | 2 | 250 | Gioiello lucedisol ×8<br>Lunastra: Criniera ×50<br>Ukanlos: Zanna ×14 | 385.500 |
 | Gemma Anormalità III | 3 | 350 | Gioiello lapislazuli ×10<br>Lunastra: Gemma ×161<br>Ukanlos: Gemma ×63 | 3.500.000 |

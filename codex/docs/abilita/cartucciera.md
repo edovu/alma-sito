@@ -28,10 +28,10 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Torso (2) |
-| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Guanti (1 → 2) |
+| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Torso (1 → 2) |
+| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Elmo (2), Guanti (1 → 2) |
 | [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Cinta (1 → 2) |
-| [Set Gravios](../armature/set-gravios.md) | B | Elmo (1) |
+| [Set Gravios](../armature/set-gravios.md) | B | Elmo (2) |
 | [Set Gravios nero](../armature/set-gravios-nero.md) | A | Torso (1 → 2) |
 | [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Torso (1 → 2) |
 
@@ -39,6 +39,8 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Cartucciera 2 · Sovraccarico 2 | 2 | 1 |  | 0 |
+| Gemma fusa Cartucciera 2 · Vita su 2 | 2 | 1 |  | 0 |
 | Gemma Cartucciera I | 1 | 60 | Gioiello suiko ×3<br>Cephadrome: Scaglia ×17 | 20.200 |
 | Gemma Cartucciera II | 2 | 200 | Gioiello scorrisangue ×8<br>Lavasioth: Corazza ×50<br>Rathalos: Corazza ×14 | 833.600 |
 

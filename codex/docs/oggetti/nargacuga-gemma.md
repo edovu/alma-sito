@@ -10,7 +10,7 @@ Materiale **raro** del [Nargacuga](../mostri/053-nargacuga.md), il mostro di gra
 
 ## A cosa serve
 
-- **Armature:** [Set Nargacuga](../armature/set-nargacuga.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
+- **Armature:** [Set Nargacuga](../armature/set-nargacuga.md) (T4 ×7 a pezzo, T5 ×24 a pezzo)
 - **Gemme:** [Gemma Essenza del Nargacuga](gemma-essenza-del-nargacuga.md) ×9, [Gemma Evasione III](gemma-evasione-iii.md) ×161, [Gemma Schivata critica III](gemma-schivata-critica-iii.md) ×161, [Gemma Essenza del Nargacuga II](gemma-essenza-del-nargacuga-ii.md) ×21
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

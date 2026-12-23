@@ -10,8 +10,8 @@ Materiale **raro** del [Congalala smeraldo](../mostri/071-congalala-smeraldo.md)
 
 ## A cosa serve
 
-- **Armature:** [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
-- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 6 ×706 (totale della gilda)
+- **Armature:** [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) (T4 ×7 a pezzo, T5 ×24 a pezzo)
+- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 6 ×565 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

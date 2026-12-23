@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | chance di critico +5 e moltiplicatore critico +0,10/0,20/0,30 |
-| 2 | chance di critico +15 e moltiplicatore critico +0,10/0,20/0,30 |
-| 3 | chance di critico +30 e moltiplicatore critico +0,10/0,20/0,30 |
+| 1 | chance di critico +5 e moltiplicatore critico +0,10/0,20/0,30; con 5 pezzi anche Punto debole 3 |
+| 2 | chance di critico +15 e moltiplicatore critico +0,10/0,20/0,30; con 5 pezzi anche Punto debole 3 |
+| 3 | chance di critico +30 e moltiplicatore critico +0,10/0,20/0,30; con 5 pezzi anche Punto debole 3 |
 
 ## Dove si trova
 

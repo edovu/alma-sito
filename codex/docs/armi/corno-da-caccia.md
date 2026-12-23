@@ -1,6 +1,6 @@
 # Corno da caccia
 
-Arma contundente. Due note e poi un recital: il recital è il colpo più forte e dà un buff a tutta la squadra (attacco, critico o difesa secondo le note).
+Arma contundente. Due note e un recital, due volte: il recital è il colpo più forte e dà un buff a tutta la squadra (attacco, critico o difesa secondo le note); il secondo vale di più se hai suonato note diverse.
 
 ## Come si calcola il danno
 
@@ -16,13 +16,14 @@ Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-d
 
 ## Combo
 
-**Due note e poi un recital**, che dà un bonus a tutta la squadra.
+**Due note e un recital**, due volte: il recital dà un bonus a tutta la squadra.
 
 | Colpo | Danno | Effetto |
 |---|---|---|
-| 1 | ×1,4 | nota a caso: rossa, blu o bianca |
-| 2 | ×1,4 | seconda nota a caso |
+| 1, 2 | ×1,4 | una nota a caso: rossa, blu o bianca |
 | 3 – recital | ×2,2 | bonus per tutta la squadra fino alla fine del mostro |
+| 4, 5 | ×1,4 | di nuovo una nota a caso |
+| 6 – secondo recital | ×2,2 | bonus delle ultime due note, **+10% per ogni nota diversa** suonata nei 6 colpi (×1,1 / ×1,2 / ×1,3) |
 
 | Note | Bonus di squadra |
 |---|---|
@@ -36,8 +37,9 @@ Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-d
 - L'ordine delle note non conta.
 - I bonus **non si sommano**: per ogni tipo (attacco, affinità, difesa) resta il più forte fino alla fine del mostro; tipi diversi convivono.
 - **Critico**: manda il mostro KO (con la soglia di tolleranza, vedi [stati](../guida/03-stati-e-danni.md)).
-- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) raddoppia i bonus (+20%, o +30% con due note uguali); con [Maestro del Ko](../abilita/maestro-del-ko.md) anche il recital manda il mostro KO.
-- [Incoraggiare](../abilita/incoraggiare.md) aumenta il danno del Corno quando un bonus è attivo.
+- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) +5% a ogni bonus (dalla 0.12; prima lo raddoppiava); con [Maestro del Ko](../abilita/maestro-del-ko.md) anche il recital manda il mostro KO.
+- [Incoraggiare](../abilita/incoraggiare.md) ×1,2 / ×1,4 sul colpo del recital, +0,2 sul secondo recital.
+- Gli **spartiti** ([d'attacco](../abilita/spartito-d-attacco.md), [di difesa](../abilita/spartito-di-difesa.md), [d'affinità](../abilita/spartito-d-affinita.md)) rendono la loro nota più probabile: esce il 60% delle volte invece del 33%.
 
 ## Armi
 

@@ -11,7 +11,7 @@
 | [Insetto drago](../oggetti/insetto-drago.md) | non comune | 40% | 2–4 |
 | [Gioiello scorrisangue](../oggetti/gioiello-scorrisangue.md) | raro | 30% | 1–2 |
 | [Gioiello lapislazuli](../oggetti/gioiello-lapislazuli.md) | raro | 30% | 1–2 |
-| [Box di gilda leggendario](../oggetti/box-di-gilda-leggendario.md) | box | 2% | 1 |
+| [Box di gilda leggendario](../oggetti/box-di-gilda-leggendario.md) | box | 25% | 1 |
 
 ---
 

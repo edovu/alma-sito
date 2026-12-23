@@ -10,8 +10,8 @@ Materiale **comune** del [Bullfango](../mostri/002-bullfango.md), il mostro di g
 
 ## A cosa serve
 
-- **Armature:** [Set Bullfango](../armature/set-bullfango.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo); [Set Bulldrome](../armature/set-bulldrome.md) (T1 ×6 a pezzo, T2 ×10 a pezzo, T3 ×30 a pezzo, T4 ×66 a pezzo, T5 ×180 a pezzo)
-- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 1 ×49, [Fattoria](../villaggio/fattoria.md) livello 1 ×58 (totale della gilda)
+- **Armature:** [Set Bullfango](../armature/set-bullfango.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo); [Set Bulldrome](../armature/set-bulldrome.md) (T1 ×6 a pezzo, T2 ×10 a pezzo, T3 ×30 a pezzo, T4 ×53 a pezzo, T5 ×144 a pezzo)
+- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 1 ×39, [Fattoria](../villaggio/fattoria.md) livello 1 ×46 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

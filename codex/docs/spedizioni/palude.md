@@ -10,7 +10,7 @@
 | [Seme armatura](../oggetti/seme-armatura.md) | non comune | 40% | 2–4 |
 | [Larva serpente](../oggetti/larva-serpente.md) | non comune | 40% | 2–4 |
 | [Cristallo di luce](../oggetti/cristallo-di-luce.md) | raro | 20% | 1–2 |
-| [Box di gilda bronzo](../oggetti/box-di-gilda-bronzo.md) | box | 5% | 1 |
+| [Box di gilda bronzo](../oggetti/box-di-gilda-bronzo.md) | box | 25% | 1 |
 
 ---
 

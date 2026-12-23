@@ -42,7 +42,7 @@ Armatura di **rango D**, con i materiali del [Giaprey](../mostri/001-giaprey.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Giaprey | 309 | 1 | [Lampo](../abilita/lampo.md) 1 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×49<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 52.980 |
+| Elmo Giaprey | 309 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×49<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 52.980 |
 | Cotta Giaprey | 309 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×49<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 52.980 |
 | Bracciali Giaprey | 309 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×49<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 52.980 |
 | Spira Giaprey | 309 | 1 | [Scherma](../abilita/scherma.md) 2 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×49<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 52.980 |
@@ -57,11 +57,11 @@ Armatura di **rango D**, con i materiali del [Giaprey](../mostri/001-giaprey.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Giaprey | 420 | 1 | [Lampo](../abilita/lampo.md) 1 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×93<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×48<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×32 | 91.450 |
-| Cotta Giaprey | 420 | 1 | [Punto debole](../abilita/punto-debole.md) 3 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×93<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×48<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×32 | 91.450 |
-| Bracciali Giaprey | 420 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 3 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×93<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×48<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×32 | 91.450 |
-| Spira Giaprey | 420 | 1 | [Scherma](../abilita/scherma.md) 3 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×93<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×48<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×32 | 91.450 |
-| Schinieri Giaprey | 420 | 1 | [Evasione](../abilita/evasione.md) 3 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×93<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×48<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×32 | 91.450 |
+| Elmo Giaprey | 420 | 1 | [Lampo](../abilita/lampo.md) 1 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×74<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×38<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 91.450 |
+| Cotta Giaprey | 420 | 1 | [Punto debole](../abilita/punto-debole.md) 3 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×74<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×38<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 91.450 |
+| Bracciali Giaprey | 420 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 3 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×74<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×38<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 91.450 |
+| Spira Giaprey | 420 | 1 | [Scherma](../abilita/scherma.md) 3 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×74<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×38<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 91.450 |
+| Schinieri Giaprey | 420 | 1 | [Evasione](../abilita/evasione.md) 3 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×74<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×38<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 91.450 |
 | **Totale** | **2.100** | **5** |  |  |  |
 
 </div>
@@ -72,11 +72,11 @@ Armatura di **rango D**, con i materiali del [Giaprey](../mostri/001-giaprey.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Giaprey | 555 | 1 | [Lampo](../abilita/lampo.md) 1 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×225<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×135<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×90 | 207.020 |
-| Cotta Giaprey | 555 | 1 | [Punto debole](../abilita/punto-debole.md) 3 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×225<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×135<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×90 | 207.020 |
-| Bracciali Giaprey | 555 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 3 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×225<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×135<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×90 | 207.020 |
-| Spira Giaprey | 555 | 1 | [Scherma](../abilita/scherma.md) 3 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×225<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×135<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×90 | 207.020 |
-| Schinieri Giaprey | 555 | 1 | [Evasione](../abilita/evasione.md) 3 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×225<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×135<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×90 | 207.020 |
+| Elmo Giaprey | 555 | 1 | [Lampo](../abilita/lampo.md) 2 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×180<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×108<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 207.020 |
+| Cotta Giaprey | 555 | 1 | [Lampo](../abilita/lampo.md) 2 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×180<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×108<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 207.020 |
+| Bracciali Giaprey | 555 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 3 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×180<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×108<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 207.020 |
+| Spira Giaprey | 555 | 1 | [Lampo](../abilita/lampo.md) 2 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×180<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×108<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 207.020 |
+| Schinieri Giaprey | 555 | 1 | [Evasione](../abilita/evasione.md) 3 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×180<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×108<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 207.020 |
 | **Totale** | **2.775** | **5** |  |  |  |
 
 </div>

@@ -10,9 +10,9 @@ Materiale **comune** del [Congalala](../mostri/026-congalala.md), il mostro di g
 
 ## A cosa serve
 
-- **Armature:** [Set Congalala](../armature/set-congalala.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
+- **Armature:** [Set Congalala](../armature/set-congalala.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo)
 - **Gemme:** [Gemma Colpo disarmato I](gemma-colpo-disarmato-i.md) ×17
-- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 2 ×121 (totale della gilda)
+- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 2 ×97 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

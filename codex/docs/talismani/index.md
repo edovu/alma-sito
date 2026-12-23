@@ -27,7 +27,7 @@ Si possono tenere al massimo **50 talismani**: con 50 talismani i box che danno 
 
 ### Dai Box di gilda
 
-Ogni Box di gilda (tutti: bronzo, argento, oro, platino, diamante e leggendario) ha il **5%** di contenere anche un talismano casuale, se chi lo apre è almeno al **livello 120**. La rarità dipende dal **livello del cacciatore** che apre il box, non dal box. La scheda del box nel bot mostra quale rarità puoi trovare.
+Ogni Box di gilda (tutti: bronzo, argento, oro, platino, diamante e leggendario) ha il **5%** di contenere anche un talismano casuale, se chi lo apre è almeno al **livello 120**. Dalla 0.12 c'è il **pity**: ogni box aperto senza talismano aggiunge **+10%** al successivo (15%, 25%, 35%…), e si torna al 5% quando ne trovi uno. La rarità dipende dal **livello del cacciatore** che apre il box, non dal box. La scheda del box nel bot mostra quale rarità puoi trovare.
 
 | Livello del cacciatore | Contiene un talismano | Rarità |
 |---|---|---|
@@ -47,9 +47,15 @@ Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità
 | [Adrenalina](../abilita/adrenalina.md) | media | 3 |
 | [Amicizia](../abilita/amicizia.md) | base | 3 |
 | [Artiglieria](../abilita/artiglieria.md) | base | 3 |
+| [Attacco Status](../abilita/attacco-status.md) | base | 2 |
+| [Attacco fatica](../abilita/attacco-fatica.md) | base | 1 |
 | [Attacco forte](../abilita/attacco-forte.md) | alta | 3 |
+| [Attacco furtivo](../abilita/attacco-furtivo.md) | media | 2 |
+| [Attacco paralisi](../abilita/attacco-paralisi.md) | base | 1 |
 | [Attacco perforante](../abilita/attacco-perforante.md) | media | 3 |
+| [Attacco sonno](../abilita/attacco-sonno.md) | base | 1 |
 | [Attacco su](../abilita/attacco-su.md) | alta | 5 |
+| [Attacco veleno](../abilita/attacco-veleno.md) | base | 1 |
 | [Balistica](../abilita/balistica.md) | base | 2 |
 | [Benedizione](../abilita/benedizione.md) | media | 1 |
 | [Bonus critico](../abilita/bonus-critico.md) | alta | 3 |
@@ -84,6 +90,10 @@ Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità
 | [Ripresa](../abilita/ripresa.md) | base | 2 |
 | [Scherma](../abilita/scherma.md) | media | 3 |
 | [Schivata critica](../abilita/schivata-critica.md) | base | 3 |
+| [Spaccamostri](../abilita/spaccamostri.md) | media | 3 |
+| [Spartito d'affinità](../abilita/spartito-d-affinita.md) | base | 1 |
+| [Spartito d'attacco](../abilita/spartito-d-attacco.md) | base | 1 |
+| [Spartito di difesa](../abilita/spartito-di-difesa.md) | base | 1 |
 | [Stamina su](../abilita/stamina-su.md) | alta | 2 |
 | [Status up](../abilita/status-up.md) | base | 3 |
 | [Tenacia](../abilita/tenacia.md) | media | 1 |

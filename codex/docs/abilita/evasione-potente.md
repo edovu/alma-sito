@@ -34,13 +34,15 @@
 | [Set Lavasioth](../armature/set-lavasioth.md) | C | Cinta (1 → 2) |
 | [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Guanti (1 → 2) |
 | [Set Mizutsune](../armature/set-mizutsune.md) | B | Guanti (1 → 2) |
-| [Set Chameleos](../armature/set-chameleos.md) | B | Cinta (1 → 2) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Cinta (2) |
 | [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Guanti (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Evasione potente 2 · Evasione assoluta 2 | 2 | 1 |  | 0 |
+| Gemma fusa Evasione potente 2 · Attacco furtivo 2 | 2 | 1 |  | 0 |
 | Gemma Evasione potente I | 1 | 60 | Gioiello suiko ×3<br>Yian Kut-Ku: Scaglia ×17 | 20.200 |
 | Gemma Evasione potente II | 2 | 200 | Gioiello scorrisangue ×8<br>Nargacuga: Pelle ×50<br>Agnaktor: Corazza ×14 | 833.600 |
 

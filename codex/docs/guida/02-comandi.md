@@ -1,7 +1,7 @@
 # Comandi
 
 Tutti i comandi sono **comandi slash** (scrivi `/` in Discord e scegli dalla lista) e si usano **nel server**, nel canale della caccia, non in messaggio privato.
-Le risposte sono visibili **solo a te** e si cancellano da sole (30 secondi nel canale della caccia, 10 minuti in alma-village). Molti menu si aprono anche dai bottoni della **Bacheca della Gilda**.
+Le risposte sono visibili **solo a te** e si cancellano da sole (90 secondi nel canale della caccia, 10 minuti in alma-village). Molti menu si aprono anche dai bottoni della **Bacheca della Gilda**.
 
 Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 
@@ -15,7 +15,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 | `/incastona tipo` | Incastona una gemma nel talismano (`Charm`) o in un pezzo d'armatura (`Armatura`). Nell'arma si incastona dal menu `/equip` → Gemme. |
 | `/rimuovi_gemma tipo` | Toglie le gemme dal talismano, dall'armatura o da tutto (`Tutte`); tornano nell'inventario. |
 | `/set salva numero [nome]`<br>`/set carica numero`<br>`/set elenco` | Salva l'equipaggiamento che indossi in un set (da 1 a 10), lo indossa di nuovo, o apre l'elenco con **Salva qui**, **Carica** e **Rinomina**. Anche dal bottone 🧰 **Set** della Bacheca. Caricando, un pezzo che non hai più resta quello che indossi. |
-| `/build codice` | Incolla un codice **FG1** della [Forgia di Gemma](/forgia/): Alma ti fa indossare la build, migliorando o creando quello che manca; se anche una sola cosa non si può avere non cambia niente. Anche dal bottone 📋 **Codice build** della Bacheca. |
+| `/build codice` | Incolla un codice **FG1** della [Forgia di Gemma](/forgia/): Alma ti fa indossare la build, migliorando o creando quello che manca; se anche una sola cosa non si può avere non cambia niente. Anche dal bottone 📋 **Codice build** della bacheca di alma-village. |
 
 ## Fabbro e inventario
 
@@ -61,7 +61,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 
 ## Market
 
-Il Market si apre **solo dal bottone della Bacheca**. Si comprano i consumabili, i **gioielli** per gemme e amuleti (prezzo fisso, senza limite al giorno) e i **ticket mostri** (al massimo 2 al giorno per tipo, solo se ne hai meno di 5). Il bottone ♻️ **Ricicla** ti restituisce il 75% di materiali e zenny di un'arma o un'armatura che non usi; 🔄 **Converti ticket** cambia i vecchi ticket di un solo mostro nei ticket per gradi. Vedi la pagina del [Mercato](../mercato/index.md).
+Il Market si apre **solo dal bottone Market** della bacheca di alma-village. Si comprano i consumabili, i **gioielli** per gemme e amuleti (prezzo fisso, senza limite al giorno) e i **ticket mostri** (al massimo 2 al giorno per tipo, solo se ne hai meno di 5). Il bottone ♻️ **Ricicla** ti restituisce il 75% di materiali e zenny di un'arma o un'armatura che non usi; 🔄 **Converti ticket** cambia i vecchi ticket di un solo mostro nei ticket per gradi. Vedi la pagina del [Mercato](../mercato/index.md).
 
 - **Compra:** i consumabili, con un prezzo che dipende dal tuo livello (la Palla pittura dal ciclo della caccia), un livello minimo e un limite giornaliero per giocatore (il giorno cambia a mezzanotte).
 - **Vendi:** materiali, gemme non incastonate e talismani non indossati e non bloccati.

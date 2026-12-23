@@ -10,9 +10,9 @@ Materiale **raro** del [Diablos](../mostri/061-diablos.md), il mostro di grado 6
 
 ## A cosa serve
 
-- **Armature:** [Set Diablos](../armature/set-diablos.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
+- **Armature:** [Set Diablos](../armature/set-diablos.md) (T4 ×7 a pezzo, T5 ×24 a pezzo)
 - **Gemme:** [Gemma Essenza del Diablos](gemma-essenza-del-diablos.md) ×9, [Gemma Instancabile III](gemma-instancabile-iii.md) ×63, [Gemma Essenza del Diablos II](gemma-essenza-del-diablos-ii.md) ×21
-- **Villaggio:** [Capo](../villaggio/capo.md) livello 7 ×862 (totale della gilda)
+- **Villaggio:** [Capo](../villaggio/capo.md) livello 7 ×690 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

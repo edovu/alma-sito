@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Categoria | Negativa |
-| Livello massimo | 5 |
+| Livello massimo | 3 |
 | Armi | tutte |
 
 </div>
@@ -18,11 +18,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | affinità −10 (se diventa negativa: colpo debole ×0,8, con probabilità pari all'affinità senza segno) |
-| 2 | affinità −15 (se diventa negativa: colpo debole ×0,8, con probabilità pari all'affinità senza segno) |
-| 3 | affinità −20 (se diventa negativa: colpo debole ×0,8, con probabilità pari all'affinità senza segno) |
-| 4 | affinità −25 (se diventa negativa: colpo debole ×0,8, con probabilità pari all'affinità senza segno) |
-| 5 | affinità −30 (se diventa negativa: colpo debole ×0,8, con probabilità pari all'affinità senza segno) |
+| 1 | affinità −20 (se diventa negativa: colpo debole ×0,8, con probabilità pari all'affinità senza segno) |
+| 2 | affinità −35 (se diventa negativa: colpo debole ×0,8, con probabilità pari all'affinità senza segno) |
+| 3 | affinità −50 (se diventa negativa: colpo debole ×0,8, con probabilità pari all'affinità senza segno) |
 
 ## Dove si trova
 

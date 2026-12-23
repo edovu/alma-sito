@@ -6,9 +6,9 @@ Non ha livelli: si costruiscono **esche**, fino a **10 pronte**. Se un raid non 
 
 | Materiale | Quantità per esca |
 |---|---|
-| [Seme potenza](../oggetti/seme-potenza.md) | 9 |
-| [Spazzatura](../oggetti/spazzatura.md) | 3 |
-| [Giaprey: Pelle](../oggetti/giaprey-pelle.md) | 4 |
+| [Seme potenza](../oggetti/seme-potenza.md) | 7 |
+| [Spazzatura](../oggetti/spazzatura.md) | 2 |
+| [Giaprey: Pelle](../oggetti/giaprey-pelle.md) | 3 |
 
 ---
 

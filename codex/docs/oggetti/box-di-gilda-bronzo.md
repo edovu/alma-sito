@@ -4,8 +4,8 @@ Box di gilda: contiene **2 [Ticket mostri 1-20](ticket-mostri-1-20.md)**, 2 ogge
 
 ## Dove si ottiene
 
-- Spedizione [Foresta e Colline](../spedizioni/foresta-e-colline.md) (dal livello 1): 5% a viaggio, ×1.
-- Spedizione [Palude](../spedizioni/palude.md) (dal livello 10): 5% a viaggio, ×1.
+- Spedizione [Foresta e Colline](../spedizioni/foresta-e-colline.md) (dal livello 1): 25% a viaggio, ×1.
+- Spedizione [Palude](../spedizioni/palude.md) (dal livello 10): 25% a viaggio, ×1.
 - Dai mostri della caccia, in base al tuo livello: vedi [Box di gilda](../spedizioni/index.md#box-di-gilda).
 
 ## A cosa serve

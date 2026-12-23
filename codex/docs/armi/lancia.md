@@ -1,6 +1,6 @@
 # Lancia
 
-Arma da taglio. Perfora la difesa del mostro e ne riduce i colpi.
+Arma da taglio. Perfora la difesa del mostro e ne riduce i colpi; il critico avvelena.
 
 ## Come si calcola il danno
 
@@ -16,16 +16,18 @@ Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-d
 
 ## Combo
 
-Giro di **3 colpi** che passano la difesa del mostro.
+Giro di **6 colpi** che passano la difesa del mostro.
 
 | Colpo | Danno | Difesa del mostro |
 |---|---|---|
 | 1 | ×1,4 | conta al 20% |
 | 2 | ×1,4 | conta al 70% |
 | 3 – carica potenziata | ×2,0 | conta al 70% |
+| 4, 5 | ×1,4 | conta al 70% |
+| 6 | ×2,0 | conta al 70% |
 
 - **Sorpresa**: il primo colpo in assoluto che il mostro riceve fa +30% di danno (non cambia la difesa).
-- **Critico**: ignora un altro 30% della difesa che resta.
+- **Critico**: ignora un altro **20%** della difesa che resta e **avvelena** (dalla 0.12; prima 30% senza veleno).
 - La difesa del mostro non scende mai sotto zero: con [Attacco perforante](../abilita/attacco-perforante.md) al livello 3 o più il 1° colpo può ignorarla del tutto.
 - Finché usi la Lancia, i contrattacchi del mostro fanno il 7% di danni in meno.
 

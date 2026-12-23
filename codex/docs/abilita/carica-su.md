@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Spadone e Martello: cariche/colpi ×1,1; Lama caricata: scarica +0,25; Spadascia: trasformazione +0,2.
+Spadone e Martello: cariche/colpi ×1,1; Lama caricata: colpi d'ascia ×1,1 (0.12); Spadascia: trasformazione +0,2.
 
 ## Dove si trova
 
@@ -26,13 +26,11 @@ Spadone e Martello: cariche/colpi ×1,1; Lama caricata: scarica +0,25; Spadascia
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Barroth](../armature/set-barroth.md) | C | Torso (1) |
-| [Set Qurupeco](../armature/set-qurupeco.md) | C | Cinta (1) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Cinta (1) |
 | [Set Diablos](../armature/set-diablos.md) | B | Stivali (1) |
 | [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Guanti (1) |
 | [Set Diablos nera](../armature/set-diablos-nera.md) | A | Cinta (1) |
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Guanti (1) |
-| [Set Uragaan](../armature/set-uragaan.md) | A | Torso (1) |
 | [Set Akantor](../armature/set-akantor.md) | A | Torso (1) |
 | [Set Ukanlos](../armature/set-ukanlos.md) | S | Cinta (1) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Guanti (1) |

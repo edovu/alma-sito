@@ -10,7 +10,7 @@ Materiale **raro** del [Giaprey](../mostri/001-giaprey.md), il mostro di grado 1
 
 ## A cosa serve
 
-- **Armature:** [Set Giaprey](../armature/set-giaprey.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
+- **Armature:** [Set Giaprey](../armature/set-giaprey.md) (T4 ×7 a pezzo, T5 ×24 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

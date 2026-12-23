@@ -32,27 +32,27 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Genprey](../armature/set-genprey.md) | D | Cinta (1 → 2) |
-| [Set Vespoid](../armature/set-vespoid.md) | D | Torso (1 → 3) |
+| [Set Vespoid](../armature/set-vespoid.md) | D | Elmo (1), Torso (1 → 3) |
 | [Set Remobra](../armature/set-remobra.md) | D | Torso (1 → 3) |
 | [Set Ioprey](../armature/set-ioprey.md) | D | Elmo (1 → 3) |
 | [Set Gendrome](../armature/set-gendrome.md) | D | Guanti (1 → 2) |
 | [Set Iodrome](../armature/set-iodrome.md) | D | Stivali (1 → 2) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Elmo (1 → 2) |
 | [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Elmo (1 → 3) |
-| [Set Gypceros](../armature/set-gypceros.md) | C | Cinta (1 → 3) |
+| [Set Gypceros](../armature/set-gypceros.md) | C | Guanti (1), Cinta (1 → 3) |
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Torso (1) |
-| [Set Khezu](../armature/set-khezu.md) | C | Torso (1 → 3) |
+| [Set Khezu](../armature/set-khezu.md) | C | Torso (2 → 3) |
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Stivali (1 → 2) |
-| [Set Qurupeco](../armature/set-qurupeco.md) | C | Cinta (1 → 2) |
+| [Set Qurupeco](../armature/set-qurupeco.md) | C | Cinta (2) |
 | [Set Nerscylla](../armature/set-nerscylla.md) | C | Torso (1 → 2) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Guanti (1 → 2) |
 | [Set Rathian](../armature/set-rathian.md) | C | Cinta (1 → 2) |
 | [Set Plesioth](../armature/set-plesioth.md) | C | Guanti (1 → 2) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Stivali (1 → 2) |
-| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Elmo (1) |
+| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Elmo (2) |
 | [Set Malfestio](../armature/set-malfestio.md) | C | Elmo (1 → 2) |
 | [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Torso (1 → 2) |
-| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Torso (1) |
+| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Torso (1 → 2) |
 | [Set Agnaktor](../armature/set-agnaktor.md) | B | Cinta (1 → 2) |
 | [Set Glavenus](../armature/set-glavenus.md) | B | Elmo (2) |
 | [Set Chameleos](../armature/set-chameleos.md) | B | Elmo (1 → 2) |
@@ -70,6 +70,15 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Status up 2 · Instancabile 1 | 2 | 1 |  | 0 |
+| Gemma fusa Status up 2 · Spartito d'attacco 1 | 2 | 1 |  | 0 |
+| Gemma fusa Status up 2 · Incessante 2 | 2 | 1 |  | 0 |
+| Gemma fusa Status up 2 · Ricerca dello status 1 | 2 | 1 |  | 0 |
+| Gemma fusa Status up 2 · Oscurità 2 | 2 | 1 |  | 0 |
+| Gemma fusa Status up 2 · Ripresa 2 | 2 | 1 |  | 0 |
+| Gemma fusa Status up 2 · Fortezza 2 | 2 | 1 |  | 0 |
+| Gemma fusa Status up 3 | 3 | 1 |  | 0 |
+| Gemma fusa Status up 3 · Attacco paralisi 1 | 3 | 1 |  | 0 |
 | Gemma Status up I | 1 | 60 | Gioiello suiko ×3<br>Gypceros: Pelle ×17 | 20.200 |
 | Gemma Status up II | 2 | 200 | Gioiello scorrisangue ×8<br>Brachydios: Melma ×50<br>Yama Tsukami: Radice ×14 | 833.600 |
 | Gemma Status up III | 3 | 300 | Gioiello lapislazuli ×10<br>Brachydios: Gemma ×161<br>Yama Tsukami: Gemma ×63 | 2.500.000 |

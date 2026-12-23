@@ -29,14 +29,28 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Velociprey](../armature/set-velociprey.md) | D | Stivali (1) |
-| [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Stivali (1) |
-| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Torso (1) |
+| [Set Genprey](../armature/set-genprey.md) | D | Stivali (3) |
+| [Set Velociprey](../armature/set-velociprey.md) | D | Cinta (3), Stivali (1 → 2) |
+| [Set Ioprey](../armature/set-ioprey.md) | D | Stivali (2) |
+| [Set Cephalos](../armature/set-cephalos.md) | D | Cinta (2) |
+| [Set Bulldrome](../armature/set-bulldrome.md) | D | Cinta (2) |
+| [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Torso (2), Cinta (2), Stivali (1 → 2) |
+| [Set Gypceros](../armature/set-gypceros.md) | C | Torso (2) |
+| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Torso (1 → 2) |
+| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Guanti (2) |
+| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Elmo (2) |
+| [Set Nargacuga](../armature/set-nargacuga.md) | B | Guanti (2) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Torso (2) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Stivali (3) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Stivali (2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Evasione assoluta 2 | 2 | 1 |  | 0 |
+| Gemma fusa Evasione assoluta 3 | 3 | 1 |  | 0 |
+| Gemma fusa Evasione assoluta 3 · Occhio critico 2 | 3 | 1 |  | 0 |
 | Gemma Evasione assoluta I | 1 | 120 | Gioiello akito ×3<br>Nargacuga: Zanna ×28 | 42.600 |
 | Gemma Evasione assoluta II | 2 | 250 | Gioiello lucedisol ×8<br>Amatsu: Pleura ×50<br>Lunastra: Criniera ×14 | 385.500 |
 | Gemma Evasione assoluta III | 3 | 350 | Gioiello lapislazuli ×10<br>Amatsu: Gemma ×161<br>Lunastra: Gemma ×63 | 3.500.000 |

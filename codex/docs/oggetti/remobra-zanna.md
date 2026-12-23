@@ -10,7 +10,7 @@ Materiale **non comune** del [Remobra](../mostri/010-remobra.md), il mostro di g
 
 ## A cosa serve
 
-- **Armature:** [Set Remobra](../armature/set-remobra.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
+- **Armature:** [Set Remobra](../armature/set-remobra.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

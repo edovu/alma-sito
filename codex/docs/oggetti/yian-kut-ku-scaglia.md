@@ -10,10 +10,10 @@ Materiale **comune** del [Yian Kut-Ku](../mostri/022-yian-kut-ku.md), il mostro 
 
 ## A cosa serve
 
-- **Armature:** [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
+- **Armature:** [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo)
 - **Gemme:** [Gemma Evasione I](gemma-evasione-i.md) ×17, [Gemma Schivata critica I](gemma-schivata-critica-i.md) ×17, [Gemma Evasione potente I](gemma-evasione-potente-i.md) ×17
 - **Talismani:** [Amuleto del cacciatore](../talismani/index.md#talismani-base) ×20
-- **Villaggio:** [Capo](../villaggio/capo.md) livello 3 ×363, [Fabbro](../villaggio/fabbro.md) livello 2 ×144 (totale della gilda)
+- **Villaggio:** [Capo](../villaggio/capo.md) livello 3 ×290, [Fabbro](../villaggio/fabbro.md) livello 2 ×115 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

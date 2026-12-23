@@ -15,7 +15,7 @@ Armatura di **rango B**, con i materiali del [Chameleos](../mostri/065-chameleos
 | Elmo Chameleos | 70 | 1 | [Status up](../abilita/status-up.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×10 | 3.390 |
 | Cotta Chameleos | 70 | 1 | [Medicina](../abilita/medicina.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×10 | 3.390 |
 | Bracciali Chameleos | 70 | 1 | [Instancabile](../abilita/instancabile.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×10 | 3.390 |
-| Spira Chameleos | 70 | — | [Evasione potente](../abilita/evasione-potente.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×10 | 3.390 |
+| Spira Chameleos | 70 | — | [Attacco furtivo](../abilita/attacco-furtivo.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×10 | 3.390 |
 | Schinieri Chameleos | 70 | — | [Evasione](../abilita/evasione.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×10 | 3.390 |
 | **Totale** | **350** | **3** |  |  |  |
 
@@ -30,7 +30,7 @@ Armatura di **rango B**, con i materiali del [Chameleos](../mostri/065-chameleos
 | Elmo Chameleos | 228 | 1 | [Status up](../abilita/status-up.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×18<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×4 | 22.450 |
 | Cotta Chameleos | 228 | 1 | [Medicina](../abilita/medicina.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×18<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×4 | 22.450 |
 | Bracciali Chameleos | 228 | 1 | [Instancabile](../abilita/instancabile.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×18<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×4 | 22.450 |
-| Spira Chameleos | 228 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×18<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×4 | 22.450 |
+| Spira Chameleos | 228 | 1 | [Attacco furtivo](../abilita/attacco-furtivo.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×18<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×4 | 22.450 |
 | Schinieri Chameleos | 228 | 1 | [Evasione](../abilita/evasione.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×18<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×4 | 22.450 |
 | **Totale** | **1.140** | **5** |  |  |  |
 
@@ -45,7 +45,7 @@ Armatura di **rango B**, con i materiali del [Chameleos](../mostri/065-chameleos
 | Elmo Chameleos | 342 | 2 | [Anormalità](../abilita/anormalita.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×49<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.690 |
 | Cotta Chameleos | 342 | 2 | [Medicina](../abilita/medicina.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×49<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.690 |
 | Bracciali Chameleos | 342 | 1 | [Instancabile](../abilita/instancabile.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×49<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.690 |
-| Spira Chameleos | 342 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×49<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.690 |
+| Spira Chameleos | 342 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Attacco furtivo](../abilita/attacco-furtivo.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×49<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.690 |
 | Schinieri Chameleos | 342 | 1 | [Evasione](../abilita/evasione.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×49<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.690 |
 | **Totale** | **1.710** | **7** |  |  |  |
 
@@ -57,11 +57,11 @@ Armatura di **rango B**, con i materiali del [Chameleos](../mostri/065-chameleos
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Chameleos | 444 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×93<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×48<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×32 | 104.830 |
-| Cotta Chameleos | 444 | 2 | [Medicina](../abilita/medicina.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×93<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×48<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×32 | 104.830 |
-| Bracciali Chameleos | 444 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Recupero](../abilita/recupero.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×93<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×48<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×32 | 104.830 |
-| Spira Chameleos | 444 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×93<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×48<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×32 | 104.830 |
-| Schinieri Chameleos | 444 | 2 | [Evasione](../abilita/evasione.md) 3 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×93<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×48<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×32 | 104.830 |
+| Elmo Chameleos | 444 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×74<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×38<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 104.830 |
+| Cotta Chameleos | 444 | 2 | [Medicina](../abilita/medicina.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×74<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×38<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 104.830 |
+| Bracciali Chameleos | 444 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Recupero](../abilita/recupero.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×74<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×38<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 104.830 |
+| Spira Chameleos | 444 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Attacco furtivo](../abilita/attacco-furtivo.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×74<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×38<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 104.830 |
+| Schinieri Chameleos | 444 | 2 | [Evasione](../abilita/evasione.md) 3 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×74<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×38<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 104.830 |
 | **Totale** | **2.220** | **9** |  |  |  |
 
 </div>
@@ -72,11 +72,11 @@ Armatura di **rango B**, con i materiali del [Chameleos](../mostri/065-chameleos
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Chameleos | 566 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×225<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×135<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×30<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×90 | 223.430 |
-| Cotta Chameleos | 566 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Guardia](../abilita/guardia.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×225<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×135<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×30<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×90 | 223.430 |
-| Bracciali Chameleos | 566 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Recupero](../abilita/recupero.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×225<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×135<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×30<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×90 | 223.430 |
-| Spira Chameleos | 566 | 2 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×225<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×135<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×30<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×90 | 223.430 |
-| Schinieri Chameleos | 566 | 2 | [Evasione](../abilita/evasione.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×225<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×135<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×30<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×90 | 223.430 |
+| Elmo Chameleos | 566 | 2 | [Anormalità](../abilita/anormalita.md) 3<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×180<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×108<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 223.430 |
+| Cotta Chameleos | 566 | 3 | [Anormalità](../abilita/anormalita.md) 3<br>[Guardia](../abilita/guardia.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×180<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×108<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 223.430 |
+| Bracciali Chameleos | 566 | 2 | [Anormalità](../abilita/anormalita.md) 3<br>[Instancabile](../abilita/instancabile.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×180<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×108<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 223.430 |
+| Spira Chameleos | 566 | 2 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Attacco furtivo](../abilita/attacco-furtivo.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×180<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×108<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 223.430 |
+| Schinieri Chameleos | 566 | 2 | [Evasione assoluta](../abilita/evasione-assoluta.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 2 | [Chameleos: Pelle](../oggetti/chameleos-pelle.md) ×180<br>[Chameleos: Coda](../oggetti/chameleos-coda.md) ×108<br>[Chameleos: Gemma](../oggetti/chameleos-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 223.430 |
 | **Totale** | **2.830** | **11** |  |  |  |
 
 </div>

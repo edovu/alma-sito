@@ -42,37 +42,49 @@
 | [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Elmo (1 → 2) |
 | [Set Kirin](../armature/set-kirin.md) | C | Guanti (1 → 2) |
 | [Set Saggezza](../armature/set-saggezza.md) | C | Cinta (1) |
-| [Set Agnaktor](../armature/set-agnaktor.md) | B | Stivali (1) |
-| [Set Teostra](../armature/set-teostra.md) | B | Elmo (1) |
-| [Set Astalos](../armature/set-astalos.md) | B | Guanti (1) |
-| [Set Mizutsune](../armature/set-mizutsune.md) | B | Cinta (1) |
-| [Set Glavenus](../armature/set-glavenus.md) | B | Stivali (1) |
-| [Set Barioth](../armature/set-barioth.md) | B | Guanti (1) |
+| [Set Agnaktor](../armature/set-agnaktor.md) | B | Stivali (1 → 2) |
+| [Set Teostra](../armature/set-teostra.md) | B | Elmo (2) |
+| [Set Astalos](../armature/set-astalos.md) | B | Guanti (2) |
+| [Set Mizutsune](../armature/set-mizutsune.md) | B | Cinta (2) |
+| [Set Barioth](../armature/set-barioth.md) | B | Guanti (1 → 2) |
 | [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Guanti (2) |
-| [Set Gravios](../armature/set-gravios.md) | B | Cinta (1) |
+| [Set Gravios](../armature/set-gravios.md) | B | Cinta (1 → 3) |
 | [Set Chameleos](../armature/set-chameleos.md) | B | Guanti (1 → 2) |
 | [Set Najarala](../armature/set-najarala.md) | B | Torso (2) |
-| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Torso (1) |
-| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Stivali (2) |
-| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Torso (1 → 3) |
-| [Set Seregios](../armature/set-seregios.md) | A | Guanti (2) |
+| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Torso (2) |
+| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Stivali (2 → 3) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Torso (1 → 2) |
+| [Set Seregios](../armature/set-seregios.md) | A | Guanti (3) |
 | [Set Diablos nera](../armature/set-diablos-nera.md) | A | Stivali (1 → 2) |
 | [Set Gravios nero](../armature/set-gravios-nero.md) | A | Stivali (1 → 3) |
+| [Set Brachydios](../armature/set-brachydios.md) | A | Elmo (1) |
 | [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Guanti (1 → 3) |
 | [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Elmo (2) |
 | [Set Amatsu](../armature/set-amatsu.md) | A | Stivali (1 → 3) |
-| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Stivali (1 → 2) |
+| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Stivali (1 → 3) |
 | [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Elmo (2) |
 | [Set Lunastra](../armature/set-lunastra.md) | A | Cinta (2) |
-| [Set Alatreon](../armature/set-alatreon.md) | S | Elmo (1 → 2) |
+| [Set Alatreon](../armature/set-alatreon.md) | S | Elmo (1 → 3) |
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Elmo (1 → 3) |
-| [Set Nakarkos](../armature/set-nakarkos.md) | S | Cinta (1) |
+| [Set Nakarkos](../armature/set-nakarkos.md) | S | Cinta (1 → 3) |
 | [Set Fatalis](../armature/set-fatalis.md) | S | Cinta (1 → 3) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Instancabile 1 | 1 | 1 |  | 0 |
+| Gemma fusa Instancabile 2 · Tutto per tutto 2 | 2 | 1 |  | 0 |
+| Gemma fusa Instancabile 2 · Evasione 2 | 2 | 1 |  | 0 |
+| Gemma fusa Instancabile 2 | 2 | 1 |  | 0 |
+| Gemma fusa Instancabile 3 | 3 | 1 |  | 0 |
+| Gemma fusa Instancabile 3 · Guardia 2 | 3 | 1 |  | 0 |
+| Gemma fusa Instancabile 3 · Lampo 2 | 3 | 1 |  | 0 |
+| Gemma fusa Instancabile 3 · Tenacia 1 | 3 | 1 |  | 0 |
+| Gemma fusa Instancabile 3 · Indebolito 2 | 3 | 1 |  | 0 |
+| Gemma fusa Instancabile 3 · Giocoliere 1 | 3 | 1 |  | 0 |
+| Gemma fusa Instancabile 3 · Colpo fortunato 1 | 3 | 1 |  | 0 |
+| Gemma fusa Instancabile 3 · Oscurità 2 | 3 | 1 |  | 0 |
 | Gemma Instancabile I | 1 | 60 | Gioiello suiko ×3<br>Velocidrome: Pelle ×17 | 20.200 |
 | Gemma Instancabile II | 2 | 200 | Gioiello scorrisangue ×8<br>Barioth: Zanna ×50<br>Diablos: Coda ×14 | 833.600 |
 | Gemma Instancabile III | 3 | 300 | Gioiello lapislazuli ×10<br>Barioth: Gemma ×161<br>Diablos: Gemma ×63 | 2.500.000 |

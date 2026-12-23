@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Potenzia Guardia: +1 livello (2 pezzi) / +1 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2.
+Potenzia Guardia: +1 livello (2 pezzi) / +1 (3 pezzi) / +2 (5 pezzi); con 5 pezzi anche Fortezza 2.
 
 ## Dove si trova
 

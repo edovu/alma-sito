@@ -19,33 +19,33 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | consuma tutta la stamina per un solo colpo: danno × (1 + 0,35 × stamina consumata) × 0,6 (al livello 2 con 10 stamina: ×3,15). Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento si applicano una volta sola. Si somma all'Essenza del Teostra |
-| 2 | consuma tutta la stamina per un solo colpo: danno × (1 + 0,35 × stamina consumata) × 0,7 (al livello 2 con 10 stamina: ×3,15). Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento si applicano una volta sola. Si somma all'Essenza del Teostra |
-| 3 | consuma tutta la stamina per un solo colpo: danno × (1 + 0,35 × stamina consumata) × 0,9 (al livello 2 con 10 stamina: ×3,15). Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento si applicano una volta sola. Si somma all'Essenza del Teostra |
+| 1 | consuma tutta la stamina per un solo colpo: danno × (1 + 0,5 × stamina consumata) × 0,8 (al livello 3 con 6 stamina: ×4). Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento si applicano una volta sola. Si somma all'Essenza del Teostra |
+| 2 | consuma tutta la stamina per un solo colpo: danno × (1 + 0,5 × stamina consumata) × 0,9 (al livello 3 con 6 stamina: ×4). Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento si applicano una volta sola. Si somma all'Essenza del Teostra |
+| 3 | consuma tutta la stamina per un solo colpo: danno × (1 + 0,5 × stamina consumata) × 1 (al livello 3 con 6 stamina: ×4). Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento si applicano una volta sola. Si somma all'Essenza del Teostra |
 
 ## Esempi e consigli
 
-Il colpo vale **(1 + 0,35 × stamina consumata) × il valore dell'abilità** (dalla 0.11.5; prima 1 + 0,5 × stamina e ×0,9 / 1 / 1,1):
+Il colpo vale **(1 + 0,5 × stamina consumata) × il valore dell'abilità** (dalla 0.12; prima 1 + 0,35 × stamina e ×0,6 / 0,7 / 0,9):
 
-| Stamina consumata | Livello 1 (×0,6) | Livello 2 (×0,7) | Livello 3 (×0,9) |
+| Stamina consumata | Livello 1 (×0,8) | Livello 2 (×0,9) | Livello 3 (×1) |
 |---|---|---|---|
-| 1 | ×0,81 | ×0,94 | ×1,22 |
-| 3 | ×1,23 | ×1,43 | ×1,84 |
-| 5 | ×1,65 | ×1,92 | ×2,48 |
-| 10 | ×2,7 | ×3,15 | ×4,05 |
-| 20 | ×4,8 | ×5,6 | ×7,2 |
+| 1 | ×1,2 | ×1,35 | ×1,5 |
+| 3 | ×2 | ×2,25 | ×2,5 |
+| 4 | ×2,4 | ×2,7 | ×3 |
+| 5 | ×2,8 | ×3,15 | ×3,5 |
+| 6 | ×3,2 | ×3,6 | ×4 |
 
-Con Tutto per tutto ogni attacco usa **tutta la stamina**, che torna piena al mostro successivo: si fa quindi **un solo colpo per mostro**, ed è sempre il **primo colpo della combo** dell'arma. Conviene un'arma con un primo colpo forte (vedi le [combo delle armi](../armi/index.md)):
+Con Tutto per tutto ogni attacco usa **tutta la stamina** (da 3 a 6), che torna piena al mostro successivo: si fa quindi **un solo colpo per mostro**, ed è sempre il **primo colpo della combo** dell'arma. Conviene un'arma con un primo colpo forte (vedi le [combo delle armi](../armi/index.md)):
 
-- **Arco**: da ×1,15 fino a ×2,5 sul mostro quasi morto;
 - **Falcione** ×1,6;
-- **Balestra pesante**: da ×1,15 fino a ×1,55 a caccia avanzata;
+- **Spada lunga** ×1,54;
 - **Doppie lame** ×1,5;
-- ×1,4: Lancia (+30% se è il primo colpo sul mostro), Spada lunga, Spadascia, Martello, Corno, Tonfa;
+- ×1,4: Lancia (+30% se è il primo colpo sul mostro), Spadascia, Martello, Corno, Tonfa;
 - ×1,3: Spadone, Lama caricata, Lancia-fucile;
-- ×1,2: Spada e scudo, Balestra leggera.
+- ×1,2: Spada e scudo, Balestra leggera, Arco;
+- **Balestra pesante** ×1,15 (senza colpo potenziato).
 
-Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×0,81–1,22.
+Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×1,2–1,5.
 
 ## Dove si trova
 
@@ -54,13 +54,19 @@ Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Barroth](../armature/set-barroth.md) | C | Elmo (1 → 2) |
-| [Set Teostra](../armature/set-teostra.md) | B | Cinta (1 → 3) |
+| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Elmo (2) |
+| [Set Rathian](../armature/set-rathian.md) | C | Stivali (2) |
+| [Set Basarios](../armature/set-basarios.md) | C | Guanti (2) |
+| [Set Teostra](../armature/set-teostra.md) | B | Cinta (1 → 2) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Elmo (2) |
 | [Set Lunastra](../armature/set-lunastra.md) | A | Elmo (1 → 3) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Tutto per tutto 2 · Spaccamostri 1 | 2 | 1 |  | 0 |
+| Gemma fusa Tutto per tutto 3 · Lampo 2 | 3 | 1 |  | 0 |
 | Gemma Tutto per tutto I | 1 | 120 | Gioiello akito ×3<br>Teostra: Scaglia ×33<br>Teostra: Criniera ×11 | 128.500 |
 | Gemma Tutto per tutto II | 2 | 250 | Gioiello lapislazuli ×8<br>Amatsu: Pleura ×63<br>Rathalos argentato: Corazza ×21 | 1.188.500 |
 | Gemma Tutto per tutto III | 3 | 350 | Gioiello lapislazuli ×10<br>Amatsu: Gemma ×161<br>Rathalos argentato: Gemma ×63 | 3.500.000 |

@@ -30,7 +30,6 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Cinta (1) |
-| [Set Rathian](../armature/set-rathian.md) | C | Torso (1) |
 | [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Elmo (2 → 3) |
 | [Set Diablos nera](../armature/set-diablos-nera.md) | A | Cinta (2) |
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Stivali (2 → 3) |
@@ -41,6 +40,7 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Attacco Forte 3 · Scherma 2 | 3 | 1 |  | 0 |
 | Gemma Attacco forte I | 1 | 120 | Gioiello akito ×3<br>Diablos nera: Guscio ×33<br>Diablos nera: Corno ×11 | 128.500 |
 | Gemma Attacco forte II | 2 | 250 | Gioiello lapislazuli ×8<br>Lao-Shan Lung: Roccia ×63<br>Nakarkos: Nucleo ×21 | 1.188.500 |
 | Gemma Attacco forte III | 3 | 350 | Gioiello lapislazuli ×10<br>Lao-Shan Lung: Gemma ×161<br>Nakarkos: Gemma ×63 | 3.500.000 |

@@ -10,8 +10,8 @@ Materiale **comune** del [Rathian](../mostri/039-rathian.md), il mostro di grado
 
 ## A cosa serve
 
-- **Armature:** [Set Rathian](../armature/set-rathian.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
-- **Gemme:** [Gemma Maestro d'orchestra I](gemma-maestro-d-orchestra-i.md) ×17
+- **Armature:** [Set Rathian](../armature/set-rathian.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo)
+- **Gemme:** [Gemma Maestro d'orchestra I](gemma-maestro-d-orchestra-i.md) ×17, [Gemma Spartito d'attacco](gemma-spartito-d-attacco.md) ×17, [Gemma Spartito di difesa](gemma-spartito-di-difesa.md) ×17, [Gemma Spartito d'affinità](gemma-spartito-d-affinita.md) ×17
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

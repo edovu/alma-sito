@@ -11,9 +11,9 @@ Materiale **non comune** del [Lao-Shan Lung](../mostri/095-lao-shan-lung.md), il
 ## A cosa serve
 
 - **Armi:** Drago V (tutte le classi, ×1.060)
-- **Armature:** [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
+- **Armature:** [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
 - **Gemme:** [Gemma Attacco forte II](gemma-attacco-forte-ii.md) ×63, [Gemma Colpo doppio II](gemma-colpo-doppio-ii.md) ×21
-- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 9 ×1.229, [Barriere](../villaggio/barriere.md) livello 10 ×1.311, [Miniera](../villaggio/miniera.md) livello 10 ×1.311 (totale della gilda)
+- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 9 ×983, [Miniera](../villaggio/miniera.md) livello 10 ×1.049 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

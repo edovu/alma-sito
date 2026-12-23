@@ -60,9 +60,9 @@ markdown_extensions:
 extra:
   homepage: /
 extra_css:
-  - stile.css?v=565d18dd
+  - stile.css?v=40e4d53e
 extra_javascript:
-  - js/selettore.js?v=565d18dd
+  - js/selettore.js?v=40e4d53e
 nav:
   - Home: index.md
   - Guida:
@@ -95,7 +95,7 @@ nav:
           - villaggio/index.md
           - "Capo": villaggio/capo.md
           - "Fabbro": villaggio/fabbro.md
-          - "Barriere": villaggio/barriere.md
+          - "Balista": villaggio/balista.md
           - "Miniera": villaggio/miniera.md
           - "Fattoria": villaggio/fattoria.md
           - "Calderone": villaggio/calderone.md
@@ -103,6 +103,7 @@ nav:
       - Mercato: mercato/index.md
       - Achievement: achievement/index.md
       - "Domande frequenti": guida/05-domande-frequenti.md
+      - "Gruppi di Caccia": guida/06-gruppi-di-caccia.md
       - Glossario: glossario/index.md
       - "Novità": guida/04-novita.md
   - Mostri:
@@ -358,6 +359,7 @@ nav:
           - Condizionale:
               - "Adrenalina": abilita/adrenalina.md
               - "Amicizia": abilita/amicizia.md
+              - "Attacco furtivo": abilita/attacco-furtivo.md
               - "Compensazione": abilita/compensazione.md
               - "Evasione potente": abilita/evasione-potente.md
               - "Giocoliere": abilita/giocoliere.md
@@ -369,6 +371,11 @@ nav:
               - "Peso piuma": abilita/peso-piuma.md
               - "Schivata critica": abilita/schivata-critica.md
           - Statistica:
+              - "Attacco Status": abilita/attacco-status.md
+              - "Attacco fatica": abilita/attacco-fatica.md
+              - "Attacco paralisi": abilita/attacco-paralisi.md
+              - "Attacco sonno": abilita/attacco-sonno.md
+              - "Attacco veleno": abilita/attacco-veleno.md
               - "Colpo doppio": abilita/colpo-doppio.md
               - "Difesa su": abilita/difesa-su.md
               - "Evasione": abilita/evasione.md
@@ -376,6 +383,7 @@ nav:
               - "Instancabile": abilita/instancabile.md
               - "Recupero": abilita/recupero.md
               - "Ripresa": abilita/ripresa.md
+              - "Spaccamostri": abilita/spaccamostri.md
               - "Stamina su": abilita/stamina-su.md
               - "Tenacia": abilita/tenacia.md
               - "Vita su": abilita/vita-su.md
@@ -393,6 +401,9 @@ nav:
               - "Incoraggiare": abilita/incoraggiare.md
               - "Maestro d'orchestra": abilita/maestro-d-orchestra.md
               - "Maestro del Ko": abilita/maestro-del-ko.md
+              - "Spartito d'affinità": abilita/spartito-d-affinita.md
+              - "Spartito d'attacco": abilita/spartito-d-attacco.md
+              - "Spartito di difesa": abilita/spartito-di-difesa.md
           - Combinata:
               - "Allenato": abilita/allenato.md
               - "Anormalità": abilita/anormalita.md

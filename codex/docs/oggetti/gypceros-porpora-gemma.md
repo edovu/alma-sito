@@ -10,7 +10,7 @@ Materiale **raro** del [Gypceros porpora](../mostri/051-gypceros-porpora.md), il
 
 ## A cosa serve
 
-- **Armature:** [Set Gypceros porpora](../armature/set-gypceros-porpora.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
+- **Armature:** [Set Gypceros porpora](../armature/set-gypceros-porpora.md) (T4 ×7 a pezzo, T5 ×24 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

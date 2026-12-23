@@ -12,7 +12,7 @@ Armatura di **rango C**, con i materiali del [Barroth](../mostri/023-barroth.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Barroth | 30 | — | [Maestro del Ko](../abilita/maestro-del-ko.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×10 | 860 |
+| Elmo Barroth | 30 | — | [Spaccamostri](../abilita/spaccamostri.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×10 | 860 |
 | Cotta Barroth | 30 | 1 | [Concentrazione](../abilita/concentrazione.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×10 | 860 |
 | Bracciali Barroth | 30 | — | [Evasione](../abilita/evasione.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×10 | 860 |
 | Spira Barroth | 30 | — | [Difesa su](../abilita/difesa-su.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×10 | 860 |
@@ -27,7 +27,7 @@ Armatura di **rango C**, con i materiali del [Barroth](../mostri/023-barroth.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Barroth | 199 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×18<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×4 | 17.790 |
+| Elmo Barroth | 199 | 1 | [Spaccamostri](../abilita/spaccamostri.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×18<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×4 | 17.790 |
 | Cotta Barroth | 199 | 1 | [Concentrazione](../abilita/concentrazione.md) 2 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×18<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×4 | 17.790 |
 | Bracciali Barroth | 199 | 1 | [Evasione](../abilita/evasione.md) 2 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×18<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×4 | 17.790 |
 | Spira Barroth | 199 | — | [Difesa su](../abilita/difesa-su.md) 2 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×18<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×4 | 17.790 |
@@ -42,7 +42,7 @@ Armatura di **rango C**, con i materiali del [Barroth](../mostri/023-barroth.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Barroth | 321 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1<br>[Tutto per tutto](../abilita/tutto-per-tutto.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×49<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 56.940 |
+| Elmo Barroth | 321 | 1 | [Spaccamostri](../abilita/spaccamostri.md) 1<br>[Tutto per tutto](../abilita/tutto-per-tutto.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×49<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 56.940 |
 | Cotta Barroth | 321 | 1 | [Concentrazione](../abilita/concentrazione.md) 2 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×49<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 56.940 |
 | Bracciali Barroth | 321 | 1 | [Evasione](../abilita/evasione.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×49<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 56.940 |
 | Spira Barroth | 321 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×49<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 56.940 |
@@ -57,11 +57,11 @@ Armatura di **rango C**, con i materiali del [Barroth](../mostri/023-barroth.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Barroth | 428 | 2 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1<br>[Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×93<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×48<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×32 | 96.000 |
-| Cotta Barroth | 428 | 2 | [Concentrazione](../abilita/concentrazione.md) 2 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×93<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×48<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×32 | 96.000 |
-| Bracciali Barroth | 428 | 1 | [Evasione](../abilita/evasione.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×93<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×48<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×32 | 96.000 |
-| Spira Barroth | 428 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×93<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×48<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×32 | 96.000 |
-| Schinieri Barroth | 428 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×93<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×48<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×32 | 96.000 |
+| Elmo Barroth | 428 | 2 | [Spaccamostri](../abilita/spaccamostri.md) 1<br>[Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×74<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×38<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 96.000 |
+| Cotta Barroth | 428 | 2 | [Concentrazione](../abilita/concentrazione.md) 2 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×74<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×38<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 96.000 |
+| Bracciali Barroth | 428 | 1 | [Evasione](../abilita/evasione.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×74<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×38<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 96.000 |
+| Spira Barroth | 428 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×74<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×38<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 96.000 |
+| Schinieri Barroth | 428 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×74<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×38<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 96.000 |
 | **Totale** | **2.140** | **7** |  |  |  |
 
 </div>
@@ -72,11 +72,11 @@ Armatura di **rango C**, con i materiali del [Barroth](../mostri/023-barroth.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Barroth | 559 | 2 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1<br>[Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×225<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×135<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×90 | 212.620 |
-| Cotta Barroth | 559 | 2 | [Concentrazione](../abilita/concentrazione.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×225<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×135<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×90 | 212.620 |
-| Bracciali Barroth | 559 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×225<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×135<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×90 | 212.620 |
-| Spira Barroth | 559 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×225<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×135<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×90 | 212.620 |
-| Schinieri Barroth | 559 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×225<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×135<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×90 | 212.620 |
+| Elmo Barroth | 559 | 2 | [Spaccamostri](../abilita/spaccamostri.md) 1<br>[Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×180<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×108<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 212.620 |
+| Cotta Barroth | 559 | 2 | [Concentrazione](../abilita/concentrazione.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×180<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×108<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 212.620 |
+| Bracciali Barroth | 559 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×180<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×108<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 212.620 |
+| Spira Barroth | 559 | 1 | [Fortezza](../abilita/fortezza.md) 2<br>[Vita su](../abilita/vita-su.md) 2 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×180<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×108<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 212.620 |
+| Schinieri Barroth | 559 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×180<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×108<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 212.620 |
 | **Totale** | **2.795** | **9** |  |  |  |
 
 </div>

@@ -4,8 +4,8 @@ Box di gilda: contiene **2 [Ticket mostri 41-60](ticket-mostri-41-60.md)**, 2 og
 
 ## Dove si ottiene
 
-- Spedizione [Picchi innevati](../spedizioni/picchi-innevati.md) (dal livello 90): 4% a viaggio, ×1.
-- Spedizione [Vulcano](../spedizioni/vulcano.md) (dal livello 120): 4% a viaggio, ×1.
+- Spedizione [Picchi innevati](../spedizioni/picchi-innevati.md) (dal livello 90): 25% a viaggio, ×1.
+- Spedizione [Vulcano](../spedizioni/vulcano.md) (dal livello 120): 25% a viaggio, ×1.
 - Dai mostri della caccia, in base al tuo livello: vedi [Box di gilda](../spedizioni/index.md#box-di-gilda).
 
 ## A cosa serve

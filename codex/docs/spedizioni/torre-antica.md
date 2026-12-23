@@ -12,7 +12,7 @@
 | [Stoffa sinistra](../oggetti/stoffa-sinistra.md) | raro | 20% | 1–2 |
 | [Gioiello akito](../oggetti/gioiello-akito.md) | raro | 30% | 1–2 |
 | [Gioiello lucedisol](../oggetti/gioiello-lucedisol.md) | raro | 30% | 1–2 |
-| [Box di gilda platino](../oggetti/box-di-gilda-platino.md) | box | 3% | 1 |
+| [Box di gilda platino](../oggetti/box-di-gilda-platino.md) | box | 25% | 1 |
 
 ---
 

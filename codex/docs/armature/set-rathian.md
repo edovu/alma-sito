@@ -16,7 +16,7 @@ Armatura di **rango C**, con i materiali del [Rathian](../mostri/039-rathian.md)
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Rathian | 45 | — | [Medicina](../abilita/medicina.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×10 | 1.720 |
-| Cotta Rathian | 45 | 1 | [Evasione](../abilita/evasione.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×10 | 1.720 |
+| Cotta Rathian | 45 | 1 | [Attacco veleno](../abilita/attacco-veleno.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×10 | 1.720 |
 | Bracciali Rathian | 45 | — | [Difesa su](../abilita/difesa-su.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×10 | 1.720 |
 | Spira Rathian | 45 | — | [Status up](../abilita/status-up.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×10 | 1.720 |
 | Schinieri Rathian | 45 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×10 | 1.720 |
@@ -31,7 +31,7 @@ Armatura di **rango C**, con i materiali del [Rathian](../mostri/039-rathian.md)
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Rathian | 211 | 1 | [Medicina](../abilita/medicina.md) 2 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×18<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×4 | 19.530 |
-| Cotta Rathian | 211 | 1 | [Evasione](../abilita/evasione.md) 2 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×18<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×4 | 19.530 |
+| Cotta Rathian | 211 | 1 | [Evasione](../abilita/evasione.md) 2<br>[Attacco veleno](../abilita/attacco-veleno.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×18<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×4 | 19.530 |
 | Bracciali Rathian | 211 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×18<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×4 | 19.530 |
 | Spira Rathian | 211 | — | [Status up](../abilita/status-up.md) 2 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×18<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×4 | 19.530 |
 | Schinieri Rathian | 211 | — | [Occhio critico](../abilita/occhio-critico.md) 2 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×18<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×4 | 19.530 |
@@ -46,7 +46,7 @@ Armatura di **rango C**, con i materiali del [Rathian](../mostri/039-rathian.md)
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Rathian | 329 | 1 | [Medicina](../abilita/medicina.md) 2 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×49<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.860 |
-| Cotta Rathian | 329 | 1 | [Evasione](../abilita/evasione.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×49<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.860 |
+| Cotta Rathian | 329 | 1 | [Evasione](../abilita/evasione.md) 2<br>[Attacco veleno](../abilita/attacco-veleno.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×49<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.860 |
 | Bracciali Rathian | 329 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×49<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.860 |
 | Spira Rathian | 329 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×49<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.860 |
 | Schinieri Rathian | 329 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Adrenalina](../abilita/adrenalina.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×49<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.860 |
@@ -60,11 +60,11 @@ Armatura di **rango C**, con i materiali del [Rathian](../mostri/039-rathian.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathian | 435 | 2 | [Medicina](../abilita/medicina.md) 2 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×93<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×48<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×32 | 99.340 |
-| Cotta Rathian | 435 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Attacco forte](../abilita/attacco-forte.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×93<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×48<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×32 | 99.340 |
-| Bracciali Rathian | 435 | 1 | [Difesa su](../abilita/difesa-su.md) 2<br>[Guardia](../abilita/guardia.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×93<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×48<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×32 | 99.340 |
-| Spira Rathian | 435 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×93<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×48<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×32 | 99.340 |
-| Schinieri Rathian | 435 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Adrenalina](../abilita/adrenalina.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×93<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×48<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×32 | 99.340 |
+| Elmo Rathian | 435 | 2 | [Medicina](../abilita/medicina.md) 2 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×74<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×38<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 99.340 |
+| Cotta Rathian | 435 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Attacco veleno](../abilita/attacco-veleno.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×74<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×38<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 99.340 |
+| Bracciali Rathian | 435 | 1 | [Difesa su](../abilita/difesa-su.md) 2<br>[Guardia](../abilita/guardia.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×74<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×38<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 99.340 |
+| Spira Rathian | 435 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×74<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×38<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 99.340 |
+| Schinieri Rathian | 435 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Adrenalina](../abilita/adrenalina.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×74<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×38<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 99.340 |
 | **Totale** | **2.175** | **7** |  |  |  |
 
 </div>
@@ -75,11 +75,11 @@ Armatura di **rango C**, con i materiali del [Rathian](../mostri/039-rathian.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathian | 562 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Recupero](../abilita/recupero.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×225<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×135<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×90 | 216.720 |
-| Cotta Rathian | 562 | 2 | [Evasione](../abilita/evasione.md) 3<br>[Attacco forte](../abilita/attacco-forte.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×225<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×135<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×90 | 216.720 |
-| Bracciali Rathian | 562 | 2 | [Difesa su](../abilita/difesa-su.md) 2<br>[Guardia](../abilita/guardia.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×225<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×135<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×90 | 216.720 |
-| Spira Rathian | 562 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×225<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×135<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×90 | 216.720 |
-| Schinieri Rathian | 562 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Adrenalina](../abilita/adrenalina.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×225<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×135<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×90 | 216.720 |
+| Elmo Rathian | 562 | 2 | [Anormalità](../abilita/anormalita.md) 2<br>[Ripresa](../abilita/ripresa.md) 2 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×180<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×108<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 216.720 |
+| Cotta Rathian | 562 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Attacco veleno](../abilita/attacco-veleno.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×180<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×108<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 216.720 |
+| Bracciali Rathian | 562 | 2 | [Fortezza](../abilita/fortezza.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×180<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×108<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 216.720 |
+| Spira Rathian | 562 | 1 | [Status up](../abilita/status-up.md) 2<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×180<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×108<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 216.720 |
+| Schinieri Rathian | 562 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2<br>[Lampo](../abilita/lampo.md) 2 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×180<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×108<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 216.720 |
 | **Totale** | **2.810** | **9** |  |  |  |
 
 </div>

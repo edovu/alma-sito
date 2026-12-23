@@ -10,7 +10,7 @@ Materiale **comune** del [Seltas](../mostri/027-seltas.md), il mostro di grado 2
 
 ## A cosa serve
 
-- **Armature:** [Set Seltas](../armature/set-seltas.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
+- **Armature:** [Set Seltas](../armature/set-seltas.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo)
 - **Gemme:** [Gemma Incoraggiare I](gemma-incoraggiare-i.md) ×17
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

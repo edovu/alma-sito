@@ -1,6 +1,6 @@
 # Tonfa
 
-Arma da taglio e contundente. Ryuki che abbassa la difesa e lo fa esplodere al quinto colpo.
+Arma da taglio e contundente. Ryuki che abbassa la difesa e lo fa esplodere al sesto colpo.
 
 ## Come si calcola il danno
 
@@ -16,15 +16,15 @@ Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-d
 
 ## Combo
 
-Giro di **5 colpi**, ognuno ×1,4, con il **ryuki**.
+Giro di **6 colpi**, ognuno ×1,4, con il **ryuki**.
 
 | Colpo | Effetto |
 |---|---|
-| 1 | applica il **ryuki** sul mostro: difesa −10% già da questo colpo, fino alla fine del mostro |
-| 2, 3, 4 | normali |
-| 5 | **esplosione del ryuki**: +75% (il ryuki resta); un altro +10% se sul mostro c'è un'esplosione in carica |
+| 1 | applica il **ryuki** sul mostro: difesa −5% già da questo colpo, fino alla fine del mostro |
+| 2-5 | normali |
+| 6 | **esplosione del ryuki**: +75% (il ryuki resta) |
 
-- **Critico**: sanguinamento (+1 stack) e un colpo d'**esplosione**.
+- **Critico**: sanguinamento (+1 stack).
 
 ## Armi
 

@@ -1,0 +1,48 @@
+# Attacco furtivo
+
+<div class="infobox" markdown>
+
+<p class="infobox-titolo">Attacco furtivo</p>
+
+| | |
+|---|---|
+| Categoria | Condizionale |
+| Livello massimo | 2 |
+| Armi | tutte |
+| Si trova su | armature, gemme |
+
+</div>
+
+**Attacco furtivo** è un'abilità della categoria *Condizionale* (si attivano solo in certe situazioni).
+
+## Effetto
+
+| Livello | Effetto |
+|---|---|
+| 1 | danni ×1,15 sul primo colpo di ogni giocatore sul mostro, se il mostro ha più del 90% della vita |
+| 2 | danni ×1,3 sul primo colpo di ogni giocatore sul mostro, se il mostro ha più del 90% della vita |
+
+## Dove si trova
+
+### Pezzi di armatura
+
+| Armatura | Rango | Pezzi (punti dal T1 al T5) |
+|---|---|---|
+| [Set Nargacuga](../armature/set-nargacuga.md) | B | Torso (1 → 2) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Cinta (1 → 2) |
+
+### Gemme
+
+| Gemma | Punti | Livello richiesto | Materiali | Zenny |
+|---|---|---|---|---|
+| Gemma Attacco furtivo I | 1 | 120 | Gioiello akito ×3<br>Astalos: Scaglia ×28 | 55.900 |
+| Gemma Attacco furtivo II | 2 | 250 | Gioiello scorrisangue ×8<br>Zinogre: Pelo ×50<br>Gravios: Carapace ×14 | 833.600 |
+
+
+## Vedi anche
+
+- [Tutte le abilità](index.md)
+- [Come funzionano i punti abilità](../armature/index.md)
+- [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
+
+<!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -11,7 +11,7 @@ Materiale **non comune** del [Blangonga rame](../mostri/073-blangonga-rame.md), 
 ## A cosa serve
 
 - **Armi:** Ghiaccio I (tutte le classi, ×53)
-- **Armature:** [Set Blangonga rame](../armature/set-blangonga-rame.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
+- **Armature:** [Set Blangonga rame](../armature/set-blangonga-rame.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
 - **Gemme:** [Gemma Balistica II](gemma-balistica-ii.md) ×14, [Gemma Kickboxer II](gemma-kickboxer-ii.md) ×50
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

@@ -10,9 +10,9 @@ Materiale **raro** del [Rathian dorata](../mostri/084-rathian-dorata.md), il mos
 
 ## A cosa serve
 
-- **Armature:** [Set Rathian dorata](../armature/set-rathian-dorata.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
+- **Armature:** [Set Rathian dorata](../armature/set-rathian-dorata.md) (T4 ×7 a pezzo, T5 ×24 a pezzo)
 - **Gemme:** [Gemma Amicizia III](gemma-amicizia-iii.md) ×161
-- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 8 ×999 (totale della gilda)
+- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 8 ×799 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

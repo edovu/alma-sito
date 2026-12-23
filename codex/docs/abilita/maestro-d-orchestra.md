@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Il corno attiva la melodia potenziata (boost) invece di quella normale.
+Corno: ogni bonus del recital +5% (0.12; prima lo raddoppiava).
 
 ## Dove si trova
 

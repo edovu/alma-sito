@@ -10,7 +10,7 @@ Materiale **raro** del [Barioth](../mostri/060-barioth.md), il mostro di grado 6
 
 ## A cosa serve
 
-- **Armature:** [Set Barioth](../armature/set-barioth.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
+- **Armature:** [Set Barioth](../armature/set-barioth.md) (T4 ×7 a pezzo, T5 ×24 a pezzo)
 - **Gemme:** [Gemma Instancabile III](gemma-instancabile-iii.md) ×161
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

@@ -11,7 +11,7 @@
 | [Cristallo puro](../oggetti/cristallo-puro.md) | non comune | 40% | 2–4 |
 | [Gioiello akito](../oggetti/gioiello-akito.md) | raro | 30% | 1–2 |
 | [Gioiello lucedisol](../oggetti/gioiello-lucedisol.md) | raro | 30% | 1–2 |
-| [Box di gilda oro](../oggetti/box-di-gilda-oro.md) | box | 4% | 1 |
+| [Box di gilda oro](../oggetti/box-di-gilda-oro.md) | box | 25% | 1 |
 
 ---
 

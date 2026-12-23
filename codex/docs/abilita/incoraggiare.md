@@ -19,8 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | danni ×1,1 se è attiva una melodia del corno |
-| 2 | danni ×1,3 se è attiva una melodia del corno |
+| 1 | danni ×1,2 sul colpo del Corno che attiva una melodia; +0,2 su quello che ne attiva una seconda |
+| 2 | danni ×1,4 sul colpo del Corno che attiva una melodia; +0,2 su quello che ne attiva una seconda |
 
 ## Dove si trova
 
@@ -36,6 +36,7 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Incoraggiare 2 · Maestro del Ko 1 | 2 | 1 |  | 0 |
 | Gemma Incoraggiare I | 1 | 60 | Gioiello suiko ×3<br>Seltas: Carapace ×17 | 20.200 |
 | Gemma Incoraggiare II | 2 | 200 | Gioiello scorrisangue ×8<br>Najarala: Scaglia ×50<br>Rathian rosa: Punta ×14 | 833.600 |
 

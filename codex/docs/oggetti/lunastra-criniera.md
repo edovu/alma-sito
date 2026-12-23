@@ -11,7 +11,7 @@ Materiale **non comune** del [Lunastra](../mostri/090-lunastra.md), il mostro di
 ## A cosa serve
 
 - **Armi:** Fuoco VI (tutte le classi, ×1.200); Fuoco VII (tutte le classi, ×1.561); Fuoco VIII (tutte le classi, ×2.017); Ghiaccio IV (tutte le classi, ×356)
-- **Armature:** [Set Lunastra](../armature/set-lunastra.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
+- **Armature:** [Set Lunastra](../armature/set-lunastra.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
 - **Gemme:** [Gemma Bonus critico II](gemma-bonus-critico-ii.md) ×21, [Gemma Occhio critico II](gemma-occhio-critico-ii.md) ×63, [Gemma Anormalità II](gemma-anormalita-ii.md) ×50, [Gemma Evasione assoluta II](gemma-evasione-assoluta-ii.md) ×14
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

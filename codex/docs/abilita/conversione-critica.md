@@ -25,7 +25,6 @@ Niente critici; danni ×(1 + affinità totale / 100), anche oltre 100.
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Khezu](../armature/set-khezu.md) | C | Torso (1) |
 | [Set Amatsu](../armature/set-amatsu.md) | A | Cinta (1) |
 | [Set Nakarkos](../armature/set-nakarkos.md) | S | Torso (1) |
 

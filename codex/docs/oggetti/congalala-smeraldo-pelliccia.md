@@ -10,9 +10,9 @@ Materiale **comune** del [Congalala smeraldo](../mostri/071-congalala-smeraldo.m
 
 ## A cosa serve
 
-- **Armature:** [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×225 a pezzo)
+- **Armature:** [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo)
 - **Gemme:** [Gemma Kickboxer I](gemma-kickboxer-i.md) ×28
-- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 5 ×735 (totale della gilda)
+- **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 5 ×588 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

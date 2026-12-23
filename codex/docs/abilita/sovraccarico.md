@@ -29,17 +29,25 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Torso (1) |
-| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Elmo (1), Torso (1) |
-| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Guanti (1), Cinta (1) |
-| [Set Gravios](../armature/set-gravios.md) | B | Stivali (1) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Elmo (1), Torso (1) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Guanti (2) |
+| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Torso (1 → 2), Stivali (2) |
+| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Elmo (1), Torso (2) |
+| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Torso (3), Guanti (1 → 3), Cinta (3) |
+| [Set Gravios](../armature/set-gravios.md) | B | Stivali (3) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Elmo (1 → 3), Torso (1 → 3) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Guanti (1 → 3) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Sovraccarico 2 · Ripresa 2 | 2 | 1 |  | 0 |
+| Gemma fusa Sovraccarico 2 · Stamina su 2 | 2 | 1 |  | 0 |
+| Gemma fusa Sovraccarico 3 · Stamina su 2 | 3 | 1 |  | 0 |
+| Gemma fusa Sovraccarico 3 · Instancabile 2 | 3 | 1 |  | 0 |
+| Gemma fusa Sovraccarico 3 · Incessante 2 | 3 | 1 |  | 0 |
+| Gemma fusa Sovraccarico 3 · Recupero 2 | 3 | 1 |  | 0 |
+| Gemma fusa Sovraccarico 3 · Balistica 2 | 3 | 1 |  | 0 |
+| Gemma fusa Sovraccarico 3 · Difesa su 2 | 3 | 1 |  | 0 |
 | Gemma Sovraccarico I | 1 | 120 | Gioiello akito ×3<br>Lagiacrus: Scaglia ×28 | 42.600 |
 | Gemma Sovraccarico II | 2 | 250 | Gioiello lucedisol ×8<br>Shen Gaoren: Corazza ×50<br>Fatalis: Occhio ×14 | 385.500 |
 | Gemma Sovraccarico III | 3 | 350 | Gioiello lapislazuli ×10<br>Shen Gaoren: Gemma ×161<br>Fatalis: Gemma ×63 | 3.500.000 |

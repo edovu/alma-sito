@@ -35,39 +35,60 @@
 | [Set Insetto Tuono](../armature/set-insetto-tuono.md) | D | Stivali (1 → 2) |
 | [Set Velocidrome](../armature/set-velocidrome.md) | D | Elmo (1 → 2) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Stivali (1 → 2) |
-| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Stivali (1) |
 | [Set Seltas](../armature/set-seltas.md) | C | Stivali (2) |
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Stivali (1) |
-| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Torso (1 → 2) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Elmo (2), Torso (1 → 2) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Cinta (1 → 2) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Cinta (1 → 2) |
+| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Stivali (2) |
 | [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Cinta (2) |
-| [Set Rathalos](../armature/set-rathalos.md) | C | Stivali (1) |
+| [Set Rathalos](../armature/set-rathalos.md) | C | Guanti (2), Stivali (2) |
 | [Set Kirin](../armature/set-kirin.md) | C | Stivali (1 → 2) |
-| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Guanti (1) |
+| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Elmo (2), Guanti (2) |
 | [Set Nargacuga](../armature/set-nargacuga.md) | B | Elmo (2) |
-| [Set Agnaktor](../armature/set-agnaktor.md) | B | Elmo (1) |
-| [Set Teostra](../armature/set-teostra.md) | B | Guanti (1) |
-| [Set Astalos](../armature/set-astalos.md) | B | Torso (1) |
-| [Set Glavenus](../armature/set-glavenus.md) | B | Stivali (1 → 2) |
+| [Set Agnaktor](../armature/set-agnaktor.md) | B | Elmo (2) |
+| [Set Teostra](../armature/set-teostra.md) | B | Guanti (1 → 2) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Torso (2) |
+| [Set Astalos](../armature/set-astalos.md) | B | Torso (2), Stivali (2) |
+| [Set Mizutsune](../armature/set-mizutsune.md) | B | Elmo (2) |
+| [Set Glavenus](../armature/set-glavenus.md) | B | Stivali (2) |
 | [Set Barioth](../armature/set-barioth.md) | B | Stivali (2) |
-| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Torso (1 → 2) |
-| [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Elmo (2) |
-| [Set Gore Magala](../armature/set-gore-magala.md) | A | Guanti (1 → 2) |
-| [Set Seregios](../armature/set-seregios.md) | A | Cinta (1 → 2) |
-| [Set Valstrax](../armature/set-valstrax.md) | A | Guanti (1 → 2) |
-| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Torso (2) |
-| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Torso (2) |
+| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Torso (1 → 3) |
+| [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Elmo (2 → 3) |
+| [Set Gore Magala](../armature/set-gore-magala.md) | A | Guanti (1 → 3) |
+| [Set Seregios](../armature/set-seregios.md) | A | Cinta (1 → 3) |
+| [Set Valstrax](../armature/set-valstrax.md) | A | Guanti (1 → 3) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Torso (2 → 3) |
+| [Set Uragaan](../armature/set-uragaan.md) | A | Cinta (1) |
+| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Torso (2 → 3) |
 | [Set Akantor](../armature/set-akantor.md) | A | Cinta (1 → 2) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Torso (1 → 3) |
-| [Set Fatalis](../armature/set-fatalis.md) | S | Stivali (1 → 2) |
+| [Set Fatalis](../armature/set-fatalis.md) | S | Stivali (1 → 3) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Elmo (1 → 3) |
-| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Torso (2) |
+| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Torso (2 → 3) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Punto debole 2 · Oscurità 2 | 2 | 1 |  | 0 |
+| Gemma fusa Punto debole 2 · Indebolito 1 | 2 | 1 |  | 0 |
+| Gemma fusa Punto debole 2 · Fortezza 2 | 2 | 1 |  | 0 |
+| Gemma fusa Punto debole 2 · Indebolito 2 | 2 | 1 |  | 0 |
+| Gemma fusa Punto debole 2 · Furia 2 | 2 | 1 |  | 0 |
+| Gemma fusa Punto debole 2 · Carica su 1 | 2 | 1 |  | 0 |
+| Gemma fusa Punto debole 2 · Colpo fortunato 1 | 2 | 1 |  | 0 |
+| Gemma fusa Punto debole 2 · Evasione assoluta 2 | 2 | 1 |  | 0 |
+| Gemma fusa Punto debole 2 · Lampo 2 | 2 | 1 |  | 0 |
+| Gemma fusa Punto debole 2 · Fomentare 2 | 2 | 1 |  | 0 |
+| Gemma fusa Punto debole 2 | 2 | 1 |  | 0 |
+| Gemma fusa Punto debole 3 | 3 | 1 |  | 0 |
+| Gemma fusa Punto debole 3 · Tenacia 1 | 3 | 1 |  | 0 |
+| Gemma fusa Punto debole 3 · Lampo 2 | 3 | 1 |  | 0 |
+| Gemma fusa Punto debole 3 · Vita su 2 | 3 | 1 |  | 0 |
+| Gemma fusa Punto debole 3 · Indebolito 2 | 3 | 1 |  | 0 |
+| Gemma fusa Punto debole 3 · Oscurità 2 | 3 | 1 |  | 0 |
+| Gemma fusa Punto debole 3 · Difesa su 2 | 3 | 1 |  | 0 |
 | Gemma Punto debole I | 1 | 120 | Gioiello akito ×3<br>Glavenus: Scaglia ×33<br>Glavenus: Coda ×11 | 128.500 |
 | Gemma Punto debole II | 2 | 250 | Gioiello lapislazuli ×8<br>Ukanlos: Zanna ×63<br>Shagaru Magala: Mantello ×21 | 1.188.500 |
 | Gemma Punto debole III | 3 | 350 | Gioiello lapislazuli ×10<br>Ukanlos: Gemma ×161<br>Shagaru Magala: Gemma ×63 | 3.500.000 |

@@ -3,7 +3,7 @@ Uscita: /home/user/alma-sito/codex (sorgenti mkdocs). La build in /wiki la fa la
 Le pagine scritte a mano (cartella docs/guida) non vengono toccate.
 Regola: nessuna percentuale di drop, solo parole (comune, raro, ...).
 """
-import os, re, shutil, unicodedata, collections
+import os, re, shutil, unicodedata, collections, math
 import openpyxl
 
 DB = "/home/user/RPG_DB_v2.xlsx"
@@ -234,11 +234,11 @@ for _c, _n in list(classi.items()):
 CLASSE = {1: (1.3, 2.5, "cariche 1,3 / 1,6 / 2,0; supercarica 2,5 senza critico"),
           2: (1.2, 1.7, "1,2 / 1,5 / 1,7; critico di base ×1,5"),
           3: (1.5, 2.9, "totale per n colpi 1,5 / 2,0 / 2,4 / 2,7 / 2,9"),
-          4: (1.4, 2.0, "1,4 / 1,4 / 2,0"), 5: (1.4, 2.2, "note 1,4; recital 2,2"), 6: (1.4, 2.0, "1,4 / 1,4 / 2,0"),
-          7: (1.4, 2.4, "+0,05 per ogni attacco già fatto sul mostro (max 20)"), 8: (1.6, 1.6, ""), 9: (1.3, 2.6, "scarica 2,6"),
-          10: (1.4, 2.24, "+60% al 3° colpo, +25% dal 4° al 6°"), 11: (1.3, 1.3, "più spari che ignorano la difesa"),
-          12: (1.2, 1.2, "+0,1 per ogni stato sul mostro"), 13: (1.15, 1.55, "+0,04 al minuto (max 10)"),
-          14: (1.15, 2.5, "da 1,15 (vita piena) a 2,5 (vita 0)"), 15: (1.4, 1.4, "")}
+          4: (1.4, 2.0, "1,4 / 1,4 / 2,0"), 5: (1.4, 2.2, "note 1,4; recital 2,2 (due volte)"), 6: (1.4, 2.0, "1,4 / 1,4 / 2,0 / 1,4 / 1,4 / 2,0"),
+          7: (1.54, 1.68, "1,54 ×3, poi 1,68 ×3"), 8: (1.6, 1.68, "+5% dal 4° colpo, +10% con tre estratti"), 9: (1.3, 3.0, "scarica 2,6; colpo finale dell'ascia 3"),
+          10: (1.4, 2.24, "+60% al 3° colpo, +25% dal 4° al 6°"), 11: (1.3, 1.3, "spari che ignorano la difesa; esplosivo al 3° colpo"),
+          12: (1.2, 1.2, "+0,1 per ogni stato sul mostro"), 13: (1.15, 1.725, "un colpo ogni 3 da ×1,1 a ×1,5 in più"),
+          14: (1.2, 1.7, "1,2 / 1,5 / 1,7"), 15: (1.4, 2.45, "ryuki che esplode al 6° colpo (+75%)")}
 
 # ---------------------------------------------------------------- pulizia
 GENERATE = ["index.md", "stile.css", "spedizioni", "mostri", "armi", "armature", "abilita", "gemme", "talismani",
@@ -315,13 +315,15 @@ s = ["# Spedizioni", "",
      "",
      "## Come funziona", "",
      "- Il Palico si manda con `/spedizione` o dal bottone **Spedizione** della Bacheca, e sta via **20 minuti**.",
+     "- **Spedizione notturna** (dalla 0.12): il Palico sta via **8 ore** e il bottino si tira **5 volte**. Comoda per la notte o quando non giochi.",
      "- **Un viaggio alla volta**: prima di ripartire va riscattato il bottino. Puoi richiamarlo durante il viaggio, ma il viaggio va perso.",
-     "- Al ritorno il tuo nome compare nella **Cassetta delle lettere** sotto la Bacheca: **Riscatta** (lì o nel menu Spedizione) consegna il bottino.",
+     "- Al ritorno il tuo nome compare nella **Cassetta delle lettere** sotto la Bacheca (dalla 0.12 ce n'è una copia anche in **alma-village**): **Riscatta** (lì o nel menu Spedizione) consegna il bottino.",
      "- Ogni oggetto del luogo si tira **a parte** con la sua probabilità: da un viaggio tornano più oggetti, in quantità variabili.",
      "- Il Palico **non torna mai senza materiali**: se non ha trovato niente, porta l'oggetto più comune del luogo.",
      "- Quando trova un **Box di gilda**, ne porta **1** (94%), **2** (5%) o **3** (1%).",
      "- **Bonus del livello:** ogni 50 livelli del cacciatore ogni oggetto trovato è **+2** (livello 150: +6), contando il livello al ritiro. I Box di gilda non hanno bonus.",
-     "- Puoi dare un nome al Palico con `/rinomina`.", "",
+     "- Puoi dare un nome al Palico con `/rinomina`.",
+     "- Il Palico può avere un equipaggiamento suo, dal **Miaosmith**: vedi [sotto](#miaosmith).", "",
      "## Box di gilda", "",
      "Si aprono con `/apri box` o con il bottone 🎁 **Box di gilda** della Bacheca. Ogni box dà **2 ticket mostri** del suo gruppo (il leggendario **3**), "
      "**2 oggetti comuni e 1 non comune** a caso tra quelli delle spedizioni dove si trova, e a volte un [talismano casuale](../talismani/index.md#dai-box-di-gilda). "
@@ -331,7 +333,35 @@ s = ["# Spedizioni", "",
      table(["Dal livello", "Box possibili dalla caccia"],
            [("1", "bronzo 1%"), ("35", "argento 1%, bronzo 2%"), ("90", "oro 1%, argento 2%, bronzo 3%"),
             ("150", "platino 1%, oro 2%, argento e bronzo 3%"), ("180", "diamante 1%, platino 2%, oro, argento e bronzo 3%"),
-            ("200", "leggendario 1%, diamante 2%, gli altri 3%")])]
+            ("200", "leggendario 1%, diamante 2%, gli altri 3%")]), "",
+     "Dalla 0.12 la probabilità di box dei luoghi è il **25%** a viaggio (prima 5%, 4%, 3% o 2% secondo il luogo), e anche un "
+     "[sacco abbandonato](../guida/01-come-si-gioca.md) può dare un box (15%).", ""]
+_CAT_SET = [("Arboricolo", "piante e insetti", 1601), ("Scavatore", "minerali", 1602), ("Gioielliere", "gioielli", 1603),
+            ("Razziatore", "Box di gilda", 1604), ("Velocista", None, 1605)]
+_CAT_PEZZI = {  # dal codice del bot 0.12 (alma/miaosmith.py PIECES): set -> [(pezzo, {materiale: qta}, zenny)]
+    "Arboricolo": [("Elmo", {1008: 60, 1009: 60, 1206: 30}, 60000), ("Cotta", {1007: 80, 1010: 80, 1206: 40}, 90000)],
+    "Scavatore": [("Elmo", {1120: 60, 1121: 60, 1106: 30}, 60000), ("Cotta", {1122: 80, 1112: 80, 1106: 40}, 90000)],
+    "Gioielliere": [("Elmo", {1406: 30, 1407: 30}, 60000), ("Cotta", {1406: 40, 1407: 40}, 90000)],
+    "Razziatore": [("Elmo", {1418: 4}, 60000), ("Cotta", {1418: 6}, 90000)],
+    "Velocista": [("Elmo", {1008: 40, 1120: 40, 1206: 20, 1406: 15, 1418: 2}, 60000),
+                  ("Cotta", {1009: 50, 1121: 50, 1206: 25, 1407: 20, 1418: 3}, 90000)],
+}
+_ONOME = {o["id"]: o["nome"] for o in oggetti}
+_cat = []
+for _n, _cosa, _g in _CAT_SET:
+    for _pz, _mat, _z in _CAT_PEZZI[_n]:
+        _cat.append((f"{_pz} {_n}", "spedizioni −5 minuti" if _cosa is None else f"{_cosa} +150%",
+                     "<br>".join(f"{olink(k, '../oggetti/', _ONOME.get(k, k))} ×{q}" for k, q in _mat.items()), num(_z), olink(_g, "../oggetti/", _ONOME.get(_g, _g))))
+s += ["## Miaosmith", "",
+      "Dalla 0.12, nel menu **Spedizione** (o dal bottone **Miaosmith** della bacheca di alma-village), il Palico indossa un **elmo** e una **cotta**. "
+      "Ci sono **5 set** e ogni pezzo dà **1 punto** dell'abilità del suo set:", "",
+      "- **Arboricolo**, **Scavatore**, **Gioielliere**, **Razziatore**: per ogni punto, i ritrovamenti del loro tipo pesano **+150%**. "
+      "La probabilità totale del luogo resta la stessa: gli altri ritrovamenti diventano un po' meno probabili.",
+      "- **Velocista**: ogni punto toglie **5 minuti** alla spedizione (mai sotto i 5 minuti).", "",
+      "Ogni pezzo ha **2 slot** per le **gemme del gatto**: ogni gemma vale 1 punto della sua abilità, ma dalle gemme il Palico prende **al massimo 1 punto** per abilità. "
+      "Una gemma del gatto si ottiene **sciogliendo** un pezzo (8 materiali rari di 3 mostri tra l'1 e il 30 e 20.000 zenny); le gemme incastonate tornano nell'inventario. "
+      "Un solo esemplare per pezzo.", "",
+      table(["Pezzo", "Effetto (per punto)", "Materiali", "Zenny", "Sciolto dà"], _cat)]
 write("spedizioni/index.md", "\n".join(s))
 for k, l in enumerate(luoghi):
     righe = []
@@ -370,7 +400,7 @@ def ts_ciclo(c):
             if r["ciclo_da"] <= c and (r["ciclo_a"] is None or c <= r["ciclo_a"])]
 
 
-TS_PCT = "1% ogni 4 gradi del mostro: 1% dai mostri 1-4, 2% dai mostri 5-8… fino al 25% dal mostro 97"
+TS_PCT = "25% da ogni mostro (dalla 0.12; prima 1% ogni 4 gradi del mostro, fino al 25%)"
 TICKET_ID = {f"Ticket mostri {a}-{a + 19}": OID[f"Ticket mostri {a}-{a + 19}"] for a in range(1, 101, 20)}
 s = ["# Mostri", "",
      f"I **{len(MOSTRI)} mostri** della caccia arrivano in ordine di grado, dal più facile al più difficile. Battuto l'ultimo si passa al **ciclo** dopo: "
@@ -453,17 +483,17 @@ DESC_CLASSE = {
     2: "Combo di tre colpi sempre più forti con oli che applicano stati; i critici fanno più danni che con le altre armi.",
     3: "Catene di colpi multipli che fanno sanguinare ed esplodere il mostro.",
     4: "Combo di colpi sempre più forti che mandano il mostro KO.",
-    5: "Due note e poi un recital: il recital è il colpo più forte e dà un buff a tutta la squadra (attacco, critico o difesa secondo le note).",
-    6: "Perfora la difesa del mostro e ne riduce i colpi.",
-    7: "Più attacchi metti a segno sul mostro, più fai danni.",
-    8: "Danno costante e alto a ogni colpo, con gli estratti che potenziano attacco, difesa e critico.",
-    9: "Carica scudo e lama e poi scarica; un critico sulla scarica la trasforma in ascia.",
+    5: "Due note e un recital, due volte: il recital è il colpo più forte e dà un buff a tutta la squadra (attacco, critico o difesa secondo le note); il secondo vale di più se hai suonato note diverse.",
+    6: "Perfora la difesa del mostro e ne riduce i colpi; il critico avvelena.",
+    7: "Due giri da tre colpi, il secondo più forte; il critico fa sanguinare.",
+    8: "Danno alto a ogni colpo: tre colpi raccolgono gli estratti, tre li sfruttano; ogni colpo avvelena.",
+    9: "Carica le fiale e poi scarica; un critico sulla scarica trasforma l'arma fino al colpo finale dell'ascia.",
     10: "Applica una fiala, poi si trasforma in spada: il terzo colpo è molto forte e i successivi restano potenziati.",
-    11: "Oltre ai colpi normali spara colpi che ignorano la difesa del mostro.",
+    11: "Oltre ai colpi normali spara colpi che ignorano la difesa del mostro; ogni terzo colpo piazza un esplosivo.",
     12: "Proiettili con stati a caso; più stati ha il mostro, più fa danni.",
-    13: "Più dura la caccia, più diventa forte.",
-    14: "Più il mostro ha poca vita, più fa danni; schiva i contrattacchi e carica fiale di stato.",
-    15: "Ryuki che abbassa la difesa e lo fa esplodere al quinto colpo.",
+    13: "Ogni tre colpi uno è potenziato e fa sanguinare il mostro.",
+    14: "Tre colpi sempre più forti; schiva i contrattacchi.",
+    15: "Ryuki che abbassa la difesa e lo fa esplodere al sesto colpo.",
 }
 
 def ramo_base(v):
@@ -611,7 +641,7 @@ s = ["# Armi", "",
      "!!! tip \"Prova i numeri\"", "    Nella [Forgia di Gemma](/forgia/) scegli arma, armatura e livello e vedi il danno esatto."]
 write("armi/index.md", "\n".join(s))
 
-# combo delle armi (dal codice del bot 0.11: alma/combos.py, alma/combat.py e alma/status.py). I moltiplicatori si applicano
+# combo delle armi (dal codice del bot 0.12: alma/combos.py, alma/combat.py e alma/status.py). I moltiplicatori si applicano
 # sopra l'attacco del livello × l'attacco dell'arma. La combo è per giocatore e per classe d'arma, e finisce col mostro.
 COMBO = {
  1: """Lo Spadone carica i colpi: **carica 1 → 2 → 3**, poi si ricomincia.
@@ -626,7 +656,7 @@ COMBO = {
 - **Critico sulla carica 1 o 2**: il prossimo colpo è subito una carica 3.
 - **Critico sulla carica 3**: il prossimo colpo è una **supercarica**, poi si torna alla carica 1.
 - Senza critici il giro è sempre 1 → 2 → 3.
-- [Carica su](../abilita/carica-su.md) fa ×1,1 su ogni carica; [Concentrazione](../abilita/concentrazione.md) dà +10/+20 di affinità sulle cariche 1-3.""",
+- [Carica su](../abilita/carica-su.md) fa ×1,1 su ogni carica; [Concentrazione](../abilita/concentrazione.md) +5%/+15% di danno (dalla 0.12; prima affinità).""",
  2: """Giro di **3 colpi** sempre più forti, con gli **oli**.
 
 | Colpo | Danno |
@@ -635,7 +665,7 @@ COMBO = {
 | 2 | ×1,5 |
 | 3 | ×1,7 |
 
-- A ogni colpo 1 del giro la Spada e scudo prende un **olio nuovo** a caso (diverso dal precedente) tra **fatica, paralisi, sonno, esplosione e veleno**, e **ogni colpo** prova ad applicarlo (vedi [stati](../guida/03-stati-e-danni.md)).
+- A ogni colpo 1 del giro la Spada e scudo prende un **olio nuovo** a caso (più probabile quello delle abilità *Attacco paralisi/veleno/fatica/sonno*) (diverso dal precedente) tra **fatica, paralisi, sonno, esplosione e veleno**, e **ogni colpo** prova ad applicarlo (vedi [stati](../guida/03-stati-e-danni.md)).
 - **Critico**: vale ×1,5 di base invece di ×1,2 e applica anche un **secondo olio** a caso.""",
  3: """Ogni attacco è una **catena da 1 a 5 colpi**; ogni colpo tira il critico per conto suo.
 
@@ -663,14 +693,15 @@ COMBO = {
 
 - **Critico**: manda il mostro KO.
 - Il KO vale la **soglia di tolleranza**: dopo il primo, il mostro resiste ai colpi da KO finché non ne riceve 3, poi 6, 12… (vedi [stati](../guida/03-stati-e-danni.md)).
-- [Maestro del Ko](../abilita/maestro-del-ko.md) +15% di probabilità di KO, [Concentrazione](../abilita/concentrazione.md) +10/+20 di affinità, [Carica su](../abilita/carica-su.md) ×1,1 su ogni colpo.""",
- 5: """**Due note e poi un recital**, che dà un bonus a tutta la squadra.
+- [Maestro del Ko](../abilita/maestro-del-ko.md) +15% di probabilità di KO, [Concentrazione](../abilita/concentrazione.md) +5%/+15% di danno, [Carica su](../abilita/carica-su.md) ×1,1 su ogni colpo.""",
+ 5: """**Due note e un recital**, due volte: il recital dà un bonus a tutta la squadra.
 
 | Colpo | Danno | Effetto |
 |---|---|---|
-| 1 | ×1,4 | nota a caso: rossa, blu o bianca |
-| 2 | ×1,4 | seconda nota a caso |
+| 1, 2 | ×1,4 | una nota a caso: rossa, blu o bianca |
 | 3 – recital | ×2,2 | bonus per tutta la squadra fino alla fine del mostro |
+| 4, 5 | ×1,4 | di nuovo una nota a caso |
+| 6 – secondo recital | ×2,2 | bonus delle ultime due note, **+10% per ogni nota diversa** suonata nei 6 colpi (×1,1 / ×1,2 / ×1,3) |
 
 | Note | Bonus di squadra |
 |---|---|
@@ -684,27 +715,36 @@ COMBO = {
 - L'ordine delle note non conta.
 - I bonus **non si sommano**: per ogni tipo (attacco, affinità, difesa) resta il più forte fino alla fine del mostro; tipi diversi convivono.
 - **Critico**: manda il mostro KO (con la soglia di tolleranza, vedi [stati](../guida/03-stati-e-danni.md)).
-- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) raddoppia i bonus (+20%, o +30% con due note uguali); con [Maestro del Ko](../abilita/maestro-del-ko.md) anche il recital manda il mostro KO.
-- [Incoraggiare](../abilita/incoraggiare.md) aumenta il danno del Corno quando un bonus è attivo.""",
- 6: """Giro di **3 colpi** che passano la difesa del mostro.
+- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) +5% a ogni bonus (dalla 0.12; prima lo raddoppiava); con [Maestro del Ko](../abilita/maestro-del-ko.md) anche il recital manda il mostro KO.
+- [Incoraggiare](../abilita/incoraggiare.md) ×1,2 / ×1,4 sul colpo del recital, +0,2 sul secondo recital.
+- Gli **spartiti** ([d'attacco](../abilita/spartito-d-attacco.md), [di difesa](../abilita/spartito-di-difesa.md), [d'affinità](../abilita/spartito-d-affinita.md)) rendono la loro nota più probabile: esce il 60% delle volte invece del 33%.""",
+ 6: """Giro di **6 colpi** che passano la difesa del mostro.
 
 | Colpo | Danno | Difesa del mostro |
 |---|---|---|
 | 1 | ×1,4 | conta al 20% |
 | 2 | ×1,4 | conta al 70% |
 | 3 – carica potenziata | ×2,0 | conta al 70% |
+| 4, 5 | ×1,4 | conta al 70% |
+| 6 | ×2,0 | conta al 70% |
 
 - **Sorpresa**: il primo colpo in assoluto che il mostro riceve fa +30% di danno (non cambia la difesa).
-- **Critico**: ignora un altro 30% della difesa che resta.
+- **Critico**: ignora un altro **20%** della difesa che resta e **avvelena** (dalla 0.12; prima 30% senza veleno).
 - La difesa del mostro non scende mai sotto zero: con [Attacco perforante](../abilita/attacco-perforante.md) al livello 3 o più il 1° colpo può ignorarla del tutto.
 - Finché usi la Lancia, i contrattacchi del mostro fanno il 7% di danni in meno.""",
- 7: """Ogni colpo vale **×1,4, più 0,05 per ogni attacco** che hai già fatto con la Spada lunga su quel mostro, fino a 20 attacchi (×2,4).
+ 7: """**Due giri da 3 colpi**, ognuno ×1,4: il primo giro **+10%**, il secondo **+20%** (dalla 0.12).
 
-- **Critico**: conta come **2 attacchi**.
+| Colpo | Danno |
+|---|---|
+| 1, 2, 3 | ×1,54 |
+| 4, 5, 6 | ×1,68 |
+
+- **Critico**: sanguinamento (+1 stack).
 - Contro un mostro KO: un altro +10%.""",
- 8: """Il Falcione raccoglie **estratti**: ogni colpo vale **×1,6**.
+ 8: """Giro di **6 colpi**, ognuno **×1,6**: i primi 3 raccolgono gli **estratti**, gli ultimi 3 li sfruttano (dalla 0.12).
 
-- A ogni attacco ottieni un estratto, che dura 5 attacchi. Un estratto che **non hai** è **5 volte** più probabile di uno già attivo: con un estratto attivo, riprendere lo stesso capita 1 volta su 11; senza estratti, ogni colore è 1 su 3.
+- Colpi 1-3: ogni colpo prende un estratto che **non hai ancora** (al colpo 1 si ricomincia da zero), quindi dopo 3 colpi li hai tutti e tre.
+- Colpi 4-6: gli estratti valgono:
 
 | Estratto | Effetto |
 |---|---|
@@ -712,18 +752,17 @@ COMBO = {
 | giallo | difesa +5% contro i contrattacchi |
 | bianco | affinità +5 |
 
-- **Tutti e tre insieme**: diventano +10% ciascuno e durano 10 attacchi, e finché durano non arrivano estratti nuovi; in più, a ogni attacco, 33% di probabilità di un **estratto verde** che cura il **5%** della vita massima.
-- **Critico**: avvelena il mostro (uno stack di veleno in più).""",
- 9: """Giro di **3 colpi**: carica lo scudo, carica la lama, scarica.
+- **Tutti e tre insieme**: +10% ciascuno e, a ogni colpo 4-6, 33% di probabilità di un **estratto verde** che cura il **5%** della vita massima.
+- **Ogni colpo** avvelena il mostro (uno stack di veleno).""",
+ 9: """Giro di **3 colpi**: due caricano le fiale, il terzo è la **scarica elementale**.
 
 | Colpo | Danno | Effetto |
 |---|---|---|
-| 1 | ×1,3 | **scudo carico**: difesa +10% |
-| 2 | ×1,3 | **lama carica**: da qui +5% a tutti i colpi |
+| 1, 2 | ×1,3 | fiala caricata: difesa +10% |
 | 3 – scarica | ×2,6 | |
 
-- **Critico sulla scarica**: la lama diventa un'**ascia caricata** per 3 colpi, ognuno ×1,8 con 3-5 fiale (+2% ciascuna); il 3° colpo dell'ascia fa +15%. Poi lama e scudo si scaricano e si riparte dal colpo 1.
-- [Carica su](../abilita/carica-su.md) +0,25 alla scarica; [Cartucciera](../abilita/cartucciera.md) +0,25/+0,5 alla scarica.""",
+- **Critico sulla scarica**: l'arma si **trasforma** per 3 colpi: i primi 2 ×1,3 **+10%**, il 3° è il **colpo finale dell'ascia** (×3). Poi si riparte dal colpo 1 (dalla 0.12).
+- [Carica su](../abilita/carica-su.md) ×1,1 sui colpi dell'ascia (non sulla scarica); [Cartucciera](../abilita/cartucciera.md) +0,25/+0,5 alla scarica e al colpo finale.""",
  10: """Giro di **6 colpi**, ognuno ×1,4: applica una fiala, poi si trasforma in spada.
 
 | Colpo | Effetto |
@@ -735,11 +774,11 @@ COMBO = {
 
 - **Critico**: riapplica la fiala del giro.
 - [Carica su](../abilita/carica-su.md) +20% alla trasformazione.""",
- 11: """Ogni colpo vale **×1,3** e può **sparare**; giro di 6 colpi.
+ 11: """Ogni colpo vale **×1,3** e può **sparare**; giro di **3 colpi**.
 
-- A ogni attacco, 50% di probabilità di uno **sparo**: +30% del colpo, ignora la difesa e aggiunge 1 stack di **sanguinamento**.
-- Al colpo 4 piazza l'**esplosivo** sul mostro: dal colpo 4 al 6 gli spari possibili sono 2 per attacco.
-- **Critico**: spara sempre almeno una volta e mette a segno un colpo d'**esplosione**.
+- A ogni colpo, 50% di probabilità di uno **sparo**: +30% del colpo e ignora la difesa (dalla 0.12 niente sanguinamento).
+- Il **3° colpo** di ogni giro piazza l'**esplosivo** sul mostro.
+- **Critico**: spara sempre almeno una volta.
 - [Artiglieria](../abilita/artiglieria.md) potenzia gli spari, [Cartucciera](../abilita/cartucciera.md) +10%/+20% di probabilità di sparare.
 - Con [Tutto per tutto](../abilita/tutto-per-tutto.md) non spara.""",
  12: """Ogni colpo vale **×1,2**, più **+0,1 per ogni stato** attivo sul mostro.
@@ -747,29 +786,32 @@ COMBO = {
 - A ogni attacco, 50% di probabilità di un **proiettile speciale** a caso tra paralisi, sonno, fatica, sanguinamento, veleno ed esplosione.
 - **Critico**: applica **2 stati** a caso.
 - [Cartucciera](../abilita/cartucciera.md) +10%/+20% di probabilità del proiettile.""",
- 13: """Diventa più forte più dura la caccia.
+ 13: """Ogni colpo vale **×1,15**; giro di **3 colpi**, uno dei quali (a caso) è un **colpo potenziato** (dalla 0.12).
 
-- Danno ×1,15, più +0,04 per ogni minuto da quando il mostro è comparso, fino a 10 minuti (×1,55).
-- 10% di probabilità di un **colpo potenziato** che fa danno doppio.
+- **Colpo potenziato**: da ×1,1 a ×1,5 in più (a caso) e **3 stack di sanguinamento**.
 - **Critico**: della difesa del mostro conta solo il **60%**.
-- [Balistica](../abilita/balistica.md) conta 1,5/3 minuti in più; [Artiglieria](../abilita/artiglieria.md) e [Cartucciera](../abilita/cartucciera.md) aumentano il danno.
+- [Balistica](../abilita/balistica.md) alza il massimo del colpo potenziato (+0,1 per livello); [Artiglieria](../abilita/artiglieria.md) e [Cartucciera](../abilita/cartucciera.md) aumentano il danno.
 - Con [Tutto per tutto](../abilita/tutto-per-tutto.md) niente colpo potenziato.""",
- 14: """Più **forte quando il mostro ha poca vita**, e schiva i contrattacchi.
+ 14: """Giro di **3 colpi** sempre più forti, e schiva i contrattacchi.
 
-- Danno da ×1,15 (mostro a vita piena) a ×2,5 (mostro quasi morto), in proporzione alla vita che gli manca.
+| Colpo | Danno |
+|---|---|
+| 1 | ×1,2 |
+| 2 | ×1,5 |
+| 3 – tiro potente | ×1,7 |
+
 - Finché usi l'Arco, 30% di probabilità di **schivare** il contrattacco. Dopo una schivata (anche con [Evasione](../abilita/evasione.md)) il colpo successivo fa **×1,3**.
-- A ogni colpo, 10% di probabilità di **caricare una fiala** per il colpo dopo: esplosione, paralisi, fatica, sonno o veleno.
-- **Critico**: carica sempre una fiala (se non ce n'è già una).
-- [Balistica](../abilita/balistica.md) alza il massimo; [Cartucciera](../abilita/cartucciera.md) +10%/+20% di danno.""",
- 15: """Giro di **5 colpi**, ognuno ×1,4, con il **ryuki**.
+- Dalla 0.12 l'Arco non carica più fiale di status.
+- [Balistica](../abilita/balistica.md) +5% per livello; [Cartucciera](../abilita/cartucciera.md) +10%/+20% di danno.""",
+ 15: """Giro di **6 colpi**, ognuno ×1,4, con il **ryuki**.
 
 | Colpo | Effetto |
 |---|---|
-| 1 | applica il **ryuki** sul mostro: difesa −10% già da questo colpo, fino alla fine del mostro |
-| 2, 3, 4 | normali |
-| 5 | **esplosione del ryuki**: +75% (il ryuki resta); un altro +10% se sul mostro c'è un'esplosione in carica |
+| 1 | applica il **ryuki** sul mostro: difesa −5% già da questo colpo, fino alla fine del mostro |
+| 2-5 | normali |
+| 6 | **esplosione del ryuki**: +75% (il ryuki resta) |
 
-- **Critico**: sanguinamento (+1 stack) e un colpo d'**esplosione**.""",
+- **Critico**: sanguinamento (+1 stack).""",
 }
 
 _LV100 = next(r for r in sheet("bilancio_player") if r["livello"] == 100)
@@ -1082,20 +1124,20 @@ for a in abil:
         p += ["", f"!!! warning \"Attenzione\"", f"    {a['malus'][0].upper()}{a['malus'][1:]}."]
     if a["id"] == 81:
         p += ["", "## Esempi e consigli", "",
-              "Il colpo vale **(1 + 0,35 × stamina consumata) × il valore dell'abilità** (dalla 0.11.5; prima 1 + 0,5 × stamina e ×0,9 / 1 / 1,1):", "",
-              table(["Stamina consumata", "Livello 1 (×0,6)", "Livello 2 (×0,7)", "Livello 3 (×0,9)"],
-                    [(st, *("×" + f"{(1 + 0.35 * st) * v:.2f}".rstrip("0").rstrip(".").replace(".", ",") for v in (0.6, 0.7, 0.9))) for st in (1, 3, 5, 10, 20)]), "",
-              "Con Tutto per tutto ogni attacco usa **tutta la stamina**, che torna piena al mostro successivo: si fa quindi **un solo colpo per mostro**, "
+              "Il colpo vale **(1 + 0,5 × stamina consumata) × il valore dell'abilità** (dalla 0.12; prima 1 + 0,35 × stamina e ×0,6 / 0,7 / 0,9):", "",
+              table(["Stamina consumata", "Livello 1 (×0,8)", "Livello 2 (×0,9)", "Livello 3 (×1)"],
+                    [(st, *("×" + f"{(1 + 0.5 * st) * v:.2f}".rstrip("0").rstrip(".").replace(".", ",") for v in (0.8, 0.9, 1.0))) for st in (1, 3, 4, 5, 6)]), "",
+              "Con Tutto per tutto ogni attacco usa **tutta la stamina** (da 3 a 6), che torna piena al mostro successivo: si fa quindi **un solo colpo per mostro**, "
               "ed è sempre il **primo colpo della combo** dell'arma. Conviene un'arma con un primo colpo forte "
               "(vedi le [combo delle armi](../armi/index.md)):", "",
-              "- **Arco**: da ×1,15 fino a ×2,5 sul mostro quasi morto;",
               "- **Falcione** ×1,6;",
-              "- **Balestra pesante**: da ×1,15 fino a ×1,55 a caccia avanzata;",
+              "- **Spada lunga** ×1,54;",
               "- **Doppie lame** ×1,5;",
-              "- ×1,4: Lancia (+30% se è il primo colpo sul mostro), Spada lunga, Spadascia, Martello, Corno, Tonfa;",
+              "- ×1,4: Lancia (+30% se è il primo colpo sul mostro), Spadascia, Martello, Corno, Tonfa;",
               "- ×1,3: Spadone, Lama caricata, Lancia-fucile;",
-              "- ×1,2: Spada e scudo, Balestra leggera.", "",
-              "Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×0,81–1,22."]
+              "- ×1,2: Spada e scudo, Balestra leggera, Arco;",
+              "- **Balestra pesante** ×1,15 (senza colpo potenziato).", "",
+              "Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×1,2–1,5."]
     p += ["", "## Dove si trova", ""]
     trovato = False
     if ESS_SET.get(i):
@@ -1164,7 +1206,19 @@ FASCE = [("base", "Fascia base", "le gemme più semplici: la I dal livello 60, l
          ("maestro", "Gemme Maestro", "dal livello 400; per ogni classe d'arma 5 gemme con 2 abilità ciascuna; valgono solo con un'arma della loro classe; "
           "si creano con 10 gemme per ciascuna delle loro abilità e non si vendono"),
          ("dio", "Gemme Dio", "dal livello 400; una per classe d'arma, con tutte e 10 le abilità delle sue Maestro; vale solo con un'arma della sua classe; "
-          "si crea con le 5 Maestro della classe e non si vende")]
+          "si crea con le 5 Maestro della classe e non si vende"),
+         ("fusa", "Gemme fuse", "dalla 0.12; si ottengono dal Fabbro **sciogliendo** un pezzo d'armatura **T5** (non indossato): la gemma ha le stesse abilità del pezzo, "
+          "tranne quella del set. Pezzi con le stesse abilità danno la stessa gemma. Non si creano e non si vendono")]
+_PZ_NOME = {p["id_pezzo"]: p["nome"] for p in pezzi}
+SET_SKILLS_BOT = {22, 23, 24, 25, 26, 27, 53, 54, 55, *range(64, 80)}   # rules.SET_SKILLS del bot 0.12
+FUSA_DA = collections.defaultdict(list)   # "A 2 · B 1" -> nomi dei pezzi T5
+for _t in tiers:
+    if _t["tier"] == 5:
+        _ab = [(_t[f"ab{j}"], _t[f"pt{j}"]) for j in (1, 2, 3) if _t.get(f"ab{j}") and _t.get(f"id_ab{j}") not in SET_SKILLS_BOT]
+        if _t.get("negativa"):
+            _ab.append((_t["negativa"], _t["pt_neg"]))
+        _k = " · ".join(sorted(f"{n} {q}".lower() for n, q in _ab))
+        FUSA_DA[_k].append(_PZ_NOME.get(_t["id_pezzo"], _t["id_pezzo"]))
 
 s = ["# Gemme", "",
      f"Ci sono **{len(gemme)} gemme**. Ogni gemma dà punti in un'abilità e si incastona negli **slot** di armi, pezzi di armatura e talismani.", "",
@@ -1185,6 +1239,14 @@ for k, t, d in FASCE:
         righe = [(glink(g["id"]), f"[{classi[MG_CLASSE[g['id']]]}](../armi/{CSLUG[MG_CLASSE[g['id']]]}.md)", mg_abilita(g),
                   "<br>".join(mg_ricetta(g)), num(g["prezzo"])) for g in sorted(lista, key=lambda g: g["id"])]
         s += [table(["Gemma", "Classe d'arma", "Abilità", "Gemme richieste", "Zenny"], righe), ""]
+        continue
+    if k == "fusa":
+        righe = []
+        for g in sorted(lista, key=lambda g: g["nome"]):
+            ab = g["nome"].replace("Gemma fusa ", "")
+            chiave = " · ".join(sorted(x.lower() for x in ab.split(" · ")))
+            righe.append((ab, ", ".join(sorted(FUSA_DA.get(chiave, []))) or "—"))
+        s += [table(["Abilità della gemma", "Si ottiene sciogliendo"], righe), ""]
         continue
     righe = []
     for g in lista:
@@ -1234,7 +1296,7 @@ s = ["# Talismani", "",
      "Smontando un talismano casuale si ottengono gioielli.", "",
      "### Dai Box di gilda", "",
      "Ogni Box di gilda (tutti: bronzo, argento, oro, platino, diamante e leggendario) ha il **5%** di contenere anche un talismano casuale, "
-     "se chi lo apre è almeno al **livello 120**. La rarità dipende dal **livello del cacciatore** che apre il box, non dal box. "
+     "se chi lo apre è almeno al **livello 120**. Dalla 0.12 c'è il **pity**: ogni box aperto senza talismano aggiunge **+10%** al successivo (15%, 25%, 35%…), e si torna al 5% quando ne trovi uno. La rarità dipende dal **livello del cacciatore** che apre il box, non dal box. "
      "La scheda del box nel bot mostra quale rarità puoi trovare.", "",
      table(["Livello del cacciatore", "Contiene un talismano", "Rarità"],
            [("sotto il 120", "—", "—"), ("120-200", "5%", "Raro"), ("201-300", "5%", "Epico"), ("oltre il 300", "5%", "Leggendario")]),
@@ -1311,7 +1373,7 @@ TICK_MKT = {r[0]: r for r in mkt if r and isinstance(r[0], int) and 1421 <= r[0]
 CONS_ID = {r[0] for r in CONSUMABILI}
 CAT_RIS = [("Piante e funghi", range(1001, 1050)), ("Minerali e cristalli", range(1101, 1200)), ("Insetti", range(1201, 1300))]
 
-EDIFICI = ["Capo", "Fabbro", "Barriere", "Miniera", "Fattoria", "Calderone", "Esca"]
+EDIFICI = ["Capo", "Fabbro", "Balista", "Miniera", "Fattoria", "Calderone", "Esca"]
 # --- dove si usano gli oggetti (ricette)
 MKT_ID = {r[0]: r for r in mkt if r and isinstance(r[0], int) and r[0] > 1000}
 CONS_MKT = {r[0]: r for r in CONSUMABILI}
@@ -1562,8 +1624,43 @@ MG_USO = collections.defaultdict(list)   # gemma normale -> Maestro che la usano
 for x in MG:
     for y, q in MG_RIC[x["id"]]:
         MG_USO[y].append((x["id"], q))
+_AB_NOME = {AB[i]["nome"].lower(): i for i in AB}
 for g in gemme:
-    if g["fascia"] in MG_FASCE:
+    if g["fascia"] != "fusa":
+        continue
+    _ab = g["nome"].replace("Gemma fusa ", "")
+    _parti = []
+    for x in _ab.split(" · "):
+        n, _, q = x.rpartition(" ")
+        _parti.append(f"{ab_link(_AB_NOME[n.lower()]) if n.lower() in _AB_NOME else n} +{q}")
+    _da = sorted(FUSA_DA.get(" · ".join(sorted(x.lower() for x in _ab.split(" · "))), []))
+    p = [f"# {g['nome']}", "",
+         f"Gemma fusa (dalla 0.12): {', '.join(_parti)}.", "",
+         "## Dove si ottiene", "",
+         "- Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.",
+         *([f"- Pezzi che danno questa gemma: {', '.join(_da)}."] if _da else []), "",
+         "## A cosa serve", "",
+         "- Si incastona in uno **slot** di arma, pezzo di armatura o talismano e dà tutte le abilità qui sopra.", "",
+         "## Mercato", "", "- **Vendi:** non si vende.", "",
+         "---", "", "[Tutte le gemme](gemme.md) · [Gemme: regole e fasce](../gemme/index.md#gemme-fuse)"]
+    write(f"oggetti/{GSLUG[g['id']]}.md", "\n".join(p))
+_GATTO = {1601: ("Arboricolo", "piante e insetti +150% di peso"), 1602: ("Scavatore", "minerali +150% di peso"),
+          1603: ("Gioielliere", "gioielli +150% di peso"), 1604: ("Razziatore", "Box di gilda +150% di peso"),
+          1605: ("Velocista", "spedizioni −5 minuti")}
+for _i, (_set, _eff) in _GATTO.items():
+    if _i not in OSLUG:
+        continue
+    write(f"oggetti/{OSLUG[_i]}.md", "\n".join([
+        f"# {ogg_nome.get(_i, _i)}", "",
+        f"Gemma del gatto (dalla 0.12): **1 punto** dell'abilità del Palico **{_set}** ({_eff}).", "",
+        "## Dove si ottiene", "",
+        f"- **Sciogliendo** l'elmo o la cotta {_set} al [Miaosmith](../spedizioni/index.md#miaosmith): 8 materiali rari di 3 mostri tra l'1 e il 30 e 20.000 zenny.", "",
+        "## A cosa serve", "",
+        "- Si incastona in uno dei **2 slot** dei pezzi del Palico (Miaosmith). Dalle gemme il Palico prende al massimo **1 punto** per abilità.", "",
+        "## Mercato", "", "- **Vendi:** non si vende.", "",
+        "---", "", "[Tutti gli oggetti](index.md) · [Spedizioni](../spedizioni/index.md#miaosmith)"]))
+for g in gemme:
+    if g["fascia"] in MG_FASCE or g["fascia"] == "fusa":
         continue
     mats = ([f"{glink(GEMMA_ID[g['potenzia da']]['id'], '')} ×1"] if g["potenzia da"] in GEMMA_ID else []) + \
            [f"{olink(OID[g[f'mat{k}']], '', g[f'mat{k}']) if g[f'mat{k}'] in OID else g[f'mat{k}']} ×{num(g[f'qta{k}'])}" for k in (1, 2, 3) if g.get(f"mat{k}")]
@@ -1696,11 +1793,11 @@ write("mercato/index.md", "\n".join(s))
 
 # ---------------------------------------------------------------- villaggio + achievement
 import csv
-EDIFICI = ["Capo", "Fabbro", "Barriere", "Miniera", "Fattoria", "Calderone", "Esca"]
+EDIFICI = ["Capo", "Fabbro", "Balista", "Miniera", "Fattoria", "Calderone", "Esca"]
 EFFETTI_EDIFICI = {  # dal codice del bot 0.10.8
-    "Capo": "Nessun altro edificio può superare il suo livello. Dal livello 1 attiva i **raid** al villaggio; più è alto, più vita ha il mostro del raid.",
+    "Capo": "Nessun altro edificio può superare il suo livello. Dal livello 1 attiva i **raid** al villaggio; più è alto, più vita ha il mostro del raid (dalla 0.12: 5 volte la vita di base, +10% ogni 2 livelli del Capo).",
     "Fabbro": "Ogni livello aumenta di 1 il danno che ogni difensore fa al mostro del raid.",
-    "Barriere": "Ogni livello allunga il raid di **20 minuti** (la base è 1 ora; prima della 0.11.6 erano 2 minuti), così c'è più tempo per difendersi.",
+    "Balista": "Livelli da 1 a **5** (dalla 0.12, al posto delle Barriere). Durante un raid colpisce **da sola** il mostro **ogni ora** (2 colpi in un raid di 2 ore) con **livello × 2^livello** danni: 2, 8, 24, 64, 160. I livelli 4 e 5 chiedono anche una gemma rara di mostro.",
     "Miniera": "Consegna ogni **11 mostri meno il suo livello** uccisi dalla Gilda (10 al livello 1, **ogni mostro** al livello 10): a ogni cacciatore registrato (anche se non è presente) **3 minerali o oggetti gacha diversi** a caso tra quelli sbloccati dal suo livello, da **L+3 a L+4** pezzi ciascuno, con L il livello della Miniera (livello 1: 4-5, livello 3: 6-7), più **1-2 gioielli** (vedi sotto). Al livello 0 non consegna niente.",
     "Fattoria": "Consegna ogni **11 mostri meno il suo livello** uccisi dalla Gilda (10 al livello 1, **ogni mostro** al livello 10): a ogni cacciatore registrato (anche se non è presente) **3 oggetti diversi** tra piante, semi e insetti a caso tra quelli sbloccati dal suo livello, da **L+3 a L+4** pezzi ciascuno, con L il livello della Fattoria (livello 1: 4-5, livello 3: 6-7), più **1-2 gioielli** (vedi sotto). Al livello 0 non consegna niente.",
     "Calderone": "Livelli da 1 a **5**. Ogni **15 mostri meno il suo livello** uccisi dalla Gilda (14 al livello 1, 10 al livello 5) consegna a ogni cacciatore **1 materiale di mostro** a caso per livello del Calderone (×1-2 ciascuno; comune 60%, non comune 30%, raro 10%), dei mostri 1-20 al livello 1, 1-40 al 2 e così via. Permette anche di **scambiare materiali**: vedi [Calderone](#scambiare-materiali-al-calderone).",
@@ -1720,7 +1817,7 @@ def ogg_link(i, nome):
 BREVE_EDIFICI = {
     "Capo": "attiva i raid e decide la vita del loro mostro; nessun edificio lo supera",
     "Fabbro": "più danno ai mostri dei raid",
-    "Barriere": "raid più lunghi, più tempo per difendersi",
+    "Balista": "colpisce da sola il mostro del raid ogni ora",
     "Miniera": "consegna minerali e gioielli a tutti ogni 11 mostri uccisi meno il suo livello",
     "Fattoria": "consegna piante, semi, insetti e gioielli a tutti ogni 11 mostri uccisi meno il suo livello",
     "Calderone": "consegna materiali di mostri ogni 15 mostri uccisi meno il suo livello e permette di scambiarli",
@@ -1742,10 +1839,15 @@ def _gioielli(lv):
     return f"; +1-2 gioielli ({', '.join(g)})" if g else ""
 
 
+def _raid_vita(lv):
+    """0.12 (village.raid_hp): vita del catalogo ×5, +10% ogni 2 livelli del Capo."""
+    return math.ceil(round(RAID_VITA[lv - 1] * 5 * (1 + 0.10 * ((lv + 1) // 2)), 6)) if lv <= len(RAID_VITA) else "—"
+
+
 def valore_edificio(nome, lv):
-    return {"Capo": f"vita del mostro dei raid {RAID_VITA[lv - 1] if lv <= len(RAID_VITA) else '—'}; altri edifici fino al livello {lv}",
+    return {"Capo": f"vita del mostro dei raid {_raid_vita(lv)}; altri edifici fino al livello {lv}",
             "Fabbro": f"+{lv} danno per colpo nei raid",
-            "Barriere": f"raid di {_ore_min(60 + 20 * lv)}",
+            "Balista": f"{lv * 2 ** lv} danni ogni ora di raid",
             "Miniera": f"ogni {_ogni(11, lv)}; {lv + 3}-{lv + 4} pezzi per oggetto{_gioielli(lv)}",
             "Fattoria": f"ogni {_ogni(11, lv)}; {lv + 3}-{lv + 4} pezzi per oggetto{_gioielli(lv)}",
             "Calderone": f"ogni {_ogni(15, lv)}; {lv} material{'e' if lv == 1 else 'i'} a consegna; scambi con i mostri 1-{20 * lv}"}.get(nome, "")
@@ -1754,7 +1856,7 @@ def valore_edificio(nome, lv):
 s = ["# Villaggio", "",
      "Il villaggio è della **gilda**: i cacciatori lo fanno crescere **donando materiali**. "
      f"Ci sono **{len(EDIFICI)} edifici**, ognuno dal livello 0 al **10** (il Calderone fino al **5**; l'Esca conta le esche pronte, fino a 10). "
-     "Stato e donazioni da `/villaggio` o dal bottone **Villaggio** della Bacheca. Apri un edificio per i valori e i materiali di ogni livello.", "",
+     "Stato e donazioni da `/villaggio` o dal bottone **Villaggio** della bacheca di alma-village. Apri un edificio per i valori e i materiali di ogni livello.", "",
      "## Edifici", "",
      table(["Edificio", "Cosa fa"], [(f"[{n}]({slug(n)}.md)", BREVE_EDIFICI[n]) for n in EDIFICI]), "",
      "## Come si costruisce", "",
@@ -1779,10 +1881,11 @@ s = ["# Villaggio", "",
      "Vince la maggioranza; con un pareggio o nessun voto si resta. Se passa, si riparte dal **mostro 1 del ciclo sotto**.",
      "- Il mostro in corso tiene sempre il suo ciclo.", "",
      "## Raid", "",
-     "Con il Capo almeno al livello 1, ogni tanto un mostro **attacca il villaggio**: tra le **7 e le 23**, da 5 a 8 ore dopo il raid precedente, "
+     "Con il Capo almeno al livello 1, ogni tanto un mostro **attacca il villaggio** nel canale **alma-village**: tra le **7 e le 23** (l'ultimo parte alle 21), da **3 a 6 ore** dopo la fine del raid precedente, "
      "e solo se qualcuno ha attaccato o fatto una ricerca negli ultimi 15 minuti. Se la pausa finisce di notte, il raid parte la mattina, dopo il primo mostro ucciso.", "",
      "- Il bottone **Difendi** dà un colpo a testa per raid: il danno è il tuo livello diviso 50 (minimo 1) più il livello del [Fabbro](fabbro.md).",
-     "- La vita del mostro dipende dal [Capo](capo.md); il raid dura **1 ora** più **20 minuti** per ogni livello delle [Barriere](barriere.md) (dalla 0.11.6).",
+     "- La vita del mostro è **5 volte** quella di base del [Capo](capo.md), **+10% ogni 2 livelli** del Capo; il raid dura **2 ore** (dalla 0.12; prima 1 ora più 20 minuti per livello delle Barriere, ogni 5-8 ore).",
+     "- La [Balista](balista.md) colpisce il mostro da sola ogni ora. Il messaggio del raid resta nel canale, con il risultato, fino al raid successivo.",
      "- Se il mostro non viene sconfitto in tempo: **15%** che se ne vada senza danni; altrimenti, se c'è un'[esca](esca.md) pronta, la distrugge; "
      "altrimenti un edificio a caso di livello 2 o più perde un livello."]
 write("villaggio/index.md", "\n".join(s))
@@ -1883,12 +1986,12 @@ for lv, v in _gem.items():
 for a in amu_base:
     SBL[a["livello richiesto"]]["Talismani"].append(f"[{a['nome']}](../talismani/index.md#talismani-base) ({a['slot']} slot)")
 for lv, rar in ((120, "Raro"), (201, "Epico"), (301, "Leggendario")):
-    SBL[lv]["Talismani"].append(f"[casuali {rar}](../talismani/index.md#dai-box-di-gilda) dai Box di gilda (5%)")
+    SBL[lv]["Talismani"].append(f"[casuali {rar}](../talismani/index.md#dai-box-di-gilda) dai Box di gilda (5%, +10% a ogni box senza talismano)")
 _CAT_SBL = ["Spedizione", "Box dai mostri della caccia", "Fattoria", "Miniera", "Mercato", "Gemme", "Talismani"]
 
 s = [f"""# Giocatori
 
-Il profilo si apre con `/profilo` (o con il bottone **Profilo** della Bacheca); con `/profilo utente` vedi quello di un altro cacciatore.
+Il profilo si apre con `/profilo` (o con il bottone **Profilo** della bacheca di alma-village); con `/profilo utente` vedi quello di un altro cacciatore.
 Dal profilo, **Gestisci equipaggiamento** apre il menu per cambiare arma, armatura, talismano e gemme. Livello massimo: **{MAXLV}**.
 
 ## Statistiche per livello
@@ -1907,7 +2010,7 @@ Scegli il livello: esperienza, attacco base, vita e stamina senza abilità.
 | **Affinità** | probabilità di colpo critico: affinità dell'arma più abilità come {ab_link(3)} |
 | **Critico** | quanto vale un colpo critico: ×1,2 con le armi base, di più con le armi che hanno un critico migliore e con {ab_link(2)}; con affinità negativa non ci sono critici ma *colpi deboli* (×0,8) |
 | **Vita** | 100 + 20 × livello, aumentata da {ab_link(46)} |
-| **Stamina** | il numero di attacchi per ogni mostro: 3 al livello 1, poi sale fino a 20 al livello {MAXLV}; aumentata da {ab_link(62)} (sempre almeno +1) |
+| **Stamina** | il numero di attacchi per ogni mostro: 3 al livello 1, +1 ai livelli 31, 61 e 91 (6 dal 91; dalla 0.12, prima fino a 20); aumentata da {ab_link(62)} (sempre almeno +1) |
 | **Difesa** | la somma della difesa dei pezzi di [armatura](../armature/index.md), aumentata da {ab_link(47)}; si sottrae all'attacco del mostro quando contrattacca |
 
 Ogni attacco costa 1 stamina; il primo attacco con un'arma diversa dalla precedente costa 1 stamina in più.
@@ -1989,11 +2092,12 @@ write("guida/index.md", "\n".join(x for x in [
     riga_guida("02-comandi.md", "tutti i comandi del bot"),
     "| [Giocatori](../profilo/index.md) | statistiche per livello, sblocchi, esperienza e profilo |",
     riga_guida("03-stati-e-danni.md", "il calcolo dei danni, gli stati del mostro, le parti rotte, il contrattacco"),
+    riga_guida("06-gruppi-di-caccia.md", "Gruppi di Caccia, Punti Gilda, Taverna, Guild War e Festival Rosso / Blu"),
     "| [Spedizioni](../spedizioni/index.md) | il Palico, i luoghi e cosa si trova |",
-    "| [Villaggio](../villaggio/index.md) | gli edifici della Gilda, le esche e i raid |",
+    "| [Villaggio](../villaggio/index.md) | gli edifici della Gilda, la Balista e i raid |",
     "| [Mercato](../mercato/index.md) | cosa si compra e cosa si vende |",
     "| [Achievement](../achievement/index.md) | obiettivi, titoli e trofei |",
-    *[riga_guida(f, "") for f in guida if f not in ("01-come-si-gioca.md", "02-comandi.md", "03-stati-e-danni.md", "04-novita.md", "05-domande-frequenti.md")],
+    *[riga_guida(f, "") for f in guida if f not in ("01-come-si-gioca.md", "02-comandi.md", "03-stati-e-danni.md", "04-novita.md", "05-domande-frequenti.md", "06-gruppi-di-caccia.md")],
     riga_guida("05-domande-frequenti.md", "risposte brevi ai dubbi più comuni"),
     "| [Glossario](../glossario/index.md) | i termini del gioco |",
     riga_guida("04-novita.md", "cosa è cambiato nelle ultime versioni"),
@@ -2033,7 +2137,7 @@ GLOSSARIO = {  # termine: (definizione, link dalla cartella docs)
     "Rango": ("la fascia di un'armatura, da D (la più bassa) a S", "armature/index.md"),
     "Ricerca": ("bottone che si attiva quando il mostro muore, solo per chi non l'ha attaccato: dà esperienza, zenny e qualche materiale", "guida/01-come-si-gioca.md"),
     "Slot": ("spazio per una gemma su armi, pezzi di armatura e talismani (da 0 a 3)", "gemme/index.md"),
-    "Stamina": ("quanti attacchi puoi fare su un mostro (1 per attacco, da 3 a 20 col livello); torna piena a ogni nuovo mostro", "profilo/index.md"),
+    "Stamina": ("quanti attacchi puoi fare su un mostro (1 per attacco, da 3 a 6: +1 ai livelli 31, 61 e 91); torna piena a ogni nuovo mostro", "profilo/index.md"),
     "Stato": ("effetto sul mostro: veleno, sanguinamento, paralisi, sonno, KO…", "guida/03-stati-e-danni.md#gli-stati-del-mostro"),
     "Talismano": ("accessorio con slot per le gemme; si crea dal Fabbro o si trova nei Box di gilda", "talismani/index.md"),
     "Ticket mostri": ("serve a postare una missione su un mostro a scelta del suo gruppo (1-20, 21-40, 41-60, 61-80, 81-100)", "guida/01-come-si-gioca.md#le-missioni"),

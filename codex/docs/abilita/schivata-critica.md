@@ -29,17 +29,18 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Bulldrome](../armature/set-bulldrome.md) | D | Torso (1 → 2) |
-| [Set Gypceros](../armature/set-gypceros.md) | C | Torso (1) |
+| [Set Bulldrome](../armature/set-bulldrome.md) | D | Torso (2) |
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Cinta (1 → 2) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Guanti (1 → 2) |
-| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Elmo (1 → 3) |
+| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Elmo (1 → 2) |
 | [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Stivali (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Schivata critica 2 · Attacco fatica 1 | 2 | 1 |  | 0 |
+| Gemma fusa Schivata critica 2 · Recupero 1 | 2 | 1 |  | 0 |
 | Gemma Schivata critica I | 1 | 60 | Gioiello suiko ×3<br>Yian Kut-Ku: Scaglia ×17 | 20.200 |
 | Gemma Schivata critica II | 2 | 200 | Gioiello scorrisangue ×8<br>Nargacuga: Pelle ×50<br>Agnaktor: Corazza ×14 | 833.600 |
 | Gemma Schivata critica III | 3 | 300 | Gioiello lapislazuli ×10<br>Nargacuga: Gemma ×161<br>Agnaktor: Gemma ×63 | 2.500.000 |

@@ -26,7 +26,7 @@ Giro di **3 colpi** che mandano il mostro **KO**.
 
 - **Critico**: manda il mostro KO.
 - Il KO vale la **soglia di tolleranza**: dopo il primo, il mostro resiste ai colpi da KO finché non ne riceve 3, poi 6, 12… (vedi [stati](../guida/03-stati-e-danni.md)).
-- [Maestro del Ko](../abilita/maestro-del-ko.md) +15% di probabilità di KO, [Concentrazione](../abilita/concentrazione.md) +10/+20 di affinità, [Carica su](../abilita/carica-su.md) ×1,1 su ogni colpo.
+- [Maestro del Ko](../abilita/maestro-del-ko.md) +15% di probabilità di KO, [Concentrazione](../abilita/concentrazione.md) +5%/+15% di danno, [Carica su](../abilita/carica-su.md) ×1,1 su ogni colpo.
 
 ## Armi
 

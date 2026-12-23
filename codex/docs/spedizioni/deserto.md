@@ -10,7 +10,7 @@
 | [Novacristallo](../oggetti/novacristallo.md) | non comune | 40% | 2–4 |
 | [Insetto ercole](../oggetti/insetto-ercole.md) | non comune | 40% | 2–4 |
 | [Cristallo di luce](../oggetti/cristallo-di-luce.md) | raro | 20% | 1–2 |
-| [Box di gilda argento](../oggetti/box-di-gilda-argento.md) | box | 5% | 1 |
+| [Box di gilda argento](../oggetti/box-di-gilda-argento.md) | box | 25% | 1 |
 
 ---
 

@@ -8,7 +8,7 @@ Oggetto che il Palico trova in spedizione.
 
 ## A cosa serve
 
-- **Villaggio:** [Esca](../villaggio/esca.md) (ogni esca) ×3, [Esca](../villaggio/esca.md) (ogni esca) ×3, [Esca](../villaggio/esca.md) (ogni esca) ×3, [Esca](../villaggio/esca.md) (ogni esca) ×3, [Esca](../villaggio/esca.md) (ogni esca) ×3, [Esca](../villaggio/esca.md) (ogni esca) ×3, [Esca](../villaggio/esca.md) (ogni esca) ×4, [Esca](../villaggio/esca.md) (ogni esca) ×4, [Esca](../villaggio/esca.md) (ogni esca) ×4, [Esca](../villaggio/esca.md) (ogni esca) ×4 (totale della gilda)
+- **Villaggio:** [Esca](../villaggio/esca.md) (ogni esca) ×2, [Esca](../villaggio/esca.md) (ogni esca) ×2, [Esca](../villaggio/esca.md) (ogni esca) ×2, [Esca](../villaggio/esca.md) (ogni esca) ×2, [Esca](../villaggio/esca.md) (ogni esca) ×2, [Esca](../villaggio/esca.md) (ogni esca) ×2, [Esca](../villaggio/esca.md) (ogni esca) ×3, [Esca](../villaggio/esca.md) (ogni esca) ×3, [Esca](../villaggio/esca.md) (ogni esca) ×3, [Esca](../villaggio/esca.md) (ogni esca) ×3 (totale della gilda)
 
 ## Mercato
 

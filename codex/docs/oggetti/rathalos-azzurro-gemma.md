@@ -11,7 +11,7 @@ Materiale **raro** del [Rathalos azzurro](../mostri/069-rathalos-azzurro.md), il
 ## A cosa serve
 
 - **Armi:** Fuoco I (tutte le classi, ×20)
-- **Armature:** [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) (T4 ×9 a pezzo, T5 ×30 a pezzo)
+- **Armature:** [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) (T4 ×7 a pezzo, T5 ×24 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

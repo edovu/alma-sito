@@ -3,9 +3,9 @@
 Armatura di **rango B**, con i materiali del [Nargacuga](../mostri/053-nargacuga.md) (grado 53), 5 pezzi. Essenza: [Essenza del Nargacuga](../abilita/essenza-del-nargacuga.md).
 
 !!! abstract "Essenza del Nargacuga"
-    - **Livello 1** (2 pezzi): chance di critico +5 e moltiplicatore critico +0,10/0,20/0,30
-    - **Livello 2** (3-4 pezzi): chance di critico +15 e moltiplicatore critico +0,10/0,20/0,30
-    - **Livello 3** (5 pezzi): chance di critico +30 e moltiplicatore critico +0,10/0,20/0,30
+    - **Livello 1** (2 pezzi): chance di critico +5 e moltiplicatore critico +0,10/0,20/0,30; con 5 pezzi anche Punto debole 3
+    - **Livello 2** (3-4 pezzi): chance di critico +15 e moltiplicatore critico +0,10/0,20/0,30; con 5 pezzi anche Punto debole 3
+    - **Livello 3** (5 pezzi): chance di critico +30 e moltiplicatore critico +0,10/0,20/0,30; con 5 pezzi anche Punto debole 3
 
 ## Pezzi
 
@@ -18,7 +18,7 @@ Armatura di **rango B**, con i materiali del [Nargacuga](../mostri/053-nargacuga
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Nargacuga | 59 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×10 | 2.580 |
-| Cotta Nargacuga | 59 | 1 | [Incessante](../abilita/incessante.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×10 | 2.580 |
+| Cotta Nargacuga | 59 | 1 | [Attacco furtivo](../abilita/attacco-furtivo.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×10 | 2.580 |
 | Bracciali Nargacuga | 59 | 1 | [Evasione](../abilita/evasione.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×10 | 2.580 |
 | Spira Nargacuga | 59 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×10 | 2.580 |
 | Schinieri Nargacuga | 59 | — | [Attacco su](../abilita/attacco-su.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×10 | 2.580 |
@@ -33,7 +33,7 @@ Armatura di **rango B**, con i materiali del [Nargacuga](../mostri/053-nargacuga
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Nargacuga | 220 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×18<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×4 | 21.090 |
-| Cotta Nargacuga | 220 | 1 | [Incessante](../abilita/incessante.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×18<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×4 | 21.090 |
+| Cotta Nargacuga | 220 | 1 | [Attacco furtivo](../abilita/attacco-furtivo.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×18<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×4 | 21.090 |
 | Bracciali Nargacuga | 220 | 1 | [Evasione](../abilita/evasione.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×18<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×4 | 21.090 |
 | Spira Nargacuga | 220 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×18<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×4 | 21.090 |
 | Schinieri Nargacuga | 220 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×18<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×4 | 21.090 |
@@ -48,7 +48,7 @@ Armatura di **rango B**, con i materiali del [Nargacuga](../mostri/053-nargacuga
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Nargacuga | 336 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×49<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.450 |
-| Cotta Nargacuga | 336 | 2 | [Incessante](../abilita/incessante.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×49<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.450 |
+| Cotta Nargacuga | 336 | 2 | [Incessante](../abilita/incessante.md) 2<br>[Attacco furtivo](../abilita/attacco-furtivo.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×49<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.450 |
 | Bracciali Nargacuga | 336 | 1 | [Evasione](../abilita/evasione.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×49<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.450 |
 | Spira Nargacuga | 336 | 1 | [Lampo](../abilita/lampo.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×49<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.450 |
 | Schinieri Nargacuga | 336 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×49<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.450 |
@@ -62,11 +62,11 @@ Armatura di **rango B**, con i materiali del [Nargacuga](../mostri/053-nargacuga
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Nargacuga | 440 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×93<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×48<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×32 | 102.290 |
-| Cotta Nargacuga | 440 | 2 | [Incessante](../abilita/incessante.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×93<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×48<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×32 | 102.290 |
-| Bracciali Nargacuga | 440 | 2 | [Evasione](../abilita/evasione.md) 3 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×93<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×48<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×32 | 102.290 |
-| Spira Nargacuga | 440 | 1 | [Lampo](../abilita/lampo.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×93<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×48<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×32 | 102.290 |
-| Schinieri Nargacuga | 440 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×93<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×48<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×32 | 102.290 |
+| Elmo Nargacuga | 440 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×74<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×38<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 102.290 |
+| Cotta Nargacuga | 440 | 2 | [Incessante](../abilita/incessante.md) 2<br>[Attacco furtivo](../abilita/attacco-furtivo.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×74<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×38<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 102.290 |
+| Bracciali Nargacuga | 440 | 2 | [Evasione](../abilita/evasione.md) 3 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×74<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×38<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 102.290 |
+| Spira Nargacuga | 440 | 1 | [Lampo](../abilita/lampo.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×74<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×38<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 102.290 |
+| Schinieri Nargacuga | 440 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Fortezza](../abilita/fortezza.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×74<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×38<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 102.290 |
 | **Totale** | **2.200** | **9** |  |  |  |
 
 </div>
@@ -77,11 +77,11 @@ Armatura di **rango B**, con i materiali del [Nargacuga](../mostri/053-nargacuga
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Nargacuga | 564 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×225<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×135<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×30<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×90 | 220.330 |
-| Cotta Nargacuga | 564 | 3 | [Incessante](../abilita/incessante.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×225<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×135<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×30<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×90 | 220.330 |
-| Bracciali Nargacuga | 564 | 2 | [Evasione](../abilita/evasione.md) 3<br>[Indebolito](../abilita/indebolito.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×225<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×135<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×30<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×90 | 220.330 |
-| Spira Nargacuga | 564 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Guardia](../abilita/guardia.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×225<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×135<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×30<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×90 | 220.330 |
-| Schinieri Nargacuga | 564 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×225<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×135<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×30<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×90 | 220.330 |
+| Elmo Nargacuga | 564 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Lampo](../abilita/lampo.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×180<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×108<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 220.330 |
+| Cotta Nargacuga | 564 | 3 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Attacco furtivo](../abilita/attacco-furtivo.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×180<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×108<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 220.330 |
+| Bracciali Nargacuga | 564 | 2 | [Evasione assoluta](../abilita/evasione-assoluta.md) 2<br>[Indebolito](../abilita/indebolito.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×180<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×108<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 220.330 |
+| Spira Nargacuga | 564 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×180<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×108<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 220.330 |
+| Schinieri Nargacuga | 564 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×180<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×108<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 220.330 |
 | **Totale** | **2.820** | **11** |  |  |  |
 
 </div>

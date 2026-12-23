@@ -4,7 +4,7 @@ Ticket sfida: sblocca i potenziamenti delle armi; quello del ciclo in corso serv
 
 ## Dove si ottiene
 
-- Dai mostri della caccia sconfitti, dal ciclo 4: 1% ogni 4 gradi del mostro: 1% dai mostri 1-4, 2% dai mostri 5-8… fino al 25% dal mostro 97. Vedi [Ticket](../mostri/index.md#ticket).
+- Dai mostri della caccia sconfitti, dal ciclo 4: 25% da ogni mostro (dalla 0.12; prima 1% ogni 4 gradi del mostro, fino al 25%). Vedi [Ticket](../mostri/index.md#ticket).
 
 ## A cosa serve
 

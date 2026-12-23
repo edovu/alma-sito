@@ -34,6 +34,7 @@ La scelta del materiale dei mostri è Lucky (tende verso il raro).
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Benedizione 1 | 1 | 1 |  | 0 |
 | Gemma Benedizione I | 1 | 120 | Gioiello akito ×3<br>Kirin: Criniera ×28 | 55.900 |
 
 

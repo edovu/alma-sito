@@ -34,20 +34,21 @@ Uno stato già attivo non si riapplica (veleno e sanguinamento invece si accumul
 
 | Stato | Effetto | Quanto dura |
 |---|---|---|
-| **Veleno** | a ogni attacco di chiunque, danno extra pari allo **0,05%** della vita massima del mostro per ogni stack; ogni colpo che avvelena aggiunge uno stack (massimo 20, cioè 1%) | fino alla fine del mostro |
-| **Sanguinamento** | come il veleno: **0,05%** della vita massima per ogni stack (massimo 20 stack, cioè 1%) | fino alla fine del mostro |
-| **Paralisi** | il mostro non contrattacca | **2 attacchi** |
+| **Veleno** | a ogni attacco di chiunque, danno extra pari allo **0,1%** della vita massima del mostro per ogni stack; ogni colpo che avvelena aggiunge uno stack (massimo **5**, cioè 0,5%; dalla 0.12) | fino alla fine del mostro |
+| **Sanguinamento** | ogni stack aggiunge a **tutti i colpi successivi** l'**1% del danno del colpo** che l'ha applicato; massimo **10** stack, poi il nuovo sostituisce il più vecchio (dalla 0.12) | fino alla fine del mostro |
+| **Paralisi** | il mostro non contrattacca e chi lo colpisce ha **affinità +5** (dalla 0.12) | **2 attacchi** |
 | **KO** | il mostro non contrattacca e i colpi fanno **×1,05**; il KO del Martello (colpi 1-2) allunga di 1 minuto il tempo prima della fuga | **2 attacchi** |
-| **Fatica** | difesa del mostro **−10%** | **3 attacchi** |
+| **Fatica** | difesa del mostro **−10%** | **2 attacchi** (dalla 0.12; prima 3) |
 | **Sonno** | il prossimo colpo fa danno **×2**, poi il mostro si sveglia; non contrattacca | 1 attacco |
 | **Esplosione** | ogni **3 colpi d'esplosione** scatta un'esplosione: **3%** della vita massima del mostro come danno fisso (niente difesa né critico) | subito |
-| **Ryuki** (Tonfa) | difesa del mostro −10%, già dal colpo che lo applica | fino alla fine del mostro |
+| **Ryuki** (Tonfa) | difesa del mostro **−5%** (dalla 0.12; prima −10%), già dal colpo che lo applica | fino alla fine del mostro |
 
 - Gli attacchi che contano sono quelli di **tutti** i cacciatori, non solo di chi ha applicato lo stato.
 - **Soglia di tolleranza** (paralisi, KO, fatica, sonno, esplosione): la prima volta lo stato entra subito; dopo, il mostro resiste: per riapplicarlo servono **3 colpi** che lo infliggono, poi **6**, poi **12**, e così via (il doppio ogni volta). Nel registro compare "Il mostro resiste: paralisi 1/3". I colpi mentre lo stato è attivo non contano.
 - Per l'**esplosione** la soglia si aggiunge ai 3 colpi: la prima dopo 3 colpi d'esplosione, la seconda dopo altri 6, poi 9, 15, 27…
 - [Status up](../abilita/status-up.md): veleno e sanguinamento ×1,25 / 1,5 / 1,8 (fino a ×2,4 con l'[Essenza del Seregios](../abilita/essenza-del-seregios.md)); la soglia di tolleranza scende di 1 colpo; paralisi e fatica durano 1 attacco in più (2 dal livello 4).
-- **Armi con Status**: il primo colpo di ogni cacciatore avvelena sempre il mostro; poi la percentuale di Status di quell'arma è la probabilità, a ogni attacco, di paralizzare o addormentare. Con le Doppie lame si tira a ogni colpo dell'attacco.
+- **Armi con Status**: il primo colpo di ogni cacciatore avvelena sempre il mostro; poi la percentuale di Status di quell'arma è la probabilità, a ogni attacco, di paralizzare o addormentare. Con le Doppie lame si tira a ogni colpo dell'attacco. [Attacco Status](../abilita/attacco-status.md) (dalla 0.12) alza questa percentuale.
+- Dalla 0.12 le abilità *Attacco paralisi / veleno / fatica / sonno* rendono più probabile il loro stato quando un'arma ne sceglie uno a caso (peso 1,5 invece di 1).
 
 Nel messaggio della caccia, accanto al danno, c'è anche quanto ne hanno fatto veleno e sanguinamento (es. "5.000 danni (critico, di cui 1.200 veleno e 40 sanguinamento)"). Con [Tutto per tutto](../abilita/tutto-per-tutto.md) veleno e sanguinamento si applicano una volta sola.
 
@@ -81,7 +82,7 @@ Il Tonfa può fare entrambe le cose. Una parte già rotta non si può rompere di
 
 ## Palla pittura
 
-Si compra al [Mercato](../mercato/index.md) (massimo 3 al giorno) e si lancia con 🎒 **Oggetti** sul mostro della caccia, dopo averlo attaccato. Il mostro resta marchiato (ne basta una per tutta la squadra): se **scappa**, la prossima volta che compare parte con il **10% di vita in meno** e con le **stesse parti rotte** (lo dice il registro della caccia). La testa rotta dà comunque +5% di esperienza e zenny all'uccisione; la parte recisa invece non dà più materiali, perché li ha già dati alla prima fuga. Non funziona sui bersagli delle missioni.
+Si compra al [Mercato](../mercato/index.md) (massimo 3 al giorno) e si lancia con 🎒 **Oggetti** sul mostro della caccia, dopo averlo attaccato, e dalla 0.12 solo negli **ultimi 2 minuti** prima della fuga. Il mostro resta marchiato (ne basta una per tutta la squadra): se **scappa**, la prossima volta che compare torna **com'era quando è scappato** (vita, stati, bonus del Corno, parti rotte; dalla 0.12, prima solo −10% di vita), mentre i cacciatori ripartono con vita e stamina piene. Un mostro tornato così non si può marchiare di nuovo. La testa rotta dà comunque +5% di esperienza e zenny all'uccisione; la parte recisa invece non dà più materiali, perché li ha già dati alla prima fuga. Non funziona sui bersagli delle missioni.
 
 ## Il contrattacco
 

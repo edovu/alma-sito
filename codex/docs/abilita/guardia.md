@@ -36,44 +36,46 @@
 | [Set Hermitaur](../armature/set-hermitaur.md) | D | Guanti (1 → 3) |
 | [Set Remobra](../armature/set-remobra.md) | D | Guanti (1) |
 | [Set Hornetaur](../armature/set-hornetaur.md) | D | Stivali (1 → 2) |
-| [Set Bulldrome](../armature/set-bulldrome.md) | D | Torso (1) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Torso (1) |
-| [Set Gypceros](../armature/set-gypceros.md) | C | Stivali (1 → 2) |
+| [Set Gypceros](../armature/set-gypceros.md) | C | Stivali (2) |
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Torso (1 → 2) |
 | [Set Khezu](../armature/set-khezu.md) | C | Guanti (1 → 2) |
-| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Elmo (1 → 2) |
+| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Elmo (2) |
 | [Set Avidità](../armature/set-avidita.md) | C | Stivali (1) |
 | [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Guanti (1) |
 | [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Cinta (1 → 2) |
-| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Guanti (2) |
 | [Set Rathian](../armature/set-rathian.md) | C | Guanti (1) |
 | [Set Plesioth](../armature/set-plesioth.md) | C | Elmo (1 → 2) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Stivali (1 → 3) |
-| [Set Basarios](../armature/set-basarios.md) | C | Guanti (1 → 3) |
-| [Set Malfestio](../armature/set-malfestio.md) | C | Guanti (1) |
-| [Set Lavasioth](../armature/set-lavasioth.md) | C | Stivali (2) |
-| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Stivali (2) |
-| [Set Nargacuga](../armature/set-nargacuga.md) | B | Cinta (1) |
-| [Set Gammoth](../armature/set-gammoth.md) | B | Stivali (2) |
-| [Set Mizutsune](../armature/set-mizutsune.md) | B | Torso (1) |
+| [Set Basarios](../armature/set-basarios.md) | C | Guanti (1 → 2) |
 | [Set Gravios](../armature/set-gravios.md) | B | Cinta (1 → 2) |
 | [Set Chameleos](../armature/set-chameleos.md) | B | Torso (2) |
 | [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Cinta (2) |
-| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Torso (1 → 3) |
-| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Guanti (1 → 2) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Torso (1 → 2) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Guanti (1 → 3) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Torso (2) |
 | [Set Uragaan](../armature/set-uragaan.md) | A | Guanti (1 → 2) |
 | [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Torso (1 → 2) |
 | [Set Deviljho](../armature/set-deviljho.md) | A | Stivali (1 → 3) |
 | [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Stivali (1 → 3) |
 | [Set Ukanlos](../armature/set-ukanlos.md) | S | Cinta (1 → 3) |
-| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Cinta (2) |
-| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Torso (1 → 3) |
+| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Cinta (2 → 3) |
+| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Torso (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Guardia 1 | 1 | 1 |  | 0 |
+| Gemma fusa Guardia 2 · Attacco Status 1 | 2 | 1 |  | 0 |
+| Gemma fusa Guardia 2 · Status up 1 | 2 | 1 |  | 0 |
+| Gemma fusa Guardia 2 · Ripresa 1 | 2 | 1 |  | 0 |
+| Gemma fusa Guardia 2 · Attacco sonno 1 | 2 | 1 |  | 0 |
+| Gemma fusa Guardia 2 | 2 | 1 |  | 0 |
+| Gemma fusa Guardia 3 | 3 | 1 |  | 0 |
+| Gemma fusa Guardia 3 · Carica su 1 | 3 | 1 |  | 0 |
+| Gemma fusa Guardia 3 · Schivata critica 2 | 3 | 1 |  | 0 |
+| Gemma fusa Guardia 3 · Lampo 2 | 3 | 1 |  | 0 |
 | Gemma Guardia I | 1 | 60 | Gioiello suiko ×3<br>Daimyo Hermitaur: Guscio ×17 | 20.200 |
 | Gemma Guardia II | 2 | 200 | Gioiello scorrisangue ×8<br>Uragaan: Mento ×50<br>Gravios nero: Midollo ×14 | 833.600 |
 | Gemma Guardia III | 3 | 300 | Gioiello lapislazuli ×10<br>Uragaan: Gemma ×161<br>Gravios nero: Gemma ×63 | 2.500.000 |

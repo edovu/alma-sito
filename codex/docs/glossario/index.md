@@ -25,7 +25,7 @@ I termini del gioco in ordine alfabetico: clicca un termine per la pagina che lo
 | [**Rango**](../armature/index.md) | La fascia di un'armatura, da D (la più bassa) a S. |
 | [**Ricerca**](../guida/01-come-si-gioca.md) | Bottone che si attiva quando il mostro muore, solo per chi non l'ha attaccato: dà esperienza, zenny e qualche materiale. |
 | [**Slot**](../gemme/index.md) | Spazio per una gemma su armi, pezzi di armatura e talismani (da 0 a 3). |
-| [**Stamina**](../profilo/index.md) | Quanti attacchi puoi fare su un mostro (1 per attacco, da 3 a 20 col livello); torna piena a ogni nuovo mostro. |
+| [**Stamina**](../profilo/index.md) | Quanti attacchi puoi fare su un mostro (1 per attacco, da 3 a 6: +1 ai livelli 31, 61 e 91); torna piena a ogni nuovo mostro. |
 | [**Stato**](../guida/03-stati-e-danni.md#gli-stati-del-mostro) | Effetto sul mostro: veleno, sanguinamento, paralisi, sonno, KO…. |
 | [**Talismano**](../talismani/index.md) | Accessorio con slot per le gemme; si crea dal Fabbro o si trova nei Box di gilda. |
 | [**Ticket mostri**](../guida/01-come-si-gioca.md#le-missioni) | Serve a postare una missione su un mostro a scelta del suo gruppo (1-20, 21-40, 41-60, 61-80, 81-100). |

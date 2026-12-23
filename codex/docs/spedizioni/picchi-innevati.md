@@ -12,7 +12,7 @@
 | [Scaglia nera](../oggetti/scaglia-nera.md) | raro | 20% | 1–2 |
 | [Gioiello suiko](../oggetti/gioiello-suiko.md) | raro | 30% | 1–2 |
 | [Gioiello akito](../oggetti/gioiello-akito.md) | raro | 30% | 1–2 |
-| [Box di gilda oro](../oggetti/box-di-gilda-oro.md) | box | 4% | 1 |
+| [Box di gilda oro](../oggetti/box-di-gilda-oro.md) | box | 25% | 1 |
 
 ---
 

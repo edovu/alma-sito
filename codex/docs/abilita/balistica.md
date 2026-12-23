@@ -19,8 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | Balestra pesante: conta 1,5·1 minuti di caccia in più; Arco: moltiplicatore massimo +0,1·1 |
-| 2 | Balestra pesante: conta 1,5·2 minuti di caccia in più; Arco: moltiplicatore massimo +0,1·2 |
+| 1 | Balestra pesante: il colpo potenziato arriva fino a ×(1,5 + 0,1·1); Arco: danni +5%·1 |
+| 2 | Balestra pesante: il colpo potenziato arriva fino a ×(1,5 + 0,1·2); Arco: danni +5%·2 |
 
 ## Dove si trova
 
@@ -29,7 +29,6 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Elmo (1 → 2) |
-| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Torso (1) |
 | [Set Gravios](../armature/set-gravios.md) | B | Guanti (1 → 2) |
 | [Set Gravios nero](../armature/set-gravios-nero.md) | A | Elmo (2) |
 
@@ -37,6 +36,7 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Balistica 2 · Stamina su 2 | 2 | 1 |  | 0 |
 | Gemma Balistica I | 1 | 60 | Gioiello suiko ×3<br>Shogun Ceanataur: Guscio ×17 | 20.200 |
 | Gemma Balistica II | 2 | 200 | Gioiello scorrisangue ×8<br>Plesioth verde: Squama ×50<br>Blangonga rame: Pelle ×14 | 833.600 |
 

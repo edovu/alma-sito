@@ -33,25 +33,26 @@
 | [Set Gypceros](../armature/set-gypceros.md) | C | Guanti (1) |
 | [Set Khezu](../armature/set-khezu.md) | C | Cinta (1) |
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Stivali (1) |
-| [Set Nerscylla](../armature/set-nerscylla.md) | C | Elmo (1) |
+| [Set Qurupeco](../armature/set-qurupeco.md) | C | Stivali (1) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Torso (1) |
 | [Set Rathian](../armature/set-rathian.md) | C | Cinta (1) |
 | [Set Plesioth](../armature/set-plesioth.md) | C | Elmo (1) |
 | [Set Malfestio](../armature/set-malfestio.md) | C | Torso (1) |
-| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Stivali (1) |
 | [Set Chameleos](../armature/set-chameleos.md) | B | Elmo (1) |
-| [Set Najarala](../armature/set-najarala.md) | B | Elmo (1) |
 | [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Elmo (1) |
 | [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Torso (1) |
 | [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Guanti (1) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Guanti (1) |
 | [Set Seregios](../armature/set-seregios.md) | A | Torso (1) |
 | [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Torso (1) |
 | [Set Lunastra](../armature/set-lunastra.md) | A | Stivali (1) |
+| [Set Fatalis](../armature/set-fatalis.md) | S | Stivali (1) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Ricerca dello status 1 | 1 | 1 |  | 0 |
 | Gemma Ricerca dello status I | 1 | 60 | Gioiello suiko ×3<br>Khezu: Fluido ×17 | 20.200 |
 
 ### Abilità combinate

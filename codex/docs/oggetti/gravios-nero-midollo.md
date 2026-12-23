@@ -11,9 +11,9 @@ Materiale **non comune** del [Gravios nero](../mostri/081-gravios-nero.md), il m
 ## A cosa serve
 
 - **Armi:** Fuoco I (tutte le classi, ×40)
-- **Armature:** [Set Gravios nero](../armature/set-gravios-nero.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×135 a pezzo)
+- **Armature:** [Set Gravios nero](../armature/set-gravios-nero.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
 - **Gemme:** [Gemma Allenato II](gemma-allenato-ii.md) ×14, [Gemma Guardia II](gemma-guardia-ii.md) ×14
-- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 7 ×959, [Miniera](../villaggio/miniera.md) livello 6 ×787 (totale della gilda)
+- **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 7 ×767, [Miniera](../villaggio/miniera.md) livello 6 ×630 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

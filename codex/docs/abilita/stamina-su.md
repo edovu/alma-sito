@@ -34,15 +34,16 @@
 | [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Guanti (1 → 2) |
 | [Set Seltas](../armature/set-seltas.md) | C | Elmo (1) |
 | [Set Qurupeco](../armature/set-qurupeco.md) | C | Guanti (1 → 2) |
-| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Cinta (1) |
+| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Cinta (1 → 2) |
 | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Torso (2) |
-| [Set Kirin](../armature/set-kirin.md) | C | Cinta (1) |
+| [Set Kirin](../armature/set-kirin.md) | C | Cinta (2) |
 | [Set Teostra](../armature/set-teostra.md) | B | Stivali (1 → 2) |
 | [Set Astalos](../armature/set-astalos.md) | B | Elmo (1 → 2) |
 | [Set Barioth](../armature/set-barioth.md) | B | Cinta (1 → 2) |
 | [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Torso (1 → 2) |
-| [Set Zinogre](../armature/set-zinogre.md) | B | Cinta (1) |
-| [Set Gravios](../armature/set-gravios.md) | B | Guanti (1) |
+| [Set Zinogre](../armature/set-zinogre.md) | B | Cinta (2) |
+| [Set Gravios](../armature/set-gravios.md) | B | Guanti (1 → 2) |
+| [Set Najarala](../armature/set-najarala.md) | B | Elmo (1) |
 | [Set Gravios nero](../armature/set-gravios-nero.md) | A | Torso (2) |
 | [Set Brachydios](../armature/set-brachydios.md) | A | Guanti (2) |
 | [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Stivali (1 → 2) |
@@ -53,13 +54,17 @@
 | [Set Akantor](../armature/set-akantor.md) | A | Elmo (2) |
 | [Set Lunastra](../armature/set-lunastra.md) | A | Guanti (1 → 2) |
 | [Set Ukanlos](../armature/set-ukanlos.md) | S | Stivali (2) |
+| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Cinta (1) |
 | [Set Alatreon](../armature/set-alatreon.md) | S | Torso (2) |
-| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Stivali (2) |
+| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Guanti (1), Stivali (2) |
+| [Set Nakarkos](../armature/set-nakarkos.md) | S | Torso (1) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma fusa Stamina su 2 | 2 | 1 |  | 0 |
+| Gemma fusa Stamina su 2 · Pazienza 1 | 2 | 1 |  | 0 |
 | Gemma Stamina su I | 1 | 120 | Gioiello akito ×3<br>Plesioth: Scaglia ×33<br>Plesioth: Pinna ×11 | 128.500 |
 | Gemma Stamina su II | 2 | 250 | Gioiello lapislazuli ×8<br>Kushala Daora ruggine: Piastra ×63<br>Akantor: Mascella ×21 | 1.188.500 |
 

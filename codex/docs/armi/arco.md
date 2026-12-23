@@ -1,6 +1,6 @@
 # Arco
 
-Arma a distanza. Più il mostro ha poca vita, più fa danni; schiva i contrattacchi e carica fiale di stato.
+Arma a distanza. Tre colpi sempre più forti; schiva i contrattacchi.
 
 ## Come si calcola il danno
 
@@ -10,19 +10,23 @@ Arma a distanza. Più il mostro ha poca vita, più fa danni; schiva i contrattac
 4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,2** più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
 5. **− difesa del mostro** (le armi Tuono e Antico ne ignorano una parte: la *Perforazione*), poi i bonus finali (stati, veleno, essenze di squadra…).
 
-**Esempio:** al livello 100 (attacco 115) con **Arco Osso VI** (attacco ×1,772), il primo colpo della combo (×1,15) vale 115 × 1,772 × 1,15 ≈ **234**, prima di critico e difesa del mostro.
+**Esempio:** al livello 100 (attacco 115) con **Arco Osso VI** (attacco ×1,772), il primo colpo della combo (×1,2) vale 115 × 1,772 × 1,2 ≈ **245**, prima di critico e difesa del mostro.
 
 Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
 ## Combo
 
-Più **forte quando il mostro ha poca vita**, e schiva i contrattacchi.
+Giro di **3 colpi** sempre più forti, e schiva i contrattacchi.
 
-- Danno da ×1,15 (mostro a vita piena) a ×2,5 (mostro quasi morto), in proporzione alla vita che gli manca.
+| Colpo | Danno |
+|---|---|
+| 1 | ×1,2 |
+| 2 | ×1,5 |
+| 3 – tiro potente | ×1,7 |
+
 - Finché usi l'Arco, 30% di probabilità di **schivare** il contrattacco. Dopo una schivata (anche con [Evasione](../abilita/evasione.md)) il colpo successivo fa **×1,3**.
-- A ogni colpo, 10% di probabilità di **caricare una fiala** per il colpo dopo: esplosione, paralisi, fatica, sonno o veleno.
-- **Critico**: carica sempre una fiala (se non ce n'è già una).
-- [Balistica](../abilita/balistica.md) alza il massimo; [Cartucciera](../abilita/cartucciera.md) +10%/+20% di danno.
+- Dalla 0.12 l'Arco non carica più fiale di status.
+- [Balistica](../abilita/balistica.md) +5% per livello; [Cartucciera](../abilita/cartucciera.md) +10%/+20% di danno.
 
 ## Armi
 
