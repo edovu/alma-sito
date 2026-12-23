@@ -524,7 +524,7 @@ Cosa si sblocca salendo di livello.
 | 30 | **Mercato:** [Cote](../oggetti/cote.md) |
 | 35 | **Spedizione:** [Deserto](../spedizioni/deserto.md)<br>**Box dai mostri della caccia:** [Box di gilda argento](../oggetti/box-di-gilda-argento.md)<br>**Fattoria:** [Insetto ercole](../oggetti/insetto-ercole.md)<br>**Miniera:** [Cristallo terra](../oggetti/cristallo-terra.md), [Novacristallo](../oggetti/novacristallo.md) |
 | 50 | **Mercato:** [Bomba botte](../oggetti/bomba-botte.md) |
-| 60 | **Spedizione:** [Giungla](../spedizioni/giungla.md)<br>**Fattoria:** [Dosbiscus](../oggetti/dosbiscus.md), [Granzucca](../oggetti/granzucca.md)<br>**Mercato:** [Gioiello suiko](../oggetti/gioiello-suiko.md)<br>**Gemme:**  fascia base, I fascia base<br>**Talismani:** [Amuleto del cacciatore](../talismani/index.md#talismani-base) (1 slot) |
+| 60 | **Spedizione:** [Giungla](../spedizioni/giungla.md)<br>**Fattoria:** [Dosbiscus](../oggetti/dosbiscus.md), [Granzucca](../oggetti/granzucca.md)<br>**Mercato:** [Gioiello suiko](../oggetti/gioiello-suiko.md)<br>**Gemme:** I fascia base,  fascia base<br>**Talismani:** [Amuleto del cacciatore](../talismani/index.md#talismani-base) (1 slot) |
 | 75 | **Miniera:** [Minerale di machalite](../oggetti/minerale-di-machalite.md) |
 | 90 | **Spedizione:** [Picchi innevati](../spedizioni/picchi-innevati.md)<br>**Box dai mostri della caccia:** [Box di gilda oro](../oggetti/box-di-gilda-oro.md)<br>**Fattoria:** [Mosca corno](../oggetti/mosca-corno.md)<br>**Miniera:** [Scaglia nera](../oggetti/scaglia-nera.md), [Cristallo puro](../oggetti/cristallo-puro.md) |
 | 100 | **Mercato:** [Pillola demoniaca](../oggetti/pillola-demoniaca.md), [Pillola armatura](../oggetti/pillola-armatura.md) |

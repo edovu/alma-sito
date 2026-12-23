@@ -1138,9 +1138,9 @@ for a in abil:
         p += ["", f"!!! warning \"Attenzione\"", f"    {a['malus'][0].upper()}{a['malus'][1:]}."]
     if a["id"] == 81:
         p += ["", "## Esempi e consigli", "",
-              "Il colpo vale **(1 + 0,35 × stamina consumata) × il valore dell'abilità** (dalla 0.12.1, come nella 0.11.5; nella 0.12 era 0,5; prima ×0,6 / 0,7 / 0,9):", "",
+              "Il colpo vale **(1 + 0,4 × stamina consumata) × il valore dell'abilità** (dalla 0.12.5; nella 0.12.1 era 0,35, nella 0.12 0,5; prima ×0,6 / 0,7 / 0,9):", "",
               table(["Stamina consumata", "Livello 1 (×0,8)", "Livello 2 (×0,9)", "Livello 3 (×1)"],
-                    [(st, *("×" + f"{(1 + 0.35 * st) * v:.2f}".rstrip("0").rstrip(".").replace(".", ",") for v in (0.8, 0.9, 1.0))) for st in (1, 3, 4, 5, 6)]), "",
+                    [(st, *("×" + f"{(1 + 0.4 * st) * v:.2f}".rstrip("0").rstrip(".").replace(".", ",") for v in (0.8, 0.9, 1.0))) for st in (1, 3, 4, 5, 6)]), "",
               "Con Tutto per tutto ogni attacco usa **tutta la stamina** (da 3 a 6), che torna piena al mostro successivo: si fa quindi **un solo colpo per mostro**, "
               "ed è sempre il **primo colpo della combo** dell'arma. Conviene un'arma con un primo colpo forte "
               "(vedi le [combo delle armi](../armi/index.md)):", "",
@@ -1151,7 +1151,7 @@ for a in abil:
               "- ×1,3: Tonfa, Corno;",
               "- ×1,2: Spada e scudo, Lancia (+30% se è il primo colpo sul mostro);",
               "- **Balestra leggera** ×1,1 (+0,1 per ogni stato sul mostro).", "",
-              "Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×1,08–1,35."]
+              "Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×1,12–1,4."]
     p += ["", "## Dove si trova", ""]
     trovato = False
     if ESS_SET.get(i):
@@ -1902,7 +1902,7 @@ s = ["# Villaggio", "",
      "e solo se qualcuno ha attaccato o fatto una ricerca negli ultimi 15 minuti. Se la pausa finisce di notte, il raid parte la mattina, dopo il primo mostro ucciso.", "",
      "- Il bottone **Difendi** dà un colpo a testa per raid: il danno è **1 ogni 25 livelli** (minimo 1, 20 al livello 500) più **3 per livello** del [Fabbro](fabbro.md) (dalla 0.12.2; prima 1 ogni 50 livelli più 1 per livello).",
      "- La vita del mostro è **5 volte** quella di base del [Capo](capo.md), **+10% ogni 2 livelli** del Capo; il raid dura **2 ore** (dalla 0.12; prima 1 ora più 20 minuti per livello delle Barriere, ogni 5-8 ore).",
-     "- La [Balista](balista.md) colpisce il mostro da sola appena compare e poi ogni 30 minuti (4 colpi). Il messaggio del raid resta nel canale, con il risultato, fino al raid successivo.",
+     "- La [Balista](balista.md) colpisce il mostro da sola appena compare e poi ogni 30 minuti (4 colpi). Il messaggio del raid si aggiorna da solo ogni 5 minuti con il tempo rimasto (dalla 0.12.5); a fine raid mostra la vita finale del mostro (0 se è stato abbattuto) e resta nel canale fino al raid successivo.",
      "- Il bottone **Segnala** (dalla 0.12.1, una volta per raid) chiama i cacciatori a difendere il villaggio.",
      "- Se il mostro non viene sconfitto in tempo: **15%** che se ne vada senza danni; altrimenti, se c'è un'[esca](esca.md) pronta, la distrugge; "
      "altrimenti un edificio a caso di livello 2 o più perde un livello."]

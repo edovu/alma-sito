@@ -2,6 +2,17 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.12.5
+
+### Abilità
+
+- **Essenza del Teostra**: ultimo colpo x**1,5 / 1,8 / 2,3** (era 1,25 / 1,5 / 2)
+- **Tutto per tutto**: danno x (1 + **0,4** x stamina usata) (era 0,35)
+
+### Raid al Villaggio
+
+- Il messaggio del raid si aggiorna da solo ogni **5 minuti** (tempo rimasto) e a fine raid mostra la **vita finale** (prima restava all'ultimo aggiornamento)
+
 ## Versione 0.12.4
 
 ### Miaosmith
