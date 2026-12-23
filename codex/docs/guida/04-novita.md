@@ -2,6 +2,13 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.12.4
+
+### Miaosmith
+
+- Nuovo set del Palico: **Ninja Tabi** (ai piedi, si indossano insieme a elmo e cotta): la spedizione notturna dura **6 ore** invece di 8
+- Si creano con Tarassaco prismatico, Minerale di meldspar e Insetto drago; sciogliendoli si ottiene la **Gemma del gatto Ninja Tabi**
+
 ## Versione 0.12.3
 
 ### Corno da caccia

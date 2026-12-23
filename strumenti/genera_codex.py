@@ -315,7 +315,7 @@ s = ["# Spedizioni", "",
      "",
      "## Come funziona", "",
      "- Il Palico si manda con `/spedizione` o dal bottone **Spedizione** della Bacheca, e sta via **20 minuti**.",
-     "- **Spedizione notturna** (dalla 0.12): il Palico sta via **8 ore** e il bottino si tira **5 volte** (6 col [Visore notturno](#miaosmith), dalla 0.12.2). Comoda per la notte o quando non giochi.",
+     "- **Spedizione notturna** (dalla 0.12): il Palico sta via **8 ore** e il bottino si tira **5 volte** (6 col [Visore notturno](#miaosmith), dalla 0.12.2; 6 ore invece di 8 con i [Ninja Tabi](#miaosmith), dalla 0.12.4). Comoda per la notte o quando non giochi.",
      "- **Un viaggio alla volta**: prima di ripartire va riscattato il bottino. Puoi richiamarlo durante il viaggio, ma il viaggio va perso.",
      "- Al ritorno il tuo nome compare nella **Cassetta delle lettere** sotto la Bacheca (dalla 0.12 ce n'è una copia anche in **alma-village**): **Riscatta** (lì o nel menu Spedizione) consegna il bottino.",
      "- Ogni oggetto del luogo si tira **a parte** con la sua probabilità: da un viaggio tornano più oggetti, in quantità variabili.",
@@ -337,7 +337,7 @@ s = ["# Spedizioni", "",
      "Dalla 0.12 la probabilità di box dei luoghi è il **25%** a viaggio (prima 5%, 4%, 3% o 2% secondo il luogo), e anche un "
      "[sacco abbandonato](../guida/01-come-si-gioca.md) può dare un box (15%).", ""]
 _CAT_SET = [("Arboricolo", "piante e insetti", 1601), ("Scavatore", "minerali", 1602), ("Gioielliere", "gioielli", 1603),
-            ("Razziatore", "Box di gilda", 1604), ("Velocista", None, 1605), ("Visore notturno", "notte", 1606)]
+            ("Razziatore", "Box di gilda", 1604), ("Velocista", None, 1605), ("Visore notturno", "notte", 1606), ("Ninja Tabi", "tabi", 1607)]
 _CAT_PEZZI = {  # dal codice del bot 0.12 (alma/miaosmith.py PIECES): set -> [(pezzo, {materiale: qta}, zenny)]
     "Arboricolo": [("Elmo", {1008: 60, 1009: 60, 1206: 30}, 60000), ("Cotta", {1007: 80, 1010: 80, 1206: 40}, 90000)],
     "Scavatore": [("Elmo", {1120: 60, 1121: 60, 1106: 30}, 60000), ("Cotta", {1122: 80, 1112: 80, 1106: 40}, 90000)],
@@ -346,24 +346,27 @@ _CAT_PEZZI = {  # dal codice del bot 0.12 (alma/miaosmith.py PIECES): set -> [(p
     "Velocista": [("Elmo", {1008: 40, 1120: 40, 1206: 20, 1406: 15, 1418: 2}, 60000),
                   ("Cotta", {1009: 50, 1121: 50, 1206: 25, 1407: 20, 1418: 3}, 90000)],
     "Visore notturno": [("Elmo", {1008: 60, 1112: 60, 1122: 30}, 60000)],  # 0.12.2: un solo pezzo
+    "Ninja Tabi": [("Piedi", {1007: 60, 1120: 60, 1206: 30}, 60000)],  # 0.12.4: un solo pezzo, ai piedi
 }
 _ONOME = {o["id"]: o["nome"] for o in oggetti}
 _cat = []
 for _n, _cosa, _g in _CAT_SET:
     for _pz, _mat, _z in _CAT_PEZZI[_n]:
-        _cat.append((_n if _cosa == "notte" else f"{_pz} {_n}",
-                     "spedizioni −5 minuti" if _cosa is None else "spedizioni notturne: bottino ×6 invece di ×5" if _cosa == "notte" else f"{_cosa} +150%",
+        _cat.append((_n if _cosa in ("notte", "tabi") else f"{_pz} {_n}",
+                     "spedizioni −5 minuti" if _cosa is None else "spedizioni notturne: bottino ×6 invece di ×5" if _cosa == "notte" else "spedizione notturna di 6 ore invece di 8" if _cosa == "tabi" else f"{_cosa} +150%",
                      "<br>".join(f"{olink(k, '../oggetti/', _ONOME.get(k, k))} ×{q}" for k, q in _mat.items()), num(_z), olink(_g, "../oggetti/", _ONOME.get(_g, _g))))
 s += ["## Miaosmith", "",
       "Dalla 0.12, nel menu **Spedizione** (o dal bottone **Miaosmith** della bacheca di alma-village), il Palico indossa un **elmo** e una **cotta**. "
-      "Ci sono **6 set** e ogni pezzo dà **1 punto** dell'abilità del suo set:", "",
+      "Dalla 0.12.4 c'è anche un terzo posto, i **piedi**, per i Ninja Tabi. Ci sono **7 set** e ogni pezzo dà **1 punto** dell'abilità del suo set:", "",
       "- **Arboricolo**, **Scavatore**, **Gioielliere**, **Razziatore**: per ogni punto, i ritrovamenti del loro tipo pesano **+150%**. "
       "La probabilità totale del luogo resta la stessa: gli altri ritrovamenti diventano un po' meno probabili.",
       "- **Velocista**: ogni punto toglie **5 minuti** alla spedizione (mai sotto i 5 minuti).",
       "- **Visore notturno** (dalla 0.12.2): un set di **un solo pezzo**, l'elmo. Le spedizioni notturne tirano il bottino **6 volte** invece di 5; "
-      "è **+1 al massimo**, anche aggiungendo la sua gemma del gatto.", "",
+      "è **+1 al massimo**, anche aggiungendo la sua gemma del gatto.",
+      "- **Ninja Tabi** (dalla 0.12.4): un set di **un solo pezzo**, ai **piedi**, che si indossa insieme a elmo e cotta (anche col Visore notturno). "
+      "La spedizione notturna dura **6 ore** invece di 8; vale **una volta sola**, anche aggiungendo la sua gemma del gatto.", "",
       "Ogni pezzo ha **2 slot** per le **gemme del gatto**: ogni gemma vale 1 punto della sua abilità, ma dalle gemme il Palico prende **al massimo 1 punto** per abilità. "
-      "Una gemma del gatto si ottiene **sciogliendo** un pezzo (8 materiali rari di 3 mostri tra l'1 e il 30, per il Visore notturno dei mostri 31-33, e 20.000 zenny); le gemme incastonate tornano nell'inventario. "
+      "Una gemma del gatto si ottiene **sciogliendo** un pezzo (8 materiali rari di 3 mostri tra l'1 e il 30, per il Visore notturno dei mostri 31-33, per i Ninja Tabi dei mostri 34-36, e 20.000 zenny); le gemme incastonate tornano nell'inventario. "
       "Un solo esemplare per pezzo.", "",
       table(["Pezzo", "Effetto (per punto)", "Materiali", "Zenny", "Sciolto dà"], _cat)]
 write("spedizioni/index.md", "\n".join(s))
@@ -722,6 +725,7 @@ COMBO = {
 - L'ordine delle note non conta.
 - Le melodie **non si sommano**: per ogni tipo (attacco, affinità, difesa, stamina) resta la più forte fino alla fine del mostro; tipi diversi convivono.
 - **Recupero stamina** (gialla): funziona come [Ripresa](../abilita/ripresa.md), mai oltre la stamina massima né oltre 6; vale in caccia e nella Guild War.
+- Sotto la vita del mostro la riga **Buff** mostra le melodie attive, per esempio `Buff: Atk +20% · Aff +20% · Sta +10%` (Sta = probabilità di recuperare 1 stamina a ogni attacco).
 - **Nota viola** 🟣: esce solo dopo il primo recital (colpi 4 e 5 e cicli successivi), con il 10% di probabilità. Quando esce dà **+10 a tutte le melodie attive** della squadra (anche il recupero stamina: dal 10% al 20%). Nella melodia non conta: viola e rossa valgono come una rossa sola.
 - **Critico**: manda il mostro KO (con la soglia di tolleranza, vedi [stati](../guida/03-stati-e-danni.md)).
 - [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) +10 a ogni melodia (dalla 0.12.1); con [Maestro del Ko](../abilita/maestro-del-ko.md) anche il recital manda il mostro KO.
@@ -1656,7 +1660,8 @@ for g in gemme:
     write(f"oggetti/{GSLUG[g['id']]}.md", "\n".join(p))
 _GATTO = {1601: ("Arboricolo", "piante e insetti +150% di peso"), 1602: ("Scavatore", "minerali +150% di peso"),
           1603: ("Gioielliere", "gioielli +150% di peso"), 1604: ("Razziatore", "Box di gilda +150% di peso"),
-          1605: ("Velocista", "spedizioni −5 minuti"), 1606: ("Visore notturno", "spedizioni notturne: bottino ×6 invece di ×5, al massimo +1")}
+          1605: ("Velocista", "spedizioni −5 minuti"), 1606: ("Visore notturno", "spedizioni notturne: bottino ×6 invece di ×5, al massimo +1"),
+          1607: ("Ninja Tabi", "spedizione notturna di 6 ore invece di 8, una volta sola")}
 for _i, (_set, _eff) in _GATTO.items():
     if _i not in OSLUG:
         continue
@@ -1665,6 +1670,7 @@ for _i, (_set, _eff) in _GATTO.items():
         f"Gemma del gatto (dalla 0.12): **1 punto** dell'abilità del Palico **{_set}** ({_eff}).", "",
         "## Dove si ottiene", "",
         (f"- **Sciogliendo** il {_set} (elmo) al [Miaosmith](../spedizioni/index.md#miaosmith): 8 materiali rari dei mostri 31, 32 e 33 e 20.000 zenny (dalla 0.12.2)." if _i == 1606 else
+         f"- **Sciogliendo** i {_set} (piedi) al [Miaosmith](../spedizioni/index.md#miaosmith): 8 materiali rari dei mostri 34, 35 e 36 e 20.000 zenny (dalla 0.12.4)." if _i == 1607 else
          f"- **Sciogliendo** l'elmo o la cotta {_set} al [Miaosmith](../spedizioni/index.md#miaosmith): 8 materiali rari di 3 mostri tra l'1 e il 30 e 20.000 zenny."), "",
         "## A cosa serve", "",
         "- Si incastona in uno dei **2 slot** dei pezzi del Palico (Miaosmith). Dalle gemme il Palico prende al massimo **1 punto** per abilità.", "",
