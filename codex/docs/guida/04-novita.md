@@ -2,6 +2,13 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.12.6
+
+### Log
+
+- Ogni attacco nel log ha una riga 🎲 col **calcolo del danno**: attacco e arma, ogni moltiplicatore di arma e abilità, ogni tiro a probabilità (✅ riuscito / ❌ fallito, con la %), il critico (tiro e affinità), la difesa del mostro, veleno e sanguinamento, i bonus dell'attacco (Teostra, Tutto per tutto, Colpo doppio, consumabili, Taverna) e il danno finale
+- Anche gli attacchi della **Guild War** vanno nel log, con lo stesso calcolo
+
 ## Versione 0.12.5
 
 ### Abilità
