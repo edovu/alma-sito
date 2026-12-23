@@ -10,7 +10,7 @@ Arma da taglio. Perfora la difesa del mostro e ne riduce i colpi; il critico avv
 4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,2** più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
 5. **− difesa del mostro** (le armi Tuono e Antico ne ignorano una parte: la *Perforazione*), poi i bonus finali (stati, veleno, essenze di squadra…).
 
-**Esempio:** al livello 100 (attacco 115) con **Lancia Osso VI** (attacco ×1,772), il primo colpo della combo (×1,4) vale 115 × 1,772 × 1,4 ≈ **285**, prima di critico e difesa del mostro.
+**Esempio:** al livello 100 (attacco 115) con **Lancia Osso VI** (attacco ×1,772), il primo colpo della combo (×1,2) vale 115 × 1,772 × 1,2 ≈ **245**, prima di critico e difesa del mostro.
 
 Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
@@ -20,15 +20,16 @@ Giro di **6 colpi** che passano la difesa del mostro.
 
 | Colpo | Danno | Difesa del mostro |
 |---|---|---|
-| 1 | ×1,4 | conta al 20% |
-| 2 | ×1,4 | conta al 70% |
-| 3 – carica potenziata | ×2,0 | conta al 70% |
-| 4, 5 | ×1,4 | conta al 70% |
-| 6 | ×2,0 | conta al 70% |
+| 1 | ×1,2 | conta al 20% |
+| 2 | ×1,2 | conta al 70% |
+| 3 – carica potenziata | ×1,6 | conta al 70% |
+| 4, 5 | ×1,2 | conta al 70% |
+| 6 | ×1,6 | conta al 70% |
 
 - **Sorpresa**: il primo colpo in assoluto che il mostro riceve fa +30% di danno (non cambia la difesa).
 - **Critico**: ignora un altro **20%** della difesa che resta e **avvelena** (dalla 0.12; prima 30% senza veleno).
 - La difesa del mostro non scende mai sotto zero: con [Attacco perforante](../abilita/attacco-perforante.md) al livello 3 o più (−20 punti sulla quota che conta) il 1° colpo può ignorarla del tutto.
+- Dalla 0.12.1 i colpi valgono ×1,2 / ×1,2 / ×1,6 (prima ×1,4 / ×1,4 / ×2).
 - Finché usi la Lancia, i contrattacchi del mostro fanno il 7% di danni in meno.
 
 ## Armi

@@ -10,7 +10,7 @@ Arma a distanza. Tre colpi sempre più forti; schiva i contrattacchi.
 4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,2** più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
 5. **− difesa del mostro** (le armi Tuono e Antico ne ignorano una parte: la *Perforazione*), poi i bonus finali (stati, veleno, essenze di squadra…).
 
-**Esempio:** al livello 100 (attacco 115) con **Arco Osso VI** (attacco ×1,772), il primo colpo della combo (×1,2) vale 115 × 1,772 × 1,2 ≈ **245**, prima di critico e difesa del mostro.
+**Esempio:** al livello 100 (attacco 115) con **Arco Osso VI** (attacco ×1,772), il primo colpo della combo (×1,5) vale 115 × 1,772 × 1,5 ≈ **306**, prima di critico e difesa del mostro.
 
 Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
@@ -20,9 +20,9 @@ Giro di **3 colpi** sempre più forti, e schiva i contrattacchi.
 
 | Colpo | Danno |
 |---|---|
-| 1 | ×1,2 |
-| 2 | ×1,5 |
-| 3 – tiro potente | ×1,7 |
+| 1 | ×1,5 |
+| 2 | ×1,7 |
+| 3 – tiro potente | ×2,0 |
 
 - Finché usi l'Arco, 30% di probabilità di **schivare** il contrattacco. Dopo una schivata (anche con [Evasione](../abilita/evasione.md)) il colpo successivo fa **×1,3**.
 - Dalla 0.12 l'Arco non carica più fiale di status.

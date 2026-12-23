@@ -10,7 +10,7 @@ Arma da taglio. Colpi lenti e potenti: le cariche crescono, e i critici fanno ar
 4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,2** più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
 5. **− difesa del mostro** (le armi Tuono e Antico ne ignorano una parte: la *Perforazione*), poi i bonus finali (stati, veleno, essenze di squadra…).
 
-**Esempio:** al livello 100 (attacco 115) con **Spadone Osso VI** (attacco ×1,772), il primo colpo della combo (×1,3) vale 115 × 1,772 × 1,3 ≈ **265**, prima di critico e difesa del mostro.
+**Esempio:** al livello 100 (attacco 115) con **Spadone Osso VI** (attacco ×1,772), il primo colpo della combo (×1,6) vale 115 × 1,772 × 1,6 ≈ **326**, prima di critico e difesa del mostro.
 
 Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
@@ -20,14 +20,15 @@ Lo Spadone carica i colpi: **carica 1 → 2 → 3**, poi si ricomincia.
 
 | Colpo | Danno |
 |---|---|
-| Carica 1 | ×1,3 |
-| Carica 2 | ×1,6 |
+| Carica 1 | ×1,6 |
+| Carica 2 | ×1,8 |
 | Carica 3 | ×2,0 |
 | Supercarica | ×2,5 (non può essere critico) |
 
 - **Critico sulla carica 1 o 2**: il prossimo colpo è subito una carica 3.
 - **Critico sulla carica 3**: il prossimo colpo è una **supercarica**, poi si torna alla carica 1.
 - Senza critici il giro è sempre 1 → 2 → 3.
+- Dalla 0.12.1 le cariche 1 e 2 valgono ×1,6 e ×1,8 (prima ×1,3 e ×1,6).
 - [Carica su](../abilita/carica-su.md) fa ×1,1 su ogni carica; [Concentrazione](../abilita/concentrazione.md) +5%/+15% di danno (dalla 0.12; prima affinità).
 
 ## Armi

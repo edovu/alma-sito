@@ -19,8 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | danni ×1,1 se il mostro ha la difesa ridotta |
-| 2 | danni ×1,15 se il mostro ha la difesa ridotta |
+| 1 | danni ×1,1 se il mostro ha un debuff della difesa (Fatica o Ryuki); non per la difesa ignorata da Lancia o armi Tuono / Antico |
+| 2 | danni ×1,15 se il mostro ha un debuff della difesa (Fatica o Ryuki); non per la difesa ignorata da Lancia o armi Tuono / Antico |
 
 ## Dove si trova
 

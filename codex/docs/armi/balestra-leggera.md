@@ -10,13 +10,13 @@ Arma a distanza. Proiettili con stati a caso; più stati ha il mostro, più fa d
 4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,2** più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
 5. **− difesa del mostro** (le armi Tuono e Antico ne ignorano una parte: la *Perforazione*), poi i bonus finali (stati, veleno, essenze di squadra…).
 
-**Esempio:** al livello 100 (attacco 115) con **Balestra leggera Osso VI** (attacco ×1,772), il primo colpo della combo (×1,2) vale 115 × 1,772 × 1,2 ≈ **245**, prima di critico e difesa del mostro.
+**Esempio:** al livello 100 (attacco 115) con **Balestra leggera Osso VI** (attacco ×1,772), il primo colpo della combo (×1,1) vale 115 × 1,772 × 1,1 ≈ **224**, prima di critico e difesa del mostro.
 
 Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
 ## Combo
 
-Ogni colpo vale **×1,2**, più **+0,1 per ogni stato** attivo sul mostro.
+Ogni colpo vale **×1,1** (dalla 0.12.1; prima ×1,2), più **+0,1 per ogni stato** attivo sul mostro.
 
 - A ogni attacco, 50% di probabilità di un **proiettile speciale** a caso tra paralisi, sonno, fatica, sanguinamento, veleno ed esplosione.
 - **Critico**: applica **2 stati** a caso.

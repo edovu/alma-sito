@@ -10,7 +10,7 @@ Arma contundente. Combo di colpi sempre più forti che mandano il mostro KO.
 4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,2** più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
 5. **− difesa del mostro** (le armi Tuono e Antico ne ignorano una parte: la *Perforazione*), poi i bonus finali (stati, veleno, essenze di squadra…).
 
-**Esempio:** al livello 100 (attacco 115) con **Martello Osso VI** (attacco ×1,772), il primo colpo della combo (×1,4) vale 115 × 1,772 × 1,4 ≈ **285**, prima di critico e difesa del mostro.
+**Esempio:** al livello 100 (attacco 115) con **Martello Osso VI** (attacco ×1,772), il primo colpo della combo (×1,5) vale 115 × 1,772 × 1,5 ≈ **306**, prima di critico e difesa del mostro.
 
 Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
@@ -20,8 +20,8 @@ Giro di **3 colpi** che mandano il mostro **KO**.
 
 | Colpo | Danno | KO |
 |---|---|---|
-| 1 | ×1,4 | 15% di probabilità; se va a segno, +1 minuto prima della fuga |
-| 2 | ×1,4 | 15% di probabilità; se va a segno, +1 minuto prima della fuga |
+| 1 | ×1,5 | 15% di probabilità; se va a segno, +1 minuto prima della fuga |
+| 2 | ×1,5 | 15% di probabilità; se va a segno, +1 minuto prima della fuga |
 | 3 | ×2,0 | sempre |
 
 - **Critico**: manda il mostro KO.

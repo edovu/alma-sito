@@ -21,11 +21,11 @@ Giro di **3 colpi** sempre più forti, con gli **oli**.
 | Colpo | Danno |
 |---|---|
 | 1 | ×1,2 |
-| 2 | ×1,5 |
-| 3 | ×1,7 |
+| 2 | ×1,2 |
+| 3 | ×1,4 |
 
 - A ogni colpo 1 del giro la Spada e scudo prende un **olio nuovo** a caso (più probabile quello delle abilità *Attacco paralisi/veleno/fatica/sonno*) (diverso dal precedente) tra **fatica, paralisi, sonno, esplosione e veleno**, e **ogni colpo** prova ad applicarlo (vedi [stati](../guida/03-stati-e-danni.md)).
-- **Critico**: vale ×1,5 di base invece di ×1,2 e applica anche un **secondo olio** a caso.
+- **Critico**: vale ×1,45 di base invece di ×1,2 (dalla 0.12.1; prima ×1,5) e applica anche un **secondo olio** a caso.
 
 ## Armi
 

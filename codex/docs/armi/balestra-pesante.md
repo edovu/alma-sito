@@ -10,13 +10,13 @@ Arma a distanza. Ogni tre colpi uno è potenziato e fa sanguinare il mostro.
 4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,2** più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
 5. **− difesa del mostro** (le armi Tuono e Antico ne ignorano una parte: la *Perforazione*), poi i bonus finali (stati, veleno, essenze di squadra…).
 
-**Esempio:** al livello 100 (attacco 115) con **Balestra pesante Osso VI** (attacco ×1,772), il primo colpo della combo (×1,15) vale 115 × 1,772 × 1,15 ≈ **234**, prima di critico e difesa del mostro.
+**Esempio:** al livello 100 (attacco 115) con **Balestra pesante Osso VI** (attacco ×1,772), il primo colpo della combo (×1,5) vale 115 × 1,772 × 1,5 ≈ **306**, prima di critico e difesa del mostro.
 
 Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
 ## Combo
 
-Ogni colpo vale **×1,15**; giro di **3 colpi**, uno dei quali (a caso) è un **colpo potenziato** (dalla 0.12).
+Ogni colpo vale **×1,5** (dalla 0.12.1; prima ×1,15); giro di **3 colpi**, uno dei quali (a caso) è un **colpo potenziato** (dalla 0.12).
 
 - **Colpo potenziato**: da ×1,1 a ×1,5 in più (a caso) e **3 stack di sanguinamento**.
 - **Critico**: della difesa del mostro conta solo il **60%**.

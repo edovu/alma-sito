@@ -10,13 +10,13 @@ Arma da taglio. Danno alto a ogni colpo: tre colpi raccolgono gli estratti, tre 
 4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,2** più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
 5. **− difesa del mostro** (le armi Tuono e Antico ne ignorano una parte: la *Perforazione*), poi i bonus finali (stati, veleno, essenze di squadra…).
 
-**Esempio:** al livello 100 (attacco 115) con **Falcione Osso VI** (attacco ×1,772), il primo colpo della combo (×1,6) vale 115 × 1,772 × 1,6 ≈ **326**, prima di critico e difesa del mostro.
+**Esempio:** al livello 100 (attacco 115) con **Falcione Osso VI** (attacco ×1,772), il primo colpo della combo (×1,5) vale 115 × 1,772 × 1,5 ≈ **306**, prima di critico e difesa del mostro.
 
 Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
 ## Combo
 
-Giro di **6 colpi**, ognuno **×1,6**: i primi 3 raccolgono gli **estratti**, gli ultimi 3 li sfruttano (dalla 0.12).
+Giro di **6 colpi**, ognuno **×1,5** (dalla 0.12.1; prima ×1,6): i primi 3 raccolgono gli **estratti**, gli ultimi 3 li sfruttano (dalla 0.12).
 
 - Colpi 1-3: ogni colpo prende un estratto che **non hai ancora** (al colpo 1 si ricomincia da zero), quindi dopo 3 colpi li hai tutti e tre.
 - Colpi 4-6: gli estratti valgono:

@@ -19,11 +19,11 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | Gli attacchi che ignorano la difesa (Lancia) e quelli che abbassano le difese del nemico (Fatica e Ryuki, inflitti da te) sono più forti di 5% |
-| 2 | Gli attacchi che ignorano la difesa (Lancia) e quelli che abbassano le difese del nemico (Fatica e Ryuki, inflitti da te) sono più forti di 10% |
-| 3 | Gli attacchi che ignorano la difesa (Lancia) e quelli che abbassano le difese del nemico (Fatica e Ryuki, inflitti da te) sono più forti di 20% |
-| 4 *(con essenza)* | Gli attacchi che ignorano la difesa (Lancia) e quelli che abbassano le difese del nemico (Fatica e Ryuki, inflitti da te) sono più forti di 25% |
-| 5 *(con essenza)* | Gli attacchi che ignorano la difesa (Lancia) e quelli che abbassano le difese del nemico (Fatica e Ryuki, inflitti da te) sono più forti di 30% |
+| 1 | Gli attacchi che ignorano la difesa (Lancia e armi Tuono / Antico) sono più forti di 5% |
+| 2 | Gli attacchi che ignorano la difesa (Lancia e armi Tuono / Antico) sono più forti di 10% |
+| 3 | Gli attacchi che ignorano la difesa (Lancia e armi Tuono / Antico) sono più forti di 20% |
+| 4 *(con essenza)* | Gli attacchi che ignorano la difesa (Lancia e armi Tuono / Antico) sono più forti di 25% |
+| 5 *(con essenza)* | Gli attacchi che ignorano la difesa (Lancia e armi Tuono / Antico) sono più forti di 30% |
 
 ## Dove si trova
 

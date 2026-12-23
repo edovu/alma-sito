@@ -17,7 +17,21 @@ Le note delle ultime versioni del bot, dalla più recente.
 ### Abilità
 
 - **Conversione critica**: senza critici non scattano più nemmeno gli effetti del critico delle armi (KO, cariche, oli, status...)
-- **Tutto per tutto**: danno x (1 + **0,4** x stamina usata), prima 0,5
+- **Tutto per tutto**: danno x (1 + **0,35** x stamina usata), come prima della stamina a 6 (era 0,5)
+- **Indebolito**: solo se il mostro ha un debuff della difesa (**Fatica** o **Ryuki**)
+- **Attacco perforante**: solo sui colpi che ignorano la difesa (**Lancia** e armi **Tuono**)
+
+### Armi
+
+- **Spada e scudo**: x1,2 / 1,2 / 1,4 (era 1,2 / 1,5 / 1,7), critico x1,45 (era 1,5)
+- **Lancia**: x1,2 / 1,2 / 1,6 (era 1,4 / 1,4 / 2)
+- **Tonfa**: x1,3 (era 1,4) · **Falcione**: x1,5 (era 1,6)
+- **Lancia-fucile**: x1,5 (era 1,3) · **Balestra leggera**: x1,1 (era 1,2)
+- **Martello**: x1,5 / 1,5 / 2 (era 1,4 / 1,4 / 2)
+- **Lama caricata**: x1,4 (era 1,3), scarica x2,8 (era 2,6)
+- **Spadone**: cariche x1,6 / 1,8 / 2 / 2,5 (era 1,3 / 1,6 / 2 / 2,5)
+- **Balestra pesante**: x1,5 (era 1,15)
+- **Arco**: x1,5 / 1,7 / 2 (era 1,2 / 1,5 / 1,7)
 
 ### Box di gilda
 
