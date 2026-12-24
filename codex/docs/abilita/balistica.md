@@ -19,8 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | Balestra pesante: il colpo potenziato arriva fino a ×(1,5 + 0,1·1); Arco: danni +5%·1 |
-| 2 | Balestra pesante: il colpo potenziato arriva fino a ×(1,5 + 0,1·2); Arco: danni +5%·2 |
+| 1 | Balestra pesante: gli altri 2 colpi del giro sono potenziati più spesso (58,3% al livello 1, 67,7% al 2; senza 41,2%); Arco: danni +5%·1 |
+| 2 | Balestra pesante: gli altri 2 colpi del giro sono potenziati più spesso (58,3% al livello 1, 67,7% al 2; senza 41,2%); Arco: danni +5%·2 |
 
 ## Dove si trova
 

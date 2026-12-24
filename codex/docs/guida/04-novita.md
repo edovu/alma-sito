@@ -4,6 +4,12 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 ## Versione 0.12.6
 
+### Balestra pesante
+
+- Resta il **colpo potenziato** garantito ogni 3 colpi (x1,1 – 1,5 e 3 stack di sanguinamento); ora anche gli **altri 2 colpi** del ciclo possono essere potenziati: **41%**
+- **Balistica** non alza più il massimo del colpo potenziato (resta x1,5) ma la probabilità: **58%** con Balistica 1, **68%** con Balistica 2
+- Con **Tutto per tutto** il colpo potenziato c'è solo con **Balistica**
+
 ### Log
 
 - Ogni attacco nel log ha una riga 🎲 col **calcolo del danno**: attacco e arma, ogni moltiplicatore di arma e abilità, ogni tiro a probabilità (✅ riuscito / ❌ fallito, con la %), il critico (tiro e affinità), la difesa del mostro, veleno e sanguinamento, i bonus dell'attacco (Teostra, Tutto per tutto, Colpo doppio, consumabili, Taverna) e il danno finale

@@ -39,7 +39,7 @@ Con Tutto per tutto ogni attacco usa **tutta la stamina** (da 3 a 6), che torna 
 
 - **Spadone** ×1,6 (carica 1);
 - **Spada lunga** ×1,54;
-- ×1,5: Doppie lame, Martello, Falcione, Lancia-fucile, Balestra pesante (senza colpo potenziato), Arco;
+- ×1,5: Doppie lame, Martello, Falcione, Lancia-fucile, Balestra pesante (colpo potenziato solo con Balistica), Arco;
 - ×1,4: Lama caricata, Spadascia;
 - ×1,3: Tonfa, Corno;
 - ×1,2: Spada e scudo, Lancia (+30% se è il primo colpo sul mostro);

@@ -803,9 +803,18 @@ COMBO = {
  13: """Ogni colpo vale **×1,5** (dalla 0.12.1; prima ×1,15); giro di **3 colpi**, uno dei quali (a caso) è un **colpo potenziato** (dalla 0.12).
 
 - **Colpo potenziato**: da ×1,1 a ×1,5 in più (a caso) e **3 stack di sanguinamento**.
+- Dalla 0.12.6 anche **gli altri 2 colpi** del giro possono essere potenziati:
+
+| [Balistica](../abilita/balistica.md) | Probabilità per ciascuno degli altri 2 colpi | Colpi potenziati per giro, in media |
+|---|---|---|
+| no | 41,2% | 1,82 |
+| livello 1 | 58,3% | 2,17 |
+| livello 2 | 67,7% | 2,35 |
+
+- Il colpo potenziato vale sempre da ×1,1 a ×1,5: dalla 0.12.6 Balistica non ne alza più il massimo.
 - **Critico**: della difesa del mostro conta solo il **60%**.
-- [Balistica](../abilita/balistica.md) alza il massimo del colpo potenziato (+0,1 per livello); [Artiglieria](../abilita/artiglieria.md) e [Cartucciera](../abilita/cartucciera.md) aumentano il danno.
-- Con [Tutto per tutto](../abilita/tutto-per-tutto.md) niente colpo potenziato.""",
+- [Artiglieria](../abilita/artiglieria.md) e [Cartucciera](../abilita/cartucciera.md) aumentano il danno; [Sovraccarico](../abilita/sovraccarico.md) dà Balistica 1 (livello 1) o 2 (livelli 2-3).
+- Con [Tutto per tutto](../abilita/tutto-per-tutto.md) il colpo potenziato c'è solo con Balistica (dalla 0.12.6; prima mai).""",
  14: """Giro di **3 colpi** sempre più forti, e schiva i contrattacchi.
 
 | Colpo | Danno |
@@ -1146,7 +1155,7 @@ for a in abil:
               "(vedi le [combo delle armi](../armi/index.md)):", "",
               "- **Spadone** ×1,6 (carica 1);",
               "- **Spada lunga** ×1,54;",
-              "- ×1,5: Doppie lame, Martello, Falcione, Lancia-fucile, Balestra pesante (senza colpo potenziato), Arco;",
+              "- ×1,5: Doppie lame, Martello, Falcione, Lancia-fucile, Balestra pesante (colpo potenziato solo con Balistica), Arco;",
               "- ×1,4: Lama caricata, Spadascia;",
               "- ×1,3: Tonfa, Corno;",
               "- ×1,2: Spada e scudo, Lancia (+30% se è il primo colpo sul mostro);",
