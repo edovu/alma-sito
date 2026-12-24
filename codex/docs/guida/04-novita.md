@@ -2,43 +2,30 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
-## Versione 0.12.7
+## Versione 0.12.5
 
 ### Balestra pesante
 
 - Danno base x**1,3** (era 1,5)
+- Resta il **colpo potenziato** garantito ogni 3 colpi (x1,1 – 1,5 e 3 stack di sanguinamento); ora anche gli **altri 2 colpi** del ciclo possono essere potenziati: **33%** senza Balistica, **50%** con Balistica 1, **60%** con Balistica 2
+- **Balistica** non alza più il massimo del colpo potenziato (resta x1,5), ma la probabilità qui sopra
+- Con **Tutto per tutto** il colpo potenziato c'è solo con **Balistica**
 
 ### Abilità
 
+- **Tutto per tutto**: nuova formula, danno x (**valore x stamina usata**) con valore **0,25 / 0,3 / 0,4** (era x (1 + 0,35 x stamina) x 0,8 / 0,9 / 1)
+- **Essenza del Teostra**: ultimo colpo x**1,5 / 1,7 / 2** (era 1,25 / 1,5 / 2)
 - **Artiglieria**: Balestra pesante x**1,1 / 1,15 / 1,25** (era 1,2 / 1,4 / 1,7); spari della Lancia-fucile x**1,2 / 1,3 / 1,5** (era 1,2 / 1,4 / 1,7)
-- **Essenza del Teostra**: ultimo colpo x**1,5 / 1,7 / 2** (era 1,5 / 1,8 / 2,3)
-- **Tutto per tutto**: nuova formula, danno x (**valore x stamina usata**) con valore **0,25 / 0,3 / 0,4** (era x (1 + 0,4 x stamina) x 0,8 / 0,9 / 1)
-- **Balistica** (Balestra pesante): probabilità che gli altri 2 colpi del ciclo siano potenziati **33%** senza Balistica, **50%** con Balistica 1, **60%** con Balistica 2 (era 41% / 58% / 68%)
 - **Compensazione**: danno base x**1,6** (era 1,5)
 
-## Versione 0.12.6
+### Raid al Villaggio
 
-### Balestra pesante
-
-- Resta il **colpo potenziato** garantito ogni 3 colpi (x1,1 – 1,5 e 3 stack di sanguinamento); ora anche gli **altri 2 colpi** del ciclo possono essere potenziati: **41%**
-- **Balistica** non alza più il massimo del colpo potenziato (resta x1,5) ma la probabilità: **58%** con Balistica 1, **68%** con Balistica 2
-- Con **Tutto per tutto** il colpo potenziato c'è solo con **Balistica**
+- Il messaggio del raid si aggiorna da solo ogni **5 minuti** (tempo rimasto) e a fine raid mostra la **vita finale** (prima restava all'ultimo aggiornamento)
 
 ### Log
 
 - Ogni attacco nel log ha una riga 🎲 col **calcolo del danno**: attacco e arma, ogni moltiplicatore di arma e abilità, ogni tiro a probabilità (✅ riuscito / ❌ fallito, con la %), il critico (tiro e affinità), la difesa del mostro, veleno e sanguinamento, i bonus dell'attacco (Teostra, Tutto per tutto, Colpo doppio, consumabili, Taverna) e il danno finale
 - Anche gli attacchi della **Guild War** vanno nel log, con lo stesso calcolo
-
-## Versione 0.12.5
-
-### Abilità
-
-- **Essenza del Teostra**: ultimo colpo x**1,5 / 1,8 / 2,3** (era 1,25 / 1,5 / 2)
-- **Tutto per tutto**: danno x (1 + **0,4** x stamina usata) (era 0,35)
-
-### Raid al Villaggio
-
-- Il messaggio del raid si aggiorna da solo ogni **5 minuti** (tempo rimasto) e a fine raid mostra la **vita finale** (prima restava all'ultimo aggiornamento)
 
 ## Versione 0.12.4
 

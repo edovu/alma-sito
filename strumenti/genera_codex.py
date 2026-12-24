@@ -800,10 +800,10 @@ COMBO = {
 - A ogni attacco, 50% di probabilità di un **proiettile speciale** a caso tra paralisi, sonno, fatica, sanguinamento, veleno ed esplosione.
 - **Critico**: applica **2 stati** a caso.
 - [Cartucciera](../abilita/cartucciera.md) +10%/+20% di probabilità del proiettile.""",
- 13: """Ogni colpo vale **×1,3** (dalla 0.12.7; nella 0.12.1 ×1,5, prima ×1,15); giro di **3 colpi**, uno dei quali (a caso) è un **colpo potenziato** (dalla 0.12).
+ 13: """Ogni colpo vale **×1,3** (dalla 0.12.5; nella 0.12.1 ×1,5, prima ×1,15); giro di **3 colpi**, uno dei quali (a caso) è un **colpo potenziato** (dalla 0.12).
 
 - **Colpo potenziato**: da ×1,1 a ×1,5 in più (a caso) e **3 stack di sanguinamento**.
-- Dalla 0.12.6 anche **gli altri 2 colpi** del giro possono essere potenziati (probabilità della 0.12.7):
+- Dalla 0.12.5 anche **gli altri 2 colpi** del giro possono essere potenziati:
 
 | [Balistica](../abilita/balistica.md) | Probabilità per ciascuno degli altri 2 colpi | Colpi potenziati per giro, in media |
 |---|---|---|
@@ -811,10 +811,10 @@ COMBO = {
 | livello 1 | 50% | 2 |
 | livello 2 | 60% | 2,2 |
 
-- Il colpo potenziato vale sempre da ×1,1 a ×1,5: dalla 0.12.6 Balistica non ne alza più il massimo.
+- Il colpo potenziato vale sempre da ×1,1 a ×1,5: dalla 0.12.5 Balistica non ne alza più il massimo.
 - **Critico**: della difesa del mostro conta solo il **60%**.
 - [Artiglieria](../abilita/artiglieria.md) e [Cartucciera](../abilita/cartucciera.md) aumentano il danno; [Sovraccarico](../abilita/sovraccarico.md) dà Balistica 1 (livello 1) o 2 (livelli 2-3).
-- Con [Tutto per tutto](../abilita/tutto-per-tutto.md) il colpo potenziato c'è solo con Balistica (dalla 0.12.6; prima mai).""",
+- Con [Tutto per tutto](../abilita/tutto-per-tutto.md) il colpo potenziato c'è solo con Balistica (dalla 0.12.5; prima mai).""",
  14: """Giro di **3 colpi** sempre più forti, e schiva i contrattacchi.
 
 | Colpo | Danno |
@@ -1147,7 +1147,7 @@ for a in abil:
         p += ["", f"!!! warning \"Attenzione\"", f"    {a['malus'][0].upper()}{a['malus'][1:]}."]
     if a["id"] == 81:
         p += ["", "## Esempi e consigli", "",
-              "Dalla 0.12.7 il colpo vale **valore dell'abilità × stamina consumata**: 0,25 / 0,3 / 0,4 per ogni punto di stamina "
+              "Dalla 0.12.5 il colpo vale **valore dell'abilità × stamina consumata**: 0,25 / 0,3 / 0,4 per ogni punto di stamina "
               "(prima (1 + 0,35 × stamina) × 0,8 / 0,9 / 1). Non c'è un minimo: con poca stamina il colpo fa **meno** di un colpo normale "
               "(sotto 4 stamina al livello 1, 3,3 al livello 2, 2,5 al livello 3).", "",
               table(["Stamina consumata", "Livello 1 (×0,25)", "Livello 2 (×0,3)", "Livello 3 (×0,4)"],

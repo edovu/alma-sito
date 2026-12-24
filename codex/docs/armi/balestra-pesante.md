@@ -16,10 +16,10 @@ Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-d
 
 ## Combo
 
-Ogni colpo vale **×1,3** (dalla 0.12.7; nella 0.12.1 ×1,5, prima ×1,15); giro di **3 colpi**, uno dei quali (a caso) è un **colpo potenziato** (dalla 0.12).
+Ogni colpo vale **×1,3** (dalla 0.12.5; nella 0.12.1 ×1,5, prima ×1,15); giro di **3 colpi**, uno dei quali (a caso) è un **colpo potenziato** (dalla 0.12).
 
 - **Colpo potenziato**: da ×1,1 a ×1,5 in più (a caso) e **3 stack di sanguinamento**.
-- Dalla 0.12.6 anche **gli altri 2 colpi** del giro possono essere potenziati (probabilità della 0.12.7):
+- Dalla 0.12.5 anche **gli altri 2 colpi** del giro possono essere potenziati:
 
 | [Balistica](../abilita/balistica.md) | Probabilità per ciascuno degli altri 2 colpi | Colpi potenziati per giro, in media |
 |---|---|---|
@@ -27,10 +27,10 @@ Ogni colpo vale **×1,3** (dalla 0.12.7; nella 0.12.1 ×1,5, prima ×1,15); giro
 | livello 1 | 50% | 2 |
 | livello 2 | 60% | 2,2 |
 
-- Il colpo potenziato vale sempre da ×1,1 a ×1,5: dalla 0.12.6 Balistica non ne alza più il massimo.
+- Il colpo potenziato vale sempre da ×1,1 a ×1,5: dalla 0.12.5 Balistica non ne alza più il massimo.
 - **Critico**: della difesa del mostro conta solo il **60%**.
 - [Artiglieria](../abilita/artiglieria.md) e [Cartucciera](../abilita/cartucciera.md) aumentano il danno; [Sovraccarico](../abilita/sovraccarico.md) dà Balistica 1 (livello 1) o 2 (livelli 2-3).
-- Con [Tutto per tutto](../abilita/tutto-per-tutto.md) il colpo potenziato c'è solo con Balistica (dalla 0.12.6; prima mai).
+- Con [Tutto per tutto](../abilita/tutto-per-tutto.md) il colpo potenziato c'è solo con Balistica (dalla 0.12.5; prima mai).
 
 ## Armi
 

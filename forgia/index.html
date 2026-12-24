@@ -695,7 +695,7 @@ D.CONFIG={
     if(e.s11){raw*=1.05}  // 0.11: Amicizia ×1,05 (+X per ogni altro giocatore che ha colpito il mostro)
     if(e.s67){raw*=1.05}  // 0.11: Essenza del Glavenus danno ×1,05
     // 0.11: Compensazione moltiplica il danno base per 1,5 (0.11.2) e il critico vale sempre ×1
-    if(e.s42){raw*=1.6}  // 0.12.7: Compensazione ×1,6
+    if(e.s42){raw*=1.6}  // 0.12.5: Compensazione ×1,6
     let prob=(w?w.aff:0)+(v('s3')||0)+(v('s16')||0)+(v('s23')||0)+(v('s19')||0)-(v('s28')||0)+(e.s1&&w&&(w.type===1||w.type===4)?10*v('s1'):0);  // Concentrazione: affinità a Spadone e Martello; Incessante (eba5f16): affinità fissa
     let cm=1.2+(v('s2')||0)+(e.s23?[0.10,0.20,0.30][e.s23-1]:0)+(e.s26&&!e.s25?0.05:0)+((w?w.critMult:1)-1)+(w&&w.type===2?0.25:0);  // 0.12.1: SnS ×1,45
     if(e.s42)cm=1;  // Compensazione: il critico vale sempre ×1
@@ -754,7 +754,7 @@ const RECIPES={
   t1:{osso:1},t2:{cristallo:2},t3:{cristallo:2,zanna:1}
 };
 /* ===== versione della pagina: se sul server ce n'è una più nuova, chiede di aggiornare ===== */
-const FORGIA_VER='2026.12.24-1042-d94193';
+const FORGIA_VER='2026.12.24-1045-e8b548';
 (function(){
   const ok=!FORGIA_VER.startsWith('__')&&location.protocol.startsWith('http');
   document.addEventListener('DOMContentLoaded',()=>{const el=document.getElementById('verLbl');if(el)el.textContent=ok||!FORGIA_VER.startsWith('__')?'versione '+FORGIA_VER:''});

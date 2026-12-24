@@ -25,7 +25,7 @@
 
 ## Esempi e consigli
 
-Dalla 0.12.7 il colpo vale **valore dell'abilità × stamina consumata**: 0,25 / 0,3 / 0,4 per ogni punto di stamina (prima (1 + 0,35 × stamina) × 0,8 / 0,9 / 1). Non c'è un minimo: con poca stamina il colpo fa **meno** di un colpo normale (sotto 4 stamina al livello 1, 3,3 al livello 2, 2,5 al livello 3).
+Dalla 0.12.5 il colpo vale **valore dell'abilità × stamina consumata**: 0,25 / 0,3 / 0,4 per ogni punto di stamina (prima (1 + 0,35 × stamina) × 0,8 / 0,9 / 1). Non c'è un minimo: con poca stamina il colpo fa **meno** di un colpo normale (sotto 4 stamina al livello 1, 3,3 al livello 2, 2,5 al livello 3).
 
 | Stamina consumata | Livello 1 (×0,25) | Livello 2 (×0,3) | Livello 3 (×0,4) |
 |---|---|---|---|
