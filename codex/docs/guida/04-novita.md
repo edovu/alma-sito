@@ -2,6 +2,20 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.12.7
+
+### Abilità
+
+- **Essenza del Teostra** e **Tutto per tutto** sullo stesso colpo ora si **sommano** invece di moltiplicarsi: x (1 + bonus del Teostra + bonus di Tutto per tutto). Es. Teostra x2 e Tutto per tutto x3,6: **x4,6** (prima x7,2)
+- Da soli funzionano come prima
+
+### Balestra pesante
+
+- Niente più colpo potenziato **garantito** ogni 3 colpi
+- Nel ciclo di 3 colpi la probabilità di colpo potenziato sale: **10%**, **20%**, **30%** (anche dopo un colpo potenziato riuscito)
+- **Balistica** la sposta in avanti: livello 1 **20/30/40%**, livello 2 **30/40/50%**
+- Il colpo potenziato ora può uscire anche con **Tutto per tutto**, pure senza Balistica
+
 ## Versione 0.12.6
 
 ### Balestra pesante

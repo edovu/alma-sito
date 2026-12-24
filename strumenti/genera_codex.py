@@ -800,21 +800,20 @@ COMBO = {
 - A ogni attacco, 50% di probabilità di un **proiettile speciale** a caso tra paralisi, sonno, fatica, sanguinamento, veleno ed esplosione.
 - **Critico**: applica **2 stati** a caso.
 - [Cartucciera](../abilita/cartucciera.md) +10%/+20% di probabilità del proiettile.""",
- 13: """Ogni colpo vale **×1,2** (dalla 0.12.6; nella 0.12.5 ×1,3, nella 0.12.1 ×1,5, prima ×1,15); giro di **3 colpi**, uno dei quali (a caso) è un **colpo potenziato** (dalla 0.12).
+ 13: """Ogni colpo vale **×1,2** (dalla 0.12.6; nella 0.12.5 ×1,3, nella 0.12.1 ×1,5, prima ×1,15); giro di **3 colpi**.
 
-- **Colpo potenziato**: da ×1,1 a ×1,5 in più (a caso); dalla 0.12.6 non applica più il sanguinamento.
-- Dalla 0.12.5 anche **gli altri 2 colpi** del giro possono essere potenziati:
+- **Colpo potenziato**: da ×1,1 a ×1,5 in più (a caso). Dalla 0.12.7 non c'è più un colpo potenziato garantito: ogni colpo del giro tira, e la probabilità sale lungo il giro (anche dopo un colpo potenziato riuscito):
 
-| [Balistica](../abilita/balistica.md) | Probabilità per ciascuno degli altri 2 colpi | Colpi potenziati per giro, in media |
-|---|---|---|
-| no | 33,3% | 1,67 |
-| livello 1 | 50% | 2 |
-| livello 2 | 60% | 2,2 |
+| [Balistica](../abilita/balistica.md) | 1° colpo | 2° colpo | 3° colpo | Colpi potenziati per giro, in media |
+|---|---|---|---|---|
+| no | 10% | 20% | 30% | 0,6 |
+| livello 1 | 20% | 30% | 40% | 0,9 |
+| livello 2 | 30% | 40% | 50% | 1,2 |
 
-- Il colpo potenziato vale sempre da ×1,1 a ×1,5: dalla 0.12.5 Balistica non ne alza più il massimo.
+- Dalla 0.12.6 il colpo potenziato non applica più il sanguinamento.
 - **Critico**: della difesa del mostro conta solo il **60%**.
 - [Artiglieria](../abilita/artiglieria.md) e [Cartucciera](../abilita/cartucciera.md) aumentano il danno; dalla 0.12.6 [Carica su](../abilita/carica-su.md) non vale più sulla Balestra pesante. [Sovraccarico](../abilita/sovraccarico.md) dà Balistica 1 (livello 1) o 2 (livelli 2-3).
-- Con [Tutto per tutto](../abilita/tutto-per-tutto.md) il colpo potenziato c'è solo con Balistica (dalla 0.12.5; prima mai).""",
+- Con [Tutto per tutto](../abilita/tutto-per-tutto.md) il colpo potenziato può uscire anche senza Balistica (dalla 0.12.7).""",
  14: """Giro di **3 colpi** sempre più forti, e schiva i contrattacchi.
 
 | Colpo | Danno |
@@ -1170,9 +1169,9 @@ for a in abil:
               "- ×1,5: Doppie lame, Martello, Falcione, Lancia-fucile, Arco;",
               "- ×1,4: Lama caricata, Spadascia;",
               "- ×1,3: Tonfa, Corno;",
-              "- ×1,2: Spada e scudo, Lancia (+30% se è il primo colpo sul mostro), Balestra pesante (colpo potenziato solo con Balistica);",
+              "- ×1,2: Spada e scudo, Lancia (+30% se è il primo colpo sul mostro), Balestra pesante;",
               "- **Balestra leggera** ×1,1 (+0,1 per ogni stato sul mostro).", "",
-              "Si moltiplica con l'[Essenza del Teostra](essenza-del-teostra.md); veleno e sanguinamento non si moltiplicano e non c'è Colpo doppio. "
+              "Con l'[Essenza del Teostra](essenza-del-teostra.md) sullo stesso colpo i due bonus **si sommano** (dalla 0.12.7; prima si moltiplicavano): ×(1 + (Teostra − 1) + (Tutto per tutto − 1)), per esempio Teostra ×2 e Tutto per tutto ×3,6 fanno ×4,6. Veleno e sanguinamento prendono solo il Teostra e non c'è Colpo doppio. "
               "Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, ma con 1 stamina vale solo ×0,25–0,4."]
     p += ["", "## Dove si trova", ""]
     trovato = False

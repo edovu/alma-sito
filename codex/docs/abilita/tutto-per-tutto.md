@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | consuma tutta la stamina per un solo colpo: danno × (0,25 × stamina consumata), senza minimo. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento non si moltiplicano. Si moltiplica con l'Essenza del Teostra |
-| 2 | consuma tutta la stamina per un solo colpo: danno × (0,3 × stamina consumata), senza minimo. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento non si moltiplicano. Si moltiplica con l'Essenza del Teostra |
-| 3 | consuma tutta la stamina per un solo colpo: danno × (0,4 × stamina consumata), senza minimo. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento non si moltiplicano. Si moltiplica con l'Essenza del Teostra |
+| 1 | consuma tutta la stamina per un solo colpo: danno × (0,25 × stamina consumata), senza minimo. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento non si moltiplicano. Con l'Essenza del Teostra sullo stesso colpo i bonus si sommano: ×(1 + (Teostra − 1) + (Tutto per tutto − 1)) |
+| 2 | consuma tutta la stamina per un solo colpo: danno × (0,3 × stamina consumata), senza minimo. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento non si moltiplicano. Con l'Essenza del Teostra sullo stesso colpo i bonus si sommano: ×(1 + (Teostra − 1) + (Tutto per tutto − 1)) |
+| 3 | consuma tutta la stamina per un solo colpo: danno × (0,4 × stamina consumata), senza minimo. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento non si moltiplicano. Con l'Essenza del Teostra sullo stesso colpo i bonus si sommano: ×(1 + (Teostra − 1) + (Tutto per tutto − 1)) |
 
 ## Esempi e consigli
 
@@ -44,10 +44,10 @@ Con Tutto per tutto ogni attacco usa **tutta la stamina**, che torna piena al mo
 - ×1,5: Doppie lame, Martello, Falcione, Lancia-fucile, Arco;
 - ×1,4: Lama caricata, Spadascia;
 - ×1,3: Tonfa, Corno;
-- ×1,2: Spada e scudo, Lancia (+30% se è il primo colpo sul mostro), Balestra pesante (colpo potenziato solo con Balistica);
+- ×1,2: Spada e scudo, Lancia (+30% se è il primo colpo sul mostro), Balestra pesante;
 - **Balestra leggera** ×1,1 (+0,1 per ogni stato sul mostro).
 
-Si moltiplica con l'[Essenza del Teostra](essenza-del-teostra.md); veleno e sanguinamento non si moltiplicano e non c'è Colpo doppio. Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, ma con 1 stamina vale solo ×0,25–0,4.
+Con l'[Essenza del Teostra](essenza-del-teostra.md) sullo stesso colpo i due bonus **si sommano** (dalla 0.12.7; prima si moltiplicavano): ×(1 + (Teostra − 1) + (Tutto per tutto − 1)), per esempio Teostra ×2 e Tutto per tutto ×3,6 fanno ×4,6. Veleno e sanguinamento prendono solo il Teostra e non c'è Colpo doppio. Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, ma con 1 stamina vale solo ×0,25–0,4.
 
 ## Dove si trova
 

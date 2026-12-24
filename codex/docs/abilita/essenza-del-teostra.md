@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | l'attacco che esaurisce la stamina (ultimo colpo) infligge ×1,5; si moltiplica con Tutto per tutto |
-| 2 | l'attacco che esaurisce la stamina (ultimo colpo) infligge ×1,7; si moltiplica con Tutto per tutto |
-| 3 | l'attacco che esaurisce la stamina (ultimo colpo) infligge ×2; si moltiplica con Tutto per tutto |
+| 1 | l'attacco che esaurisce la stamina (ultimo colpo) infligge ×1,5; con Tutto per tutto sullo stesso colpo i bonus si sommano (dalla 0.12.7) |
+| 2 | l'attacco che esaurisce la stamina (ultimo colpo) infligge ×1,7; con Tutto per tutto sullo stesso colpo i bonus si sommano (dalla 0.12.7) |
+| 3 | l'attacco che esaurisce la stamina (ultimo colpo) infligge ×2; con Tutto per tutto sullo stesso colpo i bonus si sommano (dalla 0.12.7) |
 
 ## Dove si trova
 

@@ -34,6 +34,15 @@ Non modificare a mano la cartella `wiki/`: viene ricostruita a ogni modifica di 
 
 ## Aggiornare il Pi
 
+Dalla 0.12.7 del bot basta lo script del bot, che aggiorna anche il sito (`git pull` di `/var/www/alma`, riavvio di
+`alma-bacheca`, `alma-infodati` e `alma-admin` se cambia il loro `.py`, avviso se cambiano la configurazione di nginx o i file `.service`):
+
+```bash
+~/Desktop/alma-bot/deploy/aggiorna.sh
+```
+
+Solo il sito, a mano:
+
 ```bash
 cd /var/www/alma && git pull
 ```
