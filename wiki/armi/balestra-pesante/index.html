@@ -45,7 +45,7 @@
       
     
     
-      <link rel="stylesheet" href="../../stile.css?v=29c98fb4">
+      <link rel="stylesheet" href="../../stile.css?v=ea8b148c">
     
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -13211,42 +13211,49 @@
 <p><strong>Esempio:</strong> al livello 100 (attacco 115) con <strong>Balestra pesante Osso VI</strong> (attacco ×1,772), il primo colpo della combo (×1,2) vale 115 × 1,772 × 1,2 ≈ <strong>245</strong>, prima di critico e difesa del mostro.</p>
 <p>Tutti i passaggi, con le abilità, sono in <a href="../../guida/03-stati-e-danni/#come-si-calcola-un-colpo">Stati e danni</a>. Per i numeri esatti con il tuo equipaggiamento usa la <a href="/forgia/">Forgia di Gemma</a>.</p>
 <h2 id="combo">Combo<a class="headerlink" href="#combo" title="Permanent link">&para;</a></h2>
-<p>Ogni colpo vale <strong>×1,2</strong> (dalla 0.12.6; nella 0.12.5 ×1,3, nella 0.12.1 ×1,5, prima ×1,15); giro di <strong>3 colpi</strong>, uno dei quali (a caso) è un <strong>colpo potenziato</strong> (dalla 0.12).</p>
+<p>Ogni colpo vale <strong>×1,2</strong> (dalla 0.12.6; nella 0.12.5 ×1,3, nella 0.12.1 ×1,5, prima ×1,15); giro di <strong>3 colpi</strong>.</p>
 <ul>
-<li><strong>Colpo potenziato</strong>: da ×1,1 a ×1,5 in più (a caso); dalla 0.12.6 non applica più il sanguinamento.</li>
-<li>Dalla 0.12.5 anche <strong>gli altri 2 colpi</strong> del giro possono essere potenziati:</li>
+<li><strong>Colpo potenziato</strong>: da ×1,1 a ×1,5 in più (a caso). Dalla 0.12.7 non c'è più un colpo potenziato garantito: ogni colpo del giro tira, e la probabilità sale lungo il giro (anche dopo un colpo potenziato riuscito):</li>
 </ul>
 <table>
 <thead>
 <tr>
 <th><a href="../../abilita/balistica/">Balistica</a></th>
-<th>Probabilità per ciascuno degli altri 2 colpi</th>
+<th>1° colpo</th>
+<th>2° colpo</th>
+<th>3° colpo</th>
 <th>Colpi potenziati per giro, in media</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>no</td>
-<td>33,3%</td>
-<td>1,67</td>
+<td>10%</td>
+<td>20%</td>
+<td>30%</td>
+<td>0,6</td>
 </tr>
 <tr>
 <td>livello 1</td>
-<td>50%</td>
-<td>2</td>
+<td>20%</td>
+<td>30%</td>
+<td>40%</td>
+<td>0,9</td>
 </tr>
 <tr>
 <td>livello 2</td>
-<td>60%</td>
-<td>2,2</td>
+<td>30%</td>
+<td>40%</td>
+<td>50%</td>
+<td>1,2</td>
 </tr>
 </tbody>
 </table>
 <ul>
-<li>Il colpo potenziato vale sempre da ×1,1 a ×1,5: dalla 0.12.5 Balistica non ne alza più il massimo.</li>
+<li>Dalla 0.12.6 il colpo potenziato non applica più il sanguinamento.</li>
 <li><strong>Critico</strong>: della difesa del mostro conta solo il <strong>60%</strong>.</li>
 <li><a href="../../abilita/artiglieria/">Artiglieria</a> e <a href="../../abilita/cartucciera/">Cartucciera</a> aumentano il danno; dalla 0.12.6 <a href="../../abilita/carica-su/">Carica su</a> non vale più sulla Balestra pesante. <a href="../../abilita/sovraccarico/">Sovraccarico</a> dà Balistica 1 (livello 1) o 2 (livelli 2-3).</li>
-<li>Con <a href="../../abilita/tutto-per-tutto/">Tutto per tutto</a> il colpo potenziato c'è solo con Balistica (dalla 0.12.5; prima mai).</li>
+<li>Con <a href="../../abilita/tutto-per-tutto/">Tutto per tutto</a> il colpo potenziato può uscire anche senza Balistica (dalla 0.12.7).</li>
 </ul>
 <h2 id="armi">Armi<a class="headerlink" href="#armi" title="Permanent link">&para;</a></h2>
 <p>Si parte da un grado I qualsiasi, per esempio <strong>Balestra pesante Osso I</strong>. Ogni ramo parte dal suo grado I, che si crea da zero, e arriva all'VIII. Clicca su un ramo per vedere le sue armi qui sotto.</p>
@@ -14587,7 +14594,7 @@
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
-        <script src="../../js/selettore.js?v=29c98fb4"></script>
+        <script src="../../js/selettore.js?v=ea8b148c"></script>
       
     
   </body>
