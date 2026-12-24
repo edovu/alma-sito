@@ -237,7 +237,7 @@ CLASSE = {1: (1.6, 2.5, "cariche 1,6 / 1,8 / 2,0; supercarica 2,5 senza critico"
           4: (1.5, 2.0, "1,5 / 1,5 / 2,0"), 5: (1.3, 2.0, "note 1,3; recital 2 (due volte)"), 6: (1.2, 1.6, "1,2 / 1,2 / 1,6 / 1,2 / 1,2 / 1,6"),
           7: (1.54, 1.68, "1,54 ×3, poi 1,68 ×3"), 8: (1.5, 1.65, "+5% dal 4° colpo, +10% con tre estratti"), 9: (1.4, 3.0, "scarica 2,8; colpo finale dell'ascia 3"),
           10: (1.4, 2.24, "+60% al 3° colpo, +25% dal 4° al 6°"), 11: (1.5, 1.5, "spari che ignorano la difesa; esplosivo al 3° colpo"),
-          12: (1.1, 1.1, "+0,1 per ogni stato sul mostro"), 13: (1.5, 2.25, "un colpo ogni 3 da ×1,1 a ×1,5 in più"),
+          12: (1.1, 1.1, "+0,1 per ogni stato sul mostro"), 13: (1.3, 1.95, "un colpo ogni 3 da ×1,1 a ×1,5 in più"),
           14: (1.5, 2.0, "1,5 / 1,7 / 2,0"), 15: (1.3, 2.275, "ryuki che esplode al 6° colpo (+75%)")}
 
 # ---------------------------------------------------------------- pulizia
@@ -800,7 +800,7 @@ COMBO = {
 - A ogni attacco, 50% di probabilità di un **proiettile speciale** a caso tra paralisi, sonno, fatica, sanguinamento, veleno ed esplosione.
 - **Critico**: applica **2 stati** a caso.
 - [Cartucciera](../abilita/cartucciera.md) +10%/+20% di probabilità del proiettile.""",
- 13: """Ogni colpo vale **×1,5** (dalla 0.12.1; prima ×1,15); giro di **3 colpi**, uno dei quali (a caso) è un **colpo potenziato** (dalla 0.12).
+ 13: """Ogni colpo vale **×1,3** (dalla 0.12.7; nella 0.12.1 ×1,5, prima ×1,15); giro di **3 colpi**, uno dei quali (a caso) è un **colpo potenziato** (dalla 0.12).
 
 - **Colpo potenziato**: da ×1,1 a ×1,5 in più (a caso) e **3 stack di sanguinamento**.
 - Dalla 0.12.6 anche **gli altri 2 colpi** del giro possono essere potenziati (probabilità della 0.12.7):
@@ -1147,20 +1147,23 @@ for a in abil:
         p += ["", f"!!! warning \"Attenzione\"", f"    {a['malus'][0].upper()}{a['malus'][1:]}."]
     if a["id"] == 81:
         p += ["", "## Esempi e consigli", "",
-              "Il colpo vale **(1 + 0,35 × stamina consumata) × il valore dell'abilità** (dalla 0.12.7, come nella 0.12.1; nella 0.12.5 era 0,4, nella 0.12 0,5; prima ×0,6 / 0,7 / 0,9):", "",
-              table(["Stamina consumata", "Livello 1 (×0,8)", "Livello 2 (×0,9)", "Livello 3 (×1)"],
-                    [(st, *("×" + f"{(1 + 0.35 * st) * v:.2f}".rstrip("0").rstrip(".").replace(".", ",") for v in (0.8, 0.9, 1.0))) for st in (1, 3, 4, 5, 6)]), "",
-              "Con Tutto per tutto ogni attacco usa **tutta la stamina** (da 3 a 6), che torna piena al mostro successivo: si fa quindi **un solo colpo per mostro**, "
-              "ed è sempre il **primo colpo della combo** dell'arma. Conviene un'arma con un primo colpo forte "
-              "(vedi le [combo delle armi](../armi/index.md)):", "",
+              "Dalla 0.12.7 il colpo vale **valore dell'abilità × stamina consumata**: 0,25 / 0,3 / 0,4 per ogni punto di stamina "
+              "(prima (1 + 0,35 × stamina) × 0,8 / 0,9 / 1). Non c'è un minimo: con poca stamina il colpo fa **meno** di un colpo normale "
+              "(sotto 4 stamina al livello 1, 3,3 al livello 2, 2,5 al livello 3).", "",
+              table(["Stamina consumata", "Livello 1 (×0,25)", "Livello 2 (×0,3)", "Livello 3 (×0,4)"],
+                    [(st, *("×" + f"{st * v:.2f}".rstrip("0").rstrip(".").replace(".", ",") for v in (0.25, 0.3, 0.4))) for st in (2, 3, 4, 6, 8, 10, 12)]), "",
+              "Con Tutto per tutto ogni attacco usa **tutta la stamina**, che torna piena al mostro successivo: si fa quindi **un solo colpo per mostro**, "
+              "ed è sempre il **primo colpo della combo** dell'arma. Conviene avere tanta stamina ([Stamina su](stamina-su.md), l'[Essenza del Lagiacrus](essenza-del-lagiacrus.md)) "
+              "e un'arma con un primo colpo forte (vedi le [combo delle armi](../armi/index.md)):", "",
               "- **Spadone** ×1,6 (carica 1);",
               "- **Spada lunga** ×1,54;",
-              "- ×1,5: Doppie lame, Martello, Falcione, Lancia-fucile, Balestra pesante (colpo potenziato solo con Balistica), Arco;",
+              "- ×1,5: Doppie lame, Martello, Falcione, Lancia-fucile, Arco;",
               "- ×1,4: Lama caricata, Spadascia;",
-              "- ×1,3: Tonfa, Corno;",
+              "- ×1,3: Tonfa, Corno, Balestra pesante (colpo potenziato solo con Balistica);",
               "- ×1,2: Spada e scudo, Lancia (+30% se è il primo colpo sul mostro);",
               "- **Balestra leggera** ×1,1 (+0,1 per ogni stato sul mostro).", "",
-              "Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×1,08–1,35."]
+              "Si moltiplica con l'[Essenza del Teostra](essenza-del-teostra.md); veleno e sanguinamento non si moltiplicano e non c'è Colpo doppio. "
+              "Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, ma con 1 stamina vale solo ×0,25–0,4."]
     p += ["", "## Dove si trova", ""]
     trovato = False
     if ESS_SET.get(i):

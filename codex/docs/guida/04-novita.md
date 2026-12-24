@@ -4,11 +4,15 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 ## Versione 0.12.7
 
+### Balestra pesante
+
+- Danno base x**1,3** (era 1,5)
+
 ### Abilità
 
 - **Artiglieria**: Balestra pesante x**1,1 / 1,15 / 1,25** (era 1,2 / 1,4 / 1,7); spari della Lancia-fucile x**1,2 / 1,3 / 1,5** (era 1,2 / 1,4 / 1,7)
 - **Essenza del Teostra**: ultimo colpo x**1,5 / 1,7 / 2** (era 1,5 / 1,8 / 2,3)
-- **Tutto per tutto**: danno x (1 + **0,35** x stamina usata) (era 0,4)
+- **Tutto per tutto**: nuova formula, danno x (**valore x stamina usata**) con valore **0,25 / 0,3 / 0,4** (era x (1 + 0,4 x stamina) x 0,8 / 0,9 / 1)
 - **Balistica** (Balestra pesante): probabilità che gli altri 2 colpi del ciclo siano potenziati **33%** senza Balistica, **50%** con Balistica 1, **60%** con Balistica 2 (era 41% / 58% / 68%)
 - **Compensazione**: danno base x**1,6** (era 1,5)
 
