@@ -32,12 +32,12 @@ Armatura di **rango S**, con i materiali del [Fatalis](../mostri/098-fatalis.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Fatalis | 250 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×18<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×4 | 26.290 |
-| Cotta Fatalis | 250 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×18<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×4 | 26.290 |
-| Bracciali Fatalis | 250 | 1 | [Furia](../abilita/furia.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×18<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×4 | 26.290 |
-| Spira Fatalis | 250 | 1 | [Instancabile](../abilita/instancabile.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×18<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×4 | 26.290 |
-| Schinieri Fatalis | 250 | 2 | [Tenacia](../abilita/tenacia.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×18<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×4 | 26.290 |
-| **Totale** | **1.250** | **6** |  |  |  |
+| Elmo Fatalis | 300 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×18<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×4 | 26.290 |
+| Cotta Fatalis | 300 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×18<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×4 | 26.290 |
+| Bracciali Fatalis | 300 | 1 | [Furia](../abilita/furia.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×18<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×4 | 26.290 |
+| Spira Fatalis | 300 | 1 | [Instancabile](../abilita/instancabile.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×18<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×4 | 26.290 |
+| Schinieri Fatalis | 300 | 2 | [Tenacia](../abilita/tenacia.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×18<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×4 | 26.290 |
+| **Totale** | **1.500** | **6** |  |  |  |
 
 </div>
 
@@ -47,12 +47,12 @@ Armatura di **rango S**, con i materiali del [Fatalis](../mostri/098-fatalis.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Fatalis | 357 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×49<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.960 |
-| Cotta Fatalis | 357 | 3 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Incessante](../abilita/incessante.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×49<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.960 |
-| Bracciali Fatalis | 357 | 2 | [Attacco su](../abilita/attacco-su.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×49<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.960 |
-| Spira Fatalis | 357 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×49<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.960 |
-| Schinieri Fatalis | 357 | 2 | [Tenacia](../abilita/tenacia.md) 1<br>[Punto debole](../abilita/punto-debole.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×49<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.960 |
-| **Totale** | **1.785** | **11** |  |  |  |
+| Elmo Fatalis | 428 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×49<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.960 |
+| Cotta Fatalis | 428 | 3 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Incessante](../abilita/incessante.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×49<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.960 |
+| Bracciali Fatalis | 428 | 2 | [Attacco su](../abilita/attacco-su.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×49<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.960 |
+| Spira Fatalis | 428 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×49<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.960 |
+| Schinieri Fatalis | 428 | 2 | [Tenacia](../abilita/tenacia.md) 1<br>[Punto debole](../abilita/punto-debole.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×49<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.960 |
+| **Totale** | **2.140** | **11** |  |  |  |
 
 </div>
 
@@ -62,12 +62,12 @@ Armatura di **rango S**, con i materiali del [Fatalis](../mostri/098-fatalis.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Fatalis | 456 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×74<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×38<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×7<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×26 | 111.910 |
-| Cotta Fatalis | 456 | 3 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Incessante](../abilita/incessante.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×74<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×38<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×7<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×26 | 111.910 |
-| Bracciali Fatalis | 456 | 3 | [Furia](../abilita/furia.md) 1<br>[Scherma](../abilita/scherma.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×74<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×38<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×7<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×26 | 111.910 |
-| Spira Fatalis | 456 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×74<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×38<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×7<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×26 | 111.910 |
-| Schinieri Fatalis | 456 | 2 | [Tenacia](../abilita/tenacia.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×74<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×38<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×7<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×26 | 111.910 |
-| **Totale** | **2.280** | **13** |  |  |  |
+| Elmo Fatalis | 547 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×93<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×48<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.910 |
+| Cotta Fatalis | 547 | 3 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Incessante](../abilita/incessante.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×93<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×48<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.910 |
+| Bracciali Fatalis | 547 | 3 | [Furia](../abilita/furia.md) 1<br>[Scherma](../abilita/scherma.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×93<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×48<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.910 |
+| Spira Fatalis | 547 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×93<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×48<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.910 |
+| Schinieri Fatalis | 547 | 2 | [Tenacia](../abilita/tenacia.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×93<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×48<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.910 |
+| **Totale** | **2.735** | **13** |  |  |  |
 
 </div>
 
@@ -77,12 +77,12 @@ Armatura di **rango S**, con i materiali del [Fatalis](../mostri/098-fatalis.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Fatalis | 571 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×180<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×108<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×24<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×72 | 232.010 |
-| Cotta Fatalis | 571 | 3 | [Incessante](../abilita/incessante.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×180<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×108<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×24<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×72 | 232.010 |
-| Bracciali Fatalis | 571 | 3 | [Furia](../abilita/furia.md) 3<br>[Scherma](../abilita/scherma.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×180<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×108<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×24<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×72 | 232.010 |
-| Spira Fatalis | 571 | 3 | [Instancabile](../abilita/instancabile.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×180<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×108<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×24<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×72 | 232.010 |
-| Schinieri Fatalis | 571 | 3 | [Punto debole](../abilita/punto-debole.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×180<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×108<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×24<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×72 | 232.010 |
-| **Totale** | **2.855** | **15** |  |  |  |
+| Elmo Fatalis | 685 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×360<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×216<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×48<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×144 | 232.010 |
+| Cotta Fatalis | 685 | 3 | [Incessante](../abilita/incessante.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×360<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×216<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×48<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×144 | 232.010 |
+| Bracciali Fatalis | 685 | 3 | [Furia](../abilita/furia.md) 3<br>[Scherma](../abilita/scherma.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×360<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×216<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×48<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×144 | 232.010 |
+| Spira Fatalis | 685 | 3 | [Instancabile](../abilita/instancabile.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×360<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×216<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×48<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×144 | 232.010 |
+| Schinieri Fatalis | 685 | 3 | [Punto debole](../abilita/punto-debole.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×360<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×216<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×48<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×144 | 232.010 |
+| **Totale** | **3.425** | **15** |  |  |  |
 
 </div>
 

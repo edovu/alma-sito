@@ -10,7 +10,7 @@ Materiale **raro** del [Bulldrome](../mostri/018-bulldrome.md), il mostro di gra
 
 ## A cosa serve
 
-- **Armature:** [Set Bulldrome](../armature/set-bulldrome.md) (T4 ×7 a pezzo, T5 ×24 a pezzo)
+- **Armature:** [Set Bulldrome](../armature/set-bulldrome.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

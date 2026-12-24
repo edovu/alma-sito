@@ -11,7 +11,7 @@ Materiale **non comune** del [Ludroth Reale](../mostri/036-ludroth-reale.md), il
 ## A cosa serve
 
 - **Armi:** Acqua I (tutte le classi, ×40); Acqua II (tutte le classi, ×94)
-- **Armature:** [Set Ludroth Reale](../armature/set-ludroth-reale.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
+- **Armature:** [Set Ludroth Reale](../armature/set-ludroth-reale.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×216 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

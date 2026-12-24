@@ -10,7 +10,7 @@ Materiale **raro** del [Ludroth Reale](../mostri/036-ludroth-reale.md), il mostr
 
 ## A cosa serve
 
-- **Armature:** [Set Ludroth Reale](../armature/set-ludroth-reale.md) (T4 ×7 a pezzo, T5 ×24 a pezzo)
+- **Armature:** [Set Ludroth Reale](../armature/set-ludroth-reale.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

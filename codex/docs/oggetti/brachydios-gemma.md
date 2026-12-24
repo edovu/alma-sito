@@ -10,7 +10,7 @@ Materiale **raro** del [Brachydios](../mostri/082-brachydios.md), il mostro di g
 
 ## A cosa serve
 
-- **Armature:** [Set Brachydios](../armature/set-brachydios.md) (T4 ×7 a pezzo, T5 ×24 a pezzo)
+- **Armature:** [Set Brachydios](../armature/set-brachydios.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
 - **Gemme:** [Gemma Status up III](gemma-status-up-iii.md) ×161
 - **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 8 ×799, [Miniera](../villaggio/miniera.md) livello 8 ×799 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.

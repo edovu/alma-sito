@@ -32,12 +32,12 @@ Armatura di **rango A**, con i materiali del [Lunastra](../mostri/090-lunastra.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Lunastra | 245 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×18<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×4 | 25.350 |
-| Cotta Lunastra | 245 | 2 | [Anormalità](../abilita/anormalita.md) 1 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×18<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×4 | 25.350 |
-| Bracciali Lunastra | 245 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×18<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×4 | 25.350 |
-| Spira Lunastra | 245 | 1 | [Medicina](../abilita/medicina.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×18<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×4 | 25.350 |
-| Schinieri Lunastra | 245 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×18<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×4 | 25.350 |
-| **Totale** | **1.225** | **7** |  |  |  |
+| Elmo Lunastra | 294 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×18<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×4 | 25.350 |
+| Cotta Lunastra | 294 | 2 | [Anormalità](../abilita/anormalita.md) 1 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×18<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×4 | 25.350 |
+| Bracciali Lunastra | 294 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×18<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×4 | 25.350 |
+| Spira Lunastra | 294 | 1 | [Medicina](../abilita/medicina.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×18<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×4 | 25.350 |
+| Schinieri Lunastra | 294 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×18<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×4 | 25.350 |
+| **Totale** | **1.470** | **7** |  |  |  |
 
 </div>
 
@@ -47,12 +47,12 @@ Armatura di **rango A**, con i materiali del [Lunastra](../mostri/090-lunastra.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Lunastra | 353 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×49<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 69.430 |
-| Cotta Lunastra | 353 | 2 | [Anormalità](../abilita/anormalita.md) 1 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×49<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 69.430 |
-| Bracciali Lunastra | 353 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Evasione](../abilita/evasione.md) 1 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×49<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 69.430 |
-| Spira Lunastra | 353 | 1 | [Medicina](../abilita/medicina.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×49<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 69.430 |
-| Schinieri Lunastra | 353 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×49<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 69.430 |
-| **Totale** | **1.765** | **9** |  |  |  |
+| Elmo Lunastra | 424 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×49<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 69.430 |
+| Cotta Lunastra | 424 | 2 | [Anormalità](../abilita/anormalita.md) 1 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×49<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 69.430 |
+| Bracciali Lunastra | 424 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Evasione](../abilita/evasione.md) 1 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×49<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 69.430 |
+| Spira Lunastra | 424 | 1 | [Medicina](../abilita/medicina.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×49<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 69.430 |
+| Schinieri Lunastra | 424 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×49<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 69.430 |
+| **Totale** | **2.120** | **9** |  |  |  |
 
 </div>
 
@@ -62,12 +62,12 @@ Armatura di **rango A**, con i materiali del [Lunastra](../mostri/090-lunastra.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Lunastra | 453 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×74<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×38<br>[Lunastra: Gemma](../oggetti/lunastra-gemma.md) ×7<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×26 | 110.180 |
-| Cotta Lunastra | 453 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×74<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×38<br>[Lunastra: Gemma](../oggetti/lunastra-gemma.md) ×7<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×26 | 110.180 |
-| Bracciali Lunastra | 453 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Evasione](../abilita/evasione.md) 1 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×74<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×38<br>[Lunastra: Gemma](../oggetti/lunastra-gemma.md) ×7<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×26 | 110.180 |
-| Spira Lunastra | 453 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×74<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×38<br>[Lunastra: Gemma](../oggetti/lunastra-gemma.md) ×7<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×26 | 110.180 |
-| Schinieri Lunastra | 453 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×74<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×38<br>[Lunastra: Gemma](../oggetti/lunastra-gemma.md) ×7<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×26 | 110.180 |
-| **Totale** | **2.265** | **11** |  |  |  |
+| Elmo Lunastra | 544 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×93<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×48<br>[Lunastra: Gemma](../oggetti/lunastra-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 110.180 |
+| Cotta Lunastra | 544 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×93<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×48<br>[Lunastra: Gemma](../oggetti/lunastra-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 110.180 |
+| Bracciali Lunastra | 544 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Evasione](../abilita/evasione.md) 1 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×93<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×48<br>[Lunastra: Gemma](../oggetti/lunastra-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 110.180 |
+| Spira Lunastra | 544 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×93<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×48<br>[Lunastra: Gemma](../oggetti/lunastra-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 110.180 |
+| Schinieri Lunastra | 544 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×93<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×48<br>[Lunastra: Gemma](../oggetti/lunastra-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 110.180 |
+| **Totale** | **2.720** | **11** |  |  |  |
 
 </div>
 
@@ -77,12 +77,12 @@ Armatura di **rango A**, con i materiali del [Lunastra](../mostri/090-lunastra.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Lunastra | 570 | 3 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×180<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×108<br>[Lunastra: Gemma](../oggetti/lunastra-gemma.md) ×24<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×72 | 229.920 |
-| Cotta Lunastra | 570 | 3 | [Anormalità](../abilita/anormalita.md) 3<br>[Ripresa](../abilita/ripresa.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×180<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×108<br>[Lunastra: Gemma](../oggetti/lunastra-gemma.md) ×24<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×72 | 229.920 |
-| Bracciali Lunastra | 570 | 3 | [Evasione](../abilita/evasione.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×180<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×108<br>[Lunastra: Gemma](../oggetti/lunastra-gemma.md) ×24<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×72 | 229.920 |
-| Spira Lunastra | 570 | 2 | [Anormalità](../abilita/anormalita.md) 3<br>[Instancabile](../abilita/instancabile.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×180<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×108<br>[Lunastra: Gemma](../oggetti/lunastra-gemma.md) ×24<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×72 | 229.920 |
-| Schinieri Lunastra | 570 | 2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×180<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×108<br>[Lunastra: Gemma](../oggetti/lunastra-gemma.md) ×24<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×72 | 229.920 |
-| **Totale** | **2.850** | **13** |  |  |  |
+| Elmo Lunastra | 684 | 3 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×360<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×216<br>[Lunastra: Gemma](../oggetti/lunastra-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 229.920 |
+| Cotta Lunastra | 684 | 3 | [Anormalità](../abilita/anormalita.md) 3<br>[Ripresa](../abilita/ripresa.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×360<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×216<br>[Lunastra: Gemma](../oggetti/lunastra-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 229.920 |
+| Bracciali Lunastra | 684 | 3 | [Evasione](../abilita/evasione.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×360<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×216<br>[Lunastra: Gemma](../oggetti/lunastra-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 229.920 |
+| Spira Lunastra | 684 | 2 | [Anormalità](../abilita/anormalita.md) 3<br>[Instancabile](../abilita/instancabile.md) 2 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×360<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×216<br>[Lunastra: Gemma](../oggetti/lunastra-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 229.920 |
+| Schinieri Lunastra | 684 | 2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Lunastra: Scaglia](../oggetti/lunastra-scaglia.md) ×360<br>[Lunastra: Criniera](../oggetti/lunastra-criniera.md) ×216<br>[Lunastra: Gemma](../oggetti/lunastra-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 229.920 |
+| **Totale** | **3.420** | **13** |  |  |  |
 
 </div>
 

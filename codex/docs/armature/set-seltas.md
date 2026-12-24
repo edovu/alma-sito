@@ -27,12 +27,12 @@ Armatura di **rango C**, con i materiali del [Seltas](../mostri/027-seltas.md) (
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Seltas | 202 | 1 | [Scherma](../abilita/scherma.md) 2 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×18<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×4 | 18.220 |
-| Cotta Seltas | 202 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×18<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×4 | 18.220 |
-| Bracciali Seltas | 202 | 1 | [Incessante](../abilita/incessante.md) 2 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×18<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×4 | 18.220 |
-| Spira Seltas | 202 | — | [Indebolito](../abilita/indebolito.md) 2 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×18<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×4 | 18.220 |
-| Schinieri Seltas | 202 | — | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×18<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×4 | 18.220 |
-| **Totale** | **1.010** | **3** |  |  |  |
+| Elmo Seltas | 242 | 1 | [Scherma](../abilita/scherma.md) 2 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×18<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×4 | 18.220 |
+| Cotta Seltas | 242 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×18<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×4 | 18.220 |
+| Bracciali Seltas | 242 | 1 | [Incessante](../abilita/incessante.md) 2 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×18<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×4 | 18.220 |
+| Spira Seltas | 242 | — | [Indebolito](../abilita/indebolito.md) 2 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×18<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×4 | 18.220 |
+| Schinieri Seltas | 242 | — | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×18<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×4 | 18.220 |
+| **Totale** | **1.210** | **3** |  |  |  |
 
 </div>
 
@@ -42,12 +42,12 @@ Armatura di **rango C**, con i materiali del [Seltas](../mostri/027-seltas.md) (
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Seltas | 323 | 1 | [Scherma](../abilita/scherma.md) 2 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×49<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.660 |
-| Cotta Seltas | 323 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×49<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.660 |
-| Bracciali Seltas | 323 | 1 | [Incessante](../abilita/incessante.md) 2<br>[Benedizione](../abilita/benedizione.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×49<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.660 |
-| Spira Seltas | 323 | 1 | [Indebolito](../abilita/indebolito.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×49<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.660 |
-| Schinieri Seltas | 323 | 1 | [Oscurità](../abilita/oscurita.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×49<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.660 |
-| **Totale** | **1.615** | **5** |  |  |  |
+| Elmo Seltas | 388 | 1 | [Scherma](../abilita/scherma.md) 2 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×49<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.660 |
+| Cotta Seltas | 388 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×49<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.660 |
+| Bracciali Seltas | 388 | 1 | [Incessante](../abilita/incessante.md) 2<br>[Benedizione](../abilita/benedizione.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×49<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.660 |
+| Spira Seltas | 388 | 1 | [Indebolito](../abilita/indebolito.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×49<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.660 |
+| Schinieri Seltas | 388 | 1 | [Oscurità](../abilita/oscurita.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×49<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.660 |
+| **Totale** | **1.940** | **5** |  |  |  |
 
 </div>
 
@@ -57,12 +57,12 @@ Armatura di **rango C**, con i materiali del [Seltas](../mostri/027-seltas.md) (
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Seltas | 429 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×74<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×38<br>[Seltas: Gemma](../oggetti/seltas-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 96.830 |
-| Cotta Seltas | 429 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×74<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×38<br>[Seltas: Gemma](../oggetti/seltas-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 96.830 |
-| Bracciali Seltas | 429 | 1 | [Incessante](../abilita/incessante.md) 2<br>[Benedizione](../abilita/benedizione.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×74<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×38<br>[Seltas: Gemma](../oggetti/seltas-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 96.830 |
-| Spira Seltas | 429 | 1 | [Indebolito](../abilita/indebolito.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×74<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×38<br>[Seltas: Gemma](../oggetti/seltas-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 96.830 |
-| Schinieri Seltas | 429 | 1 | [Oscurità](../abilita/oscurita.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×74<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×38<br>[Seltas: Gemma](../oggetti/seltas-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 96.830 |
-| **Totale** | **2.145** | **7** |  |  |  |
+| Elmo Seltas | 515 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×93<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×48<br>[Seltas: Gemma](../oggetti/seltas-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.830 |
+| Cotta Seltas | 515 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×93<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×48<br>[Seltas: Gemma](../oggetti/seltas-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.830 |
+| Bracciali Seltas | 515 | 1 | [Incessante](../abilita/incessante.md) 2<br>[Benedizione](../abilita/benedizione.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×93<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×48<br>[Seltas: Gemma](../oggetti/seltas-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.830 |
+| Spira Seltas | 515 | 1 | [Indebolito](../abilita/indebolito.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×93<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×48<br>[Seltas: Gemma](../oggetti/seltas-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.830 |
+| Schinieri Seltas | 515 | 1 | [Oscurità](../abilita/oscurita.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×93<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×48<br>[Seltas: Gemma](../oggetti/seltas-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.830 |
+| **Totale** | **2.575** | **7** |  |  |  |
 
 </div>
 
@@ -72,12 +72,12 @@ Armatura di **rango C**, con i materiali del [Seltas](../mostri/027-seltas.md) (
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Seltas | 560 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×180<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×108<br>[Seltas: Gemma](../oggetti/seltas-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 213.650 |
-| Cotta Seltas | 560 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×180<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×108<br>[Seltas: Gemma](../oggetti/seltas-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 213.650 |
-| Bracciali Seltas | 560 | 2 | [Incessante](../abilita/incessante.md) 3<br>[Benedizione](../abilita/benedizione.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×180<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×108<br>[Seltas: Gemma](../oggetti/seltas-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 213.650 |
-| Spira Seltas | 560 | 1 | [Indebolito](../abilita/indebolito.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×180<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×108<br>[Seltas: Gemma](../oggetti/seltas-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 213.650 |
-| Schinieri Seltas | 560 | 2 | [Oscurità](../abilita/oscurita.md) 2<br>[Punto debole](../abilita/punto-debole.md) 2 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×180<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×108<br>[Seltas: Gemma](../oggetti/seltas-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 213.650 |
-| **Totale** | **2.800** | **9** |  |  |  |
+| Elmo Seltas | 672 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×360<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×216<br>[Seltas: Gemma](../oggetti/seltas-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 213.650 |
+| Cotta Seltas | 672 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×360<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×216<br>[Seltas: Gemma](../oggetti/seltas-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 213.650 |
+| Bracciali Seltas | 672 | 2 | [Incessante](../abilita/incessante.md) 3<br>[Benedizione](../abilita/benedizione.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×360<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×216<br>[Seltas: Gemma](../oggetti/seltas-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 213.650 |
+| Spira Seltas | 672 | 1 | [Indebolito](../abilita/indebolito.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×360<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×216<br>[Seltas: Gemma](../oggetti/seltas-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 213.650 |
+| Schinieri Seltas | 672 | 2 | [Oscurità](../abilita/oscurita.md) 2<br>[Punto debole](../abilita/punto-debole.md) 2 | [Seltas: Carapace](../oggetti/seltas-carapace.md) ×360<br>[Seltas: Mandibola](../oggetti/seltas-mandibola.md) ×216<br>[Seltas: Gemma](../oggetti/seltas-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 213.650 |
+| **Totale** | **3.360** | **9** |  |  |  |
 
 </div>
 

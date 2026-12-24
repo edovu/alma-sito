@@ -30,12 +30,12 @@ Armatura di **rango C**, con i materiali del [Tigrex](../mostri/043-tigrex.md) (
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Tigrex | 213 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×18<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×4 | 19.970 |
-| Cotta Tigrex | 213 | 1 | [Tenacia](../abilita/tenacia.md) 1 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×18<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×4 | 19.970 |
-| Bracciali Tigrex | 213 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×18<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×4 | 19.970 |
-| Spira Tigrex | 213 | — | [Attacco su](../abilita/attacco-su.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×18<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×4 | 19.970 |
-| Schinieri Tigrex | 213 | — | [Guardia](../abilita/guardia.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×18<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×4 | 19.970 |
-| **Totale** | **1.065** | **3** |  |  |  |
+| Elmo Tigrex | 256 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×18<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×4 | 19.970 |
+| Cotta Tigrex | 256 | 1 | [Tenacia](../abilita/tenacia.md) 1 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×18<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×4 | 19.970 |
+| Bracciali Tigrex | 256 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×18<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×4 | 19.970 |
+| Spira Tigrex | 256 | — | [Attacco su](../abilita/attacco-su.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×18<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×4 | 19.970 |
+| Schinieri Tigrex | 256 | — | [Guardia](../abilita/guardia.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×18<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×4 | 19.970 |
+| **Totale** | **1.280** | **3** |  |  |  |
 
 </div>
 
@@ -45,12 +45,12 @@ Armatura di **rango C**, con i materiali del [Tigrex](../mostri/043-tigrex.md) (
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Tigrex | 331 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×49<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.600 |
-| Cotta Tigrex | 331 | 1 | [Tenacia](../abilita/tenacia.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×49<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.600 |
-| Bracciali Tigrex | 331 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×49<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.600 |
-| Spira Tigrex | 331 | 1 | [Furia](../abilita/furia.md) 1 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×49<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.600 |
-| Schinieri Tigrex | 331 | 1 | [Guardia](../abilita/guardia.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×49<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.600 |
-| **Totale** | **1.655** | **5** |  |  |  |
+| Elmo Tigrex | 397 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×49<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.600 |
+| Cotta Tigrex | 397 | 1 | [Tenacia](../abilita/tenacia.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×49<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.600 |
+| Bracciali Tigrex | 397 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×49<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.600 |
+| Spira Tigrex | 397 | 1 | [Furia](../abilita/furia.md) 1 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×49<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.600 |
+| Schinieri Tigrex | 397 | 1 | [Guardia](../abilita/guardia.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×49<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.600 |
+| **Totale** | **1.985** | **5** |  |  |  |
 
 </div>
 
@@ -60,12 +60,12 @@ Armatura di **rango C**, con i materiali del [Tigrex](../mostri/043-tigrex.md) (
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Tigrex | 436 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×74<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×38<br>[Tigrex: Gemma](../oggetti/tigrex-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 100.180 |
-| Cotta Tigrex | 436 | 2 | [Tenacia](../abilita/tenacia.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×74<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×38<br>[Tigrex: Gemma](../oggetti/tigrex-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 100.180 |
-| Bracciali Tigrex | 436 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×74<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×38<br>[Tigrex: Gemma](../oggetti/tigrex-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 100.180 |
-| Spira Tigrex | 436 | 1 | [Furia](../abilita/furia.md) 1 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×74<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×38<br>[Tigrex: Gemma](../oggetti/tigrex-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 100.180 |
-| Schinieri Tigrex | 436 | 1 | [Guardia](../abilita/guardia.md) 3 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×74<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×38<br>[Tigrex: Gemma](../oggetti/tigrex-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 100.180 |
-| **Totale** | **2.180** | **7** |  |  |  |
+| Elmo Tigrex | 523 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×93<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×48<br>[Tigrex: Gemma](../oggetti/tigrex-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.180 |
+| Cotta Tigrex | 523 | 2 | [Tenacia](../abilita/tenacia.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×93<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×48<br>[Tigrex: Gemma](../oggetti/tigrex-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.180 |
+| Bracciali Tigrex | 523 | 1 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×93<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×48<br>[Tigrex: Gemma](../oggetti/tigrex-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.180 |
+| Spira Tigrex | 523 | 1 | [Furia](../abilita/furia.md) 1 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×93<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×48<br>[Tigrex: Gemma](../oggetti/tigrex-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.180 |
+| Schinieri Tigrex | 523 | 1 | [Guardia](../abilita/guardia.md) 3 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×93<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×48<br>[Tigrex: Gemma](../oggetti/tigrex-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.180 |
+| **Totale** | **2.615** | **7** |  |  |  |
 
 </div>
 
@@ -75,12 +75,12 @@ Armatura di **rango C**, con i materiali del [Tigrex](../mostri/043-tigrex.md) (
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Tigrex | 563 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×180<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×108<br>[Tigrex: Gemma](../oggetti/tigrex-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 217.750 |
-| Cotta Tigrex | 563 | 2 | [Furia](../abilita/furia.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×180<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×108<br>[Tigrex: Gemma](../oggetti/tigrex-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 217.750 |
-| Bracciali Tigrex | 563 | 2 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Concentrazione](../abilita/concentrazione.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×180<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×108<br>[Tigrex: Gemma](../oggetti/tigrex-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 217.750 |
-| Spira Tigrex | 563 | 1 | [Furia](../abilita/furia.md) 2<br>[Evasione](../abilita/evasione.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×180<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×108<br>[Tigrex: Gemma](../oggetti/tigrex-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 217.750 |
-| Schinieri Tigrex | 563 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×180<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×108<br>[Tigrex: Gemma](../oggetti/tigrex-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 217.750 |
-| **Totale** | **2.815** | **9** |  |  |  |
+| Elmo Tigrex | 676 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×360<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×216<br>[Tigrex: Gemma](../oggetti/tigrex-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 217.750 |
+| Cotta Tigrex | 676 | 2 | [Furia](../abilita/furia.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×360<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×216<br>[Tigrex: Gemma](../oggetti/tigrex-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 217.750 |
+| Bracciali Tigrex | 676 | 2 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Concentrazione](../abilita/concentrazione.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×360<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×216<br>[Tigrex: Gemma](../oggetti/tigrex-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 217.750 |
+| Spira Tigrex | 676 | 1 | [Furia](../abilita/furia.md) 2<br>[Evasione](../abilita/evasione.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×360<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×216<br>[Tigrex: Gemma](../oggetti/tigrex-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 217.750 |
+| Schinieri Tigrex | 676 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | [Tigrex: Scaglia](../oggetti/tigrex-scaglia.md) ×360<br>[Tigrex: Zanna](../oggetti/tigrex-zanna.md) ×216<br>[Tigrex: Gemma](../oggetti/tigrex-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 217.750 |
+| **Totale** | **3.380** | **9** |  |  |  |
 
 </div>
 

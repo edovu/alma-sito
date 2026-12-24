@@ -11,7 +11,7 @@ Pianta della **Fattoria**, disponibile dal livello 420 del cacciatore.
 
 ## A cosa serve
 
-- **Armature:** [Set Saggezza](../armature/set-saggezza.md) (T4 ×74 a pezzo)
+- **Armature:** [Set Saggezza](../armature/set-saggezza.md) (T4 ×93 a pezzo)
 - **Villaggio:** [Capo](../villaggio/capo.md) livello 7 ×122, [Capo](../villaggio/capo.md) livello 8 ×130, [Capo](../villaggio/capo.md) livello 9 ×136, [Fattoria](../villaggio/fattoria.md) livello 7 ×122, [Fattoria](../villaggio/fattoria.md) livello 8 ×130, [Fattoria](../villaggio/fattoria.md) livello 9 ×136 (totale della gilda)
 
 ## Mercato

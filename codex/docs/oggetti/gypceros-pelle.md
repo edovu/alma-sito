@@ -11,7 +11,7 @@ Materiale **comune** del [Gypceros](../mostri/025-gypceros.md), il mostro di gra
 ## A cosa serve
 
 - **Armi:** Status II (tutte le classi, ×151)
-- **Armature:** [Set Gypceros](../armature/set-gypceros.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo)
+- **Armature:** [Set Gypceros](../armature/set-gypceros.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×360 a pezzo)
 - **Gemme:** [Gemma Status up I](gemma-status-up-i.md) ×17, [Gemma Attacco Status I](gemma-attacco-status-i.md) ×17
 - **Villaggio:** [Calderone](../villaggio/calderone.md) livello 2 ×235 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.

@@ -11,7 +11,7 @@ Materiale **comune** del [Rathian dorata](../mostri/084-rathian-dorata.md), il m
 ## A cosa serve
 
 - **Armi:** Fuoco III (tutte le classi, ×420)
-- **Armature:** [Set Rathian dorata](../armature/set-rathian-dorata.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo)
+- **Armature:** [Set Rathian dorata](../armature/set-rathian-dorata.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×360 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

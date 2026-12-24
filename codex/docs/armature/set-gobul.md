@@ -27,12 +27,12 @@ Armatura di **rango C**, con i materiali del [Gobul](../mostri/042-gobul.md) (gr
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gobul | 213 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×18<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×4 | 19.860 |
-| Cotta Gobul | 213 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×18<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×4 | 19.860 |
-| Bracciali Gobul | 213 | 1 | [Pazienza](../abilita/pazienza.md) 1 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×18<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×4 | 19.860 |
-| Spira Gobul | 213 | — | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×18<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×4 | 19.860 |
-| Schinieri Gobul | 213 | — | [Attacco su](../abilita/attacco-su.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×18<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×4 | 19.860 |
-| **Totale** | **1.065** | **3** |  |  |  |
+| Elmo Gobul | 256 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×18<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×4 | 19.860 |
+| Cotta Gobul | 256 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×18<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×4 | 19.860 |
+| Bracciali Gobul | 256 | 1 | [Pazienza](../abilita/pazienza.md) 1 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×18<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×4 | 19.860 |
+| Spira Gobul | 256 | — | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×18<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×4 | 19.860 |
+| Schinieri Gobul | 256 | — | [Attacco su](../abilita/attacco-su.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×18<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×4 | 19.860 |
+| **Totale** | **1.280** | **3** |  |  |  |
 
 </div>
 
@@ -42,12 +42,12 @@ Armatura di **rango C**, con i materiali del [Gobul](../mostri/042-gobul.md) (gr
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gobul | 330 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×49<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.410 |
-| Cotta Gobul | 330 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×49<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.410 |
-| Bracciali Gobul | 330 | 1 | [Pazienza](../abilita/pazienza.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×49<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.410 |
-| Spira Gobul | 330 | 1 | [Fomentare](../abilita/fomentare.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×49<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.410 |
-| Schinieri Gobul | 330 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×49<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.410 |
-| **Totale** | **1.650** | **5** |  |  |  |
+| Elmo Gobul | 396 | 1 | [Incoraggiare](../abilita/incoraggiare.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×49<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.410 |
+| Cotta Gobul | 396 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×49<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.410 |
+| Bracciali Gobul | 396 | 1 | [Pazienza](../abilita/pazienza.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×49<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.410 |
+| Spira Gobul | 396 | 1 | [Fomentare](../abilita/fomentare.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×49<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.410 |
+| Schinieri Gobul | 396 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×49<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.410 |
+| **Totale** | **1.980** | **5** |  |  |  |
 
 </div>
 
@@ -57,12 +57,12 @@ Armatura di **rango C**, con i materiali del [Gobul](../mostri/042-gobul.md) (gr
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gobul | 436 | 2 | [Fomentare](../abilita/fomentare.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×74<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×38<br>[Gobul: Gemma](../oggetti/gobul-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 99.970 |
-| Cotta Gobul | 436 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×74<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×38<br>[Gobul: Gemma](../oggetti/gobul-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 99.970 |
-| Bracciali Gobul | 436 | 1 | [Pazienza](../abilita/pazienza.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×74<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×38<br>[Gobul: Gemma](../oggetti/gobul-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 99.970 |
-| Spira Gobul | 436 | 1 | [Fomentare](../abilita/fomentare.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×74<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×38<br>[Gobul: Gemma](../oggetti/gobul-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 99.970 |
-| Schinieri Gobul | 436 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×74<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×38<br>[Gobul: Gemma](../oggetti/gobul-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 99.970 |
-| **Totale** | **2.180** | **7** |  |  |  |
+| Elmo Gobul | 523 | 2 | [Fomentare](../abilita/fomentare.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×93<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×48<br>[Gobul: Gemma](../oggetti/gobul-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 99.970 |
+| Cotta Gobul | 523 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×93<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×48<br>[Gobul: Gemma](../oggetti/gobul-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 99.970 |
+| Bracciali Gobul | 523 | 1 | [Pazienza](../abilita/pazienza.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×93<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×48<br>[Gobul: Gemma](../oggetti/gobul-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 99.970 |
+| Spira Gobul | 523 | 1 | [Fomentare](../abilita/fomentare.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×93<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×48<br>[Gobul: Gemma](../oggetti/gobul-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 99.970 |
+| Schinieri Gobul | 523 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×93<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×48<br>[Gobul: Gemma](../oggetti/gobul-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 99.970 |
+| **Totale** | **2.615** | **7** |  |  |  |
 
 </div>
 
@@ -72,12 +72,12 @@ Armatura di **rango C**, con i materiali del [Gobul](../mostri/042-gobul.md) (gr
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gobul | 562 | 2 | [Incoraggiare](../abilita/incoraggiare.md) 2<br>[Maestro del Ko](../abilita/maestro-del-ko.md) 1 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×180<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×108<br>[Gobul: Gemma](../oggetti/gobul-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 217.490 |
-| Cotta Gobul | 562 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Oscurità](../abilita/oscurita.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×180<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×108<br>[Gobul: Gemma](../oggetti/gobul-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 217.490 |
-| Bracciali Gobul | 562 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Concentrazione](../abilita/concentrazione.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×180<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×108<br>[Gobul: Gemma](../oggetti/gobul-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 217.490 |
-| Spira Gobul | 562 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Fomentare](../abilita/fomentare.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×180<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×108<br>[Gobul: Gemma](../oggetti/gobul-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 217.490 |
-| Schinieri Gobul | 562 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×180<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×108<br>[Gobul: Gemma](../oggetti/gobul-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 217.490 |
-| **Totale** | **2.810** | **9** |  |  |  |
+| Elmo Gobul | 674 | 2 | [Incoraggiare](../abilita/incoraggiare.md) 2<br>[Maestro del Ko](../abilita/maestro-del-ko.md) 1 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×360<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×216<br>[Gobul: Gemma](../oggetti/gobul-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 217.490 |
+| Cotta Gobul | 674 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Oscurità](../abilita/oscurita.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×360<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×216<br>[Gobul: Gemma](../oggetti/gobul-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 217.490 |
+| Bracciali Gobul | 674 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Concentrazione](../abilita/concentrazione.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×360<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×216<br>[Gobul: Gemma](../oggetti/gobul-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 217.490 |
+| Spira Gobul | 674 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Fomentare](../abilita/fomentare.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×360<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×216<br>[Gobul: Gemma](../oggetti/gobul-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 217.490 |
+| Schinieri Gobul | 674 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 2 | [Gobul: Pelle](../oggetti/gobul-pelle.md) ×360<br>[Gobul: Esca](../oggetti/gobul-esca.md) ×216<br>[Gobul: Gemma](../oggetti/gobul-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 217.490 |
+| **Totale** | **3.370** | **9** |  |  |  |
 
 </div>
 

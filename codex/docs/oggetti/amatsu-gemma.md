@@ -11,7 +11,7 @@ Materiale **raro** del [Amatsu](../mostri/086-amatsu.md), il mostro di grado 86.
 ## A cosa serve
 
 - **Armi:** Acqua VI (tutte le classi, ×601); Acqua VII (tutte le classi, ×781); Acqua VIII (tutte le classi, ×1.009)
-- **Armature:** [Set Amatsu](../armature/set-amatsu.md) (T4 ×7 a pezzo, T5 ×24 a pezzo)
+- **Armature:** [Set Amatsu](../armature/set-amatsu.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
 - **Gemme:** [Gemma Attacco su III](gemma-attacco-su-iii.md) ×63, [Gemma Furia III](gemma-furia-iii.md) ×63, [Gemma Tutto per tutto III](gemma-tutto-per-tutto-iii.md) ×161, [Gemma Evasione assoluta III](gemma-evasione-assoluta-iii.md) ×161
 - **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 9 ×886 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.

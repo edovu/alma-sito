@@ -11,7 +11,7 @@ Pianta della **Fattoria**, disponibile dal livello 200 del cacciatore.
 ## A cosa serve
 
 - **Armi:** Fattoria VI (tutte le classi, ×59); Fattoria VII (tutte le classi, ×77); Fattoria VIII (tutte le classi, ×100)
-- **Armature:** [Set Avidità](../armature/set-avidita.md) (T4 ×74 a pezzo); [Set Saggezza](../armature/set-saggezza.md) (T3 ×49 a pezzo)
+- **Armature:** [Set Avidità](../armature/set-avidita.md) (T4 ×93 a pezzo); [Set Saggezza](../armature/set-saggezza.md) (T3 ×49 a pezzo)
 - **Villaggio:** [Capo](../villaggio/capo.md) livello 3 ×68, [Fattoria](../villaggio/fattoria.md) livello 3 ×68 (totale della gilda)
 
 ## Mercato

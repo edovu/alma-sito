@@ -11,7 +11,7 @@ Materiale **raro** del [Shagaru Magala](../mostri/092-shagaru-magala.md), il mos
 ## A cosa serve
 
 - **Armi:** Ghiaccio VI (tutte le classi, ×645); Ghiaccio VII (tutte le classi, ×838); Ghiaccio VIII (tutte le classi, ×1.083)
-- **Armature:** [Set Shagaru Magala](../armature/set-shagaru-magala.md) (T4 ×7 a pezzo, T5 ×24 a pezzo)
+- **Armature:** [Set Shagaru Magala](../armature/set-shagaru-magala.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
 - **Gemme:** [Gemma Punto debole III](gemma-punto-debole-iii.md) ×63, [Gemma Fortezza III](gemma-fortezza-iii.md) ×63
 - **Villaggio:** [Fattoria](../villaggio/fattoria.md) livello 10 ×945 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.

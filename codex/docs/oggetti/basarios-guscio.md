@@ -10,7 +10,7 @@ Materiale **comune** del [Basarios](../mostri/045-basarios.md), il mostro di gra
 
 ## A cosa serve
 
-- **Armature:** [Set Basarios](../armature/set-basarios.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo)
+- **Armature:** [Set Basarios](../armature/set-basarios.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×360 a pezzo)
 - **Villaggio:** [Balista](../villaggio/balista.md) livello 4 ×382, [Calderone](../villaggio/calderone.md) livello 3 ×547 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

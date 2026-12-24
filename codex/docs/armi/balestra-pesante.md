@@ -10,15 +10,15 @@ Arma a distanza. Ogni tre colpi uno è potenziato e fa sanguinare il mostro.
 4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,2** più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
 5. **− difesa del mostro** (le armi Tuono e Antico ne ignorano una parte: la *Perforazione*), poi i bonus finali (stati, veleno, essenze di squadra…).
 
-**Esempio:** al livello 100 (attacco 115) con **Balestra pesante Osso VI** (attacco ×1,772), il primo colpo della combo (×1,3) vale 115 × 1,772 × 1,3 ≈ **265**, prima di critico e difesa del mostro.
+**Esempio:** al livello 100 (attacco 115) con **Balestra pesante Osso VI** (attacco ×1,772), il primo colpo della combo (×1,2) vale 115 × 1,772 × 1,2 ≈ **245**, prima di critico e difesa del mostro.
 
 Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
 ## Combo
 
-Ogni colpo vale **×1,3** (dalla 0.12.5; nella 0.12.1 ×1,5, prima ×1,15); giro di **3 colpi**, uno dei quali (a caso) è un **colpo potenziato** (dalla 0.12).
+Ogni colpo vale **×1,2** (dalla 0.12.6; nella 0.12.5 ×1,3, nella 0.12.1 ×1,5, prima ×1,15); giro di **3 colpi**, uno dei quali (a caso) è un **colpo potenziato** (dalla 0.12).
 
-- **Colpo potenziato**: da ×1,1 a ×1,5 in più (a caso) e **3 stack di sanguinamento**.
+- **Colpo potenziato**: da ×1,1 a ×1,5 in più (a caso); dalla 0.12.6 non applica più il sanguinamento.
 - Dalla 0.12.5 anche **gli altri 2 colpi** del giro possono essere potenziati:
 
 | [Balistica](../abilita/balistica.md) | Probabilità per ciascuno degli altri 2 colpi | Colpi potenziati per giro, in media |
@@ -29,7 +29,7 @@ Ogni colpo vale **×1,3** (dalla 0.12.5; nella 0.12.1 ×1,5, prima ×1,15); giro
 
 - Il colpo potenziato vale sempre da ×1,1 a ×1,5: dalla 0.12.5 Balistica non ne alza più il massimo.
 - **Critico**: della difesa del mostro conta solo il **60%**.
-- [Artiglieria](../abilita/artiglieria.md) e [Cartucciera](../abilita/cartucciera.md) aumentano il danno; [Sovraccarico](../abilita/sovraccarico.md) dà Balistica 1 (livello 1) o 2 (livelli 2-3).
+- [Artiglieria](../abilita/artiglieria.md) e [Cartucciera](../abilita/cartucciera.md) aumentano il danno; dalla 0.12.6 [Carica su](../abilita/carica-su.md) non vale più sulla Balestra pesante. [Sovraccarico](../abilita/sovraccarico.md) dà Balistica 1 (livello 1) o 2 (livelli 2-3).
 - Con [Tutto per tutto](../abilita/tutto-per-tutto.md) il colpo potenziato c'è solo con Balistica (dalla 0.12.5; prima mai).
 
 ## Armi
@@ -124,14 +124,14 @@ Si parte da un grado I qualsiasi, per esempio **Balestra pesante Osso I**. Ogni 
 
 | Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
-| Balestra pesante Status I | +89% | — | — | — | 10% | — | Iodrome: Gemma ×13<br>Gypceros: Cresta ×27<br>Nerscylla: Seta ×27 | 26.657 | — |
-| Balestra pesante Status II | +134% | — | — | — | 16% | — | Gypceros: Cresta ×76<br>Gypceros: Pelle ×151<br>Minerale di fucium ×41 | 78.221 | Balestra pesante Status I |
-| Balestra pesante Status III | +190% | — | — | — | 21% | — | Nerscylla: Seta ×158<br>Nerscylla: Carapace ×315<br>Pietra focaia ×87 | 141.294 | Balestra pesante Status II |
-| Balestra pesante Status IV | +259% | — | — | — | 27% | — | Malfestio: Piuma ×258<br>Malfestio: Becco ×515<br>Pietra Ultimas ×138 | 212.868 | Balestra pesante Status III |
-| Balestra pesante Status V | +344% | — | — | — | 33% | — | Chameleos: Gemma ×418<br>Chameleos: Coda ×832<br>Pietra Ultimas ×197 | 291.383 | Balestra pesante Status IV |
-| Balestra pesante Status VI | +450% | — | — | — | 39% | — | Najarala: Gemma ×559<br>Najarala: Scaglia ×1.115<br>Ticket sfida IV ×1 | 375.850 | Balestra pesante Status V |
-| Balestra pesante Status VII | +581% | — | — | — | 44% | — | Najarala: Gemma ×726<br>Najarala: Scaglia ×1.450<br>Ticket sfida VI ×1 | 460.317 | Balestra pesante Status VI |
-| Balestra pesante Status VIII | +743% | — | — | — | 50% | — | Najarala: Gemma ×938<br>Najarala: Scaglia ×1.873<br>Ticket sfida VI ×1 | 544.784 | Balestra pesante Status VII |
+| Balestra pesante Status I | +98% | — | — | — | 10% | — | Iodrome: Gemma ×13<br>Gypceros: Cresta ×27<br>Nerscylla: Seta ×27 | 26.657 | — |
+| Balestra pesante Status II | +146% | — | — | — | 16% | — | Gypceros: Cresta ×76<br>Gypceros: Pelle ×151<br>Minerale di fucium ×41 | 78.221 | Balestra pesante Status I |
+| Balestra pesante Status III | +204% | — | — | — | 21% | — | Nerscylla: Seta ×158<br>Nerscylla: Carapace ×315<br>Pietra focaia ×87 | 141.294 | Balestra pesante Status II |
+| Balestra pesante Status IV | +276% | — | — | — | 27% | — | Malfestio: Piuma ×258<br>Malfestio: Becco ×515<br>Pietra Ultimas ×138 | 212.868 | Balestra pesante Status III |
+| Balestra pesante Status V | +366% | — | — | — | 33% | — | Chameleos: Gemma ×418<br>Chameleos: Coda ×832<br>Pietra Ultimas ×197 | 291.383 | Balestra pesante Status IV |
+| Balestra pesante Status VI | +477% | — | — | — | 39% | — | Najarala: Gemma ×559<br>Najarala: Scaglia ×1.115<br>Ticket sfida IV ×1 | 375.850 | Balestra pesante Status V |
+| Balestra pesante Status VII | +615% | — | — | — | 44% | — | Najarala: Gemma ×726<br>Najarala: Scaglia ×1.450<br>Ticket sfida VI ×1 | 460.317 | Balestra pesante Status VI |
+| Balestra pesante Status VIII | +785% | — | — | — | 50% | — | Najarala: Gemma ×938<br>Najarala: Scaglia ×1.873<br>Ticket sfida VI ×1 | 544.784 | Balestra pesante Status VII |
 
 </div>
 

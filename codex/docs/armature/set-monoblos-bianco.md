@@ -27,12 +27,12 @@ Armatura di **rango A**, con i materiali del [Monoblos bianco](../mostri/079-mon
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Monoblos bianco | 237 | 2 | [Scherma](../abilita/scherma.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×18<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×4 | 24.060 |
-| Cotta Monoblos bianco | 237 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×18<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×4 | 24.060 |
-| Bracciali Monoblos bianco | 237 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×18<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×4 | 24.060 |
-| Spira Monoblos bianco | 237 | 1 | [Indebolito](../abilita/indebolito.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×18<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×4 | 24.060 |
-| Schinieri Monoblos bianco | 237 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×18<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×4 | 24.060 |
-| **Totale** | **1.185** | **7** |  |  |  |
+| Elmo Monoblos bianco | 284 | 2 | [Scherma](../abilita/scherma.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×18<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×4 | 24.060 |
+| Cotta Monoblos bianco | 284 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×18<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×4 | 24.060 |
+| Bracciali Monoblos bianco | 284 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×18<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×4 | 24.060 |
+| Spira Monoblos bianco | 284 | 1 | [Indebolito](../abilita/indebolito.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×18<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×4 | 24.060 |
+| Schinieri Monoblos bianco | 284 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×18<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×4 | 24.060 |
+| **Totale** | **1.420** | **7** |  |  |  |
 
 </div>
 
@@ -42,12 +42,12 @@ Armatura di **rango A**, con i materiali del [Monoblos bianco](../mostri/079-mon
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Monoblos bianco | 348 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×49<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.330 |
-| Cotta Monoblos bianco | 348 | 2 | [Oscurità](../abilita/oscurita.md) 1 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×49<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.330 |
-| Bracciali Monoblos bianco | 348 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×49<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.330 |
-| Spira Monoblos bianco | 348 | 1 | [Indebolito](../abilita/indebolito.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×49<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.330 |
-| Schinieri Monoblos bianco | 348 | 2 | [Attacco forte](../abilita/attacco-forte.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×49<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.330 |
-| **Totale** | **1.740** | **9** |  |  |  |
+| Elmo Monoblos bianco | 418 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×49<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.330 |
+| Cotta Monoblos bianco | 418 | 2 | [Oscurità](../abilita/oscurita.md) 1 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×49<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.330 |
+| Bracciali Monoblos bianco | 418 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×49<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.330 |
+| Spira Monoblos bianco | 418 | 1 | [Indebolito](../abilita/indebolito.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×49<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.330 |
+| Schinieri Monoblos bianco | 418 | 2 | [Attacco forte](../abilita/attacco-forte.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×49<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.330 |
+| **Totale** | **2.090** | **9** |  |  |  |
 
 </div>
 
@@ -57,12 +57,12 @@ Armatura di **rango A**, con i materiali del [Monoblos bianco](../mostri/079-mon
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Monoblos bianco | 449 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×74<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×38<br>[Monoblos bianco: Gemma](../oggetti/monoblos-bianco-gemma.md) ×7<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×26 | 107.820 |
-| Cotta Monoblos bianco | 449 | 3 | [Oscurità](../abilita/oscurita.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×74<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×38<br>[Monoblos bianco: Gemma](../oggetti/monoblos-bianco-gemma.md) ×7<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×26 | 107.820 |
-| Bracciali Monoblos bianco | 449 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×74<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×38<br>[Monoblos bianco: Gemma](../oggetti/monoblos-bianco-gemma.md) ×7<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×26 | 107.820 |
-| Spira Monoblos bianco | 449 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×74<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×38<br>[Monoblos bianco: Gemma](../oggetti/monoblos-bianco-gemma.md) ×7<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×26 | 107.820 |
-| Schinieri Monoblos bianco | 449 | 2 | [Attacco forte](../abilita/attacco-forte.md) 3 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×74<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×38<br>[Monoblos bianco: Gemma](../oggetti/monoblos-bianco-gemma.md) ×7<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×26 | 107.820 |
-| **Totale** | **2.245** | **11** |  |  |  |
+| Elmo Monoblos bianco | 539 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×93<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×48<br>[Monoblos bianco: Gemma](../oggetti/monoblos-bianco-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.820 |
+| Cotta Monoblos bianco | 539 | 3 | [Oscurità](../abilita/oscurita.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×93<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×48<br>[Monoblos bianco: Gemma](../oggetti/monoblos-bianco-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.820 |
+| Bracciali Monoblos bianco | 539 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×93<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×48<br>[Monoblos bianco: Gemma](../oggetti/monoblos-bianco-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.820 |
+| Spira Monoblos bianco | 539 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×93<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×48<br>[Monoblos bianco: Gemma](../oggetti/monoblos-bianco-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.820 |
+| Schinieri Monoblos bianco | 539 | 2 | [Attacco forte](../abilita/attacco-forte.md) 3 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×93<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×48<br>[Monoblos bianco: Gemma](../oggetti/monoblos-bianco-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.820 |
+| **Totale** | **2.695** | **11** |  |  |  |
 
 </div>
 
@@ -72,12 +72,12 @@ Armatura di **rango A**, con i materiali del [Monoblos bianco](../mostri/079-mon
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Monoblos bianco | 568 | 3 | [Opportunista](../abilita/opportunista.md) 3<br>[Scherma](../abilita/scherma.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×180<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×108<br>[Monoblos bianco: Gemma](../oggetti/monoblos-bianco-gemma.md) ×24<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×72 | 227.060 |
-| Cotta Monoblos bianco | 568 | 3 | [Punto debole](../abilita/punto-debole.md) 3<br>[Oscurità](../abilita/oscurita.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×180<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×108<br>[Monoblos bianco: Gemma](../oggetti/monoblos-bianco-gemma.md) ×24<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×72 | 227.060 |
-| Bracciali Monoblos bianco | 568 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Carica su](../abilita/carica-su.md) 1 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×180<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×108<br>[Monoblos bianco: Gemma](../oggetti/monoblos-bianco-gemma.md) ×24<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×72 | 227.060 |
-| Spira Monoblos bianco | 568 | 2 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×180<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×108<br>[Monoblos bianco: Gemma](../oggetti/monoblos-bianco-gemma.md) ×24<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×72 | 227.060 |
-| Schinieri Monoblos bianco | 568 | 2 | [Furia](../abilita/furia.md) 3<br>[Status up](../abilita/status-up.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×180<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×108<br>[Monoblos bianco: Gemma](../oggetti/monoblos-bianco-gemma.md) ×24<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×72 | 227.060 |
-| **Totale** | **2.840** | **13** |  |  |  |
+| Elmo Monoblos bianco | 682 | 3 | [Opportunista](../abilita/opportunista.md) 3<br>[Scherma](../abilita/scherma.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×360<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×216<br>[Monoblos bianco: Gemma](../oggetti/monoblos-bianco-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 227.060 |
+| Cotta Monoblos bianco | 682 | 3 | [Punto debole](../abilita/punto-debole.md) 3<br>[Oscurità](../abilita/oscurita.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×360<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×216<br>[Monoblos bianco: Gemma](../oggetti/monoblos-bianco-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 227.060 |
+| Bracciali Monoblos bianco | 682 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Carica su](../abilita/carica-su.md) 1 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×360<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×216<br>[Monoblos bianco: Gemma](../oggetti/monoblos-bianco-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 227.060 |
+| Spira Monoblos bianco | 682 | 2 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×360<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×216<br>[Monoblos bianco: Gemma](../oggetti/monoblos-bianco-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 227.060 |
+| Schinieri Monoblos bianco | 682 | 2 | [Furia](../abilita/furia.md) 3<br>[Status up](../abilita/status-up.md) 2 | [Monoblos bianco: Guscio](../oggetti/monoblos-bianco-guscio.md) ×360<br>[Monoblos bianco: Corno](../oggetti/monoblos-bianco-corno.md) ×216<br>[Monoblos bianco: Gemma](../oggetti/monoblos-bianco-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 227.060 |
+| **Totale** | **3.410** | **13** |  |  |  |
 
 </div>
 

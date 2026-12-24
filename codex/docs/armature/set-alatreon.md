@@ -30,12 +30,12 @@ Armatura di **rango S**, con i materiali del [Alatreon](../mostri/094-alatreon.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Alatreon | 247 | 2 | [Giocoliere](../abilita/giocoliere.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×18<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×4 | 25.820 |
-| Cotta Alatreon | 247 | 2 | [Furia](../abilita/furia.md) 1 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×18<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×4 | 25.820 |
-| Bracciali Alatreon | 247 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×18<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×4 | 25.820 |
-| Spira Alatreon | 247 | 1 | [Status up](../abilita/status-up.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×18<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×4 | 25.820 |
-| Schinieri Alatreon | 247 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×18<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×4 | 25.820 |
-| **Totale** | **1.235** | **9** |  |  |  |
+| Elmo Alatreon | 296 | 2 | [Giocoliere](../abilita/giocoliere.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×18<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×4 | 25.820 |
+| Cotta Alatreon | 296 | 2 | [Furia](../abilita/furia.md) 1 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×18<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×4 | 25.820 |
+| Bracciali Alatreon | 296 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×18<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×4 | 25.820 |
+| Spira Alatreon | 296 | 1 | [Status up](../abilita/status-up.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×18<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×4 | 25.820 |
+| Schinieri Alatreon | 296 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×18<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×4 | 25.820 |
+| **Totale** | **1.480** | **9** |  |  |  |
 
 </div>
 
@@ -45,12 +45,12 @@ Armatura di **rango S**, con i materiali del [Alatreon](../mostri/094-alatreon.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Alatreon | 355 | 2 | [Giocoliere](../abilita/giocoliere.md) 1<br>[Instancabile](../abilita/instancabile.md) 1 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×49<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.190 |
-| Cotta Alatreon | 355 | 3 | [Furia](../abilita/furia.md) 1 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×49<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.190 |
-| Bracciali Alatreon | 355 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×49<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.190 |
-| Spira Alatreon | 355 | 2 | [Status up](../abilita/status-up.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×49<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.190 |
-| Schinieri Alatreon | 355 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Medicina](../abilita/medicina.md) 1 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×49<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.190 |
-| **Totale** | **1.775** | **11** |  |  |  |
+| Elmo Alatreon | 426 | 2 | [Giocoliere](../abilita/giocoliere.md) 1<br>[Instancabile](../abilita/instancabile.md) 1 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×49<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.190 |
+| Cotta Alatreon | 426 | 3 | [Furia](../abilita/furia.md) 1 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×49<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.190 |
+| Bracciali Alatreon | 426 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×49<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.190 |
+| Spira Alatreon | 426 | 2 | [Status up](../abilita/status-up.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×49<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.190 |
+| Schinieri Alatreon | 426 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Medicina](../abilita/medicina.md) 1 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×49<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.190 |
+| **Totale** | **2.130** | **11** |  |  |  |
 
 </div>
 
@@ -60,12 +60,12 @@ Armatura di **rango S**, con i materiali del [Alatreon](../mostri/094-alatreon.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Alatreon | 455 | 3 | [Giocoliere](../abilita/giocoliere.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×74<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×38<br>[Alatreon: Gemma](../oggetti/alatreon-gemma.md) ×7<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×26 | 111.050 |
-| Cotta Alatreon | 455 | 3 | [Furia](../abilita/furia.md) 1<br>[Stamina su](../abilita/stamina-su.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×74<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×38<br>[Alatreon: Gemma](../oggetti/alatreon-gemma.md) ×7<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×26 | 111.050 |
-| Bracciali Alatreon | 455 | 3 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×74<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×38<br>[Alatreon: Gemma](../oggetti/alatreon-gemma.md) ×7<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×26 | 111.050 |
-| Spira Alatreon | 455 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Scherma](../abilita/scherma.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×74<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×38<br>[Alatreon: Gemma](../oggetti/alatreon-gemma.md) ×7<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×26 | 111.050 |
-| Schinieri Alatreon | 455 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Medicina](../abilita/medicina.md) 1 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×74<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×38<br>[Alatreon: Gemma](../oggetti/alatreon-gemma.md) ×7<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×26 | 111.050 |
-| **Totale** | **2.275** | **13** |  |  |  |
+| Elmo Alatreon | 546 | 3 | [Giocoliere](../abilita/giocoliere.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×93<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×48<br>[Alatreon: Gemma](../oggetti/alatreon-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.050 |
+| Cotta Alatreon | 546 | 3 | [Furia](../abilita/furia.md) 1<br>[Stamina su](../abilita/stamina-su.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×93<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×48<br>[Alatreon: Gemma](../oggetti/alatreon-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.050 |
+| Bracciali Alatreon | 546 | 3 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×93<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×48<br>[Alatreon: Gemma](../oggetti/alatreon-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.050 |
+| Spira Alatreon | 546 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Scherma](../abilita/scherma.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×93<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×48<br>[Alatreon: Gemma](../oggetti/alatreon-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.050 |
+| Schinieri Alatreon | 546 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Medicina](../abilita/medicina.md) 1 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×93<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×48<br>[Alatreon: Gemma](../oggetti/alatreon-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.050 |
+| **Totale** | **2.730** | **13** |  |  |  |
 
 </div>
 
@@ -75,12 +75,12 @@ Armatura di **rango S**, con i materiali del [Alatreon](../mostri/094-alatreon.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Alatreon | 570 | 3 | [Instancabile](../abilita/instancabile.md) 3<br>[Giocoliere](../abilita/giocoliere.md) 1 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×180<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×108<br>[Alatreon: Gemma](../oggetti/alatreon-gemma.md) ×24<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×72 | 230.970 |
-| Cotta Alatreon | 570 | 3 | [Furia](../abilita/furia.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×180<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×108<br>[Alatreon: Gemma](../oggetti/alatreon-gemma.md) ×24<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×72 | 230.970 |
-| Bracciali Alatreon | 570 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×180<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×108<br>[Alatreon: Gemma](../oggetti/alatreon-gemma.md) ×24<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×72 | 230.970 |
-| Spira Alatreon | 570 | 3 | [Anormalità](../abilita/anormalita.md) 3<br>[Scherma](../abilita/scherma.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×180<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×108<br>[Alatreon: Gemma](../oggetti/alatreon-gemma.md) ×24<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×72 | 230.970 |
-| Schinieri Alatreon | 570 | 3 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Medicina](../abilita/medicina.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×180<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×108<br>[Alatreon: Gemma](../oggetti/alatreon-gemma.md) ×24<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×72 | 230.970 |
-| **Totale** | **2.850** | **15** |  |  |  |
+| Elmo Alatreon | 684 | 3 | [Instancabile](../abilita/instancabile.md) 3<br>[Giocoliere](../abilita/giocoliere.md) 1 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×360<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×216<br>[Alatreon: Gemma](../oggetti/alatreon-gemma.md) ×48<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×144 | 230.970 |
+| Cotta Alatreon | 684 | 3 | [Furia](../abilita/furia.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×360<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×216<br>[Alatreon: Gemma](../oggetti/alatreon-gemma.md) ×48<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×144 | 230.970 |
+| Bracciali Alatreon | 684 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×360<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×216<br>[Alatreon: Gemma](../oggetti/alatreon-gemma.md) ×48<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×144 | 230.970 |
+| Spira Alatreon | 684 | 3 | [Anormalità](../abilita/anormalita.md) 3<br>[Scherma](../abilita/scherma.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×360<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×216<br>[Alatreon: Gemma](../oggetti/alatreon-gemma.md) ×48<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×144 | 230.970 |
+| Schinieri Alatreon | 684 | 3 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Medicina](../abilita/medicina.md) 2 | [Alatreon: Scaglia](../oggetti/alatreon-scaglia.md) ×360<br>[Alatreon: Placca](../oggetti/alatreon-placca.md) ×216<br>[Alatreon: Gemma](../oggetti/alatreon-gemma.md) ×48<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×144 | 230.970 |
+| **Totale** | **3.420** | **15** |  |  |  |
 
 </div>
 

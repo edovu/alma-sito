@@ -10,7 +10,7 @@ Insetto della **Fattoria**, disponibile dal livello 1 del cacciatore.
 
 ## A cosa serve
 
-- **Armature:** [Set Fortuna](../armature/set-fortuna.md) (T1 ×12 a pezzo); [Set Hornetaur](../armature/set-hornetaur.md) (T1 ×6 a pezzo, T2 ×10 a pezzo, T3 ×30 a pezzo, T4 ×42 a pezzo, T5 ×108 a pezzo)
+- **Armature:** [Set Fortuna](../armature/set-fortuna.md) (T1 ×12 a pezzo); [Set Hornetaur](../armature/set-hornetaur.md) (T1 ×6 a pezzo, T2 ×10 a pezzo, T3 ×30 a pezzo, T4 ×53 a pezzo, T5 ×216 a pezzo)
 
 ## Mercato
 

@@ -27,12 +27,12 @@ Armatura di **rango D**, con i materiali del [Gendrome](../mostri/015-gendrome.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gendrome | 193 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×18<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×4<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×10 | 16.930 |
-| Cotta Gendrome | 193 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×18<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×4<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×10 | 16.930 |
-| Bracciali Gendrome | 193 | — | [Status up](../abilita/status-up.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×18<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×4<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×10 | 16.930 |
-| Spira Gendrome | 193 | — | [Occhio critico](../abilita/occhio-critico.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×18<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×4<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×10 | 16.930 |
-| Schinieri Gendrome | 193 | — | [Medicina](../abilita/medicina.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×18<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×4<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×10 | 16.930 |
-| **Totale** | **965** | **2** |  |  |  |
+| Elmo Gendrome | 232 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×18<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×4<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×10 | 16.930 |
+| Cotta Gendrome | 232 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×18<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×4<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×10 | 16.930 |
+| Bracciali Gendrome | 232 | — | [Status up](../abilita/status-up.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×18<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×4<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×10 | 16.930 |
+| Spira Gendrome | 232 | — | [Occhio critico](../abilita/occhio-critico.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×18<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×4<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×10 | 16.930 |
+| Schinieri Gendrome | 232 | — | [Medicina](../abilita/medicina.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×18<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×4<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×10 | 16.930 |
+| **Totale** | **1.160** | **2** |  |  |  |
 
 </div>
 
@@ -42,12 +42,12 @@ Armatura di **rango D**, con i materiali del [Gendrome](../mostri/015-gendrome.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gendrome | 317 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×49<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×20<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.490 |
-| Cotta Gendrome | 317 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×49<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×20<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.490 |
-| Bracciali Gendrome | 317 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×49<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×20<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.490 |
-| Spira Gendrome | 317 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×49<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×20<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.490 |
-| Schinieri Gendrome | 317 | 1 | [Medicina](../abilita/medicina.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×49<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×20<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.490 |
-| **Totale** | **1.585** | **5** |  |  |  |
+| Elmo Gendrome | 380 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×49<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×20<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.490 |
+| Cotta Gendrome | 380 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×49<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×20<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.490 |
+| Bracciali Gendrome | 380 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×49<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×20<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.490 |
+| Spira Gendrome | 380 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×49<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×20<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.490 |
+| Schinieri Gendrome | 380 | 1 | [Medicina](../abilita/medicina.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×49<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×20<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.490 |
+| **Totale** | **1.900** | **5** |  |  |  |
 
 </div>
 
@@ -57,12 +57,12 @@ Armatura di **rango D**, con i materiali del [Gendrome](../mostri/015-gendrome.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gendrome | 425 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×74<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×38<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×7<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×53<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 94.340 |
-| Cotta Gendrome | 425 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×74<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×38<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×7<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×53<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 94.340 |
-| Bracciali Gendrome | 425 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×74<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×38<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×7<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×53<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 94.340 |
-| Spira Gendrome | 425 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×74<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×38<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×7<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×53<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 94.340 |
-| Schinieri Gendrome | 425 | 1 | [Medicina](../abilita/medicina.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×74<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×38<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×7<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×53<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 94.340 |
-| **Totale** | **2.125** | **6** |  |  |  |
+| Elmo Gendrome | 510 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×93<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×48<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×9<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.340 |
+| Cotta Gendrome | 510 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×93<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×48<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×9<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.340 |
+| Bracciali Gendrome | 510 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×93<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×48<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×9<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.340 |
+| Spira Gendrome | 510 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×93<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×48<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×9<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.340 |
+| Schinieri Gendrome | 510 | 1 | [Medicina](../abilita/medicina.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×93<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×48<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×9<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.340 |
+| **Totale** | **2.550** | **6** |  |  |  |
 
 </div>
 
@@ -72,12 +72,12 @@ Armatura di **rango D**, con i materiali del [Gendrome](../mostri/015-gendrome.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gendrome | 558 | 2 | [Ripresa](../abilita/ripresa.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×180<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×108<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×24<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×144<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 210.580 |
-| Cotta Gendrome | 558 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×180<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×108<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×24<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×144<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 210.580 |
-| Bracciali Gendrome | 558 | 2 | [Anormalità](../abilita/anormalita.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×180<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×108<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×24<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×144<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 210.580 |
-| Spira Gendrome | 558 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×180<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×108<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×24<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×144<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 210.580 |
-| Schinieri Gendrome | 558 | 1 | [Anormalità](../abilita/anormalita.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×180<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×108<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×24<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×144<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 210.580 |
-| **Totale** | **2.790** | **8** |  |  |  |
+| Elmo Gendrome | 670 | 2 | [Ripresa](../abilita/ripresa.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×360<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×216<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×48<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×288<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 210.580 |
+| Cotta Gendrome | 670 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×360<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×216<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×48<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×288<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 210.580 |
+| Bracciali Gendrome | 670 | 2 | [Anormalità](../abilita/anormalita.md) 2 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×360<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×216<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×48<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×288<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 210.580 |
+| Spira Gendrome | 670 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×360<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×216<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×48<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×288<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 210.580 |
+| Schinieri Gendrome | 670 | 1 | [Anormalità](../abilita/anormalita.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Gendrome: Pelle](../oggetti/gendrome-pelle.md) ×360<br>[Gendrome: Scaglia](../oggetti/gendrome-scaglia.md) ×216<br>[Gendrome: Gemma](../oggetti/gendrome-gemma.md) ×48<br>[Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×288<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 210.580 |
+| **Totale** | **3.350** | **8** |  |  |  |
 
 </div>
 

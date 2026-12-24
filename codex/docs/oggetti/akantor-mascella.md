@@ -11,7 +11,7 @@ Materiale **non comune** del [Akantor](../mostri/089-akantor.md), il mostro di g
 ## A cosa serve
 
 - **Armi:** Fuoco V (tutte le classi, ×908); Ghiaccio III (tutte le classi, ×212)
-- **Armature:** [Set Akantor](../armature/set-akantor.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
+- **Armature:** [Set Akantor](../armature/set-akantor.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×216 a pezzo)
 - **Gemme:** [Gemma Bonus critico II](gemma-bonus-critico-ii.md) ×63, [Gemma Stamina su II](gemma-stamina-su-ii.md) ×21, [Gemma Compensazione I](gemma-compensazione-i.md) ×11, [Gemma Stamina su III](gemma-stamina-su-iii.md) ×161
 - **Villaggio:** [Capo](../villaggio/capo.md) livello 9 ×983, [Fabbro](../villaggio/fabbro.md) livello 8 ×887, [Miniera](../villaggio/miniera.md) livello 8 ×887 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.

@@ -10,7 +10,7 @@ Materiale **raro** del [Kushala Daora](../mostri/033-kushala-daora.md), il mostr
 
 ## A cosa serve
 
-- **Armature:** [Set Kushala Daora](../armature/set-kushala-daora.md) (T4 ×7 a pezzo, T5 ×24 a pezzo)
+- **Armature:** [Set Kushala Daora](../armature/set-kushala-daora.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
 - **Gemme:** [Gemma Essenza del Kushala Daora](gemma-essenza-del-kushala-daora.md) ×9, [Gemma Essenza del Kushala Daora II](gemma-essenza-del-kushala-daora-ii.md) ×21
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

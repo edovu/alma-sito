@@ -27,12 +27,12 @@ Armatura di **rango D**, con i materiali del [Hermitaur](../mostri/008-hermitaur
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Hermitaur | 188 | — | [Vita su](../abilita/vita-su.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×18<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×4 | 16.190 |
-| Cotta Hermitaur | 188 | — | [Difesa su](../abilita/difesa-su.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×18<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×4 | 16.190 |
-| Bracciali Hermitaur | 188 | — | [Guardia](../abilita/guardia.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×18<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×4 | 16.190 |
-| Spira Hermitaur | 188 | — | [Recupero](../abilita/recupero.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×18<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×4 | 16.190 |
-| Schinieri Hermitaur | 188 | — | [Adrenalina](../abilita/adrenalina.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×18<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×4 | 16.190 |
-| **Totale** | **940** | **0** |  |  |  |
+| Elmo Hermitaur | 226 | — | [Vita su](../abilita/vita-su.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×18<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×4 | 16.190 |
+| Cotta Hermitaur | 226 | — | [Difesa su](../abilita/difesa-su.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×18<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×4 | 16.190 |
+| Bracciali Hermitaur | 226 | — | [Guardia](../abilita/guardia.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×18<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×4 | 16.190 |
+| Spira Hermitaur | 226 | — | [Recupero](../abilita/recupero.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×18<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×4 | 16.190 |
+| Schinieri Hermitaur | 226 | — | [Adrenalina](../abilita/adrenalina.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×18<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×4 | 16.190 |
+| **Totale** | **1.130** | **0** |  |  |  |
 
 </div>
 
@@ -42,12 +42,12 @@ Armatura di **rango D**, con i materiali del [Hermitaur](../mostri/008-hermitaur
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Hermitaur | 313 | 1 | [Vita su](../abilita/vita-su.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×49<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.230 |
-| Cotta Hermitaur | 313 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×49<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.230 |
-| Bracciali Hermitaur | 313 | 1 | [Guardia](../abilita/guardia.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×49<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.230 |
-| Spira Hermitaur | 313 | 1 | [Recupero](../abilita/recupero.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×49<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.230 |
-| Schinieri Hermitaur | 313 | 1 | [Adrenalina](../abilita/adrenalina.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×49<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.230 |
-| **Totale** | **1.565** | **5** |  |  |  |
+| Elmo Hermitaur | 376 | 1 | [Vita su](../abilita/vita-su.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×49<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.230 |
+| Cotta Hermitaur | 376 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×49<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.230 |
+| Bracciali Hermitaur | 376 | 1 | [Guardia](../abilita/guardia.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×49<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.230 |
+| Spira Hermitaur | 376 | 1 | [Recupero](../abilita/recupero.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×49<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.230 |
+| Schinieri Hermitaur | 376 | 1 | [Adrenalina](../abilita/adrenalina.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×49<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.230 |
+| **Totale** | **1.880** | **5** |  |  |  |
 
 </div>
 
@@ -57,12 +57,12 @@ Armatura di **rango D**, con i materiali del [Hermitaur](../mostri/008-hermitaur
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Hermitaur | 422 | 1 | [Vita su](../abilita/vita-su.md) 3 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×74<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×38<br>[Hermitaur: Chela](../oggetti/hermitaur-chela.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 92.890 |
-| Cotta Hermitaur | 422 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×74<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×38<br>[Hermitaur: Chela](../oggetti/hermitaur-chela.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 92.890 |
-| Bracciali Hermitaur | 422 | 1 | [Guardia](../abilita/guardia.md) 3 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×74<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×38<br>[Hermitaur: Chela](../oggetti/hermitaur-chela.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 92.890 |
-| Spira Hermitaur | 422 | 1 | [Fortezza](../abilita/fortezza.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×74<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×38<br>[Hermitaur: Chela](../oggetti/hermitaur-chela.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 92.890 |
-| Schinieri Hermitaur | 422 | 1 | [Adrenalina](../abilita/adrenalina.md) 3 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×74<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×38<br>[Hermitaur: Chela](../oggetti/hermitaur-chela.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 92.890 |
-| **Totale** | **2.110** | **5** |  |  |  |
+| Elmo Hermitaur | 506 | 1 | [Vita su](../abilita/vita-su.md) 3 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×93<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×48<br>[Hermitaur: Chela](../oggetti/hermitaur-chela.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 92.890 |
+| Cotta Hermitaur | 506 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×93<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×48<br>[Hermitaur: Chela](../oggetti/hermitaur-chela.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 92.890 |
+| Bracciali Hermitaur | 506 | 1 | [Guardia](../abilita/guardia.md) 3 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×93<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×48<br>[Hermitaur: Chela](../oggetti/hermitaur-chela.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 92.890 |
+| Spira Hermitaur | 506 | 1 | [Fortezza](../abilita/fortezza.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×93<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×48<br>[Hermitaur: Chela](../oggetti/hermitaur-chela.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 92.890 |
+| Schinieri Hermitaur | 506 | 1 | [Adrenalina](../abilita/adrenalina.md) 3 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×93<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×48<br>[Hermitaur: Chela](../oggetti/hermitaur-chela.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 92.890 |
+| **Totale** | **2.530** | **5** |  |  |  |
 
 </div>
 
@@ -72,12 +72,12 @@ Armatura di **rango D**, con i materiali del [Hermitaur](../mostri/008-hermitaur
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Hermitaur | 556 | 1 | [Vita su](../abilita/vita-su.md) 3 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×180<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×108<br>[Hermitaur: Chela](../oggetti/hermitaur-chela.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 208.800 |
-| Cotta Hermitaur | 556 | 1 | [Fortezza](../abilita/fortezza.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×180<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×108<br>[Hermitaur: Chela](../oggetti/hermitaur-chela.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 208.800 |
-| Bracciali Hermitaur | 556 | 1 | [Guardia](../abilita/guardia.md) 3 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×180<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×108<br>[Hermitaur: Chela](../oggetti/hermitaur-chela.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 208.800 |
-| Spira Hermitaur | 556 | 1 | [Recupero](../abilita/recupero.md) 3 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×180<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×108<br>[Hermitaur: Chela](../oggetti/hermitaur-chela.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 208.800 |
-| Schinieri Hermitaur | 556 | 1 | [Adrenalina](../abilita/adrenalina.md) 3 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×180<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×108<br>[Hermitaur: Chela](../oggetti/hermitaur-chela.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 208.800 |
-| **Totale** | **2.780** | **5** |  |  |  |
+| Elmo Hermitaur | 667 | 1 | [Vita su](../abilita/vita-su.md) 3 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×360<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×216<br>[Hermitaur: Chela](../oggetti/hermitaur-chela.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 208.800 |
+| Cotta Hermitaur | 667 | 1 | [Fortezza](../abilita/fortezza.md) 2 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×360<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×216<br>[Hermitaur: Chela](../oggetti/hermitaur-chela.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 208.800 |
+| Bracciali Hermitaur | 667 | 1 | [Guardia](../abilita/guardia.md) 3 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×360<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×216<br>[Hermitaur: Chela](../oggetti/hermitaur-chela.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 208.800 |
+| Spira Hermitaur | 667 | 1 | [Recupero](../abilita/recupero.md) 3 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×360<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×216<br>[Hermitaur: Chela](../oggetti/hermitaur-chela.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 208.800 |
+| Schinieri Hermitaur | 667 | 1 | [Adrenalina](../abilita/adrenalina.md) 3 | [Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×360<br>[Hermitaur: Artiglio](../oggetti/hermitaur-artiglio.md) ×216<br>[Hermitaur: Chela](../oggetti/hermitaur-chela.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 208.800 |
+| **Totale** | **3.335** | **5** |  |  |  |
 
 </div>
 

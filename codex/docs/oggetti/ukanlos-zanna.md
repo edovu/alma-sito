@@ -11,7 +11,7 @@ Materiale **non comune** del [Ukanlos](../mostri/091-ukanlos.md), il mostro di g
 ## A cosa serve
 
 - **Armi:** Ghiaccio V (tutte le classi, ×908)
-- **Armature:** [Set Ukanlos](../armature/set-ukanlos.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
+- **Armature:** [Set Ukanlos](../armature/set-ukanlos.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×216 a pezzo)
 - **Gemme:** [Gemma Occhio critico II](gemma-occhio-critico-ii.md) ×21, [Gemma Punto debole II](gemma-punto-debole-ii.md) ×63, [Gemma Anormalità II](gemma-anormalita-ii.md) ×14, [Gemma Fortezza II](gemma-fortezza-ii.md) ×50
 - **Villaggio:** [Miniera](../villaggio/miniera.md) livello 9 ×983 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.

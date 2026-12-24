@@ -27,12 +27,12 @@ Armatura di **rango A**, con i materiali del [Blangonga rame](../mostri/073-blan
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Blangonga rame | 234 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×18<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×4 | 23.360 |
-| Cotta Blangonga rame | 234 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×18<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×4 | 23.360 |
-| Bracciali Blangonga rame | 234 | 1 | [Carica su](../abilita/carica-su.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×18<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×4 | 23.360 |
-| Spira Blangonga rame | 234 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×18<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×4 | 23.360 |
-| Schinieri Blangonga rame | 234 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×18<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×4 | 23.360 |
-| **Totale** | **1.170** | **7** |  |  |  |
+| Elmo Blangonga rame | 281 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×18<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×4 | 23.360 |
+| Cotta Blangonga rame | 281 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×18<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×4 | 23.360 |
+| Bracciali Blangonga rame | 281 | 1 | [Carica su](../abilita/carica-su.md) 1<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×18<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×4 | 23.360 |
+| Spira Blangonga rame | 281 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×18<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×4 | 23.360 |
+| Schinieri Blangonga rame | 281 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×18<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×4 | 23.360 |
+| **Totale** | **1.405** | **7** |  |  |  |
 
 </div>
 
@@ -42,12 +42,12 @@ Armatura di **rango A**, con i materiali del [Blangonga rame](../mostri/073-blan
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Blangonga rame | 345 | 2 | [Attacco forte](../abilita/attacco-forte.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×49<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.200 |
-| Cotta Blangonga rame | 345 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×49<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.200 |
-| Bracciali Blangonga rame | 345 | 2 | [Carica su](../abilita/carica-su.md) 1<br>[Guardia](../abilita/guardia.md) 1 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×49<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.200 |
-| Spira Blangonga rame | 345 | 1 | [Kickboxer](../abilita/kickboxer.md) 1 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×49<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.200 |
-| Schinieri Blangonga rame | 345 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×49<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.200 |
-| **Totale** | **1.725** | **9** |  |  |  |
+| Elmo Blangonga rame | 414 | 2 | [Attacco forte](../abilita/attacco-forte.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×49<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.200 |
+| Cotta Blangonga rame | 414 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×49<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.200 |
+| Bracciali Blangonga rame | 414 | 2 | [Carica su](../abilita/carica-su.md) 1<br>[Guardia](../abilita/guardia.md) 1 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×49<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.200 |
+| Spira Blangonga rame | 414 | 1 | [Kickboxer](../abilita/kickboxer.md) 1 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×49<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.200 |
+| Schinieri Blangonga rame | 414 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×49<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.200 |
+| **Totale** | **2.070** | **9** |  |  |  |
 
 </div>
 
@@ -57,12 +57,12 @@ Armatura di **rango A**, con i materiali del [Blangonga rame](../mostri/073-blan
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Blangonga rame | 447 | 2 | [Attacco forte](../abilita/attacco-forte.md) 3 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×74<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×38<br>[Blangonga rame: Gemma](../oggetti/blangonga-rame-gemma.md) ×7<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×26 | 106.540 |
-| Cotta Blangonga rame | 447 | 3 | [Instancabile](../abilita/instancabile.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×74<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×38<br>[Blangonga rame: Gemma](../oggetti/blangonga-rame-gemma.md) ×7<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×26 | 106.540 |
-| Bracciali Blangonga rame | 447 | 2 | [Carica su](../abilita/carica-su.md) 1<br>[Guardia](../abilita/guardia.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×74<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×38<br>[Blangonga rame: Gemma](../oggetti/blangonga-rame-gemma.md) ×7<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×26 | 106.540 |
-| Spira Blangonga rame | 447 | 2 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Attacco perforante](../abilita/attacco-perforante.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×74<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×38<br>[Blangonga rame: Gemma](../oggetti/blangonga-rame-gemma.md) ×7<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×26 | 106.540 |
-| Schinieri Blangonga rame | 447 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×74<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×38<br>[Blangonga rame: Gemma](../oggetti/blangonga-rame-gemma.md) ×7<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×26 | 106.540 |
-| **Totale** | **2.235** | **11** |  |  |  |
+| Elmo Blangonga rame | 536 | 2 | [Attacco forte](../abilita/attacco-forte.md) 3 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×93<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×48<br>[Blangonga rame: Gemma](../oggetti/blangonga-rame-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.540 |
+| Cotta Blangonga rame | 536 | 3 | [Instancabile](../abilita/instancabile.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×93<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×48<br>[Blangonga rame: Gemma](../oggetti/blangonga-rame-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.540 |
+| Bracciali Blangonga rame | 536 | 2 | [Carica su](../abilita/carica-su.md) 1<br>[Guardia](../abilita/guardia.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×93<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×48<br>[Blangonga rame: Gemma](../oggetti/blangonga-rame-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.540 |
+| Spira Blangonga rame | 536 | 2 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Attacco perforante](../abilita/attacco-perforante.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×93<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×48<br>[Blangonga rame: Gemma](../oggetti/blangonga-rame-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.540 |
+| Schinieri Blangonga rame | 536 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×93<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×48<br>[Blangonga rame: Gemma](../oggetti/blangonga-rame-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.540 |
+| **Totale** | **2.680** | **11** |  |  |  |
 
 </div>
 
@@ -72,12 +72,12 @@ Armatura di **rango A**, con i materiali del [Blangonga rame](../mostri/073-blan
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Blangonga rame | 567 | 3 | [Furia](../abilita/furia.md) 3<br>[Incessante](../abilita/incessante.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×180<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×108<br>[Blangonga rame: Gemma](../oggetti/blangonga-rame-gemma.md) ×24<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×72 | 225.500 |
-| Cotta Blangonga rame | 567 | 3 | [Opportunista](../abilita/opportunista.md) 3<br>[Instancabile](../abilita/instancabile.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×180<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×108<br>[Blangonga rame: Gemma](../oggetti/blangonga-rame-gemma.md) ×24<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×72 | 225.500 |
-| Bracciali Blangonga rame | 567 | 3 | [Guardia](../abilita/guardia.md) 3<br>[Carica su](../abilita/carica-su.md) 1 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×180<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×108<br>[Blangonga rame: Gemma](../oggetti/blangonga-rame-gemma.md) ×24<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×72 | 225.500 |
-| Spira Blangonga rame | 567 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 3<br>[Kickboxer](../abilita/kickboxer.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×180<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×108<br>[Blangonga rame: Gemma](../oggetti/blangonga-rame-gemma.md) ×24<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×72 | 225.500 |
-| Schinieri Blangonga rame | 567 | 2 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Difesa su](../abilita/difesa-su.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×180<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×108<br>[Blangonga rame: Gemma](../oggetti/blangonga-rame-gemma.md) ×24<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×72 | 225.500 |
-| **Totale** | **2.835** | **13** |  |  |  |
+| Elmo Blangonga rame | 680 | 3 | [Furia](../abilita/furia.md) 3<br>[Incessante](../abilita/incessante.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×360<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×216<br>[Blangonga rame: Gemma](../oggetti/blangonga-rame-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 225.500 |
+| Cotta Blangonga rame | 680 | 3 | [Opportunista](../abilita/opportunista.md) 3<br>[Instancabile](../abilita/instancabile.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×360<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×216<br>[Blangonga rame: Gemma](../oggetti/blangonga-rame-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 225.500 |
+| Bracciali Blangonga rame | 680 | 3 | [Guardia](../abilita/guardia.md) 3<br>[Carica su](../abilita/carica-su.md) 1 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×360<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×216<br>[Blangonga rame: Gemma](../oggetti/blangonga-rame-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 225.500 |
+| Spira Blangonga rame | 680 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 3<br>[Kickboxer](../abilita/kickboxer.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×360<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×216<br>[Blangonga rame: Gemma](../oggetti/blangonga-rame-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 225.500 |
+| Schinieri Blangonga rame | 680 | 2 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Difesa su](../abilita/difesa-su.md) 2 | [Blangonga rame: Pelliccia](../oggetti/blangonga-rame-pelliccia.md) ×360<br>[Blangonga rame: Pelle](../oggetti/blangonga-rame-pelle.md) ×216<br>[Blangonga rame: Gemma](../oggetti/blangonga-rame-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 225.500 |
+| **Totale** | **3.400** | **13** |  |  |  |
 
 </div>
 

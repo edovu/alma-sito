@@ -27,12 +27,12 @@ Armatura di **rango D**, con i materiali del [Bullfango](../mostri/002-bullfango
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Bullfango | 184 | — | [Guardia](../abilita/guardia.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×18<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×4 | 15.570 |
-| Cotta Bullfango | 184 | — | [Attacco su](../abilita/attacco-su.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×18<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×4 | 15.570 |
-| Bracciali Bullfango | 184 | — | [Opportunista](../abilita/opportunista.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×18<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×4 | 15.570 |
-| Spira Bullfango | 184 | — | [Vita su](../abilita/vita-su.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×18<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×4 | 15.570 |
-| Schinieri Bullfango | 184 | — | [Difesa su](../abilita/difesa-su.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×18<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×4 | 15.570 |
-| **Totale** | **920** | **0** |  |  |  |
+| Elmo Bullfango | 221 | — | [Guardia](../abilita/guardia.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×18<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×4 | 15.570 |
+| Cotta Bullfango | 221 | — | [Attacco su](../abilita/attacco-su.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×18<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×4 | 15.570 |
+| Bracciali Bullfango | 221 | — | [Opportunista](../abilita/opportunista.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×18<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×4 | 15.570 |
+| Spira Bullfango | 221 | — | [Vita su](../abilita/vita-su.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×18<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×4 | 15.570 |
+| Schinieri Bullfango | 221 | — | [Difesa su](../abilita/difesa-su.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×18<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×4 | 15.570 |
+| **Totale** | **1.105** | **0** |  |  |  |
 
 </div>
 
@@ -42,12 +42,12 @@ Armatura di **rango D**, con i materiali del [Bullfango](../mostri/002-bullfango
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Bullfango | 310 | 1 | [Guardia](../abilita/guardia.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×49<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.160 |
-| Cotta Bullfango | 310 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×49<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.160 |
-| Bracciali Bullfango | 310 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×49<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.160 |
-| Spira Bullfango | 310 | 1 | [Vita su](../abilita/vita-su.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×49<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.160 |
-| Schinieri Bullfango | 310 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×49<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.160 |
-| **Totale** | **1.550** | **5** |  |  |  |
+| Elmo Bullfango | 372 | 1 | [Guardia](../abilita/guardia.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×49<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.160 |
+| Cotta Bullfango | 372 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×49<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.160 |
+| Bracciali Bullfango | 372 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×49<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.160 |
+| Spira Bullfango | 372 | 1 | [Vita su](../abilita/vita-su.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×49<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.160 |
+| Schinieri Bullfango | 372 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×49<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.160 |
+| **Totale** | **1.860** | **5** |  |  |  |
 
 </div>
 
@@ -57,12 +57,12 @@ Armatura di **rango D**, con i materiali del [Bullfango](../mostri/002-bullfango
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Bullfango | 420 | 1 | [Guardia](../abilita/guardia.md) 3 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×74<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×38<br>[Bullfango: Criniera](../oggetti/bullfango-criniera.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 91.660 |
-| Cotta Bullfango | 420 | 1 | [Furia](../abilita/furia.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×74<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×38<br>[Bullfango: Criniera](../oggetti/bullfango-criniera.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 91.660 |
-| Bracciali Bullfango | 420 | 1 | [Opportunista](../abilita/opportunista.md) 3 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×74<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×38<br>[Bullfango: Criniera](../oggetti/bullfango-criniera.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 91.660 |
-| Spira Bullfango | 420 | 1 | [Fortezza](../abilita/fortezza.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×74<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×38<br>[Bullfango: Criniera](../oggetti/bullfango-criniera.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 91.660 |
-| Schinieri Bullfango | 420 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×74<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×38<br>[Bullfango: Criniera](../oggetti/bullfango-criniera.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 91.660 |
-| **Totale** | **2.100** | **5** |  |  |  |
+| Elmo Bullfango | 504 | 1 | [Guardia](../abilita/guardia.md) 3 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×93<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×48<br>[Bullfango: Criniera](../oggetti/bullfango-criniera.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 91.660 |
+| Cotta Bullfango | 504 | 1 | [Furia](../abilita/furia.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×93<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×48<br>[Bullfango: Criniera](../oggetti/bullfango-criniera.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 91.660 |
+| Bracciali Bullfango | 504 | 1 | [Opportunista](../abilita/opportunista.md) 3 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×93<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×48<br>[Bullfango: Criniera](../oggetti/bullfango-criniera.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 91.660 |
+| Spira Bullfango | 504 | 1 | [Fortezza](../abilita/fortezza.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×93<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×48<br>[Bullfango: Criniera](../oggetti/bullfango-criniera.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 91.660 |
+| Schinieri Bullfango | 504 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×93<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×48<br>[Bullfango: Criniera](../oggetti/bullfango-criniera.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 91.660 |
+| **Totale** | **2.520** | **5** |  |  |  |
 
 </div>
 
@@ -72,12 +72,12 @@ Armatura di **rango D**, con i materiali del [Bullfango](../mostri/002-bullfango
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Bullfango | 555 | 1 | [Guardia](../abilita/guardia.md) 3 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×180<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×108<br>[Bullfango: Criniera](../oggetti/bullfango-criniera.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 207.270 |
-| Cotta Bullfango | 555 | 1 | [Attacco su](../abilita/attacco-su.md) 3 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×180<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×108<br>[Bullfango: Criniera](../oggetti/bullfango-criniera.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 207.270 |
-| Bracciali Bullfango | 555 | 1 | [Opportunista](../abilita/opportunista.md) 3 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×180<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×108<br>[Bullfango: Criniera](../oggetti/bullfango-criniera.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 207.270 |
-| Spira Bullfango | 555 | 1 | [Vita su](../abilita/vita-su.md) 3 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×180<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×108<br>[Bullfango: Criniera](../oggetti/bullfango-criniera.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 207.270 |
-| Schinieri Bullfango | 555 | 1 | [Fortezza](../abilita/fortezza.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×180<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×108<br>[Bullfango: Criniera](../oggetti/bullfango-criniera.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 207.270 |
-| **Totale** | **2.775** | **5** |  |  |  |
+| Elmo Bullfango | 666 | 1 | [Guardia](../abilita/guardia.md) 3 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×360<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×216<br>[Bullfango: Criniera](../oggetti/bullfango-criniera.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 207.270 |
+| Cotta Bullfango | 666 | 1 | [Attacco su](../abilita/attacco-su.md) 3 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×360<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×216<br>[Bullfango: Criniera](../oggetti/bullfango-criniera.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 207.270 |
+| Bracciali Bullfango | 666 | 1 | [Opportunista](../abilita/opportunista.md) 3 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×360<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×216<br>[Bullfango: Criniera](../oggetti/bullfango-criniera.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 207.270 |
+| Spira Bullfango | 666 | 1 | [Vita su](../abilita/vita-su.md) 3 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×360<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×216<br>[Bullfango: Criniera](../oggetti/bullfango-criniera.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 207.270 |
+| Schinieri Bullfango | 666 | 1 | [Fortezza](../abilita/fortezza.md) 2 | [Bullfango: Pelle](../oggetti/bullfango-pelle.md) ×360<br>[Bullfango: Zanna](../oggetti/bullfango-zanna.md) ×216<br>[Bullfango: Criniera](../oggetti/bullfango-criniera.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 207.270 |
+| **Totale** | **3.330** | **5** |  |  |  |
 
 </div>
 

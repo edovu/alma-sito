@@ -10,7 +10,7 @@ Materiale **non comune** del [Daimyo Hermitaur prugna](../mostri/052-daimyo-herm
 
 ## A cosa serve
 
-- **Armature:** [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
+- **Armature:** [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×216 a pezzo)
 - **Villaggio:** [Calderone](../villaggio/calderone.md) livello 3 ×571 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

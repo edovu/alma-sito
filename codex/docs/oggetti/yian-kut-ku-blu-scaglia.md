@@ -10,7 +10,7 @@ Materiale **comune** del [Yian Kut-Ku blu](../mostri/044-yian-kut-ku-blu.md), il
 
 ## A cosa serve
 
-- **Armature:** [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo)
+- **Armature:** [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×360 a pezzo)
 - **Gemme:** [Gemma Scherma I](gemma-scherma-i.md) ×28
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

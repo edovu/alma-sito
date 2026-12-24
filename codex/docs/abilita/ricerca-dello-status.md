@@ -19,7 +19,26 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | danni ×1,15 se il mostro ha già lo status che infliggi |
+| 1 | danni ×1,15 se il mostro ha già uno status che anche la tua arma equipaggiata può applicare |
+
+## Quali status contano
+
+Dalla 0.12.6 conta solo uno status che **anche la tua arma equipaggiata** può applicare (non importa chi l'ha messo):
+
+| Arma | Status che contano |
+|---|---|
+| Spada e scudo | fatica, paralisi, sonno, esplosione, veleno |
+| Doppie lame | sanguinamento, esplosione |
+| Martello, Corno da caccia | KO |
+| Lancia, Falcione insetto | veleno |
+| Spada lunga | sanguinamento |
+| Spadascia | esplosione, paralisi, fatica, veleno |
+| Lancia-fucile | esplosione |
+| Balestra leggera | paralisi, sonno, fatica, sanguinamento, veleno, esplosione |
+| Tonfa | ryuki, sanguinamento |
+| Spadone, Lama caricata, Arco, Balestra pesante | nessuno |
+
+Le **armi Status** aggiungono veleno, paralisi, sonno e fatica a quelli della loro classe.
 
 ## Dove si trova
 

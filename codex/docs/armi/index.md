@@ -38,7 +38,7 @@ L'attacco e gli effetti di un ramo sono **uguali in tutte le classi**: cambia la
 | Fattoria | Ferro | ×1,21 → ×2,46 | materiali di fattoria: l'Osso +10% al grado I, fino a +15% all'VIII | fattoria |
 | Brutale | Brutale | ×1,33 → ×2,71 | mostri senza elemento: il Ferro +10% di attacco, affinità -20% | Barroth, Tetsucabra, Monoblos, Tigrex, Nargacuga, Diablos, Diablos nera, Monoblos bianco |
 | Tuono | Tuono | ×2,10 → ×9,36 | elementale: ignora il 15% della difesa del mostro | Grande Insetto Tuono, Khezu, Kirin, Astalos, Zinogre, Khezu rosso, Rajang furioso |
-| Status | Status | ×1,89 → ×8,43 | il Tuono ×0,9 di attacco; avvelena sempre il mostro al primo colpo del giocatore, poi la % (dal 10 al 50) vale per paralisi e sonno | Iodrome, Gypceros, Nerscylla, Malfestio, Chameleos, Najarala |
+| Status | Status | ×1,98 → ×8,85 | il Tuono ×0,9 di attacco; avvelena sempre il mostro al primo colpo del giocatore, poi la % (dal 10 al 50) vale per paralisi e sonno | Iodrome, Gypceros, Nerscylla, Malfestio, Chameleos, Najarala |
 | Acqua | Marea | ×2,10 → ×9,36 | elementale: critico +0,2 | Ceanataur, Daimyo Hermitaur, Ludroth Reale, Gobul, Mizutsune, Plesioth verde, Amatsu |
 | Fuoco | Fiamma | ×2,40 → ×10,70 | elementale: l'attacco più alto (fino a ×10,70 all'VIII) | Rathalos azzurro, Uragaan, Gravios nero, Brachydios, Rathian dorata, Rathalos argentato, Akantor, Lunastra |
 | Ghiaccio | Gelo | ×2,10 → ×9,36 | elementale: affinità 25% | Gammoth, Blangonga rame, Kushala Daora ruggine, Akantor, Lunastra, Ukanlos, Shagaru Magala |

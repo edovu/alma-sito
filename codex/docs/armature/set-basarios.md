@@ -27,12 +27,12 @@ Armatura di **rango C**, con i materiali del [Basarios](../mostri/045-basarios.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Basarios | 215 | 1 | [Recupero](../abilita/recupero.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×18<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×4 | 20.190 |
-| Cotta Basarios | 215 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×18<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×4 | 20.190 |
-| Bracciali Basarios | 215 | 1 | [Guardia](../abilita/guardia.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×18<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×4 | 20.190 |
-| Spira Basarios | 215 | — | [Tenacia](../abilita/tenacia.md) 1<br>[Medicina](../abilita/medicina.md) 1 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×18<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×4 | 20.190 |
-| Schinieri Basarios | 215 | — | [Evasione](../abilita/evasione.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×18<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×4 | 20.190 |
-| **Totale** | **1.075** | **3** |  |  |  |
+| Elmo Basarios | 258 | 1 | [Recupero](../abilita/recupero.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×18<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×4 | 20.190 |
+| Cotta Basarios | 258 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×18<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×4 | 20.190 |
+| Bracciali Basarios | 258 | 1 | [Guardia](../abilita/guardia.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×18<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×4 | 20.190 |
+| Spira Basarios | 258 | — | [Tenacia](../abilita/tenacia.md) 1<br>[Medicina](../abilita/medicina.md) 1 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×18<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×4 | 20.190 |
+| Schinieri Basarios | 258 | — | [Evasione](../abilita/evasione.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×18<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×4 | 20.190 |
+| **Totale** | **1.290** | **3** |  |  |  |
 
 </div>
 
@@ -42,12 +42,12 @@ Armatura di **rango C**, con i materiali del [Basarios](../mostri/045-basarios.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Basarios | 332 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×49<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.970 |
-| Cotta Basarios | 332 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×49<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.970 |
-| Bracciali Basarios | 332 | 1 | [Guardia](../abilita/guardia.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×49<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.970 |
-| Spira Basarios | 332 | 1 | [Tenacia](../abilita/tenacia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×49<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.970 |
-| Schinieri Basarios | 332 | 1 | [Evasione](../abilita/evasione.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×49<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.970 |
-| **Totale** | **1.660** | **5** |  |  |  |
+| Elmo Basarios | 398 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×49<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.970 |
+| Cotta Basarios | 398 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×49<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.970 |
+| Bracciali Basarios | 398 | 1 | [Guardia](../abilita/guardia.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×49<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.970 |
+| Spira Basarios | 398 | 1 | [Tenacia](../abilita/tenacia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×49<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.970 |
+| Schinieri Basarios | 398 | 1 | [Evasione](../abilita/evasione.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×49<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.970 |
+| **Totale** | **1.990** | **5** |  |  |  |
 
 </div>
 
@@ -57,12 +57,12 @@ Armatura di **rango C**, con i materiali del [Basarios](../mostri/045-basarios.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Basarios | 437 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×74<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×38<br>[Basarios: Gemma](../oggetti/basarios-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 100.600 |
-| Cotta Basarios | 437 | 2 | [Fortezza](../abilita/fortezza.md) 1 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×74<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×38<br>[Basarios: Gemma](../oggetti/basarios-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 100.600 |
-| Bracciali Basarios | 437 | 1 | [Guardia](../abilita/guardia.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×74<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×38<br>[Basarios: Gemma](../oggetti/basarios-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 100.600 |
-| Spira Basarios | 437 | 1 | [Tenacia](../abilita/tenacia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×74<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×38<br>[Basarios: Gemma](../oggetti/basarios-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 100.600 |
-| Schinieri Basarios | 437 | 1 | [Evasione](../abilita/evasione.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×74<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×38<br>[Basarios: Gemma](../oggetti/basarios-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 100.600 |
-| **Totale** | **2.185** | **7** |  |  |  |
+| Elmo Basarios | 524 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×93<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×48<br>[Basarios: Gemma](../oggetti/basarios-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.600 |
+| Cotta Basarios | 524 | 2 | [Fortezza](../abilita/fortezza.md) 1 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×93<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×48<br>[Basarios: Gemma](../oggetti/basarios-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.600 |
+| Bracciali Basarios | 524 | 1 | [Guardia](../abilita/guardia.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×93<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×48<br>[Basarios: Gemma](../oggetti/basarios-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.600 |
+| Spira Basarios | 524 | 1 | [Tenacia](../abilita/tenacia.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×93<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×48<br>[Basarios: Gemma](../oggetti/basarios-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.600 |
+| Schinieri Basarios | 524 | 1 | [Evasione](../abilita/evasione.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×93<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×48<br>[Basarios: Gemma](../oggetti/basarios-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.600 |
+| **Totale** | **2.620** | **7** |  |  |  |
 
 </div>
 
@@ -72,12 +72,12 @@ Armatura di **rango C**, con i materiali del [Basarios](../mostri/045-basarios.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Basarios | 563 | 2 | [Fortezza](../abilita/fortezza.md) 2<br>[Ripresa](../abilita/ripresa.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×180<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×108<br>[Basarios: Gemma](../oggetti/basarios-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 218.260 |
-| Cotta Basarios | 563 | 2 | [Fortezza](../abilita/fortezza.md) 2<br>[Evasione potente](../abilita/evasione-potente.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×180<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×108<br>[Basarios: Gemma](../oggetti/basarios-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 218.260 |
-| Bracciali Basarios | 563 | 2 | [Fortezza](../abilita/fortezza.md) 2<br>[Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×180<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×108<br>[Basarios: Gemma](../oggetti/basarios-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 218.260 |
-| Spira Basarios | 563 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×180<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×108<br>[Basarios: Gemma](../oggetti/basarios-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 218.260 |
-| Schinieri Basarios | 563 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Lampo](../abilita/lampo.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×180<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×108<br>[Basarios: Gemma](../oggetti/basarios-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 218.260 |
-| **Totale** | **2.815** | **9** |  |  |  |
+| Elmo Basarios | 676 | 2 | [Fortezza](../abilita/fortezza.md) 2<br>[Ripresa](../abilita/ripresa.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×360<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×216<br>[Basarios: Gemma](../oggetti/basarios-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 218.260 |
+| Cotta Basarios | 676 | 2 | [Fortezza](../abilita/fortezza.md) 2<br>[Evasione potente](../abilita/evasione-potente.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×360<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×216<br>[Basarios: Gemma](../oggetti/basarios-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 218.260 |
+| Bracciali Basarios | 676 | 2 | [Fortezza](../abilita/fortezza.md) 2<br>[Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×360<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×216<br>[Basarios: Gemma](../oggetti/basarios-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 218.260 |
+| Spira Basarios | 676 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×360<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×216<br>[Basarios: Gemma](../oggetti/basarios-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 218.260 |
+| Schinieri Basarios | 676 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Lampo](../abilita/lampo.md) 2 | [Basarios: Guscio](../oggetti/basarios-guscio.md) ×360<br>[Basarios: Carapace](../oggetti/basarios-carapace.md) ×216<br>[Basarios: Gemma](../oggetti/basarios-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 218.260 |
+| **Totale** | **3.380** | **9** |  |  |  |
 
 </div>
 

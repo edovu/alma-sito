@@ -27,12 +27,12 @@ Armatura di **rango B**, con i materiali del [Astalos](../mostri/057-astalos.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Astalos | 223 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×18<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×4 | 21.540 |
-| Cotta Astalos | 223 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×18<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×4 | 21.540 |
-| Bracciali Astalos | 223 | 1 | [Incessante](../abilita/incessante.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×18<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×4 | 21.540 |
-| Spira Astalos | 223 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×18<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×4 | 21.540 |
-| Schinieri Astalos | 223 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×18<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×4 | 21.540 |
-| **Totale** | **1.115** | **5** |  |  |  |
+| Elmo Astalos | 268 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×18<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×4 | 21.540 |
+| Cotta Astalos | 268 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×18<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×4 | 21.540 |
+| Bracciali Astalos | 268 | 1 | [Incessante](../abilita/incessante.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×18<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×4 | 21.540 |
+| Spira Astalos | 268 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×18<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×4 | 21.540 |
+| Schinieri Astalos | 268 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×18<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×4 | 21.540 |
+| **Totale** | **1.340** | **5** |  |  |  |
 
 </div>
 
@@ -42,12 +42,12 @@ Armatura di **rango B**, con i materiali del [Astalos](../mostri/057-astalos.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Astalos | 338 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×49<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.190 |
-| Cotta Astalos | 338 | 2 | [Lampo](../abilita/lampo.md) 1 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×49<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.190 |
-| Bracciali Astalos | 338 | 1 | [Incessante](../abilita/incessante.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×49<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.190 |
-| Spira Astalos | 338 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×49<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.190 |
-| Schinieri Astalos | 338 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×49<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.190 |
-| **Totale** | **1.690** | **7** |  |  |  |
+| Elmo Astalos | 406 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×49<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.190 |
+| Cotta Astalos | 406 | 2 | [Lampo](../abilita/lampo.md) 1 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×49<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.190 |
+| Bracciali Astalos | 406 | 1 | [Incessante](../abilita/incessante.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×49<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.190 |
+| Spira Astalos | 406 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×49<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.190 |
+| Schinieri Astalos | 406 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×49<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.190 |
+| **Totale** | **2.030** | **7** |  |  |  |
 
 </div>
 
@@ -57,12 +57,12 @@ Armatura di **rango B**, con i materiali del [Astalos](../mostri/057-astalos.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Astalos | 441 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×74<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×38<br>[Astalos: Gemma](../oggetti/astalos-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 103.130 |
-| Cotta Astalos | 441 | 2 | [Lampo](../abilita/lampo.md) 1 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×74<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×38<br>[Astalos: Gemma](../oggetti/astalos-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 103.130 |
-| Bracciali Astalos | 441 | 2 | [Incessante](../abilita/incessante.md) 3 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×74<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×38<br>[Astalos: Gemma](../oggetti/astalos-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 103.130 |
-| Spira Astalos | 441 | 1 | [Lampo](../abilita/lampo.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×74<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×38<br>[Astalos: Gemma](../oggetti/astalos-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 103.130 |
-| Schinieri Astalos | 441 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×74<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×38<br>[Astalos: Gemma](../oggetti/astalos-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 103.130 |
-| **Totale** | **2.205** | **9** |  |  |  |
+| Elmo Astalos | 529 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×93<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×48<br>[Astalos: Gemma](../oggetti/astalos-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 103.130 |
+| Cotta Astalos | 529 | 2 | [Lampo](../abilita/lampo.md) 1 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×93<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×48<br>[Astalos: Gemma](../oggetti/astalos-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 103.130 |
+| Bracciali Astalos | 529 | 2 | [Incessante](../abilita/incessante.md) 3 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×93<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×48<br>[Astalos: Gemma](../oggetti/astalos-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 103.130 |
+| Spira Astalos | 529 | 1 | [Lampo](../abilita/lampo.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×93<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×48<br>[Astalos: Gemma](../oggetti/astalos-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 103.130 |
+| Schinieri Astalos | 529 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×93<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×48<br>[Astalos: Gemma](../oggetti/astalos-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 103.130 |
+| **Totale** | **2.645** | **9** |  |  |  |
 
 </div>
 
@@ -72,12 +72,12 @@ Armatura di **rango B**, con i materiali del [Astalos](../mostri/057-astalos.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Astalos | 565 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×180<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×108<br>[Astalos: Gemma](../oggetti/astalos-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 221.360 |
-| Cotta Astalos | 565 | 3 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Punto debole](../abilita/punto-debole.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×180<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×108<br>[Astalos: Gemma](../oggetti/astalos-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 221.360 |
-| Bracciali Astalos | 565 | 2 | [Furia](../abilita/furia.md) 2<br>[Instancabile](../abilita/instancabile.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×180<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×108<br>[Astalos: Gemma](../oggetti/astalos-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 221.360 |
-| Spira Astalos | 565 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×180<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×108<br>[Astalos: Gemma](../oggetti/astalos-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 221.360 |
-| Schinieri Astalos | 565 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Oscurità](../abilita/oscurita.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×180<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×108<br>[Astalos: Gemma](../oggetti/astalos-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 221.360 |
-| **Totale** | **2.825** | **11** |  |  |  |
+| Elmo Astalos | 678 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×360<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×216<br>[Astalos: Gemma](../oggetti/astalos-gemma.md) ×48<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×144 | 221.360 |
+| Cotta Astalos | 678 | 3 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Punto debole](../abilita/punto-debole.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×360<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×216<br>[Astalos: Gemma](../oggetti/astalos-gemma.md) ×48<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×144 | 221.360 |
+| Bracciali Astalos | 678 | 2 | [Furia](../abilita/furia.md) 2<br>[Instancabile](../abilita/instancabile.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×360<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×216<br>[Astalos: Gemma](../oggetti/astalos-gemma.md) ×48<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×144 | 221.360 |
+| Spira Astalos | 678 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×360<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×216<br>[Astalos: Gemma](../oggetti/astalos-gemma.md) ×48<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×144 | 221.360 |
+| Schinieri Astalos | 678 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Oscurità](../abilita/oscurita.md) 2 | [Astalos: Scaglia](../oggetti/astalos-scaglia.md) ×360<br>[Astalos: Membrana](../oggetti/astalos-membrana.md) ×216<br>[Astalos: Gemma](../oggetti/astalos-gemma.md) ×48<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×144 | 221.360 |
+| **Totale** | **3.390** | **11** |  |  |  |
 
 </div>
 

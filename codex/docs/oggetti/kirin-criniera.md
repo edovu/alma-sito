@@ -11,7 +11,7 @@ Materiale **comune** del [Kirin](../mostri/050-kirin.md), il mostro di grado 50.
 ## A cosa serve
 
 - **Armi:** Tuono II (tutte le classi, ×151)
-- **Armature:** [Set Kirin](../armature/set-kirin.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo)
+- **Armature:** [Set Kirin](../armature/set-kirin.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×360 a pezzo)
 - **Gemme:** [Gemma Giocoliere I](gemma-giocoliere-i.md) ×28, [Gemma Colpo fortunato I](gemma-colpo-fortunato-i.md) ×33, [Gemma Benedizione I](gemma-benedizione-i.md) ×28
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

@@ -11,7 +11,7 @@ Materiale **raro** del [Akantor](../mostri/089-akantor.md), il mostro di grado 8
 ## A cosa serve
 
 - **Armi:** Fuoco V (tutte le classi, ×454)
-- **Armature:** [Set Akantor](../armature/set-akantor.md) (T4 ×7 a pezzo, T5 ×24 a pezzo)
+- **Armature:** [Set Akantor](../armature/set-akantor.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
 - **Gemme:** [Gemma Bonus critico III](gemma-bonus-critico-iii.md) ×161
 - **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 9 ×886, [Miniera](../villaggio/miniera.md) livello 9 ×886 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.

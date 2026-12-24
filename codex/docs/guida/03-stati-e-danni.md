@@ -21,7 +21,7 @@ Ogni attacco passa da questi passaggi, in quest'ordine:
 8. **[Scherma](../abilita/scherma.md)**: +% sul danno rimasto. Poi ogni danno varia un poco a caso, da ×0,98 a ×1,02.
 9. **Bonus della squadra e stati**: il bonus d'attacco del Corno da caccia, il KO e il sonno (vedi sotto).
 10. **Veleno e sanguinamento**: si aggiungono al danno del colpo.
-11. **Abilità sugli stati**: [Ricerca dello status](../abilita/ricerca-dello-status.md) (×1,15 se il mostro aveva già uno stato) e [Medicina](../abilita/medicina.md) (se il colpo applica uno stato). Con [Stamina su](../abilita/stamina-su.md) il danno fa ×0,9.
+11. **Abilità sugli stati**: [Ricerca dello status](../abilita/ricerca-dello-status.md) (×1,15 se il mostro aveva già uno stato che anche la tua arma può applicare, dalla 0.12.6) e [Medicina](../abilita/medicina.md) (se il colpo applica uno stato). Con [Stamina su](../abilita/stamina-su.md) il danno fa ×0,9.
 12. **Bonus finali**: [Adrenalina](../abilita/adrenalina.md), le essenze di squadra (Gore Magala, Fatalis, Mizutsune), l'[Essenza del Teostra](../abilita/essenza-del-teostra.md), [Tutto per tutto](../abilita/tutto-per-tutto.md) e [Colpo doppio](../abilita/colpo-doppio.md) (danno ×2).
 13. **Esplosione**: se l'attacco fa scattare un'esplosione, si aggiunge il suo danno fisso (vedi sotto).
 

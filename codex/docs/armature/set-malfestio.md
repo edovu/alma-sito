@@ -27,12 +27,12 @@ Armatura di **rango C**, con i materiali del [Malfestio](../mostri/047-malfestio
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Malfestio | 216 | 1 | [Status up](../abilita/status-up.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×18<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×4 | 20.420 |
-| Cotta Malfestio | 216 | 1 | [Evasione](../abilita/evasione.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×18<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×4 | 20.420 |
-| Bracciali Malfestio | 216 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×18<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×4 | 20.420 |
-| Spira Malfestio | 216 | — | [Occhio critico](../abilita/occhio-critico.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×18<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×4 | 20.420 |
-| Schinieri Malfestio | 216 | — | [Ripresa](../abilita/ripresa.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×18<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×4 | 20.420 |
-| **Totale** | **1.080** | **3** |  |  |  |
+| Elmo Malfestio | 259 | 1 | [Status up](../abilita/status-up.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×18<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×4 | 20.420 |
+| Cotta Malfestio | 259 | 1 | [Evasione](../abilita/evasione.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×18<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×4 | 20.420 |
+| Bracciali Malfestio | 259 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×18<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×4 | 20.420 |
+| Spira Malfestio | 259 | — | [Occhio critico](../abilita/occhio-critico.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×18<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×4 | 20.420 |
+| Schinieri Malfestio | 259 | — | [Ripresa](../abilita/ripresa.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×18<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×4 | 20.420 |
+| **Totale** | **1.295** | **3** |  |  |  |
 
 </div>
 
@@ -42,12 +42,12 @@ Armatura di **rango C**, con i materiali del [Malfestio](../mostri/047-malfestio
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Malfestio | 333 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×49<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.340 |
-| Cotta Malfestio | 333 | 1 | [Evasione](../abilita/evasione.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×49<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.340 |
-| Bracciali Malfestio | 333 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×49<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.340 |
-| Spira Malfestio | 333 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×49<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.340 |
-| Schinieri Malfestio | 333 | 1 | [Ripresa](../abilita/ripresa.md) 2<br>[Recupero](../abilita/recupero.md) 1 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×49<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.340 |
-| **Totale** | **1.665** | **5** |  |  |  |
+| Elmo Malfestio | 400 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×49<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.340 |
+| Cotta Malfestio | 400 | 1 | [Evasione](../abilita/evasione.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×49<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.340 |
+| Bracciali Malfestio | 400 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×49<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.340 |
+| Spira Malfestio | 400 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×49<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.340 |
+| Schinieri Malfestio | 400 | 1 | [Ripresa](../abilita/ripresa.md) 2<br>[Recupero](../abilita/recupero.md) 1 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×49<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.340 |
+| **Totale** | **2.000** | **5** |  |  |  |
 
 </div>
 
@@ -57,12 +57,12 @@ Armatura di **rango C**, con i materiali del [Malfestio](../mostri/047-malfestio
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Malfestio | 438 | 2 | [Anormalità](../abilita/anormalita.md) 1 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×74<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×38<br>[Malfestio: Gemma](../oggetti/malfestio-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 101.020 |
-| Cotta Malfestio | 438 | 2 | [Evasione](../abilita/evasione.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×74<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×38<br>[Malfestio: Gemma](../oggetti/malfestio-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 101.020 |
-| Bracciali Malfestio | 438 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×74<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×38<br>[Malfestio: Gemma](../oggetti/malfestio-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 101.020 |
-| Spira Malfestio | 438 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×74<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×38<br>[Malfestio: Gemma](../oggetti/malfestio-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 101.020 |
-| Schinieri Malfestio | 438 | 1 | [Ripresa](../abilita/ripresa.md) 2<br>[Anormalità](../abilita/anormalita.md) 1 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×74<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×38<br>[Malfestio: Gemma](../oggetti/malfestio-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 101.020 |
-| **Totale** | **2.190** | **7** |  |  |  |
+| Elmo Malfestio | 526 | 2 | [Anormalità](../abilita/anormalita.md) 1 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×93<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×48<br>[Malfestio: Gemma](../oggetti/malfestio-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.020 |
+| Cotta Malfestio | 526 | 2 | [Evasione](../abilita/evasione.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×93<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×48<br>[Malfestio: Gemma](../oggetti/malfestio-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.020 |
+| Bracciali Malfestio | 526 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×93<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×48<br>[Malfestio: Gemma](../oggetti/malfestio-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.020 |
+| Spira Malfestio | 526 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×93<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×48<br>[Malfestio: Gemma](../oggetti/malfestio-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.020 |
+| Schinieri Malfestio | 526 | 1 | [Ripresa](../abilita/ripresa.md) 2<br>[Anormalità](../abilita/anormalita.md) 1 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×93<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×48<br>[Malfestio: Gemma](../oggetti/malfestio-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.020 |
+| **Totale** | **2.630** | **7** |  |  |  |
 
 </div>
 
@@ -72,12 +72,12 @@ Armatura di **rango C**, con i materiali del [Malfestio](../mostri/047-malfestio
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Malfestio | 563 | 2 | [Anormalità](../abilita/anormalita.md) 2<br>[Medicina](../abilita/medicina.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×180<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×108<br>[Malfestio: Gemma](../oggetti/malfestio-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 218.780 |
-| Cotta Malfestio | 563 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×180<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×108<br>[Malfestio: Gemma](../oggetti/malfestio-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 218.780 |
-| Bracciali Malfestio | 563 | 2 | [Furia](../abilita/furia.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×180<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×108<br>[Malfestio: Gemma](../oggetti/malfestio-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 218.780 |
-| Spira Malfestio | 563 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×180<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×108<br>[Malfestio: Gemma](../oggetti/malfestio-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 218.780 |
-| Schinieri Malfestio | 563 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2<br>[Ripresa](../abilita/ripresa.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×180<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×108<br>[Malfestio: Gemma](../oggetti/malfestio-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 218.780 |
-| **Totale** | **2.815** | **9** |  |  |  |
+| Elmo Malfestio | 676 | 2 | [Anormalità](../abilita/anormalita.md) 2<br>[Medicina](../abilita/medicina.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×360<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×216<br>[Malfestio: Gemma](../oggetti/malfestio-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 218.780 |
+| Cotta Malfestio | 676 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×360<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×216<br>[Malfestio: Gemma](../oggetti/malfestio-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 218.780 |
+| Bracciali Malfestio | 676 | 2 | [Furia](../abilita/furia.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×360<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×216<br>[Malfestio: Gemma](../oggetti/malfestio-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 218.780 |
+| Spira Malfestio | 676 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×360<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×216<br>[Malfestio: Gemma](../oggetti/malfestio-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 218.780 |
+| Schinieri Malfestio | 676 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2<br>[Ripresa](../abilita/ripresa.md) 2 | [Malfestio: Becco](../oggetti/malfestio-becco.md) ×360<br>[Malfestio: Piuma](../oggetti/malfestio-piuma.md) ×216<br>[Malfestio: Gemma](../oggetti/malfestio-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 218.780 |
+| **Totale** | **3.380** | **9** |  |  |  |
 
 </div>
 

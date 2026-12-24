@@ -10,7 +10,7 @@ Materiale **non comune** del [Tigrex](../mostri/043-tigrex.md), il mostro di gra
 
 ## A cosa serve
 
-- **Armature:** [Set Tigrex](../armature/set-tigrex.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
+- **Armature:** [Set Tigrex](../armature/set-tigrex.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×216 a pezzo)
 - **Gemme:** [Gemma Attacco su I](gemma-attacco-su-i.md) ×11, [Gemma Fomentare II](gemma-fomentare-ii.md) ×14, [Gemma Essenza del Tigrex](gemma-essenza-del-tigrex.md) ×28, [Gemma Essenza del Tigrex II](gemma-essenza-del-tigrex-ii.md) ×63
 - **Villaggio:** [Capo](../villaggio/capo.md) livello 5 ×563 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.

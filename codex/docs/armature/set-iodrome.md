@@ -27,12 +27,12 @@ Armatura di **rango D**, con i materiali del [Iodrome](../mostri/020-iodrome.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Iodrome | 197 | 1 | [Medicina](../abilita/medicina.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×18<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×4<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×10 | 17.470 |
-| Cotta Iodrome | 197 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×18<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×4<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×10 | 17.470 |
-| Bracciali Iodrome | 197 | — | [Recupero](../abilita/recupero.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×18<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×4<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×10 | 17.470 |
-| Spira Iodrome | 197 | — | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×18<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×4<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×10 | 17.470 |
-| Schinieri Iodrome | 197 | — | [Status up](../abilita/status-up.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×18<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×4<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×10 | 17.470 |
-| **Totale** | **985** | **2** |  |  |  |
+| Elmo Iodrome | 236 | 1 | [Medicina](../abilita/medicina.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×18<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×4<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×10 | 17.470 |
+| Cotta Iodrome | 236 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×18<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×4<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×10 | 17.470 |
+| Bracciali Iodrome | 236 | — | [Recupero](../abilita/recupero.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×18<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×4<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×10 | 17.470 |
+| Spira Iodrome | 236 | — | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×18<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×4<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×10 | 17.470 |
+| Schinieri Iodrome | 236 | — | [Status up](../abilita/status-up.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×18<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×4<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×10 | 17.470 |
+| **Totale** | **1.180** | **2** |  |  |  |
 
 </div>
 
@@ -42,12 +42,12 @@ Armatura di **rango D**, con i materiali del [Iodrome](../mostri/020-iodrome.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Iodrome | 319 | 1 | [Medicina](../abilita/medicina.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×49<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×20<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.390 |
-| Cotta Iodrome | 319 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×49<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×20<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.390 |
-| Bracciali Iodrome | 319 | 1 | [Recupero](../abilita/recupero.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×49<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×20<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.390 |
-| Spira Iodrome | 319 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×49<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×20<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.390 |
-| Schinieri Iodrome | 319 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×49<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×20<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.390 |
-| **Totale** | **1.595** | **5** |  |  |  |
+| Elmo Iodrome | 383 | 1 | [Medicina](../abilita/medicina.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×49<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×20<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.390 |
+| Cotta Iodrome | 383 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×49<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×20<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.390 |
+| Bracciali Iodrome | 383 | 1 | [Recupero](../abilita/recupero.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×49<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×20<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.390 |
+| Spira Iodrome | 383 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×49<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×20<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.390 |
+| Schinieri Iodrome | 383 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×49<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×20<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.390 |
+| **Totale** | **1.915** | **5** |  |  |  |
 
 </div>
 
@@ -57,12 +57,12 @@ Armatura di **rango D**, con i materiali del [Iodrome](../mostri/020-iodrome.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Iodrome | 427 | 1 | [Medicina](../abilita/medicina.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×74<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×38<br>[Iodrome: Gemma](../oggetti/iodrome-gemma.md) ×7<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×53<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 95.370 |
-| Cotta Iodrome | 427 | 2 | [Opportunista](../abilita/opportunista.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×74<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×38<br>[Iodrome: Gemma](../oggetti/iodrome-gemma.md) ×7<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×53<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 95.370 |
-| Bracciali Iodrome | 427 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Amicizia](../abilita/amicizia.md) 1 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×74<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×38<br>[Iodrome: Gemma](../oggetti/iodrome-gemma.md) ×7<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×53<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 95.370 |
-| Spira Iodrome | 427 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×74<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×38<br>[Iodrome: Gemma](../oggetti/iodrome-gemma.md) ×7<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×53<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 95.370 |
-| Schinieri Iodrome | 427 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×74<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×38<br>[Iodrome: Gemma](../oggetti/iodrome-gemma.md) ×7<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×53<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 95.370 |
-| **Totale** | **2.135** | **6** |  |  |  |
+| Elmo Iodrome | 512 | 1 | [Medicina](../abilita/medicina.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×93<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×48<br>[Iodrome: Gemma](../oggetti/iodrome-gemma.md) ×9<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 95.370 |
+| Cotta Iodrome | 512 | 2 | [Opportunista](../abilita/opportunista.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×93<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×48<br>[Iodrome: Gemma](../oggetti/iodrome-gemma.md) ×9<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 95.370 |
+| Bracciali Iodrome | 512 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Amicizia](../abilita/amicizia.md) 1 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×93<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×48<br>[Iodrome: Gemma](../oggetti/iodrome-gemma.md) ×9<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 95.370 |
+| Spira Iodrome | 512 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×93<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×48<br>[Iodrome: Gemma](../oggetti/iodrome-gemma.md) ×9<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 95.370 |
+| Schinieri Iodrome | 512 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×93<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×48<br>[Iodrome: Gemma](../oggetti/iodrome-gemma.md) ×9<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 95.370 |
+| **Totale** | **2.560** | **6** |  |  |  |
 
 </div>
 
@@ -72,12 +72,12 @@ Armatura di **rango D**, con i materiali del [Iodrome](../mostri/020-iodrome.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Iodrome | 559 | 2 | [Medicina](../abilita/medicina.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×180<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×108<br>[Iodrome: Gemma](../oggetti/iodrome-gemma.md) ×24<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×144<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 211.860 |
-| Cotta Iodrome | 559 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×180<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×108<br>[Iodrome: Gemma](../oggetti/iodrome-gemma.md) ×24<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×144<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 211.860 |
-| Bracciali Iodrome | 559 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Amicizia](../abilita/amicizia.md) 1 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×180<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×108<br>[Iodrome: Gemma](../oggetti/iodrome-gemma.md) ×24<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×144<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 211.860 |
-| Spira Iodrome | 559 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×180<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×108<br>[Iodrome: Gemma](../oggetti/iodrome-gemma.md) ×24<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×144<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 211.860 |
-| Schinieri Iodrome | 559 | 1 | [Anormalità](../abilita/anormalita.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×180<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×108<br>[Iodrome: Gemma](../oggetti/iodrome-gemma.md) ×24<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×144<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 211.860 |
-| **Totale** | **2.795** | **8** |  |  |  |
+| Elmo Iodrome | 671 | 2 | [Medicina](../abilita/medicina.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×360<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×216<br>[Iodrome: Gemma](../oggetti/iodrome-gemma.md) ×48<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×288<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 211.860 |
+| Cotta Iodrome | 671 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×360<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×216<br>[Iodrome: Gemma](../oggetti/iodrome-gemma.md) ×48<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×288<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 211.860 |
+| Bracciali Iodrome | 671 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Amicizia](../abilita/amicizia.md) 1 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×360<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×216<br>[Iodrome: Gemma](../oggetti/iodrome-gemma.md) ×48<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×288<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 211.860 |
+| Spira Iodrome | 671 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×360<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×216<br>[Iodrome: Gemma](../oggetti/iodrome-gemma.md) ×48<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×288<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 211.860 |
+| Schinieri Iodrome | 671 | 1 | [Anormalità](../abilita/anormalita.md) 2 | [Iodrome: Pelle](../oggetti/iodrome-pelle.md) ×360<br>[Iodrome: Scaglia](../oggetti/iodrome-scaglia.md) ×216<br>[Iodrome: Gemma](../oggetti/iodrome-gemma.md) ×48<br>[Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×288<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 211.860 |
+| **Totale** | **3.355** | **8** |  |  |  |
 
 </div>
 

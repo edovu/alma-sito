@@ -11,7 +11,7 @@ Materiale **comune** del [Giaprey](../mostri/001-giaprey.md), il mostro di grado
 ## A cosa serve
 
 - **Armi:** Iniziale I (tutte le classi, ×2)
-- **Armature:** [Set Giaprey](../armature/set-giaprey.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo); [Set Giadrome](../armature/set-giadrome.md) (T1 ×6 a pezzo, T2 ×10 a pezzo, T3 ×30 a pezzo, T4 ×53 a pezzo, T5 ×144 a pezzo)
+- **Armature:** [Set Giaprey](../armature/set-giaprey.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×360 a pezzo); [Set Giadrome](../armature/set-giadrome.md) (T1 ×6 a pezzo, T2 ×10 a pezzo, T3 ×30 a pezzo, T4 ×66 a pezzo, T5 ×288 a pezzo)
 - **Villaggio:** [Capo](../villaggio/capo.md) livello 1 ×46 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

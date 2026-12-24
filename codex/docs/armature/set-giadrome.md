@@ -27,12 +27,12 @@ Armatura di **rango D**, con i materiali del [Giadrome](../mostri/009-giadrome.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Giadrome | 189 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×18<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×4<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×10 | 16.300 |
-| Cotta Giadrome | 189 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×18<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×4<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×10 | 16.300 |
-| Bracciali Giadrome | 189 | — | [Punto debole](../abilita/punto-debole.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×18<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×4<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×10 | 16.300 |
-| Spira Giadrome | 189 | — | [Vita su](../abilita/vita-su.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×18<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×4<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×10 | 16.300 |
-| Schinieri Giadrome | 189 | — | [Scherma](../abilita/scherma.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×18<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×4<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×10 | 16.300 |
-| **Totale** | **945** | **2** |  |  |  |
+| Elmo Giadrome | 227 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×18<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×4<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×10 | 16.300 |
+| Cotta Giadrome | 227 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×18<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×4<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×10 | 16.300 |
+| Bracciali Giadrome | 227 | — | [Punto debole](../abilita/punto-debole.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×18<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×4<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×10 | 16.300 |
+| Spira Giadrome | 227 | — | [Vita su](../abilita/vita-su.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×18<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×4<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×10 | 16.300 |
+| Schinieri Giadrome | 227 | — | [Scherma](../abilita/scherma.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×18<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×4<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×10 | 16.300 |
+| **Totale** | **1.135** | **2** |  |  |  |
 
 </div>
 
@@ -42,12 +42,12 @@ Armatura di **rango D**, con i materiali del [Giadrome](../mostri/009-giadrome.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Giadrome | 314 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×49<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×20<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.410 |
-| Cotta Giadrome | 314 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×49<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×20<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.410 |
-| Bracciali Giadrome | 314 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×49<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×20<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.410 |
-| Spira Giadrome | 314 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×49<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×20<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.410 |
-| Schinieri Giadrome | 314 | 1 | [Scherma](../abilita/scherma.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×49<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×20<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.410 |
-| **Totale** | **1.570** | **5** |  |  |  |
+| Elmo Giadrome | 377 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×49<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×20<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.410 |
+| Cotta Giadrome | 377 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×49<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×20<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.410 |
+| Bracciali Giadrome | 377 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×49<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×20<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.410 |
+| Spira Giadrome | 377 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×49<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×20<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.410 |
+| Schinieri Giadrome | 377 | 1 | [Scherma](../abilita/scherma.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×49<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×20<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.410 |
+| **Totale** | **1.885** | **5** |  |  |  |
 
 </div>
 
@@ -57,12 +57,12 @@ Armatura di **rango D**, con i materiali del [Giadrome](../mostri/009-giadrome.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Giadrome | 423 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×74<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×38<br>[Giadrome: Gemma](../oggetti/giadrome-gemma.md) ×7<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×53<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 93.100 |
-| Cotta Giadrome | 423 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×74<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×38<br>[Giadrome: Gemma](../oggetti/giadrome-gemma.md) ×7<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×53<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 93.100 |
-| Bracciali Giadrome | 423 | 1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×74<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×38<br>[Giadrome: Gemma](../oggetti/giadrome-gemma.md) ×7<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×53<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 93.100 |
-| Spira Giadrome | 423 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×74<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×38<br>[Giadrome: Gemma](../oggetti/giadrome-gemma.md) ×7<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×53<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 93.100 |
-| Schinieri Giadrome | 423 | 1 | [Scherma](../abilita/scherma.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×74<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×38<br>[Giadrome: Gemma](../oggetti/giadrome-gemma.md) ×7<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×53<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 93.100 |
-| **Totale** | **2.115** | **6** |  |  |  |
+| Elmo Giadrome | 508 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×93<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×48<br>[Giadrome: Gemma](../oggetti/giadrome-gemma.md) ×9<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 93.100 |
+| Cotta Giadrome | 508 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×93<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×48<br>[Giadrome: Gemma](../oggetti/giadrome-gemma.md) ×9<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 93.100 |
+| Bracciali Giadrome | 508 | 1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×93<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×48<br>[Giadrome: Gemma](../oggetti/giadrome-gemma.md) ×9<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 93.100 |
+| Spira Giadrome | 508 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×93<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×48<br>[Giadrome: Gemma](../oggetti/giadrome-gemma.md) ×9<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 93.100 |
+| Schinieri Giadrome | 508 | 1 | [Scherma](../abilita/scherma.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×93<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×48<br>[Giadrome: Gemma](../oggetti/giadrome-gemma.md) ×9<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 93.100 |
+| **Totale** | **2.540** | **6** |  |  |  |
 
 </div>
 
@@ -72,12 +72,12 @@ Armatura di **rango D**, con i materiali del [Giadrome](../mostri/009-giadrome.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Giadrome | 556 | 2 | [Opportunista](../abilita/opportunista.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×180<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×108<br>[Giadrome: Gemma](../oggetti/giadrome-gemma.md) ×24<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×144<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 209.050 |
-| Cotta Giadrome | 556 | 2 | [Attacco su](../abilita/attacco-su.md) 3 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×180<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×108<br>[Giadrome: Gemma](../oggetti/giadrome-gemma.md) ×24<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×144<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 209.050 |
-| Bracciali Giadrome | 556 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Oscurità](../abilita/oscurita.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×180<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×108<br>[Giadrome: Gemma](../oggetti/giadrome-gemma.md) ×24<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×144<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 209.050 |
-| Spira Giadrome | 556 | 1 | [Fortezza](../abilita/fortezza.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×180<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×108<br>[Giadrome: Gemma](../oggetti/giadrome-gemma.md) ×24<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×144<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 209.050 |
-| Schinieri Giadrome | 556 | 1 | [Scherma](../abilita/scherma.md) 2<br>[Furia](../abilita/furia.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×180<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×108<br>[Giadrome: Gemma](../oggetti/giadrome-gemma.md) ×24<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×144<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 209.050 |
-| **Totale** | **2.780** | **8** |  |  |  |
+| Elmo Giadrome | 667 | 2 | [Opportunista](../abilita/opportunista.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×360<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×216<br>[Giadrome: Gemma](../oggetti/giadrome-gemma.md) ×48<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×288<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 209.050 |
+| Cotta Giadrome | 667 | 2 | [Attacco su](../abilita/attacco-su.md) 3 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×360<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×216<br>[Giadrome: Gemma](../oggetti/giadrome-gemma.md) ×48<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×288<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 209.050 |
+| Bracciali Giadrome | 667 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Oscurità](../abilita/oscurita.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×360<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×216<br>[Giadrome: Gemma](../oggetti/giadrome-gemma.md) ×48<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×288<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 209.050 |
+| Spira Giadrome | 667 | 1 | [Fortezza](../abilita/fortezza.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×360<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×216<br>[Giadrome: Gemma](../oggetti/giadrome-gemma.md) ×48<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×288<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 209.050 |
+| Schinieri Giadrome | 667 | 1 | [Scherma](../abilita/scherma.md) 2<br>[Furia](../abilita/furia.md) 2 | [Giadrome: Pelle](../oggetti/giadrome-pelle.md) ×360<br>[Giadrome: Scaglia](../oggetti/giadrome-scaglia.md) ×216<br>[Giadrome: Gemma](../oggetti/giadrome-gemma.md) ×48<br>[Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×288<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 209.050 |
+| **Totale** | **3.335** | **8** |  |  |  |
 
 </div>
 

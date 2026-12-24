@@ -27,12 +27,12 @@ Armatura di **rango C**, con i materiali del [Yian Kut-Ku](../mostri/022-yian-ku
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Yian Kut-Ku | 199 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×18<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×4 | 17.680 |
-| Cotta Yian Kut-Ku | 199 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×18<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×4 | 17.680 |
-| Bracciali Yian Kut-Ku | 199 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×18<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×4 | 17.680 |
-| Spira Yian Kut-Ku | 199 | — | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Spartito d'affinità](../abilita/spartito-d-affinita.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×18<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×4 | 17.680 |
-| Schinieri Yian Kut-Ku | 199 | — | [Ripresa](../abilita/ripresa.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×18<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×4 | 17.680 |
-| **Totale** | **995** | **3** |  |  |  |
+| Elmo Yian Kut-Ku | 239 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×18<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×4 | 17.680 |
+| Cotta Yian Kut-Ku | 239 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×18<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×4 | 17.680 |
+| Bracciali Yian Kut-Ku | 239 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×18<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×4 | 17.680 |
+| Spira Yian Kut-Ku | 239 | — | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Spartito d'affinità](../abilita/spartito-d-affinita.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×18<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×4 | 17.680 |
+| Schinieri Yian Kut-Ku | 239 | — | [Ripresa](../abilita/ripresa.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×18<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×4 | 17.680 |
+| **Totale** | **1.195** | **3** |  |  |  |
 
 </div>
 
@@ -42,12 +42,12 @@ Armatura di **rango C**, con i materiali del [Yian Kut-Ku](../mostri/022-yian-ku
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Yian Kut-Ku | 320 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Peso piuma](../abilita/peso-piuma.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×49<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 56.750 |
-| Cotta Yian Kut-Ku | 320 | 1 | [Cartucciera](../abilita/cartucciera.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×49<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 56.750 |
-| Bracciali Yian Kut-Ku | 320 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×49<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 56.750 |
-| Spira Yian Kut-Ku | 320 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Spartito d'affinità](../abilita/spartito-d-affinita.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×49<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 56.750 |
-| Schinieri Yian Kut-Ku | 320 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×49<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 56.750 |
-| **Totale** | **1.600** | **5** |  |  |  |
+| Elmo Yian Kut-Ku | 384 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Peso piuma](../abilita/peso-piuma.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×49<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 56.750 |
+| Cotta Yian Kut-Ku | 384 | 1 | [Cartucciera](../abilita/cartucciera.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×49<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 56.750 |
+| Bracciali Yian Kut-Ku | 384 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×49<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 56.750 |
+| Spira Yian Kut-Ku | 384 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Spartito d'affinità](../abilita/spartito-d-affinita.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×49<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 56.750 |
+| Schinieri Yian Kut-Ku | 384 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×49<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 56.750 |
+| **Totale** | **1.920** | **5** |  |  |  |
 
 </div>
 
@@ -57,12 +57,12 @@ Armatura di **rango C**, con i materiali del [Yian Kut-Ku](../mostri/022-yian-ku
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Yian Kut-Ku | 428 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Peso piuma](../abilita/peso-piuma.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×74<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×38<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 95.790 |
-| Cotta Yian Kut-Ku | 428 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×74<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×38<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 95.790 |
-| Bracciali Yian Kut-Ku | 428 | 1 | [Stamina su](../abilita/stamina-su.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×74<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×38<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 95.790 |
-| Spira Yian Kut-Ku | 428 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Spartito d'affinità](../abilita/spartito-d-affinita.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×74<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×38<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 95.790 |
-| Schinieri Yian Kut-Ku | 428 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×74<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×38<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 95.790 |
-| **Totale** | **2.140** | **7** |  |  |  |
+| Elmo Yian Kut-Ku | 514 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Peso piuma](../abilita/peso-piuma.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×93<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×48<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 95.790 |
+| Cotta Yian Kut-Ku | 514 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×93<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×48<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 95.790 |
+| Bracciali Yian Kut-Ku | 514 | 1 | [Stamina su](../abilita/stamina-su.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×93<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×48<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 95.790 |
+| Spira Yian Kut-Ku | 514 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Spartito d'affinità](../abilita/spartito-d-affinita.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×93<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×48<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 95.790 |
+| Schinieri Yian Kut-Ku | 514 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×93<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×48<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 95.790 |
+| **Totale** | **2.570** | **7** |  |  |  |
 
 </div>
 
@@ -72,12 +72,12 @@ Armatura di **rango C**, con i materiali del [Yian Kut-Ku](../mostri/022-yian-ku
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Yian Kut-Ku | 559 | 2 | [Lampo](../abilita/lampo.md) 2<br>[Peso piuma](../abilita/peso-piuma.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×180<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×108<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 212.370 |
-| Cotta Yian Kut-Ku | 559 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 2<br>[Cartucciera](../abilita/cartucciera.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×180<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×108<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 212.370 |
-| Bracciali Yian Kut-Ku | 559 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Furia](../abilita/furia.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×180<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×108<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 212.370 |
-| Spira Yian Kut-Ku | 559 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Spartito d'affinità](../abilita/spartito-d-affinita.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×180<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×108<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 212.370 |
-| Schinieri Yian Kut-Ku | 559 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Sovraccarico](../abilita/sovraccarico.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×180<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×108<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 212.370 |
-| **Totale** | **2.795** | **9** |  |  |  |
+| Elmo Yian Kut-Ku | 671 | 2 | [Lampo](../abilita/lampo.md) 2<br>[Peso piuma](../abilita/peso-piuma.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×360<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×216<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 212.370 |
+| Cotta Yian Kut-Ku | 671 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 2<br>[Cartucciera](../abilita/cartucciera.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×360<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×216<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 212.370 |
+| Bracciali Yian Kut-Ku | 671 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Furia](../abilita/furia.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×360<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×216<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 212.370 |
+| Spira Yian Kut-Ku | 671 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Spartito d'affinità](../abilita/spartito-d-affinita.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×360<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×216<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 212.370 |
+| Schinieri Yian Kut-Ku | 671 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Sovraccarico](../abilita/sovraccarico.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×360<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×216<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 212.370 |
+| **Totale** | **3.355** | **9** |  |  |  |
 
 </div>
 

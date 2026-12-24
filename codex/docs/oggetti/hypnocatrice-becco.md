@@ -10,7 +10,7 @@ Materiale **comune** del [Hypnocatrice](../mostri/030-hypnocatrice.md), il mostr
 
 ## A cosa serve
 
-- **Armature:** [Set Hypnocatrice](../armature/set-hypnocatrice.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo)
+- **Armature:** [Set Hypnocatrice](../armature/set-hypnocatrice.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×360 a pezzo)
 - **Gemme:** [Gemma Peso piuma I](gemma-peso-piuma-i.md) ×17
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

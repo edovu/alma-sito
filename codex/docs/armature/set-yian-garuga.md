@@ -32,12 +32,12 @@ Armatura di **rango C**, con i materiali del [Yian Garuga](../mostri/038-yian-ga
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Yian Garuga | 210 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×18<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×4 | 19.420 |
-| Cotta Yian Garuga | 210 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×18<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×4 | 19.420 |
-| Bracciali Yian Garuga | 210 | 1 | [Status up](../abilita/status-up.md) 2 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×18<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×4 | 19.420 |
-| Spira Yian Garuga | 210 | — | [Punto debole](../abilita/punto-debole.md) 2 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×18<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×4 | 19.420 |
-| Schinieri Yian Garuga | 210 | — | [Opportunista](../abilita/opportunista.md) 2<br>[Compensazione](../abilita/compensazione.md) 1 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×18<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×4 | 19.420 |
-| **Totale** | **1.050** | **3** |  |  |  |
+| Elmo Yian Garuga | 252 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×18<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×4 | 19.420 |
+| Cotta Yian Garuga | 252 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×18<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×4 | 19.420 |
+| Bracciali Yian Garuga | 252 | 1 | [Status up](../abilita/status-up.md) 2 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×18<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×4 | 19.420 |
+| Spira Yian Garuga | 252 | — | [Punto debole](../abilita/punto-debole.md) 2 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×18<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×4 | 19.420 |
+| Schinieri Yian Garuga | 252 | — | [Opportunista](../abilita/opportunista.md) 2<br>[Compensazione](../abilita/compensazione.md) 1 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×18<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×4 | 19.420 |
+| **Totale** | **1.260** | **3** |  |  |  |
 
 </div>
 
@@ -47,12 +47,12 @@ Armatura di **rango C**, con i materiali del [Yian Garuga](../mostri/038-yian-ga
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Yian Garuga | 328 | 1 | [Lampo](../abilita/lampo.md) 1 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×49<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.680 |
-| Cotta Yian Garuga | 328 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Indebolito](../abilita/indebolito.md) 1 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×49<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.680 |
-| Bracciali Yian Garuga | 328 | 1 | [Status up](../abilita/status-up.md) 2 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×49<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.680 |
-| Spira Yian Garuga | 328 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×49<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.680 |
-| Schinieri Yian Garuga | 328 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Compensazione](../abilita/compensazione.md) 1 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×49<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.680 |
-| **Totale** | **1.640** | **5** |  |  |  |
+| Elmo Yian Garuga | 394 | 1 | [Lampo](../abilita/lampo.md) 1 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×49<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.680 |
+| Cotta Yian Garuga | 394 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Indebolito](../abilita/indebolito.md) 1 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×49<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.680 |
+| Bracciali Yian Garuga | 394 | 1 | [Status up](../abilita/status-up.md) 2 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×49<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.680 |
+| Spira Yian Garuga | 394 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×49<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.680 |
+| Schinieri Yian Garuga | 394 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Compensazione](../abilita/compensazione.md) 1 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×49<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.680 |
+| **Totale** | **1.970** | **5** |  |  |  |
 
 </div>
 
@@ -62,12 +62,12 @@ Armatura di **rango C**, con i materiali del [Yian Garuga](../mostri/038-yian-ga
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Yian Garuga | 434 | 2 | [Lampo](../abilita/lampo.md) 1 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×74<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×38<br>[Yian Garuga: Gemma](../oggetti/yian-garuga-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 99.130 |
-| Cotta Yian Garuga | 434 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×74<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×38<br>[Yian Garuga: Gemma](../oggetti/yian-garuga-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 99.130 |
-| Bracciali Yian Garuga | 434 | 1 | [Status up](../abilita/status-up.md) 2<br>[Incessante](../abilita/incessante.md) 1 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×74<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×38<br>[Yian Garuga: Gemma](../oggetti/yian-garuga-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 99.130 |
-| Spira Yian Garuga | 434 | 1 | [Lampo](../abilita/lampo.md) 2 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×74<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×38<br>[Yian Garuga: Gemma](../oggetti/yian-garuga-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 99.130 |
-| Schinieri Yian Garuga | 434 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Compensazione](../abilita/compensazione.md) 1 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×74<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×38<br>[Yian Garuga: Gemma](../oggetti/yian-garuga-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 99.130 |
-| **Totale** | **2.170** | **7** |  |  |  |
+| Elmo Yian Garuga | 521 | 2 | [Lampo](../abilita/lampo.md) 1 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×93<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×48<br>[Yian Garuga: Gemma](../oggetti/yian-garuga-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 99.130 |
+| Cotta Yian Garuga | 521 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×93<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×48<br>[Yian Garuga: Gemma](../oggetti/yian-garuga-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 99.130 |
+| Bracciali Yian Garuga | 521 | 1 | [Status up](../abilita/status-up.md) 2<br>[Incessante](../abilita/incessante.md) 1 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×93<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×48<br>[Yian Garuga: Gemma](../oggetti/yian-garuga-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 99.130 |
+| Spira Yian Garuga | 521 | 1 | [Lampo](../abilita/lampo.md) 2 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×93<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×48<br>[Yian Garuga: Gemma](../oggetti/yian-garuga-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 99.130 |
+| Schinieri Yian Garuga | 521 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Compensazione](../abilita/compensazione.md) 1 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×93<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×48<br>[Yian Garuga: Gemma](../oggetti/yian-garuga-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 99.130 |
+| **Totale** | **2.605** | **7** |  |  |  |
 
 </div>
 
@@ -77,12 +77,12 @@ Armatura di **rango C**, con i materiali del [Yian Garuga](../mostri/038-yian-ga
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Yian Garuga | 562 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Medicina](../abilita/medicina.md) 2 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×180<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×108<br>[Yian Garuga: Gemma](../oggetti/yian-garuga-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 216.470 |
-| Cotta Yian Garuga | 562 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×180<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×108<br>[Yian Garuga: Gemma](../oggetti/yian-garuga-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 216.470 |
-| Bracciali Yian Garuga | 562 | 2 | [Status up](../abilita/status-up.md) 2<br>[Incessante](../abilita/incessante.md) 2 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×180<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×108<br>[Yian Garuga: Gemma](../oggetti/yian-garuga-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 216.470 |
-| Spira Yian Garuga | 562 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Punto debole](../abilita/punto-debole.md) 2 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×180<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×108<br>[Yian Garuga: Gemma](../oggetti/yian-garuga-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 216.470 |
-| Schinieri Yian Garuga | 562 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Compensazione](../abilita/compensazione.md) 1 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×180<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×108<br>[Yian Garuga: Gemma](../oggetti/yian-garuga-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 216.470 |
-| **Totale** | **2.810** | **9** |  |  |  |
+| Elmo Yian Garuga | 674 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Medicina](../abilita/medicina.md) 2 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×360<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×216<br>[Yian Garuga: Gemma](../oggetti/yian-garuga-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 216.470 |
+| Cotta Yian Garuga | 674 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×360<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×216<br>[Yian Garuga: Gemma](../oggetti/yian-garuga-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 216.470 |
+| Bracciali Yian Garuga | 674 | 2 | [Status up](../abilita/status-up.md) 2<br>[Incessante](../abilita/incessante.md) 2 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×360<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×216<br>[Yian Garuga: Gemma](../oggetti/yian-garuga-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 216.470 |
+| Spira Yian Garuga | 674 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Punto debole](../abilita/punto-debole.md) 2 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×360<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×216<br>[Yian Garuga: Gemma](../oggetti/yian-garuga-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 216.470 |
+| Schinieri Yian Garuga | 674 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Compensazione](../abilita/compensazione.md) 1 | [Yian Garuga: Scaglia](../oggetti/yian-garuga-scaglia.md) ×360<br>[Yian Garuga: Orecchio](../oggetti/yian-garuga-orecchio.md) ×216<br>[Yian Garuga: Gemma](../oggetti/yian-garuga-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 216.470 |
+| **Totale** | **3.370** | **9** |  |  |  |
 
 </div>
 

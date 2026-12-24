@@ -11,7 +11,7 @@ Pianta della **Fattoria**, disponibile dal livello 10 del cacciatore.
 ## A cosa serve
 
 - **Armi:** Fattoria I (tutte le classi, ×10)
-- **Armature:** [Set Fortuna](../armature/set-fortuna.md) (T2 ×18 a pezzo); [Set Insetto Tuono](../armature/set-insetto-tuono.md) (T1 ×6 a pezzo, T2 ×10 a pezzo, T3 ×30 a pezzo, T4 ×42 a pezzo, T5 ×108 a pezzo)
+- **Armature:** [Set Fortuna](../armature/set-fortuna.md) (T2 ×18 a pezzo); [Set Insetto Tuono](../armature/set-insetto-tuono.md) (T1 ×6 a pezzo, T2 ×10 a pezzo, T3 ×30 a pezzo, T4 ×53 a pezzo, T5 ×216 a pezzo)
 - **Villaggio:** [Capo](../villaggio/capo.md) livello 1 ×26, [Fattoria](../villaggio/fattoria.md) livello 1 ×26 (totale della gilda)
 
 ## Mercato

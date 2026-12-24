@@ -11,7 +11,7 @@ Materiale **raro** del [Fatalis](../mostri/098-fatalis.md), il mostro di grado 9
 ## A cosa serve
 
 - **Armi:** Finale I (tutte le classi, ×365); Finale II (tutte le classi, ×551)
-- **Armature:** [Set Fatalis](../armature/set-fatalis.md) (T4 ×7 a pezzo, T5 ×24 a pezzo)
+- **Armature:** [Set Fatalis](../armature/set-fatalis.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
 - **Gemme:** [Gemma Sovraccarico III](gemma-sovraccarico-iii.md) ×63, [Gemma Essenza del Fatalis](gemma-essenza-del-fatalis.md) ×9, [Gemma Essenza del Fatalis II](gemma-essenza-del-fatalis-ii.md) ×21
 - **Talismani:** [Amuleto della leggenda](../talismani/index.md#talismani-base) ×10
 - **Villaggio:** [Capo](../villaggio/capo.md) livello 10 ×945 (totale della gilda)

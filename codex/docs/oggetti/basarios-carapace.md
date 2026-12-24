@@ -10,7 +10,7 @@ Materiale **non comune** del [Basarios](../mostri/045-basarios.md), il mostro di
 
 ## A cosa serve
 
-- **Armature:** [Set Basarios](../armature/set-basarios.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
+- **Armature:** [Set Basarios](../armature/set-basarios.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×216 a pezzo)
 - **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 4 ×370, [Miniera](../villaggio/miniera.md) livello 3 ×278 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

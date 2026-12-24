@@ -11,7 +11,7 @@ Materiale **non comune** del [Alatreon](../mostri/094-alatreon.md), il mostro di
 ## A cosa serve
 
 - **Armi:** Drago IV (tutte le classi, ×386)
-- **Armature:** [Set Alatreon](../armature/set-alatreon.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
+- **Armature:** [Set Alatreon](../armature/set-alatreon.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×216 a pezzo)
 - **Gemme:** [Gemma Colpo doppio II](gemma-colpo-doppio-ii.md) ×63, [Gemma Adrenalina II](gemma-adrenalina-ii.md) ×14, [Gemma Essenza dell'Alatreon](gemma-essenza-dell-alatreon.md) ×28, [Gemma Essenza dell'Alatreon II](gemma-essenza-dell-alatreon-ii.md) ×63
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

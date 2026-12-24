@@ -27,12 +27,12 @@ Armatura di **rango S**, con i materiali del [Shen Gaoren](../mostri/097-shen-ga
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Shen Gaoren | 249 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×18<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×4 | 26.180 |
-| Cotta Shen Gaoren | 249 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 1 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×18<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×4 | 26.180 |
-| Bracciali Shen Gaoren | 249 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×18<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×4 | 26.180 |
-| Spira Shen Gaoren | 249 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×18<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×4 | 26.180 |
-| Schinieri Shen Gaoren | 249 | 2 | [Occhio critico](../abilita/occhio-critico.md) 1 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×18<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×4 | 26.180 |
-| **Totale** | **1.245** | **6** |  |  |  |
+| Elmo Shen Gaoren | 299 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×18<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×4 | 26.180 |
+| Cotta Shen Gaoren | 299 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 1 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×18<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×4 | 26.180 |
+| Bracciali Shen Gaoren | 299 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×18<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×4 | 26.180 |
+| Spira Shen Gaoren | 299 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×18<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×4 | 26.180 |
+| Schinieri Shen Gaoren | 299 | 2 | [Occhio critico](../abilita/occhio-critico.md) 1 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×18<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×4 | 26.180 |
+| **Totale** | **1.495** | **6** |  |  |  |
 
 </div>
 
@@ -42,12 +42,12 @@ Armatura di **rango S**, con i materiali del [Shen Gaoren](../mostri/097-shen-ga
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Shen Gaoren | 357 | 2 | [Fortezza](../abilita/fortezza.md) 1 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×49<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.770 |
-| Cotta Shen Gaoren | 357 | 3 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Cartucciera](../abilita/cartucciera.md) 1 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×49<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.770 |
-| Bracciali Shen Gaoren | 357 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×49<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.770 |
-| Spira Shen Gaoren | 357 | 2 | [Artiglieria](../abilita/artiglieria.md) 2 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×49<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.770 |
-| Schinieri Shen Gaoren | 357 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Adrenalina](../abilita/adrenalina.md) 1 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×49<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.770 |
-| **Totale** | **1.785** | **11** |  |  |  |
+| Elmo Shen Gaoren | 428 | 2 | [Fortezza](../abilita/fortezza.md) 1 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×49<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.770 |
+| Cotta Shen Gaoren | 428 | 3 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Cartucciera](../abilita/cartucciera.md) 1 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×49<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.770 |
+| Bracciali Shen Gaoren | 428 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×49<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.770 |
+| Spira Shen Gaoren | 428 | 2 | [Artiglieria](../abilita/artiglieria.md) 2 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×49<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.770 |
+| Schinieri Shen Gaoren | 428 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Adrenalina](../abilita/adrenalina.md) 1 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×49<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.770 |
+| **Totale** | **2.140** | **11** |  |  |  |
 
 </div>
 
@@ -57,12 +57,12 @@ Armatura di **rango S**, con i materiali del [Shen Gaoren](../mostri/097-shen-ga
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Shen Gaoren | 456 | 3 | [Fortezza](../abilita/fortezza.md) 2 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×74<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×38<br>[Shen Gaoren: Gemma](../oggetti/shen-gaoren-gemma.md) ×7<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×26 | 111.700 |
-| Cotta Shen Gaoren | 456 | 3 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Cartucciera](../abilita/cartucciera.md) 1 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×74<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×38<br>[Shen Gaoren: Gemma](../oggetti/shen-gaoren-gemma.md) ×7<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×26 | 111.700 |
-| Bracciali Shen Gaoren | 456 | 3 | [Sovraccarico](../abilita/sovraccarico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×74<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×38<br>[Shen Gaoren: Gemma](../oggetti/shen-gaoren-gemma.md) ×7<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×26 | 111.700 |
-| Spira Shen Gaoren | 456 | 2 | [Artiglieria](../abilita/artiglieria.md) 3<br>[Vita su](../abilita/vita-su.md) 1 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×74<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×38<br>[Shen Gaoren: Gemma](../oggetti/shen-gaoren-gemma.md) ×7<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×26 | 111.700 |
-| Schinieri Shen Gaoren | 456 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Adrenalina](../abilita/adrenalina.md) 2 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×74<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×38<br>[Shen Gaoren: Gemma](../oggetti/shen-gaoren-gemma.md) ×7<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×26 | 111.700 |
-| **Totale** | **2.280** | **13** |  |  |  |
+| Elmo Shen Gaoren | 547 | 3 | [Fortezza](../abilita/fortezza.md) 2 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×93<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×48<br>[Shen Gaoren: Gemma](../oggetti/shen-gaoren-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.700 |
+| Cotta Shen Gaoren | 547 | 3 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Cartucciera](../abilita/cartucciera.md) 1 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×93<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×48<br>[Shen Gaoren: Gemma](../oggetti/shen-gaoren-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.700 |
+| Bracciali Shen Gaoren | 547 | 3 | [Sovraccarico](../abilita/sovraccarico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×93<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×48<br>[Shen Gaoren: Gemma](../oggetti/shen-gaoren-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.700 |
+| Spira Shen Gaoren | 547 | 2 | [Artiglieria](../abilita/artiglieria.md) 3<br>[Vita su](../abilita/vita-su.md) 1 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×93<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×48<br>[Shen Gaoren: Gemma](../oggetti/shen-gaoren-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.700 |
+| Schinieri Shen Gaoren | 547 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Adrenalina](../abilita/adrenalina.md) 2 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×93<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×48<br>[Shen Gaoren: Gemma](../oggetti/shen-gaoren-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.700 |
+| **Totale** | **2.735** | **13** |  |  |  |
 
 </div>
 
@@ -72,12 +72,12 @@ Armatura di **rango S**, con i materiali del [Shen Gaoren](../mostri/097-shen-ga
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Shen Gaoren | 571 | 3 | [Fortezza](../abilita/fortezza.md) 3<br>[Attacco su](../abilita/attacco-su.md) 2 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×180<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×108<br>[Shen Gaoren: Gemma](../oggetti/shen-gaoren-gemma.md) ×24<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×72 | 231.750 |
-| Cotta Shen Gaoren | 571 | 3 | [Colpo doppio](../abilita/colpo-doppio.md) 3<br>[Cartucciera](../abilita/cartucciera.md) 2 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×180<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×108<br>[Shen Gaoren: Gemma](../oggetti/shen-gaoren-gemma.md) ×24<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×72 | 231.750 |
-| Bracciali Shen Gaoren | 571 | 3 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Difesa su](../abilita/difesa-su.md) 2 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×180<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×108<br>[Shen Gaoren: Gemma](../oggetti/shen-gaoren-gemma.md) ×24<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×72 | 231.750 |
-| Spira Shen Gaoren | 571 | 3 | [Artiglieria](../abilita/artiglieria.md) 3<br>[Vita su](../abilita/vita-su.md) 2 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×180<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×108<br>[Shen Gaoren: Gemma](../oggetti/shen-gaoren-gemma.md) ×24<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×72 | 231.750 |
-| Schinieri Shen Gaoren | 571 | 3 | [Adrenalina](../abilita/adrenalina.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×180<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×108<br>[Shen Gaoren: Gemma](../oggetti/shen-gaoren-gemma.md) ×24<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×72 | 231.750 |
-| **Totale** | **2.855** | **15** |  |  |  |
+| Elmo Shen Gaoren | 685 | 3 | [Fortezza](../abilita/fortezza.md) 3<br>[Attacco su](../abilita/attacco-su.md) 2 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×360<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×216<br>[Shen Gaoren: Gemma](../oggetti/shen-gaoren-gemma.md) ×48<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×144 | 231.750 |
+| Cotta Shen Gaoren | 685 | 3 | [Colpo doppio](../abilita/colpo-doppio.md) 3<br>[Cartucciera](../abilita/cartucciera.md) 2 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×360<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×216<br>[Shen Gaoren: Gemma](../oggetti/shen-gaoren-gemma.md) ×48<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×144 | 231.750 |
+| Bracciali Shen Gaoren | 685 | 3 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Difesa su](../abilita/difesa-su.md) 2 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×360<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×216<br>[Shen Gaoren: Gemma](../oggetti/shen-gaoren-gemma.md) ×48<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×144 | 231.750 |
+| Spira Shen Gaoren | 685 | 3 | [Artiglieria](../abilita/artiglieria.md) 3<br>[Vita su](../abilita/vita-su.md) 2 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×360<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×216<br>[Shen Gaoren: Gemma](../oggetti/shen-gaoren-gemma.md) ×48<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×144 | 231.750 |
+| Schinieri Shen Gaoren | 685 | 3 | [Adrenalina](../abilita/adrenalina.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Shen Gaoren: Guscio](../oggetti/shen-gaoren-guscio.md) ×360<br>[Shen Gaoren: Corazza](../oggetti/shen-gaoren-corazza.md) ×216<br>[Shen Gaoren: Gemma](../oggetti/shen-gaoren-gemma.md) ×48<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×144 | 231.750 |
+| **Totale** | **3.425** | **15** |  |  |  |
 
 </div>
 

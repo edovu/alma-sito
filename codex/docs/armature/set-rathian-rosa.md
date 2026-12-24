@@ -30,12 +30,12 @@ Armatura di **rango B**, con i materiali del [Rathian rosa](../mostri/068-rathia
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathian rosa | 230 | 1 | [Vita su](../abilita/vita-su.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×18<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×4 | 22.790 |
-| Cotta Rathian rosa | 230 | 1 | [Medicina](../abilita/medicina.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×18<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×4 | 22.790 |
-| Bracciali Rathian rosa | 230 | 1 | [Status up](../abilita/status-up.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×18<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×4 | 22.790 |
-| Spira Rathian rosa | 230 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×18<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×4 | 22.790 |
-| Schinieri Rathian rosa | 230 | 1 | [Amicizia](../abilita/amicizia.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×18<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×4 | 22.790 |
-| **Totale** | **1.150** | **5** |  |  |  |
+| Elmo Rathian rosa | 276 | 1 | [Vita su](../abilita/vita-su.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×18<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×4 | 22.790 |
+| Cotta Rathian rosa | 276 | 1 | [Medicina](../abilita/medicina.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×18<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×4 | 22.790 |
+| Bracciali Rathian rosa | 276 | 1 | [Status up](../abilita/status-up.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×18<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×4 | 22.790 |
+| Spira Rathian rosa | 276 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×18<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×4 | 22.790 |
+| Schinieri Rathian rosa | 276 | 1 | [Amicizia](../abilita/amicizia.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×18<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×4 | 22.790 |
+| **Totale** | **1.380** | **5** |  |  |  |
 
 </div>
 
@@ -45,12 +45,12 @@ Armatura di **rango B**, con i materiali del [Rathian rosa](../mostri/068-rathia
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathian rosa | 343 | 2 | [Vita su](../abilita/vita-su.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×49<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.260 |
-| Cotta Rathian rosa | 343 | 2 | [Medicina](../abilita/medicina.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×49<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.260 |
-| Bracciali Rathian rosa | 343 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×49<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.260 |
-| Spira Rathian rosa | 343 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×49<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.260 |
-| Schinieri Rathian rosa | 343 | 1 | [Amicizia](../abilita/amicizia.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×49<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.260 |
-| **Totale** | **1.715** | **7** |  |  |  |
+| Elmo Rathian rosa | 412 | 2 | [Vita su](../abilita/vita-su.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×49<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.260 |
+| Cotta Rathian rosa | 412 | 2 | [Medicina](../abilita/medicina.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×49<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.260 |
+| Bracciali Rathian rosa | 412 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×49<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.260 |
+| Spira Rathian rosa | 412 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×49<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.260 |
+| Schinieri Rathian rosa | 412 | 1 | [Amicizia](../abilita/amicizia.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×49<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.260 |
+| **Totale** | **2.060** | **7** |  |  |  |
 
 </div>
 
@@ -60,12 +60,12 @@ Armatura di **rango B**, con i materiali del [Rathian rosa](../mostri/068-rathia
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathian rosa | 445 | 2 | [Vita su](../abilita/vita-su.md) 3 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×74<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×38<br>[Rathian rosa: Gemma](../oggetti/rathian-rosa-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 105.470 |
-| Cotta Rathian rosa | 445 | 2 | [Medicina](../abilita/medicina.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×74<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×38<br>[Rathian rosa: Gemma](../oggetti/rathian-rosa-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 105.470 |
-| Bracciali Rathian rosa | 445 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Opportunista](../abilita/opportunista.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×74<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×38<br>[Rathian rosa: Gemma](../oggetti/rathian-rosa-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 105.470 |
-| Spira Rathian rosa | 445 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×74<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×38<br>[Rathian rosa: Gemma](../oggetti/rathian-rosa-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 105.470 |
-| Schinieri Rathian rosa | 445 | 2 | [Amicizia](../abilita/amicizia.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×74<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×38<br>[Rathian rosa: Gemma](../oggetti/rathian-rosa-gemma.md) ×7<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×26 | 105.470 |
-| **Totale** | **2.225** | **9** |  |  |  |
+| Elmo Rathian rosa | 534 | 2 | [Vita su](../abilita/vita-su.md) 3 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×93<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×48<br>[Rathian rosa: Gemma](../oggetti/rathian-rosa-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.470 |
+| Cotta Rathian rosa | 534 | 2 | [Medicina](../abilita/medicina.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×93<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×48<br>[Rathian rosa: Gemma](../oggetti/rathian-rosa-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.470 |
+| Bracciali Rathian rosa | 534 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Opportunista](../abilita/opportunista.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×93<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×48<br>[Rathian rosa: Gemma](../oggetti/rathian-rosa-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.470 |
+| Spira Rathian rosa | 534 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×93<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×48<br>[Rathian rosa: Gemma](../oggetti/rathian-rosa-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.470 |
+| Schinieri Rathian rosa | 534 | 2 | [Amicizia](../abilita/amicizia.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×93<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×48<br>[Rathian rosa: Gemma](../oggetti/rathian-rosa-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.470 |
+| **Totale** | **2.670** | **9** |  |  |  |
 
 </div>
 
@@ -75,12 +75,12 @@ Armatura di **rango B**, con i materiali del [Rathian rosa](../mostri/068-rathia
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathian rosa | 566 | 2 | [Fortezza](../abilita/fortezza.md) 3<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×180<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×108<br>[Rathian rosa: Gemma](../oggetti/rathian-rosa-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 224.200 |
-| Cotta Rathian rosa | 566 | 3 | [Medicina](../abilita/medicina.md) 3<br>[Instancabile](../abilita/instancabile.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×180<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×108<br>[Rathian rosa: Gemma](../oggetti/rathian-rosa-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 224.200 |
-| Bracciali Rathian rosa | 566 | 2 | [Anormalità](../abilita/anormalita.md) 3<br>[Opportunista](../abilita/opportunista.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×180<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×108<br>[Rathian rosa: Gemma](../oggetti/rathian-rosa-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 224.200 |
-| Spira Rathian rosa | 566 | 2 | [Fortezza](../abilita/fortezza.md) 3<br>[Attacco perforante](../abilita/attacco-perforante.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×180<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×108<br>[Rathian rosa: Gemma](../oggetti/rathian-rosa-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 224.200 |
-| Schinieri Rathian rosa | 566 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Amicizia](../abilita/amicizia.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×180<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×108<br>[Rathian rosa: Gemma](../oggetti/rathian-rosa-gemma.md) ×24<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×72 | 224.200 |
-| **Totale** | **2.830** | **11** |  |  |  |
+| Elmo Rathian rosa | 679 | 2 | [Fortezza](../abilita/fortezza.md) 3<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×360<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×216<br>[Rathian rosa: Gemma](../oggetti/rathian-rosa-gemma.md) ×48<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×144 | 224.200 |
+| Cotta Rathian rosa | 679 | 3 | [Medicina](../abilita/medicina.md) 3<br>[Instancabile](../abilita/instancabile.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×360<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×216<br>[Rathian rosa: Gemma](../oggetti/rathian-rosa-gemma.md) ×48<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×144 | 224.200 |
+| Bracciali Rathian rosa | 679 | 2 | [Anormalità](../abilita/anormalita.md) 3<br>[Opportunista](../abilita/opportunista.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×360<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×216<br>[Rathian rosa: Gemma](../oggetti/rathian-rosa-gemma.md) ×48<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×144 | 224.200 |
+| Spira Rathian rosa | 679 | 2 | [Fortezza](../abilita/fortezza.md) 3<br>[Attacco perforante](../abilita/attacco-perforante.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×360<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×216<br>[Rathian rosa: Gemma](../oggetti/rathian-rosa-gemma.md) ×48<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×144 | 224.200 |
+| Schinieri Rathian rosa | 679 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Amicizia](../abilita/amicizia.md) 2 | [Rathian rosa: Scaglia](../oggetti/rathian-rosa-scaglia.md) ×360<br>[Rathian rosa: Punta](../oggetti/rathian-rosa-punta.md) ×216<br>[Rathian rosa: Gemma](../oggetti/rathian-rosa-gemma.md) ×48<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×144 | 224.200 |
+| **Totale** | **3.395** | **11** |  |  |  |
 
 </div>
 

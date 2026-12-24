@@ -10,7 +10,7 @@ Materiale **non comune** del [Yian Garuga](../mostri/038-yian-garuga.md), il mos
 
 ## A cosa serve
 
-- **Armature:** [Set Yian Garuga](../armature/set-yian-garuga.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
+- **Armature:** [Set Yian Garuga](../armature/set-yian-garuga.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×216 a pezzo)
 - **Gemme:** [Gemma Essenza del Garuga](gemma-essenza-del-garuga.md) ×28, [Gemma Essenza del Garuga II](gemma-essenza-del-garuga-ii.md) ×63
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

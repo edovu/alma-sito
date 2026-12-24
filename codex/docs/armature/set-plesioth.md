@@ -27,12 +27,12 @@ Armatura di **rango C**, con i materiali del [Plesioth](../mostri/040-plesioth.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Plesioth | 211 | 1 | [Guardia](../abilita/guardia.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×18<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×4 | 19.640 |
-| Cotta Plesioth | 211 | 1 | [Recupero](../abilita/recupero.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×18<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×4 | 19.640 |
-| Bracciali Plesioth | 211 | 1 | [Status up](../abilita/status-up.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×18<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×4 | 19.640 |
-| Spira Plesioth | 211 | — | [Evasione](../abilita/evasione.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×18<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×4 | 19.640 |
-| Schinieri Plesioth | 211 | — | [Medicina](../abilita/medicina.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×18<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×4 | 19.640 |
-| **Totale** | **1.055** | **3** |  |  |  |
+| Elmo Plesioth | 253 | 1 | [Guardia](../abilita/guardia.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×18<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×4 | 19.640 |
+| Cotta Plesioth | 253 | 1 | [Recupero](../abilita/recupero.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×18<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×4 | 19.640 |
+| Bracciali Plesioth | 253 | 1 | [Status up](../abilita/status-up.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×18<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×4 | 19.640 |
+| Spira Plesioth | 253 | — | [Evasione](../abilita/evasione.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×18<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×4 | 19.640 |
+| Schinieri Plesioth | 253 | — | [Medicina](../abilita/medicina.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×18<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×4 | 19.640 |
+| **Totale** | **1.265** | **3** |  |  |  |
 
 </div>
 
@@ -42,12 +42,12 @@ Armatura di **rango C**, con i materiali del [Plesioth](../mostri/040-plesioth.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Plesioth | 329 | 1 | [Guardia](../abilita/guardia.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×49<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.040 |
-| Cotta Plesioth | 329 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Peso piuma](../abilita/peso-piuma.md) 1 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×49<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.040 |
-| Bracciali Plesioth | 329 | 1 | [Status up](../abilita/status-up.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×49<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.040 |
-| Spira Plesioth | 329 | 1 | [Evasione](../abilita/evasione.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×49<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.040 |
-| Schinieri Plesioth | 329 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×49<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.040 |
-| **Totale** | **1.645** | **5** |  |  |  |
+| Elmo Plesioth | 395 | 1 | [Guardia](../abilita/guardia.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×49<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.040 |
+| Cotta Plesioth | 395 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Peso piuma](../abilita/peso-piuma.md) 1 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×49<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.040 |
+| Bracciali Plesioth | 395 | 1 | [Status up](../abilita/status-up.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×49<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.040 |
+| Spira Plesioth | 395 | 1 | [Evasione](../abilita/evasione.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×49<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.040 |
+| Schinieri Plesioth | 395 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×49<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.040 |
+| **Totale** | **1.975** | **5** |  |  |  |
 
 </div>
 
@@ -57,12 +57,12 @@ Armatura di **rango C**, con i materiali del [Plesioth](../mostri/040-plesioth.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Plesioth | 435 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×74<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×38<br>[Plesioth: Gemma](../oggetti/plesioth-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 99.550 |
-| Cotta Plesioth | 435 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Peso piuma](../abilita/peso-piuma.md) 1 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×74<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×38<br>[Plesioth: Gemma](../oggetti/plesioth-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 99.550 |
-| Bracciali Plesioth | 435 | 1 | [Status up](../abilita/status-up.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×74<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×38<br>[Plesioth: Gemma](../oggetti/plesioth-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 99.550 |
-| Spira Plesioth | 435 | 1 | [Evasione](../abilita/evasione.md) 3 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×74<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×38<br>[Plesioth: Gemma](../oggetti/plesioth-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 99.550 |
-| Schinieri Plesioth | 435 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×74<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×38<br>[Plesioth: Gemma](../oggetti/plesioth-gemma.md) ×7<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×26 | 99.550 |
-| **Totale** | **2.175** | **7** |  |  |  |
+| Elmo Plesioth | 522 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×93<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×48<br>[Plesioth: Gemma](../oggetti/plesioth-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 99.550 |
+| Cotta Plesioth | 522 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Peso piuma](../abilita/peso-piuma.md) 1 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×93<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×48<br>[Plesioth: Gemma](../oggetti/plesioth-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 99.550 |
+| Bracciali Plesioth | 522 | 1 | [Status up](../abilita/status-up.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×93<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×48<br>[Plesioth: Gemma](../oggetti/plesioth-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 99.550 |
+| Spira Plesioth | 522 | 1 | [Evasione](../abilita/evasione.md) 3 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×93<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×48<br>[Plesioth: Gemma](../oggetti/plesioth-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 99.550 |
+| Schinieri Plesioth | 522 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×93<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×48<br>[Plesioth: Gemma](../oggetti/plesioth-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 99.550 |
+| **Totale** | **2.610** | **7** |  |  |  |
 
 </div>
 
@@ -72,12 +72,12 @@ Armatura di **rango C**, con i materiali del [Plesioth](../mostri/040-plesioth.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Plesioth | 562 | 2 | [Anormalità](../abilita/anormalita.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×180<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×108<br>[Plesioth: Gemma](../oggetti/plesioth-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 216.980 |
-| Cotta Plesioth | 562 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Peso piuma](../abilita/peso-piuma.md) 1 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×180<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×108<br>[Plesioth: Gemma](../oggetti/plesioth-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 216.980 |
-| Bracciali Plesioth | 562 | 2 | [Anormalità](../abilita/anormalita.md) 2<br>[Vita su](../abilita/vita-su.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×180<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×108<br>[Plesioth: Gemma](../oggetti/plesioth-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 216.980 |
-| Spira Plesioth | 562 | 1 | [Evasione](../abilita/evasione.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×180<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×108<br>[Plesioth: Gemma](../oggetti/plesioth-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 216.980 |
-| Schinieri Plesioth | 562 | 2 | [Anormalità](../abilita/anormalita.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×180<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×108<br>[Plesioth: Gemma](../oggetti/plesioth-gemma.md) ×24<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×72 | 216.980 |
-| **Totale** | **2.810** | **9** |  |  |  |
+| Elmo Plesioth | 674 | 2 | [Anormalità](../abilita/anormalita.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×360<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×216<br>[Plesioth: Gemma](../oggetti/plesioth-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 216.980 |
+| Cotta Plesioth | 674 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Peso piuma](../abilita/peso-piuma.md) 1 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×360<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×216<br>[Plesioth: Gemma](../oggetti/plesioth-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 216.980 |
+| Bracciali Plesioth | 674 | 2 | [Anormalità](../abilita/anormalita.md) 2<br>[Vita su](../abilita/vita-su.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×360<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×216<br>[Plesioth: Gemma](../oggetti/plesioth-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 216.980 |
+| Spira Plesioth | 674 | 1 | [Evasione](../abilita/evasione.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×360<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×216<br>[Plesioth: Gemma](../oggetti/plesioth-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 216.980 |
+| Schinieri Plesioth | 674 | 2 | [Anormalità](../abilita/anormalita.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 2 | [Plesioth: Scaglia](../oggetti/plesioth-scaglia.md) ×360<br>[Plesioth: Pinna](../oggetti/plesioth-pinna.md) ×216<br>[Plesioth: Gemma](../oggetti/plesioth-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 216.980 |
+| **Totale** | **3.370** | **9** |  |  |  |
 
 </div>
 

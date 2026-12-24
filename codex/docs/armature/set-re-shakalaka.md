@@ -27,12 +27,12 @@ Armatura di **rango D**, con i materiali del [Re Shakalaka](../mostri/019-re-sha
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Re Shakalaka | 196 | 1 | [Incessante](../abilita/incessante.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×18<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×4 | 17.360 |
-| Cotta Re Shakalaka | 196 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×18<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×4 | 17.360 |
-| Bracciali Re Shakalaka | 196 | — | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Spartito della stamina](../abilita/spartito-della-stamina.md) 1 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×18<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×4 | 17.360 |
-| Spira Re Shakalaka | 196 | — | [Ripresa](../abilita/ripresa.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×18<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×4 | 17.360 |
-| Schinieri Re Shakalaka | 196 | — | [Evasione](../abilita/evasione.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×18<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×4 | 17.360 |
-| **Totale** | **980** | **2** |  |  |  |
+| Elmo Re Shakalaka | 235 | 1 | [Incessante](../abilita/incessante.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×18<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×4 | 17.360 |
+| Cotta Re Shakalaka | 235 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×18<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×4 | 17.360 |
+| Bracciali Re Shakalaka | 235 | — | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Spartito della stamina](../abilita/spartito-della-stamina.md) 1 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×18<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×4 | 17.360 |
+| Spira Re Shakalaka | 235 | — | [Ripresa](../abilita/ripresa.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×18<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×4 | 17.360 |
+| Schinieri Re Shakalaka | 235 | — | [Evasione](../abilita/evasione.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×18<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×4 | 17.360 |
+| **Totale** | **1.175** | **2** |  |  |  |
 
 </div>
 
@@ -42,12 +42,12 @@ Armatura di **rango D**, con i materiali del [Re Shakalaka](../mostri/019-re-sha
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Re Shakalaka | 319 | 1 | [Incessante](../abilita/incessante.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×49<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.210 |
-| Cotta Re Shakalaka | 319 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×49<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.210 |
-| Bracciali Re Shakalaka | 319 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Spartito della stamina](../abilita/spartito-della-stamina.md) 1 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×49<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.210 |
-| Spira Re Shakalaka | 319 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×49<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.210 |
-| Schinieri Re Shakalaka | 319 | 1 | [Evasione assoluta](../abilita/evasione-assoluta.md) 1 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×49<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.210 |
-| **Totale** | **1.595** | **5** |  |  |  |
+| Elmo Re Shakalaka | 383 | 1 | [Incessante](../abilita/incessante.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×49<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.210 |
+| Cotta Re Shakalaka | 383 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×49<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.210 |
+| Bracciali Re Shakalaka | 383 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Spartito della stamina](../abilita/spartito-della-stamina.md) 1 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×49<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.210 |
+| Spira Re Shakalaka | 383 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×49<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.210 |
+| Schinieri Re Shakalaka | 383 | 1 | [Evasione assoluta](../abilita/evasione-assoluta.md) 1 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×49<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 56.210 |
+| **Totale** | **1.915** | **5** |  |  |  |
 
 </div>
 
@@ -57,12 +57,12 @@ Armatura di **rango D**, con i materiali del [Re Shakalaka](../mostri/019-re-sha
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Re Shakalaka | 426 | 1 | [Incessante](../abilita/incessante.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×74<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×38<br>[Re Shakalaka: Gemma](../oggetti/re-shakalaka-gemma.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 95.170 |
-| Cotta Re Shakalaka | 426 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×74<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×38<br>[Re Shakalaka: Gemma](../oggetti/re-shakalaka-gemma.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 95.170 |
-| Bracciali Re Shakalaka | 426 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Spartito della stamina](../abilita/spartito-della-stamina.md) 1 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×74<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×38<br>[Re Shakalaka: Gemma](../oggetti/re-shakalaka-gemma.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 95.170 |
-| Spira Re Shakalaka | 426 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×74<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×38<br>[Re Shakalaka: Gemma](../oggetti/re-shakalaka-gemma.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 95.170 |
-| Schinieri Re Shakalaka | 426 | 1 | [Evasione assoluta](../abilita/evasione-assoluta.md) 1 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×74<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×38<br>[Re Shakalaka: Gemma](../oggetti/re-shakalaka-gemma.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 95.170 |
-| **Totale** | **2.130** | **6** |  |  |  |
+| Elmo Re Shakalaka | 511 | 1 | [Incessante](../abilita/incessante.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×93<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×48<br>[Re Shakalaka: Gemma](../oggetti/re-shakalaka-gemma.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 95.170 |
+| Cotta Re Shakalaka | 511 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×93<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×48<br>[Re Shakalaka: Gemma](../oggetti/re-shakalaka-gemma.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 95.170 |
+| Bracciali Re Shakalaka | 511 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Spartito della stamina](../abilita/spartito-della-stamina.md) 1 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×93<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×48<br>[Re Shakalaka: Gemma](../oggetti/re-shakalaka-gemma.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 95.170 |
+| Spira Re Shakalaka | 511 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×93<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×48<br>[Re Shakalaka: Gemma](../oggetti/re-shakalaka-gemma.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 95.170 |
+| Schinieri Re Shakalaka | 511 | 1 | [Evasione assoluta](../abilita/evasione-assoluta.md) 1 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×93<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×48<br>[Re Shakalaka: Gemma](../oggetti/re-shakalaka-gemma.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 95.170 |
+| **Totale** | **2.555** | **6** |  |  |  |
 
 </div>
 
@@ -72,12 +72,12 @@ Armatura di **rango D**, con i materiali del [Re Shakalaka](../mostri/019-re-sha
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Re Shakalaka | 559 | 2 | [Incessante](../abilita/incessante.md) 3 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×180<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×108<br>[Re Shakalaka: Gemma](../oggetti/re-shakalaka-gemma.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 211.600 |
-| Cotta Re Shakalaka | 559 | 2 | [Evasione assoluta](../abilita/evasione-assoluta.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×180<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×108<br>[Re Shakalaka: Gemma](../oggetti/re-shakalaka-gemma.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 211.600 |
-| Bracciali Re Shakalaka | 559 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Spartito della stamina](../abilita/spartito-della-stamina.md) 1 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×180<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×108<br>[Re Shakalaka: Gemma](../oggetti/re-shakalaka-gemma.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 211.600 |
-| Spira Re Shakalaka | 559 | 1 | [Ripresa](../abilita/ripresa.md) 2<br>[Evasione assoluta](../abilita/evasione-assoluta.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×180<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×108<br>[Re Shakalaka: Gemma](../oggetti/re-shakalaka-gemma.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 211.600 |
-| Schinieri Re Shakalaka | 559 | 1 | [Evasione assoluta](../abilita/evasione-assoluta.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×180<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×108<br>[Re Shakalaka: Gemma](../oggetti/re-shakalaka-gemma.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 211.600 |
-| **Totale** | **2.795** | **8** |  |  |  |
+| Elmo Re Shakalaka | 671 | 2 | [Incessante](../abilita/incessante.md) 3 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×360<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×216<br>[Re Shakalaka: Gemma](../oggetti/re-shakalaka-gemma.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 211.600 |
+| Cotta Re Shakalaka | 671 | 2 | [Evasione assoluta](../abilita/evasione-assoluta.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×360<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×216<br>[Re Shakalaka: Gemma](../oggetti/re-shakalaka-gemma.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 211.600 |
+| Bracciali Re Shakalaka | 671 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Spartito della stamina](../abilita/spartito-della-stamina.md) 1 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×360<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×216<br>[Re Shakalaka: Gemma](../oggetti/re-shakalaka-gemma.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 211.600 |
+| Spira Re Shakalaka | 671 | 1 | [Ripresa](../abilita/ripresa.md) 2<br>[Evasione assoluta](../abilita/evasione-assoluta.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×360<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×216<br>[Re Shakalaka: Gemma](../oggetti/re-shakalaka-gemma.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 211.600 |
+| Schinieri Re Shakalaka | 671 | 1 | [Evasione assoluta](../abilita/evasione-assoluta.md) 2 | [Re Shakalaka: Piuma](../oggetti/re-shakalaka-piuma.md) ×360<br>[Re Shakalaka: Maschera](../oggetti/re-shakalaka-maschera.md) ×216<br>[Re Shakalaka: Gemma](../oggetti/re-shakalaka-gemma.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 211.600 |
+| **Totale** | **3.355** | **8** |  |  |  |
 
 </div>
 

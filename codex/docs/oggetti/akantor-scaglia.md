@@ -11,7 +11,7 @@ Materiale **comune** del [Akantor](../mostri/089-akantor.md), il mostro di grado
 ## A cosa serve
 
 - **Armi:** Ghiaccio III (tutte le classi, ×420)
-- **Armature:** [Set Akantor](../armature/set-akantor.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo)
+- **Armature:** [Set Akantor](../armature/set-akantor.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×360 a pezzo)
 - **Gemme:** [Gemma Compensazione I](gemma-compensazione-i.md) ×33
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

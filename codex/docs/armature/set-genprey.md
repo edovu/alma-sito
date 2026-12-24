@@ -27,12 +27,12 @@ Armatura di **rango D**, con i materiali del [Genprey](../mostri/004-genprey.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Genprey | 185 | — | [Medicina](../abilita/medicina.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×18<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×4 | 15.780 |
-| Cotta Genprey | 185 | — | [Instancabile](../abilita/instancabile.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×18<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×4 | 15.780 |
-| Bracciali Genprey | 185 | — | [Amicizia](../abilita/amicizia.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×18<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×4 | 15.780 |
-| Spira Genprey | 185 | — | [Status up](../abilita/status-up.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×18<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×4 | 15.780 |
-| Schinieri Genprey | 185 | — | [Evasione](../abilita/evasione.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×18<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×4 | 15.780 |
-| **Totale** | **925** | **0** |  |  |  |
+| Elmo Genprey | 222 | — | [Medicina](../abilita/medicina.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×18<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×4 | 15.780 |
+| Cotta Genprey | 222 | — | [Instancabile](../abilita/instancabile.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×18<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×4 | 15.780 |
+| Bracciali Genprey | 222 | — | [Amicizia](../abilita/amicizia.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×18<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×4 | 15.780 |
+| Spira Genprey | 222 | — | [Status up](../abilita/status-up.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×18<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×4 | 15.780 |
+| Schinieri Genprey | 222 | — | [Evasione](../abilita/evasione.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×18<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×4 | 15.780 |
+| **Totale** | **1.110** | **0** |  |  |  |
 
 </div>
 
@@ -42,12 +42,12 @@ Armatura di **rango D**, con i materiali del [Genprey](../mostri/004-genprey.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Genprey | 311 | 1 | [Medicina](../abilita/medicina.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×49<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.510 |
-| Cotta Genprey | 311 | 1 | [Instancabile](../abilita/instancabile.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×49<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.510 |
-| Bracciali Genprey | 311 | 1 | [Amicizia](../abilita/amicizia.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×49<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.510 |
-| Spira Genprey | 311 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×49<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.510 |
-| Schinieri Genprey | 311 | 1 | [Evasione](../abilita/evasione.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×49<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.510 |
-| **Totale** | **1.555** | **5** |  |  |  |
+| Elmo Genprey | 373 | 1 | [Medicina](../abilita/medicina.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×49<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.510 |
+| Cotta Genprey | 373 | 1 | [Instancabile](../abilita/instancabile.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×49<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.510 |
+| Bracciali Genprey | 373 | 1 | [Amicizia](../abilita/amicizia.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×49<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.510 |
+| Spira Genprey | 373 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×49<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.510 |
+| Schinieri Genprey | 373 | 1 | [Evasione](../abilita/evasione.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×49<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.510 |
+| **Totale** | **1.865** | **5** |  |  |  |
 
 </div>
 
@@ -57,12 +57,12 @@ Armatura di **rango D**, con i materiali del [Genprey](../mostri/004-genprey.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Genprey | 421 | 1 | [Medicina](../abilita/medicina.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×74<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×38<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 92.070 |
-| Cotta Genprey | 421 | 1 | [Instancabile](../abilita/instancabile.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×74<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×38<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 92.070 |
-| Bracciali Genprey | 421 | 1 | [Amicizia](../abilita/amicizia.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×74<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×38<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 92.070 |
-| Spira Genprey | 421 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×74<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×38<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 92.070 |
-| Schinieri Genprey | 421 | 1 | [Evasione](../abilita/evasione.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×74<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×38<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×7<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×26 | 92.070 |
-| **Totale** | **2.105** | **5** |  |  |  |
+| Elmo Genprey | 505 | 1 | [Medicina](../abilita/medicina.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×93<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×48<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 92.070 |
+| Cotta Genprey | 505 | 1 | [Instancabile](../abilita/instancabile.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×93<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×48<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 92.070 |
+| Bracciali Genprey | 505 | 1 | [Amicizia](../abilita/amicizia.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×93<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×48<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 92.070 |
+| Spira Genprey | 505 | 1 | [Anormalità](../abilita/anormalita.md) 1 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×93<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×48<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 92.070 |
+| Schinieri Genprey | 505 | 1 | [Evasione](../abilita/evasione.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×93<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×48<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 92.070 |
+| **Totale** | **2.525** | **5** |  |  |  |
 
 </div>
 
@@ -72,12 +72,12 @@ Armatura di **rango D**, con i materiali del [Genprey](../mostri/004-genprey.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Genprey | 555 | 1 | [Anormalità](../abilita/anormalita.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×180<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×108<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 207.780 |
-| Cotta Genprey | 555 | 1 | [Instancabile](../abilita/instancabile.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×180<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×108<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 207.780 |
-| Bracciali Genprey | 555 | 1 | [Anormalità](../abilita/anormalita.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×180<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×108<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 207.780 |
-| Spira Genprey | 555 | 1 | [Anormalità](../abilita/anormalita.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×180<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×108<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 207.780 |
-| Schinieri Genprey | 555 | 1 | [Evasione assoluta](../abilita/evasione-assoluta.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×180<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×108<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×24<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×72 | 207.780 |
-| **Totale** | **2.775** | **5** |  |  |  |
+| Elmo Genprey | 666 | 1 | [Anormalità](../abilita/anormalita.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×360<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×216<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 207.780 |
+| Cotta Genprey | 666 | 1 | [Instancabile](../abilita/instancabile.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×360<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×216<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 207.780 |
+| Bracciali Genprey | 666 | 1 | [Anormalità](../abilita/anormalita.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×360<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×216<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 207.780 |
+| Spira Genprey | 666 | 1 | [Anormalità](../abilita/anormalita.md) 2 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×360<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×216<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 207.780 |
+| Schinieri Genprey | 666 | 1 | [Evasione assoluta](../abilita/evasione-assoluta.md) 3 | [Genprey: Scaglia](../oggetti/genprey-scaglia.md) ×360<br>[Genprey: Zanna](../oggetti/genprey-zanna.md) ×216<br>[Genprey: Sacca paralitica](../oggetti/genprey-sacca-paralitica.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 207.780 |
+| **Totale** | **3.330** | **5** |  |  |  |
 
 </div>
 

@@ -2,20 +2,41 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.12.6
+
+### Balestra pesante
+
+- Danno base x**1,2** (era 1,3)
+- **Carica su** non vale più sulla Balestra pesante
+- Il colpo potenziato **non applica più sanguinamento**
+
+### Armature
+
+- Difesa delle armature **T2 – T5** +**20%**
+- Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2**
+
+### Armi
+
+- Armi **Status**: danno +**5%** a tutti i livelli
+
+### Abilità
+
+- **Ricerca dello status**: vale solo se il mostro ha uno status che **anche la tua arma equipaggiata può applicare** (es. il veleno conta per Falcione insetto, Lancia e armi Status, non per uno Spadone normale)
+
 ## Versione 0.12.5
 
 ### Balestra pesante
 
 - Danno base x**1,3** (era 1,5)
-- Resta il **colpo potenziato** garantito ogni 3 colpi (x1,1 – 1,5 e 3 stack di sanguinamento); ora anche gli **altri 2 colpi** del ciclo possono essere potenziati: **33%** senza Balistica, **50%** con Balistica 1, **60%** con Balistica 2
-- **Balistica** non alza più il massimo del colpo potenziato (resta x1,5), ma la probabilità qui sopra
+- Resta il **colpo potenziato** garantito ogni 3 colpi (x1,1 – 1,5 e 3 stack di sanguinamento); ora anche gli **altri 2 colpi** del ciclo possono essere potenziati: **33%**
+- **Balistica** non alza più il massimo del colpo potenziato (resta x1,5) ma la probabilità: **50%** con Balistica 1, **60%** con Balistica 2
 - Con **Tutto per tutto** il colpo potenziato c'è solo con **Balistica**
 
 ### Abilità
 
-- **Tutto per tutto**: nuova formula, danno x (**valore x stamina usata**) con valore **0,25 / 0,3 / 0,4** (era x (1 + 0,35 x stamina) x 0,8 / 0,9 / 1)
-- **Essenza del Teostra**: ultimo colpo x**1,5 / 1,7 / 2** (era 1,25 / 1,5 / 2)
 - **Artiglieria**: Balestra pesante x**1,1 / 1,15 / 1,25** (era 1,2 / 1,4 / 1,7); spari della Lancia-fucile x**1,2 / 1,3 / 1,5** (era 1,2 / 1,4 / 1,7)
+- **Essenza del Teostra**: ultimo colpo x**1,5 / 1,7 / 2** (era 1,25 / 1,5 / 2)
+- **Tutto per tutto**: nuova formula, danno x (**valore x stamina usata**) con valore **0,25 / 0,3 / 0,4** (era x (1 + 0,35 x stamina) x 0,8 / 0,9 / 1)
 - **Compensazione**: danno base x**1,6** (era 1,5)
 
 ### Raid al Villaggio

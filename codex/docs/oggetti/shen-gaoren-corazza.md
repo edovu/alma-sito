@@ -11,7 +11,7 @@ Materiale **non comune** del [Shen Gaoren](../mostri/097-shen-gaoren.md), il mos
 ## A cosa serve
 
 - **Armi:** Drago VI (tutte le classi, ×1.372); Drago VII (tutte le classi, ×1.784); Drago VIII (tutte le classi, ×2.305)
-- **Armature:** [Set Shen Gaoren](../armature/set-shen-gaoren.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
+- **Armature:** [Set Shen Gaoren](../armature/set-shen-gaoren.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×216 a pezzo)
 - **Gemme:** [Gemma Sovraccarico II](gemma-sovraccarico-ii.md) ×50
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

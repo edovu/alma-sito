@@ -11,7 +11,7 @@ Materiale **non comune** del [Rathalos argentato](../mostri/087-rathalos-argenta
 ## A cosa serve
 
 - **Armi:** Fuoco IV (tutte le classi, ×322)
-- **Armature:** [Set Rathalos argentato](../armature/set-rathalos-argentato.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
+- **Armature:** [Set Rathalos argentato](../armature/set-rathalos-argentato.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×216 a pezzo)
 - **Gemme:** [Gemma Opportunista II](gemma-opportunista-ii.md) ×50, [Gemma Lampo II](gemma-lampo-ii.md) ×50, [Gemma Tutto per tutto II](gemma-tutto-per-tutto-ii.md) ×21
 - **Villaggio:** [Capo](../villaggio/capo.md) livello 8 ×887 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.

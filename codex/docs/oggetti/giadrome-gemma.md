@@ -10,7 +10,7 @@ Materiale **raro** del [Giadrome](../mostri/009-giadrome.md), il mostro di grado
 
 ## A cosa serve
 
-- **Armature:** [Set Giadrome](../armature/set-giadrome.md) (T4 ×7 a pezzo, T5 ×24 a pezzo)
+- **Armature:** [Set Giadrome](../armature/set-giadrome.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

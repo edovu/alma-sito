@@ -11,7 +11,7 @@ Materiale **non comune** del [Fatalis cremisi](../mostri/099-fatalis-cremisi.md)
 ## A cosa serve
 
 - **Armi:** Finale III (tutte le classi, ×1.617); Finale IV (tutte le classi, ×1.987)
-- **Armature:** [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
+- **Armature:** [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×216 a pezzo)
 - **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 10 ×1.049, [Fattoria](../villaggio/fattoria.md) livello 10 ×1.049 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

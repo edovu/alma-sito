@@ -11,7 +11,7 @@ Materiale **non comune** del [Diablos nera](../mostri/076-diablos-nera.md), il m
 ## A cosa serve
 
 - **Armi:** Brutale V (tutte le classi, ×92)
-- **Armature:** [Set Diablos nera](../armature/set-diablos-nera.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×38 a pezzo, T5 ×108 a pezzo)
+- **Armature:** [Set Diablos nera](../armature/set-diablos-nera.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×216 a pezzo)
 - **Gemme:** [Gemma Attacco forte I](gemma-attacco-forte-i.md) ×11, [Gemma Scherma II](gemma-scherma-ii.md) ×14
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

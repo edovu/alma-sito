@@ -10,7 +10,7 @@ Materiale **comune** del [Shogun Ceanataur](../mostri/031-shogun-ceanataur.md), 
 
 ## A cosa serve
 
-- **Armature:** [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo)
+- **Armature:** [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×360 a pezzo)
 - **Gemme:** [Gemma Balistica I](gemma-balistica-i.md) ×17
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

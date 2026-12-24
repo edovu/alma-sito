@@ -10,7 +10,7 @@ Materiale **comune** del [Ceanataur](../mostri/013-ceanataur.md), il mostro di g
 
 ## A cosa serve
 
-- **Armature:** [Set Ceanataur](../armature/set-ceanataur.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×74 a pezzo, T5 ×180 a pezzo); [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) (T1 ×6 a pezzo, T2 ×10 a pezzo, T3 ×30 a pezzo, T4 ×53 a pezzo, T5 ×144 a pezzo)
+- **Armature:** [Set Ceanataur](../armature/set-ceanataur.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×360 a pezzo); [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) (T1 ×6 a pezzo, T2 ×10 a pezzo, T3 ×30 a pezzo, T4 ×66 a pezzo, T5 ×288 a pezzo)
 - **Villaggio:** [Capo](../villaggio/capo.md) livello 2 ×97, [Balista](../villaggio/balista.md) livello 2 ×115, [Miniera](../villaggio/miniera.md) livello 1 ×39 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

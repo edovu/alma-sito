@@ -43,8 +43,8 @@ Con Tutto per tutto ogni attacco usa **tutta la stamina**, che torna piena al mo
 - **Spada lunga** ×1,54;
 - ×1,5: Doppie lame, Martello, Falcione, Lancia-fucile, Arco;
 - ×1,4: Lama caricata, Spadascia;
-- ×1,3: Tonfa, Corno, Balestra pesante (colpo potenziato solo con Balistica);
-- ×1,2: Spada e scudo, Lancia (+30% se è il primo colpo sul mostro);
+- ×1,3: Tonfa, Corno;
+- ×1,2: Spada e scudo, Lancia (+30% se è il primo colpo sul mostro), Balestra pesante (colpo potenziato solo con Balistica);
 - **Balestra leggera** ×1,1 (+0,1 per ogni stato sul mostro).
 
 Si moltiplica con l'[Essenza del Teostra](essenza-del-teostra.md); veleno e sanguinamento non si moltiplicano e non c'è Colpo doppio. Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, ma con 1 stamina vale solo ×0,25–0,4.
