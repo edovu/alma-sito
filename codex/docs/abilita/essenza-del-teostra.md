@@ -20,8 +20,8 @@
 | Livello | Effetto |
 |---|---|
 | 1 | l'attacco che esaurisce la stamina (ultimo colpo) infligge ×1,5; si moltiplica con Tutto per tutto |
-| 2 | l'attacco che esaurisce la stamina (ultimo colpo) infligge ×1,8; si moltiplica con Tutto per tutto |
-| 3 | l'attacco che esaurisce la stamina (ultimo colpo) infligge ×2,3; si moltiplica con Tutto per tutto |
+| 2 | l'attacco che esaurisce la stamina (ultimo colpo) infligge ×1,7; si moltiplica con Tutto per tutto |
+| 3 | l'attacco che esaurisce la stamina (ultimo colpo) infligge ×2; si moltiplica con Tutto per tutto |
 
 ## Dove si trova
 

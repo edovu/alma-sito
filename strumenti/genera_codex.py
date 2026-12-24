@@ -1147,9 +1147,9 @@ for a in abil:
         p += ["", f"!!! warning \"Attenzione\"", f"    {a['malus'][0].upper()}{a['malus'][1:]}."]
     if a["id"] == 81:
         p += ["", "## Esempi e consigli", "",
-              "Il colpo vale **(1 + 0,4 × stamina consumata) × il valore dell'abilità** (dalla 0.12.5; nella 0.12.1 era 0,35, nella 0.12 0,5; prima ×0,6 / 0,7 / 0,9):", "",
+              "Il colpo vale **(1 + 0,5 × stamina consumata) × il valore dell'abilità** (dalla 0.12.7; nella 0.12.5 era 0,4, nella 0.12.1 0,35, nella 0.12 0,5; prima ×0,6 / 0,7 / 0,9):", "",
               table(["Stamina consumata", "Livello 1 (×0,8)", "Livello 2 (×0,9)", "Livello 3 (×1)"],
-                    [(st, *("×" + f"{(1 + 0.4 * st) * v:.2f}".rstrip("0").rstrip(".").replace(".", ",") for v in (0.8, 0.9, 1.0))) for st in (1, 3, 4, 5, 6)]), "",
+                    [(st, *("×" + f"{(1 + 0.5 * st) * v:.2f}".rstrip("0").rstrip(".").replace(".", ",") for v in (0.8, 0.9, 1.0))) for st in (1, 3, 4, 5, 6)]), "",
               "Con Tutto per tutto ogni attacco usa **tutta la stamina** (da 3 a 6), che torna piena al mostro successivo: si fa quindi **un solo colpo per mostro**, "
               "ed è sempre il **primo colpo della combo** dell'arma. Conviene un'arma con un primo colpo forte "
               "(vedi le [combo delle armi](../armi/index.md)):", "",
@@ -1160,7 +1160,7 @@ for a in abil:
               "- ×1,3: Tonfa, Corno;",
               "- ×1,2: Spada e scudo, Lancia (+30% se è il primo colpo sul mostro);",
               "- **Balestra leggera** ×1,1 (+0,1 per ogni stato sul mostro).", "",
-              "Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×1,12–1,4."]
+              "Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×1,2–1,5."]
     p += ["", "## Dove si trova", ""]
     trovato = False
     if ESS_SET.get(i):

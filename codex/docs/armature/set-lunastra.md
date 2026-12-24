@@ -4,8 +4,8 @@ Armatura di **rango A**, con i materiali del [Lunastra](../mostri/090-lunastra.m
 
 !!! abstract "Essenza del Teostra"
     - **Livello 1** (2 pezzi): l'attacco che esaurisce la stamina (ultimo colpo) infligge ×1,5; si moltiplica con Tutto per tutto
-    - **Livello 2** (3-4 pezzi): l'attacco che esaurisce la stamina (ultimo colpo) infligge ×1,8; si moltiplica con Tutto per tutto
-    - **Livello 3** (5 pezzi): l'attacco che esaurisce la stamina (ultimo colpo) infligge ×2,3; si moltiplica con Tutto per tutto
+    - **Livello 2** (3-4 pezzi): l'attacco che esaurisce la stamina (ultimo colpo) infligge ×1,7; si moltiplica con Tutto per tutto
+    - **Livello 3** (5 pezzi): l'attacco che esaurisce la stamina (ultimo colpo) infligge ×2; si moltiplica con Tutto per tutto
 
 ## Pezzi
 

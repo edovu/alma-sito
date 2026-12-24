@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | Lancia-fucile: danno base degli spari ×1,2; Balestra pesante: danni ×1,2 |
-| 2 | Lancia-fucile: danno base degli spari ×1,4; Balestra pesante: danni ×1,4 |
-| 3 | Lancia-fucile: danno base degli spari ×1,7; Balestra pesante: danni ×1,7 |
+| 1 | Balestra pesante: danni ×1,1; Lancia-fucile: danno base degli spari ×1,2 / ×1,3 / ×1,5 (livelli 1 / 2 / 3) |
+| 2 | Balestra pesante: danni ×1,15; Lancia-fucile: danno base degli spari ×1,2 / ×1,3 / ×1,5 (livelli 1 / 2 / 3) |
+| 3 | Balestra pesante: danni ×1,25; Lancia-fucile: danno base degli spari ×1,2 / ×1,3 / ×1,5 (livelli 1 / 2 / 3) |
 
 ## Dove si trova
 
