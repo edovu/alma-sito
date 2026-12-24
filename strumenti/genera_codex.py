@@ -803,13 +803,13 @@ COMBO = {
  13: """Ogni colpo vale **×1,5** (dalla 0.12.1; prima ×1,15); giro di **3 colpi**, uno dei quali (a caso) è un **colpo potenziato** (dalla 0.12).
 
 - **Colpo potenziato**: da ×1,1 a ×1,5 in più (a caso) e **3 stack di sanguinamento**.
-- Dalla 0.12.6 anche **gli altri 2 colpi** del giro possono essere potenziati:
+- Dalla 0.12.6 anche **gli altri 2 colpi** del giro possono essere potenziati (probabilità della 0.12.7):
 
 | [Balistica](../abilita/balistica.md) | Probabilità per ciascuno degli altri 2 colpi | Colpi potenziati per giro, in media |
 |---|---|---|
-| no | 41,2% | 1,82 |
-| livello 1 | 58,3% | 2,17 |
-| livello 2 | 67,7% | 2,35 |
+| no | 33,3% | 1,67 |
+| livello 1 | 50% | 2 |
+| livello 2 | 60% | 2,2 |
 
 - Il colpo potenziato vale sempre da ×1,1 a ×1,5: dalla 0.12.6 Balistica non ne alza più il massimo.
 - **Critico**: della difesa del mostro conta solo il **60%**.
@@ -1147,9 +1147,9 @@ for a in abil:
         p += ["", f"!!! warning \"Attenzione\"", f"    {a['malus'][0].upper()}{a['malus'][1:]}."]
     if a["id"] == 81:
         p += ["", "## Esempi e consigli", "",
-              "Il colpo vale **(1 + 0,5 × stamina consumata) × il valore dell'abilità** (dalla 0.12.7; nella 0.12.5 era 0,4, nella 0.12.1 0,35, nella 0.12 0,5; prima ×0,6 / 0,7 / 0,9):", "",
+              "Il colpo vale **(1 + 0,35 × stamina consumata) × il valore dell'abilità** (dalla 0.12.7, come nella 0.12.1; nella 0.12.5 era 0,4, nella 0.12 0,5; prima ×0,6 / 0,7 / 0,9):", "",
               table(["Stamina consumata", "Livello 1 (×0,8)", "Livello 2 (×0,9)", "Livello 3 (×1)"],
-                    [(st, *("×" + f"{(1 + 0.5 * st) * v:.2f}".rstrip("0").rstrip(".").replace(".", ",") for v in (0.8, 0.9, 1.0))) for st in (1, 3, 4, 5, 6)]), "",
+                    [(st, *("×" + f"{(1 + 0.35 * st) * v:.2f}".rstrip("0").rstrip(".").replace(".", ",") for v in (0.8, 0.9, 1.0))) for st in (1, 3, 4, 5, 6)]), "",
               "Con Tutto per tutto ogni attacco usa **tutta la stamina** (da 3 a 6), che torna piena al mostro successivo: si fa quindi **un solo colpo per mostro**, "
               "ed è sempre il **primo colpo della combo** dell'arma. Conviene un'arma con un primo colpo forte "
               "(vedi le [combo delle armi](../armi/index.md)):", "",
@@ -1160,7 +1160,7 @@ for a in abil:
               "- ×1,3: Tonfa, Corno;",
               "- ×1,2: Spada e scudo, Lancia (+30% se è il primo colpo sul mostro);",
               "- **Balestra leggera** ×1,1 (+0,1 per ogni stato sul mostro).", "",
-              "Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×1,2–1,5."]
+              "Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, che con 1 stamina vale ×1,08–1,35."]
     p += ["", "## Dove si trova", ""]
     trovato = False
     if ESS_SET.get(i):

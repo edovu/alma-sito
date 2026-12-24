@@ -19,13 +19,13 @@ Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-d
 Ogni colpo vale **×1,5** (dalla 0.12.1; prima ×1,15); giro di **3 colpi**, uno dei quali (a caso) è un **colpo potenziato** (dalla 0.12).
 
 - **Colpo potenziato**: da ×1,1 a ×1,5 in più (a caso) e **3 stack di sanguinamento**.
-- Dalla 0.12.6 anche **gli altri 2 colpi** del giro possono essere potenziati:
+- Dalla 0.12.6 anche **gli altri 2 colpi** del giro possono essere potenziati (probabilità della 0.12.7):
 
 | [Balistica](../abilita/balistica.md) | Probabilità per ciascuno degli altri 2 colpi | Colpi potenziati per giro, in media |
 |---|---|---|
-| no | 41,2% | 1,82 |
-| livello 1 | 58,3% | 2,17 |
-| livello 2 | 67,7% | 2,35 |
+| no | 33,3% | 1,67 |
+| livello 1 | 50% | 2 |
+| livello 2 | 60% | 2,2 |
 
 - Il colpo potenziato vale sempre da ×1,1 a ×1,5: dalla 0.12.6 Balistica non ne alza più il massimo.
 - **Critico**: della difesa del mostro conta solo il **60%**.
