@@ -45,7 +45,7 @@
       
     
     
-      <link rel="stylesheet" href="../../stile.css?v=ea8b148c">
+      <link rel="stylesheet" href="../../stile.css?v=48112737">
     
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -5701,6 +5701,17 @@
     <span class="md-ellipsis">
       
         Gemme Maestro e Dio
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#modifiche" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modifiche
       
     </span>
   </a>
@@ -13115,6 +13126,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#modifiche" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modifiche
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -13211,9 +13233,9 @@
 <p><strong>Esempio:</strong> al livello 100 (attacco 115) con <strong>Balestra pesante Osso VI</strong> (attacco ×1,772), il primo colpo della combo (×1,2) vale 115 × 1,772 × 1,2 ≈ <strong>245</strong>, prima di critico e difesa del mostro.</p>
 <p>Tutti i passaggi, con le abilità, sono in <a href="../../guida/03-stati-e-danni/#come-si-calcola-un-colpo">Stati e danni</a>. Per i numeri esatti con il tuo equipaggiamento usa la <a href="/forgia/">Forgia di Gemma</a>.</p>
 <h2 id="combo">Combo<a class="headerlink" href="#combo" title="Permanent link">&para;</a></h2>
-<p>Ogni colpo vale <strong>×1,2</strong> (dalla 0.12.6; nella 0.12.5 ×1,3, nella 0.12.1 ×1,5, prima ×1,15); giro di <strong>3 colpi</strong>.</p>
+<p>Ogni colpo vale <strong>×1,2</strong>; giro di <strong>3 colpi</strong>.</p>
 <ul>
-<li><strong>Colpo potenziato</strong>: da ×1,1 a ×1,5 in più (a caso). Dalla 0.12.7 non c'è più un colpo potenziato garantito: ogni colpo del giro tira, e la probabilità sale lungo il giro (anche dopo un colpo potenziato riuscito):</li>
+<li><strong>Colpo potenziato</strong>: da ×1,1 a ×1,5 in più (a caso). Ogni colpo del giro tira, e la probabilità sale lungo il giro (anche dopo un colpo potenziato riuscito):</li>
 </ul>
 <table>
 <thead>
@@ -13250,10 +13272,9 @@
 </tbody>
 </table>
 <ul>
-<li>Dalla 0.12.6 il colpo potenziato non applica più il sanguinamento.</li>
 <li><strong>Critico</strong>: della difesa del mostro conta solo il <strong>60%</strong>.</li>
-<li><a href="../../abilita/artiglieria/">Artiglieria</a> e <a href="../../abilita/cartucciera/">Cartucciera</a> aumentano il danno; dalla 0.12.6 <a href="../../abilita/carica-su/">Carica su</a> non vale più sulla Balestra pesante. <a href="../../abilita/sovraccarico/">Sovraccarico</a> dà Balistica 1 (livello 1) o 2 (livelli 2-3).</li>
-<li>Con <a href="../../abilita/tutto-per-tutto/">Tutto per tutto</a> il colpo potenziato può uscire anche senza Balistica (dalla 0.12.7).</li>
+<li><a href="../../abilita/artiglieria/">Artiglieria</a> e <a href="../../abilita/cartucciera/">Cartucciera</a> aumentano il danno; <a href="../../abilita/carica-su/">Carica su</a> non vale sulla Balestra pesante. <a href="../../abilita/sovraccarico/">Sovraccarico</a> dà Balistica 1 (livello 1) o 2 (livelli 2-3).</li>
+<li>Con <a href="../../abilita/tutto-per-tutto/">Tutto per tutto</a> il colpo potenziato può uscire anche senza Balistica.</li>
 </ul>
 <h2 id="armi">Armi<a class="headerlink" href="#armi" title="Permanent link">&para;</a></h2>
 <p>Si parte da un grado I qualsiasi, per esempio <strong>Balestra pesante Osso I</strong>. Ogni ramo parte dal suo grado I, che si crea da zero, e arriva all'VIII. Clicca su un ramo per vedere le sue armi qui sotto.</p>
@@ -14491,6 +14512,90 @@
 </tr>
 </tbody>
 </table>
+<h2 id="modifiche">Modifiche<a class="headerlink" href="#modifiche" title="Permanent link">&para;</a></h2>
+<p>Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in <a href="../../guida/04-novita/">Novità</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Versione</th>
+<th>Modifica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.12.7</td>
+<td>Niente più colpo potenziato <strong>garantito</strong> ogni 3 colpi</td>
+</tr>
+<tr>
+<td>0.12.7</td>
+<td>Nel ciclo di 3 colpi la probabilità di colpo potenziato sale: <strong>10%</strong>, <strong>20%</strong>, <strong>30%</strong> (anche dopo un colpo potenziato riuscito)</td>
+</tr>
+<tr>
+<td>0.12.7</td>
+<td><strong>Balistica</strong> la sposta in avanti: livello 1 <strong>20/30/40%</strong>, livello 2 <strong>30/40/50%</strong></td>
+</tr>
+<tr>
+<td>0.12.7</td>
+<td>Il colpo potenziato ora può uscire anche con <strong>Tutto per tutto</strong>, pure senza Balistica</td>
+</tr>
+<tr>
+<td>0.12.6</td>
+<td>Danno base x<strong>1,2</strong> (era 1,3)</td>
+</tr>
+<tr>
+<td>0.12.6</td>
+<td><strong>Carica su</strong> non vale più sulla Balestra pesante</td>
+</tr>
+<tr>
+<td>0.12.6</td>
+<td>Il colpo potenziato <strong>non applica più sanguinamento</strong></td>
+</tr>
+<tr>
+<td>0.12.5</td>
+<td>Danno base x<strong>1,3</strong> (era 1,5)</td>
+</tr>
+<tr>
+<td>0.12.5</td>
+<td>Resta il <strong>colpo potenziato</strong> garantito ogni 3 colpi (x1,1 – 1,5 e 3 stack di sanguinamento); ora anche gli <strong>altri 2 colpi</strong> del ciclo possono essere potenziati: <strong>33%</strong></td>
+</tr>
+<tr>
+<td>0.12.5</td>
+<td><strong>Balistica</strong> non alza più il massimo del colpo potenziato (resta x1,5) ma la probabilità: <strong>50%</strong> con Balistica 1, <strong>60%</strong> con Balistica 2</td>
+</tr>
+<tr>
+<td>0.12.5</td>
+<td>Con <strong>Tutto per tutto</strong> il colpo potenziato c'è solo con <strong>Balistica</strong></td>
+</tr>
+<tr>
+<td>0.12.5</td>
+<td><strong>Artiglieria</strong>: Balestra pesante x<strong>1,1 / 1,15 / 1,25</strong> (era 1,2 / 1,4 / 1,7); spari della Lancia-fucile x<strong>1,2 / 1,3 / 1,5</strong> (era 1,2 / 1,4 / 1,7)</td>
+</tr>
+<tr>
+<td>0.12.1</td>
+<td><strong>Balestra pesante</strong>: x1,5 (era 1,15)</td>
+</tr>
+<tr>
+<td>0.12</td>
+<td>Nuovi cicli d'attacco per <strong>Corno</strong>, <strong>Lancia</strong>, <strong>Spada Lunga</strong>, <strong>Falcione</strong>, <strong>Lama caricata</strong>, <strong>Lancia-fucile</strong>, <strong>Balestra pesante</strong>, <strong>Arco</strong> e <strong>Tonfa</strong></td>
+</tr>
+<tr>
+<td>0.10.7</td>
+<td>Prima chi infliggeva più danni prendeva più esperienza: per esempio la Lancia col primo colpo (+30% e difesa quasi tutta ignorata) o la Balestra pesante</td>
+</tr>
+<tr>
+<td>0.10.4</td>
+<td><strong>Balestra pesante</strong>: +4% di danno per ogni minuto di caccia (prima +5%), fino a 10 minuti: al massimo x1,55 invece di x1,65</td>
+</tr>
+<tr>
+<td>0.10.3</td>
+<td>Tutto per tutto (3 livelli): l'attacco consuma tutta la stamina rimasta in un solo colpo, che fa danno x stamina consumata (x0,9 / x1 / x1,1 per stamina). Valgono tutte le abilità ma conta solo il primo colpo dell'arma (niente catene delle Doppie lame, spari della Lancia-fucile o colpo doppio della Balestra pesante), niente Colpo doppio e Instancabile. Si somma all'<abbr title="abilità di set: si attiva indossando 2, 3 o 5 pezzi dello stesso set">Essenza</abbr> del Teostra, che si attiva sempre</td>
+</tr>
+<tr>
+<td>0.10.3</td>
+<td>Le mosse speciali delle armi ora compaiono nel messaggio della caccia accanto al danno, visibili a tutti: note e recital del Corno, estratti del Falcione, proiettili della Balestra leggera (con lo stato applicato), cariche dello Spadone, colpi delle Doppie lame, spari ed esplosivo della Lancia-fucile, scariche della Lama caricata, trasformazione della Spadascia, esplosione del ryuki dei Tonfa, colpo potenziato della Balestra pesante, spirito della Spada lunga, oli di Spada e scudo e Tutto per tutto</td>
+</tr>
+</tbody>
+</table>
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->
 
 
@@ -14594,7 +14699,7 @@
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
-        <script src="../../js/selettore.js?v=ea8b148c"></script>
+        <script src="../../js/selettore.js?v=48112737"></script>
       
     
   </body>

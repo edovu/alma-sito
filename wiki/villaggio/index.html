@@ -45,7 +45,7 @@
       
     
     
-      <link rel="stylesheet" href="../stile.css?v=ea8b148c">
+      <link rel="stylesheet" href="../stile.css?v=48112737">
     
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -13035,6 +13035,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#modifiche" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modifiche
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -13169,7 +13180,7 @@
 </ul>
 <h2 id="consegne-di-miniera-fattoria-e-calderone">Consegne di Miniera, Fattoria e Calderone<a class="headerlink" href="#consegne-di-miniera-fattoria-e-calderone" title="Permanent link">&para;</a></h2>
 <ul>
-<li><strong>Fattoria</strong> e <strong>Miniera</strong> consegnano ogni <strong>11 mostri meno il loro livello</strong> uccisi dalla Gilda (10 al livello 1, <strong>ogni mostro</strong> al livello 10), il <strong>Calderone</strong> ogni <strong>15 meno il suo livello</strong> (10 al livello 5). Se cadono sulla stessa uccisione arrivano in <strong>un'unica consegna</strong> (dalla 0.11.8; prima ogni 11, 22 e 33).</li>
+<li><strong>Fattoria</strong> e <strong>Miniera</strong> consegnano ogni <strong>11 mostri meno il loro livello</strong> uccisi dalla Gilda (10 al livello 1, <strong>ogni mostro</strong> al livello 10), il <strong>Calderone</strong> ogni <strong>15 meno il suo livello</strong> (10 al livello 5). Se cadono sulla stessa uccisione arrivano in <strong>un'unica consegna</strong>.</li>
 <li>Fattoria e Miniera danno da <strong>L+3 a L+4</strong> pezzi di ogni oggetto (L = livello dell'edificio) e in più <strong>1-2 gioielli</strong> a caso tra quelli sbloccati: <a href="../oggetti/gioiello-suiko/">suiko</a> dal livello <strong>2</strong>, <a href="../oggetti/gioiello-akito/">akito</a> dal <strong>4</strong>, <a href="../oggetti/gioiello-lucedisol/">lucedisol</a> dal <strong>6</strong>, <a href="../oggetti/gioiello-scorrisangue/">scorrisangue</a> dall'<strong>8</strong>, <a href="../oggetti/gioiello-lapislazuli/">lapislazuli</a> dal <strong>10</strong>.</li>
 <li>Ogni cacciatore registrato riceve oggetti a caso tra quelli <strong>sbloccati dal suo livello</strong>, anche se non è presente; vanno <strong>da soli nell'inventario</strong>.</li>
 <li>Nella <strong>Cassetta delle lettere</strong> la consegna è una riga sola; il bottone 📦 <strong>La mia consegna</strong> mostra solo a te cosa hai ricevuto.</li>
@@ -13184,12 +13195,148 @@
 <h2 id="raid">Raid<a class="headerlink" href="#raid" title="Permanent link">&para;</a></h2>
 <p>Con il Capo almeno al livello 1, ogni tanto un mostro <strong>attacca il villaggio</strong> nel canale <strong>alma-village</strong>: tra le <strong>7 e le 23</strong> (l'ultimo parte alle 21), da <strong>3 a 6 ore</strong> dopo la fine del raid precedente, e solo se qualcuno ha attaccato o fatto una ricerca negli ultimi 15 minuti. Se la pausa finisce di notte, il raid parte la mattina, dopo il primo mostro ucciso.</p>
 <ul>
-<li>Il bottone <strong>Difendi</strong> dà un colpo a testa per raid: il danno è <strong>1 ogni 25 livelli</strong> (minimo 1, 20 al livello 500) più <strong>3 per livello</strong> del <a href="fabbro/">Fabbro</a> (dalla 0.12.2; prima 1 ogni 50 livelli più 1 per livello).</li>
-<li>La vita del mostro è <strong>5 volte</strong> quella di base del <a href="capo/">Capo</a>, <strong>+10% ogni 2 livelli</strong> del Capo; il raid dura <strong>2 ore</strong> (dalla 0.12; prima 1 ora più 20 minuti per livello delle Barriere, ogni 5-8 ore).</li>
-<li>La <a href="balista/">Balista</a> colpisce il mostro da sola appena compare e poi ogni 30 minuti (4 colpi). Il messaggio del raid si aggiorna da solo ogni 5 minuti con il tempo rimasto (dalla 0.12.5); a fine raid mostra la vita finale del mostro (0 se è stato abbattuto) e resta nel canale fino al raid successivo.</li>
-<li>Il bottone <strong>Segnala</strong> (dalla 0.12.1, una volta per raid) chiama i cacciatori a difendere il villaggio.</li>
+<li>Il bottone <strong>Difendi</strong> dà un colpo a testa per raid: il danno è <strong>1 ogni 25 livelli</strong> (minimo 1, 20 al livello 500) più <strong>3 per livello</strong> del <a href="fabbro/">Fabbro</a>.</li>
+<li>La vita del mostro è <strong>5 volte</strong> quella di base del <a href="capo/">Capo</a>, <strong>+10% ogni 2 livelli</strong> del Capo; il raid dura <strong>2 ore</strong>.</li>
+<li>La <a href="balista/">Balista</a> colpisce il mostro da sola appena compare e poi ogni 30 minuti (4 colpi). Il messaggio del raid si aggiorna da solo ogni 5 minuti con il tempo rimasto; a fine raid mostra la vita finale del mostro (0 se è stato abbattuto) e resta nel canale fino al raid successivo.</li>
+<li>Il bottone <strong>Segnala</strong> (una volta per raid) chiama i cacciatori a difendere il villaggio.</li>
 <li>Se il mostro non viene sconfitto in tempo: <strong>15%</strong> che se ne vada senza danni; altrimenti, se c'è un'<a href="esca/">esca</a> pronta, la distrugge; altrimenti un edificio a caso di livello 2 o più perde un livello.</li>
 </ul>
+<h2 id="modifiche">Modifiche<a class="headerlink" href="#modifiche" title="Permanent link">&para;</a></h2>
+<p>Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in <a href="../guida/04-novita/">Novità</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Versione</th>
+<th>Modifica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.12.5</td>
+<td>Il messaggio del raid si aggiorna da solo ogni <strong>5 minuti</strong> (tempo rimasto) e a fine raid mostra la <strong>vita finale</strong> (prima restava all'ultimo aggiornamento)</td>
+</tr>
+<tr>
+<td>0.12.2</td>
+<td>Danno della Balista: <strong>3 x 2^livello</strong> (6 / 12 / 24 / 48 / 96)</td>
+</tr>
+<tr>
+<td>0.12.2</td>
+<td>Danno dei cacciatori: <strong>1 ogni 25 livelli</strong> (20 al livello 500; prima ogni 50) + <strong>3 per livello del Fabbro</strong> (30 al 10; prima 1)</td>
+</tr>
+<tr>
+<td>0.12.1</td>
+<td><strong>Raid</strong>: bottone <strong>Segnala</strong> per chiamare i cacciatori (una volta per raid)</td>
+</tr>
+<tr>
+<td>0.12.1</td>
+<td>Il <strong>Manichino</strong> si sposta nella bacheca di <strong>alma-village</strong></td>
+</tr>
+<tr>
+<td>0.12 (parte 2)</td>
+<td>Edifici: materiali <strong>-20%</strong> a ogni livello</td>
+</tr>
+<tr>
+<td>0.12 (parte 2)</td>
+<td><strong>Raid</strong> in <strong>alma-village</strong>: <strong>2 ore</strong> (7-23), uno ogni <strong>3-6 ore</strong>, vita <strong>x5</strong> +10% ogni 2 livelli del Capo; il messaggio resta</td>
+</tr>
+<tr>
+<td>0.12 (parte 2)</td>
+<td>Copia della cassetta delle lettere (Fattoria, Miniera, Palico) in <strong>alma-village</strong></td>
+</tr>
+<tr>
+<td>0.11.8</td>
+<td>Ogni oggetto di Fattoria e Miniera arriva in quantità <strong>livello +3 / +4</strong> (prima +1 / +2)</td>
+</tr>
+<tr>
+<td>0.11.8</td>
+<td>Fattoria e Miniera consegnano anche <strong>1-2 gioielli</strong>: suiko dal livello <strong>2</strong>, akito <strong>4</strong>, lucedisol <strong>6</strong>, scorrisangue <strong>8</strong>, lapislazuli <strong>10</strong></td>
+</tr>
+<tr>
+<td>0.11.8</td>
+<td>Costi per salire di livello ridotti: <strong>−10%</strong> al livello 1 fino a <strong>−25%</strong> al livello 10</td>
+</tr>
+<tr>
+<td>0.11.6</td>
+<td>Le <strong>Barriere</strong> ora allungano il raid di <strong>20 minuti</strong> per livello (prima 2)</td>
+</tr>
+<tr>
+<td>0.11.6</td>
+<td>Nel canale del <strong>villaggio</strong> i messaggi si cancellano dopo <strong>10 minuti</strong>, tranne i primi due in alto</td>
+</tr>
+<tr>
+<td>0.10.11</td>
+<td>Con il Calderone puoi trasformare <strong>10</strong> materiali di un mostro in <strong>5</strong> della stessa rarità di un altro mostro, una volta ogni <strong>3 ore</strong>: al livello 1 dei mostri 1-20, al 2 fino al 40 e così via</td>
+</tr>
+<tr>
+<td>0.10.11</td>
+<td>L'<strong>Elezione</strong> dura <strong>15 minuti</strong> (prima 1 ora)</td>
+</tr>
+<tr>
+<td>0.10.11</td>
+<td>Le <strong>spedizioni</strong> portano più oggetti: comuni 2-5, non comuni 2-4, rari 1-2</td>
+</tr>
+<tr>
+<td>0.10.10</td>
+<td>Nuova <strong>Mensa</strong>: dona i <strong>ticket sfida</strong> del ciclo in corso (I-V a seconda del ciclo). Ogni <strong>5</strong> ticket donati la caccia sale di un ciclo dal mostro successivo, ripartendo dal mostro 1. Mai oltre il record della Gilda</td>
+</tr>
+<tr>
+<td>0.10.10</td>
+<td>Nuova <strong>Elezione</strong>: con 1 ticket sfida del ciclo indici un voto per far scendere la caccia di un ciclo. Si vota per 1 ora con 🟢 (scendere) e 🔴 (restare), il pareggio resta. Se passa, dal mostro successivo si riparte dal mostro 1 del ciclo sotto</td>
+</tr>
+<tr>
+<td>0.10.8</td>
+<td>Ogni consegna dà da 1 a 2 materiali al livello 1 dell'edificio, e ogni livello in più alza di 1 sia il minimo che il massimo (livello 3: da 3 a 4)</td>
+</tr>
+<tr>
+<td>0.10.8</td>
+<td>Nella <strong>Cassetta delle lettere</strong> la consegna occupa una riga sola invece di un nome per giocatore. Il bottone 📦 <strong>La mia consegna</strong> mostra solo a te cosa hai ricevuto. I materiali arrivano comunque da soli nell'inventario, anche a chi non è presente</td>
+</tr>
+<tr>
+<td>0.10.4</td>
+<td>Costi di costruzione ridotti: -10% di materiali al livello 1, sempre di più fino a -50% al livello 10</td>
+</tr>
+<tr>
+<td>0.10.4</td>
+<td>Un edificio completamente finanziato è pronto in 2 ore (prima 8)</td>
+</tr>
+<tr>
+<td>0.10.4</td>
+<td>Un edificio costruito non torna mai al livello 0: un raid perso può farlo scendere al massimo fino al livello 1</td>
+</tr>
+<tr>
+<td>0.10.4</td>
+<td><strong>L'Esca</strong> non ha più livelli: si costruiscono esche, fino a 10 pronte</td>
+</tr>
+<tr>
+<td>0.10.4</td>
+<td>Ogni esca costa poco e sempre uguale: 10 Seme potenza, 3 Spazzatura, 5 Giaprey: Pelle</td>
+</tr>
+<tr>
+<td>0.10.4</td>
+<td>Si costruisce subito, senza attesa, senza limite del 34% (basta un giocatore), anche durante il potenziamento di un altro edificio e qualunque sia il livello del Capo</td>
+</tr>
+<tr>
+<td>0.10.4</td>
+<td>Se un raid non viene sconfitto in tempo e c'è un'esca pronta, il mostro si avventa sull'esca: l'attacco è parato al 100% e l'esca viene distrutta. La successiva parerà il raid seguente</td>
+</tr>
+<tr>
+<td>0.10.4</td>
+<td>I raid possono partire dalle 7:00 alle 23:00 (prima fino alle 22:00)</td>
+</tr>
+<tr>
+<td>0.10.4</td>
+<td>Se la pausa fra un raid e l'altro finisce di notte, il raid parte la mattina subito dopo il primo mostro ucciso</td>
+</tr>
+<tr>
+<td>0.10.4</td>
+<td>Durata: 1 ora (prima 20 minuti), più 2 minuti per livello delle Barriere</td>
+</tr>
+<tr>
+<td>0.10.4</td>
+<td>Un raid perso ha il 15% di probabilità di andarsene senza fare danni (prima il 10%)</td>
+</tr>
+</tbody>
+</table>
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->
 
 
@@ -13293,7 +13440,7 @@
     
       <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
-        <script src="../js/selettore.js?v=ea8b148c"></script>
+        <script src="../js/selettore.js?v=48112737"></script>
       
     
   </body>

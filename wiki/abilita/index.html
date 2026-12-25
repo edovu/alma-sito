@@ -45,7 +45,7 @@
       
     
     
-      <link rel="stylesheet" href="../stile.css?v=ea8b148c">
+      <link rel="stylesheet" href="../stile.css?v=48112737">
     
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -13002,6 +13002,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#modifiche" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modifiche
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -13243,7 +13254,7 @@
 <tr>
 <td><a href="carica-su/">Carica su</a></td>
 <td>Arma</td>
-<td>Spadone e Martello: cariche/colpi ×1,1; Lama caricata: colpi d'ascia ×1,1 (0.12); Spadascia: trasformazione +0,2</td>
+<td>Spadone e Martello: cariche/colpi ×1,1; Lama caricata: colpi d'ascia ×1,1; Spadascia: trasformazione +0,2</td>
 <td>max 1; solo Spadone, Martello, Lama caricata, Spadascia</td>
 <td><a href="../oggetti/gemma-carica-su-i/">Gemma Carica su</a></td>
 </tr>
@@ -13285,7 +13296,7 @@
 <tr>
 <td><a href="concentrazione/">Concentrazione</a></td>
 <td>Arma</td>
-<td>Spadone e Martello: danni +5/15% (0.12; prima affinità); Duals: probabilità di concatenare un colpo +10/+20%</td>
+<td>Spadone e Martello: danni +5/15%; Duals: probabilità di concatenare un colpo +10/+20%</td>
 <td>max 2; solo Spadone, Martello, Doppie lame</td>
 <td><a href="../oggetti/gemma-concentrazione-i/">Gemma Concentrazione</a></td>
 </tr>
@@ -13411,7 +13422,7 @@
 <tr>
 <td><a href="maestro-d-orchestra/">Maestro d'orchestra</a></td>
 <td>Arma</td>
-<td>Corno: +10 a ogni melodia del recital (0.12.1; 0.12 +5%, prima la raddoppiava): attacco +10% → +20%, due rosse +15% → +25%, recupero stamina 10% → 20%</td>
+<td>Corno: +10 a ogni melodia del recital: attacco +10% → +20%, due rosse +15% → +25%, recupero stamina 10% → 20%</td>
 <td>max 1; solo Corno da caccia</td>
 <td><a href="../oggetti/gemma-maestro-d-orchestra-i/">Gemma Maestro d'orchestra</a></td>
 </tr>
@@ -13721,7 +13732,7 @@
 </tr>
 <tr>
 <td><a href="essenza-del-teostra/"><abbr title="abilità di set: si attiva indossando 2, 3 o 5 pezzi dello stesso set">Essenza</abbr> del Teostra</a></td>
-<td>l'attacco che esaurisce la stamina (ultimo colpo) infligge ×1,5/1,7/2; con Tutto per tutto sullo stesso colpo i bonus si sommano (dalla 0.12.7)</td>
+<td>l'attacco che esaurisce la stamina (ultimo colpo) infligge ×1,5/1,7/2; con Tutto per tutto sullo stesso colpo i bonus si sommano</td>
 <td><a href="../armature/set-teostra/">Set Teostra</a>, <a href="../armature/set-lunastra/">Set Lunastra</a></td>
 <td><a href="../oggetti/gemma-essenza-del-teostra/">Gemma <abbr title="abilità di set: si attiva indossando 2, 3 o 5 pezzi dello stesso set">Essenza</abbr> del Teostra</a></td>
 </tr>
@@ -13760,6 +13771,54 @@
 <td>xp +10/20/35%</td>
 <td><a href="../armature/set-saggezza/">Set Saggezza</a></td>
 <td><a href="../oggetti/gemma-essenza-saggezza/">Gemma <abbr title="abilità di set: si attiva indossando 2, 3 o 5 pezzi dello stesso set">Essenza</abbr> Saggezza</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="modifiche">Modifiche<a class="headerlink" href="#modifiche" title="Permanent link">&para;</a></h2>
+<p>Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in <a href="../guida/04-novita/">Novità</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Versione</th>
+<th>Modifica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.12.7</td>
+<td>Da soli funzionano come prima</td>
+</tr>
+<tr>
+<td>0.12.7</td>
+<td>Al massimo <strong>16 abilità</strong> e <strong>4 essenze</strong> attive insieme: se ne hai di più restano attive quelle di livello più alto, le altre sono spente (nel Profilo, sotto "💤 Spente")</td>
+</tr>
+<tr>
+<td>0.12.7</td>
+<td>Cambiando <strong>armatura, gemme o talismano</strong> durante una caccia, abilità e difesa nuove valgono dal colpo dopo (vita e stamina massime restano quelle di inizio caccia)</td>
+</tr>
+<tr>
+<td>0.12</td>
+<td><strong>Veleno</strong> 0,1% della vita per stack (max 5); <strong>sanguinamento</strong> 1% del colpo per stack (max 10)</td>
+</tr>
+<tr>
+<td>0.12</td>
+<td><strong>Paralisi</strong> +5 affinità; <strong>fatica</strong> 2 attacchi</td>
+</tr>
+<tr>
+<td>0.12</td>
+<td>Essenze più ricche: Nargacuga, Tigrex, Valstrax, Alatreon, Zinogre</td>
+</tr>
+<tr>
+<td>0.11</td>
+<td>Rivisti i valori di quasi tutte le abilità e le essenze</td>
+</tr>
+<tr>
+<td>0.11</td>
+<td><strong><abbr title="probabilità in % che un colpo sia critico; se è negativa è la probabilità di un colpo debole (×0,8)">Affinità</abbr> negativa</strong>: può fare un <strong>colpo debole</strong></td>
+</tr>
+<tr>
+<td>0.10.3</td>
+<td>Ripresa (3 livelli): a ogni attacco 3% / 5% / 10% di recuperare 1 stamina (mai oltre il massimo, e mai oltre 20)</td>
 </tr>
 </tbody>
 </table>
@@ -13866,7 +13925,7 @@
     
       <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
-        <script src="../js/selettore.js?v=ea8b148c"></script>
+        <script src="../js/selettore.js?v=48112737"></script>
       
     
   </body>
