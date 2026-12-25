@@ -1,6 +1,6 @@
 # Gemma fusa Fortezza 3 · Ricerca dello status 1
 
-Gemma fusa (dalla 0.12): [Fortezza](../abilita/fortezza.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
 
 ## Dove si ottiene
 

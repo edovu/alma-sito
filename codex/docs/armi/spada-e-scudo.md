@@ -25,7 +25,7 @@ Giro di **3 colpi** sempre più forti, con gli **oli**.
 | 3 | ×1,4 |
 
 - A ogni colpo 1 del giro la Spada e scudo prende un **olio nuovo** a caso (più probabile quello delle abilità *Attacco paralisi/veleno/fatica/sonno*) (diverso dal precedente) tra **fatica, paralisi, sonno, esplosione e veleno**, e **ogni colpo** prova ad applicarlo (vedi [stati](../guida/03-stati-e-danni.md)).
-- **Critico**: vale ×1,45 di base invece di ×1,2 (dalla 0.12.1; prima ×1,5) e applica anche un **secondo olio** a caso.
+- **Critico**: vale ×1,45 di base invece di ×1,2 e applica anche un **secondo olio** a caso.
 
 ## Armi
 
@@ -238,5 +238,16 @@ Dal livello 400. Valgono **solo con un'arma Spada e scudo**; le Maestro si crean
 | [Gemma Maestro della Spada e Scudo IV](../oggetti/gemma-maestro-della-spada-e-scudo-iv.md) | [Anormalità](../abilita/anormalita.md) +3, [Recupero](../abilita/recupero.md) +3 | [Gemma Anormalità III](../oggetti/gemma-anormalita-iii.md) ×10<br>[Gemma Recupero III](../oggetti/gemma-recupero-iii.md) ×10 | 33.333.333 |
 | [Gemma Maestro della Spada e Scudo V](../oggetti/gemma-maestro-della-spada-e-scudo-v.md) | [Guardia](../abilita/guardia.md) +3, [Scherma](../abilita/scherma.md) +3 | [Gemma Scherma III](../oggetti/gemma-scherma-iii.md) ×10<br>[Gemma Guardia III](../oggetti/gemma-guardia-iii.md) ×10 | 33.333.333 |
 | [Gemma Dio della Spada e Scudo](../oggetti/gemma-dio-della-spada-e-scudo.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Anormalità](../abilita/anormalita.md) +3, [Scherma](../abilita/scherma.md) +3, [Recupero](../abilita/recupero.md) +3, [Guardia](../abilita/guardia.md) +3, [Adrenalina](../abilita/adrenalina.md) +3 | [Gemma Maestro della Spada e Scudo I](../oggetti/gemma-maestro-della-spada-e-scudo-i.md) ×1<br>[Gemma Maestro della Spada e Scudo II](../oggetti/gemma-maestro-della-spada-e-scudo-ii.md) ×1<br>[Gemma Maestro della Spada e Scudo III](../oggetti/gemma-maestro-della-spada-e-scudo-iii.md) ×1<br>[Gemma Maestro della Spada e Scudo IV](../oggetti/gemma-maestro-della-spada-e-scudo-iv.md) ×1<br>[Gemma Maestro della Spada e Scudo V](../oggetti/gemma-maestro-della-spada-e-scudo-v.md) ×1 | 166.666.665 |
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.1 | **Spada e scudo**: x1,2 / 1,2 / 1,4 (era 1,2 / 1,5 / 1,7), critico x1,45 (era 1,5) |
+| 0.11.4 | **Spada e Scudo**: colpi ×1,2 / 1,5 / 1,7 (prima 1,3 / 1,6 / 1,8) |
+| 0.10.4 | **Armi da taglio** (Spadone, Spada e scudo, Doppie lame, Lancia, Spada lunga, Lama caricata, Spadascia, Lancia-fucile, Tonfa): ogni attacco ha il 10% di recidere una parte del mostro. Allo scalco tutti quelli che l'hanno colpito ricevono 2 materiali in più, estratti con le normali regole del bottino |
+| 0.10.3 | Le mosse speciali delle armi ora compaiono nel messaggio della caccia accanto al danno, visibili a tutti: note e recital del Corno, estratti del Falcione, proiettili della Balestra leggera (con lo stato applicato), cariche dello Spadone, colpi delle Doppie lame, spari ed esplosivo della Lancia-fucile, scariche della Lama caricata, trasformazione della Spadascia, esplosione del ryuki dei Tonfa, colpo potenziato della Balestra pesante, spirito della Spada lunga, oli di Spada e scudo e Tutto per tutto |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

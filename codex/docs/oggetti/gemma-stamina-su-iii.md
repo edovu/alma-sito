@@ -24,4 +24,12 @@ Gemma di **[Stamina su](../abilita/stamina-su.md)** +3. Fascia: alto.
 
 [Tutte le gemme](gemme.md) · [Gemme: regole e fasce](../gemme/index.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.1 | **Stamina su**: +1 / +2 / +3 / +4 / +6 stamina; nuova **Gemma Stamina su III** |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

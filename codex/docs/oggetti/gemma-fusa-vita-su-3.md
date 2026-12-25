@@ -1,6 +1,6 @@
 # Gemma fusa Vita su 3
 
-Gemma fusa (dalla 0.12): [Vita su](../abilita/vita-su.md) +3.
+Gemma fusa: [Vita su](../abilita/vita-su.md) +3.
 
 ## Dove si ottiene
 

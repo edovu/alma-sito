@@ -29,4 +29,12 @@ Seme della **Fattoria**, disponibile dal livello 1 del cacciatore. Si usa anche 
 
 [Tutti gli oggetti](index.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.10.4 | Ogni esca costa poco e sempre uguale: 10 Seme potenza, 3 Spazzatura, 5 Giaprey: Pelle |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

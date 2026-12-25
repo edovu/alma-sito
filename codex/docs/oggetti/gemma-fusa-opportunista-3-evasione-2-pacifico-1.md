@@ -1,6 +1,6 @@
 # Gemma fusa Opportunista 3 · Evasione 2 · Pacifico 1
 
-Gemma fusa (dalla 0.12): [Opportunista](../abilita/opportunista.md) +3, [Evasione](../abilita/evasione.md) +2, [Pacifico](../abilita/pacifico.md) +1.
+Gemma fusa: [Opportunista](../abilita/opportunista.md) +3, [Evasione](../abilita/evasione.md) +2, [Pacifico](../abilita/pacifico.md) +1.
 
 ## Dove si ottiene
 

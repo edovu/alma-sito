@@ -1,6 +1,6 @@
 # Gemma fusa Furia 3 · Vita su 2
 
-Gemma fusa (dalla 0.12): [Furia](../abilita/furia.md) +3, [Vita su](../abilita/vita-su.md) +2.
+Gemma fusa: [Furia](../abilita/furia.md) +3, [Vita su](../abilita/vita-su.md) +2.
 
 ## Dove si ottiene
 

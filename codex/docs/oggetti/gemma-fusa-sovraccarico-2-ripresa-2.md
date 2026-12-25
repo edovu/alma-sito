@@ -1,6 +1,6 @@
 # Gemma fusa Sovraccarico 2 · Ripresa 2
 
-Gemma fusa (dalla 0.12): [Sovraccarico](../abilita/sovraccarico.md) +2, [Ripresa](../abilita/ripresa.md) +2.
+Gemma fusa: [Sovraccarico](../abilita/sovraccarico.md) +2, [Ripresa](../abilita/ripresa.md) +2.
 
 ## Dove si ottiene
 

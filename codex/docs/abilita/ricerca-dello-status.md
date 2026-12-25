@@ -23,7 +23,7 @@
 
 ## Quali status contano
 
-Dalla 0.12.6 conta solo uno status che **anche la tua arma equipaggiata** può applicare (non importa chi l'ha messo):
+Conta solo uno status che **anche la tua arma equipaggiata** può applicare (non importa chi l'ha messo):
 
 | Arma | Status che contano |
 |---|---|
@@ -86,5 +86,13 @@ Le **armi Status** aggiungono veleno, paralisi, sonno e fatica a quelli della lo
 - [Tutte le abilità](index.md)
 - [Come funzionano i punti abilità](../armature/index.md)
 - [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.6 | **Ricerca dello status**: vale solo se il mostro ha uno status che **anche la tua arma equipaggiata può applicare** (es. il veleno conta per Falcione insetto, Lancia e armi Status, non per uno Spadone normale) |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

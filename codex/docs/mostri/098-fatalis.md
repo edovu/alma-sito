@@ -172,4 +172,13 @@ Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e reg
 
 [← Shen Gaoren](097-shen-gaoren.md) · [Fatalis cremisi →](099-fatalis-cremisi.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.11.7 | **Fulmine** diventa **Tuono** e **Fatalis** diventa **Antico** |
+| 0.11 | Nuovi rami: **Fulmine**, **Marea**, **Fiamma**, **Gelo**, **Status**, **Drago** e il finale **Fatalis** |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

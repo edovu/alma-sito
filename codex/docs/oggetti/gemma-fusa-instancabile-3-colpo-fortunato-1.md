@@ -1,6 +1,6 @@
 # Gemma fusa Instancabile 3 · Colpo fortunato 1
 
-Gemma fusa (dalla 0.12): [Instancabile](../abilita/instancabile.md) +3, [Colpo fortunato](../abilita/colpo-fortunato.md) +1.
+Gemma fusa: [Instancabile](../abilita/instancabile.md) +3, [Colpo fortunato](../abilita/colpo-fortunato.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma fusa Evasione 2 · Ricerca dello status 1
 
-Gemma fusa (dalla 0.12): [Evasione](../abilita/evasione.md) +2, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
+Gemma fusa: [Evasione](../abilita/evasione.md) +2, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
 
 ## Dove si ottiene
 

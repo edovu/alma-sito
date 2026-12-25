@@ -1,6 +1,6 @@
 # Gemma fusa Incessante 3 · Benedizione 1
 
-Gemma fusa (dalla 0.12): [Incessante](../abilita/incessante.md) +3, [Benedizione](../abilita/benedizione.md) +1.
+Gemma fusa: [Incessante](../abilita/incessante.md) +3, [Benedizione](../abilita/benedizione.md) +1.
 
 ## Dove si ottiene
 

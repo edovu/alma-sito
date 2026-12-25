@@ -24,4 +24,12 @@ Gioiello: serve al Fabbro per creare gemme e talismani.
 
 [Tutti gli oggetti](index.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.10.9 | Le gemme I al 120 usano il **Gioiello akito** invece del lucedisol |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

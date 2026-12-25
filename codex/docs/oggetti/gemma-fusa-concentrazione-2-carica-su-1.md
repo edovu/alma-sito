@@ -1,6 +1,6 @@
 # Gemma fusa Concentrazione 2 · Carica su 1
 
-Gemma fusa (dalla 0.12): [Concentrazione](../abilita/concentrazione.md) +2, [Carica su](../abilita/carica-su.md) +1.
+Gemma fusa: [Concentrazione](../abilita/concentrazione.md) +2, [Carica su](../abilita/carica-su.md) +1.
 
 ## Dove si ottiene
 

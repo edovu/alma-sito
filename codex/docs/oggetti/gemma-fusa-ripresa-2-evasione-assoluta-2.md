@@ -1,6 +1,6 @@
 # Gemma fusa Ripresa 2 · Evasione assoluta 2
 
-Gemma fusa (dalla 0.12): [Ripresa](../abilita/ripresa.md) +2, [Evasione assoluta](../abilita/evasione-assoluta.md) +2.
+Gemma fusa: [Ripresa](../abilita/ripresa.md) +2, [Evasione assoluta](../abilita/evasione-assoluta.md) +2.
 
 ## Dove si ottiene
 

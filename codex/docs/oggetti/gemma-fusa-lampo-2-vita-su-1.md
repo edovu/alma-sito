@@ -1,6 +1,6 @@
 # Gemma fusa Lampo 2 · Vita su 1
 
-Gemma fusa (dalla 0.12): [Lampo](../abilita/lampo.md) +2, [Vita su](../abilita/vita-su.md) +1.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Vita su](../abilita/vita-su.md) +1.
 
 ## Dove si ottiene
 

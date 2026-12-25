@@ -1,6 +1,6 @@
 # Gemma fusa Colpo disarmato 3 · Re del Kickboxing 1
 
-Gemma fusa (dalla 0.12): [Colpo disarmato](../abilita/colpo-disarmato.md) +3, [Re del Kickboxing](../abilita/re-del-kickboxing.md) +1.
+Gemma fusa: [Colpo disarmato](../abilita/colpo-disarmato.md) +3, [Re del Kickboxing](../abilita/re-del-kickboxing.md) +1.
 
 ## Dove si ottiene
 

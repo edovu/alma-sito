@@ -1,6 +1,6 @@
 # Gemma fusa Adrenalina 3
 
-Gemma fusa (dalla 0.12): [Adrenalina](../abilita/adrenalina.md) +3.
+Gemma fusa: [Adrenalina](../abilita/adrenalina.md) +3.
 
 ## Dove si ottiene
 

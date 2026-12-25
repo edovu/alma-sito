@@ -1,6 +1,6 @@
 # Gemma fusa Guardia 3 · Carica su 1
 
-Gemma fusa (dalla 0.12): [Guardia](../abilita/guardia.md) +3, [Carica su](../abilita/carica-su.md) +1.
+Gemma fusa: [Guardia](../abilita/guardia.md) +3, [Carica su](../abilita/carica-su.md) +1.
 
 ## Dove si ottiene
 

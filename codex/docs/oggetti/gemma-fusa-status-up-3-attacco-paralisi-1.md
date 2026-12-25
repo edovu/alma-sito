@@ -1,6 +1,6 @@
 # Gemma fusa Status up 3 · Attacco paralisi 1
 
-Gemma fusa (dalla 0.12): [Status up](../abilita/status-up.md) +3, [Attacco paralisi](../abilita/attacco-paralisi.md) +1.
+Gemma fusa: [Status up](../abilita/status-up.md) +3, [Attacco paralisi](../abilita/attacco-paralisi.md) +1.
 
 ## Dove si ottiene
 

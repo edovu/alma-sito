@@ -39,4 +39,13 @@
 - [Come funzionano i punti abilità](../armature/index.md)
 - [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.11.5 | **Anima Rossa** e **Anima Blu** insieme ora si **alternano**, una per attacco: prima valevano tutte e due in ogni attacco, con entrambi i bonus del cambio d'anima |
+| 0.11 | **Anima Rossa** su tutti i set Rathian e Daimyo Hermitaur, **Anima Blu** su tutti i set Rathalos e Shogun Ceanataur |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

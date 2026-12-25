@@ -1,6 +1,6 @@
 # Gemma fusa Amicizia 3 · Oscurità 2
 
-Gemma fusa (dalla 0.12): [Amicizia](../abilita/amicizia.md) +3, [Oscurità](../abilita/oscurita.md) +2.
+Gemma fusa: [Amicizia](../abilita/amicizia.md) +3, [Oscurità](../abilita/oscurita.md) +2.
 
 ## Dove si ottiene
 

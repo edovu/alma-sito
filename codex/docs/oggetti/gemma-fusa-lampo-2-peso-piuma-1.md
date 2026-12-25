@@ -1,6 +1,6 @@
 # Gemma fusa Lampo 2 · Peso piuma 1
 
-Gemma fusa (dalla 0.12): [Lampo](../abilita/lampo.md) +2, [Peso piuma](../abilita/peso-piuma.md) +1.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Peso piuma](../abilita/peso-piuma.md) +1.
 
 ## Dove si ottiene
 

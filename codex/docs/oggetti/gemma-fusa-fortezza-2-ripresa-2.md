@@ -1,6 +1,6 @@
 # Gemma fusa Fortezza 2 · Ripresa 2
 
-Gemma fusa (dalla 0.12): [Fortezza](../abilita/fortezza.md) +2, [Ripresa](../abilita/ripresa.md) +2.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Ripresa](../abilita/ripresa.md) +2.
 
 ## Dove si ottiene
 

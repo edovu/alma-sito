@@ -1,6 +1,6 @@
 # Gemma fusa Occhio critico 2 · Attacco su 1
 
-Gemma fusa (dalla 0.12): [Occhio critico](../abilita/occhio-critico.md) +2, [Attacco su](../abilita/attacco-su.md) +1.
+Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +2, [Attacco su](../abilita/attacco-su.md) +1.
 
 ## Dove si ottiene
 

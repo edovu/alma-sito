@@ -1,6 +1,6 @@
 # Gemma fusa Bonus critico 2 · Difesa su 2
 
-Gemma fusa (dalla 0.12): [Bonus critico](../abilita/bonus-critico.md) +2, [Difesa su](../abilita/difesa-su.md) +2.
+Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +2, [Difesa su](../abilita/difesa-su.md) +2.
 
 ## Dove si ottiene
 

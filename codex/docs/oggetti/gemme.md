@@ -116,4 +116,21 @@ Dal livello 400, valgono solo con un'arma della loro classe.
 | [Arco](../armi/arco.md) | [Gemma Maestro dell'Arco I](gemma-maestro-dell-arco-i.md), [Gemma Maestro dell'Arco II](gemma-maestro-dell-arco-ii.md), [Gemma Maestro dell'Arco III](gemma-maestro-dell-arco-iii.md), [Gemma Maestro dell'Arco IV](gemma-maestro-dell-arco-iv.md), [Gemma Maestro dell'Arco V](gemma-maestro-dell-arco-v.md), [Gemma Dio dell'Arco](gemma-dio-dell-arco.md) |
 | [Tonfa](../armi/tonfa.md) | [Gemma Maestro delle Tonfa I](gemma-maestro-delle-tonfa-i.md), [Gemma Maestro delle Tonfa II](gemma-maestro-delle-tonfa-ii.md), [Gemma Maestro delle Tonfa III](gemma-maestro-delle-tonfa-iii.md), [Gemma Maestro delle Tonfa IV](gemma-maestro-delle-tonfa-iv.md), [Gemma Maestro delle Tonfa V](gemma-maestro-delle-tonfa-v.md), [Gemma Dio delle Tonfa](gemma-dio-delle-tonfa.md) |
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.11.8 | **Gemme**: al massimo **10 gioielli** (4 → 3, 6 → 5, 14 → 8, 35 → 10) |
+| 0.11.4 | Nuove gemme: **Compensazione**, **Tenacia**, **Benedizione**, **Evasione assoluta** (I / II / III), essenze di **Avidità**, **Saggezza** e **Fortuna** |
+| 0.11.4 | **Gemme delle essenze II** (livello 350): **+1 livello** dell'essenza (la I vale un pezzo del set), solo se i pezzi la attivano già |
+| 0.11.4 | **Gemme Maestro e Dio** (livello 400): per ogni classe d'arma 5 Maestro da 2 abilità e una Dio con tutte le loro abilità; valgono solo con un'arma della loro classe |
+| 0.11.4 | Maestro I, II e III uguali per tutte le armi: **Attacco Forte + Adrenalina**, **Lampo + Lupo solitario**, **Furia + Pazienza**; la IV e la V cambiano con l'arma (Allenato, Oscurità, Anormalità, Guardia, Fomentare o Sovraccarico, con Recupero o Scherma) |
+| 0.11.4 | Le Maestro si creano con 10 gemme per ciascuna delle loro abilità, la Dio con le sue 5 Maestro; non si vendono al Market |
+| 0.10.9 | Le gemme di **livello I** si fanno al livello 60 (difesa, supporto, utilità) o al 120 (danno, critico e abilità composte) |
+| 0.10.9 | Le gemme di **livello II** si fanno al livello 200 o al 250, con la stessa divisione |
+| 0.10.9 | Nuove gemme di **livello III** da 3 punti, dal livello 300 o 350: si fanno migliorando la gemma II al **Fabbro**. Non c'è la gemma III per le abilità che arrivano solo a 2 punti |
+| 0.10.9 | Le gemme I al 120 usano il **Gioiello akito** invece del lucedisol |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

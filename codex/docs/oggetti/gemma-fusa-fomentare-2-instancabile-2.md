@@ -1,6 +1,6 @@
 # Gemma fusa Fomentare 2 · Instancabile 2
 
-Gemma fusa (dalla 0.12): [Fomentare](../abilita/fomentare.md) +2, [Instancabile](../abilita/instancabile.md) +2.
+Gemma fusa: [Fomentare](../abilita/fomentare.md) +2, [Instancabile](../abilita/instancabile.md) +2.
 
 ## Dove si ottiene
 

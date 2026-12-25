@@ -1,6 +1,6 @@
 # Gemma fusa Difesa su 2 · Ripresa 2
 
-Gemma fusa (dalla 0.12): [Difesa su](../abilita/difesa-su.md) +2, [Ripresa](../abilita/ripresa.md) +2.
+Gemma fusa: [Difesa su](../abilita/difesa-su.md) +2, [Ripresa](../abilita/ripresa.md) +2.
 
 ## Dove si ottiene
 

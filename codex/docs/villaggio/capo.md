@@ -1,6 +1,6 @@
 # Capo
 
-Nessun altro edificio può superare il suo livello. Dal livello 1 attiva i **raid** al villaggio; più è alto, più vita ha il mostro del raid (dalla 0.12: 5 volte la vita di base, +10% ogni 2 livelli del Capo).
+Nessun altro edificio può superare il suo livello. Dal livello 1 attiva i **raid** al villaggio; più è alto, più vita ha il mostro del raid (5 volte la vita di base, +10% ogni 2 livelli del Capo).
 
 ## Livelli
 

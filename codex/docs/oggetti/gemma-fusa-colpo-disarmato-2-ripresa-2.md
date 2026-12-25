@@ -1,6 +1,6 @@
 # Gemma fusa Colpo disarmato 2 · Ripresa 2
 
-Gemma fusa (dalla 0.12): [Colpo disarmato](../abilita/colpo-disarmato.md) +2, [Ripresa](../abilita/ripresa.md) +2.
+Gemma fusa: [Colpo disarmato](../abilita/colpo-disarmato.md) +2, [Ripresa](../abilita/ripresa.md) +2.
 
 ## Dove si ottiene
 

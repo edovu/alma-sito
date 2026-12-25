@@ -1,6 +1,6 @@
 # Gemma fusa Attacco perforante 3
 
-Gemma fusa (dalla 0.12): [Attacco perforante](../abilita/attacco-perforante.md) +3.
+Gemma fusa: [Attacco perforante](../abilita/attacco-perforante.md) +3.
 
 ## Dove si ottiene
 

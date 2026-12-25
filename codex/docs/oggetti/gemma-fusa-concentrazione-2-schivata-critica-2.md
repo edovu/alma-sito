@@ -1,6 +1,6 @@
 # Gemma fusa Concentrazione 2 · Schivata critica 2
 
-Gemma fusa (dalla 0.12): [Concentrazione](../abilita/concentrazione.md) +2, [Schivata critica](../abilita/schivata-critica.md) +2.
+Gemma fusa: [Concentrazione](../abilita/concentrazione.md) +2, [Schivata critica](../abilita/schivata-critica.md) +2.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma fusa Opportunista 2 · Tenacia 1
 
-Gemma fusa (dalla 0.12): [Opportunista](../abilita/opportunista.md) +2, [Tenacia](../abilita/tenacia.md) +1.
+Gemma fusa: [Opportunista](../abilita/opportunista.md) +2, [Tenacia](../abilita/tenacia.md) +1.
 
 ## Dove si ottiene
 

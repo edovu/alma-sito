@@ -1,6 +1,6 @@
 # Gemma fusa Tutto per tutto 2 · Spaccamostri 1
 
-Gemma fusa (dalla 0.12): [Tutto per tutto](../abilita/tutto-per-tutto.md) +2, [Spaccamostri](../abilita/spaccamostri.md) +1.
+Gemma fusa: [Tutto per tutto](../abilita/tutto-per-tutto.md) +2, [Spaccamostri](../abilita/spaccamostri.md) +1.
 
 ## Dove si ottiene
 

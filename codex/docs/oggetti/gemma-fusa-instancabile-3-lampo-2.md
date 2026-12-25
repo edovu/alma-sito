@@ -1,6 +1,6 @@
 # Gemma fusa Instancabile 3 · Lampo 2
 
-Gemma fusa (dalla 0.12): [Instancabile](../abilita/instancabile.md) +3, [Lampo](../abilita/lampo.md) +2.
+Gemma fusa: [Instancabile](../abilita/instancabile.md) +3, [Lampo](../abilita/lampo.md) +2.
 
 ## Dove si ottiene
 

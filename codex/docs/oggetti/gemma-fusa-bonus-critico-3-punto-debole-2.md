@@ -1,6 +1,6 @@
 # Gemma fusa Bonus critico 3 · Punto debole 2
 
-Gemma fusa (dalla 0.12): [Bonus critico](../abilita/bonus-critico.md) +3, [Punto debole](../abilita/punto-debole.md) +2.
+Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +3, [Punto debole](../abilita/punto-debole.md) +2.
 
 ## Dove si ottiene
 

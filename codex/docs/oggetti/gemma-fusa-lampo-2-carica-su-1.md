@@ -1,6 +1,6 @@
 # Gemma fusa Lampo 2 · Carica su 1
 
-Gemma fusa (dalla 0.12): [Lampo](../abilita/lampo.md) +2, [Carica su](../abilita/carica-su.md) +1.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Carica su](../abilita/carica-su.md) +1.
 
 ## Dove si ottiene
 

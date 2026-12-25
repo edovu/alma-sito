@@ -27,9 +27,9 @@ Giro di **6 colpi** che passano la difesa del mostro.
 | 6 | ×1,6 | conta al 70% |
 
 - **Sorpresa**: il primo colpo in assoluto che il mostro riceve fa +30% di danno (non cambia la difesa).
-- **Critico**: ignora un altro **20%** della difesa che resta e **avvelena** (dalla 0.12; prima 30% senza veleno).
+- **Critico**: ignora un altro **20%** della difesa che resta e **avvelena**.
 - La difesa del mostro non scende mai sotto zero: con [Attacco perforante](../abilita/attacco-perforante.md) al livello 3 o più (−20 punti sulla quota che conta) il 1° colpo può ignorarla del tutto.
-- Dalla 0.12.1 i colpi valgono ×1,2 / ×1,2 / ×1,6 (prima ×1,4 / ×1,4 / ×2).
+- I colpi valgono ×1,2 / ×1,2 / ×1,6.
 - Finché usi la Lancia, i contrattacchi del mostro fanno il 7% di danni in meno.
 
 ## Armi
@@ -243,5 +243,17 @@ Dal livello 400. Valgono **solo con un'arma Lancia**; le Maestro si creano con 1
 | [Gemma Maestro della Lancia IV](../oggetti/gemma-maestro-della-lancia-iv.md) | [Oscurità](../abilita/oscurita.md) +2, [Recupero](../abilita/recupero.md) +3 | [Gemma Oscurità II](../oggetti/gemma-oscurita-ii.md) ×10<br>[Gemma Recupero III](../oggetti/gemma-recupero-iii.md) ×10 | 33.333.333 |
 | [Gemma Maestro della Lancia V](../oggetti/gemma-maestro-della-lancia-v.md) | [Guardia](../abilita/guardia.md) +3, [Scherma](../abilita/scherma.md) +3 | [Gemma Scherma III](../oggetti/gemma-scherma-iii.md) ×10<br>[Gemma Guardia III](../oggetti/gemma-guardia-iii.md) ×10 | 33.333.333 |
 | [Gemma Dio della Lancia](../oggetti/gemma-dio-della-lancia.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Oscurità](../abilita/oscurita.md) +2, [Scherma](../abilita/scherma.md) +3, [Recupero](../abilita/recupero.md) +3, [Guardia](../abilita/guardia.md) +3, [Adrenalina](../abilita/adrenalina.md) +3 | [Gemma Maestro della Lancia I](../oggetti/gemma-maestro-della-lancia-i.md) ×1<br>[Gemma Maestro della Lancia II](../oggetti/gemma-maestro-della-lancia-ii.md) ×1<br>[Gemma Maestro della Lancia III](../oggetti/gemma-maestro-della-lancia-iii.md) ×1<br>[Gemma Maestro della Lancia IV](../oggetti/gemma-maestro-della-lancia-iv.md) ×1<br>[Gemma Maestro della Lancia V](../oggetti/gemma-maestro-della-lancia-v.md) ×1 | 166.666.665 |
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.1 | **Attacco perforante**: solo sui colpi che ignorano la difesa (**Lancia** e armi **Tuono**) |
+| 0.12.1 | **Lancia**: x1,2 / 1,2 / 1,6 (era 1,4 / 1,4 / 2) |
+| 0.12 | Nuovi cicli d'attacco per **Corno**, **Lancia**, **Spada Lunga**, **Falcione**, **Lama caricata**, **Lancia-fucile**, **Balestra pesante**, **Arco** e **Tonfa** |
+| 0.10.7 | **Lancia**: il 1° e il 2° colpo del ciclo fanno x1,4 (prima x1,5); il 3° resta x2,0 |
+| 0.10.4 | **Lancia**: il 1° colpo ignora l'80% della difesa del mostro (prima il 100%), il 2° e il 3° il 30% (prima il 40%) |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

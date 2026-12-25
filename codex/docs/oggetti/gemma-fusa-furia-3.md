@@ -1,6 +1,6 @@
 # Gemma fusa Furia 3
 
-Gemma fusa (dalla 0.12): [Furia](../abilita/furia.md) +3.
+Gemma fusa: [Furia](../abilita/furia.md) +3.
 
 ## Dove si ottiene
 

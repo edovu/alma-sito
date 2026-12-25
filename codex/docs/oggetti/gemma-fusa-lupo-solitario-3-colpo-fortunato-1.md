@@ -1,6 +1,6 @@
 # Gemma fusa Lupo solitario 3 · Colpo fortunato 1
 
-Gemma fusa (dalla 0.12): [Lupo solitario](../abilita/lupo-solitario.md) +3, [Colpo fortunato](../abilita/colpo-fortunato.md) +1.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +3, [Colpo fortunato](../abilita/colpo-fortunato.md) +1.
 
 ## Dove si ottiene
 

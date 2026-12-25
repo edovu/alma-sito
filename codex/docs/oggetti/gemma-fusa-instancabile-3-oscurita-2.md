@@ -1,6 +1,6 @@
 # Gemma fusa Instancabile 3 · Oscurità 2
 
-Gemma fusa (dalla 0.12): [Instancabile](../abilita/instancabile.md) +3, [Oscurità](../abilita/oscurita.md) +2.
+Gemma fusa: [Instancabile](../abilita/instancabile.md) +3, [Oscurità](../abilita/oscurita.md) +2.
 
 ## Dove si ottiene
 

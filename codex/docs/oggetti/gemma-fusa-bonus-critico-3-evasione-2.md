@@ -1,6 +1,6 @@
 # Gemma fusa Bonus critico 3 · Evasione 2
 
-Gemma fusa (dalla 0.12): [Bonus critico](../abilita/bonus-critico.md) +3, [Evasione](../abilita/evasione.md) +2.
+Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +3, [Evasione](../abilita/evasione.md) +2.
 
 ## Dove si ottiene
 

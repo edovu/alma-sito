@@ -1,6 +1,6 @@
 # Gemma fusa Attacco Forte 3 · Scherma 2
 
-Gemma fusa (dalla 0.12): [Attacco forte](../abilita/attacco-forte.md) +3, [Scherma](../abilita/scherma.md) +2.
+Gemma fusa: [Attacco forte](../abilita/attacco-forte.md) +3, [Scherma](../abilita/scherma.md) +2.
 
 ## Dove si ottiene
 

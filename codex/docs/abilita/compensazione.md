@@ -42,4 +42,15 @@ Danno base (attacco × arma, prima della difesa del mostro) ×1,6; i critici non
 - [Come funzionano i punti abilità](../armature/index.md)
 - [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.5 | **Compensazione**: danno base x**1,6** (era 1,5) |
+| 0.11.4 | Nuove gemme: **Compensazione**, **Tenacia**, **Benedizione**, **Evasione assoluta** (I / II / III), essenze di **Avidità**, **Saggezza** e **Fortuna** |
+| 0.11.2 | **Compensazione**: danno base ×1,5 (prima ×1,7) |
+| 0.10.10 | **Compensazione**: moltiplica il danno base (non più il danno finale) per un valore casuale da x0,5 a x1,7 (era x0,5-2,0), ma il critico vale sempre x1 |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,6 +1,6 @@
 # Gemma fusa Status up 2 · Oscurità 2
 
-Gemma fusa (dalla 0.12): [Status up](../abilita/status-up.md) +2, [Oscurità](../abilita/oscurita.md) +2.
+Gemma fusa: [Status up](../abilita/status-up.md) +2, [Oscurità](../abilita/oscurita.md) +2.
 
 ## Dove si ottiene
 

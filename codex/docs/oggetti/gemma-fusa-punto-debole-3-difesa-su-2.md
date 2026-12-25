@@ -1,6 +1,6 @@
 # Gemma fusa Punto debole 3 · Difesa su 2
 
-Gemma fusa (dalla 0.12): [Punto debole](../abilita/punto-debole.md) +3, [Difesa su](../abilita/difesa-su.md) +2.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Difesa su](../abilita/difesa-su.md) +2.
 
 ## Dove si ottiene
 

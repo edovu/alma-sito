@@ -26,7 +26,7 @@ Ci sono **662 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli 
 | [Gemme essenza II](#gemme-essenza-ii) | 22 | dal livello 350, potenziando la gemma essenza; danno +1 livello dell'essenza, fino al suo massimo, solo se l'essenza è già attiva con i pezzi indossati. Non esistono per le essenze che hanno già il massimo a 1 |
 | [Gemme Maestro](#gemme-maestro) | 75 | dal livello 400; per ogni classe d'arma 5 gemme con 2 abilità ciascuna; valgono solo con un'arma della loro classe; si creano con 10 gemme per ciascuna delle loro abilità e non si vendono |
 | [Gemme Dio](#gemme-dio) | 15 | dal livello 400; una per classe d'arma, con tutte e 10 le abilità delle sue Maestro; vale solo con un'arma della sua classe; si crea con le 5 Maestro della classe e non si vende |
-| [Gemme fuse](#gemme-fuse) | 382 | dalla 0.12; si ottengono dal Fabbro **sciogliendo** un pezzo d'armatura **T5** (non indossato): la gemma ha le stesse abilità del pezzo, tranne quella del set. Pezzi con le stesse abilità danno la stessa gemma. Non si creano e non si vendono |
+| [Gemme fuse](#gemme-fuse) | 382 | Si ottengono dal Fabbro **sciogliendo** un pezzo d'armatura **T5** (non indossato): la gemma ha le stesse abilità del pezzo, tranne quella del set. Pezzi con le stesse abilità danno la stessa gemma. Non si creano e non si vendono |
 
 ## Fascia base
 
@@ -366,7 +366,7 @@ Ci sono **662 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli 
 
 ## Gemme fuse
 
-*Dalla 0.12; si ottengono dal Fabbro **sciogliendo** un pezzo d'armatura **T5** (non indossato): la gemma ha le stesse abilità del pezzo, tranne quella del set. Pezzi con le stesse abilità danno la stessa gemma. Non si creano e non si vendono.*
+*Si ottengono dal Fabbro **sciogliendo** un pezzo d'armatura **T5** (non indossato): la gemma ha le stesse abilità del pezzo, tranne quella del set. Pezzi con le stesse abilità danno la stessa gemma. Non si creano e non si vendono.*
 
 | Abilità della gemma | Si ottiene sciogliendo |
 |---|---|
@@ -752,5 +752,13 @@ Ci sono **662 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli 
 | Vita su 3 · Lampo 2 | Spira Fatalis cremisi |
 | Vita su 3 · Ripresa 2 | Schinieri Lagiacrus |
 | Vita su 3 · Schivata critica 2 · Pacifico 1 | Elmo Diablos nera |
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.10.3 | Ripresa e Tutto per tutto compaiono su alcune armature (Tutto per tutto anche sulla Cotta Teostra) |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

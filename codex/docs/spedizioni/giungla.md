@@ -18,4 +18,12 @@
 
 [← Deserto](deserto.md) · [Picchi innevati →](picchi-innevati.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.10.9 | Dalla **Giungla** in poi ogni spedizione dà 2 tipi di gioiello: **Giungla** e **Picchi innevati** suiko e akito, **Vulcano** e **Torre antica** akito e lucedisol, dal **Crepaccio del drago** in poi scorrisangue e lapislazuli |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,6 +1,6 @@
 # Gemma fusa Tutto per tutto 3 · Lampo 2
 
-Gemma fusa (dalla 0.12): [Tutto per tutto](../abilita/tutto-per-tutto.md) +3, [Lampo](../abilita/lampo.md) +2.
+Gemma fusa: [Tutto per tutto](../abilita/tutto-per-tutto.md) +3, [Lampo](../abilita/lampo.md) +2.
 
 ## Dove si ottiene
 

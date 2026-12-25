@@ -1,6 +1,6 @@
 # Gemma fusa Bonus critico 3 · Indebolito 2
 
-Gemma fusa (dalla 0.12): [Bonus critico](../abilita/bonus-critico.md) +3, [Indebolito](../abilita/indebolito.md) +2.
+Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +3, [Indebolito](../abilita/indebolito.md) +2.
 
 ## Dove si ottiene
 

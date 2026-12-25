@@ -1,6 +1,6 @@
 # Gemma fusa Amicizia 2 · Punto debole 2
 
-Gemma fusa (dalla 0.12): [Amicizia](../abilita/amicizia.md) +2, [Punto debole](../abilita/punto-debole.md) +2.
+Gemma fusa: [Amicizia](../abilita/amicizia.md) +2, [Punto debole](../abilita/punto-debole.md) +2.
 
 ## Dove si ottiene
 

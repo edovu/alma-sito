@@ -1,6 +1,6 @@
 # Gemma fusa Amicizia 3 · Vita su 2
 
-Gemma fusa (dalla 0.12): [Amicizia](../abilita/amicizia.md) +3, [Vita su](../abilita/vita-su.md) +2.
+Gemma fusa: [Amicizia](../abilita/amicizia.md) +3, [Vita su](../abilita/vita-su.md) +2.
 
 ## Dove si ottiene
 

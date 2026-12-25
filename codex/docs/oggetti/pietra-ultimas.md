@@ -21,4 +21,12 @@ Minerale della **Miniera**, disponibile dal livello 390 del cacciatore.
 
 [Tutti gli oggetti](index.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.11.8 | **Minerale di firestone** diventa **Pietra focaia**, **Minerale di allfire** diventa **Allfire Stone**, **Minerale di ultimas** diventa **Pietra Ultimas** |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

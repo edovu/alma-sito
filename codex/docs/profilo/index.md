@@ -524,7 +524,7 @@ Cosa si sblocca salendo di livello.
 | 30 | **Mercato:** [Cote](../oggetti/cote.md) |
 | 35 | **Spedizione:** [Deserto](../spedizioni/deserto.md)<br>**Box dai mostri della caccia:** [Box di gilda argento](../oggetti/box-di-gilda-argento.md)<br>**Fattoria:** [Insetto ercole](../oggetti/insetto-ercole.md)<br>**Miniera:** [Cristallo terra](../oggetti/cristallo-terra.md), [Novacristallo](../oggetti/novacristallo.md) |
 | 50 | **Mercato:** [Bomba botte](../oggetti/bomba-botte.md) |
-| 60 | **Spedizione:** [Giungla](../spedizioni/giungla.md)<br>**Fattoria:** [Dosbiscus](../oggetti/dosbiscus.md), [Granzucca](../oggetti/granzucca.md)<br>**Mercato:** [Gioiello suiko](../oggetti/gioiello-suiko.md)<br>**Gemme:** I fascia base,  fascia base<br>**Talismani:** [Amuleto del cacciatore](../talismani/index.md#talismani-base) (1 slot) |
+| 60 | **Spedizione:** [Giungla](../spedizioni/giungla.md)<br>**Fattoria:** [Dosbiscus](../oggetti/dosbiscus.md), [Granzucca](../oggetti/granzucca.md)<br>**Mercato:** [Gioiello suiko](../oggetti/gioiello-suiko.md)<br>**Gemme:**  fascia base, I fascia base<br>**Talismani:** [Amuleto del cacciatore](../talismani/index.md#talismani-base) (1 slot) |
 | 75 | **Miniera:** [Minerale di machalite](../oggetti/minerale-di-machalite.md) |
 | 90 | **Spedizione:** [Picchi innevati](../spedizioni/picchi-innevati.md)<br>**Box dai mostri della caccia:** [Box di gilda oro](../oggetti/box-di-gilda-oro.md)<br>**Fattoria:** [Mosca corno](../oggetti/mosca-corno.md)<br>**Miniera:** [Scaglia nera](../oggetti/scaglia-nera.md), [Cristallo puro](../oggetti/cristallo-puro.md) |
 | 100 | **Mercato:** [Pillola demoniaca](../oggetti/pillola-demoniaca.md), [Pillola armatura](../oggetti/pillola-armatura.md) |
@@ -559,7 +559,7 @@ Cosa si sblocca salendo di livello.
 | **Affinità** | probabilità di colpo critico: affinità dell'arma più abilità come [Occhio critico](../abilita/occhio-critico.md) |
 | **Critico** | quanto vale un colpo critico: ×1,2 con le armi base, di più con le armi che hanno un critico migliore e con [Bonus critico](../abilita/bonus-critico.md); con affinità negativa non ci sono critici ma *colpi deboli* (×0,8) |
 | **Vita** | 100 + 20 × livello, aumentata da [Vita su](../abilita/vita-su.md) |
-| **Stamina** | il numero di attacchi per ogni mostro: 3 al livello 1, +1 ai livelli 31, 61 e 91 (6 dal 91; dalla 0.12, prima fino a 20); aumentata da [Stamina su](../abilita/stamina-su.md) (sempre almeno +1) |
+| **Stamina** | il numero di attacchi per ogni mostro: 3 al livello 1, +1 ai livelli 31, 61 e 91 (6 dal 91); aumentata da [Stamina su](../abilita/stamina-su.md) (sempre almeno +1) |
 | **Difesa** | la somma della difesa dei pezzi di [armatura](../armature/index.md), aumentata da [Difesa su](../abilita/difesa-su.md); si sottrae all'attacco del mostro quando contrattacca |
 
 Ogni attacco costa 1 stamina; il primo attacco con un'arma diversa dalla precedente costa 1 stamina in più.
@@ -567,7 +567,7 @@ Ogni attacco costa 1 stamina; il primo attacco con un'arma diversa dalla precede
 
 ## Esperienza e livelli
 
-- **I colpi non danno esperienza** (dalla 0.11.5): l'esperienza arriva **quando il mostro muore**. Tutti quelli che l'hanno colpito ricevono l'esperienza dell'uccisione (aumentata del 10% nella 0.11.5), la stessa per tutti. Se qualcuno ha rotto la [testa](../guida/03-stati-e-danni.md#parti-del-mostro), il bonus si aggiunge dopo.
+- **I colpi non danno esperienza**: l'esperienza arriva **quando il mostro muore**. Tutti quelli che l'hanno colpito ricevono l'esperienza dell'uccisione, la stessa per tutti. Se qualcuno ha rotto la [testa](../guida/03-stati-e-danni.md#parti-del-mostro), il bonus si aggiunge dopo.
 - **Livello del mostro:** ogni mostro ha un **livello per l'esperienza**, che sale di **50 livelli per ciclo**: ciclo 1 dal 100 al 150, ciclo 4 dal 250 al 300, ciclo 5 dal 300 al 350, e dal ciclo 8 (mostro 100) è sempre 500. Vale per l'uccisione e la Ricerca:
     - se sei **sopra** il mostro, prendi tutta l'esperienza solo fino al **suo livello**; poi cala, fino al **10%** quando lo superi di **50 livelli** (esempio: un cacciatore al 250 prende tutta l'esperienza dal ciclo 4, uno al 300 dal ciclo 5; al 300 nei cicli 1-3 prende il 10%);
     - se sei molto **sotto** il mostro, prendi al massimo l'esperienza di un mostro adatto al tuo livello.

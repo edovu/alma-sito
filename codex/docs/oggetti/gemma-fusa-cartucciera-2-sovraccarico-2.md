@@ -1,6 +1,6 @@
 # Gemma fusa Cartucciera 2 · Sovraccarico 2
 
-Gemma fusa (dalla 0.12): [Cartucciera](../abilita/cartucciera.md) +2, [Sovraccarico](../abilita/sovraccarico.md) +2.
+Gemma fusa: [Cartucciera](../abilita/cartucciera.md) +2, [Sovraccarico](../abilita/sovraccarico.md) +2.
 
 ## Dove si ottiene
 

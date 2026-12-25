@@ -1,6 +1,6 @@
 # Gemma fusa Adrenalina 3 · Tenacia 1
 
-Gemma fusa (dalla 0.12): [Adrenalina](../abilita/adrenalina.md) +3, [Tenacia](../abilita/tenacia.md) +1.
+Gemma fusa: [Adrenalina](../abilita/adrenalina.md) +3, [Tenacia](../abilita/tenacia.md) +1.
 
 ## Dove si ottiene
 

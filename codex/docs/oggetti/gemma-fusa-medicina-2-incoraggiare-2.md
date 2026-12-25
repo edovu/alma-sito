@@ -1,6 +1,6 @@
 # Gemma fusa Medicina 2 · Incoraggiare 2
 
-Gemma fusa (dalla 0.12): [Medicina](../abilita/medicina.md) +2, [Incoraggiare](../abilita/incoraggiare.md) +2.
+Gemma fusa: [Medicina](../abilita/medicina.md) +2, [Incoraggiare](../abilita/incoraggiare.md) +2.
 
 ## Dove si ottiene
 

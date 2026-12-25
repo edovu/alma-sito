@@ -1,6 +1,6 @@
 # Gemma fusa Furia 2 · Tenacia 1
 
-Gemma fusa (dalla 0.12): [Furia](../abilita/furia.md) +2, [Tenacia](../abilita/tenacia.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +2, [Tenacia](../abilita/tenacia.md) +1.
 
 ## Dove si ottiene
 

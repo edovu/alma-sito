@@ -1,6 +1,6 @@
 # Gemma fusa Evasione 3 · Adrenalina 2
 
-Gemma fusa (dalla 0.12): [Evasione](../abilita/evasione.md) +3, [Adrenalina](../abilita/adrenalina.md) +2.
+Gemma fusa: [Evasione](../abilita/evasione.md) +3, [Adrenalina](../abilita/adrenalina.md) +2.
 
 ## Dove si ottiene
 

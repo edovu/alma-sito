@@ -1,6 +1,6 @@
 # Balista
 
-Livelli da 1 a **5** (dalla 0.12, al posto delle Barriere). Durante un raid colpisce **da sola** il mostro appena compare e poi **ogni 30 minuti**: **4 colpi** (minuti 0, 30, 60 e 90) da **3 × 2^livello** danni: 6, 12, 24, 48, 96 (dalla 0.12.2; nella 0.12 livello × 2^livello ogni ora). I livelli 4 e 5 chiedono anche una gemma rara di mostro.
+Livelli da 1 a **5**. Durante un raid colpisce **da sola** il mostro appena compare e poi **ogni 30 minuti**: **4 colpi** (minuti 0, 30, 60 e 90) da **3 × 2^livello** danni: 6, 12, 24, 48, 96. I livelli 4 e 5 chiedono anche una gemma rara di mostro.
 
 ## Livelli
 
@@ -17,5 +17,14 @@ Livelli da 1 a **5** (dalla 0.12, al posto delle Barriere). Durante un raid colp
 ---
 
 [Villaggio](index.md)
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.2 | **Balista**: spara appena compare il raid e poi ogni **30 minuti**: **4 colpi** in tutto (prima 2) |
+| 0.12 (parte 2) | **Balista** al posto delle Barriere (max 5): ogni ora colpisce da sola per **livello x 2^livello** danni |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

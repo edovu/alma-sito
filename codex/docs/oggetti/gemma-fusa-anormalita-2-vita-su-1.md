@@ -1,6 +1,6 @@
 # Gemma fusa Anormalità 2 · Vita su 1
 
-Gemma fusa (dalla 0.12): [Anormalità](../abilita/anormalita.md) +2, [Vita su](../abilita/vita-su.md) +1.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +2, [Vita su](../abilita/vita-su.md) +1.
 
 ## Dove si ottiene
 

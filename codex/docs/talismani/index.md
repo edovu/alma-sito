@@ -27,7 +27,7 @@ Si possono tenere al massimo **50 talismani**: con 50 talismani i box che danno 
 
 ### Dai Box di gilda
 
-Ogni Box di gilda (tutti: bronzo, argento, oro, platino, diamante e leggendario) ha il **5%** di contenere anche un talismano casuale, se chi lo apre è almeno al **livello 120**. Dalla 0.12 c'è il **pity**: ogni box aperto senza talismano aggiunge **+10%** al successivo (15%, 25%, 35%…), e si torna al 5% quando ne trovi uno. La rarità dipende dal **livello del cacciatore** che apre il box, non dal box. La scheda del box nel bot mostra quale rarità puoi trovare.
+Ogni Box di gilda (tutti: bronzo, argento, oro, platino, diamante e leggendario) ha il **5%** di contenere anche un talismano casuale, se chi lo apre è almeno al **livello 120**. C'è il **pity**: ogni box aperto senza talismano aggiunge **+10%** al successivo (15%, 25%, 35%…), e si torna al 5% quando ne trovi uno. La rarità dipende dal **livello del cacciatore** che apre il box, non dal box. La scheda del box nel bot mostra quale rarità puoi trovare.
 
 | Livello del cacciatore | Contiene un talismano | Rarità |
 |---|---|---|

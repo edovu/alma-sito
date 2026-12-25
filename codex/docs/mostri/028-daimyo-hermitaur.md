@@ -172,4 +172,12 @@ Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e reg
 
 [← Seltas](027-seltas.md) · [Khezu →](029-khezu.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.11 | **Anima Rossa** su tutti i set Rathian e Daimyo Hermitaur, **Anima Blu** su tutti i set Rathalos e Shogun Ceanataur |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

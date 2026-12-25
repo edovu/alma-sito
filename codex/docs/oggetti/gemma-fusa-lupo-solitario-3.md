@@ -1,6 +1,6 @@
 # Gemma fusa Lupo solitario 3
 
-Gemma fusa (dalla 0.12): [Lupo solitario](../abilita/lupo-solitario.md) +3.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +3.
 
 ## Dove si ottiene
 

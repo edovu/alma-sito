@@ -1,6 +1,6 @@
 # Gemma fusa Evasione potente 2 · Attacco furtivo 2
 
-Gemma fusa (dalla 0.12): [Evasione potente](../abilita/evasione-potente.md) +2, [Attacco furtivo](../abilita/attacco-furtivo.md) +2.
+Gemma fusa: [Evasione potente](../abilita/evasione-potente.md) +2, [Attacco furtivo](../abilita/attacco-furtivo.md) +2.
 
 ## Dove si ottiene
 

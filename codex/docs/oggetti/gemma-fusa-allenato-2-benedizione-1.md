@@ -1,6 +1,6 @@
 # Gemma fusa Allenato 2 · Benedizione 1
 
-Gemma fusa (dalla 0.12): [Allenato](../abilita/allenato.md) +2, [Benedizione](../abilita/benedizione.md) +1.
+Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Benedizione](../abilita/benedizione.md) +1.
 
 ## Dove si ottiene
 

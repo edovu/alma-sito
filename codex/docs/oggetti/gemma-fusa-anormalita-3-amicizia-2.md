@@ -1,6 +1,6 @@
 # Gemma fusa Anormalità 3 · Amicizia 2
 
-Gemma fusa (dalla 0.12): [Anormalità](../abilita/anormalita.md) +3, [Amicizia](../abilita/amicizia.md) +2.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Amicizia](../abilita/amicizia.md) +2.
 
 ## Dove si ottiene
 

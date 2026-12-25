@@ -1,6 +1,6 @@
 # Gemma fusa Scherma 3 · Tenacia 1
 
-Gemma fusa (dalla 0.12): [Scherma](../abilita/scherma.md) +3, [Tenacia](../abilita/tenacia.md) +1.
+Gemma fusa: [Scherma](../abilita/scherma.md) +3, [Tenacia](../abilita/tenacia.md) +1.
 
 ## Dove si ottiene
 

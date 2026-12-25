@@ -1,6 +1,6 @@
 # Gemma fusa Attacco su 3 · Conversione critica 1
 
-Gemma fusa (dalla 0.12): [Attacco su](../abilita/attacco-su.md) +3, [Conversione critica](../abilita/conversione-critica.md) +1.
+Gemma fusa: [Attacco su](../abilita/attacco-su.md) +3, [Conversione critica](../abilita/conversione-critica.md) +1.
 
 ## Dove si ottiene
 

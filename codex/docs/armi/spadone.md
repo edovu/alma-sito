@@ -28,8 +28,8 @@ Lo Spadone carica i colpi: **carica 1 → 2 → 3**, poi si ricomincia.
 - **Critico sulla carica 1 o 2**: il prossimo colpo è subito una carica 3.
 - **Critico sulla carica 3**: il prossimo colpo è una **supercarica**, poi si torna alla carica 1.
 - Senza critici il giro è sempre 1 → 2 → 3.
-- Dalla 0.12.1 le cariche 1 e 2 valgono ×1,6 e ×1,8 (prima ×1,3 e ×1,6).
-- [Carica su](../abilita/carica-su.md) fa ×1,1 su ogni carica; [Concentrazione](../abilita/concentrazione.md) +5%/+15% di danno (dalla 0.12; prima affinità).
+- Le cariche 1 e 2 valgono ×1,6 e ×1,8.
+- [Carica su](../abilita/carica-su.md) fa ×1,1 su ogni carica; [Concentrazione](../abilita/concentrazione.md) +5%/+15% di danno.
 
 ## Armi
 
@@ -242,5 +242,13 @@ Dal livello 400. Valgono **solo con un'arma Spadone**; le Maestro si creano con 
 | [Gemma Maestro dello Spadone IV](../oggetti/gemma-maestro-dello-spadone-iv.md) | [Allenato](../abilita/allenato.md) +2, [Recupero](../abilita/recupero.md) +3 | [Gemma Allenato II](../oggetti/gemma-allenato-ii.md) ×10<br>[Gemma Recupero III](../oggetti/gemma-recupero-iii.md) ×10 | 33.333.333 |
 | [Gemma Maestro dello Spadone V](../oggetti/gemma-maestro-dello-spadone-v.md) | [Guardia](../abilita/guardia.md) +3, [Scherma](../abilita/scherma.md) +3 | [Gemma Scherma III](../oggetti/gemma-scherma-iii.md) ×10<br>[Gemma Guardia III](../oggetti/gemma-guardia-iii.md) ×10 | 33.333.333 |
 | [Gemma Dio dello Spadone](../oggetti/gemma-dio-dello-spadone.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Allenato](../abilita/allenato.md) +2, [Scherma](../abilita/scherma.md) +3, [Recupero](../abilita/recupero.md) +3, [Guardia](../abilita/guardia.md) +3, [Adrenalina](../abilita/adrenalina.md) +3 | [Gemma Maestro dello Spadone I](../oggetti/gemma-maestro-dello-spadone-i.md) ×1<br>[Gemma Maestro dello Spadone II](../oggetti/gemma-maestro-dello-spadone-ii.md) ×1<br>[Gemma Maestro dello Spadone III](../oggetti/gemma-maestro-dello-spadone-iii.md) ×1<br>[Gemma Maestro dello Spadone IV](../oggetti/gemma-maestro-dello-spadone-iv.md) ×1<br>[Gemma Maestro dello Spadone V](../oggetti/gemma-maestro-dello-spadone-v.md) ×1 | 166.666.665 |
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.1 | **Spadone**: cariche x1,6 / 1,8 / 2 / 2,5 (era 1,3 / 1,6 / 2 / 2,5) |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

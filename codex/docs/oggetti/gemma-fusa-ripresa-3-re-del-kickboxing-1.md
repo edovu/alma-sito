@@ -1,6 +1,6 @@
 # Gemma fusa Ripresa 3 · Re del Kickboxing 1
 
-Gemma fusa (dalla 0.12): [Ripresa](../abilita/ripresa.md) +3, [Re del Kickboxing](../abilita/re-del-kickboxing.md) +1.
+Gemma fusa: [Ripresa](../abilita/ripresa.md) +3, [Re del Kickboxing](../abilita/re-del-kickboxing.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma fusa Occhio critico 2 · Indebolito 2
 
-Gemma fusa (dalla 0.12): [Occhio critico](../abilita/occhio-critico.md) +2, [Indebolito](../abilita/indebolito.md) +2.
+Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +2, [Indebolito](../abilita/indebolito.md) +2.
 
 ## Dove si ottiene
 

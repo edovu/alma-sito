@@ -1,6 +1,6 @@
 # Gemma fusa Ripresa 2 · Peso piuma 1
 
-Gemma fusa (dalla 0.12): [Ripresa](../abilita/ripresa.md) +2, [Peso piuma](../abilita/peso-piuma.md) +1.
+Gemma fusa: [Ripresa](../abilita/ripresa.md) +2, [Peso piuma](../abilita/peso-piuma.md) +1.
 
 ## Dove si ottiene
 

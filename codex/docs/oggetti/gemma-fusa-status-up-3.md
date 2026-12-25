@@ -1,6 +1,6 @@
 # Gemma fusa Status up 3
 
-Gemma fusa (dalla 0.12): [Status up](../abilita/status-up.md) +3.
+Gemma fusa: [Status up](../abilita/status-up.md) +3.
 
 ## Dove si ottiene
 

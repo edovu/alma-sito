@@ -802,7 +802,7 @@ COMBO = {
 - [Cartucciera](../abilita/cartucciera.md) +10%/+20% di probabilità del proiettile.""",
  13: """Ogni colpo vale **×1,2** (dalla 0.12.6; nella 0.12.5 ×1,3, nella 0.12.1 ×1,5, prima ×1,15); giro di **3 colpi**.
 
-- **Colpo potenziato**: da ×1,1 a ×1,5 in più (a caso). Dalla 0.12.7 non c'è più un colpo potenziato garantito: ogni colpo del giro tira, e la probabilità sale lungo il giro (anche dopo un colpo potenziato riuscito):
+- **Colpo potenziato**: da ×1,1 a ×1,5 in più (a caso). Ogni colpo del giro tira, e la probabilità sale lungo il giro (anche dopo un colpo potenziato riuscito):
 
 | [Balistica](../abilita/balistica.md) | 1° colpo | 2° colpo | 3° colpo | Colpi potenziati per giro, in media |
 |---|---|---|---|---|
@@ -810,9 +810,8 @@ COMBO = {
 | livello 1 | 20% | 30% | 40% | 0,9 |
 | livello 2 | 30% | 40% | 50% | 1,2 |
 
-- Dalla 0.12.6 il colpo potenziato non applica più il sanguinamento.
 - **Critico**: della difesa del mostro conta solo il **60%**.
-- [Artiglieria](../abilita/artiglieria.md) e [Cartucciera](../abilita/cartucciera.md) aumentano il danno; dalla 0.12.6 [Carica su](../abilita/carica-su.md) non vale più sulla Balestra pesante. [Sovraccarico](../abilita/sovraccarico.md) dà Balistica 1 (livello 1) o 2 (livelli 2-3).
+- [Artiglieria](../abilita/artiglieria.md) e [Cartucciera](../abilita/cartucciera.md) aumentano il danno; [Carica su](../abilita/carica-su.md) non vale sulla Balestra pesante. [Sovraccarico](../abilita/sovraccarico.md) dà Balistica 1 (livello 1) o 2 (livelli 2-3).
 - Con [Tutto per tutto](../abilita/tutto-per-tutto.md) il colpo potenziato può uscire anche senza Balistica (dalla 0.12.7).""",
  14: """Giro di **3 colpi** sempre più forti, e schiva i contrattacchi.
 
@@ -823,7 +822,6 @@ COMBO = {
 | 3 – tiro potente | ×2,0 |
 
 - Finché usi l'Arco, 30% di probabilità di **schivare** il contrattacco. Dopo una schivata (anche con [Evasione](../abilita/evasione.md)) il colpo successivo fa **×1,3**.
-- Dalla 0.12 l'Arco non carica più fiale di status.
 - [Balistica](../abilita/balistica.md) +5% per livello; [Cartucciera](../abilita/cartucciera.md) +10%/+20% di danno.""",
  15: """Giro di **6 colpi**, ognuno ×1,3 (dalla 0.12.1; prima ×1,4), con il **ryuki**.
 
@@ -2454,5 +2452,140 @@ write("js/selettore.js", """// menu a tendina del Codex: mostra solo i blocchi (
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", avvia); else avvia();
 })();
 """)
+
+# ---- Testi senza storia delle patch + tabella "Modifiche" in fondo alle pagine -------------------------------
+# Le descrizioni dicono solo come funziona ora: i "(dalla 0.12.5; prima ×1,5)" e simili si tolgono qui, e la storia
+# va nella tabella in fondo, presa dalle patch notes del bot (dalla 0.10.1: con la 0.10.0 è ripartito tutto da zero).
+import subprocess
+_V = r"\*{0,2}0\.\d+(?:[.-]\d+)*\*{0,2}"
+_STORICO = re.compile(r"^(prima\b|era\b|invece\b|al posto\b|non più\b|niente più\b|nella\b|fino alla\b|aumentat|ridott|divise così|" + _V + ")", re.I)
+
+
+def _parte(p):
+    con_v = bool(re.search(_V, p))
+    p = p.strip()
+    p = re.sub(r"^(dalla|dal|dalle)\s+" + _V + r"[,:]?\s*", "", p, flags=re.I)
+    p = re.sub(r"^" + _V + r"[,:]?\s*", "", p)
+    p = re.sub(r",?\s*\b(dalla|nella)\s+" + _V + r"\b.*$", "", p, flags=re.I)
+    p = re.sub(r"^[,;:\s]+", "", p)
+    if not p or _STORICO.match(p) or (con_v and re.search(r"\bprima\b", p)) or re.search(r"\b(nella|fino alla)\s+" + _V, p, re.I):
+        return ""
+    return p
+
+
+def _paren(m):
+    dentro = m.group(1)
+    if not (re.search(_V, dentro) or re.match(r"\s*(prima|era|invece di)\b", dentro, re.I)):
+        return m.group(0)
+    parti = [x for x in (_parte(p) for p in dentro.split(";")) if x]
+    return f" ({'; '.join(parti)})" if parti else ""
+
+
+def pulisci(t):
+    """toglie dai testi i riferimenti alle versioni e ai valori di prima"""
+    t = re.sub(r"\s?\(([^()]*(?:\([^()]*\)[^()]*)*)\)", _paren, t)
+    t = re.sub(r"(^|[.!?]\s+|^\s*[-*]\s+|\|\s*|\*)(?:Dalla|Dal|Nella)\s+" + _V + r",?\s+(\S)",
+               lambda m: m.group(1) + m.group(2).upper(), t, flags=re.M)
+    t = re.sub(r"(^|[.!?]\s+|^\s*[-*]\s+|\|\s*|\*)(?:dalla|Dalla)\s+" + _V + r"[;:,]\s*(\S)", lambda m: m.group(1) + m.group(2).upper(), t, flags=re.M)
+    t = re.sub(r",\s*(?:dalla|dal)\s+" + _V + r",\s*", " ", t)
+    t = re.sub(r"([,;:]?\s)(?:dalla|dal|nella)\s+" + _V + r"(?:,\s*|\s+)", r"\1", t)
+    t = re.sub(r",\s*dalla\s+" + _V + r"(?=[;.)])", "", t)
+    t = re.sub(r"(?<=\S) +([,;.])", r"\1", t)
+    return t
+
+
+def _vkey(v):
+    a = [int(x) for x in re.findall(r"\d+", v)]
+    return a[:-1] + [0, a[-1]] if "-" in v else a   # 0.12-2 = 0.12 (parte 2), prima della 0.12.1
+
+
+def _patch_notes():
+    repo, ref = os.environ.get("ALMA_BOT", "/home/user/alma-bot"), os.environ.get("REF", "origin/0.12")
+    r = subprocess.run(["git", "-C", repo, "ls-tree", "--name-only", f"{ref}:patch_notes"], capture_output=True, text=True)
+    if r.returncode:
+        return None
+    out = []
+    for v in sorted((f[:-3] for f in r.stdout.split() if f.endswith(".md")), key=_vkey):
+        if _vkey(v) <= [0, 10, 0]:
+            continue
+        t = subprocess.run(["git", "-C", repo, "show", f"{ref}:patch_notes/{v}.md"], capture_output=True, text=True).stdout
+        sez = ""
+        for l in t.splitlines():
+            x = l.strip()
+            if m := re.match(r"__(.+?)__$", x) or re.match(r"\*\* *(.+?) *\*\*$", x):
+                sez = m.group(1).strip()
+            elif x.startswith("* "):
+                out.append((v.replace("-2", " (parte 2)"), _vkey(v), sez, x[2:].strip()))
+    return out
+
+
+_ALIAS = {"falcione insetto": "falcione", "doppie lame": "duals (doppie lame)", "duals": "duals (doppie lame)",
+          "corno": "corno da caccia", "lancia fucile": "lancia-fucile", "hbg": "balestra pesante", "lbg": "balestra leggera"}
+# sezioni delle patch notes -> (cartella delle pagine, pagine a cui va un punto che non nomina nessuna pagina della cartella)
+_SEZ = [(r"^armature", "armature", "tutte"), (r"^(armi|danni rifatti|effetti dei rami|stamina e armi)", "armi", ["armi/index.md"]),
+        (r"gemme", "oggetti", ["gemme/index.md"]), (r"^(abilità|nuove abilità|status e abilità)", "abilita", ["abilita/index.md"]),
+        (r"^(villaggio|raid)", "villaggio", ["villaggio/index.md"]), (r"^(spedizioni|miaosmith)", "spedizioni", ["spedizioni/index.md"]),
+        (r"^market", "oggetti", ["mercato/index.md"]),
+        (r"^(mostri|materiali dei mostri|parti del mostro|ticket|bottino)", "mostri", ["mostri/index.md"])]
+_FAMIGLIE = ("box di gilda", "ticket sfida", "ticket mostri")
+
+
+def storia_e_pulizia():
+    N = _patch_notes()
+    norm = lambda s: re.sub(r"\s+", " ", s.replace("*", "").strip().lower())
+    pag, tutte = {}, collections.defaultdict(list)
+    cartelle = ("abilita", "armi", "armature", "oggetti", "mostri", "villaggio", "spedizioni")
+    for d in cartelle:
+        for f in sorted(os.listdir(os.path.join(DOCS, d))):
+            if not f.endswith(".md"):
+                continue
+            rel = f"{d}/{f}"
+            if f != "index.md":
+                pag.setdefault(norm(open(os.path.join(DOCS, rel), encoding="utf-8").readline()[2:]), rel)
+                tutte[d].append(rel)
+    lunghi = [(n, p) for n, p in pag.items() if (" " in n or "-" in n) and len(n) >= 8]
+    storia = collections.defaultdict(list)
+    for i, (nome, k, sez, b) in enumerate(N or []):
+        hit = set()
+        s = norm(sez); s = _ALIAS.get(s, s)
+        if s in pag:
+            hit.add(pag[s])
+        for bb in re.findall(r"\*\*(.+?)\*\*", b):
+            n = norm(bb); n = _ALIAS.get(n, n)
+            if n in pag:
+                hit.add(pag[n])
+            elif n in _FAMIGLIE:
+                hit.update(p for t, p in pag.items() if t.startswith(n + " "))
+        low = b.lower()
+        hit.update(p for n, p in lunghi if re.search(r"(?<![\w])" + re.escape(n) + r"(?![\w])", low))
+        for rx, d, gen in _SEZ:
+            if re.search(rx, s) and (not hit if gen == "tutte" else not any(h.startswith(d + "/") for h in hit)):
+                hit.update(tutte[d] + [f"{d}/index.md"] if gen == "tutte" else gen)
+                break
+        for p in hit:
+            storia[p].append((tuple(k), -i, nome, b))
+    salta = {"index.md", "guida/04-novita.md"}
+    for root, _, files in os.walk(DOCS):
+        for f in files:
+            if not f.endswith(".md"):
+                continue
+            rel = os.path.relpath(os.path.join(root, f), DOCS)
+            if rel in salta or rel.startswith("guida/"):
+                continue
+            path = os.path.join(DOCS, rel)
+            t = open(path, encoding="utf-8").read()
+            corpo, sep, coda = t.partition("\n<!-- Pagina generata")
+            corpo = pulisci(corpo).rstrip()
+            if storia.get(rel):
+                righe = sorted(set(storia[rel]), reverse=True)
+                corpo += ("\n\n## Modifiche\n\nCome è cambiato nelle versioni del bot (dalla più recente); tutte le note in "
+                          f"[Novità]({os.path.relpath('guida/04-novita.md', os.path.dirname(rel))}).\n\n| Versione | Modifica |\n|---|---|\n"
+                          + "\n".join(f"| {v} | {html_esc(b).replace('|', '/')} |" for _, _, v, b in righe))
+            open(path, "w", encoding="utf-8").write(corpo + ("\n" + sep + coda if sep else "\n"))
+
+
+html_esc = lambda x: x.replace("<", "&lt;").replace(">", "&gt;")
+storia_e_pulizia()
+
 
 print("ok", len(MOSTRI), "mostri,", len(classi), "classi,", len(luoghi), "luoghi")

@@ -24,7 +24,7 @@ Ci sono **15 classi d'arma**, ognuna con la sua combo. Ogni classe ha **10 rami*
 
 ## I rami
 
-Tutte le classi hanno gli stessi rami e ogni ramo è **indipendente** (dalla 0.11.7): il **grado I si crea da zero** con i materiali del ramo, senza consumare un'arma di un altro ramo, e poi si migliora un grado alla volta fino all'**VIII**. I gradi **VII e VIII** chiedono i materiali del VI (×1,4 e ×1,96) e, tranne Osso, Ferro e Brutale, un [Ticket sfida VI](../oggetti/ticket-sfida-vi.md), che cade dal **ciclo 8**.
+Tutte le classi hanno gli stessi rami e ogni ramo è **indipendente**: il **grado I si crea da zero** con i materiali del ramo, senza consumare un'arma di un altro ramo, e poi si migliora un grado alla volta fino all'**VIII**. I gradi **VII e VIII** chiedono i materiali del VI (×1,4 e ×1,96) e, tranne Osso, Ferro e Brutale, un [Ticket sfida VI](../oggetti/ticket-sfida-vi.md), che cade dal **ciclo 8**.
 
 Ogni riquadro è un ramo, con il nome che ha nell'arma. Nella pagina di ogni classe cliccando su un ramo si vedono le sue armi.
 
@@ -59,5 +59,41 @@ L'attacco e gli effetti di un ramo sono **uguali in tutte le classi**: cambia la
 
 !!! tip "Prova i numeri"
     Nella [Forgia di Gemma](/forgia/) scegli arma, armatura e livello e vedi il danno esatto.
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.6 | Armi **Status**: danno +**5%** a tutti i livelli |
+| 0.12 | Stamina **3**, +1 ai livelli **31, 61, 91** (massimo **6**): vita dei mostri ricalcolata |
+| 0.11.7 | Nuovi gradi **VII** e **VIII** per ogni ramo e classe |
+| 0.11.7 | VII e VIII chiedono più materiali del VI e il nuovo **Ticket sfida VI**, che cade dal **ciclo 8** (non serve per **Osso**, **Ferro** e **Brutale**) |
+| 0.11.7 | I potenziamenti restano **dentro il ramo**: il grado I di ogni ramo si crea da zero, senza consumare un'arma di un altro ramo |
+| 0.11.7 | **Fulmine** diventa **Tuono** e **Fatalis** diventa **Antico** |
+| 0.11.7 | **Osso** 1,10 → 2,14 · **Ferro** 1,21 → 2,47 · **Brutale** 1,33 → 2,71 (I → VIII) |
+| 0.11.7 | **Fiamma** 2,40 → 10,70 · **Gelo, Marea, Tuono, Drago** 2,10 → 9,36 · **Antico** 2,30 → 10,60 |
+| 0.11.7 | **Status** 1,89 → 8,43: crescono come le armi elementali, con il **10%** di attacco in meno |
+| 0.11.7 | **Status**: materiali come le armi elementali, con un materiale **raro** già dal grado I (Iodrome: Gemma) |
+| 0.11.7 | **Status**: probabilità di status dal **10%** al **50%** (I-VIII) |
+| 0.11.7 | **Tuono**: ignora il **15%** della difesa del mostro |
+| 0.11.7 | **Marea**: critico **+0,2** |
+| 0.11.7 | **Gelo**: affinità **25%** |
+| 0.11.7 | **Drago**: **1 / 2 / 3** slot gemma (I-III, IV-VI, VII-VIII) |
+| 0.11.7 | **Antico**: affinità **10%**, critico **+0,1**, ignora il **10%** della difesa, **1** slot gemma (**2** dal VI) |
+| 0.11 | Ogni classe ha combo nuove e un **effetto sul critico** |
+| 0.11 | Nuovi rami: **Fulmine**, **Marea**, **Fiamma**, **Gelo**, **Status**, **Drago** e il finale **Fatalis** |
+| 0.11 | Armi, armature e gemme alte chiedono **più materiali** |
+| 0.10.11 | Armi e armature dal grado **III** e gemme dal grado **II** chiedono più materiali: +10% al primo grado, +5% per ogni grado dopo |
+| 0.10.10 | Le **Doppie Lame Status** tirano paralisi e sonno per ogni colpo dell'attacco |
+| 0.10.10 | **Attacco Forte**: attacco base + 100 per ogni 100 livelli completi x il valore (1,20/1,25/1,35) |
+| 0.10.10 | **Scherma**: +3/5/10% del danno finale (era 5/10/20%) |
+| 0.10.10 | **Compensazione**: moltiplica il danno base (non più il danno finale) per un valore casuale da x0,5 a x1,7 (era x0,5-2,0), ma il critico vale sempre x1 |
+| 0.10.7 | **Ramo Osso**: l'attacco sale a ogni grado. Prima andava da 1,00 a 1,06 e Ferro I (1,10) lo superava già, ora è 1,00 / 1,02 / 1,06 / 1,09 / 1,12 / 1,17 dal grado I al VI |
+| 0.10.5 | **Gradi V e VI** dei rami Fulmine, Veleno, Marea, Fiamma, Gelo e Drago: attacco +8% al V e +15% al VI, ora richiedono il materiale raro (terza colonna) del mostro |
+| 0.10.5 | **Gradi I-IV** degli stessi rami: non richiedono più il materiale raro, al massimo quello non comune |
+| 0.10.5 | **Brutale VI**: attacco +10%, richiede 25 materiali rari del mostro |
+| 0.10.5 | I rami Osso e Ferro non richiedono mai materiali rari |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

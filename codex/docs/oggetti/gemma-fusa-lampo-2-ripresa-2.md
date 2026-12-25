@@ -1,6 +1,6 @@
 # Gemma fusa Lampo 2 · Ripresa 2
 
-Gemma fusa (dalla 0.12): [Lampo](../abilita/lampo.md) +2, [Ripresa](../abilita/ripresa.md) +2.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Ripresa](../abilita/ripresa.md) +2.
 
 ## Dove si ottiene
 

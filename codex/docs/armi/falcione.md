@@ -16,7 +16,7 @@ Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-d
 
 ## Combo
 
-Giro di **6 colpi**, ognuno **×1,5** (dalla 0.12.1; prima ×1,6): i primi 3 raccolgono gli **estratti**, gli ultimi 3 li sfruttano (dalla 0.12).
+Giro di **6 colpi**, ognuno **×1,5**: i primi 3 raccolgono gli **estratti**, gli ultimi 3 li sfruttano.
 
 - Colpi 1-3: ogni colpo prende un estratto che **non hai ancora** (al colpo 1 si ricomincia da zero), quindi dopo 3 colpi li hai tutti e tre.
 - Colpi 4-6: gli estratti valgono:
@@ -241,5 +241,17 @@ Dal livello 400. Valgono **solo con un'arma Falcione**; le Maestro si creano con
 | [Gemma Maestro del Falcione IV](../oggetti/gemma-maestro-del-falcione-iv.md) | [Anormalità](../abilita/anormalita.md) +3, [Recupero](../abilita/recupero.md) +3 | [Gemma Anormalità III](../oggetti/gemma-anormalita-iii.md) ×10<br>[Gemma Recupero III](../oggetti/gemma-recupero-iii.md) ×10 | 33.333.333 |
 | [Gemma Maestro del Falcione V](../oggetti/gemma-maestro-del-falcione-v.md) | [Oscurità](../abilita/oscurita.md) +2, [Scherma](../abilita/scherma.md) +3 | [Gemma Oscurità II](../oggetti/gemma-oscurita-ii.md) ×10<br>[Gemma Scherma III](../oggetti/gemma-scherma-iii.md) ×10 | 33.333.333 |
 | [Gemma Dio del Falcione](../oggetti/gemma-dio-del-falcione.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Anormalità](../abilita/anormalita.md) +3, [Oscurità](../abilita/oscurita.md) +2, [Scherma](../abilita/scherma.md) +3, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3 | [Gemma Maestro del Falcione I](../oggetti/gemma-maestro-del-falcione-i.md) ×1<br>[Gemma Maestro del Falcione II](../oggetti/gemma-maestro-del-falcione-ii.md) ×1<br>[Gemma Maestro del Falcione III](../oggetti/gemma-maestro-del-falcione-iii.md) ×1<br>[Gemma Maestro del Falcione IV](../oggetti/gemma-maestro-del-falcione-iv.md) ×1<br>[Gemma Maestro del Falcione V](../oggetti/gemma-maestro-del-falcione-v.md) ×1 | 166.666.665 |
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.1 | **Tonfa**: x1,3 (era 1,4) · **Falcione**: x1,5 (era 1,6) |
+| 0.12 | Nuovi cicli d'attacco per **Corno**, **Lancia**, **Spada Lunga**, **Falcione**, **Lama caricata**, **Lancia-fucile**, **Balestra pesante**, **Arco** e **Tonfa** |
+| 0.11.4 | **Falcione**: ×1,60 (prima 1,65); estratti +5% (prima +10%), con tutti e tre +10% (prima +15%) |
+| 0.10.11 | **Falcione insetto**: un estratto già attivo esce 1 volta su 11 (prima 1 su 3); l'**estratto verde** cura il **5%** |
+| 0.10.4 | **Falcione insetto**: ogni colpo ottiene un estratto (prima il 33%); il colore resta casuale (1 su 3 per ognuno) |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

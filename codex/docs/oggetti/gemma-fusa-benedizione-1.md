@@ -1,6 +1,6 @@
 # Gemma fusa Benedizione 1
 
-Gemma fusa (dalla 0.12): [Benedizione](../abilita/benedizione.md) +1.
+Gemma fusa: [Benedizione](../abilita/benedizione.md) +1.
 
 ## Dove si ottiene
 

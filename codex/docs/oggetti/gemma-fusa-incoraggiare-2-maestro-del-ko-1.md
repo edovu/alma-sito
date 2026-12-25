@@ -1,6 +1,6 @@
 # Gemma fusa Incoraggiare 2 · Maestro del Ko 1
 
-Gemma fusa (dalla 0.12): [Incoraggiare](../abilita/incoraggiare.md) +2, [Maestro del Ko](../abilita/maestro-del-ko.md) +1.
+Gemma fusa: [Incoraggiare](../abilita/incoraggiare.md) +2, [Maestro del Ko](../abilita/maestro-del-ko.md) +1.
 
 ## Dove si ottiene
 

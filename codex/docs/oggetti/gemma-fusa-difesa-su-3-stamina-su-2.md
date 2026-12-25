@@ -1,6 +1,6 @@
 # Gemma fusa Difesa su 3 · Stamina su 2
 
-Gemma fusa (dalla 0.12): [Difesa su](../abilita/difesa-su.md) +3, [Stamina su](../abilita/stamina-su.md) +2.
+Gemma fusa: [Difesa su](../abilita/difesa-su.md) +3, [Stamina su](../abilita/stamina-su.md) +2.
 
 ## Dove si ottiene
 

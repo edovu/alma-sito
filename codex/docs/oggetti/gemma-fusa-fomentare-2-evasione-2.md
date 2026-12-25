@@ -1,6 +1,6 @@
 # Gemma fusa Fomentare 2 · Evasione 2
 
-Gemma fusa (dalla 0.12): [Fomentare](../abilita/fomentare.md) +2, [Evasione](../abilita/evasione.md) +2.
+Gemma fusa: [Fomentare](../abilita/fomentare.md) +2, [Evasione](../abilita/evasione.md) +2.
 
 ## Dove si ottiene
 

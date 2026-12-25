@@ -1,6 +1,6 @@
 # Gemma fusa Stamina su 2
 
-Gemma fusa (dalla 0.12): [Stamina su](../abilita/stamina-su.md) +2.
+Gemma fusa: [Stamina su](../abilita/stamina-su.md) +2.
 
 ## Dove si ottiene
 

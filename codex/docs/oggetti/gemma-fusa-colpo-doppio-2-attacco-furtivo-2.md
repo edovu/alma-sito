@@ -1,6 +1,6 @@
 # Gemma fusa Colpo doppio 2 · Attacco furtivo 2
 
-Gemma fusa (dalla 0.12): [Colpo doppio](../abilita/colpo-doppio.md) +2, [Attacco furtivo](../abilita/attacco-furtivo.md) +2.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +2, [Attacco furtivo](../abilita/attacco-furtivo.md) +2.
 
 ## Dove si ottiene
 

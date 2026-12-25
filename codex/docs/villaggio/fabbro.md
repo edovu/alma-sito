@@ -1,6 +1,6 @@
 # Fabbro
 
-Ogni livello aumenta di **3** il danno che ogni difensore fa al mostro del raid (dalla 0.12.2; prima di 1): +30 al livello 10.
+Ogni livello aumenta di **3** il danno che ogni difensore fa al mostro del raid: +30 al livello 10.
 
 ## Livelli
 
@@ -22,5 +22,13 @@ Ogni livello aumenta di **3** il danno che ogni difensore fa al mostro del raid 
 ---
 
 [Villaggio](index.md)
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.10.9 | Nuove gemme di **livello III** da 3 punti, dal livello 300 o 350: si fanno migliorando la gemma II al **Fabbro**. Non c'è la gemma III per le abilità che arrivano solo a 2 punti |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

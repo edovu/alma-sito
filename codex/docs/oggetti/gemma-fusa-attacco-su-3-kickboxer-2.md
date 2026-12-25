@@ -1,6 +1,6 @@
 # Gemma fusa Attacco su 3 · Kickboxer 2
 
-Gemma fusa (dalla 0.12): [Attacco su](../abilita/attacco-su.md) +3, [Kickboxer](../abilita/kickboxer.md) +2.
+Gemma fusa: [Attacco su](../abilita/attacco-su.md) +3, [Kickboxer](../abilita/kickboxer.md) +2.
 
 ## Dove si ottiene
 

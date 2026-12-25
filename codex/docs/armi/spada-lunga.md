@@ -16,7 +16,7 @@ Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-d
 
 ## Combo
 
-**Due giri da 3 colpi**, ognuno ×1,4: il primo giro **+10%**, il secondo **+20%** (dalla 0.12).
+**Due giri da 3 colpi**, ognuno ×1,4: il primo giro **+10%**, il secondo **+20%**.
 
 | Colpo | Danno |
 |---|---|
@@ -237,5 +237,16 @@ Dal livello 400. Valgono **solo con un'arma Spada lunga**; le Maestro si creano 
 | [Gemma Maestro della Spada Lunga IV](../oggetti/gemma-maestro-della-spada-lunga-iv.md) | [Oscurità](../abilita/oscurita.md) +2, [Recupero](../abilita/recupero.md) +3 | [Gemma Oscurità II](../oggetti/gemma-oscurita-ii.md) ×10<br>[Gemma Recupero III](../oggetti/gemma-recupero-iii.md) ×10 | 33.333.333 |
 | [Gemma Maestro della Spada Lunga V](../oggetti/gemma-maestro-della-spada-lunga-v.md) | [Anormalità](../abilita/anormalita.md) +3, [Scherma](../abilita/scherma.md) +3 | [Gemma Anormalità III](../oggetti/gemma-anormalita-iii.md) ×10<br>[Gemma Scherma III](../oggetti/gemma-scherma-iii.md) ×10 | 33.333.333 |
 | [Gemma Dio della Spada Lunga](../oggetti/gemma-dio-della-spada-lunga.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Anormalità](../abilita/anormalita.md) +3, [Oscurità](../abilita/oscurita.md) +2, [Scherma](../abilita/scherma.md) +3, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3 | [Gemma Maestro della Spada Lunga I](../oggetti/gemma-maestro-della-spada-lunga-i.md) ×1<br>[Gemma Maestro della Spada Lunga II](../oggetti/gemma-maestro-della-spada-lunga-ii.md) ×1<br>[Gemma Maestro della Spada Lunga III](../oggetti/gemma-maestro-della-spada-lunga-iii.md) ×1<br>[Gemma Maestro della Spada Lunga IV](../oggetti/gemma-maestro-della-spada-lunga-iv.md) ×1<br>[Gemma Maestro della Spada Lunga V](../oggetti/gemma-maestro-della-spada-lunga-v.md) ×1 | 166.666.665 |
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12 | Nuovi cicli d'attacco per **Corno**, **Lancia**, **Spada Lunga**, **Falcione**, **Lama caricata**, **Lancia-fucile**, **Balestra pesante**, **Arco** e **Tonfa** |
+| 0.10.10 | La **paralisi** dura **3 attacchi** (4 con **Status up**), ma non dà più bonus al critico né alla **Spada lunga** |
+| 0.10.4 | **Armi da taglio** (Spadone, Spada e scudo, Doppie lame, Lancia, Spada lunga, Lama caricata, Spadascia, Lancia-fucile, Tonfa): ogni attacco ha il 10% di recidere una parte del mostro. Allo scalco tutti quelli che l'hanno colpito ricevono 2 materiali in più, estratti con le normali regole del bottino |
+| 0.10.3 | Le mosse speciali delle armi ora compaiono nel messaggio della caccia accanto al danno, visibili a tutti: note e recital del Corno, estratti del Falcione, proiettili della Balestra leggera (con lo stato applicato), cariche dello Spadone, colpi delle Doppie lame, spari ed esplosivo della Lancia-fucile, scariche della Lama caricata, trasformazione della Spadascia, esplosione del ryuki dei Tonfa, colpo potenziato della Balestra pesante, spirito della Spada lunga, oli di Spada e scudo e Tutto per tutto |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,6 +1,6 @@
 # Gemma fusa Oscurità 2 · Carica su 1
 
-Gemma fusa (dalla 0.12): [Oscurità](../abilita/oscurita.md) +2, [Carica su](../abilita/carica-su.md) +1.
+Gemma fusa: [Oscurità](../abilita/oscurita.md) +2, [Carica su](../abilita/carica-su.md) +1.
 
 ## Dove si ottiene
 

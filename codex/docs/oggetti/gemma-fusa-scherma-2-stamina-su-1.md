@@ -1,6 +1,6 @@
 # Gemma fusa Scherma 2 · Stamina su 1
 
-Gemma fusa (dalla 0.12): [Scherma](../abilita/scherma.md) +2, [Stamina su](../abilita/stamina-su.md) +1.
+Gemma fusa: [Scherma](../abilita/scherma.md) +2, [Stamina su](../abilita/stamina-su.md) +1.
 
 ## Dove si ottiene
 

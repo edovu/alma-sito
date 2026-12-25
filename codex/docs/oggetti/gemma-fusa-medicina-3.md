@@ -1,6 +1,6 @@
 # Gemma fusa Medicina 3
 
-Gemma fusa (dalla 0.12): [Medicina](../abilita/medicina.md) +3.
+Gemma fusa: [Medicina](../abilita/medicina.md) +3.
 
 ## Dove si ottiene
 

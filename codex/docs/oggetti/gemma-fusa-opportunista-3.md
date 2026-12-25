@@ -1,6 +1,6 @@
 # Gemma fusa Opportunista 3
 
-Gemma fusa (dalla 0.12): [Opportunista](../abilita/opportunista.md) +3.
+Gemma fusa: [Opportunista](../abilita/opportunista.md) +3.
 
 ## Dove si ottiene
 

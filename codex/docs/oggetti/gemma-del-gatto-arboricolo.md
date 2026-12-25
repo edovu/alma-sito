@@ -1,6 +1,6 @@
 # Gemma del gatto Arboricolo
 
-Gemma del gatto (dalla 0.12): **1 punto** dell'abilità del Palico **Arboricolo** (piante e insetti +150% di peso).
+Gemma del gatto: **1 punto** dell'abilità del Palico **Arboricolo** (piante e insetti +150% di peso).
 
 ## Dove si ottiene
 

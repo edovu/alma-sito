@@ -1,6 +1,6 @@
 # Gemma fusa Spaccamostri 3 · Lampo 2
 
-Gemma fusa (dalla 0.12): [Spaccamostri](../abilita/spaccamostri.md) +3, [Lampo](../abilita/lampo.md) +2.
+Gemma fusa: [Spaccamostri](../abilita/spaccamostri.md) +3, [Lampo](../abilita/lampo.md) +2.
 
 ## Dove si ottiene
 

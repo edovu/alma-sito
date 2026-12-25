@@ -1,6 +1,6 @@
 # Gemma fusa Occhio critico 3
 
-Gemma fusa (dalla 0.12): [Occhio critico](../abilita/occhio-critico.md) +3.
+Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +3.
 
 ## Dove si ottiene
 

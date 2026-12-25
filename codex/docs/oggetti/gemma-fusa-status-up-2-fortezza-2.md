@@ -1,6 +1,6 @@
 # Gemma fusa Status up 2 · Fortezza 2
 
-Gemma fusa (dalla 0.12): [Status up](../abilita/status-up.md) +2, [Fortezza](../abilita/fortezza.md) +2.
+Gemma fusa: [Status up](../abilita/status-up.md) +2, [Fortezza](../abilita/fortezza.md) +2.
 
 ## Dove si ottiene
 

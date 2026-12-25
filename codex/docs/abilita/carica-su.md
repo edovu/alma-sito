@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Spadone e Martello: cariche/colpi ×1,1; Lama caricata: colpi d'ascia ×1,1 (0.12); Spadascia: trasformazione +0,2.
+Spadone e Martello: cariche/colpi ×1,1; Lama caricata: colpi d'ascia ×1,1; Spadascia: trasformazione +0,2.
 
 ## Dove si trova
 
@@ -53,5 +53,13 @@ Spadone e Martello: cariche/colpi ×1,1; Lama caricata: colpi d'ascia ×1,1 (0.1
 - [Tutte le abilità](index.md)
 - [Come funzionano i punti abilità](../armature/index.md)
 - [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.6 | **Carica su** non vale più sulla Balestra pesante |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

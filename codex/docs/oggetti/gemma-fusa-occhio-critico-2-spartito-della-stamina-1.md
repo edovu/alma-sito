@@ -1,6 +1,6 @@
 # Gemma fusa Occhio critico 2 · Spartito della stamina 1
 
-Gemma fusa (dalla 0.12): [Occhio critico](../abilita/occhio-critico.md) +2, [Spartito della stamina](../abilita/spartito-della-stamina.md) +1.
+Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +2, [Spartito della stamina](../abilita/spartito-della-stamina.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma fusa Punto debole 3 · Tenacia 1
 
-Gemma fusa (dalla 0.12): [Punto debole](../abilita/punto-debole.md) +3, [Tenacia](../abilita/tenacia.md) +1.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Tenacia](../abilita/tenacia.md) +1.
 
 ## Dove si ottiene
 

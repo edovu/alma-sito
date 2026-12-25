@@ -1,6 +1,6 @@
 # Gemma fusa Occhio critico 3 · Attacco fatica 1
 
-Gemma fusa (dalla 0.12): [Occhio critico](../abilita/occhio-critico.md) +3, [Attacco fatica](../abilita/attacco-fatica.md) +1.
+Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +3, [Attacco fatica](../abilita/attacco-fatica.md) +1.
 
 ## Dove si ottiene
 

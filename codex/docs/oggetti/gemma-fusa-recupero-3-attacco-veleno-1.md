@@ -1,6 +1,6 @@
 # Gemma fusa Recupero 3 · Attacco veleno 1
 
-Gemma fusa (dalla 0.12): [Recupero](../abilita/recupero.md) +3, [Attacco veleno](../abilita/attacco-veleno.md) +1.
+Gemma fusa: [Recupero](../abilita/recupero.md) +3, [Attacco veleno](../abilita/attacco-veleno.md) +1.
 
 ## Dove si ottiene
 

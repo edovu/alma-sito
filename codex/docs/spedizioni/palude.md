@@ -16,4 +16,12 @@
 
 [← Foresta e Colline](foresta-e-colline.md) · [Deserto →](deserto.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.10.1 | Tre luoghi cambiano nome: **Foresta e Colline**, **Palude** e **Crepaccio del drago** (livelli e drop restano uguali) |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,6 +1,6 @@
 # Gemma fusa Attacco su 3 · Amicizia 2
 
-Gemma fusa (dalla 0.12): [Attacco su](../abilita/attacco-su.md) +3, [Amicizia](../abilita/amicizia.md) +2.
+Gemma fusa: [Attacco su](../abilita/attacco-su.md) +3, [Amicizia](../abilita/amicizia.md) +2.
 
 ## Dove si ottiene
 

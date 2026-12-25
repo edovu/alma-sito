@@ -125,4 +125,13 @@ Valgono solo con un'arma della loro classe.
 - [Come funzionano i punti abilità](../armature/index.md)
 - [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.11.5 | **Lupo solitario**: ora x **1,1 / 1,15 / 1,2 / 1,4 / 1,5** (prima 1,2 / 1,3 / 1,5 / 1,7 / 2,0) |
+| 0.11.4 | Maestro I, II e III uguali per tutte le armi: **Attacco Forte + Adrenalina**, **Lampo + Lupo solitario**, **Furia + Pazienza**; la IV e la V cambiano con l'arma (Allenato, Oscurità, Anormalità, Guardia, Fomentare o Sovraccarico, con Recupero o Scherma) |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,6 +1,6 @@
 # Gemma fusa Attacco su 2 · Punto debole 2
 
-Gemma fusa (dalla 0.12): [Attacco su](../abilita/attacco-su.md) +2, [Punto debole](../abilita/punto-debole.md) +2.
+Gemma fusa: [Attacco su](../abilita/attacco-su.md) +2, [Punto debole](../abilita/punto-debole.md) +2.
 
 ## Dove si ottiene
 

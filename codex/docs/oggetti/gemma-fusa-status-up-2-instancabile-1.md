@@ -1,6 +1,6 @@
 # Gemma fusa Status up 2 · Instancabile 1
 
-Gemma fusa (dalla 0.12): [Status up](../abilita/status-up.md) +2, [Instancabile](../abilita/instancabile.md) +1.
+Gemma fusa: [Status up](../abilita/status-up.md) +2, [Instancabile](../abilita/instancabile.md) +1.
 
 ## Dove si ottiene
 

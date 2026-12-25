@@ -19,8 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | Spadone e Martello: danni +5% (0.12; prima affinità); Duals: probabilità di concatenare un colpo +10/+20% |
-| 2 | Spadone e Martello: danni +15% (0.12; prima affinità); Duals: probabilità di concatenare un colpo +10/+20% |
+| 1 | Spadone e Martello: danni +5%; Duals: probabilità di concatenare un colpo +10/+20% |
+| 2 | Spadone e Martello: danni +15%; Duals: probabilità di concatenare un colpo +10/+20% |
 
 ## Dove si trova
 
@@ -65,5 +65,13 @@
 - [Tutte le abilità](index.md)
 - [Come funzionano i punti abilità](../armature/index.md)
 - [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12 | **Recupero** cura una % del danno inflitto; **Concentrazione** dà danno a Spadone e Martello |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -248,4 +248,12 @@ Dal livello 400. Valgono **solo con un'arma Duals (Doppie lame)**; le Maestro si
 | [Gemma Maestro delle Doppie Lame V](../oggetti/gemma-maestro-delle-doppie-lame-v.md) | [Anormalità](../abilita/anormalita.md) +3, [Scherma](../abilita/scherma.md) +3 | [Gemma Anormalità III](../oggetti/gemma-anormalita-iii.md) ×10<br>[Gemma Scherma III](../oggetti/gemma-scherma-iii.md) ×10 | 33.333.333 |
 | [Gemma Dio delle Doppie Lame](../oggetti/gemma-dio-delle-doppie-lame.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Anormalità](../abilita/anormalita.md) +3, [Allenato](../abilita/allenato.md) +2, [Scherma](../abilita/scherma.md) +3, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3 | [Gemma Maestro delle Doppie Lame I](../oggetti/gemma-maestro-delle-doppie-lame-i.md) ×1<br>[Gemma Maestro delle Doppie Lame II](../oggetti/gemma-maestro-delle-doppie-lame-ii.md) ×1<br>[Gemma Maestro delle Doppie Lame III](../oggetti/gemma-maestro-delle-doppie-lame-iii.md) ×1<br>[Gemma Maestro delle Doppie Lame IV](../oggetti/gemma-maestro-delle-doppie-lame-iv.md) ×1<br>[Gemma Maestro delle Doppie Lame V](../oggetti/gemma-maestro-delle-doppie-lame-v.md) ×1 | 166.666.665 |
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.10.1 | **Doppie Lame** più forti: un attacco da 1, 2, 3, 4 o 5 colpi vale x1,5 / 2,0 / 2,4 / 2,7 / 2,9 (prima 1,4 / 1,9 / 2,3 / 2,6 / 2,8) e la difesa del mostro conta una volta sola anche quando un colpo è critico (prima veniva tolta due volte) |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

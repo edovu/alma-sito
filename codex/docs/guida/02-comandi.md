@@ -9,7 +9,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 
 | Comando | A cosa serve |
 |---|---|
-| `/profilo [utente]` | Il tuo profilo (o quello di un altro cacciatore): livello, esperienza, zenny, statistiche, equipaggiamento con le gemme e abilità attive. Dal bottone **Gestisci equipaggiamento** cambi cosa indossi. | Al massimo **16 abilità** e **4 essenze** sono attive insieme (dalla 0.12.7): se ne hai di più restano attive quelle di livello più alto (a parità, quella che viene prima nell'elenco) e le altre compaiono sotto **💤 Spente**. Se cambi armatura, gemme o talismano durante una caccia, abilità e difesa nuove valgono dal colpo dopo; vita e stamina massime restano quelle di inizio caccia.
+| `/profilo [utente]` | Il tuo profilo (o quello di un altro cacciatore): livello, esperienza, zenny, statistiche, equipaggiamento con le gemme e abilità attive. Dal bottone **Gestisci equipaggiamento** cambi cosa indossi. | Al massimo **16 abilità** e **4 essenze** sono attive insieme: se ne hai di più restano attive quelle di livello più alto (a parità, quella che viene prima nell'elenco) e le altre compaiono sotto **💤 Spente**. Se cambi armatura, gemme o talismano durante una caccia, abilità e difesa nuove valgono dal colpo dopo; vita e stamina massime restano quelle di inizio caccia.
 | `/equip [Armatura o Arma]` | Equipaggia o togli arma, pezzi d'armatura, talismano e gemme, con le differenze rispetto a quello che indossi. Se togli un pezzo, le sue gemme tornano nell'inventario. |
 | `/amuleto` | Apre l'equipaggiamento direttamente sul talismano. |
 | `/incastona tipo` | Incastona una gemma nel talismano (`Charm`) o in un pezzo d'armatura (`Armatura`). Nell'arma si incastona dal menu `/equip` → Gemme. |
@@ -49,7 +49,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 | Comando | A cosa serve |
 |---|---|
 | `/villaggio` | Lo stato degli edifici e del raid in corso, la donazione dei materiali agli edifici, lo scambio di materiali al **Calderone**, la **Mensa** e l'**Elezione** per cambiare ciclo (vedi [Villaggio](../villaggio/index.md)). |
-| `/gruppi` | Tutti i [Gruppi di Caccia](06-gruppi-di-caccia.md) con quanti membri hanno (su 4), i Punti Gilda e chi c'è dentro; durante il [Festival](06-gruppi-di-caccia.md#festival-rosso-blu) anche la squadra 🔴/🔵 e quanti gruppi ha ciascuna (dalla 0.12.7). |
+| `/gruppi` | Tutti i [Gruppi di Caccia](06-gruppi-di-caccia.md) con quanti membri hanno (su 4), i Punti Gilda e chi c'è dentro; durante il [Festival](06-gruppi-di-caccia.md#festival-rosso-blu) anche la squadra 🔴/🔵 e quanti gruppi ha ciascuna. |
 
 ## Obiettivi e classifiche
 

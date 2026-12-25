@@ -1,6 +1,6 @@
 # Gemma fusa Fortezza 3 · Attacco perforante 2
 
-Gemma fusa (dalla 0.12): [Fortezza](../abilita/fortezza.md) +3, [Attacco perforante](../abilita/attacco-perforante.md) +2.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Attacco perforante](../abilita/attacco-perforante.md) +2.
 
 ## Dove si ottiene
 

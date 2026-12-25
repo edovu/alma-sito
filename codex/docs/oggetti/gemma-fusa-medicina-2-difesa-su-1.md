@@ -1,6 +1,6 @@
 # Gemma fusa Medicina 2 · Difesa su 1
 
-Gemma fusa (dalla 0.12): [Medicina](../abilita/medicina.md) +2, [Difesa su](../abilita/difesa-su.md) +1.
+Gemma fusa: [Medicina](../abilita/medicina.md) +2, [Difesa su](../abilita/difesa-su.md) +1.
 
 ## Dove si ottiene
 

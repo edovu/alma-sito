@@ -1,6 +1,6 @@
 # Gemma fusa Punto debole 2 · Lampo 2
 
-Gemma fusa (dalla 0.12): [Punto debole](../abilita/punto-debole.md) +2, [Lampo](../abilita/lampo.md) +2.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +2, [Lampo](../abilita/lampo.md) +2.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma fusa Furia 3 · Carica su 1
 
-Gemma fusa (dalla 0.12): [Furia](../abilita/furia.md) +3, [Carica su](../abilita/carica-su.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +3, [Carica su](../abilita/carica-su.md) +1.
 
 ## Dove si ottiene
 

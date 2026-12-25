@@ -124,4 +124,13 @@ Valgono solo con un'arma della loro classe.
 - [Come funzionano i punti abilità](../armature/index.md)
 - [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.11.2 | **Scherma**: +3 / 5 / 10% del danno finale (prima 5 / 8 / 15%) |
+| 0.10.10 | **Scherma**: +3/5/10% del danno finale (era 5/10/20%) |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

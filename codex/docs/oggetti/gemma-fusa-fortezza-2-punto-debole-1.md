@@ -1,6 +1,6 @@
 # Gemma fusa Fortezza 2 · Punto debole 1
 
-Gemma fusa (dalla 0.12): [Fortezza](../abilita/fortezza.md) +2, [Punto debole](../abilita/punto-debole.md) +1.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Punto debole](../abilita/punto-debole.md) +1.
 
 ## Dove si ottiene
 

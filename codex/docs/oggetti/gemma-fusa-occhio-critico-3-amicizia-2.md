@@ -1,6 +1,6 @@
 # Gemma fusa Occhio critico 3 · Amicizia 2
 
-Gemma fusa (dalla 0.12): [Occhio critico](../abilita/occhio-critico.md) +3, [Amicizia](../abilita/amicizia.md) +2.
+Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +3, [Amicizia](../abilita/amicizia.md) +2.
 
 ## Dove si ottiene
 

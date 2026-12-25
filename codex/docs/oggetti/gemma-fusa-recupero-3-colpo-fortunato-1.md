@@ -1,6 +1,6 @@
 # Gemma fusa Recupero 3 · Colpo fortunato 1
 
-Gemma fusa (dalla 0.12): [Recupero](../abilita/recupero.md) +3, [Colpo fortunato](../abilita/colpo-fortunato.md) +1.
+Gemma fusa: [Recupero](../abilita/recupero.md) +3, [Colpo fortunato](../abilita/colpo-fortunato.md) +1.
 
 ## Dove si ottiene
 

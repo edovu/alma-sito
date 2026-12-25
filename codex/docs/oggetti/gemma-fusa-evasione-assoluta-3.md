@@ -1,6 +1,6 @@
 # Gemma fusa Evasione assoluta 3
 
-Gemma fusa (dalla 0.12): [Evasione assoluta](../abilita/evasione-assoluta.md) +3.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3.
 
 ## Dove si ottiene
 

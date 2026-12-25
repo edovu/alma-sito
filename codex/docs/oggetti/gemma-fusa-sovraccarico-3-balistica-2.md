@@ -1,6 +1,6 @@
 # Gemma fusa Sovraccarico 3 · Balistica 2
 
-Gemma fusa (dalla 0.12): [Sovraccarico](../abilita/sovraccarico.md) +3, [Balistica](../abilita/balistica.md) +2.
+Gemma fusa: [Sovraccarico](../abilita/sovraccarico.md) +3, [Balistica](../abilita/balistica.md) +2.
 
 ## Dove si ottiene
 

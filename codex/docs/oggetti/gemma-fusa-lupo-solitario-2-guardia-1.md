@@ -1,6 +1,6 @@
 # Gemma fusa Lupo solitario 2 · Guardia 1
 
-Gemma fusa (dalla 0.12): [Lupo solitario](../abilita/lupo-solitario.md) +2, [Guardia](../abilita/guardia.md) +1.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +2, [Guardia](../abilita/guardia.md) +1.
 
 ## Dove si ottiene
 

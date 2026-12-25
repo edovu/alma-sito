@@ -1,6 +1,6 @@
 # Gemma fusa Attacco su 2 · Tenacia 1
 
-Gemma fusa (dalla 0.12): [Attacco su](../abilita/attacco-su.md) +2, [Tenacia](../abilita/tenacia.md) +1.
+Gemma fusa: [Attacco su](../abilita/attacco-su.md) +2, [Tenacia](../abilita/tenacia.md) +1.
 
 ## Dove si ottiene
 

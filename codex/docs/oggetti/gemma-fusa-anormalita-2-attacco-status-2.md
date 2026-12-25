@@ -1,6 +1,6 @@
 # Gemma fusa Anormalità 2 · Attacco Status 2
 
-Gemma fusa (dalla 0.12): [Anormalità](../abilita/anormalita.md) +2, [Attacco Status](../abilita/attacco-status.md) +2.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +2, [Attacco Status](../abilita/attacco-status.md) +2.
 
 ## Dove si ottiene
 

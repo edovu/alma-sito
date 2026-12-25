@@ -1,6 +1,6 @@
 # Gemma fusa Punto debole 3
 
-Gemma fusa (dalla 0.12): [Punto debole](../abilita/punto-debole.md) +3.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3.
 
 ## Dove si ottiene
 

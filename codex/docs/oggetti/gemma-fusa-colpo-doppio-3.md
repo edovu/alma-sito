@@ -1,6 +1,6 @@
 # Gemma fusa Colpo doppio 3
 
-Gemma fusa (dalla 0.12): [Colpo doppio](../abilita/colpo-doppio.md) +3.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +3.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma fusa Bonus critico 3 · Attacco paralisi 1
 
-Gemma fusa (dalla 0.12): [Bonus critico](../abilita/bonus-critico.md) +3, [Attacco paralisi](../abilita/attacco-paralisi.md) +1.
+Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +3, [Attacco paralisi](../abilita/attacco-paralisi.md) +1.
 
 ## Dove si ottiene
 

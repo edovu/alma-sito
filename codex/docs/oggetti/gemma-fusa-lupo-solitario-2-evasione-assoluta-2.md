@@ -1,6 +1,6 @@
 # Gemma fusa Lupo solitario 2 · Evasione assoluta 2
 
-Gemma fusa (dalla 0.12): [Lupo solitario](../abilita/lupo-solitario.md) +2, [Evasione assoluta](../abilita/evasione-assoluta.md) +2.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +2, [Evasione assoluta](../abilita/evasione-assoluta.md) +2.
 
 ## Dove si ottiene
 

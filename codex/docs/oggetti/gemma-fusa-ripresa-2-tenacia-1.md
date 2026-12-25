@@ -1,6 +1,6 @@
 # Gemma fusa Ripresa 2 · Tenacia 1
 
-Gemma fusa (dalla 0.12): [Ripresa](../abilita/ripresa.md) +2, [Tenacia](../abilita/tenacia.md) +1.
+Gemma fusa: [Ripresa](../abilita/ripresa.md) +2, [Tenacia](../abilita/tenacia.md) +1.
 
 ## Dove si ottiene
 

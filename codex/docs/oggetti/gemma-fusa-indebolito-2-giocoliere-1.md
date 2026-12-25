@@ -1,6 +1,6 @@
 # Gemma fusa Indebolito 2 · Giocoliere 1
 
-Gemma fusa (dalla 0.12): [Indebolito](../abilita/indebolito.md) +2, [Giocoliere](../abilita/giocoliere.md) +1.
+Gemma fusa: [Indebolito](../abilita/indebolito.md) +2, [Giocoliere](../abilita/giocoliere.md) +1.
 
 ## Dove si ottiene
 

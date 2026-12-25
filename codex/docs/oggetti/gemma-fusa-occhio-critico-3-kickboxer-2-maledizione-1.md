@@ -1,6 +1,6 @@
 # Gemma fusa Occhio critico 3 · Kickboxer 2 · Maledizione 1
 
-Gemma fusa (dalla 0.12): [Occhio critico](../abilita/occhio-critico.md) +3, [Kickboxer](../abilita/kickboxer.md) +2, [Maledizione](../abilita/maledizione.md) +1.
+Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +3, [Kickboxer](../abilita/kickboxer.md) +2, [Maledizione](../abilita/maledizione.md) +1.
 
 ## Dove si ottiene
 

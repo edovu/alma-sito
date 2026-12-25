@@ -1,6 +1,6 @@
 # Gemma fusa Amicizia 2 · Lampo 2
 
-Gemma fusa (dalla 0.12): [Amicizia](../abilita/amicizia.md) +2, [Lampo](../abilita/lampo.md) +2.
+Gemma fusa: [Amicizia](../abilita/amicizia.md) +2, [Lampo](../abilita/lampo.md) +2.
 
 ## Dove si ottiene
 

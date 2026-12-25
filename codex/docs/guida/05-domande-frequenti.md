@@ -66,7 +66,7 @@ Le risposte brevi alle domande più comuni. Ogni risposta rimanda alla pagina co
     Sì: al 🛒 **Market** premi ♻️ **Ricicla**, scegli l'arma o l'armatura e ti torna il **75%** dei materiali e degli zenny che è costata, compresi i gradi da cui l'hai migliorata. Il pezzo che indossi non si ricicla, le altre copie sì. Vedi [Mercato](../mercato/index.md#riciclare-armi-e-armature).
 
 ??? question "Ho dei vecchi ticket di un solo mostro: cosa ne faccio?"
-    Dalla 0.10.8 non si trovano più, ma servono ancora per una missione sul loro mostro. Se preferisci la libertà di scelta, al 🛒 **Market** premi 🔄 **Converti ticket** → **Converti tutti**: ognuno diventa gratis il ticket del suo grado (Teostra, il mostro 55, diventa un Ticket mostri 41-60).
+    Non si trovano più, ma servono ancora per una missione sul loro mostro. Se preferisci la libertà di scelta, al 🛒 **Market** premi 🔄 **Converti ticket** → **Converti tutti**: ognuno diventa gratis il ticket del suo grado (Teostra, il mostro 55, diventa un Ticket mostri 41-60).
 
 ??? question "Come si difende il villaggio?"
     Durante un raid ognuno può premere **Difendi** una volta; le **esche** parano un raid perso. Vedi [Villaggio](../villaggio/index.md#raid).

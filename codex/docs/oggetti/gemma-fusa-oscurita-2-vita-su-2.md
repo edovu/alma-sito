@@ -1,6 +1,6 @@
 # Gemma fusa Oscurità 2 · Vita su 2
 
-Gemma fusa (dalla 0.12): [Oscurità](../abilita/oscurita.md) +2, [Vita su](../abilita/vita-su.md) +2.
+Gemma fusa: [Oscurità](../abilita/oscurita.md) +2, [Vita su](../abilita/vita-su.md) +2.
 
 ## Dove si ottiene
 

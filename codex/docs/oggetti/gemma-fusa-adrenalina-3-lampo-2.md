@@ -1,6 +1,6 @@
 # Gemma fusa Adrenalina 3 · Lampo 2
 
-Gemma fusa (dalla 0.12): [Adrenalina](../abilita/adrenalina.md) +3, [Lampo](../abilita/lampo.md) +2.
+Gemma fusa: [Adrenalina](../abilita/adrenalina.md) +3, [Lampo](../abilita/lampo.md) +2.
 
 ## Dove si ottiene
 

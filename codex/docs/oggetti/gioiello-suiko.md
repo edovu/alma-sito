@@ -23,4 +23,12 @@ Gioiello: serve al Fabbro per creare gemme e talismani.
 
 [Tutti gli oggetti](index.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.10.8 | Al Market si comprano i **gioielli** per gemme e amuleti, dal loro livello e al massimo 10 al giorno per tipo: **Gioiello suiko** 15.000 zenny, **akito** 35.000, **lucedisol** 80.000, **scorrisangue** 150.000, **lapislazuli** 210.000 |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

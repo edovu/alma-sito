@@ -1,6 +1,6 @@
 # Gemma fusa Difesa su 3
 
-Gemma fusa (dalla 0.12): [Difesa su](../abilita/difesa-su.md) +3.
+Gemma fusa: [Difesa su](../abilita/difesa-su.md) +3.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma fusa Schivata critica 2 · Recupero 1
 
-Gemma fusa (dalla 0.12): [Schivata critica](../abilita/schivata-critica.md) +2, [Recupero](../abilita/recupero.md) +1.
+Gemma fusa: [Schivata critica](../abilita/schivata-critica.md) +2, [Recupero](../abilita/recupero.md) +1.
 
 ## Dove si ottiene
 

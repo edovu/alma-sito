@@ -1,15 +1,15 @@
 # Gruppi di Caccia
 
-Dalla **0.12** i cacciatori possono unirsi in **Gruppi di Caccia** da 4. Il gruppo guadagna **Punti Gilda** con la [Guild War](#guild-war) e il [Festival Rosso / Blu](#festival-rosso-blu) e li spende in [Taverna](#taverna).
+I cacciatori possono unirsi in **Gruppi di Caccia** da 4. Il gruppo guadagna **Punti Gilda** con la [Guild War](#guild-war) e il [Festival Rosso / Blu](#festival-rosso-blu) e li spende in [Taverna](#taverna).
 
 ## Il gruppo
 
 - Si apre dal bottone **Gruppo** della bacheca di **alma-village**. Il gruppo (con il ruolo di capo o vice) compare nel **profilo**, sotto il nome.
 - Si crea dal **livello 100** pagando **250.000 zenny**; al massimo **4 membri**.
 - Un gruppo alla volta: chi esce aspetta **24 ore** prima di entrare in un altro.
-- Il **capo** sceglie un **vice**; capo e vice invitano: dalla 0.12.1 l'invitato viene **taggato** in alma-village e, dal bottone *Vedi l'invito* (o alla prima apertura di un menu), riceve un messaggio privato con **Accetta** / **Rifiuta**. Gli inviti scadono dopo **24 ore** e si possono rifiutare anche dal menu Gruppo. Il capo cambia nome, sigla (3-4 lettere), emblema, colore, motto, livello minimo e l'avviso "cerchiamo membri".
+- Il **capo** sceglie un **vice**; capo e vice invitano: l'invitato viene **taggato** in alma-village e, dal bottone *Vedi l'invito* (o alla prima apertura di un menu), riceve un messaggio privato con **Accetta** / **Rifiuta**. Gli inviti scadono dopo **24 ore** e si possono rifiutare anche dal menu Gruppo. Il capo cambia nome, sigla (3-4 lettere), emblema, colore, motto, livello minimo e l'avviso "cerchiamo membri".
 - Se il capo esce, comanda il membro più anziano; un gruppo vuoto si scioglie.
-- Con **/gruppi** (dalla 0.12.7) vedi tutti i gruppi, i membri e i Punti Gilda.
+- Con **/gruppi** vedi tutti i gruppi, i membri e i Punti Gilda.
 
 ## Taverna
 
@@ -38,7 +38,7 @@ Capo o vice attivano **un bonus alla volta** per **24 ore**, per tutto il gruppo
 
 - Un **weekend**, dal venerdì alle 15 alla domenica a mezzanotte, quando lo programmano gli admin.
 - Al via i gruppi sono divisi in squadra **Rossa** 🔴 e **Blu** 🔵 e restano bloccati fino alla fine; chi non ha un gruppo non partecipa.
-- Dalla 0.12.7 un gruppo creato a Festival in corso entra da solo (entro un minuto) nella squadra con **meno gruppi** (a parità, meno membri; poi la Rossa), resta bloccato fino alla fine e viene annunciato nel canale delle cacce.
+- Un gruppo creato a Festival in corso entra da solo (entro un minuto) nella squadra con **meno gruppi** (a parità, meno membri; poi la Rossa), resta bloccato fino alla fine e viene annunciato nel canale delle cacce.
 - Si caccia normalmente: per ogni mostro ucciso la squadra prende **+1 punto** per ogni suo membro che l'ha colpito, **+1** in più se nella caccia c'erano almeno 2 membri dello stesso gruppo. Il punteggio è in bacheca.
 - Premi: la squadra vincente **100 Punti Gilda** a gruppo e **5 Box di gilda** (il più alto per il livello), la perdente **50** e **1 box**; in pareggio vincono tutte e due. I box vanno a chi ha colpito almeno **10 mostri** durante il Festival.
-- Gli admin possono **annullare** il Festival in corso (dalla 0.12.7): finisce senza premi e i gruppi si sbloccano.
+- Gli admin possono **annullare** il Festival in corso: finisce senza premi e i gruppi si sbloccano.

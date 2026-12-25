@@ -72,4 +72,14 @@
 - [Come funzionano i punti abilità](../armature/index.md)
 - [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.5 | Ogni attacco nel log ha una riga 🎲 col **calcolo del danno**: attacco e arma, ogni moltiplicatore di arma e abilità, ogni tiro a probabilità (✅ riuscito / ❌ fallito, con la %), il critico (tiro e affinità), la difesa del mostro, veleno e sanguinamento, i bonus dell'attacco (Teostra, Tutto per tutto, Colpo doppio, consumabili, Taverna) e il danno finale |
+| 0.11.5 | **Colpo doppio**: ora fa un **secondo colpo** pari al **15% del danno** inflitto al mostro (prima raddoppiava il danno), con più probabilità: **3% / 5% / 10%** (prima 2% / 4% / 7%) |
+| 0.10.3 | Tutto per tutto (3 livelli): l'attacco consuma tutta la stamina rimasta in un solo colpo, che fa danno x stamina consumata (x0,9 / x1 / x1,1 per stamina). Valgono tutte le abilità ma conta solo il primo colpo dell'arma (niente catene delle Doppie lame, spari della Lancia-fucile o colpo doppio della Balestra pesante), niente Colpo doppio e Instancabile. Si somma all'Essenza del Teostra, che si attiva sempre |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

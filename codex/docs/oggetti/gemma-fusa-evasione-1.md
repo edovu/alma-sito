@@ -1,6 +1,6 @@
 # Gemma fusa Evasione 1
 
-Gemma fusa (dalla 0.12): [Evasione](../abilita/evasione.md) +1.
+Gemma fusa: [Evasione](../abilita/evasione.md) +1.
 
 ## Dove si ottiene
 

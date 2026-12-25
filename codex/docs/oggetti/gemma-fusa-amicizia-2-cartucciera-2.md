@@ -1,6 +1,6 @@
 # Gemma fusa Amicizia 2 · Cartucciera 2
 
-Gemma fusa (dalla 0.12): [Amicizia](../abilita/amicizia.md) +2, [Cartucciera](../abilita/cartucciera.md) +2.
+Gemma fusa: [Amicizia](../abilita/amicizia.md) +2, [Cartucciera](../abilita/cartucciera.md) +2.
 
 ## Dove si ottiene
 

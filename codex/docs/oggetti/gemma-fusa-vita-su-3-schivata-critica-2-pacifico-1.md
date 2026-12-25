@@ -1,6 +1,6 @@
 # Gemma fusa Vita su 3 · Schivata critica 2 · Pacifico 1
 
-Gemma fusa (dalla 0.12): [Vita su](../abilita/vita-su.md) +3, [Schivata critica](../abilita/schivata-critica.md) +2, [Pacifico](../abilita/pacifico.md) +1.
+Gemma fusa: [Vita su](../abilita/vita-su.md) +3, [Schivata critica](../abilita/schivata-critica.md) +2, [Pacifico](../abilita/pacifico.md) +1.
 
 ## Dove si ottiene
 

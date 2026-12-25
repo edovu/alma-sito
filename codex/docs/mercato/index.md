@@ -222,7 +222,7 @@ Il prezzo dei consumabili **cresce con il tuo livello** (la Palla pittura invece
 
 ### Gioielli
 
-Prezzo fisso, uguale a ogni livello, **senza limite al giorno** (dalla 0.11.8; prima 15 per tipo), con i bottoni da 1, 5 e 10. Comprati, vanno tra i materiali. Si trovano anche nelle spedizioni e nelle consegne di [Fattoria e Miniera](../villaggio/index.md#consegne-di-miniera-fattoria-e-calderone).
+Prezzo fisso, uguale a ogni livello, **senza limite al giorno**, con i bottoni da 1, 5 e 10. Comprati, vanno tra i materiali. Si trovano anche nelle spedizioni e nelle consegne di [Fattoria e Miniera](../villaggio/index.md#consegne-di-miniera-fattoria-e-calderone).
 
 ### Ticket mostri
 
@@ -230,7 +230,7 @@ Prezzo fisso, al massimo **2 al giorno per tipo** e solo se ne hai **meno di 5**
 
 ### Ticket esperienza
 
-**Tre al giorno**, a **100.000 zenny** l'uno, solo fino a **metà del livello del giocatore più alto** del server: ognuno dà subito **+25.000 esperienza**, senza i limiti dell'esperienza dei mostri (dalla 0.11.6).
+**Tre al giorno**, a **100.000 zenny** l'uno, solo fino a **metà del livello del giocatore più alto** del server: ognuno dà subito **+25.000 esperienza**, senza i limiti dell'esperienza dei mostri.
 
 ## Vendere
 
@@ -251,6 +251,15 @@ Esempio: l'**Elmo Giaprey II** è costato il grado I più il passaggio al II; ri
 
 ## Convertire i ticket
 
-Il bottone 🔄 **Converti ticket** cambia gratis, uno per uno, i **vecchi ticket di un solo mostro** (fino alla 0.10.7) nel ticket mostri del loro gruppo (Teostra, il mostro 55, diventa un [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md)). Finché non li converti servono ancora per una missione sul loro mostro.
+Il bottone 🔄 **Converti ticket** cambia gratis, uno per uno, i **vecchi ticket di un solo mostro** nel ticket mostri del loro gruppo (Teostra, il mostro 55, diventa un [Ticket mostri 41-60](../oggetti/ticket-mostri-41-60.md)). Finché non li converti servono ancora per una missione sul loro mostro.
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.11.8 | I **gioielli** (da suiko a lapislazuli) non hanno più un limite al giorno |
+| 0.10.8 | Nuovo bottone ♻️ **Ricicla**: ricicli un'arma o un'armatura che non ti serve (per esempio fatta due volte per sbaglio) e ti torna il 75% dei materiali e degli zenny che è costata, compresi i gradi da cui l'hai migliorata. Il pezzo che indossi non si ricicla, le altre copie sì |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

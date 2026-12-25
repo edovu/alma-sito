@@ -1,6 +1,6 @@
 # Gemma fusa Fortezza 2 · Stamina su 2
 
-Gemma fusa (dalla 0.12): [Fortezza](../abilita/fortezza.md) +2, [Stamina su](../abilita/stamina-su.md) +2.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Stamina su](../abilita/stamina-su.md) +2.
 
 ## Dove si ottiene
 

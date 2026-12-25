@@ -16,7 +16,7 @@ Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-d
 
 ## Combo
 
-**Due note e un recital**, due volte: il recital suona una **melodia** che vale per tutta la squadra fino alla fine del mostro (dalla 0.12.3).
+**Due note e un recital**, due volte: il recital suona una **melodia** che vale per tutta la squadra fino alla fine del mostro.
 
 | Colpo | Danno | Effetto |
 |---|---|---|
@@ -42,9 +42,9 @@ Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-d
 - Sotto la vita del mostro la riga **Buff** mostra le melodie attive, per esempio `Buff: Atk +20% · Aff +20% · Sta +10%` (Sta = probabilità di recuperare 1 stamina a ogni attacco).
 - **Nota viola** 🟣: esce solo dopo il primo recital (colpi 4 e 5 e cicli successivi), con il 10% di probabilità. Quando esce dà **+10 a tutte le melodie attive** della squadra (anche il recupero stamina: dal 10% al 20%). Nella melodia non conta: viola e rossa valgono come una rossa sola.
 - **Critico**: manda il mostro KO (con la soglia di tolleranza, vedi [stati](../guida/03-stati-e-danni.md)).
-- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) +10 a ogni melodia (dalla 0.12.1); con [Maestro del Ko](../abilita/maestro-del-ko.md) anche il recital manda il mostro KO.
+- [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) +10 a ogni melodia; con [Maestro del Ko](../abilita/maestro-del-ko.md) anche il recital manda il mostro KO.
 - [Incoraggiare](../abilita/incoraggiare.md) ×1,2 / ×1,4 sul colpo del recital, +0,2 sul secondo recital.
-- Gli **spartiti** ([d'attacco](../abilita/spartito-d-attacco.md) per la rossa, [della stamina](../abilita/spartito-della-stamina.md) per la gialla, dalla 0.12.3 al posto dello Spartito di difesa, [d'affinità](../abilita/spartito-d-affinita.md) per la blu) fanno pesare la loro nota **3 contro 1**: con uno spartito la sua nota esce il 50% delle volte invece del 25%, con due le due note il 37,5% e le altre il 12,5%.
+- Gli **spartiti** ([d'attacco](../abilita/spartito-d-attacco.md) per la rossa, [della stamina](../abilita/spartito-della-stamina.md) per la gialla) fanno pesare la loro nota **3 contro 1**: con uno spartito la sua nota esce il 50% delle volte invece del 25%, con due le due note il 37,5% e le altre il 12,5%.
 
 ## Armi
 
@@ -257,5 +257,23 @@ Dal livello 400. Valgono **solo con un'arma Corno da caccia**; le Maestro si cre
 | [Gemma Maestro del Corno da caccia IV](../oggetti/gemma-maestro-del-corno-da-caccia-iv.md) | [Anormalità](../abilita/anormalita.md) +3, [Recupero](../abilita/recupero.md) +3 | [Gemma Anormalità III](../oggetti/gemma-anormalita-iii.md) ×10<br>[Gemma Recupero III](../oggetti/gemma-recupero-iii.md) ×10 | 33.333.333 |
 | [Gemma Maestro del Corno da caccia V](../oggetti/gemma-maestro-del-corno-da-caccia-v.md) | [Fomentare](../abilita/fomentare.md) +2, [Scherma](../abilita/scherma.md) +3 | [Gemma Scherma III](../oggetti/gemma-scherma-iii.md) ×10<br>[Gemma Fomentare II](../oggetti/gemma-fomentare-ii.md) ×10 | 33.333.333 |
 | [Gemma Dio del Corno da caccia](../oggetti/gemma-dio-del-corno-da-caccia.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Anormalità](../abilita/anormalita.md) +3, [Scherma](../abilita/scherma.md) +3, [Fomentare](../abilita/fomentare.md) +2, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3 | [Gemma Maestro del Corno da caccia I](../oggetti/gemma-maestro-del-corno-da-caccia-i.md) ×1<br>[Gemma Maestro del Corno da caccia II](../oggetti/gemma-maestro-del-corno-da-caccia-ii.md) ×1<br>[Gemma Maestro del Corno da caccia III](../oggetti/gemma-maestro-del-corno-da-caccia-iii.md) ×1<br>[Gemma Maestro del Corno da caccia IV](../oggetti/gemma-maestro-del-corno-da-caccia-iv.md) ×1<br>[Gemma Maestro del Corno da caccia V](../oggetti/gemma-maestro-del-corno-da-caccia-v.md) ×1 | 166.666.665 |
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.3 | Nuova **nota gialla** 🟡: con la bianca, tutta la squadra ha il **10%** di recuperare **1 stamina** a ogni attacco; con due gialle il **15%** |
+| 0.12.3 | Gialla con rossa o blu vale come rossa o blu con la bianca |
+| 0.12.3 | Nuova **nota viola** 🟣: solo dopo il primo recital, **10%** di probabilità; dà **+10** a ogni potenziamento attivo della squadra (anche la stamina) |
+| 0.12.3 | **Spartito di difesa** diventa **Spartito della stamina**: rende più probabile la nota gialla (non più la bianca) |
+| 0.12.3 | Il secondo recital fa **+10% di danno** per ogni nota diversa suonata nei 4 colpi (non potenzia più le melodie) |
+| 0.12.3 | Danni: note **x1,3** (era 1,4), recital **x2** (era 2,2) |
+| 0.12 | Nuovi cicli d'attacco per **Corno**, **Lancia**, **Spada Lunga**, **Falcione**, **Lama caricata**, **Lancia-fucile**, **Balestra pesante**, **Arco** e **Tonfa** |
+| 0.11.6 | Sotto gli status del mostro ora compaiono anche i **Buff** di squadra del Corno da caccia, per esempio **Buff: Atk +20% · Aff +20%** |
+| 0.10.4 | **Corno da caccia**: due note rosse danno attacco +15% alla squadra, due note blu critico +15%, prima copiavano il valore di rosso+bianco e blu+bianco. Le altre coppie restano a +10%. Con Maestro d'orchestra i valori raddoppiano. |
+| 0.10.4 | **Armi contundenti** (Martello, Corno da caccia, Tonfa): ogni attacco ha il 10% di rompere la testa del mostro: esperienza e zenny dell'uccisione +5% per tutti |
+| 0.10.3 | Corno da caccia: il colpo del recital (il terzo, quello che dà il buff alla squadra) ora fa molto più danno: x2,2 invece di x1,4. Le due note restano uguali. In media il Corno ora fa danni in linea con le altre armi, in più il buff per tutta la squadra |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

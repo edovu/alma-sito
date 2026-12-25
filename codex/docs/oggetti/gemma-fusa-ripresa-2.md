@@ -1,6 +1,6 @@
 # Gemma fusa Ripresa 2
 
-Gemma fusa (dalla 0.12): [Ripresa](../abilita/ripresa.md) +2.
+Gemma fusa: [Ripresa](../abilita/ripresa.md) +2.
 
 ## Dove si ottiene
 

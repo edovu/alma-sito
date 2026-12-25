@@ -1,6 +1,6 @@
 # Gemma fusa Opportunista 2 · Incessante 2
 
-Gemma fusa (dalla 0.12): [Opportunista](../abilita/opportunista.md) +2, [Incessante](../abilita/incessante.md) +2.
+Gemma fusa: [Opportunista](../abilita/opportunista.md) +2, [Incessante](../abilita/incessante.md) +2.
 
 ## Dove si ottiene
 

@@ -23,7 +23,7 @@ Giro di **3 colpi**: due caricano le fiale, il terzo è la **scarica elementale*
 | 1, 2 | ×1,4 | fiala caricata: difesa +10% |
 | 3 – scarica | ×2,8 | |
 
-- **Critico sulla scarica**: l'arma si **trasforma** per 3 colpi: i primi 2 ×1,4 **+10%**, il 3° è il **colpo finale dell'ascia** (×3). Poi si riparte dal colpo 1 (dalla 0.12).
+- **Critico sulla scarica**: l'arma si **trasforma** per 3 colpi: i primi 2 ×1,4 **+10%**, il 3° è il **colpo finale dell'ascia** (×3). Poi si riparte dal colpo 1.
 - [Carica su](../abilita/carica-su.md) ×1,1 sui colpi dell'ascia (non sulla scarica); [Cartucciera](../abilita/cartucciera.md) +0,25/+0,5 alla scarica e al colpo finale.
 
 ## Armi
@@ -237,5 +237,16 @@ Dal livello 400. Valgono **solo con un'arma Lama caricata**; le Maestro si crean
 | [Gemma Maestro della Lama caricata IV](../oggetti/gemma-maestro-della-lama-caricata-iv.md) | [Allenato](../abilita/allenato.md) +2, [Recupero](../abilita/recupero.md) +3 | [Gemma Allenato II](../oggetti/gemma-allenato-ii.md) ×10<br>[Gemma Recupero III](../oggetti/gemma-recupero-iii.md) ×10 | 33.333.333 |
 | [Gemma Maestro della Lama caricata V](../oggetti/gemma-maestro-della-lama-caricata-v.md) | [Guardia](../abilita/guardia.md) +3, [Scherma](../abilita/scherma.md) +3 | [Gemma Scherma III](../oggetti/gemma-scherma-iii.md) ×10<br>[Gemma Guardia III](../oggetti/gemma-guardia-iii.md) ×10 | 33.333.333 |
 | [Gemma Dio della Lama caricata](../oggetti/gemma-dio-della-lama-caricata.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Allenato](../abilita/allenato.md) +2, [Scherma](../abilita/scherma.md) +3, [Recupero](../abilita/recupero.md) +3, [Guardia](../abilita/guardia.md) +3, [Adrenalina](../abilita/adrenalina.md) +3 | [Gemma Maestro della Lama caricata I](../oggetti/gemma-maestro-della-lama-caricata-i.md) ×1<br>[Gemma Maestro della Lama caricata II](../oggetti/gemma-maestro-della-lama-caricata-ii.md) ×1<br>[Gemma Maestro della Lama caricata III](../oggetti/gemma-maestro-della-lama-caricata-iii.md) ×1<br>[Gemma Maestro della Lama caricata IV](../oggetti/gemma-maestro-della-lama-caricata-iv.md) ×1<br>[Gemma Maestro della Lama caricata V](../oggetti/gemma-maestro-della-lama-caricata-v.md) ×1 | 166.666.665 |
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.1 | **Lama caricata**: x1,4 (era 1,3), scarica x2,8 (era 2,6) |
+| 0.12 | Nuovi cicli d'attacco per **Corno**, **Lancia**, **Spada Lunga**, **Falcione**, **Lama caricata**, **Lancia-fucile**, **Balestra pesante**, **Arco** e **Tonfa** |
+| 0.10.4 | **Armi da taglio** (Spadone, Spada e scudo, Doppie lame, Lancia, Spada lunga, Lama caricata, Spadascia, Lancia-fucile, Tonfa): ogni attacco ha il 10% di recidere una parte del mostro. Allo scalco tutti quelli che l'hanno colpito ricevono 2 materiali in più, estratti con le normali regole del bottino |
+| 0.10.3 | Le mosse speciali delle armi ora compaiono nel messaggio della caccia accanto al danno, visibili a tutti: note e recital del Corno, estratti del Falcione, proiettili della Balestra leggera (con lo stato applicato), cariche dello Spadone, colpi delle Doppie lame, spari ed esplosivo della Lancia-fucile, scariche della Lama caricata, trasformazione della Spadascia, esplosione del ryuki dei Tonfa, colpo potenziato della Balestra pesante, spirito della Spada lunga, oli di Spada e scudo e Tutto per tutto |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

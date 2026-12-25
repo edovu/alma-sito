@@ -1,6 +1,6 @@
 # Gemma fusa Bonus critico 2 · Ripresa 1
 
-Gemma fusa (dalla 0.12): [Bonus critico](../abilita/bonus-critico.md) +2, [Ripresa](../abilita/ripresa.md) +1.
+Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +2, [Ripresa](../abilita/ripresa.md) +1.
 
 ## Dove si ottiene
 

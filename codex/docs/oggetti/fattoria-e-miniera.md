@@ -54,4 +54,14 @@ La [Fattoria](../villaggio/fattoria.md) e la [Miniera](../villaggio/miniera.md) 
 | [Cristallo dell'aurora](cristallo-dell-aurora.md) | 440 |
 | [Cristallo eterno](cristallo-eterno.md) | 490 |
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.11.8 | Ogni oggetto di Fattoria e Miniera arriva in quantità **livello +3 / +4** (prima +1 / +2) |
+| 0.11.8 | Fattoria e Miniera consegnano anche **1-2 gioielli**: suiko dal livello **2**, akito **4**, lucedisol **6**, scorrisangue **8**, lapislazuli **10** |
+| 0.10.7 | Quando sali di livello vedi cosa ti dà: attacco, vita e stamina nuovi, e cosa si sblocca (luoghi delle spedizioni, oggetti del Market, oggetti di Fattoria e Miniera, amuleti e gemme del Fabbro, bonus delle spedizioni ogni 50 livelli e dello scalco ogni 100) |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

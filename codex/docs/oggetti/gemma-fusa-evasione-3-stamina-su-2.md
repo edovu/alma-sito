@@ -1,6 +1,6 @@
 # Gemma fusa Evasione 3 · Stamina su 2
 
-Gemma fusa (dalla 0.12): [Evasione](../abilita/evasione.md) +3, [Stamina su](../abilita/stamina-su.md) +2.
+Gemma fusa: [Evasione](../abilita/evasione.md) +3, [Stamina su](../abilita/stamina-su.md) +2.
 
 ## Dove si ottiene
 

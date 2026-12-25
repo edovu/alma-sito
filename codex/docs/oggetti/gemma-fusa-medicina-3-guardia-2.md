@@ -1,6 +1,6 @@
 # Gemma fusa Medicina 3 · Guardia 2
 
-Gemma fusa (dalla 0.12): [Medicina](../abilita/medicina.md) +3, [Guardia](../abilita/guardia.md) +2.
+Gemma fusa: [Medicina](../abilita/medicina.md) +3, [Guardia](../abilita/guardia.md) +2.
 
 ## Dove si ottiene
 

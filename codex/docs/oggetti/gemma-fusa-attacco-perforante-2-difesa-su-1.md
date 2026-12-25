@@ -1,6 +1,6 @@
 # Gemma fusa Attacco perforante 2 · Difesa su 1
 
-Gemma fusa (dalla 0.12): [Attacco perforante](../abilita/attacco-perforante.md) +2, [Difesa su](../abilita/difesa-su.md) +1.
+Gemma fusa: [Attacco perforante](../abilita/attacco-perforante.md) +2, [Difesa su](../abilita/difesa-su.md) +1.
 
 ## Dove si ottiene
 

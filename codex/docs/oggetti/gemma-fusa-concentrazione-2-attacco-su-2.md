@@ -1,6 +1,6 @@
 # Gemma fusa Concentrazione 2 · Attacco su 2
 
-Gemma fusa (dalla 0.12): [Concentrazione](../abilita/concentrazione.md) +2, [Attacco su](../abilita/attacco-su.md) +2.
+Gemma fusa: [Concentrazione](../abilita/concentrazione.md) +2, [Attacco su](../abilita/attacco-su.md) +2.
 
 ## Dove si ottiene
 

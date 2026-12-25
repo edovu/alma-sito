@@ -1,6 +1,6 @@
 # Gemma fusa Evasione 2 · Attacco veleno 1
 
-Gemma fusa (dalla 0.12): [Evasione](../abilita/evasione.md) +2, [Attacco veleno](../abilita/attacco-veleno.md) +1.
+Gemma fusa: [Evasione](../abilita/evasione.md) +2, [Attacco veleno](../abilita/attacco-veleno.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma fusa Fortezza 3 · Evasione 2
 
-Gemma fusa (dalla 0.12): [Fortezza](../abilita/fortezza.md) +3, [Evasione](../abilita/evasione.md) +2.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Evasione](../abilita/evasione.md) +2.
 
 ## Dove si ottiene
 

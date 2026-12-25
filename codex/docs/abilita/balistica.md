@@ -53,4 +53,14 @@
 - [Come funzionano i punti abilità](../armature/index.md)
 - [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.7 | **Balistica** la sposta in avanti: livello 1 **20/30/40%**, livello 2 **30/40/50%** |
+| 0.12.5 | **Balistica** non alza più il massimo del colpo potenziato (resta x1,5) ma la probabilità: **50%** con Balistica 1, **60%** con Balistica 2 |
+| 0.12.5 | Con **Tutto per tutto** il colpo potenziato c'è solo con **Balistica** |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

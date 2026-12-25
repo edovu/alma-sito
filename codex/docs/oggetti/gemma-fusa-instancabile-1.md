@@ -1,6 +1,6 @@
 # Gemma fusa Instancabile 1
 
-Gemma fusa (dalla 0.12): [Instancabile](../abilita/instancabile.md) +1.
+Gemma fusa: [Instancabile](../abilita/instancabile.md) +1.
 
 ## Dove si ottiene
 

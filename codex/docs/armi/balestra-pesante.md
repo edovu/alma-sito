@@ -16,9 +16,9 @@ Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-d
 
 ## Combo
 
-Ogni colpo vale **×1,2** (dalla 0.12.6; nella 0.12.5 ×1,3, nella 0.12.1 ×1,5, prima ×1,15); giro di **3 colpi**.
+Ogni colpo vale **×1,2**; giro di **3 colpi**.
 
-- **Colpo potenziato**: da ×1,1 a ×1,5 in più (a caso). Dalla 0.12.7 non c'è più un colpo potenziato garantito: ogni colpo del giro tira, e la probabilità sale lungo il giro (anche dopo un colpo potenziato riuscito):
+- **Colpo potenziato**: da ×1,1 a ×1,5 in più (a caso). Ogni colpo del giro tira, e la probabilità sale lungo il giro (anche dopo un colpo potenziato riuscito):
 
 | [Balistica](../abilita/balistica.md) | 1° colpo | 2° colpo | 3° colpo | Colpi potenziati per giro, in media |
 |---|---|---|---|---|
@@ -26,10 +26,9 @@ Ogni colpo vale **×1,2** (dalla 0.12.6; nella 0.12.5 ×1,3, nella 0.12.1 ×1,5,
 | livello 1 | 20% | 30% | 40% | 0,9 |
 | livello 2 | 30% | 40% | 50% | 1,2 |
 
-- Dalla 0.12.6 il colpo potenziato non applica più il sanguinamento.
 - **Critico**: della difesa del mostro conta solo il **60%**.
-- [Artiglieria](../abilita/artiglieria.md) e [Cartucciera](../abilita/cartucciera.md) aumentano il danno; dalla 0.12.6 [Carica su](../abilita/carica-su.md) non vale più sulla Balestra pesante. [Sovraccarico](../abilita/sovraccarico.md) dà Balistica 1 (livello 1) o 2 (livelli 2-3).
-- Con [Tutto per tutto](../abilita/tutto-per-tutto.md) il colpo potenziato può uscire anche senza Balistica (dalla 0.12.7).
+- [Artiglieria](../abilita/artiglieria.md) e [Cartucciera](../abilita/cartucciera.md) aumentano il danno; [Carica su](../abilita/carica-su.md) non vale sulla Balestra pesante. [Sovraccarico](../abilita/sovraccarico.md) dà Balistica 1 (livello 1) o 2 (livelli 2-3).
+- Con [Tutto per tutto](../abilita/tutto-per-tutto.md) il colpo potenziato può uscire anche senza Balistica.
 
 ## Armi
 
@@ -242,5 +241,30 @@ Dal livello 400. Valgono **solo con un'arma Balestra pesante**; le Maestro si cr
 | [Gemma Maestro della Balestra pesante IV](../oggetti/gemma-maestro-della-balestra-pesante-iv.md) | [Oscurità](../abilita/oscurita.md) +2, [Recupero](../abilita/recupero.md) +3 | [Gemma Oscurità II](../oggetti/gemma-oscurita-ii.md) ×10<br>[Gemma Recupero III](../oggetti/gemma-recupero-iii.md) ×10 | 33.333.333 |
 | [Gemma Maestro della Balestra pesante V](../oggetti/gemma-maestro-della-balestra-pesante-v.md) | [Sovraccarico](../abilita/sovraccarico.md) +3, [Scherma](../abilita/scherma.md) +3 | [Gemma Scherma III](../oggetti/gemma-scherma-iii.md) ×10<br>[Gemma Sovraccarico III](../oggetti/gemma-sovraccarico-iii.md) ×10 | 33.333.333 |
 | [Gemma Dio della Balestra pesante](../oggetti/gemma-dio-della-balestra-pesante.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Oscurità](../abilita/oscurita.md) +2, [Scherma](../abilita/scherma.md) +3, [Sovraccarico](../abilita/sovraccarico.md) +3, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3 | [Gemma Maestro della Balestra pesante I](../oggetti/gemma-maestro-della-balestra-pesante-i.md) ×1<br>[Gemma Maestro della Balestra pesante II](../oggetti/gemma-maestro-della-balestra-pesante-ii.md) ×1<br>[Gemma Maestro della Balestra pesante III](../oggetti/gemma-maestro-della-balestra-pesante-iii.md) ×1<br>[Gemma Maestro della Balestra pesante IV](../oggetti/gemma-maestro-della-balestra-pesante-iv.md) ×1<br>[Gemma Maestro della Balestra pesante V](../oggetti/gemma-maestro-della-balestra-pesante-v.md) ×1 | 166.666.665 |
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.7 | Niente più colpo potenziato **garantito** ogni 3 colpi |
+| 0.12.7 | Nel ciclo di 3 colpi la probabilità di colpo potenziato sale: **10%**, **20%**, **30%** (anche dopo un colpo potenziato riuscito) |
+| 0.12.7 | **Balistica** la sposta in avanti: livello 1 **20/30/40%**, livello 2 **30/40/50%** |
+| 0.12.7 | Il colpo potenziato ora può uscire anche con **Tutto per tutto**, pure senza Balistica |
+| 0.12.6 | Danno base x**1,2** (era 1,3) |
+| 0.12.6 | **Carica su** non vale più sulla Balestra pesante |
+| 0.12.6 | Il colpo potenziato **non applica più sanguinamento** |
+| 0.12.5 | Danno base x**1,3** (era 1,5) |
+| 0.12.5 | Resta il **colpo potenziato** garantito ogni 3 colpi (x1,1 – 1,5 e 3 stack di sanguinamento); ora anche gli **altri 2 colpi** del ciclo possono essere potenziati: **33%** |
+| 0.12.5 | **Balistica** non alza più il massimo del colpo potenziato (resta x1,5) ma la probabilità: **50%** con Balistica 1, **60%** con Balistica 2 |
+| 0.12.5 | Con **Tutto per tutto** il colpo potenziato c'è solo con **Balistica** |
+| 0.12.5 | **Artiglieria**: Balestra pesante x**1,1 / 1,15 / 1,25** (era 1,2 / 1,4 / 1,7); spari della Lancia-fucile x**1,2 / 1,3 / 1,5** (era 1,2 / 1,4 / 1,7) |
+| 0.12.1 | **Balestra pesante**: x1,5 (era 1,15) |
+| 0.12 | Nuovi cicli d'attacco per **Corno**, **Lancia**, **Spada Lunga**, **Falcione**, **Lama caricata**, **Lancia-fucile**, **Balestra pesante**, **Arco** e **Tonfa** |
+| 0.10.7 | Prima chi infliggeva più danni prendeva più esperienza: per esempio la Lancia col primo colpo (+30% e difesa quasi tutta ignorata) o la Balestra pesante |
+| 0.10.4 | **Balestra pesante**: +4% di danno per ogni minuto di caccia (prima +5%), fino a 10 minuti: al massimo x1,55 invece di x1,65 |
+| 0.10.3 | Tutto per tutto (3 livelli): l'attacco consuma tutta la stamina rimasta in un solo colpo, che fa danno x stamina consumata (x0,9 / x1 / x1,1 per stamina). Valgono tutte le abilità ma conta solo il primo colpo dell'arma (niente catene delle Doppie lame, spari della Lancia-fucile o colpo doppio della Balestra pesante), niente Colpo doppio e Instancabile. Si somma all'Essenza del Teostra, che si attiva sempre |
+| 0.10.3 | Le mosse speciali delle armi ora compaiono nel messaggio della caccia accanto al danno, visibili a tutti: note e recital del Corno, estratti del Falcione, proiettili della Balestra leggera (con lo stato applicato), cariche dello Spadone, colpi delle Doppie lame, spari ed esplosivo della Lancia-fucile, scariche della Lama caricata, trasformazione della Spadascia, esplosione del ryuki dei Tonfa, colpo potenziato della Balestra pesante, spirito della Spada lunga, oli di Spada e scudo e Tutto per tutto |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,6 +1,6 @@
 # Gemma fusa Opportunista 3 · Instancabile 2
 
-Gemma fusa (dalla 0.12): [Opportunista](../abilita/opportunista.md) +3, [Instancabile](../abilita/instancabile.md) +2.
+Gemma fusa: [Opportunista](../abilita/opportunista.md) +3, [Instancabile](../abilita/instancabile.md) +2.
 
 ## Dove si ottiene
 

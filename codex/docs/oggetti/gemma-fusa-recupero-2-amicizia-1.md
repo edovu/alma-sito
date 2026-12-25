@@ -1,6 +1,6 @@
 # Gemma fusa Recupero 2 · Amicizia 1
 
-Gemma fusa (dalla 0.12): [Recupero](../abilita/recupero.md) +2, [Amicizia](../abilita/amicizia.md) +1.
+Gemma fusa: [Recupero](../abilita/recupero.md) +2, [Amicizia](../abilita/amicizia.md) +1.
 
 ## Dove si ottiene
 

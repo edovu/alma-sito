@@ -1,6 +1,6 @@
 # Gemma fusa Medicina 2 · Anormalità 2
 
-Gemma fusa (dalla 0.12): [Medicina](../abilita/medicina.md) +2, [Anormalità](../abilita/anormalita.md) +2.
+Gemma fusa: [Medicina](../abilita/medicina.md) +2, [Anormalità](../abilita/anormalita.md) +2.
 
 ## Dove si ottiene
 

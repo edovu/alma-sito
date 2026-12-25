@@ -240,4 +240,13 @@ Dal livello 400. Valgono **solo con un'arma Martello**; le Maestro si creano con
 | [Gemma Maestro del Martello V](../oggetti/gemma-maestro-del-martello-v.md) | [Fomentare](../abilita/fomentare.md) +2, [Scherma](../abilita/scherma.md) +3 | [Gemma Scherma III](../oggetti/gemma-scherma-iii.md) ×10<br>[Gemma Fomentare II](../oggetti/gemma-fomentare-ii.md) ×10 | 33.333.333 |
 | [Gemma Dio del Martello](../oggetti/gemma-dio-del-martello.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Allenato](../abilita/allenato.md) +2, [Scherma](../abilita/scherma.md) +3, [Fomentare](../abilita/fomentare.md) +2, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3 | [Gemma Maestro del Martello I](../oggetti/gemma-maestro-del-martello-i.md) ×1<br>[Gemma Maestro del Martello II](../oggetti/gemma-maestro-del-martello-ii.md) ×1<br>[Gemma Maestro del Martello III](../oggetti/gemma-maestro-del-martello-iii.md) ×1<br>[Gemma Maestro del Martello IV](../oggetti/gemma-maestro-del-martello-iv.md) ×1<br>[Gemma Maestro del Martello V](../oggetti/gemma-maestro-del-martello-v.md) ×1 | 166.666.665 |
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.1 | **Martello**: x1,5 / 1,5 / 2 (era 1,4 / 1,4 / 2) |
+| 0.10.4 | **Martello**: il 3° colpo fa x2,4 (prima x2,0) |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

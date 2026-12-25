@@ -1,6 +1,6 @@
 # Gemma fusa Recupero 3 · Stamina su 2
 
-Gemma fusa (dalla 0.12): [Recupero](../abilita/recupero.md) +3, [Stamina su](../abilita/stamina-su.md) +2.
+Gemma fusa: [Recupero](../abilita/recupero.md) +3, [Stamina su](../abilita/stamina-su.md) +2.
 
 ## Dove si ottiene
 

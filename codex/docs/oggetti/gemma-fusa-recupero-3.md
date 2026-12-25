@@ -1,6 +1,6 @@
 # Gemma fusa Recupero 3
 
-Gemma fusa (dalla 0.12): [Recupero](../abilita/recupero.md) +3.
+Gemma fusa: [Recupero](../abilita/recupero.md) +3.
 
 ## Dove si ottiene
 

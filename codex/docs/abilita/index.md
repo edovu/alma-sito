@@ -29,13 +29,13 @@ Ci sono **93 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 | [Balistica](balistica.md) | Arma | Balestra pesante: il colpo potenziato è più probabile, +10% per livello su ogni colpo del giro (livello 1: 20/30/40%, livello 2: 30/40/50%; senza 10/20/30%); Arco: danni +5%·1/2 | max 2; solo Balestra pesante, Arco | [Gemma Balistica](../oggetti/gemma-balistica-i.md) |
 | [Benedizione](benedizione.md) | Raccolta | la scelta del materiale dei mostri è Lucky (tende verso il raro) | max 1 | [Gemma Benedizione](../oggetti/gemma-benedizione-i.md) |
 | [Bonus critico](bonus-critico.md) | Critico | moltiplicatore critico +0,05/0,1/0,2 | max 3 | [Gemma Bonus critico](../oggetti/gemma-bonus-critico-i.md) |
-| [Carica su](carica-su.md) | Arma | Spadone e Martello: cariche/colpi ×1,1; Lama caricata: colpi d'ascia ×1,1 (0.12); Spadascia: trasformazione +0,2 | max 1; solo Spadone, Martello, Lama caricata, Spadascia | [Gemma Carica su](../oggetti/gemma-carica-su-i.md) |
+| [Carica su](carica-su.md) | Arma | Spadone e Martello: cariche/colpi ×1,1; Lama caricata: colpi d'ascia ×1,1; Spadascia: trasformazione +0,2 | max 1; solo Spadone, Martello, Lama caricata, Spadascia | [Gemma Carica su](../oggetti/gemma-carica-su-i.md) |
 | [Cartucciera](cartucciera.md) | Arma | Lama caricata: scarica +0,25·1/2; Lancia-fucile: probabilità di sparo +10·1/2%; Balestra leggera: probabilità del proiettile +10·1/2%; Balestra pesante e Arco: danni +10%·1/2 | max 2; solo Lama caricata, Lancia-fucile, Balestra pesante, Balestra leggera, Arco | [Gemma Cartucciera](../oggetti/gemma-cartucciera-i.md) |
 | [Colpo disarmato](colpo-disarmato.md) | Offensiva | da disarmato, danno arma ×1,25/1,45/1,85 | max 3; solo disarmato | [Gemma Colpo disarmato](../oggetti/gemma-colpo-disarmato-i.md) |
 | [Colpo doppio](colpo-doppio.md) | Statistica | 3/5/10% di probabilità di un secondo colpo che fa il 15% del danno inflitto al mostro, senza consumare altra stamina | max 3 | [Gemma Colpo doppio](../oggetti/gemma-colpo-doppio-i.md) |
 | [Colpo fortunato](colpo-fortunato.md) | Critico | il tiro del critico è Lucky | max 1 | [Gemma Colpo fortunato](../oggetti/gemma-colpo-fortunato-i.md) |
 | [Compensazione](compensazione.md) | Condizionale | danno base (attacco × arma, prima della difesa del mostro) ×1,6; i critici non fanno danni in più (moltiplicatore del critico sempre ×1) | max 1 | [Gemma Compensazione](../oggetti/gemma-compensazione-i.md) |
-| [Concentrazione](concentrazione.md) | Arma | Spadone e Martello: danni +5/15% (0.12; prima affinità); Duals: probabilità di concatenare un colpo +10/+20% | max 2; solo Spadone, Martello, Doppie lame | [Gemma Concentrazione](../oggetti/gemma-concentrazione-i.md) |
+| [Concentrazione](concentrazione.md) | Arma | Spadone e Martello: danni +5/15%; Duals: probabilità di concatenare un colpo +10/+20% | max 2; solo Spadone, Martello, Doppie lame | [Gemma Concentrazione](../oggetti/gemma-concentrazione-i.md) |
 | [Conversione critica](conversione-critica.md) | Critico | i critici restano normali (con gli effetti del critico delle armi); ogni punto di affinità oltre il 100% diventa danno base: ×(1 + (affinità − 100) / 100), es. 105% → ×1,05; sotto il 100% non fa nulla | max 1 | [Gemma Conversione critica](../oggetti/gemma-conversione-critica-i.md) |
 | [Difesa su](difesa-su.md) | Statistica | difesa +3/5/10/15/20% | max 5 | [Gemma Difesa su](../oggetti/gemma-difesa-su-i.md) |
 | [Evasione](evasione.md) | Statistica | 5/10/20% di probabilità di non perdere vita durante un attacco | max 3 | [Gemma Evasione](../oggetti/gemma-evasione-i.md) |
@@ -53,7 +53,7 @@ Ci sono **93 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tali
 | [Kickboxer](kickboxer.md) | Combinata | dà livelli di Attacco su, Colpo disarmato | max 2; solo disarmato | [Gemma Kickboxer](../oggetti/gemma-kickboxer-i.md) |
 | [Lampo](lampo.md) | Combinata | dà livelli di Bonus critico, Occhio critico | max 2 | [Gemma Lampo](../oggetti/gemma-lampo-i.md) |
 | [Lupo solitario](lupo-solitario.md) | Condizionale | attacco ×1,1/1,15/1,2/1,4/1,5 se si attacca per primi | max 3 (5 con [Essenza del Valstrax](essenza-del-valstrax.md)) | [Gemma Lupo solitario](../oggetti/gemma-lupo-solitario-i.md) |
-| [Maestro d'orchestra](maestro-d-orchestra.md) | Arma | Corno: +10 a ogni melodia del recital (0.12.1; 0.12 +5%, prima la raddoppiava): attacco +10% → +20%, due rosse +15% → +25%, recupero stamina 10% → 20% | max 1; solo Corno da caccia | [Gemma Maestro d'orchestra](../oggetti/gemma-maestro-d-orchestra-i.md) |
+| [Maestro d'orchestra](maestro-d-orchestra.md) | Arma | Corno: +10 a ogni melodia del recital: attacco +10% → +20%, due rosse +15% → +25%, recupero stamina 10% → 20% | max 1; solo Corno da caccia | [Gemma Maestro d'orchestra](../oggetti/gemma-maestro-d-orchestra-i.md) |
 | [Maestro del Ko](maestro-del-ko.md) | Arma | Martello: probabilità di KO +15% a ogni colpo; Corno: il recital manda il mostro KO | max 1; solo Martello, Corno da caccia | [Gemma Maestro del Ko](../oggetti/gemma-maestro-del-ko-i.md) |
 | [Maledizione](maledizione.md) | Negativa | il tiro del critico è Unlucky | max 1 | — |
 | [Medicina](medicina.md) | Status | danni ×1,04/1,08/1,15 nel colpo in cui infliggi uno status | max 3 | [Gemma Medicina](../oggetti/gemma-medicina-i.md) |
@@ -105,12 +105,28 @@ Le essenze sono abilità di set: si attivano indossando pezzi dello **stesso set
 | [Essenza del Rajang](essenza-del-rajang.md) | potenzia Furia: +1 livello (fino al 3°, anche senza Furia) e Attacco forte +0 / +1 / +2 (essenza al livello 1 / 2 / 3) | [Set Rajang](../armature/set-rajang.md), [Set Rajang furioso](../armature/set-rajang-furioso.md) | [Gemma Essenza del Rajang](../oggetti/gemma-essenza-del-rajang.md) |
 | [Essenza del Rathalos](essenza-del-rathalos.md) | attacco +5/10/17% | [Set Rathalos](../armature/set-rathalos.md), [Set Rathian dorata](../armature/set-rathian-dorata.md), [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | [Gemma Essenza del Rathalos](../oggetti/gemma-essenza-del-rathalos.md) |
 | [Essenza del Seregios](essenza-del-seregios.md) | potenzia Status up: +1 livello (2 pezzi) / +2 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2 | [Set Seregios](../armature/set-seregios.md) | [Gemma Essenza del Seregios](../oggetti/gemma-essenza-del-seregios.md) |
-| [Essenza del Teostra](essenza-del-teostra.md) | l'attacco che esaurisce la stamina (ultimo colpo) infligge ×1,5/1,7/2; con Tutto per tutto sullo stesso colpo i bonus si sommano (dalla 0.12.7) | [Set Teostra](../armature/set-teostra.md), [Set Lunastra](../armature/set-lunastra.md) | [Gemma Essenza del Teostra](../oggetti/gemma-essenza-del-teostra.md) |
+| [Essenza del Teostra](essenza-del-teostra.md) | l'attacco che esaurisce la stamina (ultimo colpo) infligge ×1,5/1,7/2; con Tutto per tutto sullo stesso colpo i bonus si sommano | [Set Teostra](../armature/set-teostra.md), [Set Lunastra](../armature/set-lunastra.md) | [Gemma Essenza del Teostra](../oggetti/gemma-essenza-del-teostra.md) |
 | [Essenza del Tigrex](essenza-del-tigrex.md) | potenzia Guardia: +1 livello (2 pezzi) / +1 (3 pezzi) / +2 (5 pezzi); con 5 pezzi anche Fortezza 2 | [Set Tigrex](../armature/set-tigrex.md) | [Gemma Essenza del Tigrex](../oggetti/gemma-essenza-del-tigrex.md) |
 | [Essenza del Valstrax](essenza-del-valstrax.md) | potenzia Lupo solitario: +1 livello (2 pezzi) / +1 (3 pezzi) / +2 (5 pezzi); con 3 e con 5 pezzi anche Pazienza | [Set Valstrax](../armature/set-valstrax.md) | [Gemma Essenza del Valstrax](../oggetti/gemma-essenza-del-valstrax.md) |
 | [Essenza dell'Alatreon](essenza-dell-alatreon.md) | potenzia Giocoliere: +1 livello (2 pezzi) / +1 (3 pezzi) / +2 (5 pezzi); con 3 e con 5 pezzi anche Allenato 2 | [Set Alatreon](../armature/set-alatreon.md) | [Gemma Essenza dell'Alatreon](../oggetti/gemma-essenza-dell-alatreon.md) |
 | [Essenza dello Zinogre](essenza-dello-zinogre.md) | potenzia Incessante: +1 livello (2 pezzi) / +2 (3 pezzi) / +2 (5 pezzi); con 5 pezzi anche Adrenalina 2 | [Set Zinogre](../armature/set-zinogre.md) | [Gemma Essenza dello Zinogre](../oggetti/gemma-essenza-dello-zinogre.md) |
 | [Fortuna](fortuna.md) | quantità di oggetti ottenuti +1/2 | [Set Fortuna](../armature/set-fortuna.md) | [Gemma Essenza Fortuna](../oggetti/gemma-essenza-fortuna.md) |
 | [Saggezza](saggezza.md) | xp +10/20/35% | [Set Saggezza](../armature/set-saggezza.md) | [Gemma Essenza Saggezza](../oggetti/gemma-essenza-saggezza.md) |
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.7 | Da soli funzionano come prima |
+| 0.12.7 | Al massimo **16 abilità** e **4 essenze** attive insieme: se ne hai di più restano attive quelle di livello più alto, le altre sono spente (nel Profilo, sotto "💤 Spente") |
+| 0.12.7 | Cambiando **armatura, gemme o talismano** durante una caccia, abilità e difesa nuove valgono dal colpo dopo (vita e stamina massime restano quelle di inizio caccia) |
+| 0.12 | **Veleno** 0,1% della vita per stack (max 5); **sanguinamento** 1% del colpo per stack (max 10) |
+| 0.12 | **Paralisi** +5 affinità; **fatica** 2 attacchi |
+| 0.12 | Essenze più ricche: Nargacuga, Tigrex, Valstrax, Alatreon, Zinogre |
+| 0.11 | Rivisti i valori di quasi tutte le abilità e le essenze |
+| 0.11 | **Affinità negativa**: può fare un **colpo debole** |
+| 0.10.3 | Ripresa (3 livelli): a ogni attacco 3% / 5% / 10% di recuperare 1 stamina (mai oltre il massimo, e mai oltre 20) |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

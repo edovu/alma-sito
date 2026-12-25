@@ -1,6 +1,6 @@
 # Gemma del gatto Razziatore
 
-Gemma del gatto (dalla 0.12): **1 punto** dell'abilità del Palico **Razziatore** (Box di gilda +150% di peso).
+Gemma del gatto: **1 punto** dell'abilità del Palico **Razziatore** (Box di gilda +150% di peso).
 
 ## Dove si ottiene
 

@@ -16,7 +16,7 @@ Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-d
 
 ## Combo
 
-Giro di **6 colpi**, ognuno ×1,3 (dalla 0.12.1; prima ×1,4), con il **ryuki**.
+Giro di **6 colpi**, ognuno ×1,3, con il **ryuki**.
 
 | Colpo | Effetto |
 |---|---|
@@ -237,5 +237,15 @@ Dal livello 400. Valgono **solo con un'arma Tonfa**; le Maestro si creano con 10
 | [Gemma Maestro delle Tonfa IV](../oggetti/gemma-maestro-delle-tonfa-iv.md) | [Oscurità](../abilita/oscurita.md) +2, [Recupero](../abilita/recupero.md) +3 | [Gemma Oscurità II](../oggetti/gemma-oscurita-ii.md) ×10<br>[Gemma Recupero III](../oggetti/gemma-recupero-iii.md) ×10 | 33.333.333 |
 | [Gemma Maestro delle Tonfa V](../oggetti/gemma-maestro-delle-tonfa-v.md) | [Anormalità](../abilita/anormalita.md) +3, [Scherma](../abilita/scherma.md) +3 | [Gemma Anormalità III](../oggetti/gemma-anormalita-iii.md) ×10<br>[Gemma Scherma III](../oggetti/gemma-scherma-iii.md) ×10 | 33.333.333 |
 | [Gemma Dio delle Tonfa](../oggetti/gemma-dio-delle-tonfa.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Anormalità](../abilita/anormalita.md) +3, [Oscurità](../abilita/oscurita.md) +2, [Scherma](../abilita/scherma.md) +3, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3 | [Gemma Maestro delle Tonfa I](../oggetti/gemma-maestro-delle-tonfa-i.md) ×1<br>[Gemma Maestro delle Tonfa II](../oggetti/gemma-maestro-delle-tonfa-ii.md) ×1<br>[Gemma Maestro delle Tonfa III](../oggetti/gemma-maestro-delle-tonfa-iii.md) ×1<br>[Gemma Maestro delle Tonfa IV](../oggetti/gemma-maestro-delle-tonfa-iv.md) ×1<br>[Gemma Maestro delle Tonfa V](../oggetti/gemma-maestro-delle-tonfa-v.md) ×1 | 166.666.665 |
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.1 | **Tonfa**: x1,3 (era 1,4) · **Falcione**: x1,5 (era 1,6) |
+| 0.12 | Nuovi cicli d'attacco per **Corno**, **Lancia**, **Spada Lunga**, **Falcione**, **Lama caricata**, **Lancia-fucile**, **Balestra pesante**, **Arco** e **Tonfa** |
+| 0.11.4 | **Tonfa**: ×1,40 (prima 1,45); esplosione del ryuki +75% (prima +100%) |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,6 +1,6 @@
 # Gemma fusa Occhio critico 3 · Stamina su 2
 
-Gemma fusa (dalla 0.12): [Occhio critico](../abilita/occhio-critico.md) +3, [Stamina su](../abilita/stamina-su.md) +2.
+Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +3, [Stamina su](../abilita/stamina-su.md) +2.
 
 ## Dove si ottiene
 

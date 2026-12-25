@@ -1,6 +1,6 @@
 # Gemma fusa Cartucciera 2 · Vita su 2
 
-Gemma fusa (dalla 0.12): [Cartucciera](../abilita/cartucciera.md) +2, [Vita su](../abilita/vita-su.md) +2.
+Gemma fusa: [Cartucciera](../abilita/cartucciera.md) +2, [Vita su](../abilita/vita-su.md) +2.
 
 ## Dove si ottiene
 

@@ -5,10 +5,10 @@ Ogni cacciatore sale di livello, crea armi e armature, manda il suo Palico in sp
 
 ## La Bacheca della Gilda
 
-Ci sono due bacheche fisse, con bottoni che aprono gli stessi menu dei [comandi](02-comandi.md) (dalla 0.12 divise così):
+Ci sono due bacheche fisse, con bottoni che aprono gli stessi menu dei [comandi](02-comandi.md):
 
 - nel canale della caccia, la **Bacheca della Gilda**: 🧰 **Set**, **Spedizione**, **Posta una missione** e 🎁 **Box di gilda**, le cose che servono durante la caccia;
-- nel canale **alma-village**: **Fabbro**, **Market**, **Spedizione**, 🎁 **Box di gilda**, 📋 **Codice build**, 🧰 **Set**, **Villaggio**, **Profilo**, **Miaosmith** (l'equipaggiamento del Palico, vedi [Spedizioni](../spedizioni/index.md#miaosmith)), **Gruppo** (i [Gruppi di Caccia](06-gruppi-di-caccia.md)) e, dalla 0.12.1, **Manichino**. Lì ci sono anche i **raid** e una copia della Cassetta delle lettere; il canale non viene mai ripulito.
+- nel canale **alma-village**: **Fabbro**, **Market**, **Spedizione**, 🎁 **Box di gilda**, 📋 **Codice build**, 🧰 **Set**, **Villaggio**, **Profilo**, **Miaosmith** (l'equipaggiamento del Palico, vedi [Spedizioni](../spedizioni/index.md#miaosmith)), **Gruppo** (i [Gruppi di Caccia](06-gruppi-di-caccia.md)) e **Manichino**. Lì ci sono anche i **raid** e una copia della Cassetta delle lettere; il canale non viene mai ripulito.
 
 - **Codice build**: incolla il codice **FG1** di una build fatta nella [Forgia di Gemma](/forgia/) (o usa `/build`). Per ogni pezzo Alma te lo fa indossare se lo hai; se no lo **migliora** dall'oggetto precedente che possiedi o lo **crea** al Fabbro se è un oggetto base (gemme comprese). I talismani casuali devono essere già tuoi. Se anche una sola cosa non si può avere, **non cambia niente**. Un pezzo vuoto nel codice lascia quello che indossi; il livello del codice non conta.
 - **Set**: salva l'equipaggiamento che indossi in uno di **10 set** e richiamalo quando vuoi (anche con `/set`). Caricando un set, un pezzo che non hai più resta quello che indossi.
@@ -17,7 +17,7 @@ Sotto la bacheca c'è la **Cassetta delle lettere**: elenca chi ha il Palico tor
 
 Tutti i menu funzionano allo stesso modo: scegli da una tendina, si apre la scheda dell'oggetto con i bottoni d'azione e l'esito compare nella scheda.
 In basso ci sono sempre **Indietro**, **Avanti**, **Annulla** e **Chiudi**.
-Le risposte del bot sono visibili **solo a te** e si cancellano da sole: dopo **90 secondi** nel canale della caccia (dalla 0.12; prima 30), dopo **10 minuti** in alma-village.
+Le risposte del bot sono visibili **solo a te** e si cancellano da sole: dopo **90 secondi** nel canale della caccia, dopo **10 minuti** in alma-village.
 
 ## La caccia
 
@@ -31,7 +31,7 @@ Le risposte del bot sono visibili **solo a te** e si cancellano da sole: dopo **
 
 ### Stamina e vita
 
-- Ogni attacco costa **1 stamina**, più 1 al primo attacco dopo aver cambiato arma. La stamina massima è **3 al livello 1**, **+1 ai livelli 31, 61 e 91** (quindi 6 dal livello 91; dalla 0.12, prima arrivava a 20), più l'abilità [Stamina su](../abilita/stamina-su.md). Dalla 0.12 la vita dei mostri è stata ricalcolata per la nuova stamina.
+- Ogni attacco costa **1 stamina**, più 1 al primo attacco dopo aver cambiato arma. La stamina massima è **3 al livello 1**, **+1 ai livelli 31, 61 e 91** (quindi 6 dal livello 91), più l'abilità [Stamina su](../abilita/stamina-su.md). La vita dei mostri è stata ricalcolata per la nuova stamina.
 - La vita è **100 + 20 per livello** (più [Vita su](../abilita/vita-su.md)).
 - Dopo ogni tuo attacco il mostro **contrattacca**: il danno è il suo attacco meno la tua difesa (la somma dei pezzi d'armatura). Se all'inizio del tuo attacco il mostro è in KO, paralizzato o addormentato, non contrattacca. A 0 vita sei fuori fino al prossimo mostro.
 - Vita e stamina tornano piene a ogni nuovo mostro.
@@ -39,7 +39,7 @@ Le risposte del bot sono visibili **solo a te** e si cancellano da sole: dopo **
 ### Tempo e fuga
 
 - Il mostro resta **20 minuti**, poi scappa: il messaggio mostra il conto alla rovescia. KO e stati possono allungare il tempo.
-- Se scappa, la caccia **torna indietro di qualche mostro**: da **25 a 35** posizioni (dalla 0.12; prima 15-25), qualunque sia il mostro. Sotto il mostro 1 si torna al ciclo precedente.
+- Se scappa, la caccia **torna indietro di qualche mostro**: da **25 a 35** posizioni, qualunque sia il mostro. Sotto il mostro 1 si torna al ciclo precedente.
 - **Mostro stanco:** dopo qualche fuga di fila il mostro non scappa più e resta finché non viene ucciso. Le fughe consentite sono 2 dalle 7 alle 23, 1 dalle 23 alle 3, nessuna dalle 3 alle 7. Alle 7 del mattino il suo timer riparte: da lì può scappare anche se nessuno lo attacca.
 - **Inizio del mese:** il primo giorno di ogni mese, il primo mostro che compare riporta la caccia al **ciclo 1, mostro 1**. Il record della Gilda resta.
 
@@ -53,11 +53,11 @@ Quando il mostro muore, chi l'ha colpito riceve:
 
 Esperienza, zenny e materiali arrivano a ognuno in un **messaggio privato**, con l'esperienza **davvero ottenuta** (dopo i limiti di livello). Se non arriva, premi 🎁 **Le mie ricompense** sotto il messaggio della vittoria.
 
-A volte esce anche il **ticket mostri** del suo grado (5%: per esempio il Ticket mostri 41-60 dai mostri 41-60) o un **ticket sfida** (**25%** da ogni mostro della caccia, dalla 0.12). Se qualcuno ha rotto una [parte del mostro](03-stati-e-danni.md#parti-del-mostro), ci sono materiali o esperienza e zenny in più. Dopo circa 45 secondi compare il mostro successivo.
+A volte esce anche il **ticket mostri** del suo grado (5%: per esempio il Ticket mostri 41-60 dai mostri 41-60) o un **ticket sfida** (**25%** da ogni mostro della caccia). Se qualcuno ha rotto una [parte del mostro](03-stati-e-danni.md#parti-del-mostro), ci sono materiali o esperienza e zenny in più. Dopo circa 45 secondi compare il mostro successivo.
 
-Dalla 0.12 ogni ciclo ha un **nome**: 1 Missioni del villaggio, 2 Gilda basso grado, 3 Missioni del Capovillaggio, 4 Gilda alto grado, 5 Gilda grado maestro, 6 Hardcore, 7 Apex, 8 Extreme, 9 Zenith, 10 Musou. Dal ciclo 6 il nome compare anche davanti al mostro (per esempio *Hardcore Rathian*).
+Ogni ciclo ha un **nome**: 1 Missioni del villaggio, 2 Gilda basso grado, 3 Missioni del Capovillaggio, 4 Gilda alto grado, 5 Gilda grado maestro, 6 Hardcore, 7 Apex, 8 Extreme, 9 Zenith, 10 Musou. Dal ciclo 6 il nome compare anche davanti al mostro (per esempio *Hardcore Rathian*).
 
-Un colpo che farebbe meno dell'1% della vita del mostro fa comunque almeno lo **0,7%** (dalla 0.12).
+Un colpo che farebbe meno dell'1% della vita del mostro fa comunque almeno lo **0,7%**.
 
 ### Le armi
 
@@ -92,14 +92,14 @@ Dal bottone 🎟️ **Posta una missione** della Bacheca: scegli il ticket, poi 
 - Non sposta mai la caccia della Gilda.
 - Quando viene sconfitto o scappa, dopo **5 minuti** i suoi messaggi spariscono dal canale (il mostro, la sconfitta o fuga, i materiali, la chiamata a raccolta), così non coprono la caccia della Gilda.
 - Il ciclo si sceglie da 1 fino al record della Gilda per quel mostro: su un mostro mai raggiunto non si posta una missione. Per esempio, con il record al mostro 10 del ciclo 2, il mostro 10 si sceglie fino al ciclo 2 e il mostro 11 solo al ciclo 1.
-- Una missione alla volta; ogni giocatore può postarne **una ogni 10 minuti** (dalla 0.11.6; prima una ogni ora).
+- Una missione alla volta; ogni giocatore può postarne **una ogni 10 minuti**.
 
-I ticket mostri si ottengono uccidendo i mostri della caccia (10%), aprendo i [Box di gilda](../spedizioni/index.md#box-di-gilda), che danno 2 ticket del loro grado (il leggendario 3), o al [Market](../mercato/index.md#ticket-mostri). I **vecchi ticket di un solo mostro** (fino alla 0.10.7) servono ancora per una missione su quel mostro, ma non si trovano più: al 🛒 Market il bottone 🔄 **Converti ticket** li cambia gratis, uno per uno, nel ticket del loro grado (Teostra, il mostro 55, diventa un Ticket mostri 41-60). Nello stesso pannello **Posta una missione** c'è il bottone 🎁 **Apri box** (col numero di box che hai), dove scegli il box, vedi cosa contiene e la probabilità di un talismano, e lo apri.
+I ticket mostri si ottengono uccidendo i mostri della caccia (10%), aprendo i [Box di gilda](../spedizioni/index.md#box-di-gilda), che danno 2 ticket del loro grado (il leggendario 3), o al [Market](../mercato/index.md#ticket-mostri). I **vecchi ticket di un solo mostro** servono ancora per una missione su quel mostro, ma non si trovano più: al 🛒 Market il bottone 🔄 **Converti ticket** li cambia gratis, uno per uno, nel ticket del loro grado (Teostra, il mostro 55, diventa un Ticket mostri 41-60). Nello stesso pannello **Posta una missione** c'è il bottone 🎁 **Apri box** (col numero di box che hai), dove scegli il box, vedi cosa contiene e la probabilità di un talismano, e lo apri.
 
 ## Il sacco abbandonato
 
 Ogni tanto (mai da mezzanotte alle 9) compare un **sacco** con il disegno di un mostro. Il bottone **Sbircia!** si può usare una volta a testa, finché restano oggetti:
-dà zenny e oggetti (materiali, piante, minerali) e, dalla 0.12, il **15%** di un [Box di gilda](../spedizioni/index.md#box-di-gilda) e il **15%** di un **ticket sfida** adatti al tuo livello. Il sacco sparisce quando è vuoto o dopo qualche minuto.
+dà zenny e oggetti (materiali, piante, minerali) e il **15%** di un [Box di gilda](../spedizioni/index.md#box-di-gilda) e il **15%** di un **ticket sfida** adatti al tuo livello. Il sacco sparisce quando è vuoto o dopo qualche minuto.
 
 ## Le spedizioni
 

@@ -1,6 +1,6 @@
 # Gemma fusa Status up 2 · Spartito d'attacco 1
 
-Gemma fusa (dalla 0.12): [Status up](../abilita/status-up.md) +2, [Spartito d'attacco](../abilita/spartito-d-attacco.md) +1.
+Gemma fusa: [Status up](../abilita/status-up.md) +2, [Spartito d'attacco](../abilita/spartito-d-attacco.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma fusa Bonus critico 3 · Tenacia 1
 
-Gemma fusa (dalla 0.12): [Bonus critico](../abilita/bonus-critico.md) +3, [Tenacia](../abilita/tenacia.md) +1.
+Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +3, [Tenacia](../abilita/tenacia.md) +1.
 
 ## Dove si ottiene
 

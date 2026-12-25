@@ -1,6 +1,6 @@
 # Gemma fusa Punto debole 2 · Carica su 1
 
-Gemma fusa (dalla 0.12): [Punto debole](../abilita/punto-debole.md) +2, [Carica su](../abilita/carica-su.md) +1.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +2, [Carica su](../abilita/carica-su.md) +1.
 
 ## Dove si ottiene
 

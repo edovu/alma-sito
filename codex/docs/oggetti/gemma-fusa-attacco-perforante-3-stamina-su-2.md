@@ -1,6 +1,6 @@
 # Gemma fusa Attacco perforante 3 · Stamina su 2
 
-Gemma fusa (dalla 0.12): [Attacco perforante](../abilita/attacco-perforante.md) +3, [Stamina su](../abilita/stamina-su.md) +2.
+Gemma fusa: [Attacco perforante](../abilita/attacco-perforante.md) +3, [Stamina su](../abilita/stamina-su.md) +2.
 
 ## Dove si ottiene
 

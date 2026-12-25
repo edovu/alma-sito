@@ -25,4 +25,15 @@ Gli oggetti che può consegnare, con il livello del cacciatore da cui escono, so
 
 [Villaggio](index.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.11.8 | **Fattoria** e **Miniera** consegnano ogni **11 mostri meno il loro livello**: al livello 10 a **ogni caccia** |
+| 0.10.11 | **Miniera** e **Fattoria** danno **3 oggetti** diversi a consegna |
+| 0.10.8 | **Miniera** e **Fattoria** consegnano più spesso: la Fattoria ogni 15 mostri uccisi (prima 33), la Miniera ogni 25 (prima 50). Se cadono sullo stesso mostro arrivano insieme in un'unica consegna |
+| 0.10.7 | Quando **Miniera** o **Fattoria** consegnano i materiali, cosa ha ricevuto ognuno resta scritto nella **Cassetta delle lettere**, in alto nel canale, finché non arriva la consegna successiva (della Miniera o della Fattoria). Prima c'era solo un messaggio nel canale, senza dire cosa si era ricevuto |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

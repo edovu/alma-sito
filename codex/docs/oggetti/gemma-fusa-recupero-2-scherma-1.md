@@ -1,6 +1,6 @@
 # Gemma fusa Recupero 2 · Scherma 1
 
-Gemma fusa (dalla 0.12): [Recupero](../abilita/recupero.md) +2, [Scherma](../abilita/scherma.md) +1.
+Gemma fusa: [Recupero](../abilita/recupero.md) +2, [Scherma](../abilita/scherma.md) +1.
 
 ## Dove si ottiene
 

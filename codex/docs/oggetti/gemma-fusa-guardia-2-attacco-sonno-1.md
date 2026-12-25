@@ -1,6 +1,6 @@
 # Gemma fusa Guardia 2 · Attacco sonno 1
 
-Gemma fusa (dalla 0.12): [Guardia](../abilita/guardia.md) +2, [Attacco sonno](../abilita/attacco-sonno.md) +1.
+Gemma fusa: [Guardia](../abilita/guardia.md) +2, [Attacco sonno](../abilita/attacco-sonno.md) +1.
 
 ## Dove si ottiene
 

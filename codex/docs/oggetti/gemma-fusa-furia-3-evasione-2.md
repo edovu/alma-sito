@@ -1,6 +1,6 @@
 # Gemma fusa Furia 3 · Evasione 2
 
-Gemma fusa (dalla 0.12): [Furia](../abilita/furia.md) +3, [Evasione](../abilita/evasione.md) +2.
+Gemma fusa: [Furia](../abilita/furia.md) +3, [Evasione](../abilita/evasione.md) +2.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma fusa Attacco su 3
 
-Gemma fusa (dalla 0.12): [Attacco su](../abilita/attacco-su.md) +3.
+Gemma fusa: [Attacco su](../abilita/attacco-su.md) +3.
 
 ## Dove si ottiene
 

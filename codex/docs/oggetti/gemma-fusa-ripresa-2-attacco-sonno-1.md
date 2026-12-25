@@ -1,6 +1,6 @@
 # Gemma fusa Ripresa 2 · Attacco sonno 1
 
-Gemma fusa (dalla 0.12): [Ripresa](../abilita/ripresa.md) +2, [Attacco sonno](../abilita/attacco-sonno.md) +1.
+Gemma fusa: [Ripresa](../abilita/ripresa.md) +2, [Attacco sonno](../abilita/attacco-sonno.md) +1.
 
 ## Dove si ottiene
 

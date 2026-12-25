@@ -1,6 +1,6 @@
 # Gemma fusa Opportunista 2 · Indebolito 2
 
-Gemma fusa (dalla 0.12): [Opportunista](../abilita/opportunista.md) +2, [Indebolito](../abilita/indebolito.md) +2.
+Gemma fusa: [Opportunista](../abilita/opportunista.md) +2, [Indebolito](../abilita/indebolito.md) +2.
 
 ## Dove si ottiene
 

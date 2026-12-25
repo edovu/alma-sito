@@ -1,6 +1,6 @@
 # Gemma fusa Opportunista 2 · Kickboxer 2
 
-Gemma fusa (dalla 0.12): [Opportunista](../abilita/opportunista.md) +2, [Kickboxer](../abilita/kickboxer.md) +2.
+Gemma fusa: [Opportunista](../abilita/opportunista.md) +2, [Kickboxer](../abilita/kickboxer.md) +2.
 
 ## Dove si ottiene
 

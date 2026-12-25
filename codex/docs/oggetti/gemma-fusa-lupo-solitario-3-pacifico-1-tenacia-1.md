@@ -1,6 +1,6 @@
 # Gemma fusa Lupo solitario 3 · Pacifico 1 · Tenacia 1
 
-Gemma fusa (dalla 0.12): [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pacifico](../abilita/pacifico.md) +1, [Tenacia](../abilita/tenacia.md) +1.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pacifico](../abilita/pacifico.md) +1, [Tenacia](../abilita/tenacia.md) +1.
 
 ## Dove si ottiene
 

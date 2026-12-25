@@ -1,6 +1,6 @@
 # Gemma fusa Anormalità 3
 
-Gemma fusa (dalla 0.12): [Anormalità](../abilita/anormalita.md) +3.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +3.
 
 ## Dove si ottiene
 

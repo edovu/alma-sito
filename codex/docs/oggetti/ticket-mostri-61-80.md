@@ -27,4 +27,12 @@ Posta una [missione](../guida/01-come-si-gioca.md#le-missioni) su un mostro a sc
 
 [Tutti gli oggetti](index.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.10.10 | Si comprano i **Ticket mostri** dei gradi: 1-20 a 25.000, 21-40 a 30.000, 41-60 a 50.000, 61-80 a 75.000 e 81-100 a 100.000 zenny. Max 3 al giorno per tipo, solo se ne hai meno di 5 |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

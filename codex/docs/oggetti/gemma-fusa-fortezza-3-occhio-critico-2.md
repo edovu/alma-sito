@@ -1,6 +1,6 @@
 # Gemma fusa Fortezza 3 · Occhio critico 2
 
-Gemma fusa (dalla 0.12): [Fortezza](../abilita/fortezza.md) +3, [Occhio critico](../abilita/occhio-critico.md) +2.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Occhio critico](../abilita/occhio-critico.md) +2.
 
 ## Dove si ottiene
 

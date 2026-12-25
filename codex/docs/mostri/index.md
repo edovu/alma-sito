@@ -3,7 +3,7 @@
 I **100 mostri** della caccia arrivano in ordine di grado, dal più facile al più difficile. Battuto l'ultimo si passa al **ciclo** dopo: gli stessi mostri, più forti e con bottino migliore. I cicli sono **10**; dopo il 10 si ripete il 10. Scegli il ciclo dal menu; apri un mostro per vedere cosa lascia.
 
 ??? info "Come crescono i mostri"
-    Dal **mostro 101** (cioè dal ciclo 2) i mostri hanno vita **×1,21** e difesa **×1,155**; dalla 0.11.1 la difesa di tutti i mostri della caccia è **−5%**. L'attacco cresce poco a poco lungo tutti i 1000 mostri, da +0% al mostro 1 fino a +15% al mostro 1000; l'esperienza scende poco a poco, fino a −70% al mostro 1000, ma non cala mai da un mostro al successivo (dal mostro 819 resta ferma). Le tabelle comprendono già tutto.
+    Dal **mostro 101** (cioè dal ciclo 2) i mostri hanno vita **×1,21** e difesa **×1,155**; la difesa di tutti i mostri della caccia è **−5%**. L'attacco cresce poco a poco lungo tutti i 1000 mostri, da +0% al mostro 1 fino a +15% al mostro 1000; l'esperienza scende poco a poco, fino a −70% al mostro 1000, ma non cala mai da un mostro al successivo (dal mostro 819 resta ferma). Le tabelle comprendono già tutto.
 
     Il **livello consigliato** conta anche per l'[esperienza](../profilo/index.md#esperienza-e-livelli). La [Mensa e l'Elezione](../villaggio/index.md#mensa-ed-elezione) del Villaggio fanno salire o scendere la caccia di un ciclo.
 
@@ -1119,14 +1119,14 @@ Ogni mostro ha tre materiali: uno comune, uno non comune e uno raro. Quando il m
 | 10 | 200% (sicuro + 2 pezzi in più) | 200% (sicuro + 2 pezzi in più) | 100% |
 
 - **Oltre il 100%** il materiale esce sicuro e il resto è la probabilità di avere **2 pezzi in più**. Il massimo è **200%**.
-- **Quantità di ogni uscita** (dalla 0.11.1): un numero a caso **da 1 al massimo**. Il massimo è 3 pezzi, +1 ogni 100 livelli, a volte 1-3 in più per fortuna e +2 se il materiale supera il 100% e il tiro riesce, il tutto **moltiplicato per il ciclo**. L'abilità [Fortuna](../abilita/fortuna.md) aggiunge poi +1/+2 di ogni oggetto.
+- **Quantità di ogni uscita**: un numero a caso **da 1 al massimo**. Il massimo è 3 pezzi, +1 ogni 100 livelli, a volte 1-3 in più per fortuna e +2 se il materiale supera il 100% e il tiro riesce, il tutto **moltiplicato per il ciclo**. L'abilità [Fortuna](../abilita/fortuna.md) aggiunge poi +1/+2 di ogni oggetto.
 - [Benedizione](../abilita/benedizione.md): se un materiale non esce, il tiro si ritenta una volta.
 - Il sacco abbandonato e la [parte recisa](../guida/03-stati-e-danni.md#parti-del-mostro) danno invece un solo materiale: nei primi cicli quasi sempre il comune, nei cicli alti più spesso il non comune e il raro.
 
 ## Ticket
 
 - **Ticket mostri**: chi colpisce un mostro della caccia che viene ucciso ha il **10%** di ricevere il ticket del suo gruppo di 20 (serve a postare una [missione](../guida/01-come-si-gioca.md#le-missioni)).
-- **Ticket sfida**: 25% da ogni mostro (dalla 0.12; prima 1% ogni 4 gradi del mostro, fino al 25%). Quale ticket esce dipende dal ciclo:
+- **Ticket sfida**: 25% da ogni mostro. Quale ticket esce dipende dal ciclo:
 
 | Cicli | Ticket sfida possibili |
 |---|---|
@@ -1137,5 +1137,46 @@ Ogni mostro ha tre materiali: uno comune, uno non comune e uno raro. Quando il m
 | 8 e oltre | [Ticket sfida I](../oggetti/ticket-sfida-i.md) (51%), [Ticket sfida II](../oggetti/ticket-sfida-ii.md) (25%), [Ticket sfida III](../oggetti/ticket-sfida-iii.md) (13%), [Ticket sfida IV](../oggetti/ticket-sfida-iv.md) (6,3%), [Ticket sfida V](../oggetti/ticket-sfida-v.md) (3,2%), [Ticket sfida VI](../oggetti/ticket-sfida-vi.md) (1,6%) |
 
 Chi colpisce il mostro può trovare anche un [Box di gilda](../spedizioni/index.md#box-di-gilda), in base al proprio livello.
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12 | Spedizione **Notturna**: 8 ore, bottino x5; box dai luoghi **25%** |
+| 0.12 | **Ticket sfida** 25% da ogni mostro; i sacchi danno anche box e ticket (15%) |
+| 0.12 | Talismani nei box: **+10%** a ogni box aperto senza |
+| 0.12 | Fuga: si torna indietro di **25-35** mostri |
+| 0.11.1 | **Difesa** di tutti i mostri **-5%** |
+| 0.11.1 | I materiali dei mostri danno sempre **almeno 1** pezzo: la quantità va da **1** al massimo, che cresce con il ciclo come prima |
+| 0.10.11 | I mostri danno il ticket del loro grado al **10%** (prima 5%) |
+| 0.10.11 | I mostri della caccia danno i **Box di gilda** che il tuo Palico può trovare: il più alto **1%**, il precedente 2%, gli altri 3% |
+| 0.10.11 | I **Box di gilda** contengono **2 ticket** (il leggendario 3) e anche oggetti comuni e non comuni delle spedizioni |
+| 0.10.11 | Al Market si comprano al massimo **2 ticket** di grado al giorno (prima 3) |
+| 0.10.10 | Dal ciclo 3 in poi i mostri sono un po' più duri: **vita +10%** e **difesa +5%** |
+| 0.10.10 | Quando un mostro scappa la caccia torna più indietro: da **35 a 50** mostri se era oltre il 50, da **15 a 30** altrimenti |
+| 0.10.10 | Chi attacca un mostro in **KO**, **paralizzato** o **addormentato** non subisce il contrattacco |
+| 0.10.10 | La **paralisi** dura **3 attacchi** (4 con **Status up**), ma non dà più bonus al critico né alla **Spada lunga** |
+| 0.10.10 | Soglia **KO**: il colpo che chiude un KO non può rimandare KO il mostro, che poi resiste ai 2 colpi da KO successivi |
+| 0.10.10 | Il **sanguinamento** fa più danni: 0,16% della vita del mostro per stack invece di 0,11% |
+| 0.10.8 | I ticket ora sono per gradi di mostri: **Ticket mostri 1-20**, **21-40**, **41-60**, **61-80** e **81-100**. Con un ticket evochi il mostro che vuoi del suo grado, fino al record della Gilda: se il record è il mostro 10 del ciclo 2, il mostro 11 si evoca solo al ciclo 1 |
+| 0.10.8 | Dai mostri sconfitti e dai **Box di gilda** arrivano solo i nuovi ticket del grado |
+| 0.10.8 | Al 🛒 **Market** il bottone 🔄 **Converti ticket** cambia tutti i ticket di un solo mostro che hai nel ticket del loro grado, uno per uno (Teostra, il mostro 55, diventa un Ticket mostri 41-60). Finché non li converti continuano a evocare il loro mostro |
+| 0.10.8 | **/evoca** ha l'opzione **mostro** per scegliere il numero del mostro da evocare |
+| 0.10.5 | Allo scalco ognuno dei 3 materiali del mostro si tira a parte, ciascuno con la sua probabilità e la sua quantità (prima ne usciva uno a scelta, e i materiali si "rubavano" la probabilità a vicenda) |
+| 0.10.5 | **Materiale 1**: 100% al ciclo 1, poi +20% a ogni ciclo |
+| 0.10.5 | **Materiale 2**: 15% al ciclo 2, 35% al 3, 55% al 4, 80% al 5, 100% al 6, poi +20% a ogni ciclo |
+| 0.10.5 | **Materiale 3**: 5% dal ciclo 5, poi +10% e +5% alternati fino al 100% (ciclo 18), poi +20% a ogni ciclo |
+| 0.10.5 | Oltre il 100% il materiale esce più volte: con 120% esce sicuro una volta e ha il 20% di uscire una seconda volta, ogni volta con la sua quantità |
+| 0.10.5 | La quantità di ogni uscita resta quella di prima: 1-3 pezzi (di più con il livello e con la fortuna), ognuno vale quanto il ciclo |
+| 0.10.5 | **Benedizione**: se un materiale non esce, ritenta il tiro una seconda volta |
+| 0.10.5 | Le probabilità si fermano al 300% (al massimo 3 uscite per materiale) |
+| 0.10.4 | **Armi da taglio** (Spadone, Spada e scudo, Doppie lame, Lancia, Spada lunga, Lama caricata, Spadascia, Lancia-fucile, Tonfa): ogni attacco ha il 10% di recidere una parte del mostro. Allo scalco tutti quelli che l'hanno colpito ricevono 2 materiali in più, estratti con le normali regole del bottino |
+| 0.10.4 | **Armi contundenti** (Martello, Corno da caccia, Tonfa): ogni attacco ha il 10% di rompere la testa del mostro: esperienza e zenny dell'uccisione +5% per tutti |
+| 0.10.4 | Ogni parte si rompe una volta sola per mostro; il Tonfa può fare entrambe le cose. Si vede nel messaggio della caccia ("parte recisa", "testa rotta") |
+| 0.10.4 | Se un mostro con una parte recisa scappa, la parte resta alla Gilda: chi l'ha colpito riceve comunque i 2 materiali in più |
+| 0.10.4 | **Ticket sfida**: la probabilità di trovarne uno quando un mostro della caccia viene ucciso ora sale con il grado del mostro: 1% ogni 4 mostri (mostri 1-4: 1%, mostro 49: 13%, dal mostro 97: 25%). Prima era sempre 1% |
+| 0.10.4 | **Ticket mostro**: resta il 5% di trovare il ticket del mostro ucciso, per chi l'ha colpito |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,6 +1,6 @@
 # Gemma fusa Attacco su 3 · Ricerca dello status 1
 
-Gemma fusa (dalla 0.12): [Attacco su](../abilita/attacco-su.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
+Gemma fusa: [Attacco su](../abilita/attacco-su.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
 
 ## Dove si ottiene
 

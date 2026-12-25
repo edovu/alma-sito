@@ -22,4 +22,12 @@ Materiale **raro** del [Iodrome](../mostri/020-iodrome.md), il mostro di grado 2
 
 [Tutti gli oggetti](index.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.11.7 | **Status**: materiali come le armi elementali, con un materiale **raro** già dal grado I (Iodrome: Gemma) |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

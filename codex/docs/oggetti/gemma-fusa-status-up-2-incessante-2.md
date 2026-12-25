@@ -1,6 +1,6 @@
 # Gemma fusa Status up 2 · Incessante 2
 
-Gemma fusa (dalla 0.12): [Status up](../abilita/status-up.md) +2, [Incessante](../abilita/incessante.md) +2.
+Gemma fusa: [Status up](../abilita/status-up.md) +2, [Incessante](../abilita/incessante.md) +2.
 
 ## Dove si ottiene
 

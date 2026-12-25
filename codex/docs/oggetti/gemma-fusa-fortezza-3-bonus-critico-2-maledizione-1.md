@@ -1,6 +1,6 @@
 # Gemma fusa Fortezza 3 · Bonus critico 2 · Maledizione 1
 
-Gemma fusa (dalla 0.12): [Fortezza](../abilita/fortezza.md) +3, [Bonus critico](../abilita/bonus-critico.md) +2, [Maledizione](../abilita/maledizione.md) +1.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Bonus critico](../abilita/bonus-critico.md) +2, [Maledizione](../abilita/maledizione.md) +1.
 
 ## Dove si ottiene
 

@@ -95,4 +95,15 @@ Valgono solo con un'arma della loro classe.
 - [Come funzionano i punti abilità](../armature/index.md)
 - [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.11.4 | Maestro I, II e III uguali per tutte le armi: **Attacco Forte + Adrenalina**, **Lampo + Lupo solitario**, **Furia + Pazienza**; la IV e la V cambiano con l'arma (Allenato, Oscurità, Anormalità, Guardia, Fomentare o Sovraccarico, con Recupero o Scherma) |
+| 0.11.3 | **Attacco forte**: ×1,25 / 1,30 / 1,35 (prima 1,45 al livello 3), +0,01 per ogni livello di Attacco su; +25 all'attacco base ogni 100 livelli (prima +35) |
+| 0.11.2 | **Attacco forte**: +35 all'attacco base ogni 100 livelli (prima +50) |
+| 0.10.10 | **Attacco Forte**: attacco base + 100 per ogni 100 livelli completi x il valore (1,20/1,25/1,35) |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

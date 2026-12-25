@@ -1,6 +1,6 @@
 # Gemma fusa Concentrazione 2 · Bonus critico 2
 
-Gemma fusa (dalla 0.12): [Concentrazione](../abilita/concentrazione.md) +2, [Bonus critico](../abilita/bonus-critico.md) +2.
+Gemma fusa: [Concentrazione](../abilita/concentrazione.md) +2, [Bonus critico](../abilita/bonus-critico.md) +2.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma fusa Furia 2 · Ripresa 2
 
-Gemma fusa (dalla 0.12): [Furia](../abilita/furia.md) +2, [Ripresa](../abilita/ripresa.md) +2.
+Gemma fusa: [Furia](../abilita/furia.md) +2, [Ripresa](../abilita/ripresa.md) +2.
 
 ## Dove si ottiene
 

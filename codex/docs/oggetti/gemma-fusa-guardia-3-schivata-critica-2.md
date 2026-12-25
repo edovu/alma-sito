@@ -1,6 +1,6 @@
 # Gemma fusa Guardia 3 · Schivata critica 2
 
-Gemma fusa (dalla 0.12): [Guardia](../abilita/guardia.md) +3, [Schivata critica](../abilita/schivata-critica.md) +2.
+Gemma fusa: [Guardia](../abilita/guardia.md) +3, [Schivata critica](../abilita/schivata-critica.md) +2.
 
 ## Dove si ottiene
 

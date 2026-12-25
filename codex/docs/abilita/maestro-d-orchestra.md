@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Corno: +10 a ogni melodia del recital (0.12.1; 0.12 +5%, prima la raddoppiava): attacco +10% → +20%, due rosse +15% → +25%, recupero stamina 10% → 20%.
+Corno: +10 a ogni melodia del recital: attacco +10% → +20%, due rosse +15% → +25%, recupero stamina 10% → 20%.
 
 ## Dove si trova
 
@@ -47,5 +47,14 @@ Corno: +10 a ogni melodia del recital (0.12.1; 0.12 +5%, prima la raddoppiava): 
 - [Tutte le abilità](index.md)
 - [Come funzionano i punti abilità](../armature/index.md)
 - [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.1 | **Maestro d'orchestra**: **+10%** a ogni effetto del recital del Corno (era +5%) |
+| 0.10.4 | **Corno da caccia**: due note rosse danno attacco +15% alla squadra, due note blu critico +15%, prima copiavano il valore di rosso+bianco e blu+bianco. Le altre coppie restano a +10%. Con Maestro d'orchestra i valori raddoppiano. |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

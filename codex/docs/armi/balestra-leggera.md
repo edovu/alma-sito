@@ -16,7 +16,7 @@ Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-d
 
 ## Combo
 
-Ogni colpo vale **×1,1** (dalla 0.12.1; prima ×1,2), più **+0,1 per ogni stato** attivo sul mostro.
+Ogni colpo vale **×1,1**, più **+0,1 per ogni stato** attivo sul mostro.
 
 - A ogni attacco, 50% di probabilità di un **proiettile speciale** a caso tra paralisi, sonno, fatica, sanguinamento, veleno ed esplosione.
 - **Critico**: applica **2 stati** a caso.
@@ -233,5 +233,16 @@ Dal livello 400. Valgono **solo con un'arma Balestra leggera**; le Maestro si cr
 | [Gemma Maestro della Balestra leggera IV](../oggetti/gemma-maestro-della-balestra-leggera-iv.md) | [Anormalità](../abilita/anormalita.md) +3, [Recupero](../abilita/recupero.md) +3 | [Gemma Anormalità III](../oggetti/gemma-anormalita-iii.md) ×10<br>[Gemma Recupero III](../oggetti/gemma-recupero-iii.md) ×10 | 33.333.333 |
 | [Gemma Maestro della Balestra leggera V](../oggetti/gemma-maestro-della-balestra-leggera-v.md) | [Oscurità](../abilita/oscurita.md) +2, [Scherma](../abilita/scherma.md) +3 | [Gemma Oscurità II](../oggetti/gemma-oscurita-ii.md) ×10<br>[Gemma Scherma III](../oggetti/gemma-scherma-iii.md) ×10 | 33.333.333 |
 | [Gemma Dio della Balestra leggera](../oggetti/gemma-dio-della-balestra-leggera.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Anormalità](../abilita/anormalita.md) +3, [Oscurità](../abilita/oscurita.md) +2, [Scherma](../abilita/scherma.md) +3, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3 | [Gemma Maestro della Balestra leggera I](../oggetti/gemma-maestro-della-balestra-leggera-i.md) ×1<br>[Gemma Maestro della Balestra leggera II](../oggetti/gemma-maestro-della-balestra-leggera-ii.md) ×1<br>[Gemma Maestro della Balestra leggera III](../oggetti/gemma-maestro-della-balestra-leggera-iii.md) ×1<br>[Gemma Maestro della Balestra leggera IV](../oggetti/gemma-maestro-della-balestra-leggera-iv.md) ×1<br>[Gemma Maestro della Balestra leggera V](../oggetti/gemma-maestro-della-balestra-leggera-v.md) ×1 | 166.666.665 |
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.1 | **Lancia-fucile**: x1,5 (era 1,3) · **Balestra leggera**: x1,1 (era 1,2) |
+| 0.11.4 | **Balestra leggera**: ×1,2 (prima 1,3) |
+| 0.10.3 | Probabilità di applicare uno stato a ogni colpo: dal 30% al 50% (in media 3 stati ogni 6 attacchi invece di 1-2). Visto che fa più danno per ogni stato sul mostro, anche il suo danno sale un po' |
+| 0.10.3 | Le mosse speciali delle armi ora compaiono nel messaggio della caccia accanto al danno, visibili a tutti: note e recital del Corno, estratti del Falcione, proiettili della Balestra leggera (con lo stato applicato), cariche dello Spadone, colpi delle Doppie lame, spari ed esplosivo della Lancia-fucile, scariche della Lama caricata, trasformazione della Spadascia, esplosione del ryuki dei Tonfa, colpo potenziato della Balestra pesante, spirito della Spada lunga, oli di Spada e scudo e Tutto per tutto |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

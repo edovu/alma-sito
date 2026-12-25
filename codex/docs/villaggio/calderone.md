@@ -22,4 +22,13 @@ Dal menu `/villaggio` → **Calderone (scambia materiali)** si trasformano **10 
 
 [Villaggio](index.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.11.8 | **Calderone**: ogni **15 mostri meno il suo livello** (al livello 5 ogni **10**) |
+| 0.10.11 | Nuovo edificio: il **Calderone** (livelli 1-5). Ogni **33 mostri** dà a tutti materiali di mostro casuali, uno per livello |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

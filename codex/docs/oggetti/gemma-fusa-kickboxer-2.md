@@ -1,6 +1,6 @@
 # Gemma fusa Kickboxer 2
 
-Gemma fusa (dalla 0.12): [Kickboxer](../abilita/kickboxer.md) +2.
+Gemma fusa: [Kickboxer](../abilita/kickboxer.md) +2.
 
 ## Dove si ottiene
 

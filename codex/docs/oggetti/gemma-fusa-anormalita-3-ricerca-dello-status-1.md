@@ -1,6 +1,6 @@
 # Gemma fusa Anormalità 3 · Ricerca dello status 1
 
-Gemma fusa (dalla 0.12): [Anormalità](../abilita/anormalita.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
 
 ## Dove si ottiene
 

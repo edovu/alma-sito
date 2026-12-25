@@ -1,6 +1,6 @@
 # Gemma fusa Vita su 3 · Colpo doppio 2
 
-Gemma fusa (dalla 0.12): [Vita su](../abilita/vita-su.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +2.
+Gemma fusa: [Vita su](../abilita/vita-su.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +2.
 
 ## Dove si ottiene
 

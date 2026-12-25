@@ -1,6 +1,6 @@
 # Gemma fusa Incessante 3 · Adrenalina 2
 
-Gemma fusa (dalla 0.12): [Incessante](../abilita/incessante.md) +3, [Adrenalina](../abilita/adrenalina.md) +2.
+Gemma fusa: [Incessante](../abilita/incessante.md) +3, [Adrenalina](../abilita/adrenalina.md) +2.
 
 ## Dove si ottiene
 

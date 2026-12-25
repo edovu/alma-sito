@@ -1,6 +1,6 @@
 # Gemma fusa Fortezza 3 · Indebolito 2
 
-Gemma fusa (dalla 0.12): [Fortezza](../abilita/fortezza.md) +3, [Indebolito](../abilita/indebolito.md) +2.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Indebolito](../abilita/indebolito.md) +2.
 
 ## Dove si ottiene
 

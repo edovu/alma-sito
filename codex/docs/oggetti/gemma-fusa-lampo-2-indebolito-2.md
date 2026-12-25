@@ -1,6 +1,6 @@
 # Gemma fusa Lampo 2 · Indebolito 2
 
-Gemma fusa (dalla 0.12): [Lampo](../abilita/lampo.md) +2, [Indebolito](../abilita/indebolito.md) +2.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Indebolito](../abilita/indebolito.md) +2.
 
 ## Dove si ottiene
 

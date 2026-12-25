@@ -1,6 +1,6 @@
 # Gemma fusa Stamina su 2 · Pazienza 1
 
-Gemma fusa (dalla 0.12): [Stamina su](../abilita/stamina-su.md) +2, [Pazienza](../abilita/pazienza.md) +1.
+Gemma fusa: [Stamina su](../abilita/stamina-su.md) +2, [Pazienza](../abilita/pazienza.md) +1.
 
 ## Dove si ottiene
 

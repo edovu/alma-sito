@@ -1,6 +1,6 @@
 # Gemma fusa Bonus critico 2 · Spartito d'affinità 1
 
-Gemma fusa (dalla 0.12): [Bonus critico](../abilita/bonus-critico.md) +2, [Spartito d'affinità](../abilita/spartito-d-affinita.md) +1.
+Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +2, [Spartito d'affinità](../abilita/spartito-d-affinita.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma fusa Guardia 3
 
-Gemma fusa (dalla 0.12): [Guardia](../abilita/guardia.md) +3.
+Gemma fusa: [Guardia](../abilita/guardia.md) +3.
 
 ## Dove si ottiene
 

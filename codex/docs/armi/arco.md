@@ -25,7 +25,6 @@ Giro di **3 colpi** sempre più forti, e schiva i contrattacchi.
 | 3 – tiro potente | ×2,0 |
 
 - Finché usi l'Arco, 30% di probabilità di **schivare** il contrattacco. Dopo una schivata (anche con [Evasione](../abilita/evasione.md)) il colpo successivo fa **×1,3**.
-- Dalla 0.12 l'Arco non carica più fiale di status.
 - [Balistica](../abilita/balistica.md) +5% per livello; [Cartucciera](../abilita/cartucciera.md) +10%/+20% di danno.
 
 ## Armi
@@ -239,5 +238,15 @@ Dal livello 400. Valgono **solo con un'arma Arco**; le Maestro si creano con 10 
 | [Gemma Maestro dell'Arco IV](../oggetti/gemma-maestro-dell-arco-iv.md) | [Sovraccarico](../abilita/sovraccarico.md) +3, [Recupero](../abilita/recupero.md) +3 | [Gemma Sovraccarico III](../oggetti/gemma-sovraccarico-iii.md) ×10<br>[Gemma Recupero III](../oggetti/gemma-recupero-iii.md) ×10 | 33.333.333 |
 | [Gemma Maestro dell'Arco V](../oggetti/gemma-maestro-dell-arco-v.md) | [Anormalità](../abilita/anormalita.md) +3, [Scherma](../abilita/scherma.md) +3 | [Gemma Anormalità III](../oggetti/gemma-anormalita-iii.md) ×10<br>[Gemma Scherma III](../oggetti/gemma-scherma-iii.md) ×10 | 33.333.333 |
 | [Gemma Dio dell'Arco](../oggetti/gemma-dio-dell-arco.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Anormalità](../abilita/anormalita.md) +3, [Scherma](../abilita/scherma.md) +3, [Sovraccarico](../abilita/sovraccarico.md) +3, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3 | [Gemma Maestro dell'Arco I](../oggetti/gemma-maestro-dell-arco-i.md) ×1<br>[Gemma Maestro dell'Arco II](../oggetti/gemma-maestro-dell-arco-ii.md) ×1<br>[Gemma Maestro dell'Arco III](../oggetti/gemma-maestro-dell-arco-iii.md) ×1<br>[Gemma Maestro dell'Arco IV](../oggetti/gemma-maestro-dell-arco-iv.md) ×1<br>[Gemma Maestro dell'Arco V](../oggetti/gemma-maestro-dell-arco-v.md) ×1 | 166.666.665 |
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12.1 | **Arco**: x1,5 / 1,7 / 2 (era 1,2 / 1,5 / 1,7) |
+| 0.12 | Nuovi cicli d'attacco per **Corno**, **Lancia**, **Spada Lunga**, **Falcione**, **Lama caricata**, **Lancia-fucile**, **Balestra pesante**, **Arco** e **Tonfa** |
+| 0.10.4 | **Arco**: il danno a soglia sale fino a x2,5 quando il mostro è quasi morto (prima x2,25); a vita piena resta x1,15 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

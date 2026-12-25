@@ -4,7 +4,7 @@ Ticket sfida: sblocca i potenziamenti delle armi; quello del ciclo in corso serv
 
 ## Dove si ottiene
 
-- Dai mostri della caccia sconfitti, dal ciclo 8: 25% da ogni mostro (dalla 0.12; prima 1% ogni 4 gradi del mostro, fino al 25%). Vedi [Ticket](../mostri/index.md#ticket).
+- Dai mostri della caccia sconfitti, dal ciclo 8: 25% da ogni mostro. Vedi [Ticket](../mostri/index.md#ticket).
 
 ## A cosa serve
 
@@ -18,5 +18,15 @@ Ticket sfida: sblocca i potenziamenti delle armi; quello del ciclo in corso serv
 ---
 
 [Tutti gli oggetti](index.md)
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.12 | **Ticket sfida** 25% da ogni mostro; i sacchi danno anche box e ticket (15%) |
+| 0.10.10 | Nuova **Mensa**: dona i **ticket sfida** del ciclo in corso (I-V a seconda del ciclo). Ogni **5** ticket donati la caccia sale di un ciclo dal mostro successivo, ripartendo dal mostro 1. Mai oltre il record della Gilda |
+| 0.10.4 | **Ticket sfida**: la probabilità di trovarne uno quando un mostro della caccia viene ucciso ora sale con il grado del mostro: 1% ogni 4 mostri (mostri 1-4: 1%, mostro 49: 13%, dal mostro 97: 25%). Prima era sempre 1% |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

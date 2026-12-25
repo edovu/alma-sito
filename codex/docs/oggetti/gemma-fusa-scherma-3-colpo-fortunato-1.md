@@ -1,6 +1,6 @@
 # Gemma fusa Scherma 3 · Colpo fortunato 1
 
-Gemma fusa (dalla 0.12): [Scherma](../abilita/scherma.md) +3, [Colpo fortunato](../abilita/colpo-fortunato.md) +1.
+Gemma fusa: [Scherma](../abilita/scherma.md) +3, [Colpo fortunato](../abilita/colpo-fortunato.md) +1.
 
 ## Dove si ottiene
 

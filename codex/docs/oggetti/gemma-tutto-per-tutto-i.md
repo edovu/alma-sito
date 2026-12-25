@@ -25,4 +25,12 @@ Gemma di **[Tutto per tutto](../abilita/tutto-per-tutto.md)** +1. Fascia: alto.
 
 [Tutte le gemme](gemme.md) · [Gemme: regole e fasce](../gemme/index.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.10.3 | Nuove gemme al Fabbro: Gemma Ripresa I e II (livello 60 e 300), Gemma Tutto per tutto I e II (livello 200 e 350). Si possono vendere al Market e possono uscire sugli amuleti casuali |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

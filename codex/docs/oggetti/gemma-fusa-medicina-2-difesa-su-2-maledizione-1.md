@@ -1,6 +1,6 @@
 # Gemma fusa Medicina 2 · Difesa su 2 · Maledizione 1
 
-Gemma fusa (dalla 0.12): [Medicina](../abilita/medicina.md) +2, [Difesa su](../abilita/difesa-su.md) +2, [Maledizione](../abilita/maledizione.md) +1.
+Gemma fusa: [Medicina](../abilita/medicina.md) +2, [Difesa su](../abilita/difesa-su.md) +2, [Maledizione](../abilita/maledizione.md) +1.
 
 ## Dove si ottiene
 

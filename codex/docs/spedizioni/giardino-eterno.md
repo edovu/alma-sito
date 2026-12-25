@@ -17,4 +17,12 @@
 
 [← Cima dell'aurora](cima-dell-aurora.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.11.8 | 5 luoghi nuovi con le piante e i minerali alti: **Faglia di brace** (310), **Lago di ossidiana** (350), **Abisso cristallino** (390), **Cima dell'aurora** (440), **Giardino eterno** (490) |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

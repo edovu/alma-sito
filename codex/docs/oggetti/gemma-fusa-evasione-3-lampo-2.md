@@ -1,6 +1,6 @@
 # Gemma fusa Evasione 3 · Lampo 2
 
-Gemma fusa (dalla 0.12): [Evasione](../abilita/evasione.md) +3, [Lampo](../abilita/lampo.md) +2.
+Gemma fusa: [Evasione](../abilita/evasione.md) +3, [Lampo](../abilita/lampo.md) +2.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma fusa Adrenalina 2 · Occhio critico 1
 
-Gemma fusa (dalla 0.12): [Adrenalina](../abilita/adrenalina.md) +2, [Occhio critico](../abilita/occhio-critico.md) +1.
+Gemma fusa: [Adrenalina](../abilita/adrenalina.md) +2, [Occhio critico](../abilita/occhio-critico.md) +1.
 
 ## Dove si ottiene
 

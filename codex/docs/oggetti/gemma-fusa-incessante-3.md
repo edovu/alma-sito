@@ -1,6 +1,6 @@
 # Gemma fusa Incessante 3
 
-Gemma fusa (dalla 0.12): [Incessante](../abilita/incessante.md) +3.
+Gemma fusa: [Incessante](../abilita/incessante.md) +3.
 
 ## Dove si ottiene
 

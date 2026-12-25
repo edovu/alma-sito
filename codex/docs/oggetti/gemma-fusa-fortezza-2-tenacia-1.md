@@ -1,6 +1,6 @@
 # Gemma fusa Fortezza 2 · Tenacia 1
 
-Gemma fusa (dalla 0.12): [Fortezza](../abilita/fortezza.md) +2, [Tenacia](../abilita/tenacia.md) +1.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Tenacia](../abilita/tenacia.md) +1.
 
 ## Dove si ottiene
 

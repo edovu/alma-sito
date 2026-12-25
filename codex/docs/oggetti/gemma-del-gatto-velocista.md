@@ -1,6 +1,6 @@
 # Gemma del gatto Velocista
 
-Gemma del gatto (dalla 0.12): **1 punto** dell'abilità del Palico **Velocista** (spedizioni −5 minuti).
+Gemma del gatto: **1 punto** dell'abilità del Palico **Velocista** (spedizioni −5 minuti).
 
 ## Dove si ottiene
 

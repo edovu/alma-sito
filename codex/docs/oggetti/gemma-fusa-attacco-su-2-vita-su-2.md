@@ -1,6 +1,6 @@
 # Gemma fusa Attacco su 2 · Vita su 2
 
-Gemma fusa (dalla 0.12): [Attacco su](../abilita/attacco-su.md) +2, [Vita su](../abilita/vita-su.md) +2.
+Gemma fusa: [Attacco su](../abilita/attacco-su.md) +2, [Vita su](../abilita/vita-su.md) +2.
 
 ## Dove si ottiene
 

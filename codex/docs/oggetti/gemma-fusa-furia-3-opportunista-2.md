@@ -1,6 +1,6 @@
 # Gemma fusa Furia 3 · Opportunista 2
 
-Gemma fusa (dalla 0.12): [Furia](../abilita/furia.md) +3, [Opportunista](../abilita/opportunista.md) +2.
+Gemma fusa: [Furia](../abilita/furia.md) +3, [Opportunista](../abilita/opportunista.md) +2.
 
 ## Dove si ottiene
 

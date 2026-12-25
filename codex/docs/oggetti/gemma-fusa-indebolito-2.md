@@ -1,6 +1,6 @@
 # Gemma fusa Indebolito 2
 
-Gemma fusa (dalla 0.12): [Indebolito](../abilita/indebolito.md) +2.
+Gemma fusa: [Indebolito](../abilita/indebolito.md) +2.
 
 ## Dove si ottiene
 

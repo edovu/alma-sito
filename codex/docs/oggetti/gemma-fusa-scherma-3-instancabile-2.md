@@ -1,6 +1,6 @@
 # Gemma fusa Scherma 3 · Instancabile 2
 
-Gemma fusa (dalla 0.12): [Scherma](../abilita/scherma.md) +3, [Instancabile](../abilita/instancabile.md) +2.
+Gemma fusa: [Scherma](../abilita/scherma.md) +3, [Instancabile](../abilita/instancabile.md) +2.
 
 ## Dove si ottiene
 

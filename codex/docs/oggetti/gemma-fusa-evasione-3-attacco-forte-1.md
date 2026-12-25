@@ -1,6 +1,6 @@
 # Gemma fusa Evasione 3 · Attacco Forte 1
 
-Gemma fusa (dalla 0.12): [Evasione](../abilita/evasione.md) +3, [Attacco forte](../abilita/attacco-forte.md) +1.
+Gemma fusa: [Evasione](../abilita/evasione.md) +3, [Attacco forte](../abilita/attacco-forte.md) +1.
 
 ## Dove si ottiene
 

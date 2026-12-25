@@ -1,6 +1,6 @@
 # Gemma del gatto Scavatore
 
-Gemma del gatto (dalla 0.12): **1 punto** dell'abilità del Palico **Scavatore** (minerali +150% di peso).
+Gemma del gatto: **1 punto** dell'abilità del Palico **Scavatore** (minerali +150% di peso).
 
 ## Dove si ottiene
 
