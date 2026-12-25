@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Niente critici, e quindi nemmeno gli effetti del critico delle armi (KO, cariche, oli, status…; 0.12.1); danni ×(1 + affinità totale / 100), anche oltre 100.
+I critici restano normali (con gli effetti del critico delle armi); ogni punto di affinità oltre il 100% diventa danno base: ×(1 + (affinità − 100) / 100), es. 105% → ×1,05; sotto il 100% non fa nulla.
 
 ## Dove si trova
 

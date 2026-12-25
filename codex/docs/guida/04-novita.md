@@ -8,6 +8,9 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 - **Essenza del Teostra** e **Tutto per tutto** sullo stesso colpo ora si **sommano** invece di moltiplicarsi: x (1 + bonus del Teostra + bonus di Tutto per tutto). Es. Teostra x2 e Tutto per tutto x3,6: **x4,6** (prima x7,2)
 - Da soli funzionano come prima
+- Al massimo **16 abilità** e **4 essenze** attive insieme: se ne hai di più restano attive quelle di livello più alto, le altre sono spente (nel Profilo, sotto "💤 Spente")
+- **Conversione critica**: i critici ora restano normali; ogni punto di affinità **oltre il 100%** diventa danno base (101% → x1,01, 105% → x1,05)
+- Cambiando **armatura, gemme o talismano** durante una caccia, abilità e difesa nuove valgono dal colpo dopo (vita e stamina massime restano quelle di inizio caccia)
 
 ### Balestra pesante
 
@@ -15,6 +18,15 @@ Le note delle ultime versioni del bot, dalla più recente.
 - Nel ciclo di 3 colpi la probabilità di colpo potenziato sale: **10%**, **20%**, **30%** (anche dopo un colpo potenziato riuscito)
 - **Balistica** la sposta in avanti: livello 1 **20/30/40%**, livello 2 **30/40/50%**
 - Il colpo potenziato ora può uscire anche con **Tutto per tutto**, pure senza Balistica
+
+### Gruppi di Caccia
+
+- Nuovo comando **/gruppi**: tutti i Gruppi di Caccia, quanti membri hanno e chi c'è dentro
+
+### Festival Rosso / Blu
+
+- Un gruppo creato a Festival in corso entra da solo nella squadra con **meno gruppi**
+- Il Festival in corso si può **annullare** (nessun premio, i gruppi si sbloccano)
 
 ## Versione 0.12.6
 
