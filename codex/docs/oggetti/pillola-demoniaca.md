@@ -1,6 +1,6 @@
 # Pillola demoniaca
 
-Consumabile da usare in caccia: **attacco +10% (+1% ogni 100 livelli)** (durata: 3 attacchi +3 ogni 100 livelli).
+Consumabile da usare in caccia: **attacco +10% (+1% ogni 100 livelli)** (durata: prossimi 3 attacchi +3 ogni 100 livelli).
 
 ## Dove si ottiene
 
@@ -17,8 +17,8 @@ Consumabile da usare in caccia: **attacco +10% (+1% ogni 100 livelli)** (durata:
 
 ## Limiti
 
-- Effetto: attacco +10% (+1% ogni 100 livelli); durata: 3 attacchi +3 ogni 100 livelli. Vale solo per chi lo usa e solo sul mostro in corso.
-- Non si somma a Seme potenza.
+- Effetto: attacco +10% (+1% ogni 100 livelli); durata: prossimi 3 attacchi +3 ogni 100 livelli. Vale solo per chi lo usa e solo sul mostro in corso.
+- Non si somma a Seme potenza: vale il bonus più alto.
 
 ---
 

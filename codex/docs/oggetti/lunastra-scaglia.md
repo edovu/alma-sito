@@ -10,8 +10,8 @@ Materiale **comune** del [Lunastra](../mostri/090-lunastra.md), il mostro di gra
 
 ## A cosa serve
 
-- **Armi:** Ghiaccio IV (tutte le classi, ×709)
-- **Armature:** [Set Lunastra](../armature/set-lunastra.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×360 a pezzo)
+- **Armi:** Ghiaccio IV (tutte le classi, ×993)
+- **Armature:** [Set Lunastra](../armature/set-lunastra.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

@@ -10,7 +10,7 @@ Minerale della **Miniera**, disponibile dal livello 350 del cacciatore.
 
 ## A cosa serve
 
-- **Armi:** Acqua III (tutte le classi, ×95); Fuoco III (tutte le classi, ×95); Drago II (tutte le classi, ×76)
+- **Armi:** Acqua III (tutte le classi, ×124); Fuoco III (tutte le classi, ×124); Drago II (tutte le classi, ×92)
 - **Talismani:** [Amuleto della leggenda](../talismani/index.md#talismani-base) ×30
 
 ## Mercato

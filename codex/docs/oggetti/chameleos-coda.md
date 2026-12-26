@@ -10,9 +10,9 @@ Materiale **non comune** del [Chameleos](../mostri/065-chameleos.md), il mostro 
 
 ## A cosa serve
 
-- **Armi:** Status V (tutte le classi, ×832)
-- **Armature:** [Set Chameleos](../armature/set-chameleos.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×216 a pezzo)
-- **Gemme:** [Gemma Medicina II](gemma-medicina-ii.md) ×50, [Gemma Difesa su II](gemma-difesa-su-ii.md) ×14
+- **Armi:** Status V (tutte le classi, ×1.248)
+- **Armature:** [Set Chameleos](../armature/set-chameleos.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×270 a pezzo)
+- **Gemme:** [Gemma Medicina II](gemma-medicina-ii.md) ×60, [Gemma Difesa su II](gemma-difesa-su-ii.md) ×17, [Gemma Essenza del Chameleos I](gemma-essenza-del-chameleos-i.md) ×6, [Gemma Essenza del Chameleos II](gemma-essenza-del-chameleos-ii.md) ×45
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

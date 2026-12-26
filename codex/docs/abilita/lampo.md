@@ -9,7 +9,7 @@
 | Categoria | Combinata |
 | Livello massimo | 2 |
 | Armi | tutte |
-| Si trova su | armature, gemme |
+| Si trova su | armature, gemme, abilità combinate |
 
 </div>
 
@@ -32,11 +32,9 @@
 | [Set Ceanataur](../armature/set-ceanataur.md) | D | Guanti (1 → 2), Cinta (2) |
 | [Set Velocidrome](../armature/set-velocidrome.md) | D | Guanti (1 → 2) |
 | [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Elmo (2) |
-| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Guanti (1), Cinta (2) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Guanti (1) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Elmo (1), Cinta (2) |
-| [Set Rathian](../armature/set-rathian.md) | C | Stivali (2) |
-| [Set Monoblos](../armature/set-monoblos.md) | C | Elmo (2), Stivali (1) |
-| [Set Basarios](../armature/set-basarios.md) | C | Stivali (2) |
+| [Set Monoblos](../armature/set-monoblos.md) | C | Elmo (2), Stivali (1 → 2) |
 | [Set Lavasioth](../armature/set-lavasioth.md) | C | Elmo (2), Torso (2), Cinta (2) |
 | [Set Kirin](../armature/set-kirin.md) | C | Elmo (1), Torso (2), Cinta (2) |
 | [Set Nargacuga](../armature/set-nargacuga.md) | B | Elmo (2), Cinta (1) |
@@ -49,7 +47,6 @@
 | [Set Valstrax](../armature/set-valstrax.md) | A | Cinta (1 → 2), Stivali (2) |
 | [Set Brachydios](../armature/set-brachydios.md) | A | Torso (2) |
 | [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Elmo (1 → 2), Torso (1 → 2) |
-| [Set Lunastra](../armature/set-lunastra.md) | A | Elmo (2) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Cinta (1 → 2) |
 | [Set Alatreon](../armature/set-alatreon.md) | S | Guanti (2) |
 | [Set Nakarkos](../armature/set-nakarkos.md) | S | Elmo (1 → 2) |
@@ -74,7 +71,7 @@
 | Gemma fusa Lampo 2 · Carica su 1 | 2 | 1 |  | 0 |
 | Gemma fusa Lampo 2 · Indebolito 2 | 2 | 1 |  | 0 |
 | Gemma Lampo I | 1 | 120 | Gioiello akito ×3<br>Astalos: Scaglia ×28 | 42.600 |
-| Gemma Lampo II | 2 | 250 | Gioiello lucedisol ×8<br>Rathalos argentato: Corazza ×50<br>Kushala Daora ruggine: Piastra ×14 | 385.500 |
+| Gemma Lampo II | 2 | 250 | Gioiello lucedisol ×8<br>Rathalos argentato: Corazza ×60<br>Kushala Daora ruggine: Piastra ×17 | 385.500 |
 
 ### Gemme Maestro e Dio
 
@@ -112,6 +109,12 @@ Valgono solo con un'arma della loro classe.
 | [Gemma Maestro dell'Arco II](../oggetti/gemma-maestro-dell-arco-ii.md) | [Arco](../armi/arco.md) | 2 |
 | [Gemma Dio delle Tonfa](../oggetti/gemma-dio-delle-tonfa.md) | [Tonfa](../armi/tonfa.md) | 2 |
 | [Gemma Maestro delle Tonfa II](../oggetti/gemma-maestro-delle-tonfa-ii.md) | [Tonfa](../armi/tonfa.md) | 2 |
+
+### Abilità combinate
+
+| Combinata | Livelli dati |
+|---|---|
+| [Re del Kickboxing](re-del-kickboxing.md) | liv 1: +2 |
 
 
 ## Vedi anche

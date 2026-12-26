@@ -10,8 +10,8 @@ Materiale **raro** del [Teostra](../mostri/055-teostra.md), il mostro di grado 5
 
 ## A cosa serve
 
-- **Armature:** [Set Teostra](../armature/set-teostra.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
-- **Gemme:** [Gemma Artiglieria III](gemma-artiglieria-iii.md) ×63, [Gemma Essenza del Teostra](gemma-essenza-del-teostra.md) ×9, [Gemma Essenza del Teostra II](gemma-essenza-del-teostra-ii.md) ×21
+- **Armature:** [Set Teostra](../armature/set-teostra.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Artiglieria III](gemma-artiglieria-iii.md) ×95, [Gemma Essenza del Teostra II](gemma-essenza-del-teostra-ii.md) ×15, [Gemma Essenza del Teostra III](gemma-essenza-del-teostra-iii.md) ×150
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

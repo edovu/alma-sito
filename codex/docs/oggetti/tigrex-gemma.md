@@ -10,8 +10,8 @@ Materiale **raro** del [Tigrex](../mostri/043-tigrex.md), il mostro di grado 43.
 
 ## A cosa serve
 
-- **Armature:** [Set Tigrex](../armature/set-tigrex.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
-- **Gemme:** [Gemma Essenza del Tigrex](gemma-essenza-del-tigrex.md) ×9, [Gemma Essenza del Tigrex II](gemma-essenza-del-tigrex-ii.md) ×21
+- **Armature:** [Set Tigrex](../armature/set-tigrex.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Essenza del Tigrex II](gemma-essenza-del-tigrex-ii.md) ×15, [Gemma Essenza del Tigrex III](gemma-essenza-del-tigrex-iii.md) ×150
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

@@ -42,7 +42,7 @@
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Torso (1) |
 | [Set Rathian](../armature/set-rathian.md) | C | Elmo (2), Cinta (1) |
 | [Set Plesioth](../armature/set-plesioth.md) | C | Elmo (2), Guanti (2), Stivali (1 → 2) |
-| [Set Malfestio](../armature/set-malfestio.md) | C | Elmo (1 → 2), Stivali (1) |
+| [Set Malfestio](../armature/set-malfestio.md) | C | Elmo (1 → 2), Stivali (1 → 2) |
 | [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Torso (1), Stivali (2) |
 | [Set Agnaktor](../armature/set-agnaktor.md) | B | Cinta (2) |
 | [Set Mizutsune](../armature/set-mizutsune.md) | B | Stivali (2) |
@@ -69,6 +69,7 @@
 | Gemma fusa Anormalità 2 · Vita su 2 | 2 | 1 |  | 0 |
 | Gemma fusa Anormalità 2 · Attacco Status 2 | 2 | 1 |  | 0 |
 | Gemma fusa Anormalità 2 · Colpo doppio 2 | 2 | 1 |  | 0 |
+| Gemma fusa Anormalità 2 · Spartito d'affinità 1 | 2 | 1 |  | 0 |
 | Gemma fusa Anormalità 3 | 3 | 1 |  | 0 |
 | Gemma fusa Anormalità 3 · Ricerca dello status 1 | 3 | 1 |  | 0 |
 | Gemma fusa Anormalità 3 · Guardia 2 | 3 | 1 |  | 0 |
@@ -79,9 +80,10 @@
 | Gemma fusa Anormalità 3 · Ripresa 2 | 3 | 1 |  | 0 |
 | Gemma fusa Anormalità 3 · Evasione potente 2 | 3 | 1 |  | 0 |
 | Gemma fusa Anormalità 3 · Medicina 2 | 3 | 1 |  | 0 |
+| Gemma fusa Anormalità 3 · Recupero 2 | 3 | 1 |  | 0 |
 | Gemma Anormalità I | 1 | 120 | Gioiello akito ×3<br>Chameleos: Pelle ×28 | 42.600 |
-| Gemma Anormalità II | 2 | 250 | Gioiello lucedisol ×8<br>Lunastra: Criniera ×50<br>Ukanlos: Zanna ×14 | 385.500 |
-| Gemma Anormalità III | 3 | 350 | Gioiello lapislazuli ×10<br>Lunastra: Gemma ×161<br>Ukanlos: Gemma ×63 | 3.500.000 |
+| Gemma Anormalità II | 2 | 250 | Gioiello lucedisol ×8<br>Lunastra: Criniera ×60<br>Ukanlos: Zanna ×17 | 385.500 |
+| Gemma Anormalità III | 3 | 350 | Gioiello lapislazuli ×10<br>Lunastra: Gemma ×242<br>Ukanlos: Gemma ×95 | 3.500.000 |
 
 ### Gemme Maestro e Dio
 
@@ -103,6 +105,7 @@ Valgono solo con un'arma della loro classe.
 | [Gemma Maestro della Spadascia V](../oggetti/gemma-maestro-della-spadascia-v.md) | [Spadascia](../armi/spadascia.md) | 3 |
 | [Gemma Dio della Balestra leggera](../oggetti/gemma-dio-della-balestra-leggera.md) | [Balestra leggera](../armi/balestra-leggera.md) | 3 |
 | [Gemma Maestro della Balestra leggera IV](../oggetti/gemma-maestro-della-balestra-leggera-iv.md) | [Balestra leggera](../armi/balestra-leggera.md) | 3 |
+| [Gemma Dio della Balestra pesante](../oggetti/gemma-dio-della-balestra-pesante.md) | [Balestra pesante](../armi/balestra-pesante.md) | 3 |
 | [Gemma Dio dell'Arco](../oggetti/gemma-dio-dell-arco.md) | [Arco](../armi/arco.md) | 3 |
 | [Gemma Maestro dell'Arco V](../oggetti/gemma-maestro-dell-arco-v.md) | [Arco](../armi/arco.md) | 3 |
 | [Gemma Dio delle Tonfa](../oggetti/gemma-dio-delle-tonfa.md) | [Tonfa](../armi/tonfa.md) | 3 |

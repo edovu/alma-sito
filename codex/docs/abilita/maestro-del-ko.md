@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Martello: probabilità di KO +15% a ogni colpo; Corno: il recital manda il mostro KO.
+Martello: probabilità di KO +15% a ogni colpo; Corno: il recital manda il mostro KO; con Martello e Corno anche danno +10%.
 
 ## Dove si trova
 

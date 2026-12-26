@@ -3,9 +3,8 @@
 Armatura di **rango A**, con i materiali del [Diablos nera](../mostri/076-diablos-nera.md) (grado 76), 5 pezzi. Essenza: [Essenza del Diablos](../abilita/essenza-del-diablos.md).
 
 !!! abstract "Essenza del Diablos"
-    - **Livello 1** (2 pezzi): con affinità negativa: probabilità 20/30/50% di critico garantito con moltiplicatore +0,9
-    - **Livello 2** (3-4 pezzi): con affinità negativa: probabilità 20/30/50% di critico garantito con moltiplicatore +1,1
-    - **Livello 3** (5 pezzi): con affinità negativa: probabilità 20/30/50% di critico garantito con moltiplicatore +1,4
+    - **Livello 1** (2 pezzi): con affinità negativa: probabilità 35 / 50% di critico garantito con moltiplicatore +0,9
+    - **Livello 2** (3 o più pezzi): con affinità negativa: probabilità 35 / 50% di critico garantito con moltiplicatore +1,4
 
 ## Pezzi
 
@@ -17,8 +16,8 @@ Armatura di **rango A**, con i materiali del [Diablos nera](../mostri/076-diablo
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Diablos nera | 80 | 1 | [Schivata critica](../abilita/schivata-critica.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×10 | 4.180 |
-| Cotta Diablos nera | 80 | 1 | [Opportunista](../abilita/opportunista.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×10 | 4.180 |
+| Elmo Diablos nera | 80 | 1 | [Schivata critica](../abilita/schivata-critica.md) 1<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×10 | 4.180 |
+| Cotta Diablos nera | 80 | 1 | [Opportunista](../abilita/opportunista.md) 1<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×10 | 4.180 |
 | Bracciali Diablos nera | 80 | 1 | [Opportunista](../abilita/opportunista.md) 1 | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×10 | 4.180 |
 | Spira Diablos nera | 80 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×10 | 4.180 |
 | Schinieri Diablos nera | 80 | 1 | [Scherma](../abilita/scherma.md) 1 | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×10 | 4.180 |
@@ -32,8 +31,8 @@ Armatura di **rango A**, con i materiali del [Diablos nera](../mostri/076-diablo
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Diablos nera | 283 | 2 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×18<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×4 | 23.710 |
-| Cotta Diablos nera | 283 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×18<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×4 | 23.710 |
+| Elmo Diablos nera | 283 | 2 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×18<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×4 | 23.710 |
+| Cotta Diablos nera | 283 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×18<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×4 | 23.710 |
 | Bracciali Diablos nera | 283 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×18<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×4 | 23.710 |
 | Spira Diablos nera | 283 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×18<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×4 | 23.710 |
 | Schinieri Diablos nera | 283 | 1 | [Scherma](../abilita/scherma.md) 2 | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×18<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×4 | 23.710 |
@@ -47,8 +46,8 @@ Armatura di **rango A**, con i materiali del [Diablos nera](../mostri/076-diablo
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Diablos nera | 416 | 2 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×49<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.760 |
-| Cotta Diablos nera | 416 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Evasione](../abilita/evasione.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×49<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.760 |
+| Elmo Diablos nera | 416 | 2 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×49<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.760 |
+| Cotta Diablos nera | 416 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Evasione](../abilita/evasione.md) 1<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×49<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.760 |
 | Bracciali Diablos nera | 416 | 2 | [Furia](../abilita/furia.md) 1 | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×49<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.760 |
 | Spira Diablos nera | 416 | 1 | [Attacco forte](../abilita/attacco-forte.md) 2 | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×49<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.760 |
 | Schinieri Diablos nera | 416 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×49<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.760 |
@@ -62,8 +61,8 @@ Armatura di **rango A**, con i materiali del [Diablos nera](../mostri/076-diablo
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Diablos nera | 538 | 2 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Vita su](../abilita/vita-su.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×93<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×48<br>[Diablos nera: Gemma](../oggetti/diablos-nera-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.180 |
-| Cotta Diablos nera | 538 | 3 | [Opportunista](../abilita/opportunista.md) 2<br>[Evasione](../abilita/evasione.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×93<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×48<br>[Diablos nera: Gemma](../oggetti/diablos-nera-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.180 |
+| Elmo Diablos nera | 538 | 2 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Vita su](../abilita/vita-su.md) 1<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×93<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×48<br>[Diablos nera: Gemma](../oggetti/diablos-nera-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.180 |
+| Cotta Diablos nera | 538 | 3 | [Opportunista](../abilita/opportunista.md) 2<br>[Evasione](../abilita/evasione.md) 1<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×93<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×48<br>[Diablos nera: Gemma](../oggetti/diablos-nera-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.180 |
 | Bracciali Diablos nera | 538 | 2 | [Furia](../abilita/furia.md) 1 | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×93<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×48<br>[Diablos nera: Gemma](../oggetti/diablos-nera-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.180 |
 | Spira Diablos nera | 538 | 2 | [Furia](../abilita/furia.md) 1<br>[Carica su](../abilita/carica-su.md) 1 | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×93<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×48<br>[Diablos nera: Gemma](../oggetti/diablos-nera-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.180 |
 | Schinieri Diablos nera | 538 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×93<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×48<br>[Diablos nera: Gemma](../oggetti/diablos-nera-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.180 |
@@ -77,11 +76,11 @@ Armatura di **rango A**, con i materiali del [Diablos nera](../mostri/076-diablo
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Diablos nera | 682 | 3 | [Vita su](../abilita/vita-su.md) 3<br>[Schivata critica](../abilita/schivata-critica.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×360<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×216<br>[Diablos nera: Gemma](../oggetti/diablos-nera-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 226.280 |
-| Cotta Diablos nera | 682 | 3 | [Opportunista](../abilita/opportunista.md) 3<br>[Evasione](../abilita/evasione.md) 2<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×360<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×216<br>[Diablos nera: Gemma](../oggetti/diablos-nera-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 226.280 |
-| Bracciali Diablos nera | 682 | 3 | [Furia](../abilita/furia.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×360<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×216<br>[Diablos nera: Gemma](../oggetti/diablos-nera-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 226.280 |
-| Spira Diablos nera | 682 | 2 | [Furia](../abilita/furia.md) 3<br>[Carica su](../abilita/carica-su.md) 1 | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×360<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×216<br>[Diablos nera: Gemma](../oggetti/diablos-nera-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 226.280 |
-| Schinieri Diablos nera | 682 | 2 | [Scherma](../abilita/scherma.md) 3<br>[Instancabile](../abilita/instancabile.md) 2 | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×360<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×216<br>[Diablos nera: Gemma](../oggetti/diablos-nera-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 226.280 |
+| Elmo Diablos nera | 682 | 3 | [Vita su](../abilita/vita-su.md) 3<br>[Schivata critica](../abilita/schivata-critica.md) 2<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×450<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×270<br>[Diablos nera: Gemma](../oggetti/diablos-nera-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.280 |
+| Cotta Diablos nera | 682 | 3 | [Opportunista](../abilita/opportunista.md) 3<br>[Evasione](../abilita/evasione.md) 2<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×450<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×270<br>[Diablos nera: Gemma](../oggetti/diablos-nera-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.280 |
+| Bracciali Diablos nera | 682 | 3 | [Furia](../abilita/furia.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×450<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×270<br>[Diablos nera: Gemma](../oggetti/diablos-nera-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.280 |
+| Spira Diablos nera | 682 | 2 | [Furia](../abilita/furia.md) 3<br>[Carica su](../abilita/carica-su.md) 1 | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×450<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×270<br>[Diablos nera: Gemma](../oggetti/diablos-nera-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.280 |
+| Schinieri Diablos nera | 682 | 2 | [Scherma](../abilita/scherma.md) 3<br>[Instancabile](../abilita/instancabile.md) 2 | [Diablos nera: Guscio](../oggetti/diablos-nera-guscio.md) ×450<br>[Diablos nera: Corno](../oggetti/diablos-nera-corno.md) ×270<br>[Diablos nera: Gemma](../oggetti/diablos-nera-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.280 |
 | **Totale** | **3.410** | **13** |  |  |  |
 
 </div>

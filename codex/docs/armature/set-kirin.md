@@ -3,7 +3,7 @@
 Armatura di **rango C**, con i materiali del [Kirin](../mostri/050-kirin.md) (grado 50), 5 pezzi. Essenza: [Essenza del Kirin](../abilita/essenza-del-kirin.md).
 
 !!! abstract "Essenza del Kirin"
-    Il tiro di Colpo doppio è fortunato e il secondo colpo fa il 10% in più; Recupero cura anche la squadra. Livello 1 con 2 pezzi, 2 con 3-4, 3 con 5.
+    Il tiro di Colpo doppio è fortunato; al livello 2 il secondo colpo fa il 10% in più. Livello 1 con 2 pezzi, 2 con 3 o più.
 
 ## Pezzi
 
@@ -75,11 +75,11 @@ Armatura di **rango C**, con i materiali del [Kirin](../mostri/050-kirin.md) (gr
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Kirin | 677 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Indebolito](../abilita/indebolito.md) 2 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×360<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×216<br>[Kirin: Gemma](../oggetti/kirin-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 219.550 |
-| Cotta Kirin | 677 | 2 | [Incessante](../abilita/incessante.md) 2<br>[Lampo](../abilita/lampo.md) 2 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×360<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×216<br>[Kirin: Gemma](../oggetti/kirin-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 219.550 |
-| Bracciali Kirin | 677 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Instancabile](../abilita/instancabile.md) 2 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×360<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×216<br>[Kirin: Gemma](../oggetti/kirin-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 219.550 |
-| Spira Kirin | 677 | 1 | [Lampo](../abilita/lampo.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×360<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×216<br>[Kirin: Gemma](../oggetti/kirin-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 219.550 |
-| Schinieri Kirin | 677 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×360<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×216<br>[Kirin: Gemma](../oggetti/kirin-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 219.550 |
+| Elmo Kirin | 677 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Indebolito](../abilita/indebolito.md) 2 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×450<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×270<br>[Kirin: Gemma](../oggetti/kirin-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 219.550 |
+| Cotta Kirin | 677 | 2 | [Incessante](../abilita/incessante.md) 2<br>[Lampo](../abilita/lampo.md) 2 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×450<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×270<br>[Kirin: Gemma](../oggetti/kirin-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 219.550 |
+| Bracciali Kirin | 677 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Instancabile](../abilita/instancabile.md) 2 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×450<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×270<br>[Kirin: Gemma](../oggetti/kirin-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 219.550 |
+| Spira Kirin | 677 | 1 | [Lampo](../abilita/lampo.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×450<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×270<br>[Kirin: Gemma](../oggetti/kirin-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 219.550 |
+| Schinieri Kirin | 677 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | [Kirin: Criniera](../oggetti/kirin-criniera.md) ×450<br>[Kirin: Pelliccia](../oggetti/kirin-pelliccia.md) ×270<br>[Kirin: Gemma](../oggetti/kirin-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 219.550 |
 | **Totale** | **3.385** | **9** |  |  |  |
 
 </div>

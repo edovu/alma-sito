@@ -18,7 +18,7 @@ Consumabile da usare in caccia: **danno pari all'1% della vita max del mostro (i
 ## Limiti
 
 - Effetto: danno pari all'1% della vita max del mostro (ignora difesa); durata: immediato, non consuma stamina. Vale solo per chi lo usa e solo sul mostro in corso.
-- 1 a mostro.
+- Max 1 per giocatore per mostro.
 
 ---
 

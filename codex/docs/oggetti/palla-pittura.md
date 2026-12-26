@@ -12,7 +12,7 @@ Consumabile da usare in caccia: **marchia il mostro: se scappa, la prossima volt
 
 ## Mercato
 
-- **Compra:** 5.000 × (8 × ciclo della caccia − 5) zenny, dal livello 1.
+- **Compra:** 15.000 zenny al livello 1, — al 100, — al 500 (cresce con il tuo livello), dal livello 1.
 - **Vendi:** non si vende.
 
 ## Limiti

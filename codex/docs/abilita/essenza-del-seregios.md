@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Categoria | Set |
-| Livello massimo | 3 |
+| Livello massimo | 2 |
 | Armi | tutte |
 | Si trova su | armature, gemme |
 
@@ -17,20 +17,21 @@
 
 ## Effetto
 
-Potenzia Status up: +1 livello (2 pezzi) / +2 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2.
+Potenzia Status up: +X livelli, fino al massimo + 2.
 
 ## Dove si trova
 
-**Essenza dei set:** [Set Seregios](../armature/set-seregios.md) (2 pezzi = liv 1, 3-4 pezzi = liv 2, 5 pezzi = liv 3)
+**Essenza dei set:** [Set Seregios](../armature/set-seregios.md) (2 pezzi = liv 1, 3 o più pezzi = liv 2)
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Essenza del Seregios | 1 | 300 | Gioiello lapislazuli ×5<br>Seregios: Scaglia ×28<br>Seregios: Gemma ×9 | 833.600 |
-| Gemma Essenza del Seregios II | 2 | 350 | Gioiello lapislazuli ×8<br>Seregios: Scaglia ×63<br>Seregios: Gemma ×21 | 3.500.000 |
+| Gemma Essenza del Seregios I | 1 | 300 | Seregios: Piuma ×10<br>Seregios: Scaglia ×6 | 20.000 |
+| Gemma Essenza del Seregios II | 2 | 350 | Seregios: Scaglia ×45<br>Seregios: Gemma ×15 | 300.000 |
+| Gemma Essenza del Seregios III | 3 | 450 | Seregios: Gemma ×150 | 2.500.000 |
 
-La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati; la gemma essenza II dà invece +1 livello dell'essenza, con la stessa condizione e fino al massimo.
+La gemma essenza I dà +1 livello se l'essenza è già attiva con i pezzi indossati; la II dà +1 livello anche senza pezzi; la III dà il livello massimo anche senza pezzi. Si arriva sempre al massimo dell'essenza, non oltre.
 
 
 ## Vedi anche

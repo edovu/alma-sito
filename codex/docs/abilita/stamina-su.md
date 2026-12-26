@@ -67,8 +67,8 @@
 | Gemma fusa Stamina su 2 | 2 | 1 |  | 0 |
 | Gemma fusa Stamina su 2 · Pazienza 1 | 2 | 1 |  | 0 |
 | Gemma Stamina su I | 1 | 120 | Gioiello akito ×3<br>Plesioth: Scaglia ×33<br>Plesioth: Pinna ×11 | 128.500 |
-| Gemma Stamina su II | 2 | 250 | Gioiello lapislazuli ×8<br>Kushala Daora ruggine: Piastra ×63<br>Akantor: Mascella ×21 | 1.188.500 |
-| Gemma Stamina su III | 3 | 350 | Gioiello lapislazuli ×10<br>Akantor: Mascella ×161<br>Lunastra: Criniera ×63 | 3.500.000 |
+| Gemma Stamina su II | 2 | 250 | Gioiello lapislazuli ×8<br>Kushala Daora ruggine: Piastra ×76<br>Akantor: Mascella ×26 | 1.188.500 |
+| Gemma Stamina su III | 3 | 350 | Gioiello lapislazuli ×10<br>Akantor: Mascella ×242<br>Lunastra: Criniera ×95 | 3.500.000 |
 
 
 ## Vedi anche

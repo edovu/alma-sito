@@ -10,8 +10,8 @@ Materiale **raro** del [Fatalis bianco](../mostri/100-fatalis-bianco.md), il mos
 
 ## A cosa serve
 
-- **Armi:** Finale V (tutte le classi, ×1.233); Finale VI (tutte le classi, ×1.399); Finale VII (tutte le classi, ×1.818); Finale VIII (tutte le classi, ×2.350)
-- **Armature:** [Set Fatalis bianco](../armature/set-fatalis-bianco.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
+- **Armi:** Finale V (tutte le classi, ×1.850); Finale VI (tutte le classi, ×2.239); Finale VII (tutte le classi, ×3.091); Finale VIII (tutte le classi, ×4.230)
+- **Armature:** [Set Fatalis bianco](../armature/set-fatalis-bianco.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

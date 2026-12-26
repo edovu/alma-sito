@@ -19,8 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | danni ×1,2 sul colpo del Corno che attiva una melodia; +0,2 su quello che ne attiva una seconda |
-| 2 | danni ×1,4 sul colpo del Corno che attiva una melodia; +0,2 su quello che ne attiva una seconda |
+| 1 | danni ×1,25 sul colpo del Corno che attiva una melodia |
+| 2 | danni ×1,5 sul colpo del Corno che attiva una melodia |
 
 ## Dove si trova
 
@@ -38,7 +38,7 @@
 |---|---|---|---|---|
 | Gemma fusa Incoraggiare 2 · Maestro del Ko 1 | 2 | 1 |  | 0 |
 | Gemma Incoraggiare I | 1 | 60 | Gioiello suiko ×3<br>Seltas: Carapace ×17 | 20.200 |
-| Gemma Incoraggiare II | 2 | 200 | Gioiello scorrisangue ×8<br>Najarala: Scaglia ×50<br>Rathian rosa: Punta ×14 | 833.600 |
+| Gemma Incoraggiare II | 2 | 200 | Gioiello scorrisangue ×8<br>Najarala: Scaglia ×60<br>Rathian rosa: Punta ×17 | 833.600 |
 
 ### Abilità combinate
 

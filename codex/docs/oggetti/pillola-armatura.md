@@ -1,6 +1,6 @@
 # Pillola armatura
 
-Consumabile da usare in caccia: **difesa +10% (+1% ogni 100 livelli)** (durata: 3 contrattacchi +3 ogni 100 livelli).
+Consumabile da usare in caccia: **difesa +10% (+1% ogni 100 livelli)** (durata: prossimi 3 contrattacchi subiti +3 ogni 100 livelli).
 
 ## Dove si ottiene
 
@@ -17,8 +17,8 @@ Consumabile da usare in caccia: **difesa +10% (+1% ogni 100 livelli)** (durata: 
 
 ## Limiti
 
-- Effetto: difesa +10% (+1% ogni 100 livelli); durata: 3 contrattacchi +3 ogni 100 livelli. Vale solo per chi lo usa e solo sul mostro in corso.
-- Non si somma a Seme armatura.
+- Effetto: difesa +10% (+1% ogni 100 livelli); durata: prossimi 3 contrattacchi subiti +3 ogni 100 livelli. Vale solo per chi lo usa e solo sul mostro in corso.
+- Non si somma a Seme armatura: vale il bonus più alto.
 
 ---
 

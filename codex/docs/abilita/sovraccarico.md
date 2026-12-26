@@ -49,8 +49,8 @@
 | Gemma fusa Sovraccarico 3 · Balistica 2 | 3 | 1 |  | 0 |
 | Gemma fusa Sovraccarico 3 · Difesa su 2 | 3 | 1 |  | 0 |
 | Gemma Sovraccarico I | 1 | 120 | Gioiello akito ×3<br>Lagiacrus: Scaglia ×28 | 42.600 |
-| Gemma Sovraccarico II | 2 | 250 | Gioiello lucedisol ×8<br>Shen Gaoren: Corazza ×50<br>Fatalis: Occhio ×14 | 385.500 |
-| Gemma Sovraccarico III | 3 | 350 | Gioiello lapislazuli ×10<br>Shen Gaoren: Gemma ×161<br>Fatalis: Gemma ×63 | 3.500.000 |
+| Gemma Sovraccarico II | 2 | 250 | Gioiello lucedisol ×8<br>Shen Gaoren: Corazza ×60<br>Fatalis: Occhio ×17 | 385.500 |
+| Gemma Sovraccarico III | 3 | 350 | Gioiello lapislazuli ×10<br>Shen Gaoren: Gemma ×242<br>Fatalis: Gemma ×95 | 3.500.000 |
 
 ### Gemme Maestro e Dio
 

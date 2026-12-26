@@ -39,16 +39,16 @@
 | [Set Bulldrome](../armature/set-bulldrome.md) | D | Cinta (1 → 2) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Torso (1 → 2) |
 | [Set Congalala](../armature/set-congalala.md) | C | Guanti (1) |
-| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Stivali (1) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Stivali (1 → 2) |
 | [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Stivali (1 → 2) |
 | [Set Gobul](../armature/set-gobul.md) | C | Guanti (1 → 2) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Torso (1 → 2) |
 | [Set Malfestio](../armature/set-malfestio.md) | C | Guanti (1 → 2) |
-| [Set Lavasioth](../armature/set-lavasioth.md) | C | Elmo (1) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Elmo (1 → 2) |
 | [Set Rathalos](../armature/set-rathalos.md) | C | Elmo (1 → 2) |
-| [Set Agnaktor](../armature/set-agnaktor.md) | B | Cinta (1) |
-| [Set Teostra](../armature/set-teostra.md) | B | Stivali (1) |
-| [Set Glavenus](../armature/set-glavenus.md) | B | Guanti (1) |
+| [Set Agnaktor](../armature/set-agnaktor.md) | B | Cinta (1 → 2) |
+| [Set Teostra](../armature/set-teostra.md) | B | Stivali (1 → 2) |
+| [Set Glavenus](../armature/set-glavenus.md) | B | Guanti (1 → 2) |
 | [Set Diablos](../armature/set-diablos.md) | B | Torso (1 → 3) |
 | [Set Najarala](../armature/set-najarala.md) | B | Cinta (1 → 3) |
 | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Guanti (1 → 3) |
@@ -68,6 +68,9 @@
 | Gemma fusa Lupo solitario 2 · Evasione assoluta 2 | 2 | 1 |  | 0 |
 | Gemma fusa Lupo solitario 2 · Guardia 1 | 2 | 1 |  | 0 |
 | Gemma fusa Lupo solitario 2 | 2 | 1 |  | 0 |
+| Gemma fusa Lupo solitario 2 · Evasione 2 | 2 | 1 |  | 0 |
+| Gemma fusa Lupo solitario 2 · Opportunista 2 | 2 | 1 |  | 0 |
+| Gemma fusa Lupo solitario 2 · Anormalità 2 | 2 | 1 |  | 0 |
 | Gemma fusa Lupo solitario 3 | 3 | 1 |  | 0 |
 | Gemma fusa Lupo solitario 3 · Pacifico 1 · Tenacia 1 | 3 | 1 |  | 0 |
 | Gemma fusa Lupo solitario 3 · Colpo fortunato 1 | 3 | 1 |  | 0 |
@@ -78,8 +81,8 @@
 | Gemma fusa Lupo solitario 3 · Recupero 2 | 3 | 1 |  | 0 |
 | Gemma fusa Lupo solitario 3 · Lampo 2 | 3 | 1 |  | 0 |
 | Gemma Lupo solitario I | 1 | 60 | Gioiello suiko ×3<br>Iodrome: Pelle ×17 | 20.200 |
-| Gemma Lupo solitario II | 2 | 200 | Gioiello scorrisangue ×8<br>Valstrax: Scaglia ×50<br>Monoblos bianco: Corno ×14 | 833.600 |
-| Gemma Lupo solitario III | 3 | 300 | Gioiello lapislazuli ×10<br>Valstrax: Gemma ×161<br>Monoblos bianco: Gemma ×63 | 2.500.000 |
+| Gemma Lupo solitario II | 2 | 200 | Gioiello scorrisangue ×8<br>Valstrax: Scaglia ×60<br>Monoblos bianco: Corno ×17 | 833.600 |
+| Gemma Lupo solitario III | 3 | 300 | Gioiello lapislazuli ×10<br>Valstrax: Gemma ×242<br>Monoblos bianco: Gemma ×95 | 2.500.000 |
 
 ### Gemme Maestro e Dio
 

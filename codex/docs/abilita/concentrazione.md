@@ -33,8 +33,6 @@
 | [Set Qurupeco](../armature/set-qurupeco.md) | C | Stivali (1 → 2) |
 | [Set Nerscylla](../armature/set-nerscylla.md) | C | Guanti (2) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Guanti (1 → 2) |
-| [Set Gobul](../armature/set-gobul.md) | C | Guanti (2) |
-| [Set Tigrex](../armature/set-tigrex.md) | C | Guanti (2) |
 | [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Torso (2) |
 | [Set Glavenus](../armature/set-glavenus.md) | B | Cinta (2) |
 | [Set Diablos](../armature/set-diablos.md) | B | Cinta (2) |
@@ -51,7 +49,7 @@
 | Gemma fusa Concentrazione 2 · Schivata critica 2 | 2 | 1 |  | 0 |
 | Gemma fusa Concentrazione 2 · Bonus critico 2 | 2 | 1 |  | 0 |
 | Gemma Concentrazione I | 1 | 120 | Gioiello akito ×3<br>Malfestio: Becco ×28 | 55.900 |
-| Gemma Concentrazione II | 2 | 250 | Gioiello scorrisangue ×8<br>Shagaru Magala: Mantello ×50<br>Rajang furioso: Pelle ×14 | 833.600 |
+| Gemma Concentrazione II | 2 | 250 | Gioiello scorrisangue ×8<br>Shagaru Magala: Mantello ×60<br>Rajang furioso: Pelle ×17 | 833.600 |
 
 ### Abilità combinate
 

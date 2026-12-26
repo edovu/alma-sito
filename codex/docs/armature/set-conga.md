@@ -72,11 +72,11 @@ Armatura di **rango D**, con i materiali del [Conga](../mostri/003-conga.md) (gr
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Conga | 666 | 1 | [Adrenalina](../abilita/adrenalina.md) 3 | [Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×360<br>[Conga: Artiglio](../oggetti/conga-artiglio.md) ×216<br>[Conga: Sacca di gas](../oggetti/conga-sacca-di-gas.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 207.530 |
-| Cotta Conga | 666 | 1 | [Vita su](../abilita/vita-su.md) 3 | [Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×360<br>[Conga: Artiglio](../oggetti/conga-artiglio.md) ×216<br>[Conga: Sacca di gas](../oggetti/conga-sacca-di-gas.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 207.530 |
-| Bracciali Conga | 666 | 1 | [Kickboxer](../abilita/kickboxer.md) 2 | [Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×360<br>[Conga: Artiglio](../oggetti/conga-artiglio.md) ×216<br>[Conga: Sacca di gas](../oggetti/conga-sacca-di-gas.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 207.530 |
-| Spira Conga | 666 | 1 | [Recupero](../abilita/recupero.md) 3 | [Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×360<br>[Conga: Artiglio](../oggetti/conga-artiglio.md) ×216<br>[Conga: Sacca di gas](../oggetti/conga-sacca-di-gas.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 207.530 |
-| Schinieri Conga | 666 | 1 | [Oscurità](../abilita/oscurita.md) 2 | [Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×360<br>[Conga: Artiglio](../oggetti/conga-artiglio.md) ×216<br>[Conga: Sacca di gas](../oggetti/conga-sacca-di-gas.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 207.530 |
+| Elmo Conga | 666 | 1 | [Adrenalina](../abilita/adrenalina.md) 3 | [Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×450<br>[Conga: Artiglio](../oggetti/conga-artiglio.md) ×270<br>[Conga: Sacca di gas](../oggetti/conga-sacca-di-gas.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 207.530 |
+| Cotta Conga | 666 | 1 | [Vita su](../abilita/vita-su.md) 3 | [Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×450<br>[Conga: Artiglio](../oggetti/conga-artiglio.md) ×270<br>[Conga: Sacca di gas](../oggetti/conga-sacca-di-gas.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 207.530 |
+| Bracciali Conga | 666 | 1 | [Kickboxer](../abilita/kickboxer.md) 2 | [Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×450<br>[Conga: Artiglio](../oggetti/conga-artiglio.md) ×270<br>[Conga: Sacca di gas](../oggetti/conga-sacca-di-gas.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 207.530 |
+| Spira Conga | 666 | 1 | [Recupero](../abilita/recupero.md) 3 | [Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×450<br>[Conga: Artiglio](../oggetti/conga-artiglio.md) ×270<br>[Conga: Sacca di gas](../oggetti/conga-sacca-di-gas.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 207.530 |
+| Schinieri Conga | 666 | 1 | [Oscurità](../abilita/oscurita.md) 2 | [Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×450<br>[Conga: Artiglio](../oggetti/conga-artiglio.md) ×270<br>[Conga: Sacca di gas](../oggetti/conga-sacca-di-gas.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 207.530 |
 | **Totale** | **3.330** | **5** |  |  |  |
 
 </div>

@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Categoria | Set |
-| Livello massimo | 3 |
+| Livello massimo | 2 |
 | Armi | tutte |
 | Si trova su | armature, gemme |
 
@@ -19,22 +19,22 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | attacco +5% |
-| 2 | attacco +10% |
-| 3 | attacco +17% |
+| 1 | attacco +10% |
+| 2 | attacco +15% |
 
 ## Dove si trova
 
-**Essenza dei set:** [Set Rathalos](../armature/set-rathalos.md), [Set Rathian dorata](../armature/set-rathian-dorata.md), [Set Rathalos argentato](../armature/set-rathalos-argentato.md) (2 pezzi = liv 1, 3-4 pezzi = liv 2, 5 pezzi = liv 3)
+**Essenza dei set:** [Set Rathalos](../armature/set-rathalos.md), [Set Rathian dorata](../armature/set-rathian-dorata.md), [Set Rathalos argentato](../armature/set-rathalos-argentato.md) (2 pezzi = liv 1, 3 o più pezzi = liv 2)
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Essenza del Rathalos | 1 | 300 | Gioiello lapislazuli ×5<br>Rathalos: Corazza ×28<br>Rathalos: Gemma ×9 | 833.600 |
-| Gemma Essenza del Rathalos II | 2 | 350 | Gioiello lapislazuli ×8<br>Rathalos: Corazza ×63<br>Rathalos: Gemma ×21 | 3.500.000 |
+| Gemma Essenza del Rathalos I | 1 | 300 | Rathalos: Scaglia ×10<br>Rathalos: Corazza ×6 | 20.000 |
+| Gemma Essenza del Rathalos II | 2 | 350 | Rathalos: Corazza ×45<br>Rathalos: Gemma ×15 | 300.000 |
+| Gemma Essenza del Rathalos III | 3 | 450 | Rathalos: Gemma ×150 | 2.500.000 |
 
-La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati; la gemma essenza II dà invece +1 livello dell'essenza, con la stessa condizione e fino al massimo.
+La gemma essenza I dà +1 livello se l'essenza è già attiva con i pezzi indossati; la II dà +1 livello anche senza pezzi; la III dà il livello massimo anche senza pezzi. Si arriva sempre al massimo dell'essenza, non oltre.
 
 
 ## Vedi anche

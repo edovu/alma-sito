@@ -5,7 +5,6 @@ Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +3, [Kickboxer](../ab
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Cotta Rajang furioso.
 
 ## A cosa serve
 

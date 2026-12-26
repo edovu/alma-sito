@@ -10,8 +10,8 @@ Materiale **non comune** del [Agnaktor](../mostri/054-agnaktor.md), il mostro di
 
 ## A cosa serve
 
-- **Armature:** [Set Agnaktor](../armature/set-agnaktor.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×216 a pezzo)
-- **Gemme:** [Gemma Artiglieria II](gemma-artiglieria-ii.md) ×50, [Gemma Evasione II](gemma-evasione-ii.md) ×14, [Gemma Schivata critica II](gemma-schivata-critica-ii.md) ×14, [Gemma Evasione potente II](gemma-evasione-potente-ii.md) ×14
+- **Armature:** [Set Agnaktor](../armature/set-agnaktor.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×270 a pezzo)
+- **Gemme:** [Gemma Artiglieria II](gemma-artiglieria-ii.md) ×60, [Gemma Evasione II](gemma-evasione-ii.md) ×17, [Gemma Schivata critica II](gemma-schivata-critica-ii.md) ×17, [Gemma Evasione potente II](gemma-evasione-potente-ii.md) ×17
 - **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 5 ×563 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

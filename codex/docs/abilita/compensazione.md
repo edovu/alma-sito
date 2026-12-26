@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Danno base (attacco × arma, prima della difesa del mostro) ×1,6; i critici non fanno danni in più (moltiplicatore del critico sempre ×1).
+Danno base (attacco × arma, prima della difesa del mostro) ×1,8; i critici non fanno danni in più.
 
 ## Dove si trova
 

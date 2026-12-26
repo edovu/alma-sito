@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | moltiplicatore critico +0,05 |
-| 2 | moltiplicatore critico +0,1 |
-| 3 | moltiplicatore critico +0,2 |
+| 1 | moltiplicatore critico +0,1 |
+| 2 | moltiplicatore critico +0,15 |
+| 3 | moltiplicatore critico +0,3 |
 
 ## Dove si trova
 
@@ -40,7 +40,7 @@
 | [Set Monoblos](../armature/set-monoblos.md) | C | Elmo (1 → 2) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Elmo (2) |
 | [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Torso (1 → 2) |
-| [Set Lavasioth](../armature/set-lavasioth.md) | C | Cinta (1) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Cinta (1 → 2) |
 | [Set Rathalos](../armature/set-rathalos.md) | C | Stivali (1 → 2) |
 | [Set Kirin](../armature/set-kirin.md) | C | Elmo (1 → 2) |
 | [Set Nargacuga](../armature/set-nargacuga.md) | B | Cinta (1 → 2) |
@@ -84,6 +84,8 @@
 | Gemma fusa Bonus critico 2 · Punto debole 2 | 2 | 1 |  | 0 |
 | Gemma fusa Bonus critico 2 · Amicizia 2 | 2 | 1 |  | 0 |
 | Gemma fusa Bonus critico 2 · Instancabile 2 | 2 | 1 |  | 0 |
+| Gemma fusa Bonus critico 2 · Oscurità 2 | 2 | 1 |  | 0 |
+| Gemma fusa Bonus critico 2 · Lampo 2 | 2 | 1 |  | 0 |
 | Gemma fusa Bonus critico 3 · Evasione 2 | 3 | 1 |  | 0 |
 | Gemma fusa Bonus critico 3 · Attacco paralisi 1 | 3 | 1 |  | 0 |
 | Gemma fusa Bonus critico 3 · Scherma 2 | 3 | 1 |  | 0 |
@@ -95,8 +97,8 @@
 | Gemma fusa Bonus critico 3 · Punto debole 2 | 3 | 1 |  | 0 |
 | Gemma fusa Bonus critico 3 · Medicina 2 | 3 | 1 |  | 0 |
 | Gemma Bonus critico I | 1 | 120 | Gioiello akito ×3<br>Teostra: Scaglia ×33<br>Teostra: Criniera ×11 | 128.500 |
-| Gemma Bonus critico II | 2 | 250 | Gioiello lapislazuli ×8<br>Akantor: Mascella ×63<br>Lunastra: Criniera ×21 | 1.188.500 |
-| Gemma Bonus critico III | 3 | 350 | Gioiello lapislazuli ×10<br>Akantor: Gemma ×161<br>Lunastra: Gemma ×63 | 3.500.000 |
+| Gemma Bonus critico II | 2 | 250 | Gioiello lapislazuli ×8<br>Akantor: Mascella ×76<br>Lunastra: Criniera ×26 | 1.188.500 |
+| Gemma Bonus critico III | 3 | 350 | Gioiello lapislazuli ×10<br>Akantor: Gemma ×242<br>Lunastra: Gemma ×95 | 3.500.000 |
 
 ### Abilità combinate
 

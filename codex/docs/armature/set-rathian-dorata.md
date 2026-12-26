@@ -3,9 +3,8 @@
 Armatura di **rango A**, con i materiali del [Rathian dorata](../mostri/084-rathian-dorata.md) (grado 84), 5 pezzi. Essenza: [Essenza del Rathalos](../abilita/essenza-del-rathalos.md).
 
 !!! abstract "Essenza del Rathalos"
-    - **Livello 1** (2 pezzi): attacco +5%
-    - **Livello 2** (3-4 pezzi): attacco +10%
-    - **Livello 3** (5 pezzi): attacco +17%
+    - **Livello 1** (2 pezzi): attacco +10%
+    - **Livello 2** (3 o più pezzi): attacco +15%
 
 ## Pezzi
 
@@ -77,11 +76,11 @@ Armatura di **rango A**, con i materiali del [Rathian dorata](../mostri/084-rath
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathian dorata | 683 | 3 | [Anormalità](../abilita/anormalita.md) 3<br>[Instancabile](../abilita/instancabile.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathian dorata: Scaglia](../oggetti/rathian-dorata-scaglia.md) ×360<br>[Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) ×216<br>[Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 228.360 |
-| Cotta Rathian dorata | 683 | 3 | [Anormalità](../abilita/anormalita.md) 3<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathian dorata: Scaglia](../oggetti/rathian-dorata-scaglia.md) ×360<br>[Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) ×216<br>[Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 228.360 |
-| Bracciali Rathian dorata | 683 | 3 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Tenacia](../abilita/tenacia.md) 1<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathian dorata: Scaglia](../oggetti/rathian-dorata-scaglia.md) ×360<br>[Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) ×216<br>[Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 228.360 |
-| Spira Rathian dorata | 683 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathian dorata: Scaglia](../oggetti/rathian-dorata-scaglia.md) ×360<br>[Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) ×216<br>[Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 228.360 |
-| Schinieri Rathian dorata | 683 | 2 | [Fortezza](../abilita/fortezza.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathian dorata: Scaglia](../oggetti/rathian-dorata-scaglia.md) ×360<br>[Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) ×216<br>[Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 228.360 |
+| Elmo Rathian dorata | 683 | 3 | [Anormalità](../abilita/anormalita.md) 3<br>[Instancabile](../abilita/instancabile.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathian dorata: Scaglia](../oggetti/rathian-dorata-scaglia.md) ×450<br>[Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) ×270<br>[Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.360 |
+| Cotta Rathian dorata | 683 | 3 | [Anormalità](../abilita/anormalita.md) 3<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathian dorata: Scaglia](../oggetti/rathian-dorata-scaglia.md) ×450<br>[Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) ×270<br>[Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.360 |
+| Bracciali Rathian dorata | 683 | 3 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Tenacia](../abilita/tenacia.md) 1<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathian dorata: Scaglia](../oggetti/rathian-dorata-scaglia.md) ×450<br>[Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) ×270<br>[Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.360 |
+| Spira Rathian dorata | 683 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathian dorata: Scaglia](../oggetti/rathian-dorata-scaglia.md) ×450<br>[Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) ×270<br>[Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.360 |
+| Schinieri Rathian dorata | 683 | 2 | [Fortezza](../abilita/fortezza.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathian dorata: Scaglia](../oggetti/rathian-dorata-scaglia.md) ×450<br>[Rathian dorata: Ala](../oggetti/rathian-dorata-ala.md) ×270<br>[Rathian dorata: Gemma](../oggetti/rathian-dorata-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.360 |
 | **Totale** | **3.415** | **13** |  |  |  |
 
 </div>

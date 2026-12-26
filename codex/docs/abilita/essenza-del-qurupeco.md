@@ -19,21 +19,22 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | il bersaglio della missione dà +2 materiali |
-| 2 | il bersaglio della missione dà +3 materiali |
+| 1 | il bersaglio della missione dà i materiali con fortuna (×2 al livello 2) |
+| 2 | il bersaglio della missione dà i materiali con fortuna (×2 al livello 2) |
 
 ## Dove si trova
 
-**Essenza dei set:** [Set Qurupeco](../armature/set-qurupeco.md) (2 pezzi = liv 1, 3-4 pezzi = liv 2, 5 pezzi = liv 3)
+**Essenza dei set:** [Set Qurupeco](../armature/set-qurupeco.md) (2 pezzi = liv 1, 3 o più pezzi = liv 2)
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Essenza del Qurupeco | 1 | 300 | Gioiello lapislazuli ×5<br>Qurupeco: Sacca ×28<br>Qurupeco: Gemma ×9 | 833.600 |
-| Gemma Essenza del Qurupeco II | 2 | 350 | Gioiello lapislazuli ×8<br>Qurupeco: Sacca ×63<br>Qurupeco: Gemma ×21 | 3.500.000 |
+| Gemma Essenza del Qurupeco I | 1 | 300 | Qurupeco: Piuma ×10<br>Qurupeco: Sacca ×6 | 20.000 |
+| Gemma Essenza del Qurupeco II | 2 | 350 | Qurupeco: Sacca ×45<br>Qurupeco: Gemma ×15 | 300.000 |
+| Gemma Essenza del Qurupeco III | 3 | 450 | Qurupeco: Gemma ×150 | 2.500.000 |
 
-La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati; la gemma essenza II dà invece +1 livello dell'essenza, con la stessa condizione e fino al massimo.
+La gemma essenza I dà +1 livello se l'essenza è già attiva con i pezzi indossati; la II dà +1 livello anche senza pezzi; la III dà il livello massimo anche senza pezzi. Si arriva sempre al massimo dell'essenza, non oltre.
 
 
 ## Vedi anche

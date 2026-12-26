@@ -10,8 +10,8 @@ Materiale **raro** del [Valstrax](../mostri/078-valstrax.md), il mostro di grado
 
 ## A cosa serve
 
-- **Armature:** [Set Valstrax](../armature/set-valstrax.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
-- **Gemme:** [Gemma Colpo disarmato III](gemma-colpo-disarmato-iii.md) ×63, [Gemma Lupo solitario III](gemma-lupo-solitario-iii.md) ×161, [Gemma Essenza del Valstrax](gemma-essenza-del-valstrax.md) ×9, [Gemma Essenza del Valstrax II](gemma-essenza-del-valstrax-ii.md) ×21
+- **Armature:** [Set Valstrax](../armature/set-valstrax.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Colpo disarmato III](gemma-colpo-disarmato-iii.md) ×95, [Gemma Lupo solitario III](gemma-lupo-solitario-iii.md) ×242, [Gemma Essenza del Valstrax II](gemma-essenza-del-valstrax-ii.md) ×15, [Gemma Essenza del Valstrax III](gemma-essenza-del-valstrax-iii.md) ×150
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

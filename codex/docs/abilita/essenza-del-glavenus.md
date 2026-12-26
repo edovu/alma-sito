@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Categoria | Set |
-| Livello massimo | 3 |
+| Livello massimo | 2 |
 | Armi | tutte |
 | Si trova su | armature, gemme |
 
@@ -17,20 +17,21 @@
 
 ## Effetto
 
-Potenzia Attacco perforante: +1 livello (2 pezzi) / +2 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2; dà anche perforazione +0,1 e danno ×1,05.
+Potenzia Attacco perforante: +X livelli, fino al massimo + 2 (+0,1 a livello).
 
 ## Dove si trova
 
-**Essenza dei set:** [Set Glavenus](../armature/set-glavenus.md) (2 pezzi = liv 1, 3-4 pezzi = liv 2, 5 pezzi = liv 3)
+**Essenza dei set:** [Set Glavenus](../armature/set-glavenus.md) (2 pezzi = liv 1, 3 o più pezzi = liv 2)
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Essenza del Glavenus | 1 | 300 | Gioiello lapislazuli ×5<br>Glavenus: Coda ×28<br>Glavenus: Gemma ×9 | 833.600 |
-| Gemma Essenza del Glavenus II | 2 | 350 | Gioiello lapislazuli ×8<br>Glavenus: Coda ×63<br>Glavenus: Gemma ×21 | 3.500.000 |
+| Gemma Essenza del Glavenus I | 1 | 300 | Glavenus: Scaglia ×10<br>Glavenus: Coda ×6 | 20.000 |
+| Gemma Essenza del Glavenus II | 2 | 350 | Glavenus: Coda ×45<br>Glavenus: Gemma ×15 | 300.000 |
+| Gemma Essenza del Glavenus III | 3 | 450 | Glavenus: Gemma ×150 | 2.500.000 |
 
-La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati; la gemma essenza II dà invece +1 livello dell'essenza, con la stessa condizione e fino al massimo.
+La gemma essenza I dà +1 livello se l'essenza è già attiva con i pezzi indossati; la II dà +1 livello anche senza pezzi; la III dà il livello massimo anche senza pezzi. Si arriva sempre al massimo dell'essenza, non oltre.
 
 
 ## Vedi anche

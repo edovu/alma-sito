@@ -5,7 +5,7 @@ Gemma fusa: [Difesa su](../abilita/difesa-su.md) +2, [Fortezza](../abilita/forte
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Bracciali Ludroth Reale, Elmo Khezu, Schinieri Daimyo Hermitaur prugna, Schinieri Gammoth, Schinieri Lavasioth.
+- Pezzi che danno questa gemma: Bracciali Ludroth Reale, Elmo Khezu, Schinieri Daimyo Hermitaur prugna, Schinieri Gammoth, Schinieri Lavasioth, Spira Yian Kut-Ku blu.
 
 ## A cosa serve
 

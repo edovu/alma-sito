@@ -10,12 +10,12 @@ Al mercato si **comprano** consumabili, gioielli e ticket, si **vendono** materi
 | [Pillola demoniaca](../oggetti/pillola-demoniaca.md) | consumabile | attacco +10% (+1% ogni 100 livelli) | 1.600 zenny | 250 | senza limite |
 | [Seme armatura](../oggetti/seme-armatura.md) | consumabile | difesa +5% | 890 zenny | 10 | senza limite |
 | [Pillola armatura](../oggetti/pillola-armatura.md) | consumabile | difesa +10% (+1% ogni 100 livelli) | 1.600 zenny | 250 | senza limite |
-| [Palla pittura](../oggetti/palla-pittura.md) | consumabile | marchia il mostro: se scappa, la prossima volta che compare parte con il 10% di vita in meno | 5.000 × (8 × ciclo − 5) | 1 | senza limite |
-| [Cote](../oggetti/cote.md) | consumabile | affinità +10 (+2 ogni 100 livelli) | 1.300 zenny | 30 | senza limite |
-| [Mega cote](../oggetti/mega-cote.md) | consumabile | affinità +20 (+2 ogni 100 livelli) | 2.100 zenny | 250 | senza limite |
-| [Pozione](../oggetti/pozione.md) | consumabile | recupera il 30% della vita max | 930 zenny | 1 | senza limite |
+| [Palla pittura](../oggetti/palla-pittura.md) | consumabile | marchia il mostro: se scappa, la prossima volta che compare parte con il 10% di vita in meno | 15.000 zenny | 1 | senza limite |
+| [Cote](../oggetti/cote.md) | consumabile | affinità +10 punti (+2 ogni 100 livelli) | 1.300 zenny | 30 | senza limite |
+| [Mega cote](../oggetti/mega-cote.md) | consumabile | affinità +20 punti (+2 ogni 100 livelli) | 2.100 zenny | 250 | senza limite |
+| [Pozione](../oggetti/pozione.md) | consumabile | recupera 30% della vita max | 930 zenny | 1 | senza limite |
 | [Bomba botte](../oggetti/bomba-botte.md) | consumabile | danno pari allo 0,5% della vita max del mostro (ignora difesa) | 1.100 zenny | 50 | senza limite |
-| [Mega pozione](../oggetti/mega-pozione.md) | consumabile | recupera il 50% della vita max | 2.800 zenny | 1 | senza limite |
+| [Mega pozione](../oggetti/mega-pozione.md) | consumabile | recupera 50% della vita max | 2.800 zenny | 1 | senza limite |
 | [Pozione max](../oggetti/pozione-max.md) | consumabile | recupera tutta la vita | 6.500 zenny | 250 | senza limite |
 | [Bomba botte +](../oggetti/bomba-botte-plus.md) | consumabile | danno pari all'1% della vita max del mostro (ignora difesa) | 2.200 zenny | 50 | senza limite |
 | [Mega bomba botte](../oggetti/mega-bomba-botte.md) | consumabile | danno pari al 2% della vita max del mostro (ignora difesa) | 5.500 zenny | 50 | senza limite |
@@ -48,6 +48,7 @@ Il prezzo dei consumabili **cresce con il tuo livello** (la Palla pittura invece
 | Pillola demoniaca | 1.600 zenny |
 | Seme armatura | 890 zenny |
 | Pillola armatura | 1.600 zenny |
+| Palla pittura | 15.000 zenny |
 | Cote | 1.300 zenny |
 | Mega cote | 2.100 zenny |
 | Pozione | 930 zenny |
@@ -70,6 +71,7 @@ Il prezzo dei consumabili **cresce con il tuo livello** (la Palla pittura invece
 | Pillola demoniaca | 23.000 zenny |
 | Seme armatura | 12.000 zenny |
 | Pillola armatura | 23.000 zenny |
+| Palla pittura | — zenny |
 | Cote | 18.000 zenny |
 | Mega cote | 29.000 zenny |
 | Pozione | 13.000 zenny |
@@ -92,6 +94,7 @@ Il prezzo dei consumabili **cresce con il tuo livello** (la Palla pittura invece
 | Pillola demoniaca | 48.000 zenny |
 | Seme armatura | 26.000 zenny |
 | Pillola armatura | 48.000 zenny |
+| Palla pittura | — zenny |
 | Cote | 39.000 zenny |
 | Mega cote | 63.000 zenny |
 | Pozione | 28.000 zenny |
@@ -114,6 +117,7 @@ Il prezzo dei consumabili **cresce con il tuo livello** (la Palla pittura invece
 | Pillola demoniaca | 140.000 zenny |
 | Seme armatura | 80.000 zenny |
 | Pillola armatura | 140.000 zenny |
+| Palla pittura | — zenny |
 | Cote | 120.000 zenny |
 | Mega cote | 180.000 zenny |
 | Pozione | 84.000 zenny |

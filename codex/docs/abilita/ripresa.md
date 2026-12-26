@@ -36,13 +36,11 @@
 | [Set Seltas](../armature/set-seltas.md) | C | Torso (1) |
 | [Set Khezu](../armature/set-khezu.md) | C | Guanti (1) |
 | [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Guanti (1 → 2) |
-| [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Elmo (2) |
 | [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Stivali (2) |
 | [Set Nerscylla](../armature/set-nerscylla.md) | C | Elmo (2), Torso (2) |
 | [Set Rathian](../armature/set-rathian.md) | C | Elmo (2) |
 | [Set Plesioth](../armature/set-plesioth.md) | C | Torso (2) |
 | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Cinta (1 → 2) |
-| [Set Basarios](../armature/set-basarios.md) | C | Elmo (2) |
 | [Set Malfestio](../armature/set-malfestio.md) | C | Stivali (1 → 2) |
 | [Set Lavasioth](../armature/set-lavasioth.md) | C | Torso (2) |
 | [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Elmo (2), Torso (2) |
@@ -68,11 +66,12 @@
 | Gemma fusa Ripresa 2 · Peso piuma 1 | 2 | 1 |  | 0 |
 | Gemma fusa Ripresa 2 · Tenacia 1 | 2 | 1 |  | 0 |
 | Gemma fusa Ripresa 2 · Colpo fortunato 1 | 2 | 1 |  | 0 |
+| Gemma fusa Ripresa 2 · Recupero 1 | 2 | 1 |  | 0 |
 | Gemma fusa Ripresa 3 · Indebolito 2 | 3 | 1 |  | 0 |
 | Gemma fusa Ripresa 3 · Re del Kickboxing 1 | 3 | 1 |  | 0 |
 | Gemma Ripresa I | 1 | 60 | Gioiello suiko ×3<br>Nerscylla: Carapace ×17 | 20.200 |
-| Gemma Ripresa II | 2 | 200 | Gioiello scorrisangue ×8<br>Lagiacrus: Artiglio ×50<br>Zinogre: Pelo ×14 | 833.600 |
-| Gemma Ripresa III | 3 | 300 | Gioiello lapislazuli ×10<br>Lagiacrus: Gemma ×161<br>Zinogre: Gemma ×63 | 2.500.000 |
+| Gemma Ripresa II | 2 | 200 | Gioiello scorrisangue ×8<br>Lagiacrus: Artiglio ×60<br>Zinogre: Pelo ×17 | 833.600 |
+| Gemma Ripresa III | 3 | 300 | Gioiello lapislazuli ×10<br>Lagiacrus: Gemma ×242<br>Zinogre: Gemma ×95 | 2.500.000 |
 
 
 ## Vedi anche

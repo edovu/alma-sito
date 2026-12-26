@@ -1,6 +1,6 @@
 # Spada lunga
 
-Arma da taglio. Due giri da tre colpi, il secondo più forte; il critico fa sanguinare.
+Arma da taglio. Giri da tre colpi che diventano più forti dal secondo giro in poi; il critico fa sanguinare.
 
 ## Come si calcola il danno
 
@@ -10,18 +10,19 @@ Arma da taglio. Due giri da tre colpi, il secondo più forte; il critico fa sang
 4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,2** più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
 5. **− difesa del mostro** (le armi Tuono e Antico ne ignorano una parte: la *Perforazione*), poi i bonus finali (stati, veleno, essenze di squadra…).
 
-**Esempio:** al livello 100 (attacco 115) con **Spada Lunga Osso VI** (attacco ×1,772), il primo colpo della combo (×1,54) vale 115 × 1,772 × 1,54 ≈ **314**, prima di critico e difesa del mostro.
+**Esempio:** al livello 100 (attacco 115) con **Spada Lunga Osso VI** (attacco ×1,772), il primo colpo della combo (×1,32) vale 115 × 1,772 × 1,32 ≈ **269**, prima di critico e difesa del mostro.
 
 Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
 ## Combo
 
-**Due giri da 3 colpi**, ognuno ×1,4: il primo giro **+10%**, il secondo **+20%**.
+Giro di **3 colpi** sempre più forti: il primo giro **+10%**, dal secondo in poi **+20%** per sempre.
 
-| Colpo | Danno |
-|---|---|
-| 1, 2, 3 | ×1,54 |
-| 4, 5, 6 | ×1,68 |
+| Colpo | Primo giro | Dal secondo giro |
+|---|---|---|
+| 1 | ×1,32 | ×1,44 |
+| 2 | ×1,54 | ×1,68 |
+| 3 | ×1,98 | ×2,16 |
 
 - **Critico**: sanguinamento (+1 stack).
 - Contro un mostro KO: un altro +10%.
@@ -99,14 +100,14 @@ Si parte da un grado I qualsiasi, per esempio **Spada lunga Osso I**. Ogni ramo 
 
 | Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
-| Spada Lunga Tuono I | +110% | — | — | — | — | 15% | Grande Insetto Tuono: Nucleo tonante ×13<br>Khezu: Pelle ×27<br>Kirin: Pelliccia ×27 | 30.722 | — |
-| Spada Lunga Tuono II | +160% | — | — | — | — | 15% | Kirin: Pelliccia ×76<br>Kirin: Criniera ×151<br>Minerale di fucium ×41 | 83.543 | Spada Lunga Tuono I |
-| Spada Lunga Tuono III | +222% | — | — | — | — | 15% | Astalos: Membrana ×158<br>Astalos: Scaglia ×315<br>Pietra focaia ×87 | 147.479 | Spada Lunga Tuono II |
-| Spada Lunga Tuono IV | +298% | — | — | — | — | 15% | Zinogre: Pelo ×258<br>Zinogre: Artiglio ×515<br>Pietra Ultimas ×138 | 219.737 | Spada Lunga Tuono III |
-| Spada Lunga Tuono V | +393% | — | — | — | — | 15% | Khezu rosso: Gemma ×418<br>Khezu rosso: Pelle ×832<br>Pietra Ultimas ×197 | 298.827 | Spada Lunga Tuono IV |
-| Spada Lunga Tuono VI | +511% | — | — | — | — | 15% | Rajang furioso: Gemma ×559<br>Rajang furioso: Pelle ×1.115<br>Ticket sfida IV ×1 | 383.798 | Spada Lunga Tuono V |
-| Spada Lunga Tuono VII | +656% | — | — | — | — | 15% | Rajang furioso: Gemma ×726<br>Rajang furioso: Pelle ×1.450<br>Ticket sfida VI ×1 | 468.769 | Spada Lunga Tuono VI |
-| Spada Lunga Tuono VIII | +836% | — | — | — | — | 15% | Rajang furioso: Gemma ×938<br>Rajang furioso: Pelle ×1.873<br>Ticket sfida VI ×1 | 553.740 | Spada Lunga Tuono VII |
+| Spada Lunga Tuono I | +110% | — | — | — | — | 15% | Grande Insetto Tuono: Nucleo tonante ×15<br>Khezu: Pelle ×30<br>Kirin: Pelliccia ×30 | 30.722 | — |
+| Spada Lunga Tuono II | +160% | — | — | — | — | 15% | Kirin: Pelliccia ×92<br>Kirin: Criniera ×182<br>Minerale di fucium ×50 | 83.543 | Spada Lunga Tuono I |
+| Spada Lunga Tuono III | +222% | — | — | — | — | 15% | Astalos: Membrana ×206<br>Astalos: Scaglia ×410<br>Pietra focaia ×114 | 147.479 | Spada Lunga Tuono II |
+| Spada Lunga Tuono IV | +298% | — | — | — | — | 15% | Zinogre: Pelo ×362<br>Zinogre: Artiglio ×721<br>Pietra Ultimas ×194 | 219.737 | Spada Lunga Tuono III |
+| Spada Lunga Tuono V | +393% | — | — | — | — | 15% | Khezu rosso: Gemma ×627<br>Khezu rosso: Pelle ×1.248<br>Pietra Ultimas ×296 | 298.827 | Spada Lunga Tuono IV |
+| Spada Lunga Tuono VI | +511% | — | — | — | — | 15% | Rajang furioso: Gemma ×895<br>Rajang furioso: Pelle ×1.784<br>Ticket sfida IV ×1 | 383.798 | Spada Lunga Tuono V |
+| Spada Lunga Tuono VII | +656% | — | — | — | — | 15% | Rajang furioso: Gemma ×1.235<br>Rajang furioso: Pelle ×2.465<br>Ticket sfida VI ×1 | 468.769 | Spada Lunga Tuono VI |
+| Spada Lunga Tuono VIII | +836% | — | — | — | — | 15% | Rajang furioso: Gemma ×1.689<br>Rajang furioso: Pelle ×3.372<br>Ticket sfida VI ×1 | 553.740 | Spada Lunga Tuono VII |
 
 </div>
 
@@ -118,14 +119,14 @@ Si parte da un grado I qualsiasi, per esempio **Spada lunga Osso I**. Ogni ramo 
 
 | Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
-| Spada Lunga Status I | +98% | — | — | — | 10% | — | Iodrome: Gemma ×13<br>Gypceros: Cresta ×27<br>Nerscylla: Seta ×27 | 26.657 | — |
-| Spada Lunga Status II | +146% | — | — | — | 16% | — | Gypceros: Cresta ×76<br>Gypceros: Pelle ×151<br>Minerale di fucium ×41 | 78.221 | Spada Lunga Status I |
-| Spada Lunga Status III | +204% | — | — | — | 21% | — | Nerscylla: Seta ×158<br>Nerscylla: Carapace ×315<br>Pietra focaia ×87 | 141.294 | Spada Lunga Status II |
-| Spada Lunga Status IV | +276% | — | — | — | 27% | — | Malfestio: Piuma ×258<br>Malfestio: Becco ×515<br>Pietra Ultimas ×138 | 212.868 | Spada Lunga Status III |
-| Spada Lunga Status V | +366% | — | — | — | 33% | — | Chameleos: Gemma ×418<br>Chameleos: Coda ×832<br>Pietra Ultimas ×197 | 291.383 | Spada Lunga Status IV |
-| Spada Lunga Status VI | +477% | — | — | — | 39% | — | Najarala: Gemma ×559<br>Najarala: Scaglia ×1.115<br>Ticket sfida IV ×1 | 375.850 | Spada Lunga Status V |
-| Spada Lunga Status VII | +615% | — | — | — | 44% | — | Najarala: Gemma ×726<br>Najarala: Scaglia ×1.450<br>Ticket sfida VI ×1 | 460.317 | Spada Lunga Status VI |
-| Spada Lunga Status VIII | +785% | — | — | — | 50% | — | Najarala: Gemma ×938<br>Najarala: Scaglia ×1.873<br>Ticket sfida VI ×1 | 544.784 | Spada Lunga Status VII |
+| Spada Lunga Status I | +98% | — | — | — | 10% | — | Iodrome: Gemma ×15<br>Gypceros: Cresta ×30<br>Nerscylla: Seta ×30 | 26.657 | — |
+| Spada Lunga Status II | +146% | — | — | — | 16% | — | Gypceros: Cresta ×92<br>Gypceros: Pelle ×182<br>Minerale di fucium ×50 | 78.221 | Spada Lunga Status I |
+| Spada Lunga Status III | +204% | — | — | — | 21% | — | Nerscylla: Seta ×206<br>Nerscylla: Carapace ×410<br>Pietra focaia ×114 | 141.294 | Spada Lunga Status II |
+| Spada Lunga Status IV | +276% | — | — | — | 27% | — | Malfestio: Piuma ×362<br>Malfestio: Becco ×721<br>Pietra Ultimas ×194 | 212.868 | Spada Lunga Status III |
+| Spada Lunga Status V | +366% | — | — | — | 33% | — | Chameleos: Gemma ×627<br>Chameleos: Coda ×1.248<br>Pietra Ultimas ×296 | 291.383 | Spada Lunga Status IV |
+| Spada Lunga Status VI | +477% | — | — | — | 39% | — | Najarala: Gemma ×895<br>Najarala: Scaglia ×1.784<br>Ticket sfida IV ×1 | 375.850 | Spada Lunga Status V |
+| Spada Lunga Status VII | +615% | — | — | — | 44% | — | Najarala: Gemma ×1.235<br>Najarala: Scaglia ×2.465<br>Ticket sfida VI ×1 | 460.317 | Spada Lunga Status VI |
+| Spada Lunga Status VIII | +785% | — | — | — | 50% | — | Najarala: Gemma ×1.689<br>Najarala: Scaglia ×3.372<br>Ticket sfida VI ×1 | 544.784 | Spada Lunga Status VII |
 
 </div>
 
@@ -137,14 +138,14 @@ Si parte da un grado I qualsiasi, per esempio **Spada lunga Osso I**. Ogni ramo 
 
 | Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
-| Spada Lunga Marea I | +110% | — | +20% | — | — | — | Ceanataur: Artiglio ×20<br>Daimyo Hermitaur: Chela ×40<br>Ludroth Reale: Criniera ×40 | 41.501 | — |
-| Spada Lunga Marea II | +160% | — | +20% | — | — | — | Ludroth Reale: Criniera ×94<br>Ludroth Reale: Scaglia ×189<br>Minerale di eltalite ×41 | 100.034 | Spada Lunga Marea I |
-| Spada Lunga Marea III | +222% | — | +20% | — | — | — | Gobul: Esca ×184<br>Gobul: Pelle ×369<br>Allfire Stone ×95 | 169.654 | Spada Lunga Marea II |
-| Spada Lunga Marea IV | +298% | — | +20% | — | — | — | Mizutsune: Scaglia ×291<br>Mizutsune: Pinna ×580<br>Pietra Ultimas ×154 | 247.764 | Spada Lunga Marea III |
-| Spada Lunga Marea V | +393% | — | +20% | — | — | — | Plesioth verde: Gemma ×418<br>Plesioth verde: Squama ×832<br>Cristallo dell'aurora ×215 | 332.920 | Spada Lunga Marea IV |
-| Spada Lunga Marea VI | +511% | — | +20% | — | — | — | Amatsu: Gemma ×601<br>Amatsu: Pleura ×1.200<br>Ticket sfida IV ×1 | 424.175 | Spada Lunga Marea V |
-| Spada Lunga Marea VII | +656% | — | +20% | — | — | — | Amatsu: Gemma ×781<br>Amatsu: Pleura ×1.561<br>Ticket sfida VI ×1 | 515.430 | Spada Lunga Marea VI |
-| Spada Lunga Marea VIII | +836% | — | +20% | — | — | — | Amatsu: Gemma ×1.009<br>Amatsu: Pleura ×2.017<br>Ticket sfida VI ×1 | 606.685 | Spada Lunga Marea VII |
+| Spada Lunga Marea I | +110% | — | +20% | — | — | — | Ceanataur: Artiglio ×22<br>Daimyo Hermitaur: Chela ×44<br>Ludroth Reale: Criniera ×44 | 41.501 | — |
+| Spada Lunga Marea II | +160% | — | +20% | — | — | — | Ludroth Reale: Criniera ×113<br>Ludroth Reale: Scaglia ×227<br>Minerale di eltalite ×50 | 100.034 | Spada Lunga Marea I |
+| Spada Lunga Marea III | +222% | — | +20% | — | — | — | Gobul: Esca ×240<br>Gobul: Pelle ×480<br>Allfire Stone ×124 | 169.654 | Spada Lunga Marea II |
+| Spada Lunga Marea IV | +298% | — | +20% | — | — | — | Mizutsune: Scaglia ×408<br>Mizutsune: Pinna ×812<br>Pietra Ultimas ×216 | 247.764 | Spada Lunga Marea III |
+| Spada Lunga Marea V | +393% | — | +20% | — | — | — | Plesioth verde: Gemma ×627<br>Plesioth verde: Squama ×1.248<br>Cristallo dell'aurora ×323 | 332.920 | Spada Lunga Marea IV |
+| Spada Lunga Marea VI | +511% | — | +20% | — | — | — | Amatsu: Gemma ×962<br>Amatsu: Pleura ×1.920<br>Ticket sfida IV ×1 | 424.175 | Spada Lunga Marea V |
+| Spada Lunga Marea VII | +656% | — | +20% | — | — | — | Amatsu: Gemma ×1.328<br>Amatsu: Pleura ×2.654<br>Ticket sfida VI ×1 | 515.430 | Spada Lunga Marea VI |
+| Spada Lunga Marea VIII | +836% | — | +20% | — | — | — | Amatsu: Gemma ×1.817<br>Amatsu: Pleura ×3.631<br>Ticket sfida VI ×1 | 606.685 | Spada Lunga Marea VII |
 
 </div>
 
@@ -156,14 +157,14 @@ Si parte da un grado I qualsiasi, per esempio **Spada lunga Osso I**. Ogni ramo 
 
 | Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
-| Spada Lunga Fiamma I | +140% | — | — | — | — | — | Rathalos azzurro: Gemma ×20<br>Uragaan: Mento ×40<br>Gravios nero: Midollo ×40 | 53.066 | — |
-| Spada Lunga Fiamma II | +197% | — | — | — | — | — | Brachydios: Melma ×94<br>Brachydios: Scaglia ×189<br>Minerale di eltalite ×50 | 114.344 | Spada Lunga Fiamma I |
-| Spada Lunga Fiamma III | +268% | — | — | — | — | — | Rathian dorata: Ala ×212<br>Rathian dorata: Scaglia ×420<br>Allfire Stone ×95 | 185.973 | Spada Lunga Fiamma II |
-| Spada Lunga Fiamma IV | +355% | — | — | — | — | — | Rathalos argentato: Corazza ×322<br>Rathalos argentato: Scaglia ×644<br>Pietra Ultimas ×154 | 265.715 | Spada Lunga Fiamma III |
-| Spada Lunga Fiamma V | +464% | — | — | — | — | — | Akantor: Gemma ×454<br>Akantor: Mascella ×908<br>Cristallo dell'aurora ×234 | 352.266 | Spada Lunga Fiamma IV |
-| Spada Lunga Fiamma VI | +598% | — | — | — | — | — | Lunastra: Gemma ×601<br>Lunastra: Criniera ×1.200<br>Ticket sfida V ×1 | 444.751 | Spada Lunga Fiamma V |
-| Spada Lunga Fiamma VII | +764% | — | — | — | — | — | Lunastra: Gemma ×781<br>Lunastra: Criniera ×1.561<br>Ticket sfida VI ×1 | 537.236 | Spada Lunga Fiamma VI |
-| Spada Lunga Fiamma VIII | +970% | — | — | — | — | — | Lunastra: Gemma ×1.009<br>Lunastra: Criniera ×2.017<br>Ticket sfida VI ×1 | 629.721 | Spada Lunga Fiamma VII |
+| Spada Lunga Fiamma I | +140% | — | — | — | — | — | Rathalos azzurro: Gemma ×22<br>Uragaan: Mento ×44<br>Gravios nero: Midollo ×44 | 53.066 | — |
+| Spada Lunga Fiamma II | +197% | — | — | — | — | — | Brachydios: Melma ×113<br>Brachydios: Scaglia ×227<br>Minerale di eltalite ×60 | 114.344 | Spada Lunga Fiamma I |
+| Spada Lunga Fiamma III | +268% | — | — | — | — | — | Rathian dorata: Ala ×276<br>Rathian dorata: Scaglia ×546<br>Allfire Stone ×124 | 185.973 | Spada Lunga Fiamma II |
+| Spada Lunga Fiamma IV | +355% | — | — | — | — | — | Rathalos argentato: Corazza ×451<br>Rathalos argentato: Scaglia ×902<br>Pietra Ultimas ×216 | 265.715 | Spada Lunga Fiamma III |
+| Spada Lunga Fiamma V | +464% | — | — | — | — | — | Akantor: Gemma ×681<br>Akantor: Mascella ×1.362<br>Cristallo dell'aurora ×351 | 352.266 | Spada Lunga Fiamma IV |
+| Spada Lunga Fiamma VI | +598% | — | — | — | — | — | Lunastra: Gemma ×962<br>Lunastra: Criniera ×1.920<br>Ticket sfida V ×1 | 444.751 | Spada Lunga Fiamma V |
+| Spada Lunga Fiamma VII | +764% | — | — | — | — | — | Lunastra: Gemma ×1.328<br>Lunastra: Criniera ×2.654<br>Ticket sfida VI ×1 | 537.236 | Spada Lunga Fiamma VI |
+| Spada Lunga Fiamma VIII | +970% | — | — | — | — | — | Lunastra: Gemma ×1.817<br>Lunastra: Criniera ×3.631<br>Ticket sfida VI ×1 | 629.721 | Spada Lunga Fiamma VII |
 
 </div>
 
@@ -175,14 +176,14 @@ Si parte da un grado I qualsiasi, per esempio **Spada lunga Osso I**. Ogni ramo 
 
 | Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
-| Spada Lunga Gelo I | +110% | +25% | — | — | — | — | Gammoth: Gemma ×27<br>Blangonga rame: Pelle ×53<br>Kushala Daora ruggine: Piastra ×53 | 78.221 | — |
-| Spada Lunga Gelo II | +160% | +25% | — | — | — | — | Kushala Daora ruggine: Piastra ×113<br>Kushala Daora ruggine: Scaglia ×227<br>Pietra focaia ×60 | 141.294 | Spada Lunga Gelo I |
-| Spada Lunga Gelo III | +222% | +25% | — | — | — | — | Akantor: Mascella ×212<br>Akantor: Scaglia ×420<br>Pietra Ultimas ×110 | 212.868 | Spada Lunga Gelo II |
-| Spada Lunga Gelo IV | +298% | +25% | — | — | — | — | Lunastra: Criniera ×356<br>Lunastra: Scaglia ×709<br>Pietra Ultimas ×166 | 291.383 | Spada Lunga Gelo III |
-| Spada Lunga Gelo V | +393% | +25% | — | — | — | — | Ukanlos: Gemma ×454<br>Ukanlos: Zanna ×908<br>Cristallo dell'aurora ×234 | 375.850 | Spada Lunga Gelo IV |
-| Spada Lunga Gelo VI | +511% | +25% | — | — | — | — | Shagaru Magala: Gemma ×645<br>Shagaru Magala: Mantello ×1.287<br>Ticket sfida V ×1 | 465.576 | Spada Lunga Gelo V |
-| Spada Lunga Gelo VII | +656% | +25% | — | — | — | — | Shagaru Magala: Gemma ×838<br>Shagaru Magala: Mantello ×1.672<br>Ticket sfida VI ×1 | 555.302 | Spada Lunga Gelo VI |
-| Spada Lunga Gelo VIII | +836% | +25% | — | — | — | — | Shagaru Magala: Gemma ×1.083<br>Shagaru Magala: Mantello ×2.161<br>Ticket sfida VI ×1 | 645.028 | Spada Lunga Gelo VII |
+| Spada Lunga Gelo I | +110% | +25% | — | — | — | — | Gammoth: Gemma ×30<br>Blangonga rame: Pelle ×59<br>Kushala Daora ruggine: Piastra ×59 | 78.221 | — |
+| Spada Lunga Gelo II | +160% | +25% | — | — | — | — | Kushala Daora ruggine: Piastra ×136<br>Kushala Daora ruggine: Scaglia ×273<br>Pietra focaia ×72 | 141.294 | Spada Lunga Gelo I |
+| Spada Lunga Gelo III | +222% | +25% | — | — | — | — | Akantor: Mascella ×276<br>Akantor: Scaglia ×546<br>Pietra Ultimas ×143 | 212.868 | Spada Lunga Gelo II |
+| Spada Lunga Gelo IV | +298% | +25% | — | — | — | — | Lunastra: Criniera ×499<br>Lunastra: Scaglia ×993<br>Pietra Ultimas ×233 | 291.383 | Spada Lunga Gelo III |
+| Spada Lunga Gelo V | +393% | +25% | — | — | — | — | Ukanlos: Gemma ×681<br>Ukanlos: Zanna ×1.362<br>Cristallo dell'aurora ×351 | 375.850 | Spada Lunga Gelo IV |
+| Spada Lunga Gelo VI | +511% | +25% | — | — | — | — | Shagaru Magala: Gemma ×1.032<br>Shagaru Magala: Mantello ×2.060<br>Ticket sfida V ×1 | 465.576 | Spada Lunga Gelo V |
+| Spada Lunga Gelo VII | +656% | +25% | — | — | — | — | Shagaru Magala: Gemma ×1.425<br>Shagaru Magala: Mantello ×2.843<br>Ticket sfida VI ×1 | 555.302 | Spada Lunga Gelo VI |
+| Spada Lunga Gelo VIII | +836% | +25% | — | — | — | — | Shagaru Magala: Gemma ×1.950<br>Shagaru Magala: Mantello ×3.890<br>Ticket sfida VI ×1 | 645.028 | Spada Lunga Gelo VII |
 
 </div>
 
@@ -194,14 +195,14 @@ Si parte da un grado I qualsiasi, per esempio **Spada lunga Osso I**. Ogni ramo 
 
 | Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
-| Spada Lunga Drago I | +110% | — | — | 1 | — | — | Chameleos: Gemma ×40<br>Gore Magala: Corno ×80<br>Valstrax: Scaglia ×80 | 135.179 | — |
-| Spada Lunga Drago II | +160% | — | — | 1 | — | — | Valstrax: Scaglia ×151<br>Valstrax: Membrana ×302<br>Allfire Stone ×76 | 200.986 | Spada Lunga Drago I |
-| Spada Lunga Drago III | +222% | — | — | 1 | — | — | Deviljho: Zanna ×262<br>Deviljho: Scaglia ×524<br>Pietra Ultimas ×131 | 272.986 | Spada Lunga Drago II |
-| Spada Lunga Drago IV | +298% | — | — | 2 | — | — | Alatreon: Placca ×386<br>Alatreon: Scaglia ×773<br>Cristallo dell'aurora ×199 | 350.319 | Spada Lunga Drago III |
-| Spada Lunga Drago V | +393% | — | — | 2 | — | — | Lao-Shan Lung: Gemma ×530<br>Lao-Shan Lung: Roccia ×1.060<br>Cristallo dell'aurora ×268 | 432.375 | Spada Lunga Drago IV |
-| Spada Lunga Drago VI | +511% | — | — | 2 | — | — | Shen Gaoren: Gemma ×686<br>Shen Gaoren: Corazza ×1.372<br>Ticket sfida V ×1 | 518.697 | Spada Lunga Drago V |
-| Spada Lunga Drago VII | +656% | — | — | 3 | — | — | Shen Gaoren: Gemma ×892<br>Shen Gaoren: Corazza ×1.784<br>Ticket sfida VI ×1 | 605.019 | Spada Lunga Drago VI |
-| Spada Lunga Drago VIII | +836% | — | — | 3 | — | — | Shen Gaoren: Gemma ×1.153<br>Shen Gaoren: Corazza ×2.305<br>Ticket sfida VI ×1 | 691.341 | Spada Lunga Drago VII |
+| Spada Lunga Drago I | +110% | — | — | 1 | — | — | Chameleos: Gemma ×44<br>Gore Magala: Corno ×88<br>Valstrax: Scaglia ×88 | 135.179 | — |
+| Spada Lunga Drago II | +160% | — | — | 1 | — | — | Valstrax: Scaglia ×182<br>Valstrax: Membrana ×363<br>Allfire Stone ×92 | 200.986 | Spada Lunga Drago I |
+| Spada Lunga Drago III | +222% | — | — | 1 | — | — | Deviljho: Zanna ×341<br>Deviljho: Scaglia ×682<br>Pietra Ultimas ×171 | 272.986 | Spada Lunga Drago II |
+| Spada Lunga Drago IV | +298% | — | — | 2 | — | — | Alatreon: Placca ×541<br>Alatreon: Scaglia ×1.083<br>Cristallo dell'aurora ×279 | 350.319 | Spada Lunga Drago III |
+| Spada Lunga Drago V | +393% | — | — | 2 | — | — | Lao-Shan Lung: Gemma ×795<br>Lao-Shan Lung: Roccia ×1.590<br>Cristallo dell'aurora ×402 | 432.375 | Spada Lunga Drago IV |
+| Spada Lunga Drago VI | +511% | — | — | 2 | — | — | Shen Gaoren: Gemma ×1.098<br>Shen Gaoren: Corazza ×2.196<br>Ticket sfida V ×1 | 518.697 | Spada Lunga Drago V |
+| Spada Lunga Drago VII | +656% | — | — | 3 | — | — | Shen Gaoren: Gemma ×1.517<br>Shen Gaoren: Corazza ×3.033<br>Ticket sfida VI ×1 | 605.019 | Spada Lunga Drago VI |
+| Spada Lunga Drago VIII | +836% | — | — | 3 | — | — | Shen Gaoren: Gemma ×2.076<br>Shen Gaoren: Corazza ×4.149<br>Ticket sfida VI ×1 | 691.341 | Spada Lunga Drago VII |
 
 </div>
 
@@ -213,14 +214,14 @@ Si parte da un grado I qualsiasi, per esempio **Spada lunga Osso I**. Ogni ramo 
 
 | Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
-| Spada Lunga Antico I | +130% | +10% | +10% | 1 | — | 10% | Fatalis: Gemma ×365<br>Fatalis: Occhio ×730<br>Cristallo dell'aurora ×160 | 546.898 | — |
-| Spada Lunga Antico II | +186% | +10% | +10% | 1 | — | 10% | Fatalis: Gemma ×551<br>Fatalis: Occhio ×1.102<br>Cristallo eterno ×259 | 573.268 | Spada Lunga Antico I |
-| Spada Lunga Antico III | +256% | +10% | +10% | 1 | — | 10% | Fatalis cremisi: Gemma ×811<br>Fatalis cremisi: Corno ×1.617<br>Cristallo eterno ×393 | 599.958 | Spada Lunga Antico II |
-| Spada Lunga Antico IV | +343% | +10% | +10% | 1 | — | 10% | Fatalis cremisi: Gemma ×994<br>Fatalis cremisi: Corno ×1.987<br>Cristallo eterno ×494 | 626.959 | Spada Lunga Antico III |
-| Spada Lunga Antico V | +451% | +10% | +10% | 1 | — | 10% | Fatalis bianco: Gemma ×1.233<br>Fatalis bianco: Mantello ×2.466<br>Cristallo eterno ×612 | 654.265 | Spada Lunga Antico IV |
-| Spada Lunga Antico VI | +585% | +10% | +10% | 2 | — | 10% | Fatalis bianco: Gemma ×1.399<br>Fatalis bianco: Mantello ×2.793<br>Ticket sfida V ×1 | 681.869 | Spada Lunga Antico V |
-| Spada Lunga Antico VII | +752% | +10% | +10% | 2 | — | 10% | Fatalis bianco: Gemma ×1.818<br>Fatalis bianco: Mantello ×3.631<br>Ticket sfida VI ×1 | 709.473 | Spada Lunga Antico VI |
-| Spada Lunga Antico VIII | +960% | +10% | +10% | 2 | — | 10% | Fatalis bianco: Gemma ×2.350<br>Fatalis bianco: Mantello ×4.692<br>Ticket sfida VI ×1 | 737.077 | Spada Lunga Antico VII |
+| Spada Lunga Antico I | +130% | +10% | +10% | 1 | — | 10% | Fatalis: Gemma ×402<br>Fatalis: Occhio ×803<br>Cristallo dell'aurora ×176 | 546.898 | — |
+| Spada Lunga Antico II | +186% | +10% | +10% | 1 | — | 10% | Fatalis: Gemma ×662<br>Fatalis: Occhio ×1.323<br>Cristallo eterno ×311 | 573.268 | Spada Lunga Antico I |
+| Spada Lunga Antico III | +256% | +10% | +10% | 1 | — | 10% | Fatalis cremisi: Gemma ×1.055<br>Fatalis cremisi: Corno ×2.103<br>Cristallo eterno ×511 | 599.958 | Spada Lunga Antico II |
+| Spada Lunga Antico IV | +343% | +10% | +10% | 1 | — | 10% | Fatalis cremisi: Gemma ×1.392<br>Fatalis cremisi: Corno ×2.782<br>Cristallo eterno ×692 | 626.959 | Spada Lunga Antico III |
+| Spada Lunga Antico V | +451% | +10% | +10% | 1 | — | 10% | Fatalis bianco: Gemma ×1.850<br>Fatalis bianco: Mantello ×3.699<br>Cristallo eterno ×918 | 654.265 | Spada Lunga Antico IV |
+| Spada Lunga Antico VI | +585% | +10% | +10% | 2 | — | 10% | Fatalis bianco: Gemma ×2.239<br>Fatalis bianco: Mantello ×4.469<br>Ticket sfida V ×1 | 681.869 | Spada Lunga Antico V |
+| Spada Lunga Antico VII | +752% | +10% | +10% | 2 | — | 10% | Fatalis bianco: Gemma ×3.091<br>Fatalis bianco: Mantello ×6.173<br>Ticket sfida VI ×1 | 709.473 | Spada Lunga Antico VI |
+| Spada Lunga Antico VIII | +960% | +10% | +10% | 2 | — | 10% | Fatalis bianco: Gemma ×4.230<br>Fatalis bianco: Mantello ×8.446<br>Ticket sfida VI ×1 | 737.077 | Spada Lunga Antico VII |
 
 </div>
 

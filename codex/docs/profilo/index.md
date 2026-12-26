@@ -547,6 +547,7 @@ Cosa si sblocca salendo di livello.
 | 400 | **Gemme:** Maestro e Dio |
 | 420 | **Fattoria:** [Loto celeste](../oggetti/loto-celeste.md) |
 | 440 | **Spedizione:** [Cima dell'aurora](../spedizioni/cima-dell-aurora.md)<br>**Miniera:** [Cristallo dell'aurora](../oggetti/cristallo-dell-aurora.md) |
+| 450 | **Gemme:** essenza III |
 | 480 | **Fattoria:** [Fiore eterno](../oggetti/fiore-eterno.md) |
 | 490 | **Spedizione:** [Giardino eterno](../spedizioni/giardino-eterno.md)<br>**Miniera:** [Cristallo eterno](../oggetti/cristallo-eterno.md) |
 

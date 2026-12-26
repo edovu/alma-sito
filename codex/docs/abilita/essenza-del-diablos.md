@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Categoria | Set |
-| Livello massimo | 3 |
+| Livello massimo | 2 |
 | Armi | tutte |
 | Si trova su | armature, gemme |
 
@@ -19,22 +19,22 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | con affinità negativa: probabilità 20/30/50% di critico garantito con moltiplicatore +0,9 |
-| 2 | con affinità negativa: probabilità 20/30/50% di critico garantito con moltiplicatore +1,1 |
-| 3 | con affinità negativa: probabilità 20/30/50% di critico garantito con moltiplicatore +1,4 |
+| 1 | con affinità negativa: probabilità 35 / 50% di critico garantito con moltiplicatore +0,9 |
+| 2 | con affinità negativa: probabilità 35 / 50% di critico garantito con moltiplicatore +1,4 |
 
 ## Dove si trova
 
-**Essenza dei set:** [Set Diablos](../armature/set-diablos.md), [Set Diablos nera](../armature/set-diablos-nera.md) (2 pezzi = liv 1, 3-4 pezzi = liv 2, 5 pezzi = liv 3)
+**Essenza dei set:** [Set Diablos](../armature/set-diablos.md), [Set Diablos nera](../armature/set-diablos-nera.md) (2 pezzi = liv 1, 3 o più pezzi = liv 2)
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Essenza del Diablos | 1 | 300 | Gioiello lapislazuli ×5<br>Diablos: Coda ×28<br>Diablos: Gemma ×9 | 833.600 |
-| Gemma Essenza del Diablos II | 2 | 350 | Gioiello lapislazuli ×8<br>Diablos: Coda ×63<br>Diablos: Gemma ×21 | 3.500.000 |
+| Gemma Essenza del Diablos I | 1 | 300 | Diablos: Guscio ×10<br>Diablos: Coda ×6 | 20.000 |
+| Gemma Essenza del Diablos II | 2 | 350 | Diablos: Coda ×45<br>Diablos: Gemma ×15 | 300.000 |
+| Gemma Essenza del Diablos III | 3 | 450 | Diablos: Gemma ×150 | 2.500.000 |
 
-La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati; la gemma essenza II dà invece +1 livello dell'essenza, con la stessa condizione e fino al massimo.
+La gemma essenza I dà +1 livello se l'essenza è già attiva con i pezzi indossati; la II dà +1 livello anche senza pezzi; la III dà il livello massimo anche senza pezzi. Si arriva sempre al massimo dell'essenza, non oltre.
 
 
 ## Vedi anche

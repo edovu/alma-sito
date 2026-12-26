@@ -10,8 +10,8 @@ Materiale **raro** del [Mizutsune](../mostri/058-mizutsune.md), il mostro di gra
 
 ## A cosa serve
 
-- **Armature:** [Set Mizutsune](../armature/set-mizutsune.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
-- **Gemme:** [Gemma Recupero III](gemma-recupero-iii.md) ×161, [Gemma Essenza del Mizutsune](gemma-essenza-del-mizutsune.md) ×9, [Gemma Essenza del Mizutsune II](gemma-essenza-del-mizutsune-ii.md) ×21
+- **Armature:** [Set Mizutsune](../armature/set-mizutsune.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Recupero III](gemma-recupero-iii.md) ×242, [Gemma Essenza del Mizutsune II](gemma-essenza-del-mizutsune-ii.md) ×15, [Gemma Essenza del Mizutsune III](gemma-essenza-del-mizutsune-iii.md) ×150
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

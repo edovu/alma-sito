@@ -86,8 +86,8 @@
 | Gemma fusa Instancabile 3 · Colpo fortunato 1 | 3 | 1 |  | 0 |
 | Gemma fusa Instancabile 3 · Oscurità 2 | 3 | 1 |  | 0 |
 | Gemma Instancabile I | 1 | 60 | Gioiello suiko ×3<br>Velocidrome: Pelle ×17 | 20.200 |
-| Gemma Instancabile II | 2 | 200 | Gioiello scorrisangue ×8<br>Barioth: Zanna ×50<br>Diablos: Coda ×14 | 833.600 |
-| Gemma Instancabile III | 3 | 300 | Gioiello lapislazuli ×10<br>Barioth: Gemma ×161<br>Diablos: Gemma ×63 | 2.500.000 |
+| Gemma Instancabile II | 2 | 200 | Gioiello scorrisangue ×8<br>Barioth: Zanna ×60<br>Diablos: Coda ×17 | 833.600 |
+| Gemma Instancabile III | 3 | 300 | Gioiello lapislazuli ×10<br>Barioth: Gemma ×242<br>Diablos: Gemma ×95 | 2.500.000 |
 
 
 ## Vedi anche

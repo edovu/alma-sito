@@ -10,8 +10,8 @@ Pianta della **Fattoria**, disponibile dal livello 280 del cacciatore.
 
 ## A cosa serve
 
-- **Armature:** [Set Avidità](../armature/set-avidita.md) (T5 ×360 a pezzo)
-- **Gemme:** [Gemma Essenza Avidità](gemma-essenza-avidita.md) ×28, [Gemma Essenza Avidità II](gemma-essenza-avidita-ii.md) ×63
+- **Armature:** [Set Avidità](../armature/set-avidita.md) (T5 ×450 a pezzo)
+- **Gemme:** [Gemma Essenza Avidità I](gemma-essenza-avidita-i.md) ×10, [Gemma Essenza Avidità II](gemma-essenza-avidita-ii.md) ×45
 
 ## Mercato
 

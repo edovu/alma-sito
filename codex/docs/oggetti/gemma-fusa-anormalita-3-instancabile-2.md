@@ -5,7 +5,7 @@ Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Instancabile](../abilit
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Bracciali Chameleos, Cotta Najarala, Elmo Rathian dorata, Spira Lunastra.
+- Pezzi che danno questa gemma: Cotta Najarala, Elmo Rathian dorata, Spira Lunastra.
 
 ## A cosa serve
 

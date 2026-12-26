@@ -10,7 +10,7 @@ Minerale della **Miniera**, disponibile dal livello 270 del cacciatore.
 
 ## A cosa serve
 
-- **Armi:** Brutale V (tutte le classi, ×52); Acqua II (tutte le classi, ×41); Fuoco II (tutte le classi, ×50)
+- **Armi:** Brutale V (tutte le classi, ×52); Acqua II (tutte le classi, ×50); Fuoco II (tutte le classi, ×60)
 - **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 4 ×85, [Balista](../villaggio/balista.md) livello 4 ×85, [Miniera](../villaggio/miniera.md) livello 4 ×85 (totale della gilda)
 
 ## Mercato

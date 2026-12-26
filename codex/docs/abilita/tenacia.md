@@ -26,7 +26,6 @@ Una volta per caccia, un colpo letale lascia a 1 di vita.
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Congalala](../armature/set-congalala.md) | C | Stivali (1) |
-| [Set Rathian](../armature/set-rathian.md) | C | Guanti (1) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Cinta (1) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Torso (1) |
 | [Set Basarios](../armature/set-basarios.md) | C | Cinta (1) |

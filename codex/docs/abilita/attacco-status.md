@@ -29,14 +29,14 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Gypceros](../armature/set-gypceros.md) | C | Stivali (1 → 2) |
-| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Stivali (1 → 2) |
+| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Stivali (1) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Attacco Status I | 1 | 60 | Gioiello suiko ×3<br>Gypceros: Pelle ×17 | 20.200 |
-| Gemma Attacco Status II | 2 | 200 | Gioiello scorrisangue ×8<br>Brachydios: Melma ×50<br>Yama Tsukami: Radice ×14 | 833.600 |
+| Gemma Attacco Status II | 2 | 200 | Gioiello scorrisangue ×8<br>Brachydios: Melma ×60<br>Yama Tsukami: Radice ×17 | 833.600 |
 
 
 ## Vedi anche

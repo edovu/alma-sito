@@ -3,7 +3,7 @@
 !!! note ""
     Nel bot questa classe si chiama **Duals**: è la stessa cosa delle **Doppie lame**.
 
-Arma da taglio. Catene di colpi multipli che fanno sanguinare ed esplodere il mostro.
+Arma da taglio. Colpi rapidi che possono raddoppiare e fanno sanguinare ed esplodere il mostro.
 
 ## Come si calcola il danno
 
@@ -13,28 +13,24 @@ Arma da taglio. Catene di colpi multipli che fanno sanguinare ed esplodere il mo
 4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,2** più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
 5. **− difesa del mostro** (le armi Tuono e Antico ne ignorano una parte: la *Perforazione*), poi i bonus finali (stati, veleno, essenze di squadra…).
 
-**Esempio:** al livello 100 (attacco 115) con **Doppie Lame Osso VI** (attacco ×1,772), il primo colpo della combo (×1,5) vale 115 × 1,772 × 1,5 ≈ **306**, prima di critico e difesa del mostro.
+**Esempio:** al livello 100 (attacco 115) con **Doppie Lame Osso VI** (attacco ×1,772), il primo colpo della combo (×1,2) vale 115 × 1,772 × 1,2 ≈ **245**, prima di critico e difesa del mostro.
 
 Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
 ## Combo
 
-Ogni attacco è una **catena da 1 a 5 colpi**; ogni colpo tira il critico per conto suo.
+Giro di **3 colpi**; ogni colpo può **raddoppiare**.
 
-| Colpi nell'attacco | Danno totale dell'attacco |
-|---|---|
-| 1 | ×1,5 |
-| 2 | ×2,0 |
-| 3 | ×2,4 |
-| 4 | ×2,7 |
-| 5 | ×2,9 |
+| Colpo | Danno | Secondo colpo |
+|---|---|---|
+| 1 | ×1,2 | 20% di probabilità |
+| 2 | ×1,4 | 30% di probabilità |
+| 3 | ×1,4 | 40% di probabilità |
 
-- **Prossimo attacco**: 30% di probabilità di un colpo in più (+10% se l'attacco ha fatto almeno un critico); se no si torna a 1 colpo.
-- Ogni colpo ha il 25% di aggiungere 1 stack di **sanguinamento** e il 25% di un colpo d'**esplosione**.
-- Con le Doppie lame del ramo **Status** la probabilità di paralisi o sonno si tira **per ogni colpo** dell'attacco (3 colpi = 3 tiri); il veleno al primo colpo resta sicuro.
-- La difesa del mostro si toglie una volta sola da tutto l'attacco.
-- [Concentrazione](../abilita/concentrazione.md) +10%/+20% alla probabilità di allungare la catena.
-- Con [Tutto per tutto](../abilita/tutto-per-tutto.md) l'attacco è sempre di 1 colpo.
+- Il **secondo colpo** fa il 20% del primo; con un critico la sua probabilità raddoppia.
+- Ogni colpo (anche il secondo) ha il 25% di aggiungere 1 stack di **sanguinamento** e il 25% di un colpo d'**esplosione**.
+- [Concentrazione](../abilita/concentrazione.md) +10%/+20% alla probabilità del secondo colpo.
+- Con [Tutto per tutto](../abilita/tutto-per-tutto.md) non c'è il secondo colpo.
 
 ## Armi
 
@@ -109,14 +105,14 @@ Si parte da un grado I qualsiasi, per esempio **Duals Osso I**. Ogni ramo parte 
 
 | Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
-| Doppie Lame Tuono I | +110% | — | — | — | — | 15% | Grande Insetto Tuono: Nucleo tonante ×13<br>Khezu: Pelle ×27<br>Kirin: Pelliccia ×27 | 30.722 | — |
-| Doppie Lame Tuono II | +160% | — | — | — | — | 15% | Kirin: Pelliccia ×76<br>Kirin: Criniera ×151<br>Minerale di fucium ×41 | 83.543 | Doppie Lame Tuono I |
-| Doppie Lame Tuono III | +222% | — | — | — | — | 15% | Astalos: Membrana ×158<br>Astalos: Scaglia ×315<br>Pietra focaia ×87 | 147.479 | Doppie Lame Tuono II |
-| Doppie Lame Tuono IV | +298% | — | — | — | — | 15% | Zinogre: Pelo ×258<br>Zinogre: Artiglio ×515<br>Pietra Ultimas ×138 | 219.737 | Doppie Lame Tuono III |
-| Doppie Lame Tuono V | +393% | — | — | — | — | 15% | Khezu rosso: Gemma ×418<br>Khezu rosso: Pelle ×832<br>Pietra Ultimas ×197 | 298.827 | Doppie Lame Tuono IV |
-| Doppie Lame Tuono VI | +511% | — | — | — | — | 15% | Rajang furioso: Gemma ×559<br>Rajang furioso: Pelle ×1.115<br>Ticket sfida IV ×1 | 383.798 | Doppie Lame Tuono V |
-| Doppie Lame Tuono VII | +656% | — | — | — | — | 15% | Rajang furioso: Gemma ×726<br>Rajang furioso: Pelle ×1.450<br>Ticket sfida VI ×1 | 468.769 | Doppie Lame Tuono VI |
-| Doppie Lame Tuono VIII | +836% | — | — | — | — | 15% | Rajang furioso: Gemma ×938<br>Rajang furioso: Pelle ×1.873<br>Ticket sfida VI ×1 | 553.740 | Doppie Lame Tuono VII |
+| Doppie Lame Tuono I | +110% | — | — | — | — | 15% | Grande Insetto Tuono: Nucleo tonante ×15<br>Khezu: Pelle ×30<br>Kirin: Pelliccia ×30 | 30.722 | — |
+| Doppie Lame Tuono II | +160% | — | — | — | — | 15% | Kirin: Pelliccia ×92<br>Kirin: Criniera ×182<br>Minerale di fucium ×50 | 83.543 | Doppie Lame Tuono I |
+| Doppie Lame Tuono III | +222% | — | — | — | — | 15% | Astalos: Membrana ×206<br>Astalos: Scaglia ×410<br>Pietra focaia ×114 | 147.479 | Doppie Lame Tuono II |
+| Doppie Lame Tuono IV | +298% | — | — | — | — | 15% | Zinogre: Pelo ×362<br>Zinogre: Artiglio ×721<br>Pietra Ultimas ×194 | 219.737 | Doppie Lame Tuono III |
+| Doppie Lame Tuono V | +393% | — | — | — | — | 15% | Khezu rosso: Gemma ×627<br>Khezu rosso: Pelle ×1.248<br>Pietra Ultimas ×296 | 298.827 | Doppie Lame Tuono IV |
+| Doppie Lame Tuono VI | +511% | — | — | — | — | 15% | Rajang furioso: Gemma ×895<br>Rajang furioso: Pelle ×1.784<br>Ticket sfida IV ×1 | 383.798 | Doppie Lame Tuono V |
+| Doppie Lame Tuono VII | +656% | — | — | — | — | 15% | Rajang furioso: Gemma ×1.235<br>Rajang furioso: Pelle ×2.465<br>Ticket sfida VI ×1 | 468.769 | Doppie Lame Tuono VI |
+| Doppie Lame Tuono VIII | +836% | — | — | — | — | 15% | Rajang furioso: Gemma ×1.689<br>Rajang furioso: Pelle ×3.372<br>Ticket sfida VI ×1 | 553.740 | Doppie Lame Tuono VII |
 
 </div>
 
@@ -128,14 +124,14 @@ Si parte da un grado I qualsiasi, per esempio **Duals Osso I**. Ogni ramo parte 
 
 | Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
-| Doppie Lame Status I | +98% | — | — | — | 10% | — | Iodrome: Gemma ×13<br>Gypceros: Cresta ×27<br>Nerscylla: Seta ×27 | 26.657 | — |
-| Doppie Lame Status II | +146% | — | — | — | 16% | — | Gypceros: Cresta ×76<br>Gypceros: Pelle ×151<br>Minerale di fucium ×41 | 78.221 | Doppie Lame Status I |
-| Doppie Lame Status III | +204% | — | — | — | 21% | — | Nerscylla: Seta ×158<br>Nerscylla: Carapace ×315<br>Pietra focaia ×87 | 141.294 | Doppie Lame Status II |
-| Doppie Lame Status IV | +276% | — | — | — | 27% | — | Malfestio: Piuma ×258<br>Malfestio: Becco ×515<br>Pietra Ultimas ×138 | 212.868 | Doppie Lame Status III |
-| Doppie Lame Status V | +366% | — | — | — | 33% | — | Chameleos: Gemma ×418<br>Chameleos: Coda ×832<br>Pietra Ultimas ×197 | 291.383 | Doppie Lame Status IV |
-| Doppie Lame Status VI | +477% | — | — | — | 39% | — | Najarala: Gemma ×559<br>Najarala: Scaglia ×1.115<br>Ticket sfida IV ×1 | 375.850 | Doppie Lame Status V |
-| Doppie Lame Status VII | +615% | — | — | — | 44% | — | Najarala: Gemma ×726<br>Najarala: Scaglia ×1.450<br>Ticket sfida VI ×1 | 460.317 | Doppie Lame Status VI |
-| Doppie Lame Status VIII | +785% | — | — | — | 50% | — | Najarala: Gemma ×938<br>Najarala: Scaglia ×1.873<br>Ticket sfida VI ×1 | 544.784 | Doppie Lame Status VII |
+| Doppie Lame Status I | +98% | — | — | — | 10% | — | Iodrome: Gemma ×15<br>Gypceros: Cresta ×30<br>Nerscylla: Seta ×30 | 26.657 | — |
+| Doppie Lame Status II | +146% | — | — | — | 16% | — | Gypceros: Cresta ×92<br>Gypceros: Pelle ×182<br>Minerale di fucium ×50 | 78.221 | Doppie Lame Status I |
+| Doppie Lame Status III | +204% | — | — | — | 21% | — | Nerscylla: Seta ×206<br>Nerscylla: Carapace ×410<br>Pietra focaia ×114 | 141.294 | Doppie Lame Status II |
+| Doppie Lame Status IV | +276% | — | — | — | 27% | — | Malfestio: Piuma ×362<br>Malfestio: Becco ×721<br>Pietra Ultimas ×194 | 212.868 | Doppie Lame Status III |
+| Doppie Lame Status V | +366% | — | — | — | 33% | — | Chameleos: Gemma ×627<br>Chameleos: Coda ×1.248<br>Pietra Ultimas ×296 | 291.383 | Doppie Lame Status IV |
+| Doppie Lame Status VI | +477% | — | — | — | 39% | — | Najarala: Gemma ×895<br>Najarala: Scaglia ×1.784<br>Ticket sfida IV ×1 | 375.850 | Doppie Lame Status V |
+| Doppie Lame Status VII | +615% | — | — | — | 44% | — | Najarala: Gemma ×1.235<br>Najarala: Scaglia ×2.465<br>Ticket sfida VI ×1 | 460.317 | Doppie Lame Status VI |
+| Doppie Lame Status VIII | +785% | — | — | — | 50% | — | Najarala: Gemma ×1.689<br>Najarala: Scaglia ×3.372<br>Ticket sfida VI ×1 | 544.784 | Doppie Lame Status VII |
 
 </div>
 
@@ -147,14 +143,14 @@ Si parte da un grado I qualsiasi, per esempio **Duals Osso I**. Ogni ramo parte 
 
 | Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
-| Doppie Lame Marea I | +110% | — | +20% | — | — | — | Ceanataur: Artiglio ×20<br>Daimyo Hermitaur: Chela ×40<br>Ludroth Reale: Criniera ×40 | 41.501 | — |
-| Doppie Lame Marea II | +160% | — | +20% | — | — | — | Ludroth Reale: Criniera ×94<br>Ludroth Reale: Scaglia ×189<br>Minerale di eltalite ×41 | 100.034 | Doppie Lame Marea I |
-| Doppie Lame Marea III | +222% | — | +20% | — | — | — | Gobul: Esca ×184<br>Gobul: Pelle ×369<br>Allfire Stone ×95 | 169.654 | Doppie Lame Marea II |
-| Doppie Lame Marea IV | +298% | — | +20% | — | — | — | Mizutsune: Scaglia ×291<br>Mizutsune: Pinna ×580<br>Pietra Ultimas ×154 | 247.764 | Doppie Lame Marea III |
-| Doppie Lame Marea V | +393% | — | +20% | — | — | — | Plesioth verde: Gemma ×418<br>Plesioth verde: Squama ×832<br>Cristallo dell'aurora ×215 | 332.920 | Doppie Lame Marea IV |
-| Doppie Lame Marea VI | +511% | — | +20% | — | — | — | Amatsu: Gemma ×601<br>Amatsu: Pleura ×1.200<br>Ticket sfida IV ×1 | 424.175 | Doppie Lame Marea V |
-| Doppie Lame Marea VII | +656% | — | +20% | — | — | — | Amatsu: Gemma ×781<br>Amatsu: Pleura ×1.561<br>Ticket sfida VI ×1 | 515.430 | Doppie Lame Marea VI |
-| Doppie Lame Marea VIII | +836% | — | +20% | — | — | — | Amatsu: Gemma ×1.009<br>Amatsu: Pleura ×2.017<br>Ticket sfida VI ×1 | 606.685 | Doppie Lame Marea VII |
+| Doppie Lame Marea I | +110% | — | +20% | — | — | — | Ceanataur: Artiglio ×22<br>Daimyo Hermitaur: Chela ×44<br>Ludroth Reale: Criniera ×44 | 41.501 | — |
+| Doppie Lame Marea II | +160% | — | +20% | — | — | — | Ludroth Reale: Criniera ×113<br>Ludroth Reale: Scaglia ×227<br>Minerale di eltalite ×50 | 100.034 | Doppie Lame Marea I |
+| Doppie Lame Marea III | +222% | — | +20% | — | — | — | Gobul: Esca ×240<br>Gobul: Pelle ×480<br>Allfire Stone ×124 | 169.654 | Doppie Lame Marea II |
+| Doppie Lame Marea IV | +298% | — | +20% | — | — | — | Mizutsune: Scaglia ×408<br>Mizutsune: Pinna ×812<br>Pietra Ultimas ×216 | 247.764 | Doppie Lame Marea III |
+| Doppie Lame Marea V | +393% | — | +20% | — | — | — | Plesioth verde: Gemma ×627<br>Plesioth verde: Squama ×1.248<br>Cristallo dell'aurora ×323 | 332.920 | Doppie Lame Marea IV |
+| Doppie Lame Marea VI | +511% | — | +20% | — | — | — | Amatsu: Gemma ×962<br>Amatsu: Pleura ×1.920<br>Ticket sfida IV ×1 | 424.175 | Doppie Lame Marea V |
+| Doppie Lame Marea VII | +656% | — | +20% | — | — | — | Amatsu: Gemma ×1.328<br>Amatsu: Pleura ×2.654<br>Ticket sfida VI ×1 | 515.430 | Doppie Lame Marea VI |
+| Doppie Lame Marea VIII | +836% | — | +20% | — | — | — | Amatsu: Gemma ×1.817<br>Amatsu: Pleura ×3.631<br>Ticket sfida VI ×1 | 606.685 | Doppie Lame Marea VII |
 
 </div>
 
@@ -166,14 +162,14 @@ Si parte da un grado I qualsiasi, per esempio **Duals Osso I**. Ogni ramo parte 
 
 | Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
-| Doppie Lame Fiamma I | +140% | — | — | — | — | — | Rathalos azzurro: Gemma ×20<br>Uragaan: Mento ×40<br>Gravios nero: Midollo ×40 | 53.066 | — |
-| Doppie Lame Fiamma II | +197% | — | — | — | — | — | Brachydios: Melma ×94<br>Brachydios: Scaglia ×189<br>Minerale di eltalite ×50 | 114.344 | Doppie Lame Fiamma I |
-| Doppie Lame Fiamma III | +268% | — | — | — | — | — | Rathian dorata: Ala ×212<br>Rathian dorata: Scaglia ×420<br>Allfire Stone ×95 | 185.973 | Doppie Lame Fiamma II |
-| Doppie Lame Fiamma IV | +355% | — | — | — | — | — | Rathalos argentato: Corazza ×322<br>Rathalos argentato: Scaglia ×644<br>Pietra Ultimas ×154 | 265.715 | Doppie Lame Fiamma III |
-| Doppie Lame Fiamma V | +464% | — | — | — | — | — | Akantor: Gemma ×454<br>Akantor: Mascella ×908<br>Cristallo dell'aurora ×234 | 352.266 | Doppie Lame Fiamma IV |
-| Doppie Lame Fiamma VI | +598% | — | — | — | — | — | Lunastra: Gemma ×601<br>Lunastra: Criniera ×1.200<br>Ticket sfida V ×1 | 444.751 | Doppie Lame Fiamma V |
-| Doppie Lame Fiamma VII | +764% | — | — | — | — | — | Lunastra: Gemma ×781<br>Lunastra: Criniera ×1.561<br>Ticket sfida VI ×1 | 537.236 | Doppie Lame Fiamma VI |
-| Doppie Lame Fiamma VIII | +970% | — | — | — | — | — | Lunastra: Gemma ×1.009<br>Lunastra: Criniera ×2.017<br>Ticket sfida VI ×1 | 629.721 | Doppie Lame Fiamma VII |
+| Doppie Lame Fiamma I | +140% | — | — | — | — | — | Rathalos azzurro: Gemma ×22<br>Uragaan: Mento ×44<br>Gravios nero: Midollo ×44 | 53.066 | — |
+| Doppie Lame Fiamma II | +197% | — | — | — | — | — | Brachydios: Melma ×113<br>Brachydios: Scaglia ×227<br>Minerale di eltalite ×60 | 114.344 | Doppie Lame Fiamma I |
+| Doppie Lame Fiamma III | +268% | — | — | — | — | — | Rathian dorata: Ala ×276<br>Rathian dorata: Scaglia ×546<br>Allfire Stone ×124 | 185.973 | Doppie Lame Fiamma II |
+| Doppie Lame Fiamma IV | +355% | — | — | — | — | — | Rathalos argentato: Corazza ×451<br>Rathalos argentato: Scaglia ×902<br>Pietra Ultimas ×216 | 265.715 | Doppie Lame Fiamma III |
+| Doppie Lame Fiamma V | +464% | — | — | — | — | — | Akantor: Gemma ×681<br>Akantor: Mascella ×1.362<br>Cristallo dell'aurora ×351 | 352.266 | Doppie Lame Fiamma IV |
+| Doppie Lame Fiamma VI | +598% | — | — | — | — | — | Lunastra: Gemma ×962<br>Lunastra: Criniera ×1.920<br>Ticket sfida V ×1 | 444.751 | Doppie Lame Fiamma V |
+| Doppie Lame Fiamma VII | +764% | — | — | — | — | — | Lunastra: Gemma ×1.328<br>Lunastra: Criniera ×2.654<br>Ticket sfida VI ×1 | 537.236 | Doppie Lame Fiamma VI |
+| Doppie Lame Fiamma VIII | +970% | — | — | — | — | — | Lunastra: Gemma ×1.817<br>Lunastra: Criniera ×3.631<br>Ticket sfida VI ×1 | 629.721 | Doppie Lame Fiamma VII |
 
 </div>
 
@@ -185,14 +181,14 @@ Si parte da un grado I qualsiasi, per esempio **Duals Osso I**. Ogni ramo parte 
 
 | Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
-| Doppie Lame Gelo I | +110% | +25% | — | — | — | — | Gammoth: Gemma ×27<br>Blangonga rame: Pelle ×53<br>Kushala Daora ruggine: Piastra ×53 | 78.221 | — |
-| Doppie Lame Gelo II | +160% | +25% | — | — | — | — | Kushala Daora ruggine: Piastra ×113<br>Kushala Daora ruggine: Scaglia ×227<br>Pietra focaia ×60 | 141.294 | Doppie Lame Gelo I |
-| Doppie Lame Gelo III | +222% | +25% | — | — | — | — | Akantor: Mascella ×212<br>Akantor: Scaglia ×420<br>Pietra Ultimas ×110 | 212.868 | Doppie Lame Gelo II |
-| Doppie Lame Gelo IV | +298% | +25% | — | — | — | — | Lunastra: Criniera ×356<br>Lunastra: Scaglia ×709<br>Pietra Ultimas ×166 | 291.383 | Doppie Lame Gelo III |
-| Doppie Lame Gelo V | +393% | +25% | — | — | — | — | Ukanlos: Gemma ×454<br>Ukanlos: Zanna ×908<br>Cristallo dell'aurora ×234 | 375.850 | Doppie Lame Gelo IV |
-| Doppie Lame Gelo VI | +511% | +25% | — | — | — | — | Shagaru Magala: Gemma ×645<br>Shagaru Magala: Mantello ×1.287<br>Ticket sfida V ×1 | 465.576 | Doppie Lame Gelo V |
-| Doppie Lame Gelo VII | +656% | +25% | — | — | — | — | Shagaru Magala: Gemma ×838<br>Shagaru Magala: Mantello ×1.672<br>Ticket sfida VI ×1 | 555.302 | Doppie Lame Gelo VI |
-| Doppie Lame Gelo VIII | +836% | +25% | — | — | — | — | Shagaru Magala: Gemma ×1.083<br>Shagaru Magala: Mantello ×2.161<br>Ticket sfida VI ×1 | 645.028 | Doppie Lame Gelo VII |
+| Doppie Lame Gelo I | +110% | +25% | — | — | — | — | Gammoth: Gemma ×30<br>Blangonga rame: Pelle ×59<br>Kushala Daora ruggine: Piastra ×59 | 78.221 | — |
+| Doppie Lame Gelo II | +160% | +25% | — | — | — | — | Kushala Daora ruggine: Piastra ×136<br>Kushala Daora ruggine: Scaglia ×273<br>Pietra focaia ×72 | 141.294 | Doppie Lame Gelo I |
+| Doppie Lame Gelo III | +222% | +25% | — | — | — | — | Akantor: Mascella ×276<br>Akantor: Scaglia ×546<br>Pietra Ultimas ×143 | 212.868 | Doppie Lame Gelo II |
+| Doppie Lame Gelo IV | +298% | +25% | — | — | — | — | Lunastra: Criniera ×499<br>Lunastra: Scaglia ×993<br>Pietra Ultimas ×233 | 291.383 | Doppie Lame Gelo III |
+| Doppie Lame Gelo V | +393% | +25% | — | — | — | — | Ukanlos: Gemma ×681<br>Ukanlos: Zanna ×1.362<br>Cristallo dell'aurora ×351 | 375.850 | Doppie Lame Gelo IV |
+| Doppie Lame Gelo VI | +511% | +25% | — | — | — | — | Shagaru Magala: Gemma ×1.032<br>Shagaru Magala: Mantello ×2.060<br>Ticket sfida V ×1 | 465.576 | Doppie Lame Gelo V |
+| Doppie Lame Gelo VII | +656% | +25% | — | — | — | — | Shagaru Magala: Gemma ×1.425<br>Shagaru Magala: Mantello ×2.843<br>Ticket sfida VI ×1 | 555.302 | Doppie Lame Gelo VI |
+| Doppie Lame Gelo VIII | +836% | +25% | — | — | — | — | Shagaru Magala: Gemma ×1.950<br>Shagaru Magala: Mantello ×3.890<br>Ticket sfida VI ×1 | 645.028 | Doppie Lame Gelo VII |
 
 </div>
 
@@ -204,14 +200,14 @@ Si parte da un grado I qualsiasi, per esempio **Duals Osso I**. Ogni ramo parte 
 
 | Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
-| Doppie Lame Drago I | +110% | — | — | 1 | — | — | Chameleos: Gemma ×40<br>Gore Magala: Corno ×80<br>Valstrax: Scaglia ×80 | 135.179 | — |
-| Doppie Lame Drago II | +160% | — | — | 1 | — | — | Valstrax: Scaglia ×151<br>Valstrax: Membrana ×302<br>Allfire Stone ×76 | 200.986 | Doppie Lame Drago I |
-| Doppie Lame Drago III | +222% | — | — | 1 | — | — | Deviljho: Zanna ×262<br>Deviljho: Scaglia ×524<br>Pietra Ultimas ×131 | 272.986 | Doppie Lame Drago II |
-| Doppie Lame Drago IV | +298% | — | — | 2 | — | — | Alatreon: Placca ×386<br>Alatreon: Scaglia ×773<br>Cristallo dell'aurora ×199 | 350.319 | Doppie Lame Drago III |
-| Doppie Lame Drago V | +393% | — | — | 2 | — | — | Lao-Shan Lung: Gemma ×530<br>Lao-Shan Lung: Roccia ×1.060<br>Cristallo dell'aurora ×268 | 432.375 | Doppie Lame Drago IV |
-| Doppie Lame Drago VI | +511% | — | — | 2 | — | — | Shen Gaoren: Gemma ×686<br>Shen Gaoren: Corazza ×1.372<br>Ticket sfida V ×1 | 518.697 | Doppie Lame Drago V |
-| Doppie Lame Drago VII | +656% | — | — | 3 | — | — | Shen Gaoren: Gemma ×892<br>Shen Gaoren: Corazza ×1.784<br>Ticket sfida VI ×1 | 605.019 | Doppie Lame Drago VI |
-| Doppie Lame Drago VIII | +836% | — | — | 3 | — | — | Shen Gaoren: Gemma ×1.153<br>Shen Gaoren: Corazza ×2.305<br>Ticket sfida VI ×1 | 691.341 | Doppie Lame Drago VII |
+| Doppie Lame Drago I | +110% | — | — | 1 | — | — | Chameleos: Gemma ×44<br>Gore Magala: Corno ×88<br>Valstrax: Scaglia ×88 | 135.179 | — |
+| Doppie Lame Drago II | +160% | — | — | 1 | — | — | Valstrax: Scaglia ×182<br>Valstrax: Membrana ×363<br>Allfire Stone ×92 | 200.986 | Doppie Lame Drago I |
+| Doppie Lame Drago III | +222% | — | — | 1 | — | — | Deviljho: Zanna ×341<br>Deviljho: Scaglia ×682<br>Pietra Ultimas ×171 | 272.986 | Doppie Lame Drago II |
+| Doppie Lame Drago IV | +298% | — | — | 2 | — | — | Alatreon: Placca ×541<br>Alatreon: Scaglia ×1.083<br>Cristallo dell'aurora ×279 | 350.319 | Doppie Lame Drago III |
+| Doppie Lame Drago V | +393% | — | — | 2 | — | — | Lao-Shan Lung: Gemma ×795<br>Lao-Shan Lung: Roccia ×1.590<br>Cristallo dell'aurora ×402 | 432.375 | Doppie Lame Drago IV |
+| Doppie Lame Drago VI | +511% | — | — | 2 | — | — | Shen Gaoren: Gemma ×1.098<br>Shen Gaoren: Corazza ×2.196<br>Ticket sfida V ×1 | 518.697 | Doppie Lame Drago V |
+| Doppie Lame Drago VII | +656% | — | — | 3 | — | — | Shen Gaoren: Gemma ×1.517<br>Shen Gaoren: Corazza ×3.033<br>Ticket sfida VI ×1 | 605.019 | Doppie Lame Drago VI |
+| Doppie Lame Drago VIII | +836% | — | — | 3 | — | — | Shen Gaoren: Gemma ×2.076<br>Shen Gaoren: Corazza ×4.149<br>Ticket sfida VI ×1 | 691.341 | Doppie Lame Drago VII |
 
 </div>
 
@@ -223,14 +219,14 @@ Si parte da un grado I qualsiasi, per esempio **Duals Osso I**. Ogni ramo parte 
 
 | Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
-| Doppie Lame Antico I | +130% | +10% | +10% | 1 | — | 10% | Fatalis: Gemma ×365<br>Fatalis: Occhio ×730<br>Cristallo dell'aurora ×160 | 546.898 | — |
-| Doppie Lame Antico II | +186% | +10% | +10% | 1 | — | 10% | Fatalis: Gemma ×551<br>Fatalis: Occhio ×1.102<br>Cristallo eterno ×259 | 573.268 | Doppie Lame Antico I |
-| Doppie Lame Antico III | +256% | +10% | +10% | 1 | — | 10% | Fatalis cremisi: Gemma ×811<br>Fatalis cremisi: Corno ×1.617<br>Cristallo eterno ×393 | 599.958 | Doppie Lame Antico II |
-| Doppie Lame Antico IV | +343% | +10% | +10% | 1 | — | 10% | Fatalis cremisi: Gemma ×994<br>Fatalis cremisi: Corno ×1.987<br>Cristallo eterno ×494 | 626.959 | Doppie Lame Antico III |
-| Doppie Lame Antico V | +451% | +10% | +10% | 1 | — | 10% | Fatalis bianco: Gemma ×1.233<br>Fatalis bianco: Mantello ×2.466<br>Cristallo eterno ×612 | 654.265 | Doppie Lame Antico IV |
-| Doppie Lame Antico VI | +585% | +10% | +10% | 2 | — | 10% | Fatalis bianco: Gemma ×1.399<br>Fatalis bianco: Mantello ×2.793<br>Ticket sfida V ×1 | 681.869 | Doppie Lame Antico V |
-| Doppie Lame Antico VII | +752% | +10% | +10% | 2 | — | 10% | Fatalis bianco: Gemma ×1.818<br>Fatalis bianco: Mantello ×3.631<br>Ticket sfida VI ×1 | 709.473 | Doppie Lame Antico VI |
-| Doppie Lame Antico VIII | +960% | +10% | +10% | 2 | — | 10% | Fatalis bianco: Gemma ×2.350<br>Fatalis bianco: Mantello ×4.692<br>Ticket sfida VI ×1 | 737.077 | Doppie Lame Antico VII |
+| Doppie Lame Antico I | +130% | +10% | +10% | 1 | — | 10% | Fatalis: Gemma ×402<br>Fatalis: Occhio ×803<br>Cristallo dell'aurora ×176 | 546.898 | — |
+| Doppie Lame Antico II | +186% | +10% | +10% | 1 | — | 10% | Fatalis: Gemma ×662<br>Fatalis: Occhio ×1.323<br>Cristallo eterno ×311 | 573.268 | Doppie Lame Antico I |
+| Doppie Lame Antico III | +256% | +10% | +10% | 1 | — | 10% | Fatalis cremisi: Gemma ×1.055<br>Fatalis cremisi: Corno ×2.103<br>Cristallo eterno ×511 | 599.958 | Doppie Lame Antico II |
+| Doppie Lame Antico IV | +343% | +10% | +10% | 1 | — | 10% | Fatalis cremisi: Gemma ×1.392<br>Fatalis cremisi: Corno ×2.782<br>Cristallo eterno ×692 | 626.959 | Doppie Lame Antico III |
+| Doppie Lame Antico V | +451% | +10% | +10% | 1 | — | 10% | Fatalis bianco: Gemma ×1.850<br>Fatalis bianco: Mantello ×3.699<br>Cristallo eterno ×918 | 654.265 | Doppie Lame Antico IV |
+| Doppie Lame Antico VI | +585% | +10% | +10% | 2 | — | 10% | Fatalis bianco: Gemma ×2.239<br>Fatalis bianco: Mantello ×4.469<br>Ticket sfida V ×1 | 681.869 | Doppie Lame Antico V |
+| Doppie Lame Antico VII | +752% | +10% | +10% | 2 | — | 10% | Fatalis bianco: Gemma ×3.091<br>Fatalis bianco: Mantello ×6.173<br>Ticket sfida VI ×1 | 709.473 | Doppie Lame Antico VI |
+| Doppie Lame Antico VIII | +960% | +10% | +10% | 2 | — | 10% | Fatalis bianco: Gemma ×4.230<br>Fatalis bianco: Mantello ×8.446<br>Ticket sfida VI ×1 | 737.077 | Doppie Lame Antico VII |
 
 </div>
 

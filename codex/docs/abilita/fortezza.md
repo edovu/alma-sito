@@ -35,7 +35,6 @@
 | [Set Giadrome](../armature/set-giadrome.md) | D | Cinta (1 → 2) |
 | [Set Fortuna](../armature/set-fortuna.md) | D | Cinta (1) |
 | [Set Ceanataur](../armature/set-ceanataur.md) | D | Torso (3) |
-| [Set Cephadrome](../armature/set-cephadrome.md) | C | Stivali (2) |
 | [Set Barroth](../armature/set-barroth.md) | C | Cinta (1 → 2) |
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Guanti (1 → 2), Stivali (2) |
 | [Set Khezu](../armature/set-khezu.md) | C | Elmo (1 → 2) |
@@ -43,12 +42,12 @@
 | [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Elmo (2), Torso (1 → 2) |
 | [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Guanti (1 → 2), Cinta (2) |
 | [Set Rathian](../armature/set-rathian.md) | C | Guanti (2) |
-| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Cinta (1) |
+| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Cinta (1 → 2) |
 | [Set Basarios](../armature/set-basarios.md) | C | Elmo (2), Torso (1 → 2), Guanti (2) |
 | [Set Lavasioth](../armature/set-lavasioth.md) | C | Stivali (2) |
 | [Set Saggezza](../armature/set-saggezza.md) | C | Torso (1) |
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Torso (1 → 2), Stivali (2) |
-| [Set Nargacuga](../armature/set-nargacuga.md) | B | Stivali (1) |
+| [Set Nargacuga](../armature/set-nargacuga.md) | B | Stivali (1 → 2) |
 | [Set Gammoth](../armature/set-gammoth.md) | B | Elmo (1 → 2), Stivali (2) |
 | [Set Glavenus](../armature/set-glavenus.md) | B | Stivali (2) |
 | [Set Gravios](../armature/set-gravios.md) | B | Elmo (1 → 3), Torso (1 → 3) |
@@ -79,6 +78,9 @@
 | Gemma fusa Fortezza 2 · Tenacia 1 | 2 | 1 |  | 0 |
 | Gemma fusa Fortezza 2 · Tutto per tutto 2 | 2 | 1 |  | 0 |
 | Gemma fusa Fortezza 2 · Spaccamostri 2 | 2 | 1 |  | 0 |
+| Gemma fusa Fortezza 2 · Spartito della stamina 1 | 2 | 1 |  | 0 |
+| Gemma fusa Fortezza 2 · Guardia 1 | 2 | 1 |  | 0 |
+| Gemma fusa Fortezza 2 · Colpo doppio 2 | 2 | 1 |  | 0 |
 | Gemma fusa Fortezza 3 | 3 | 1 |  | 0 |
 | Gemma fusa Fortezza 3 · Cartucciera 2 | 3 | 1 |  | 0 |
 | Gemma fusa Fortezza 3 · Evasione 2 | 3 | 1 |  | 0 |
@@ -95,8 +97,8 @@
 | Gemma fusa Fortezza 3 · Bonus critico 2 | 3 | 1 |  | 0 |
 | Gemma fusa Fortezza 3 · Indebolito 2 | 3 | 1 |  | 0 |
 | Gemma Fortezza I | 1 | 120 | Gioiello akito ×3<br>Gammoth: Pelliccia ×28 | 42.600 |
-| Gemma Fortezza II | 2 | 250 | Gioiello lucedisol ×8<br>Ukanlos: Zanna ×50<br>Shagaru Magala: Mantello ×14 | 385.500 |
-| Gemma Fortezza III | 3 | 350 | Gioiello lapislazuli ×10<br>Ukanlos: Gemma ×161<br>Shagaru Magala: Gemma ×63 | 3.500.000 |
+| Gemma Fortezza II | 2 | 250 | Gioiello lucedisol ×8<br>Ukanlos: Zanna ×60<br>Shagaru Magala: Mantello ×17 | 385.500 |
+| Gemma Fortezza III | 3 | 350 | Gioiello lapislazuli ×10<br>Ukanlos: Gemma ×242<br>Shagaru Magala: Gemma ×95 | 3.500.000 |
 
 
 ## Vedi anche

@@ -10,8 +10,8 @@ Materiale **raro** del [Alatreon](../mostri/094-alatreon.md), il mostro di grado
 
 ## A cosa serve
 
-- **Armature:** [Set Alatreon](../armature/set-alatreon.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
-- **Gemme:** [Gemma Colpo doppio III](gemma-colpo-doppio-iii.md) ×161, [Gemma Adrenalina III](gemma-adrenalina-iii.md) ×63, [Gemma Essenza dell'Alatreon](gemma-essenza-dell-alatreon.md) ×9, [Gemma Essenza dell'Alatreon II](gemma-essenza-dell-alatreon-ii.md) ×21
+- **Armature:** [Set Alatreon](../armature/set-alatreon.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Colpo doppio III](gemma-colpo-doppio-iii.md) ×242, [Gemma Adrenalina III](gemma-adrenalina-iii.md) ×95, [Gemma Essenza dell'Alatreon II](gemma-essenza-dell-alatreon-ii.md) ×15, [Gemma Essenza dell'Alatreon III](gemma-essenza-dell-alatreon-iii.md) ×150
 - **Villaggio:** [Capo](../villaggio/capo.md) livello 9 ×886 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

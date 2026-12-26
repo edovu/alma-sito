@@ -10,9 +10,9 @@ Materiale **non comune** del [Valstrax](../mostri/078-valstrax.md), il mostro di
 
 ## A cosa serve
 
-- **Armi:** Drago I (tutte le classi, ×80); Drago II (tutte le classi, ×151)
-- **Armature:** [Set Valstrax](../armature/set-valstrax.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×216 a pezzo)
-- **Gemme:** [Gemma Colpo disarmato II](gemma-colpo-disarmato-ii.md) ×14, [Gemma Lupo solitario II](gemma-lupo-solitario-ii.md) ×50, [Gemma Essenza del Valstrax](gemma-essenza-del-valstrax.md) ×28, [Gemma Essenza del Valstrax II](gemma-essenza-del-valstrax-ii.md) ×63
+- **Armi:** Drago I (tutte le classi, ×88); Drago II (tutte le classi, ×182)
+- **Armature:** [Set Valstrax](../armature/set-valstrax.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×270 a pezzo)
+- **Gemme:** [Gemma Colpo disarmato II](gemma-colpo-disarmato-ii.md) ×17, [Gemma Lupo solitario II](gemma-lupo-solitario-ii.md) ×60, [Gemma Essenza del Valstrax I](gemma-essenza-del-valstrax-i.md) ×6, [Gemma Essenza del Valstrax II](gemma-essenza-del-valstrax-ii.md) ×45
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

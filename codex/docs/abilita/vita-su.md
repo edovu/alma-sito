@@ -97,8 +97,8 @@
 | Gemma fusa Vita su 3 · Schivata critica 2 · Pacifico 1 | 3 | 1 |  | 0 |
 | Gemma fusa Vita su 3 · Lampo 2 | 3 | 1 |  | 0 |
 | Gemma Vita su I | 1 | 60 | Gioiello suiko ×3<br>Bulldrome: Zanna ×17 | 20.200 |
-| Gemma Vita su II | 2 | 200 | Gioiello scorrisangue ×8<br>Gammoth: Zanna ×50<br>Astalos: Membrana ×14 | 833.600 |
-| Gemma Vita su III | 3 | 300 | Gioiello lapislazuli ×10<br>Gammoth: Gemma ×161<br>Astalos: Gemma ×63 | 2.500.000 |
+| Gemma Vita su II | 2 | 200 | Gioiello scorrisangue ×8<br>Gammoth: Zanna ×60<br>Astalos: Membrana ×17 | 833.600 |
+| Gemma Vita su III | 3 | 300 | Gioiello lapislazuli ×10<br>Gammoth: Gemma ×242<br>Astalos: Gemma ×95 | 2.500.000 |
 
 ### Abilità combinate
 

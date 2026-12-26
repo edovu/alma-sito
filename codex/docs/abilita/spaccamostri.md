@@ -39,8 +39,8 @@
 |---|---|---|---|---|
 | Gemma fusa Spaccamostri 3 · Lampo 2 | 3 | 1 |  | 0 |
 | Gemma Spaccamostri I | 1 | 120 | Gioiello akito ×3<br>Monoblos: Guscio ×28 | 55.900 |
-| Gemma Spaccamostri II | 2 | 250 | Gioiello scorrisangue ×8<br>Monoblos bianco: Corno ×50<br>Uragaan: Mento ×14 | 833.600 |
-| Gemma Spaccamostri III | 3 | 350 | Gioiello lapislazuli ×10<br>Monoblos bianco: Gemma ×161<br>Uragaan: Gemma ×63 | 3.500.000 |
+| Gemma Spaccamostri II | 2 | 250 | Gioiello scorrisangue ×8<br>Monoblos bianco: Corno ×60<br>Uragaan: Mento ×17 | 833.600 |
+| Gemma Spaccamostri III | 3 | 350 | Gioiello lapislazuli ×10<br>Monoblos bianco: Gemma ×242<br>Uragaan: Gemma ×95 | 3.500.000 |
 
 
 ## Vedi anche

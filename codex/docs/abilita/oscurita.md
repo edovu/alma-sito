@@ -19,8 +19,8 @@
 
 | Livello | Abilità ottenute |
 |---|---|
-| 1 | [Attacco perforante](attacco-perforante.md) +2, [Indebolito](indebolito.md) +1 |
-| 2 | [Attacco perforante](attacco-perforante.md) +3, [Indebolito](indebolito.md) +2 |
+| 1 | [Attacco perforante](attacco-perforante.md) +2, [Indebolito](indebolito.md) +1, [Attacco furtivo](attacco-furtivo.md) +1 |
+| 2 | [Attacco perforante](attacco-perforante.md) +3, [Indebolito](indebolito.md) +2, [Attacco furtivo](attacco-furtivo.md) +2 |
 
 ## Dove si trova
 
@@ -29,18 +29,16 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Conga](../armature/set-conga.md) | D | Stivali (2) |
-| [Set Giadrome](../armature/set-giadrome.md) | D | Guanti (2) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Guanti (1 → 2) |
 | [Set Seltas](../armature/set-seltas.md) | C | Stivali (1 → 2) |
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Elmo (2) |
-| [Set Blangonga](../armature/set-blangonga.md) | C | Stivali (1) |
+| [Set Blangonga](../armature/set-blangonga.md) | C | Stivali (1 → 2) |
 | [Set Gobul](../armature/set-gobul.md) | C | Torso (2) |
 | [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Elmo (2), Cinta (1), Stivali (2) |
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Guanti (2) |
 | [Set Agnaktor](../armature/set-agnaktor.md) | B | Elmo (2), Guanti (1) |
-| [Set Astalos](../armature/set-astalos.md) | B | Stivali (2) |
 | [Set Glavenus](../armature/set-glavenus.md) | B | Elmo (2) |
-| [Set Barioth](../armature/set-barioth.md) | B | Elmo (2) |
+| [Set Barioth](../armature/set-barioth.md) | B | Elmo (1 → 2) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Stivali (2) |
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Torso (1 → 2) |
 | [Set Akantor](../armature/set-akantor.md) | A | Torso (2), Stivali (1 → 2) |
@@ -56,7 +54,7 @@
 | Gemma fusa Oscurità 2 · Vita su 2 | 2 | 1 |  | 0 |
 | Gemma fusa Oscurità 2 · Carica su 1 | 2 | 1 |  | 0 |
 | Gemma Oscurità I | 1 | 120 | Gioiello akito ×3<br>Gore Magala: Scaglia ×28 | 42.600 |
-| Gemma Oscurità II | 2 | 250 | Gioiello lucedisol ×8<br>Shagaru Magala: Mantello ×50<br>Rajang furioso: Pelle ×14 | 385.500 |
+| Gemma Oscurità II | 2 | 250 | Gioiello lucedisol ×8<br>Shagaru Magala: Mantello ×60<br>Rajang furioso: Pelle ×17 | 385.500 |
 
 ### Gemme Maestro e Dio
 
@@ -72,7 +70,6 @@ Valgono solo con un'arma della loro classe.
 | [Gemma Maestro del Falcione V](../oggetti/gemma-maestro-del-falcione-v.md) | [Falcione](../armi/falcione.md) | 2 |
 | [Gemma Dio della Balestra leggera](../oggetti/gemma-dio-della-balestra-leggera.md) | [Balestra leggera](../armi/balestra-leggera.md) | 2 |
 | [Gemma Maestro della Balestra leggera V](../oggetti/gemma-maestro-della-balestra-leggera-v.md) | [Balestra leggera](../armi/balestra-leggera.md) | 2 |
-| [Gemma Dio della Balestra pesante](../oggetti/gemma-dio-della-balestra-pesante.md) | [Balestra pesante](../armi/balestra-pesante.md) | 2 |
 | [Gemma Maestro della Balestra pesante IV](../oggetti/gemma-maestro-della-balestra-pesante-iv.md) | [Balestra pesante](../armi/balestra-pesante.md) | 2 |
 | [Gemma Dio delle Tonfa](../oggetti/gemma-dio-delle-tonfa.md) | [Tonfa](../armi/tonfa.md) | 2 |
 | [Gemma Maestro delle Tonfa IV](../oggetti/gemma-maestro-delle-tonfa-iv.md) | [Tonfa](../armi/tonfa.md) | 2 |

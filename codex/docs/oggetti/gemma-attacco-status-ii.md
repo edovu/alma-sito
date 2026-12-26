@@ -5,7 +5,7 @@ Gemma di **[Attacco Status](../abilita/attacco-status.md)** +2. Fascia: base.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **200**, potenziando la gemma del grado prima.
-- Costo: [Gemma Attacco Status I](gemma-attacco-status-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Brachydios: Melma](brachydios-melma.md) ×50, [Yama Tsukami: Radice](yama-tsukami-radice.md) ×14; 833.600 zenny.
+- Costo: [Gemma Attacco Status I](gemma-attacco-status-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Brachydios: Melma](brachydios-melma.md) ×60, [Yama Tsukami: Radice](yama-tsukami-radice.md) ×17; 833.600 zenny.
 
 ## A cosa serve
 

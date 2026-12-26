@@ -1,11 +1,11 @@
 # Gemma Essenza del Deviljho II
 
-Gemma di **[Essenza del Deviljho](../abilita/essenza-del-deviljho.md)** +2 (gemma essenza II: +1 livello dell'essenza, fino al suo massimo, solo se l'essenza è già attiva con i pezzi indossati). Fascia: essenza II.
+Gemma di **[Essenza del Deviljho](../abilita/essenza-del-deviljho.md)** (gemma essenza II: +1 livello dell'essenza anche senza pezzi del set, fino al suo massimo). Fascia: essenza II.
 
 ## Dove si ottiene
 
-- Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza del Deviljho](gemma-essenza-del-deviljho.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Deviljho: Zanna](deviljho-zanna.md) ×63, [Deviljho: Gemma](deviljho-gemma.md) ×21; 3.500.000 zenny.
+- Si crea al **Fabbro** dal livello **350**.
+- Costo: [Deviljho: Zanna](deviljho-zanna.md) ×45, [Deviljho: Gemma](deviljho-gemma.md) ×15; 300.000 zenny.
 
 ## A cosa serve
 

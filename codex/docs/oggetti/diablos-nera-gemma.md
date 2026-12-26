@@ -10,8 +10,8 @@ Materiale **raro** del [Diablos nera](../mostri/076-diablos-nera.md), il mostro 
 
 ## A cosa serve
 
-- **Armature:** [Set Diablos nera](../armature/set-diablos-nera.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
-- **Gemme:** [Gemma Scherma III](gemma-scherma-iii.md) ×63
+- **Armature:** [Set Diablos nera](../armature/set-diablos-nera.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Scherma III](gemma-scherma-iii.md) ×95
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

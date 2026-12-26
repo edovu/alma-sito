@@ -1,6 +1,6 @@
 # Pozione
 
-Consumabile da usare in caccia: **recupera il 30% della vita max** (durata: immediato; rifiutata a vita piena).
+Consumabile da usare in caccia: **recupera 30% della vita max** (durata: immediato).
 
 ## Dove si ottiene
 
@@ -8,7 +8,7 @@ Consumabile da usare in caccia: **recupera il 30% della vita max** (durata: imme
 
 ## A cosa serve
 
-- Si usa in caccia: recupera il 30% della vita max.
+- Si usa in caccia: recupera 30% della vita max.
 
 ## Mercato
 
@@ -17,8 +17,8 @@ Consumabile da usare in caccia: **recupera il 30% della vita max** (durata: imme
 
 ## Limiti
 
-- Effetto: recupera il 30% della vita max; durata: immediato; rifiutata a vita piena. Vale solo per chi lo usa e solo sul mostro in corso.
-- 1 a mostro, +1 ogni 250 livelli.
+- Effetto: recupera 30% della vita max; durata: immediato. Vale solo per chi lo usa e solo sul mostro in corso.
+- Max 1 per mostro +1 ogni 250 livelli.
 
 ---
 

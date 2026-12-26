@@ -3,9 +3,8 @@
 Armatura di **rango A**, con i materiali del [Kushala Daora ruggine](../mostri/088-kushala-daora-ruggine.md) (grado 88), 5 pezzi. Essenza: [Essenza del Kushala Daora](../abilita/essenza-del-kushala-daora.md).
 
 !!! abstract "Essenza del Kushala Daora"
-    - **Livello 1** (2 pezzi): DI SQUADRA: attacco del mostro −1% per tutti i cacciatori (non si somma con altre Kushala)
-    - **Livello 2** (3-4 pezzi): DI SQUADRA: attacco del mostro −2% per tutti i cacciatori (non si somma con altre Kushala)
-    - **Livello 3** (5 pezzi): DI SQUADRA: attacco del mostro −4% per tutti i cacciatori (non si somma con altre Kushala)
+    - **Livello 1** (2 pezzi): DI SQUADRA: attacco del mostro −10% per tutti i cacciatori (non si somma con altre Kushala)
+    - **Livello 2** (3 o più pezzi): DI SQUADRA: attacco del mostro −15% per tutti i cacciatori (non si somma con altre Kushala)
 
 ## Pezzi
 
@@ -77,11 +76,11 @@ Armatura di **rango A**, con i materiali del [Kushala Daora ruggine](../mostri/0
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Kushala Daora ruggine | 683 | 3 | [Fortezza](../abilita/fortezza.md) 3<br>[Instancabile](../abilita/instancabile.md) 2 | [Kushala Daora ruggine: Scaglia](../oggetti/kushala-daora-ruggine-scaglia.md) ×360<br>[Kushala Daora ruggine: Piastra](../oggetti/kushala-daora-ruggine-piastra.md) ×216<br>[Kushala Daora ruggine: Gemma](../oggetti/kushala-daora-ruggine-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 229.400 |
-| Cotta Kushala Daora ruggine | 683 | 3 | [Recupero](../abilita/recupero.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Kushala Daora ruggine: Scaglia](../oggetti/kushala-daora-ruggine-scaglia.md) ×360<br>[Kushala Daora ruggine: Piastra](../oggetti/kushala-daora-ruggine-piastra.md) ×216<br>[Kushala Daora ruggine: Gemma](../oggetti/kushala-daora-ruggine-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 229.400 |
-| Bracciali Kushala Daora ruggine | 683 | 3 | [Fortezza](../abilita/fortezza.md) 3<br>[Attacco su](../abilita/attacco-su.md) 2 | [Kushala Daora ruggine: Scaglia](../oggetti/kushala-daora-ruggine-scaglia.md) ×360<br>[Kushala Daora ruggine: Piastra](../oggetti/kushala-daora-ruggine-piastra.md) ×216<br>[Kushala Daora ruggine: Gemma](../oggetti/kushala-daora-ruggine-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 229.400 |
-| Spira Kushala Daora ruggine | 683 | 2 | [Evasione](../abilita/evasione.md) 3<br>[Adrenalina](../abilita/adrenalina.md) 2 | [Kushala Daora ruggine: Scaglia](../oggetti/kushala-daora-ruggine-scaglia.md) ×360<br>[Kushala Daora ruggine: Piastra](../oggetti/kushala-daora-ruggine-piastra.md) ×216<br>[Kushala Daora ruggine: Gemma](../oggetti/kushala-daora-ruggine-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 229.400 |
-| Schinieri Kushala Daora ruggine | 683 | 2 | [Guardia](../abilita/guardia.md) 3<br>[Schivata critica](../abilita/schivata-critica.md) 2 | [Kushala Daora ruggine: Scaglia](../oggetti/kushala-daora-ruggine-scaglia.md) ×360<br>[Kushala Daora ruggine: Piastra](../oggetti/kushala-daora-ruggine-piastra.md) ×216<br>[Kushala Daora ruggine: Gemma](../oggetti/kushala-daora-ruggine-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 229.400 |
+| Elmo Kushala Daora ruggine | 683 | 3 | [Fortezza](../abilita/fortezza.md) 3<br>[Instancabile](../abilita/instancabile.md) 2 | [Kushala Daora ruggine: Scaglia](../oggetti/kushala-daora-ruggine-scaglia.md) ×450<br>[Kushala Daora ruggine: Piastra](../oggetti/kushala-daora-ruggine-piastra.md) ×270<br>[Kushala Daora ruggine: Gemma](../oggetti/kushala-daora-ruggine-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.400 |
+| Cotta Kushala Daora ruggine | 683 | 3 | [Recupero](../abilita/recupero.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Kushala Daora ruggine: Scaglia](../oggetti/kushala-daora-ruggine-scaglia.md) ×450<br>[Kushala Daora ruggine: Piastra](../oggetti/kushala-daora-ruggine-piastra.md) ×270<br>[Kushala Daora ruggine: Gemma](../oggetti/kushala-daora-ruggine-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.400 |
+| Bracciali Kushala Daora ruggine | 683 | 3 | [Fortezza](../abilita/fortezza.md) 3<br>[Attacco su](../abilita/attacco-su.md) 2 | [Kushala Daora ruggine: Scaglia](../oggetti/kushala-daora-ruggine-scaglia.md) ×450<br>[Kushala Daora ruggine: Piastra](../oggetti/kushala-daora-ruggine-piastra.md) ×270<br>[Kushala Daora ruggine: Gemma](../oggetti/kushala-daora-ruggine-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.400 |
+| Spira Kushala Daora ruggine | 683 | 2 | [Evasione](../abilita/evasione.md) 3<br>[Adrenalina](../abilita/adrenalina.md) 2 | [Kushala Daora ruggine: Scaglia](../oggetti/kushala-daora-ruggine-scaglia.md) ×450<br>[Kushala Daora ruggine: Piastra](../oggetti/kushala-daora-ruggine-piastra.md) ×270<br>[Kushala Daora ruggine: Gemma](../oggetti/kushala-daora-ruggine-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.400 |
+| Schinieri Kushala Daora ruggine | 683 | 2 | [Guardia](../abilita/guardia.md) 3<br>[Schivata critica](../abilita/schivata-critica.md) 2 | [Kushala Daora ruggine: Scaglia](../oggetti/kushala-daora-ruggine-scaglia.md) ×450<br>[Kushala Daora ruggine: Piastra](../oggetti/kushala-daora-ruggine-piastra.md) ×270<br>[Kushala Daora ruggine: Gemma](../oggetti/kushala-daora-ruggine-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.400 |
 | **Totale** | **3.415** | **13** |  |  |  |
 
 </div>

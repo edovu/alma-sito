@@ -3,9 +3,8 @@
 Armatura di **rango A**, con i materiali del [Gore Magala](../mostri/074-gore-magala.md) (grado 74), 5 pezzi. Essenza: [Essenza del Gore Magala](../abilita/essenza-del-gore-magala.md).
 
 !!! abstract "Essenza del Gore Magala"
-    - **Livello 1** (2 pezzi): dopo un contrattacco che ti toglie più del 25% della vita, il tuo attacco successivo fa +10% danni
-    - **Livello 2** (3-4 pezzi): dopo un contrattacco che ti toglie più del 25% della vita, il tuo attacco successivo fa +15% danni
-    - **Livello 3** (5 pezzi): dopo un contrattacco che ti toglie più del 25% della vita, il tuo attacco successivo fa +25% danni
+    - **Livello 1** (2 pezzi): dopo un contrattacco che ti toglie più del 10% della vita, il tuo attacco successivo fa +5%
+    - **Livello 2** (3 o più pezzi): dopo un contrattacco che ti toglie più del 10% della vita, il tuo attacco successivo fa +10%
 
 ## Pezzi
 
@@ -77,11 +76,11 @@ Armatura di **rango A**, con i materiali del [Gore Magala](../mostri/074-gore-ma
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gore Magala | 680 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | [Gore Magala: Scaglia](../oggetti/gore-magala-scaglia.md) ×360<br>[Gore Magala: Corno](../oggetti/gore-magala-corno.md) ×216<br>[Gore Magala: Gemma](../oggetti/gore-magala-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 225.760 |
-| Cotta Gore Magala | 680 | 3 | [Furia](../abilita/furia.md) 3<br>[Guardia](../abilita/guardia.md) 2 | [Gore Magala: Scaglia](../oggetti/gore-magala-scaglia.md) ×360<br>[Gore Magala: Corno](../oggetti/gore-magala-corno.md) ×216<br>[Gore Magala: Gemma](../oggetti/gore-magala-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 225.760 |
-| Bracciali Gore Magala | 680 | 3 | [Punto debole](../abilita/punto-debole.md) 3<br>[Vita su](../abilita/vita-su.md) 2 | [Gore Magala: Scaglia](../oggetti/gore-magala-scaglia.md) ×360<br>[Gore Magala: Corno](../oggetti/gore-magala-corno.md) ×216<br>[Gore Magala: Gemma](../oggetti/gore-magala-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 225.760 |
-| Spira Gore Magala | 680 | 2 | [Furia](../abilita/furia.md) 3<br>[Scherma](../abilita/scherma.md) 2 | [Gore Magala: Scaglia](../oggetti/gore-magala-scaglia.md) ×360<br>[Gore Magala: Corno](../oggetti/gore-magala-corno.md) ×216<br>[Gore Magala: Gemma](../oggetti/gore-magala-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 225.760 |
-| Schinieri Gore Magala | 680 | 2 | [Amicizia](../abilita/amicizia.md) 3<br>[Oscurità](../abilita/oscurita.md) 2 | [Gore Magala: Scaglia](../oggetti/gore-magala-scaglia.md) ×360<br>[Gore Magala: Corno](../oggetti/gore-magala-corno.md) ×216<br>[Gore Magala: Gemma](../oggetti/gore-magala-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 225.760 |
+| Elmo Gore Magala | 680 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | [Gore Magala: Scaglia](../oggetti/gore-magala-scaglia.md) ×450<br>[Gore Magala: Corno](../oggetti/gore-magala-corno.md) ×270<br>[Gore Magala: Gemma](../oggetti/gore-magala-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 225.760 |
+| Cotta Gore Magala | 680 | 3 | [Furia](../abilita/furia.md) 3<br>[Guardia](../abilita/guardia.md) 2 | [Gore Magala: Scaglia](../oggetti/gore-magala-scaglia.md) ×450<br>[Gore Magala: Corno](../oggetti/gore-magala-corno.md) ×270<br>[Gore Magala: Gemma](../oggetti/gore-magala-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 225.760 |
+| Bracciali Gore Magala | 680 | 3 | [Punto debole](../abilita/punto-debole.md) 3<br>[Vita su](../abilita/vita-su.md) 2 | [Gore Magala: Scaglia](../oggetti/gore-magala-scaglia.md) ×450<br>[Gore Magala: Corno](../oggetti/gore-magala-corno.md) ×270<br>[Gore Magala: Gemma](../oggetti/gore-magala-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 225.760 |
+| Spira Gore Magala | 680 | 2 | [Furia](../abilita/furia.md) 3<br>[Scherma](../abilita/scherma.md) 2 | [Gore Magala: Scaglia](../oggetti/gore-magala-scaglia.md) ×450<br>[Gore Magala: Corno](../oggetti/gore-magala-corno.md) ×270<br>[Gore Magala: Gemma](../oggetti/gore-magala-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 225.760 |
+| Schinieri Gore Magala | 680 | 2 | [Amicizia](../abilita/amicizia.md) 3<br>[Oscurità](../abilita/oscurita.md) 2 | [Gore Magala: Scaglia](../oggetti/gore-magala-scaglia.md) ×450<br>[Gore Magala: Corno](../oggetti/gore-magala-corno.md) ×270<br>[Gore Magala: Gemma](../oggetti/gore-magala-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 225.760 |
 | **Totale** | **3.400** | **13** |  |  |  |
 
 </div>

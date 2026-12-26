@@ -3,7 +3,8 @@
 Armatura di **rango A**, con i materiali del [Rajang](../mostri/077-rajang.md) (grado 77), 5 pezzi. Essenza: [Essenza del Rajang](../abilita/essenza-del-rajang.md).
 
 !!! abstract "Essenza del Rajang"
-    Potenzia Furia: +1 livello (fino al 3°, anche senza Furia) e Attacco forte +0 / +1 / +2 (essenza al livello 1 / 2 / 3). Livello 1 con 2 pezzi, 2 con 3-4, 3 con 5.
+    - **Livello 1** (2 pezzi): dà Furia al livello 2
+    - **Livello 2** (3 o più pezzi): dà Furia al livello 3
 
 ## Pezzi
 
@@ -75,11 +76,11 @@ Armatura di **rango A**, con i materiali del [Rajang](../mostri/077-rajang.md) (
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rajang | 682 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Spartito d'attacco](../abilita/spartito-d-attacco.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×360<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×216<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 226.540 |
-| Cotta Rajang | 682 | 3 | [Fortezza](../abilita/fortezza.md) 3<br>[Opportunista](../abilita/opportunista.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×360<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×216<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 226.540 |
-| Bracciali Rajang | 682 | 3 | [Adrenalina](../abilita/adrenalina.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×360<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×216<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 226.540 |
-| Spira Rajang | 682 | 2 | [Furia](../abilita/furia.md) 3<br>[Scherma](../abilita/scherma.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×360<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×216<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 226.540 |
-| Schinieri Rajang | 682 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Kickboxer](../abilita/kickboxer.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×360<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×216<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 226.540 |
+| Elmo Rajang | 682 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Spartito d'attacco](../abilita/spartito-d-attacco.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×450<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×270<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.540 |
+| Cotta Rajang | 682 | 3 | [Fortezza](../abilita/fortezza.md) 3<br>[Opportunista](../abilita/opportunista.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×450<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×270<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.540 |
+| Bracciali Rajang | 682 | 3 | [Adrenalina](../abilita/adrenalina.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×450<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×270<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.540 |
+| Spira Rajang | 682 | 2 | [Furia](../abilita/furia.md) 3<br>[Scherma](../abilita/scherma.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×450<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×270<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.540 |
+| Schinieri Rajang | 682 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Kickboxer](../abilita/kickboxer.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×450<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×270<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.540 |
 | **Totale** | **3.410** | **13** |  |  |  |
 
 </div>

@@ -10,8 +10,8 @@ Materiale **non comune** del [Fatalis bianco](../mostri/100-fatalis-bianco.md), 
 
 ## A cosa serve
 
-- **Armi:** Finale V (tutte le classi, ×2.466); Finale VI (tutte le classi, ×2.793); Finale VII (tutte le classi, ×3.631); Finale VIII (tutte le classi, ×4.692)
-- **Armature:** [Set Fatalis bianco](../armature/set-fatalis-bianco.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×216 a pezzo)
+- **Armi:** Finale V (tutte le classi, ×3.699); Finale VI (tutte le classi, ×4.469); Finale VII (tutte le classi, ×6.173); Finale VIII (tutte le classi, ×8.446)
+- **Armature:** [Set Fatalis bianco](../armature/set-fatalis-bianco.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×270 a pezzo)
 - **Villaggio:** [Capo](../villaggio/capo.md) livello 10 ×1.049 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

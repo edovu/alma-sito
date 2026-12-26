@@ -10,9 +10,9 @@ Materiale **non comune** del [Fatalis](../mostri/098-fatalis.md), il mostro di g
 
 ## A cosa serve
 
-- **Armi:** Finale I (tutte le classi, ×730); Finale II (tutte le classi, ×1.102)
-- **Armature:** [Set Fatalis](../armature/set-fatalis.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×216 a pezzo)
-- **Gemme:** [Gemma Sovraccarico II](gemma-sovraccarico-ii.md) ×14, [Gemma Essenza del Fatalis](gemma-essenza-del-fatalis.md) ×28, [Gemma Essenza del Fatalis II](gemma-essenza-del-fatalis-ii.md) ×63
+- **Armi:** Finale I (tutte le classi, ×803); Finale II (tutte le classi, ×1.323)
+- **Armature:** [Set Fatalis](../armature/set-fatalis.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×270 a pezzo)
+- **Gemme:** [Gemma Sovraccarico II](gemma-sovraccarico-ii.md) ×17, [Gemma Essenza del Fatalis I](gemma-essenza-del-fatalis-i.md) ×6, [Gemma Essenza del Fatalis II](gemma-essenza-del-fatalis-ii.md) ×45
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

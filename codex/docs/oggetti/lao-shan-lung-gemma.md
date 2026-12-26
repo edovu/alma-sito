@@ -10,9 +10,9 @@ Materiale **raro** del [Lao-Shan Lung](../mostri/095-lao-shan-lung.md), il mostr
 
 ## A cosa serve
 
-- **Armi:** Drago V (tutte le classi, ×530)
-- **Armature:** [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
-- **Gemme:** [Gemma Attacco forte III](gemma-attacco-forte-iii.md) ×161, [Gemma Colpo doppio III](gemma-colpo-doppio-iii.md) ×63
+- **Armi:** Drago V (tutte le classi, ×795)
+- **Armature:** [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Attacco forte III](gemma-attacco-forte-iii.md) ×242, [Gemma Colpo doppio III](gemma-colpo-doppio-iii.md) ×95
 - **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 10 ×945 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

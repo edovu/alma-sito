@@ -9,7 +9,7 @@
 | Categoria | Condizionale |
 | Livello massimo | 2 |
 | Armi | tutte |
-| Si trova su | armature, gemme |
+| Si trova su | armature, gemme, abilità combinate |
 
 </div>
 
@@ -19,8 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | danni ×1,15 sul primo colpo di ogni giocatore sul mostro, se il mostro ha più del 90% della vita |
-| 2 | danni ×1,3 sul primo colpo di ogni giocatore sul mostro, se il mostro ha più del 90% della vita |
+| 1 | danni ×1,15 sul primo colpo di ogni giocatore sul mostro, se il mostro ha più dell'80% della vita |
+| 2 | danni ×1,3 sul primo colpo di ogni giocatore sul mostro, se il mostro ha più dell'80% della vita |
 
 ## Dove si trova
 
@@ -36,7 +36,13 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Attacco furtivo I | 1 | 120 | Gioiello akito ×3<br>Astalos: Scaglia ×28 | 55.900 |
-| Gemma Attacco furtivo II | 2 | 250 | Gioiello scorrisangue ×8<br>Zinogre: Pelo ×50<br>Gravios: Carapace ×14 | 833.600 |
+| Gemma Attacco furtivo II | 2 | 250 | Gioiello scorrisangue ×8<br>Zinogre: Pelo ×60<br>Gravios: Carapace ×17 | 833.600 |
+
+### Abilità combinate
+
+| Combinata | Livelli dati |
+|---|---|
+| [Oscurità](oscurita.md) | liv 1: +1, liv 2: +2 |
 
 
 ## Vedi anche

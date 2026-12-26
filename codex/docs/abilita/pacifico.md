@@ -9,6 +9,7 @@
 | Categoria | Negativa |
 | Livello massimo | 3 |
 | Armi | tutte |
+| Si trova su | armature |
 
 </div>
 
@@ -23,6 +24,13 @@
 | 3 | affinità −50 (se diventa negativa: colpo debole ×0,8, con probabilità pari all'affinità senza segno) |
 
 ## Dove si trova
+
+### Pezzi di armatura
+
+| Armatura | Rango | Pezzi (punti dal T1 al T5) |
+|---|---|---|
+| [Set Diablos](../armature/set-diablos.md) | B | Elmo (1), Torso (1) |
+| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Elmo (1), Torso (1) |
 
 ### Pezzi di armatura (come abilità negativa)
 

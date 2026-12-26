@@ -11,6 +11,7 @@
 | [Stoffa sinistra](../oggetti/stoffa-sinistra.md) | raro | 20% | 1–2 |
 | [Gioiello scorrisangue](../oggetti/gioiello-scorrisangue.md) | raro | 30% | 1–2 |
 | [Gioiello lapislazuli](../oggetti/gioiello-lapislazuli.md) | raro | 30% | 1–2 |
+| [Ticket dungeon](../oggetti/ticket-dungeon.md) | raro | 5% | 1 |
 | [Box di gilda leggendario](../oggetti/box-di-gilda-leggendario.md) | box | 25% | 1 |
 
 ---

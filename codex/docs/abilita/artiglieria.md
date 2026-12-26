@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | Balestra pesante: danni ×1,1; Lancia-fucile: danno base degli spari ×1,2 / ×1,3 / ×1,5 (livelli 1 / 2 / 3) |
-| 2 | Balestra pesante: danni ×1,15; Lancia-fucile: danno base degli spari ×1,2 / ×1,3 / ×1,5 (livelli 1 / 2 / 3) |
-| 3 | Balestra pesante: danni ×1,25; Lancia-fucile: danno base degli spari ×1,2 / ×1,3 / ×1,5 (livelli 1 / 2 / 3) |
+| 1 | Balestra pesante: danni ×1,05; Lancia-fucile: danno base degli spari ×1,1 / ×1,2 / ×1,4 (livelli 1 / 2 / 3) |
+| 2 | Balestra pesante: danni ×1,1; Lancia-fucile: danno base degli spari ×1,1 / ×1,2 / ×1,4 (livelli 1 / 2 / 3) |
+| 3 | Balestra pesante: danni ×1,2; Lancia-fucile: danno base degli spari ×1,1 / ×1,2 / ×1,4 (livelli 1 / 2 / 3) |
 
 ## Dove si trova
 
@@ -42,8 +42,8 @@
 |---|---|---|---|---|
 | Gemma fusa Artiglieria 3 · Vita su 2 | 3 | 1 |  | 0 |
 | Gemma Artiglieria I | 1 | 60 | Gioiello suiko ×3<br>Blangonga: Artiglio ×17 | 20.200 |
-| Gemma Artiglieria II | 2 | 200 | Gioiello scorrisangue ×8<br>Agnaktor: Corazza ×50<br>Teostra: Criniera ×14 | 833.600 |
-| Gemma Artiglieria III | 3 | 300 | Gioiello lapislazuli ×10<br>Agnaktor: Gemma ×161<br>Teostra: Gemma ×63 | 2.500.000 |
+| Gemma Artiglieria II | 2 | 200 | Gioiello scorrisangue ×8<br>Agnaktor: Corazza ×60<br>Teostra: Criniera ×17 | 833.600 |
+| Gemma Artiglieria III | 3 | 300 | Gioiello lapislazuli ×10<br>Agnaktor: Gemma ×242<br>Teostra: Gemma ×95 | 2.500.000 |
 
 ### Abilità combinate
 

@@ -10,8 +10,8 @@ Pianta della **Fattoria**, disponibile dal livello 480 del cacciatore.
 
 ## A cosa serve
 
-- **Armature:** [Set Saggezza](../armature/set-saggezza.md) (T5 ×360 a pezzo)
-- **Gemme:** [Gemma Essenza Saggezza](gemma-essenza-saggezza.md) ×28, [Gemma Essenza Saggezza II](gemma-essenza-saggezza-ii.md) ×63
+- **Armature:** [Set Saggezza](../armature/set-saggezza.md) (T5 ×450 a pezzo)
+- **Gemme:** [Gemma Essenza Saggezza I](gemma-essenza-saggezza-i.md) ×10, [Gemma Essenza Saggezza II](gemma-essenza-saggezza-ii.md) ×45
 - **Villaggio:** [Capo](../villaggio/capo.md) livello 10 ×140, [Fattoria](../villaggio/fattoria.md) livello 10 ×140 (totale della gilda)
 
 ## Mercato

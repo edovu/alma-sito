@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | da disarmato, danno arma ×1,25 |
-| 2 | da disarmato, danno arma ×1,45 |
-| 3 | da disarmato, danno arma ×1,85 |
+| 1 | senza arma: danno ×1,5, +0,5 ogni 100 livelli |
+| 2 | senza arma: danno ×2, +0,5 ogni 100 livelli |
+| 3 | senza arma: danno ×2,5, +0,5 ogni 100 livelli |
 
 ## Dove si trova
 
@@ -45,17 +45,17 @@
 |---|---|---|---|---|
 | Gemma fusa Colpo disarmato 2 · Re del Kickboxing 1 | 2 | 1 |  | 0 |
 | Gemma fusa Colpo disarmato 2 · Ripresa 2 | 2 | 1 |  | 0 |
+| Gemma fusa Colpo disarmato 2 · Anormalità 2 | 2 | 1 |  | 0 |
 | Gemma fusa Colpo disarmato 3 · Re del Kickboxing 1 | 3 | 1 |  | 0 |
 | Gemma Colpo disarmato I | 1 | 60 | Gioiello suiko ×3<br>Congalala: Artiglio ×17 | 20.200 |
-| Gemma Colpo disarmato II | 2 | 200 | Gioiello scorrisangue ×8<br>Rajang: Pelliccia ×50<br>Valstrax: Scaglia ×14 | 833.600 |
-| Gemma Colpo disarmato III | 3 | 300 | Gioiello lapislazuli ×10<br>Rajang: Gemma ×161<br>Valstrax: Gemma ×63 | 2.500.000 |
+| Gemma Colpo disarmato II | 2 | 200 | Gioiello scorrisangue ×8<br>Rajang: Pelliccia ×60<br>Valstrax: Scaglia ×17 | 833.600 |
+| Gemma Colpo disarmato III | 3 | 300 | Gioiello lapislazuli ×10<br>Rajang: Gemma ×242<br>Valstrax: Gemma ×95 | 2.500.000 |
 
 ### Abilità combinate
 
 | Combinata | Livelli dati |
 |---|---|
 | [Kickboxer](kickboxer.md) | liv 1: +2, liv 2: +3 |
-| [Re del Kickboxing](re-del-kickboxing.md) | liv 1: +3 |
 
 
 ## Vedi anche

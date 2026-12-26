@@ -5,7 +5,6 @@ Gemma fusa: [Medicina](../abilita/medicina.md) +2, [Furia](../abilita/furia.md) 
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Cotta Ludroth Reale.
 
 ## A cosa serve
 

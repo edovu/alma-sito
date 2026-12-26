@@ -53,12 +53,13 @@
 | Gemma fusa Amicizia 2 · Lampo 2 | 2 | 1 |  | 0 |
 | Gemma fusa Amicizia 2 · Cartucciera 2 | 2 | 1 |  | 0 |
 | Gemma fusa Amicizia 2 · Punto debole 2 | 2 | 1 |  | 0 |
+| Gemma fusa Amicizia 2 · Benedizione 1 | 2 | 1 |  | 0 |
 | Gemma fusa Amicizia 3 · Oscurità 2 | 3 | 1 |  | 0 |
 | Gemma fusa Amicizia 3 · Vita su 2 | 3 | 1 |  | 0 |
 | Gemma fusa Amicizia 3 · Difesa su 2 | 3 | 1 |  | 0 |
 | Gemma Amicizia I | 1 | 60 | Gioiello suiko ×3<br>Qurupeco: Piuma ×17 | 20.200 |
-| Gemma Amicizia II | 2 | 200 | Gioiello scorrisangue ×8<br>Rathian dorata: Ala ×50<br>Deviljho: Zanna ×14 | 833.600 |
-| Gemma Amicizia III | 3 | 300 | Gioiello lapislazuli ×10<br>Rathian dorata: Gemma ×161<br>Deviljho: Gemma ×63 | 2.500.000 |
+| Gemma Amicizia II | 2 | 200 | Gioiello scorrisangue ×8<br>Rathian dorata: Ala ×60<br>Deviljho: Zanna ×17 | 833.600 |
+| Gemma Amicizia III | 3 | 300 | Gioiello lapislazuli ×10<br>Rathian dorata: Gemma ×242<br>Deviljho: Gemma ×95 | 2.500.000 |
 
 
 ## Vedi anche

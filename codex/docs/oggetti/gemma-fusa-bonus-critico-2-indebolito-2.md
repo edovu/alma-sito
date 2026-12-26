@@ -5,7 +5,7 @@ Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +2, [Indebolito](../abi
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Cotta Glavenus, Schinieri Blangonga.
+- Pezzi che danno questa gemma: Cotta Glavenus.
 
 ## A cosa serve
 

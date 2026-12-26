@@ -1,11 +1,11 @@
 # Gemma Essenza Fortuna II
 
-Gemma di **[Fortuna](../abilita/fortuna.md)** +2 (gemma essenza II: +1 livello dell'essenza, fino al suo massimo, solo se l'essenza è già attiva con i pezzi indossati). Fascia: essenza II.
+Gemma di **[Fortuna](../abilita/fortuna.md)** (gemma essenza II: +1 livello dell'essenza anche senza pezzi del set, fino al suo massimo). Fascia: essenza II.
 
 ## Dove si ottiene
 
-- Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza Fortuna](gemma-essenza-fortuna.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Fiore mirastelle](fiore-mirastelle.md) ×63, [Scarabeo farfalla](scarabeo-farfalla.md) ×21; 3.500.000 zenny.
+- Si crea al **Fabbro** dal livello **350**.
+- Costo: [Fiore mirastelle](fiore-mirastelle.md) ×45, [Scarabeo farfalla](scarabeo-farfalla.md) ×15; 300.000 zenny.
 
 ## A cosa serve
 

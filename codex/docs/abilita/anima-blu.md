@@ -9,7 +9,7 @@
 | Categoria | Set |
 | Livello massimo | 1 |
 | Armi | tutte |
-| Si trova su | armature |
+| Si trova su | armature, gemme |
 
 </div>
 
@@ -23,14 +23,23 @@
 
 ## Dove si trova
 
-**Essenza dei set:** [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md), [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md), [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) (basta 1 pezzo)
+**Essenza dei set:** [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md), [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md), [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) (2 pezzi)
 
 ### Pezzi di armatura
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Rathalos](../armature/set-rathalos.md) | C | Elmo (1), Torso (1), Guanti (1), Cinta (1), Stivali (1) |
 | [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Elmo (1), Torso (1), Guanti (1), Cinta (1), Stivali (1) |
+
+### Gemme
+
+| Gemma | Punti | Livello richiesto | Materiali | Zenny |
+|---|---|---|---|---|
+| Gemma Anima Blu I | 1 | 300 | Rathian: Scaglia ×10<br>Rathian: Punta ×6 | 20.000 |
+| Gemma Anima Blu II | 2 | 350 | Rathian: Punta ×45<br>Rathian: Gemma ×15 | 300.000 |
+| Gemma Anima Blu III | 3 | 450 | Rathian: Gemma ×150 | 2.500.000 |
+
+La gemma essenza I dà +1 livello se l'essenza è già attiva con i pezzi indossati; la II dà +1 livello anche senza pezzi; la III dà il livello massimo anche senza pezzi. Si arriva sempre al massimo dell'essenza, non oltre.
 
 
 ## Vedi anche

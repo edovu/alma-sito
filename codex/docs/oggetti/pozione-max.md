@@ -1,6 +1,6 @@
 # Pozione max
 
-Consumabile da usare in caccia: **recupera tutta la vita** (durata: immediato; rifiutata a vita piena).
+Consumabile da usare in caccia: **recupera tutta la vita** (durata: immediato).
 
 ## Dove si ottiene
 
@@ -17,8 +17,8 @@ Consumabile da usare in caccia: **recupera tutta la vita** (durata: immediato; r
 
 ## Limiti
 
-- Effetto: recupera tutta la vita; durata: immediato; rifiutata a vita piena. Vale solo per chi lo usa e solo sul mostro in corso.
-- 1 a mostro.
+- Effetto: recupera tutta la vita; durata: immediato. Vale solo per chi lo usa e solo sul mostro in corso.
+- Max 1 per mostro.
 
 ---
 

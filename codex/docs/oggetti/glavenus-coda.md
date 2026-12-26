@@ -10,8 +10,8 @@ Materiale **non comune** del [Glavenus](../mostri/059-glavenus.md), il mostro di
 
 ## A cosa serve
 
-- **Armature:** [Set Glavenus](../armature/set-glavenus.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×216 a pezzo)
-- **Gemme:** [Gemma Punto debole I](gemma-punto-debole-i.md) ×11, [Gemma Recupero II](gemma-recupero-ii.md) ×14, [Gemma Essenza del Glavenus](gemma-essenza-del-glavenus.md) ×28, [Gemma Essenza del Glavenus II](gemma-essenza-del-glavenus-ii.md) ×63
+- **Armature:** [Set Glavenus](../armature/set-glavenus.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×270 a pezzo)
+- **Gemme:** [Gemma Punto debole I](gemma-punto-debole-i.md) ×11, [Gemma Recupero II](gemma-recupero-ii.md) ×17, [Gemma Essenza del Glavenus I](gemma-essenza-del-glavenus-i.md) ×6, [Gemma Essenza del Glavenus II](gemma-essenza-del-glavenus-ii.md) ×45
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

@@ -3,7 +3,7 @@
 Armatura di **rango C**, con i materiali del [Rathian](../mostri/039-rathian.md) (grado 39), 5 pezzi. Essenza: [Anima Rossa](../abilita/anima-rossa.md).
 
 !!! abstract "Anima Rossa"
-    Danni sempre ×1,05; il colpo che cambia l'anima da blu a rossa fa in più ×1,1; applica l'anima rossa (basta 1 pezzo); con anche l'Anima Blu le due anime si alternano, una per attacco. Basta 1 pezzo.
+    Danni sempre ×1,05; il colpo che cambia l'anima da blu a rossa fa in più ×1,1; applica l'anima rossa (basta 1 pezzo); con anche l'Anima Blu le due anime si alternano, una per attacco. Si attiva con 2 pezzi.
 
 ## Pezzi
 
@@ -75,11 +75,11 @@ Armatura di **rango C**, con i materiali del [Rathian](../mostri/039-rathian.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathian | 674 | 2 | [Anormalità](../abilita/anormalita.md) 2<br>[Ripresa](../abilita/ripresa.md) 2 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×360<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×216<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 216.720 |
-| Cotta Rathian | 674 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Attacco veleno](../abilita/attacco-veleno.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×360<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×216<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 216.720 |
-| Bracciali Rathian | 674 | 2 | [Fortezza](../abilita/fortezza.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×360<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×216<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 216.720 |
-| Spira Rathian | 674 | 1 | [Status up](../abilita/status-up.md) 2<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×360<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×216<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 216.720 |
-| Schinieri Rathian | 674 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2<br>[Lampo](../abilita/lampo.md) 2 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×360<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×216<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 216.720 |
+| Elmo Rathian | 674 | 2 | [Anormalità](../abilita/anormalita.md) 2<br>[Ripresa](../abilita/ripresa.md) 2 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×450<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×270<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 216.720 |
+| Cotta Rathian | 674 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Attacco veleno](../abilita/attacco-veleno.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×450<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×270<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 216.720 |
+| Bracciali Rathian | 674 | 2 | [Fortezza](../abilita/fortezza.md) 2<br>[Guardia](../abilita/guardia.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×450<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×270<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 216.720 |
+| Spira Rathian | 674 | 1 | [Status up](../abilita/status-up.md) 2<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×450<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×270<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 216.720 |
+| Schinieri Rathian | 674 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2<br>[Adrenalina](../abilita/adrenalina.md) 2 | [Rathian: Scaglia](../oggetti/rathian-scaglia.md) ×450<br>[Rathian: Punta](../oggetti/rathian-punta.md) ×270<br>[Rathian: Gemma](../oggetti/rathian-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 216.720 |
 | **Totale** | **3.370** | **9** |  |  |  |
 
 </div>

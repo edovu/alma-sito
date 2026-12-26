@@ -10,9 +10,9 @@ Materiale **raro** del [Lunastra](../mostri/090-lunastra.md), il mostro di grado
 
 ## A cosa serve
 
-- **Armi:** Fuoco VI (tutte le classi, ×601); Fuoco VII (tutte le classi, ×781); Fuoco VIII (tutte le classi, ×1.009)
-- **Armature:** [Set Lunastra](../armature/set-lunastra.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
-- **Gemme:** [Gemma Bonus critico III](gemma-bonus-critico-iii.md) ×63, [Gemma Occhio critico III](gemma-occhio-critico-iii.md) ×161, [Gemma Anormalità III](gemma-anormalita-iii.md) ×161, [Gemma Evasione assoluta III](gemma-evasione-assoluta-iii.md) ×63
+- **Armi:** Fuoco VI (tutte le classi, ×962); Fuoco VII (tutte le classi, ×1.328); Fuoco VIII (tutte le classi, ×1.817)
+- **Armature:** [Set Lunastra](../armature/set-lunastra.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Bonus critico III](gemma-bonus-critico-iii.md) ×95, [Gemma Occhio critico III](gemma-occhio-critico-iii.md) ×242, [Gemma Anormalità III](gemma-anormalita-iii.md) ×242, [Gemma Evasione assoluta III](gemma-evasione-assoluta-iii.md) ×95, [Gemma Maestria III](gemma-maestria-iii.md) ×95
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

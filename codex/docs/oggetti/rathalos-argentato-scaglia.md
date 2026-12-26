@@ -10,8 +10,8 @@ Materiale **comune** del [Rathalos argentato](../mostri/087-rathalos-argentato.m
 
 ## A cosa serve
 
-- **Armi:** Fuoco IV (tutte le classi, ×644)
-- **Armature:** [Set Rathalos argentato](../armature/set-rathalos-argentato.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×360 a pezzo)
+- **Armi:** Fuoco IV (tutte le classi, ×902)
+- **Armature:** [Set Rathalos argentato](../armature/set-rathalos-argentato.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

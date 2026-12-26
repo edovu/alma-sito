@@ -5,7 +5,6 @@ Gemma fusa: [Punto debole](../abilita/punto-debole.md) +2, [Evasione assoluta](.
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Cotta Gammoth, Elmo Daimyo Hermitaur prugna.
 
 ## A cosa serve
 

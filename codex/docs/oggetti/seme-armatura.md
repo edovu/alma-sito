@@ -11,7 +11,7 @@ Seme della **Fattoria**, disponibile dal livello 10 del cacciatore. Si usa anche
 
 ## A cosa serve
 
-- **Armature:** [Set Fortuna](../armature/set-fortuna.md) (T4 ×28 a pezzo, T5 ×108 a pezzo); [Set Avidità](../armature/set-avidita.md) (T4 ×28 a pezzo, T5 ×108 a pezzo); [Set Saggezza](../armature/set-saggezza.md) (T4 ×28 a pezzo, T5 ×108 a pezzo)
+- **Armature:** [Set Fortuna](../armature/set-fortuna.md) (T4 ×28 a pezzo, T5 ×135 a pezzo); [Set Avidità](../armature/set-avidita.md) (T4 ×28 a pezzo, T5 ×135 a pezzo); [Set Saggezza](../armature/set-saggezza.md) (T4 ×28 a pezzo, T5 ×135 a pezzo)
 - Si usa in caccia: difesa +5%.
 
 ## Mercato
@@ -21,8 +21,8 @@ Seme della **Fattoria**, disponibile dal livello 10 del cacciatore. Si usa anche
 
 ## Limiti
 
-- Effetto: difesa +5%; durata: 3 contrattacchi +3 ogni 100 livelli. Vale solo per chi lo usa e solo sul mostro in corso.
-- Non si somma a Pillola armatura.
+- Effetto: difesa +5%; durata: prossimi 3 contrattacchi subiti +3 ogni 100 livelli. Vale solo per chi lo usa e solo sul mostro in corso.
+- Non si somma a Pillola armatura: vale il bonus più alto.
 
 ---
 

@@ -5,7 +5,7 @@ Gemma fusa: [Furia](../abilita/furia.md) +2, [Stamina su](../abilita/stamina-su.
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Bracciali Yian Kut-Ku, Spira Barioth.
+- Pezzi che danno questa gemma: Spira Barioth.
 
 ## A cosa serve
 

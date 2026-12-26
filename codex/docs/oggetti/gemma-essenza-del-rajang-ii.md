@@ -1,11 +1,11 @@
 # Gemma Essenza del Rajang II
 
-Gemma di **[Essenza del Rajang](../abilita/essenza-del-rajang.md)** +2 (gemma essenza II: +1 livello dell'essenza, fino al suo massimo, solo se l'essenza è già attiva con i pezzi indossati). Fascia: essenza II.
+Gemma di **[Essenza del Rajang](../abilita/essenza-del-rajang.md)** (gemma essenza II: +1 livello dell'essenza anche senza pezzi del set, fino al suo massimo). Fascia: essenza II.
 
 ## Dove si ottiene
 
-- Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza del Rajang](gemma-essenza-del-rajang.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Rajang: Pelliccia](rajang-pelliccia.md) ×63, [Rajang: Gemma](rajang-gemma.md) ×21; 3.500.000 zenny.
+- Si crea al **Fabbro** dal livello **350**.
+- Costo: [Rajang: Pelliccia](rajang-pelliccia.md) ×45, [Rajang: Gemma](rajang-gemma.md) ×15; 300.000 zenny.
 
 ## A cosa serve
 

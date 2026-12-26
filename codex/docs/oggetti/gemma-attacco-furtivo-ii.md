@@ -5,7 +5,7 @@ Gemma di **[Attacco furtivo](../abilita/attacco-furtivo.md)** +2. Fascia: medio.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **250**, potenziando la gemma del grado prima.
-- Costo: [Gemma Attacco furtivo I](gemma-attacco-furtivo-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Zinogre: Pelo](zinogre-pelo.md) ×50, [Gravios: Carapace](gravios-carapace.md) ×14; 833.600 zenny.
+- Costo: [Gemma Attacco furtivo I](gemma-attacco-furtivo-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Zinogre: Pelo](zinogre-pelo.md) ×60, [Gravios: Carapace](gravios-carapace.md) ×17; 833.600 zenny.
 
 ## A cosa serve
 

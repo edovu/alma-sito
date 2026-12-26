@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | chance di critico +20; se il mostro ha una parte recisa o la testa rotta +25/30/40 |
-| 2 | chance di critico +25; se il mostro ha una parte recisa o la testa rotta +25/30/40 |
-| 3 | chance di critico +35; se il mostro ha una parte recisa o la testa rotta +25/30/40 |
+| 1 | chance di critico +25; se il mostro ha una parte recisa o la testa rotta +35/40/50 |
+| 2 | chance di critico +30; se il mostro ha una parte recisa o la testa rotta +35/40/50 |
+| 3 | chance di critico +40; se il mostro ha una parte recisa o la testa rotta +35/40/50 |
 
 ## Dove si trova
 
@@ -40,15 +40,13 @@
 | [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Elmo (2), Torso (1 → 2) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Cinta (1 → 2) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Cinta (1 → 2) |
-| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Stivali (2) |
 | [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Cinta (2) |
 | [Set Rathalos](../armature/set-rathalos.md) | C | Guanti (2), Stivali (2) |
 | [Set Kirin](../armature/set-kirin.md) | C | Stivali (1 → 2) |
-| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Elmo (2), Guanti (2) |
+| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Guanti (2) |
 | [Set Nargacuga](../armature/set-nargacuga.md) | B | Elmo (2) |
 | [Set Agnaktor](../armature/set-agnaktor.md) | B | Elmo (2) |
 | [Set Teostra](../armature/set-teostra.md) | B | Guanti (1 → 2) |
-| [Set Gammoth](../armature/set-gammoth.md) | B | Torso (2) |
 | [Set Astalos](../armature/set-astalos.md) | B | Torso (2), Stivali (2) |
 | [Set Mizutsune](../armature/set-mizutsune.md) | B | Elmo (2) |
 | [Set Glavenus](../armature/set-glavenus.md) | B | Stivali (2) |
@@ -82,6 +80,8 @@
 | Gemma fusa Punto debole 2 · Lampo 2 | 2 | 1 |  | 0 |
 | Gemma fusa Punto debole 2 · Fomentare 2 | 2 | 1 |  | 0 |
 | Gemma fusa Punto debole 2 | 2 | 1 |  | 0 |
+| Gemma fusa Punto debole 2 · Difesa su 2 | 2 | 1 |  | 0 |
+| Gemma fusa Punto debole 2 · Scherma 2 | 2 | 1 |  | 0 |
 | Gemma fusa Punto debole 3 | 3 | 1 |  | 0 |
 | Gemma fusa Punto debole 3 · Tenacia 1 | 3 | 1 |  | 0 |
 | Gemma fusa Punto debole 3 · Lampo 2 | 3 | 1 |  | 0 |
@@ -90,8 +90,8 @@
 | Gemma fusa Punto debole 3 · Oscurità 2 | 3 | 1 |  | 0 |
 | Gemma fusa Punto debole 3 · Difesa su 2 | 3 | 1 |  | 0 |
 | Gemma Punto debole I | 1 | 120 | Gioiello akito ×3<br>Glavenus: Scaglia ×33<br>Glavenus: Coda ×11 | 128.500 |
-| Gemma Punto debole II | 2 | 250 | Gioiello lapislazuli ×8<br>Ukanlos: Zanna ×63<br>Shagaru Magala: Mantello ×21 | 1.188.500 |
-| Gemma Punto debole III | 3 | 350 | Gioiello lapislazuli ×10<br>Ukanlos: Gemma ×161<br>Shagaru Magala: Gemma ×63 | 3.500.000 |
+| Gemma Punto debole II | 2 | 250 | Gioiello lapislazuli ×8<br>Ukanlos: Zanna ×76<br>Shagaru Magala: Mantello ×26 | 1.188.500 |
+| Gemma Punto debole III | 3 | 350 | Gioiello lapislazuli ×10<br>Ukanlos: Gemma ×242<br>Shagaru Magala: Gemma ×95 | 3.500.000 |
 
 
 ## Vedi anche

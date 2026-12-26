@@ -5,7 +5,7 @@ Gemma di **[Spaccamostri](../abilita/spaccamostri.md)** +2. Fascia: medio.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **250**, potenziando la gemma del grado prima.
-- Costo: [Gemma Spaccamostri I](gemma-spaccamostri-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Monoblos bianco: Corno](monoblos-bianco-corno.md) ×50, [Uragaan: Mento](uragaan-mento.md) ×14; 833.600 zenny.
+- Costo: [Gemma Spaccamostri I](gemma-spaccamostri-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Monoblos bianco: Corno](monoblos-bianco-corno.md) ×60, [Uragaan: Mento](uragaan-mento.md) ×17; 833.600 zenny.
 
 ## A cosa serve
 

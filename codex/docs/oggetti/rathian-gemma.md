@@ -10,7 +10,8 @@ Materiale **raro** del [Rathian](../mostri/039-rathian.md), il mostro di grado 3
 
 ## A cosa serve
 
-- **Armature:** [Set Rathian](../armature/set-rathian.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
+- **Armature:** [Set Rathian](../armature/set-rathian.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Anima Blu II](gemma-anima-blu-ii.md) ×15, [Gemma Anima Blu III](gemma-anima-blu-iii.md) ×150
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

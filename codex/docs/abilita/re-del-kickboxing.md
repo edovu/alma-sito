@@ -19,7 +19,7 @@
 
 | Livello | Abilità ottenute |
 |---|---|
-| 1 | [Colpo disarmato](colpo-disarmato.md) +3, [Attacco forte](attacco-forte.md) +2 |
+| 1 | [Lampo](lampo.md) +2, [Furia](furia.md) +3, [Attacco forte](attacco-forte.md) +3, [Kickboxer](kickboxer.md) +2 |
 
 ## Dove si trova
 

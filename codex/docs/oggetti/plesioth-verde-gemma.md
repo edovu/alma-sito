@@ -10,8 +10,8 @@ Materiale **raro** del [Plesioth verde](../mostri/072-plesioth-verde.md), il mos
 
 ## A cosa serve
 
-- **Armi:** Acqua V (tutte le classi, ×418)
-- **Armature:** [Set Plesioth verde](../armature/set-plesioth-verde.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
+- **Armi:** Acqua V (tutte le classi, ×627)
+- **Armature:** [Set Plesioth verde](../armature/set-plesioth-verde.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

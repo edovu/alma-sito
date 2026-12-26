@@ -68,7 +68,9 @@ Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità
 | [Attacco su](../abilita/attacco-su.md) | alta | 5 |
 | [Attacco veleno](../abilita/attacco-veleno.md) | base | 1 |
 | [Balistica](../abilita/balistica.md) | base | 2 |
+| [Baluardo](../abilita/baluardo.md) | media | 2 |
 | [Benedizione](../abilita/benedizione.md) | media | 1 |
+| [Bombarolo](../abilita/bombarolo.md) | media | 2 |
 | [Bonus critico](../abilita/bonus-critico.md) | alta | 3 |
 | [Carica su](../abilita/carica-su.md) | media | 1 |
 | [Cartucciera](../abilita/cartucciera.md) | base | 2 |
@@ -81,16 +83,18 @@ Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità
 | [Difesa su](../abilita/difesa-su.md) | base | 5 |
 | [Evasione](../abilita/evasione.md) | base | 3 |
 | [Evasione potente](../abilita/evasione-potente.md) | base | 2 |
-| [Giocoliere](../abilita/giocoliere.md) | media | 1 |
+| [Giocoliere](../abilita/giocoliere.md) | media | 2 |
 | [Guardia](../abilita/guardia.md) | base | 3 |
 | [Incessante](../abilita/incessante.md) | media | 3 |
 | [Incoraggiare](../abilita/incoraggiare.md) | base | 2 |
 | [Indebolito](../abilita/indebolito.md) | media | 2 |
 | [Instancabile](../abilita/instancabile.md) | base | 5 |
 | [Lupo solitario](../abilita/lupo-solitario.md) | base | 3 |
+| [Maestria](../abilita/maestria.md) | media | 3 |
 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) | base | 1 |
 | [Maestro del Ko](../abilita/maestro-del-ko.md) | base | 1 |
 | [Medicina](../abilita/medicina.md) | base | 3 |
+| [Mutazione](../abilita/mutazione.md) | media | 2 |
 | [Occhio critico](../abilita/occhio-critico.md) | alta | 5 |
 | [Opportunista](../abilita/opportunista.md) | media | 5 |
 | [Pazienza](../abilita/pazienza.md) | base | 1 |
@@ -99,6 +103,7 @@ Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità
 | [Recupero](../abilita/recupero.md) | base | 3 |
 | [Ricerca dello status](../abilita/ricerca-dello-status.md) | base | 1 |
 | [Ripresa](../abilita/ripresa.md) | base | 2 |
+| [Roccaforte](../abilita/roccaforte.md) | media | 2 |
 | [Scherma](../abilita/scherma.md) | media | 3 |
 | [Schivata critica](../abilita/schivata-critica.md) | base | 3 |
 | [Spaccamostri](../abilita/spaccamostri.md) | media | 3 |

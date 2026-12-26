@@ -21,9 +21,9 @@
 |---|---|
 | 1 | difesa +3% |
 | 2 | difesa +5% |
-| 3 | difesa +10% |
-| 4 | difesa +15% |
-| 5 | difesa +20% |
+| 3 | difesa +8% |
+| 4 | difesa +12% |
+| 5 | difesa +15% |
 
 ## Dove si trova
 
@@ -39,7 +39,7 @@
 | [Set Ceanataur](../armature/set-ceanataur.md) | D | Torso (1 → 3) |
 | [Set Bulldrome](../armature/set-bulldrome.md) | D | Elmo (1 → 2) |
 | [Set Iodrome](../armature/set-iodrome.md) | D | Torso (1) |
-| [Set Cephadrome](../armature/set-cephadrome.md) | C | Stivali (1) |
+| [Set Cephadrome](../armature/set-cephadrome.md) | C | Stivali (1 → 2) |
 | [Set Barroth](../armature/set-barroth.md) | C | Cinta (1 → 2) |
 | [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Guanti (1) |
 | [Set Gypceros](../armature/set-gypceros.md) | C | Guanti (1 → 2) |
@@ -53,7 +53,6 @@
 | [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Guanti (2), Cinta (1 → 2) |
 | [Set Nerscylla](../armature/set-nerscylla.md) | C | Stivali (1 → 2) |
 | [Set Rathian](../armature/set-rathian.md) | C | Guanti (1 → 2) |
-| [Set Plesioth](../armature/set-plesioth.md) | C | Elmo (2) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Elmo (1 → 2), Stivali (2) |
 | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Cinta (2) |
 | [Set Basarios](../armature/set-basarios.md) | C | Torso (1 → 2) |
@@ -62,12 +61,12 @@
 | [Set Lavasioth](../armature/set-lavasioth.md) | C | Stivali (1 → 3) |
 | [Set Saggezza](../armature/set-saggezza.md) | C | Guanti (1) |
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Stivali (1 → 3) |
-| [Set Nargacuga](../armature/set-nargacuga.md) | B | Cinta (2), Stivali (2) |
+| [Set Nargacuga](../armature/set-nargacuga.md) | B | Cinta (2) |
 | [Set Gammoth](../armature/set-gammoth.md) | B | Elmo (1 → 2), Stivali (2) |
 | [Set Mizutsune](../armature/set-mizutsune.md) | B | Torso (2) |
 | [Set Gravios](../armature/set-gravios.md) | B | Torso (1 → 2) |
 | [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Guanti (1 → 2) |
-| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Cinta (1) |
+| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Cinta (1 → 2) |
 | [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Stivali (3) |
 | [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Stivali (1 → 2) |
 | [Set Gravios nero](../armature/set-gravios-nero.md) | A | Cinta (1 → 2) |
@@ -90,13 +89,14 @@
 | Gemma fusa Difesa su 2 | 2 | 1 |  | 0 |
 | Gemma fusa Difesa su 2 · Fortezza 2 | 2 | 1 |  | 0 |
 | Gemma fusa Difesa su 2 · Ripresa 2 | 2 | 1 |  | 0 |
+| Gemma fusa Difesa su 2 · Guardia 2 | 2 | 1 |  | 0 |
 | Gemma fusa Difesa su 3 | 3 | 1 |  | 0 |
 | Gemma fusa Difesa su 3 · Evasione 2 | 3 | 1 |  | 0 |
 | Gemma fusa Difesa su 3 · Recupero 2 | 3 | 1 |  | 0 |
 | Gemma fusa Difesa su 3 · Stamina su 2 | 3 | 1 |  | 0 |
 | Gemma Difesa su I | 1 | 60 | Gioiello suiko ×3<br>Barroth: Guscio ×17 | 20.200 |
-| Gemma Difesa su II | 2 | 200 | Gioiello scorrisangue ×8<br>Gravios: Carapace ×50<br>Chameleos: Coda ×14 | 833.600 |
-| Gemma Difesa su III | 3 | 300 | Gioiello lapislazuli ×10<br>Gravios: Gemma ×161<br>Chameleos: Gemma ×63 | 2.500.000 |
+| Gemma Difesa su II | 2 | 200 | Gioiello scorrisangue ×8<br>Gravios: Carapace ×60<br>Chameleos: Coda ×17 | 833.600 |
+| Gemma Difesa su III | 3 | 300 | Gioiello lapislazuli ×10<br>Gravios: Gemma ×242<br>Chameleos: Gemma ×95 | 2.500.000 |
 
 ### Abilità combinate
 

@@ -19,11 +19,11 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | chance di critico +5 |
-| 2 | chance di critico +10 |
-| 3 | chance di critico +20 |
-| 4 | chance di critico +25 |
-| 5 | chance di critico +30 |
+| 1 | chance di critico +10 |
+| 2 | chance di critico +15 |
+| 3 | chance di critico +25 |
+| 4 | chance di critico +30 |
+| 5 | chance di critico +40 |
 
 ## Dove si trova
 
@@ -48,7 +48,7 @@
 | [Set Plesioth](../armature/set-plesioth.md) | C | Stivali (1 → 2) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Stivali (1 → 2) |
 | [Set Gobul](../armature/set-gobul.md) | C | Cinta (1 → 2) |
-| [Set Basarios](../armature/set-basarios.md) | C | Stivali (1) |
+| [Set Basarios](../armature/set-basarios.md) | C | Stivali (1 → 2) |
 | [Set Malfestio](../armature/set-malfestio.md) | C | Cinta (1 → 2) |
 | [Set Lavasioth](../armature/set-lavasioth.md) | C | Elmo (1 → 2) |
 | [Set Kirin](../armature/set-kirin.md) | C | Elmo (2), Torso (1 → 2) |
@@ -75,7 +75,7 @@
 | [Set Deviljho](../armature/set-deviljho.md) | A | Guanti (2) |
 | [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Torso (1) |
 | [Set Akantor](../armature/set-akantor.md) | A | Guanti (2) |
-| [Set Lunastra](../armature/set-lunastra.md) | A | Elmo (1) |
+| [Set Lunastra](../armature/set-lunastra.md) | A | Elmo (1 → 2) |
 | [Set Ukanlos](../armature/set-ukanlos.md) | S | Stivali (1 → 3) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Cinta (1) |
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Torso (1 → 3) |
@@ -103,6 +103,9 @@
 | Gemma fusa Occhio critico 2 · Instancabile 2 | 2 | 1 |  | 0 |
 | Gemma fusa Occhio critico 2 · Punto debole 2 | 2 | 1 |  | 0 |
 | Gemma fusa Occhio critico 2 · Colpo doppio 2 | 2 | 1 |  | 0 |
+| Gemma fusa Occhio critico 2 · Lampo 2 | 2 | 1 |  | 0 |
+| Gemma fusa Occhio critico 2 · Evasione 2 | 2 | 1 |  | 0 |
+| Gemma fusa Occhio critico 2 · Lupo solitario 2 | 2 | 1 |  | 0 |
 | Gemma fusa Occhio critico 3 | 3 | 1 |  | 0 |
 | Gemma fusa Occhio critico 3 · Concentrazione 2 | 3 | 1 |  | 0 |
 | Gemma fusa Occhio critico 3 · Amicizia 2 | 3 | 1 |  | 0 |
@@ -114,8 +117,8 @@
 | Gemma fusa Occhio critico 3 · Stamina su 2 | 3 | 1 |  | 0 |
 | Gemma fusa Occhio critico 3 · Kickboxer 2 · Maledizione 1 | 3 | 1 |  | 0 |
 | Gemma Occhio critico I | 1 | 120 | Gioiello akito ×3<br>Rathian rosa: Scaglia ×33<br>Rathian rosa: Punta ×11 | 128.500 |
-| Gemma Occhio critico II | 2 | 250 | Gioiello lapislazuli ×8<br>Lunastra: Criniera ×63<br>Ukanlos: Zanna ×21 | 1.188.500 |
-| Gemma Occhio critico III | 3 | 350 | Gioiello lapislazuli ×10<br>Lunastra: Gemma ×161<br>Ukanlos: Gemma ×63 | 3.500.000 |
+| Gemma Occhio critico II | 2 | 250 | Gioiello lapislazuli ×8<br>Lunastra: Criniera ×76<br>Ukanlos: Zanna ×26 | 1.188.500 |
+| Gemma Occhio critico III | 3 | 350 | Gioiello lapislazuli ×10<br>Lunastra: Gemma ×242<br>Ukanlos: Gemma ×95 | 3.500.000 |
 
 ### Abilità combinate
 

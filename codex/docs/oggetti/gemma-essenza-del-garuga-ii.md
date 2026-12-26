@@ -1,11 +1,11 @@
 # Gemma Essenza del Garuga II
 
-Gemma di **[Essenza del Garuga](../abilita/essenza-del-garuga.md)** +2 (gemma essenza II: +1 livello dell'essenza, fino al suo massimo, solo se l'essenza è già attiva con i pezzi indossati). Fascia: essenza II.
+Gemma di **[Essenza del Garuga](../abilita/essenza-del-garuga.md)** (gemma essenza II: +1 livello dell'essenza anche senza pezzi del set, fino al suo massimo). Fascia: essenza II.
 
 ## Dove si ottiene
 
-- Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza del Garuga](gemma-essenza-del-garuga.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Yian Garuga: Orecchio](yian-garuga-orecchio.md) ×63, [Yian Garuga: Gemma](yian-garuga-gemma.md) ×21; 3.500.000 zenny.
+- Si crea al **Fabbro** dal livello **350**.
+- Costo: [Yian Garuga: Orecchio](yian-garuga-orecchio.md) ×45, [Yian Garuga: Gemma](yian-garuga-gemma.md) ×15; 300.000 zenny.
 
 ## A cosa serve
 

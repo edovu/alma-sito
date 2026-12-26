@@ -5,7 +5,7 @@ Gemma di **[Indebolito](../abilita/indebolito.md)** +2. Fascia: medio.
 ## Dove si ottiene
 
 - Si crea al **Fabbro** dal livello **250**, potenziando la gemma del grado prima.
-- Costo: [Gemma Indebolito I](gemma-indebolito-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Gore Magala: Corno](gore-magala-corno.md) ×50, [Seregios: Scaglia](seregios-scaglia.md) ×14; 833.600 zenny.
+- Costo: [Gemma Indebolito I](gemma-indebolito-i.md) ×1, [Gioiello scorrisangue](gioiello-scorrisangue.md) ×8, [Gore Magala: Corno](gore-magala-corno.md) ×60, [Seregios: Scaglia](seregios-scaglia.md) ×17; 833.600 zenny.
 
 ## A cosa serve
 

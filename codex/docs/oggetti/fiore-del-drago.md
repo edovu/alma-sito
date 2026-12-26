@@ -10,8 +10,8 @@ Pianta della **Fattoria**, disponibile dal livello 320 del cacciatore.
 
 ## A cosa serve
 
-- **Armature:** [Set Avidità](../armature/set-avidita.md) (T5 ×360 a pezzo); [Set Saggezza](../armature/set-saggezza.md) (T5 ×360 a pezzo)
-- **Gemme:** [Gemma Essenza Avidità](gemma-essenza-avidita.md) ×9, [Gemma Essenza Avidità II](gemma-essenza-avidita-ii.md) ×21, [Gemma Essenza Saggezza](gemma-essenza-saggezza.md) ×9, [Gemma Essenza Saggezza II](gemma-essenza-saggezza-ii.md) ×21
+- **Armature:** [Set Avidità](../armature/set-avidita.md) (T5 ×450 a pezzo); [Set Saggezza](../armature/set-saggezza.md) (T5 ×450 a pezzo)
+- **Gemme:** [Gemma Essenza Avidità I](gemma-essenza-avidita-i.md) ×6, [Gemma Essenza Avidità II](gemma-essenza-avidita-ii.md) ×15, [Gemma Essenza Saggezza I](gemma-essenza-saggezza-i.md) ×6, [Gemma Essenza Saggezza II](gemma-essenza-saggezza-ii.md) ×15, [Gemma Essenza Avidità III](gemma-essenza-avidita-iii.md) ×150, [Gemma Essenza Saggezza III](gemma-essenza-saggezza-iii.md) ×150
 - **Villaggio:** [Capo](../villaggio/capo.md) livello 5 ×100, [Fattoria](../villaggio/fattoria.md) livello 5 ×100 (totale della gilda)
 
 ## Mercato

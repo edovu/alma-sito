@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Categoria | Condizionale |
-| Livello massimo | 1 (fino a 3 con [Essenza dell'Alatreon](essenza-dell-alatreon.md)) |
+| Livello massimo | 2 (fino a 3 con [Essenza dell'Alatreon](essenza-dell-alatreon.md)) |
 | Armi | tutte |
 | Si trova su | armature, gemme |
 
@@ -19,9 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | danni ×1,6 se cambi tipo di arma rispetto all'attacco precedente |
-| 2 *(con essenza)* | danni ×1,8 se cambi tipo di arma rispetto all'attacco precedente |
-| 3 *(con essenza)* | danni ×1,8 se cambi tipo di arma rispetto all'attacco precedente |
+| 1 | danni ×1,4 se cambi tipo di arma rispetto all'attacco precedente (il cambio d'arma costa sempre 1 stamina in più) |
+| 2 | danni ×1,6 se cambi tipo di arma rispetto all'attacco precedente (il cambio d'arma costa sempre 1 stamina in più) |
 
 ## Dove si trova
 

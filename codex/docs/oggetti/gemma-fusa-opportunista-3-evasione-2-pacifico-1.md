@@ -5,7 +5,6 @@ Gemma fusa: [Opportunista](../abilita/opportunista.md) +3, [Evasione](../abilita
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Cotta Diablos nera.
 
 ## A cosa serve
 

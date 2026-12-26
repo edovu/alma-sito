@@ -72,11 +72,11 @@ Armatura di **rango D**, con i materiali del [Vespoid](../mostri/007-vespoid.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Vespoid | 667 | 1 | [Anormalità](../abilita/anormalita.md) 2 | [Vespoid: Ala](../oggetti/vespoid-ala.md) ×360<br>[Vespoid: Fluido](../oggetti/vespoid-fluido.md) ×216<br>[Vespoid: Pungiglione](../oggetti/vespoid-pungiglione.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 208.540 |
-| Cotta Vespoid | 667 | 1 | [Anormalità](../abilita/anormalita.md) 3 | [Vespoid: Ala](../oggetti/vespoid-ala.md) ×360<br>[Vespoid: Fluido](../oggetti/vespoid-fluido.md) ×216<br>[Vespoid: Pungiglione](../oggetti/vespoid-pungiglione.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 208.540 |
-| Bracciali Vespoid | 667 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 3 | [Vespoid: Ala](../oggetti/vespoid-ala.md) ×360<br>[Vespoid: Fluido](../oggetti/vespoid-fluido.md) ×216<br>[Vespoid: Pungiglione](../oggetti/vespoid-pungiglione.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 208.540 |
-| Spira Vespoid | 667 | 1 | [Furia](../abilita/furia.md) 3 | [Vespoid: Ala](../oggetti/vespoid-ala.md) ×360<br>[Vespoid: Fluido](../oggetti/vespoid-fluido.md) ×216<br>[Vespoid: Pungiglione](../oggetti/vespoid-pungiglione.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 208.540 |
-| Schinieri Vespoid | 667 | 1 | [Instancabile](../abilita/instancabile.md) 3 | [Vespoid: Ala](../oggetti/vespoid-ala.md) ×360<br>[Vespoid: Fluido](../oggetti/vespoid-fluido.md) ×216<br>[Vespoid: Pungiglione](../oggetti/vespoid-pungiglione.md) ×48<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×144 | 208.540 |
+| Elmo Vespoid | 667 | 1 | [Anormalità](../abilita/anormalita.md) 2 | [Vespoid: Ala](../oggetti/vespoid-ala.md) ×450<br>[Vespoid: Fluido](../oggetti/vespoid-fluido.md) ×270<br>[Vespoid: Pungiglione](../oggetti/vespoid-pungiglione.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 208.540 |
+| Cotta Vespoid | 667 | 1 | [Anormalità](../abilita/anormalita.md) 3 | [Vespoid: Ala](../oggetti/vespoid-ala.md) ×450<br>[Vespoid: Fluido](../oggetti/vespoid-fluido.md) ×270<br>[Vespoid: Pungiglione](../oggetti/vespoid-pungiglione.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 208.540 |
+| Bracciali Vespoid | 667 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 3 | [Vespoid: Ala](../oggetti/vespoid-ala.md) ×450<br>[Vespoid: Fluido](../oggetti/vespoid-fluido.md) ×270<br>[Vespoid: Pungiglione](../oggetti/vespoid-pungiglione.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 208.540 |
+| Spira Vespoid | 667 | 1 | [Furia](../abilita/furia.md) 3 | [Vespoid: Ala](../oggetti/vespoid-ala.md) ×450<br>[Vespoid: Fluido](../oggetti/vespoid-fluido.md) ×270<br>[Vespoid: Pungiglione](../oggetti/vespoid-pungiglione.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 208.540 |
+| Schinieri Vespoid | 667 | 1 | [Instancabile](../abilita/instancabile.md) 3 | [Vespoid: Ala](../oggetti/vespoid-ala.md) ×450<br>[Vespoid: Fluido](../oggetti/vespoid-fluido.md) ×270<br>[Vespoid: Pungiglione](../oggetti/vespoid-pungiglione.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 208.540 |
 | **Totale** | **3.335** | **5** |  |  |  |
 
 </div>

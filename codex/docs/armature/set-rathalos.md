@@ -3,9 +3,8 @@
 Armatura di **rango C**, con i materiali del [Rathalos](../mostri/049-rathalos.md) (grado 49), 5 pezzi. Essenza: [Essenza del Rathalos](../abilita/essenza-del-rathalos.md).
 
 !!! abstract "Essenza del Rathalos"
-    - **Livello 1** (2 pezzi): attacco +5%
-    - **Livello 2** (3-4 pezzi): attacco +10%
-    - **Livello 3** (5 pezzi): attacco +17%
+    - **Livello 1** (2 pezzi): attacco +10%
+    - **Livello 2** (3 o più pezzi): attacco +15%
 
 ## Pezzi
 
@@ -17,11 +16,11 @@ Armatura di **rango C**, con i materiali del [Rathalos](../mostri/049-rathalos.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathalos | 55 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×10 | 2.330 |
-| Cotta Rathalos | 55 | 1 | [Opportunista](../abilita/opportunista.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×10 | 2.330 |
-| Bracciali Rathalos | 55 | — | [Attacco su](../abilita/attacco-su.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×10 | 2.330 |
-| Spira Rathalos | 55 | — | [Incessante](../abilita/incessante.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×10 | 2.330 |
-| Schinieri Rathalos | 55 | — | [Bonus critico](../abilita/bonus-critico.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×10 | 2.330 |
+| Elmo Rathalos | 55 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×10 | 2.330 |
+| Cotta Rathalos | 55 | 1 | [Opportunista](../abilita/opportunista.md) 1<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×10 | 2.330 |
+| Bracciali Rathalos | 55 | — | [Attacco su](../abilita/attacco-su.md) 1<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×10 | 2.330 |
+| Spira Rathalos | 55 | — | [Incessante](../abilita/incessante.md) 1<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×10 | 2.330 |
+| Schinieri Rathalos | 55 | — | [Bonus critico](../abilita/bonus-critico.md) 1<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×10 | 2.330 |
 | **Totale** | **275** | **1** |  |  |  |
 
 </div>
@@ -32,11 +31,11 @@ Armatura di **rango C**, con i materiali del [Rathalos](../mostri/049-rathalos.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathalos | 260 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×18<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×4 | 20.640 |
-| Cotta Rathalos | 260 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×18<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×4 | 20.640 |
-| Bracciali Rathalos | 260 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×18<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×4 | 20.640 |
-| Spira Rathalos | 260 | — | [Incessante](../abilita/incessante.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×18<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×4 | 20.640 |
-| Schinieri Rathalos | 260 | — | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×18<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×4 | 20.640 |
+| Elmo Rathalos | 260 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×18<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×4 | 20.640 |
+| Cotta Rathalos | 260 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×18<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×4 | 20.640 |
+| Bracciali Rathalos | 260 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×18<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×4 | 20.640 |
+| Spira Rathalos | 260 | — | [Incessante](../abilita/incessante.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×18<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×4 | 20.640 |
+| Schinieri Rathalos | 260 | — | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×18<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×4 | 20.640 |
 | **Totale** | **1.300** | **3** |  |  |  |
 
 </div>
@@ -47,11 +46,11 @@ Armatura di **rango C**, con i materiali del [Rathalos](../mostri/049-rathalos.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathalos | 401 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×49<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.710 |
-| Cotta Rathalos | 401 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×49<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.710 |
-| Bracciali Rathalos | 401 | 1 | [Attacco su](../abilita/attacco-su.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×49<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.710 |
-| Spira Rathalos | 401 | 1 | [Incessante](../abilita/incessante.md) 2<br>[Vita su](../abilita/vita-su.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×49<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.710 |
-| Schinieri Rathalos | 401 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×49<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.710 |
+| Elmo Rathalos | 401 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×49<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.710 |
+| Cotta Rathalos | 401 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×49<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.710 |
+| Bracciali Rathalos | 401 | 1 | [Attacco su](../abilita/attacco-su.md) 1<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×49<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.710 |
+| Spira Rathalos | 401 | 1 | [Incessante](../abilita/incessante.md) 2<br>[Vita su](../abilita/vita-su.md) 1<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×49<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.710 |
+| Schinieri Rathalos | 401 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×49<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.710 |
 | **Totale** | **2.005** | **5** |  |  |  |
 
 </div>
@@ -62,11 +61,11 @@ Armatura di **rango C**, con i materiali del [Rathalos](../mostri/049-rathalos.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathalos | 526 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Indebolito](../abilita/indebolito.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×93<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×48<br>[Rathalos: Gemma](../oggetti/rathalos-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.440 |
-| Cotta Rathalos | 526 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×93<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×48<br>[Rathalos: Gemma](../oggetti/rathalos-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.440 |
-| Bracciali Rathalos | 526 | 1 | [Furia](../abilita/furia.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×93<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×48<br>[Rathalos: Gemma](../oggetti/rathalos-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.440 |
-| Spira Rathalos | 526 | 1 | [Incessante](../abilita/incessante.md) 2<br>[Vita su](../abilita/vita-su.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×93<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×48<br>[Rathalos: Gemma](../oggetti/rathalos-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.440 |
-| Schinieri Rathalos | 526 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×93<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×48<br>[Rathalos: Gemma](../oggetti/rathalos-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.440 |
+| Elmo Rathalos | 526 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Indebolito](../abilita/indebolito.md) 1<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×93<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×48<br>[Rathalos: Gemma](../oggetti/rathalos-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.440 |
+| Cotta Rathalos | 526 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×93<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×48<br>[Rathalos: Gemma](../oggetti/rathalos-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.440 |
+| Bracciali Rathalos | 526 | 1 | [Furia](../abilita/furia.md) 1<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×93<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×48<br>[Rathalos: Gemma](../oggetti/rathalos-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.440 |
+| Spira Rathalos | 526 | 1 | [Incessante](../abilita/incessante.md) 2<br>[Vita su](../abilita/vita-su.md) 1<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×93<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×48<br>[Rathalos: Gemma](../oggetti/rathalos-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.440 |
+| Schinieri Rathalos | 526 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×93<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×48<br>[Rathalos: Gemma](../oggetti/rathalos-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.440 |
 | **Totale** | **2.630** | **7** |  |  |  |
 
 </div>
@@ -77,11 +76,11 @@ Armatura di **rango C**, con i materiali del [Rathalos](../mostri/049-rathalos.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathalos | 677 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Indebolito](../abilita/indebolito.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×360<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×216<br>[Rathalos: Gemma](../oggetti/rathalos-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 219.290 |
-| Cotta Rathalos | 677 | 2 | [Furia](../abilita/furia.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×360<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×216<br>[Rathalos: Gemma](../oggetti/rathalos-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 219.290 |
-| Bracciali Rathalos | 677 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Punto debole](../abilita/punto-debole.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×360<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×216<br>[Rathalos: Gemma](../oggetti/rathalos-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 219.290 |
-| Spira Rathalos | 677 | 1 | [Furia](../abilita/furia.md) 2<br>[Vita su](../abilita/vita-su.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×360<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×216<br>[Rathalos: Gemma](../oggetti/rathalos-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 219.290 |
-| Schinieri Rathalos | 677 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Punto debole](../abilita/punto-debole.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×360<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×216<br>[Rathalos: Gemma](../oggetti/rathalos-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 219.290 |
+| Elmo Rathalos | 677 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Indebolito](../abilita/indebolito.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×450<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×270<br>[Rathalos: Gemma](../oggetti/rathalos-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 219.290 |
+| Cotta Rathalos | 677 | 2 | [Furia](../abilita/furia.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×450<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×270<br>[Rathalos: Gemma](../oggetti/rathalos-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 219.290 |
+| Bracciali Rathalos | 677 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Punto debole](../abilita/punto-debole.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×450<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×270<br>[Rathalos: Gemma](../oggetti/rathalos-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 219.290 |
+| Spira Rathalos | 677 | 1 | [Furia](../abilita/furia.md) 2<br>[Vita su](../abilita/vita-su.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×450<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×270<br>[Rathalos: Gemma](../oggetti/rathalos-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 219.290 |
+| Schinieri Rathalos | 677 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Punto debole](../abilita/punto-debole.md) 2<br>[Anima Rossa](../abilita/anima-rossa.md) 1 | [Rathalos: Scaglia](../oggetti/rathalos-scaglia.md) ×450<br>[Rathalos: Corazza](../oggetti/rathalos-corazza.md) ×270<br>[Rathalos: Gemma](../oggetti/rathalos-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 219.290 |
 | **Totale** | **3.385** | **9** |  |  |  |
 
 </div>

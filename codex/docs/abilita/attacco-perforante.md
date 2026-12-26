@@ -19,11 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | Gli attacchi che ignorano la difesa (Lancia e armi Tuono / Antico) sono più forti di 5% |
-| 2 | Gli attacchi che ignorano la difesa (Lancia e armi Tuono / Antico) sono più forti di 10% |
-| 3 | Gli attacchi che ignorano la difesa (Lancia e armi Tuono / Antico) sono più forti di 20% |
-| 4 *(con essenza)* | Gli attacchi che ignorano la difesa (Lancia e armi Tuono / Antico) sono più forti di 25% |
-| 5 *(con essenza)* | Gli attacchi che ignorano la difesa (Lancia e armi Tuono / Antico) sono più forti di 30% |
+| 1 | i colpi che ignorano la difesa (Lancia e armi Tuono / Antico) ne ignorano 0,1 in più (0,1 = 10 punti della quota di difesa) |
+| 2 | i colpi che ignorano la difesa (Lancia e armi Tuono / Antico) ne ignorano 0,2 in più (0,1 = 10 punti della quota di difesa) |
+| 3 | i colpi che ignorano la difesa (Lancia e armi Tuono / Antico) ne ignorano 0,3 in più (0,1 = 10 punti della quota di difesa) |
 
 ## Dove si trova
 
@@ -70,8 +68,8 @@
 | Gemma fusa Attacco perforante 3 · Guardia 2 | 3 | 1 |  | 0 |
 | Gemma fusa Attacco perforante 3 · Stamina su 2 | 3 | 1 |  | 0 |
 | Gemma Attacco perforante I | 1 | 120 | Gioiello akito ×3<br>Monoblos: Guscio ×28 | 55.900 |
-| Gemma Attacco perforante II | 2 | 250 | Gioiello scorrisangue ×8<br>Monoblos bianco: Corno ×50<br>Uragaan: Mento ×14 | 833.600 |
-| Gemma Attacco perforante III | 3 | 350 | Gioiello lapislazuli ×10<br>Monoblos bianco: Gemma ×161<br>Uragaan: Gemma ×63 | 3.500.000 |
+| Gemma Attacco perforante II | 2 | 250 | Gioiello scorrisangue ×8<br>Monoblos bianco: Corno ×60<br>Uragaan: Mento ×17 | 833.600 |
+| Gemma Attacco perforante III | 3 | 350 | Gioiello lapislazuli ×10<br>Monoblos bianco: Gemma ×242<br>Uragaan: Gemma ×95 | 3.500.000 |
 
 ### Abilità combinate
 

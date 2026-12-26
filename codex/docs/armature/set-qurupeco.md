@@ -3,8 +3,8 @@
 Armatura di **rango C**, con i materiali del [Qurupeco](../mostri/034-qurupeco.md) (grado 34), 5 pezzi. Essenza: [Essenza del Qurupeco](../abilita/essenza-del-qurupeco.md).
 
 !!! abstract "Essenza del Qurupeco"
-    - **Livello 1** (2 pezzi): il bersaglio della missione dà +2 materiali
-    - **Livello 2** (3-4 pezzi): il bersaglio della missione dà +3 materiali
+    - **Livello 1** (2 pezzi): il bersaglio della missione dà i materiali con fortuna (×2 al livello 2)
+    - **Livello 2** (3 o più pezzi): il bersaglio della missione dà i materiali con fortuna (×2 al livello 2)
 
 ## Pezzi
 
@@ -76,11 +76,11 @@ Armatura di **rango C**, con i materiali del [Qurupeco](../mostri/034-qurupeco.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Qurupeco | 673 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Fomentare](../abilita/fomentare.md) 2 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×360<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×216<br>[Qurupeco: Gemma](../oggetti/qurupeco-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 215.440 |
-| Cotta Qurupeco | 673 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Incoraggiare](../abilita/incoraggiare.md) 2 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×360<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×216<br>[Qurupeco: Gemma](../oggetti/qurupeco-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 215.440 |
-| Bracciali Qurupeco | 673 | 2 | [Fomentare](../abilita/fomentare.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×360<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×216<br>[Qurupeco: Gemma](../oggetti/qurupeco-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 215.440 |
-| Spira Qurupeco | 673 | 1 | [Status up](../abilita/status-up.md) 2<br>[Spartito d'attacco](../abilita/spartito-d-attacco.md) 1 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×360<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×216<br>[Qurupeco: Gemma](../oggetti/qurupeco-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 215.440 |
-| Schinieri Qurupeco | 673 | 2 | [Allenato](../abilita/allenato.md) 2<br>[Benedizione](../abilita/benedizione.md) 1 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×360<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×216<br>[Qurupeco: Gemma](../oggetti/qurupeco-gemma.md) ×48<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×144 | 215.440 |
+| Elmo Qurupeco | 673 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Fomentare](../abilita/fomentare.md) 2 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×450<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×270<br>[Qurupeco: Gemma](../oggetti/qurupeco-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.440 |
+| Cotta Qurupeco | 673 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Incoraggiare](../abilita/incoraggiare.md) 2 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×450<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×270<br>[Qurupeco: Gemma](../oggetti/qurupeco-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.440 |
+| Bracciali Qurupeco | 673 | 2 | [Fomentare](../abilita/fomentare.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×450<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×270<br>[Qurupeco: Gemma](../oggetti/qurupeco-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.440 |
+| Spira Qurupeco | 673 | 1 | [Status up](../abilita/status-up.md) 2<br>[Spartito d'attacco](../abilita/spartito-d-attacco.md) 1 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×450<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×270<br>[Qurupeco: Gemma](../oggetti/qurupeco-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.440 |
+| Schinieri Qurupeco | 673 | 2 | [Allenato](../abilita/allenato.md) 2<br>[Concentrazione](../abilita/concentrazione.md) 1 | [Qurupeco: Piuma](../oggetti/qurupeco-piuma.md) ×450<br>[Qurupeco: Sacca](../oggetti/qurupeco-sacca.md) ×270<br>[Qurupeco: Gemma](../oggetti/qurupeco-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.440 |
 | **Totale** | **3.365** | **9** |  |  |  |
 
 </div>

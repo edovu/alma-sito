@@ -5,7 +5,7 @@ Gemma fusa: [Opportunista](../abilita/opportunista.md) +2, [Furia](../abilita/fu
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Elmo Blangonga, Schinieri Kushala Daora.
+- Pezzi che danno questa gemma: Cotta Shogun Ceanataur, Elmo Blangonga, Schinieri Kushala Daora.
 
 ## A cosa serve
 

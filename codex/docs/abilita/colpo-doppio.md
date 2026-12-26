@@ -34,7 +34,7 @@
 | [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Torso (1 → 2) |
 | [Set Plesioth](../armature/set-plesioth.md) | C | Cinta (2) |
 | [Set Gobul](../armature/set-gobul.md) | C | Torso (1 → 2) |
-| [Set Basarios](../armature/set-basarios.md) | C | Elmo (1) |
+| [Set Basarios](../armature/set-basarios.md) | C | Elmo (1 → 2) |
 | [Set Rathalos](../armature/set-rathalos.md) | C | Torso (2) |
 | [Set Kirin](../armature/set-kirin.md) | C | Cinta (1 → 2) |
 | [Set Nargacuga](../armature/set-nargacuga.md) | B | Torso (2) |
@@ -62,8 +62,8 @@
 | Gemma fusa Colpo doppio 3 · Indebolito 2 | 3 | 1 |  | 0 |
 | Gemma fusa Colpo doppio 3 · Cartucciera 2 | 3 | 1 |  | 0 |
 | Gemma Colpo doppio I | 1 | 120 | Gioiello akito ×3<br>Rathalos azzurro: Scaglia ×33<br>Rathalos azzurro: Corazza ×11 | 128.500 |
-| Gemma Colpo doppio II | 2 | 250 | Gioiello lapislazuli ×8<br>Alatreon: Placca ×63<br>Lao-Shan Lung: Roccia ×21 | 1.188.500 |
-| Gemma Colpo doppio III | 3 | 350 | Gioiello lapislazuli ×10<br>Alatreon: Gemma ×161<br>Lao-Shan Lung: Gemma ×63 | 3.500.000 |
+| Gemma Colpo doppio II | 2 | 250 | Gioiello lapislazuli ×8<br>Alatreon: Placca ×76<br>Lao-Shan Lung: Roccia ×26 | 1.188.500 |
+| Gemma Colpo doppio III | 3 | 350 | Gioiello lapislazuli ×10<br>Alatreon: Gemma ×242<br>Lao-Shan Lung: Gemma ×95 | 3.500.000 |
 
 
 ## Vedi anche

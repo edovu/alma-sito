@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Categoria | Set |
-| Livello massimo | 3 |
+| Livello massimo | 2 |
 | Armi | tutte |
 | Si trova su | armature, gemme |
 
@@ -19,22 +19,22 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | l'attacco che esaurisce la stamina (ultimo colpo) infligge ×1,5; con Tutto per tutto sullo stesso colpo i bonus si sommano |
-| 2 | l'attacco che esaurisce la stamina (ultimo colpo) infligge ×1,7; con Tutto per tutto sullo stesso colpo i bonus si sommano |
-| 3 | l'attacco che esaurisce la stamina (ultimo colpo) infligge ×2; con Tutto per tutto sullo stesso colpo i bonus si sommano |
+| 1 | l'attacco che esaurisce la stamina (ultimo colpo) infligge ×1,8; con Tutto per tutto sullo stesso colpo i bonus si sommano |
+| 2 | l'attacco che esaurisce la stamina (ultimo colpo) infligge ×2,3; con Tutto per tutto sullo stesso colpo i bonus si sommano |
 
 ## Dove si trova
 
-**Essenza dei set:** [Set Teostra](../armature/set-teostra.md), [Set Lunastra](../armature/set-lunastra.md) (2 pezzi = liv 1, 3-4 pezzi = liv 2, 5 pezzi = liv 3)
+**Essenza dei set:** [Set Teostra](../armature/set-teostra.md), [Set Lunastra](../armature/set-lunastra.md) (2 pezzi = liv 1, 3 o più pezzi = liv 2)
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Essenza del Teostra | 1 | 300 | Gioiello lapislazuli ×5<br>Teostra: Criniera ×28<br>Teostra: Gemma ×9 | 833.600 |
-| Gemma Essenza del Teostra II | 2 | 350 | Gioiello lapislazuli ×8<br>Teostra: Criniera ×63<br>Teostra: Gemma ×21 | 3.500.000 |
+| Gemma Essenza del Teostra I | 1 | 300 | Teostra: Scaglia ×10<br>Teostra: Criniera ×6 | 20.000 |
+| Gemma Essenza del Teostra II | 2 | 350 | Teostra: Criniera ×45<br>Teostra: Gemma ×15 | 300.000 |
+| Gemma Essenza del Teostra III | 3 | 450 | Teostra: Gemma ×150 | 2.500.000 |
 
-La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati; la gemma essenza II dà invece +1 livello dell'essenza, con la stessa condizione e fino al massimo.
+La gemma essenza I dà +1 livello se l'essenza è già attiva con i pezzi indossati; la II dà +1 livello anche senza pezzi; la III dà il livello massimo anche senza pezzi. Si arriva sempre al massimo dell'essenza, non oltre.
 
 
 ## Vedi anche

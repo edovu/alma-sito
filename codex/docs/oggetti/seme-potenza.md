@@ -21,7 +21,7 @@ Seme della **Fattoria**, disponibile dal livello 1 del cacciatore. Si usa anche 
 
 ## Limiti
 
-- Effetto: attacco +5% (+1% ogni 100 livelli); durata: 3 attacchi +3 ogni 100 livelli. Vale solo per chi lo usa e solo sul mostro in corso.
+- Effetto: attacco +5% (+1% ogni 100 livelli); durata: prossimi 3 attacchi +3 ogni 100 livelli. Vale solo per chi lo usa e solo sul mostro in corso.
 - Non si somma a Pillola demoniaca: vale il bonus più alto.
 
 ---

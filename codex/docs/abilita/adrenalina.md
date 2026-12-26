@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | sotto il 50% della propria vita: danni +5% |
-| 2 | sotto il 50% della propria vita: danni +10% |
-| 3 | sotto il 50% della propria vita: danni +15% |
+| 1 | sotto il 50% della propria vita: danni +15% |
+| 2 | sotto il 50% della propria vita: danni +20% |
+| 3 | sotto il 50% della propria vita: danni +35% |
 
 ## Dove si trova
 
@@ -33,7 +33,7 @@
 | [Set Velociprey](../armature/set-velociprey.md) | D | Guanti (1 → 2) |
 | [Set Hermitaur](../armature/set-hermitaur.md) | D | Stivali (1 → 3) |
 | [Set Khezu](../armature/set-khezu.md) | C | Stivali (1 → 2) |
-| [Set Rathian](../armature/set-rathian.md) | C | Stivali (1) |
+| [Set Rathian](../armature/set-rathian.md) | C | Stivali (1 → 2) |
 | [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Torso (1 → 3) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Cinta (1 → 2) |
 | [Set Rajang](../armature/set-rajang.md) | A | Guanti (1 → 3) |
@@ -49,13 +49,14 @@
 |---|---|---|---|---|
 | Gemma fusa Adrenalina 2 · Peso piuma 1 | 2 | 1 |  | 0 |
 | Gemma fusa Adrenalina 2 · Occhio critico 1 | 2 | 1 |  | 0 |
+| Gemma fusa Adrenalina 2 · Tutto per tutto 2 | 2 | 1 |  | 0 |
 | Gemma fusa Adrenalina 3 | 3 | 1 |  | 0 |
 | Gemma fusa Adrenalina 3 · Tenacia 1 | 3 | 1 |  | 0 |
 | Gemma fusa Adrenalina 3 · Stamina su 2 | 3 | 1 |  | 0 |
 | Gemma fusa Adrenalina 3 · Lampo 2 | 3 | 1 |  | 0 |
 | Gemma Adrenalina I | 1 | 120 | Gioiello akito ×3<br>Khezu rosso: Fluido ×28 | 55.900 |
-| Gemma Adrenalina II | 2 | 250 | Gioiello scorrisangue ×8<br>Rajang furioso: Pelle ×50<br>Alatreon: Placca ×14 | 833.600 |
-| Gemma Adrenalina III | 3 | 350 | Gioiello lapislazuli ×10<br>Rajang furioso: Gemma ×161<br>Alatreon: Gemma ×63 | 3.500.000 |
+| Gemma Adrenalina II | 2 | 250 | Gioiello scorrisangue ×8<br>Rajang furioso: Pelle ×60<br>Alatreon: Placca ×17 | 833.600 |
+| Gemma Adrenalina III | 3 | 350 | Gioiello lapislazuli ×10<br>Rajang furioso: Gemma ×242<br>Alatreon: Gemma ×95 | 3.500.000 |
 
 ### Gemme Maestro e Dio
 

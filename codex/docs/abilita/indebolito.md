@@ -19,8 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | danni ×1,1 se il mostro ha un debuff della difesa (Fatica o Ryuki); non per la difesa ignorata da Lancia o armi Tuono / Antico |
-| 2 | danni ×1,15 se il mostro ha un debuff della difesa (Fatica o Ryuki); non per la difesa ignorata da Lancia o armi Tuono / Antico |
+| 1 | danni ×1,1 se il mostro ha un debuff della difesa (Fatica o Ryuki), anche quando il colpo passa la difesa (Lancia, armi Tuono / Antico) |
+| 2 | danni ×1,15 se il mostro ha un debuff della difesa (Fatica o Ryuki), anche quando il colpo passa la difesa (Lancia, armi Tuono / Antico) |
 
 ## Dove si trova
 
@@ -28,14 +28,13 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Giadrome](../armature/set-giadrome.md) | D | Guanti (1) |
+| [Set Giadrome](../armature/set-giadrome.md) | D | Guanti (1 → 2) |
 | [Set Insetto Tuono](../armature/set-insetto-tuono.md) | D | Cinta (1 → 2) |
 | [Set Velocidrome](../armature/set-velocidrome.md) | D | Elmo (1) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Guanti (2) |
 | [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Stivali (1 → 2) |
 | [Set Seltas](../armature/set-seltas.md) | C | Cinta (1 → 2) |
 | [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Elmo (2) |
-| [Set Blangonga](../armature/set-blangonga.md) | C | Stivali (2) |
 | [Set Nerscylla](../armature/set-nerscylla.md) | C | Stivali (1 → 2) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Torso (1 → 2) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Torso (2) |
@@ -75,8 +74,9 @@
 | Gemma fusa Indebolito 2 · Stamina su 2 | 2 | 1 |  | 0 |
 | Gemma fusa Indebolito 2 · Giocoliere 1 | 2 | 1 |  | 0 |
 | Gemma fusa Indebolito 2 | 2 | 1 |  | 0 |
+| Gemma fusa Indebolito 2 · Oscurità 1 | 2 | 1 |  | 0 |
 | Gemma Indebolito I | 1 | 120 | Gioiello akito ×3<br>Seltas Regina: Carapace ×28 | 55.900 |
-| Gemma Indebolito II | 2 | 250 | Gioiello scorrisangue ×8<br>Gore Magala: Corno ×50<br>Seregios: Scaglia ×14 | 833.600 |
+| Gemma Indebolito II | 2 | 250 | Gioiello scorrisangue ×8<br>Gore Magala: Corno ×60<br>Seregios: Scaglia ×17 | 833.600 |
 
 ### Abilità combinate
 

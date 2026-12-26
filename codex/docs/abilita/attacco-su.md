@@ -19,11 +19,11 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | attacco ×1,05 (ignorato se hai Attacco forte: lì ogni livello dà +0,01 al valore di Attacco forte) |
-| 2 | attacco ×1,08 (ignorato se hai Attacco forte: lì ogni livello dà +0,01 al valore di Attacco forte) |
-| 3 | attacco ×1,13 (ignorato se hai Attacco forte: lì ogni livello dà +0,01 al valore di Attacco forte) |
-| 4 | attacco ×1,18 (ignorato se hai Attacco forte: lì ogni livello dà +0,01 al valore di Attacco forte) |
-| 5 | attacco ×1,25 (ignorato se hai Attacco forte: lì ogni livello dà +0,01 al valore di Attacco forte) |
+| 1 | attacco ×1,08 (ignorato se hai Attacco forte: lì ogni livello dà +0,01 al valore di Attacco forte) |
+| 2 | attacco ×1,13 (ignorato se hai Attacco forte: lì ogni livello dà +0,01 al valore di Attacco forte) |
+| 3 | attacco ×1,18 (ignorato se hai Attacco forte: lì ogni livello dà +0,01 al valore di Attacco forte) |
+| 4 | attacco ×1,25 (ignorato se hai Attacco forte: lì ogni livello dà +0,01 al valore di Attacco forte) |
+| 5 | attacco ×1,3 (ignorato se hai Attacco forte: lì ogni livello dà +0,01 al valore di Attacco forte) |
 
 ## Dove si trova
 
@@ -38,7 +38,7 @@
 | [Set Velocidrome](../armature/set-velocidrome.md) | D | Cinta (1 → 3) |
 | [Set Bulldrome](../armature/set-bulldrome.md) | D | Stivali (1 → 2) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Cinta (1) |
-| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Guanti (1) |
+| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Guanti (1 → 2) |
 | [Set Barroth](../armature/set-barroth.md) | C | Stivali (1) |
 | [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Guanti (1 → 2) |
 | [Set Congalala](../armature/set-congalala.md) | C | Elmo (1 → 2) |
@@ -101,6 +101,9 @@
 | Gemma fusa Attacco su 2 · Instancabile 2 | 2 | 1 |  | 0 |
 | Gemma fusa Attacco su 2 · Difesa su 2 | 2 | 1 |  | 0 |
 | Gemma fusa Attacco su 2 · Colpo doppio 2 | 2 | 1 |  | 0 |
+| Gemma fusa Attacco su 2 · Stamina su 2 | 2 | 1 |  | 0 |
+| Gemma fusa Attacco su 2 · Anormalità 2 | 2 | 1 |  | 0 |
+| Gemma fusa Attacco su 2 · Fortezza 2 | 2 | 1 |  | 0 |
 | Gemma fusa Attacco su 3 | 3 | 1 |  | 0 |
 | Gemma fusa Attacco su 3 · Colpo doppio 2 | 3 | 1 |  | 0 |
 | Gemma fusa Attacco su 3 · Pazienza 1 | 3 | 1 |  | 0 |
@@ -111,8 +114,8 @@
 | Gemma fusa Attacco su 3 · Conversione critica 1 | 3 | 1 |  | 0 |
 | Gemma fusa Attacco su 3 · Oscurità 2 | 3 | 1 |  | 0 |
 | Gemma Attacco su I | 1 | 120 | Gioiello akito ×3<br>Tigrex: Scaglia ×33<br>Tigrex: Zanna ×11 | 128.500 |
-| Gemma Attacco su II | 2 | 250 | Gioiello lapislazuli ×8<br>Deviljho: Zanna ×63<br>Amatsu: Pleura ×21 | 1.188.500 |
-| Gemma Attacco su III | 3 | 350 | Gioiello lapislazuli ×10<br>Deviljho: Gemma ×161<br>Amatsu: Gemma ×63 | 3.500.000 |
+| Gemma Attacco su II | 2 | 250 | Gioiello lapislazuli ×8<br>Deviljho: Zanna ×76<br>Amatsu: Pleura ×26 | 1.188.500 |
+| Gemma Attacco su III | 3 | 350 | Gioiello lapislazuli ×10<br>Deviljho: Gemma ×242<br>Amatsu: Gemma ×95 | 3.500.000 |
 
 ### Abilità combinate
 

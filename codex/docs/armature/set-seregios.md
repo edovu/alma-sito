@@ -3,7 +3,7 @@
 Armatura di **rango A**, con i materiali del [Seregios](../mostri/075-seregios.md) (grado 75), 5 pezzi. Essenza: [Essenza del Seregios](../abilita/essenza-del-seregios.md).
 
 !!! abstract "Essenza del Seregios"
-    Potenzia Status up: +1 livello (2 pezzi) / +2 (3 pezzi) / +2 (5 pezzi); i livelli bonus si sommano a pezzi e gemme e possono superare il max normale fino a max+2. Livello 1 con 2 pezzi, 2 con 3-4, 3 con 5.
+    Potenzia Status up: +1 livelli, fino al massimo + 2. Livello 1 con 2 pezzi, 2 con 3 o più.
 
 ## Pezzi
 
@@ -75,11 +75,11 @@ Armatura di **rango A**, con i materiali del [Seregios](../mostri/075-seregios.m
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Seregios | 680 | 3 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Incessante](../abilita/incessante.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×360<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×216<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 226.020 |
-| Cotta Seregios | 680 | 3 | [Attacco su](../abilita/attacco-su.md) 3<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×360<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×216<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 226.020 |
-| Bracciali Seregios | 680 | 3 | [Instancabile](../abilita/instancabile.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×360<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×216<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 226.020 |
-| Spira Seregios | 680 | 2 | [Punto debole](../abilita/punto-debole.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×360<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×216<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 226.020 |
-| Schinieri Seregios | 680 | 2 | [Anormalità](../abilita/anormalita.md) 3<br>[Medicina](../abilita/medicina.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×360<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×216<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×48<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×144 | 226.020 |
+| Elmo Seregios | 680 | 3 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Incessante](../abilita/incessante.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×450<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×270<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.020 |
+| Cotta Seregios | 680 | 3 | [Attacco su](../abilita/attacco-su.md) 3<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×450<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×270<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.020 |
+| Bracciali Seregios | 680 | 3 | [Instancabile](../abilita/instancabile.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×450<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×270<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.020 |
+| Spira Seregios | 680 | 2 | [Punto debole](../abilita/punto-debole.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×450<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×270<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.020 |
+| Schinieri Seregios | 680 | 2 | [Anormalità](../abilita/anormalita.md) 3<br>[Medicina](../abilita/medicina.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×450<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×270<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.020 |
 | **Totale** | **3.400** | **13** |  |  |  |
 
 </div>

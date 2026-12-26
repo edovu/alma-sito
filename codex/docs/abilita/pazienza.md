@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Negli ultimi 5 minuti della caccia l'attacco sale da ×1 a ×2.
+Negli ultimi 10 minuti della caccia l'attacco sale da ×1 a ×2.
 
 ## Dove si trova
 

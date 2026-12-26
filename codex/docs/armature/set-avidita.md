@@ -4,8 +4,7 @@ Armatura di **rango C**, 5 pezzi. Essenza: [Avidità](../abilita/avidita.md).
 
 !!! abstract "Avidità"
     - **Livello 1** (2 pezzi): zenny +15%
-    - **Livello 2** (3-4 pezzi): zenny +30%
-    - **Livello 3** (5 pezzi): zenny +50%
+    - **Livello 2** (3 o più pezzi): zenny +30%
 
 ## Pezzi
 
@@ -77,11 +76,11 @@ Armatura di **rango C**, 5 pezzi. Essenza: [Avidità](../abilita/avidita.md).
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Avidità | 673 | 2 | [Recupero](../abilita/recupero.md) 2 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×360<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×360<br>[Seme armatura](../oggetti/seme-armatura.md) ×108 | 214.410 |
-| Cotta Avidità | 673 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×360<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×360<br>[Seme armatura](../oggetti/seme-armatura.md) ×108 | 214.410 |
-| Bracciali Avidità | 673 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×360<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×360<br>[Seme armatura](../oggetti/seme-armatura.md) ×108 | 214.410 |
-| Spira Avidità | 673 | 1 | [Vita su](../abilita/vita-su.md) 1 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×360<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×360<br>[Seme armatura](../oggetti/seme-armatura.md) ×108 | 214.410 |
-| Schinieri Avidità | 673 | 1 | [Guardia](../abilita/guardia.md) 1 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×360<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×360<br>[Seme armatura](../oggetti/seme-armatura.md) ×108 | 214.410 |
+| Elmo Avidità | 673 | 2 | [Recupero](../abilita/recupero.md) 2 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
+| Cotta Avidità | 673 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
+| Bracciali Avidità | 673 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
+| Spira Avidità | 673 | 1 | [Vita su](../abilita/vita-su.md) 1 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
+| Schinieri Avidità | 673 | 1 | [Guardia](../abilita/guardia.md) 1 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
 | **Totale** | **3.365** | **8** |  |  |  |
 
 </div>

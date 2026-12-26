@@ -1,6 +1,6 @@
 # Mega cote
 
-Consumabile da usare in caccia: **affinità +20 (+2 ogni 100 livelli)** (durata: 4 attacchi + grado dell'arma).
+Consumabile da usare in caccia: **affinità +20 punti (+2 ogni 100 livelli)** (durata: prossimi attacchi: 4 + tier dell'arma).
 
 ## Dove si ottiene
 
@@ -8,7 +8,7 @@ Consumabile da usare in caccia: **affinità +20 (+2 ogni 100 livelli)** (durata:
 
 ## A cosa serve
 
-- Si usa in caccia: affinità +20 (+2 ogni 100 livelli).
+- Si usa in caccia: affinità +20 punti (+2 ogni 100 livelli).
 
 ## Mercato
 
@@ -17,8 +17,8 @@ Consumabile da usare in caccia: **affinità +20 (+2 ogni 100 livelli)** (durata:
 
 ## Limiti
 
-- Effetto: affinità +20 (+2 ogni 100 livelli); durata: 4 attacchi + grado dell'arma. Vale solo per chi lo usa e solo sul mostro in corso.
-- Non si somma a Cote.
+- Effetto: affinità +20 punti (+2 ogni 100 livelli); durata: prossimi attacchi: 4 + tier dell'arma. Vale solo per chi lo usa e solo sul mostro in corso.
+- Non si somma a Cote: vale il bonus più alto.
 
 ---
 

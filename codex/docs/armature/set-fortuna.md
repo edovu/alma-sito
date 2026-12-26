@@ -3,8 +3,8 @@
 Armatura di **rango D**, 5 pezzi. Essenza: [Fortuna](../abilita/fortuna.md).
 
 !!! abstract "Fortuna"
-    - **Livello 1** (2 pezzi): quantità di oggetti ottenuti +1
-    - **Livello 2** (3-4 pezzi): quantità di oggetti ottenuti +2
+    - **Livello 1** (2 pezzi): oggetti ottenuti ×1,3
+    - **Livello 2** (3 o più pezzi): oggetti ottenuti ×1,5
 
 ## Pezzi
 
@@ -76,11 +76,11 @@ Armatura di **rango D**, 5 pezzi. Essenza: [Fortuna](../abilita/fortuna.md).
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Fortuna | 667 | 2 | [Benedizione](../abilita/benedizione.md) 1 | [Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×360<br>[Scarabeo farfalla](../oggetti/scarabeo-farfalla.md) ×360<br>[Seme armatura](../oggetti/seme-armatura.md) ×108 | 209.310 |
-| Cotta Fortuna | 667 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×360<br>[Scarabeo farfalla](../oggetti/scarabeo-farfalla.md) ×360<br>[Seme armatura](../oggetti/seme-armatura.md) ×108 | 209.310 |
-| Bracciali Fortuna | 667 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | [Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×360<br>[Scarabeo farfalla](../oggetti/scarabeo-farfalla.md) ×360<br>[Seme armatura](../oggetti/seme-armatura.md) ×108 | 209.310 |
-| Spira Fortuna | 667 | 1 | [Vita su](../abilita/vita-su.md) 1 | [Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×360<br>[Scarabeo farfalla](../oggetti/scarabeo-farfalla.md) ×360<br>[Seme armatura](../oggetti/seme-armatura.md) ×108 | 209.310 |
-| Schinieri Fortuna | 667 | 1 | [Evasione](../abilita/evasione.md) 1 | [Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×360<br>[Scarabeo farfalla](../oggetti/scarabeo-farfalla.md) ×360<br>[Seme armatura](../oggetti/seme-armatura.md) ×108 | 209.310 |
+| Elmo Fortuna | 667 | 2 | [Benedizione](../abilita/benedizione.md) 1 | [Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×450<br>[Scarabeo farfalla](../oggetti/scarabeo-farfalla.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 209.310 |
+| Cotta Fortuna | 667 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×450<br>[Scarabeo farfalla](../oggetti/scarabeo-farfalla.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 209.310 |
+| Bracciali Fortuna | 667 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | [Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×450<br>[Scarabeo farfalla](../oggetti/scarabeo-farfalla.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 209.310 |
+| Spira Fortuna | 667 | 1 | [Vita su](../abilita/vita-su.md) 1 | [Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×450<br>[Scarabeo farfalla](../oggetti/scarabeo-farfalla.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 209.310 |
+| Schinieri Fortuna | 667 | 1 | [Evasione](../abilita/evasione.md) 1 | [Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×450<br>[Scarabeo farfalla](../oggetti/scarabeo-farfalla.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 209.310 |
 | **Totale** | **3.335** | **8** |  |  |  |
 
 </div>

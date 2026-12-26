@@ -3,7 +3,7 @@
 Armatura di **rango B**, con i materiali del [Lagiacrus](../mostri/062-lagiacrus.md) (grado 62), 5 pezzi. Essenza: [Essenza del Lagiacrus](../abilita/essenza-del-lagiacrus.md).
 
 !!! abstract "Essenza del Lagiacrus"
-    Potenzia Stamina su: +2 livelli (2 pezzi) / +3 (3 pezzi) / +5 (5 pezzi); i livelli bonus si sommano a pezzi e gemme, fino al livello 5; dà anche Ripresa 1 / 2 / 2. Livello 1 con 2 pezzi, 2 con 3-4, 3 con 5.
+    Potenzia Stamina su: +1 livelli, fino al massimo + 2. Livello 1 con 2 pezzi, 2 con 3 o più.
 
 ## Pezzi
 
@@ -75,11 +75,11 @@ Armatura di **rango B**, con i materiali del [Lagiacrus](../mostri/062-lagiacrus
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Lagiacrus | 679 | 2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×360<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×216<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×48<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×144 | 222.650 |
-| Cotta Lagiacrus | 679 | 3 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×360<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×216<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×48<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×144 | 222.650 |
-| Bracciali Lagiacrus | 679 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Instancabile](../abilita/instancabile.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×360<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×216<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×48<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×144 | 222.650 |
-| Spira Lagiacrus | 679 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Incessante](../abilita/incessante.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×360<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×216<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×48<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×144 | 222.650 |
-| Schinieri Lagiacrus | 679 | 2 | [Vita su](../abilita/vita-su.md) 3<br>[Ripresa](../abilita/ripresa.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×360<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×216<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×48<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×144 | 222.650 |
+| Elmo Lagiacrus | 679 | 2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×450<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×270<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.650 |
+| Cotta Lagiacrus | 679 | 3 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×450<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×270<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.650 |
+| Bracciali Lagiacrus | 679 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Instancabile](../abilita/instancabile.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×450<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×270<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.650 |
+| Spira Lagiacrus | 679 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Incessante](../abilita/incessante.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×450<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×270<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.650 |
+| Schinieri Lagiacrus | 679 | 2 | [Vita su](../abilita/vita-su.md) 3<br>[Ripresa](../abilita/ripresa.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×450<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×270<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.650 |
 | **Totale** | **3.395** | **11** |  |  |  |
 
 </div>

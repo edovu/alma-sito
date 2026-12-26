@@ -9,7 +9,7 @@ Minerale della **Miniera**, disponibile dal livello 490 del cacciatore.
 
 ## A cosa serve
 
-- **Armi:** Finale II (tutte le classi, ×259); Finale III (tutte le classi, ×393); Finale IV (tutte le classi, ×494); Finale V (tutte le classi, ×612)
+- **Armi:** Finale II (tutte le classi, ×311); Finale III (tutte le classi, ×511); Finale IV (tutte le classi, ×692); Finale V (tutte le classi, ×918)
 
 ## Mercato
 

@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Categoria | Set |
-| Livello massimo | 3 |
+| Livello massimo | 2 |
 | Armi | tutte |
 | Si trova su | armature, gemme |
 
@@ -19,22 +19,22 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | veleno e sanguinamento ×1,3 |
-| 2 | veleno e sanguinamento ×1,5 |
-| 3 | veleno e sanguinamento ×2 |
+| 1 | veleno e sanguinamento ×1,5 |
+| 2 | veleno e sanguinamento ×1,8 |
 
 ## Dove si trova
 
-**Essenza dei set:** [Set Yian Garuga](../armature/set-yian-garuga.md) (2 pezzi = liv 1, 3-4 pezzi = liv 2, 5 pezzi = liv 3)
+**Essenza dei set:** [Set Yian Garuga](../armature/set-yian-garuga.md) (2 pezzi = liv 1, 3 o più pezzi = liv 2)
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Essenza del Garuga | 1 | 300 | Gioiello lapislazuli ×5<br>Yian Garuga: Orecchio ×28<br>Yian Garuga: Gemma ×9 | 833.600 |
-| Gemma Essenza del Garuga II | 2 | 350 | Gioiello lapislazuli ×8<br>Yian Garuga: Orecchio ×63<br>Yian Garuga: Gemma ×21 | 3.500.000 |
+| Gemma Essenza del Garuga I | 1 | 300 | Yian Garuga: Scaglia ×10<br>Yian Garuga: Orecchio ×6 | 20.000 |
+| Gemma Essenza del Garuga II | 2 | 350 | Yian Garuga: Orecchio ×45<br>Yian Garuga: Gemma ×15 | 300.000 |
+| Gemma Essenza del Garuga III | 3 | 450 | Yian Garuga: Gemma ×150 | 2.500.000 |
 
-La gemma essenza conta come un pezzo in più del set, solo se l'essenza è già attiva con i pezzi indossati; la gemma essenza II dà invece +1 livello dell'essenza, con la stessa condizione e fino al massimo.
+La gemma essenza I dà +1 livello se l'essenza è già attiva con i pezzi indossati; la II dà +1 livello anche senza pezzi; la III dà il livello massimo anche senza pezzi. Si arriva sempre al massimo dell'essenza, non oltre.
 
 
 ## Vedi anche

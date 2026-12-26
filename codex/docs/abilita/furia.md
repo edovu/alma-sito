@@ -9,7 +9,7 @@
 | Categoria | Combinata |
 | Livello massimo | 3 |
 | Armi | tutte |
-| Si trova su | armature, gemme |
+| Si trova su | armature, gemme, abilità combinate |
 
 </div>
 
@@ -36,7 +36,6 @@
 | [Set Hornetaur](../armature/set-hornetaur.md) | D | Torso (1) |
 | [Set Velocidrome](../armature/set-velocidrome.md) | D | Stivali (2) |
 | [Set Bulldrome](../armature/set-bulldrome.md) | D | Stivali (1 → 2) |
-| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Guanti (2) |
 | [Set Congalala](../armature/set-congalala.md) | C | Elmo (1 → 2) |
 | [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Torso (2) |
 | [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Elmo (1), Torso (2) |
@@ -88,6 +87,7 @@
 | Gemma fusa Furia 2 · Colpo doppio 2 | 2 | 1 |  | 0 |
 | Gemma fusa Furia 2 · Ripresa 2 | 2 | 1 |  | 0 |
 | Gemma fusa Furia 2 · Instancabile 2 | 2 | 1 |  | 0 |
+| Gemma fusa Furia 2 · Lupo solitario 1 | 2 | 1 |  | 0 |
 | Gemma fusa Furia 3 | 3 | 1 |  | 0 |
 | Gemma fusa Furia 3 · Scherma 2 · Pacifico 1 | 3 | 1 |  | 0 |
 | Gemma fusa Furia 3 · Occhio critico 2 | 3 | 1 |  | 0 |
@@ -105,8 +105,8 @@
 | Gemma fusa Furia 3 · Stamina su 2 | 3 | 1 |  | 0 |
 | Gemma fusa Furia 3 · Opportunista 2 | 3 | 1 |  | 0 |
 | Gemma Furia I | 1 | 120 | Gioiello akito ×3<br>Zinogre: Artiglio ×28 | 42.600 |
-| Gemma Furia II | 2 | 250 | Gioiello lucedisol ×8<br>Deviljho: Zanna ×50<br>Amatsu: Pleura ×14 | 385.500 |
-| Gemma Furia III | 3 | 350 | Gioiello lapislazuli ×10<br>Deviljho: Gemma ×161<br>Amatsu: Gemma ×63 | 3.500.000 |
+| Gemma Furia II | 2 | 250 | Gioiello lucedisol ×8<br>Deviljho: Zanna ×60<br>Amatsu: Pleura ×17 | 385.500 |
+| Gemma Furia III | 3 | 350 | Gioiello lapislazuli ×10<br>Deviljho: Gemma ×242<br>Amatsu: Gemma ×95 | 3.500.000 |
 
 ### Gemme Maestro e Dio
 
@@ -144,6 +144,12 @@ Valgono solo con un'arma della loro classe.
 | [Gemma Maestro dell'Arco III](../oggetti/gemma-maestro-dell-arco-iii.md) | [Arco](../armi/arco.md) | 3 |
 | [Gemma Dio delle Tonfa](../oggetti/gemma-dio-delle-tonfa.md) | [Tonfa](../armi/tonfa.md) | 3 |
 | [Gemma Maestro delle Tonfa III](../oggetti/gemma-maestro-delle-tonfa-iii.md) | [Tonfa](../armi/tonfa.md) | 3 |
+
+### Abilità combinate
+
+| Combinata | Livelli dati |
+|---|---|
+| [Re del Kickboxing](re-del-kickboxing.md) | liv 1: +3 |
 
 
 ## Vedi anche

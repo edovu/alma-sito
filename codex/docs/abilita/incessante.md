@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | ciclo di 3 colpi che riparte sempre: danni +5/10/15% dal 1° al 3° colpo, uguale a ogni livello; affinità fissa +5 su ogni attacco |
-| 2 | ciclo di 3 colpi che riparte sempre: danni +5/10/15% dal 1° al 3° colpo, uguale a ogni livello; affinità fissa +10 su ogni attacco |
-| 3 | ciclo di 3 colpi che riparte sempre: danni +5/10/15% dal 1° al 3° colpo, uguale a ogni livello; affinità fissa +15 su ogni attacco |
+| 1 | ciclo di 3 colpi che riparte sempre: danni +5/10/15% dal 1° al 3° colpo, uguale a ogni livello; affinità fissa +10 su ogni attacco |
+| 2 | ciclo di 3 colpi che riparte sempre: danni +5/10/15% dal 1° al 3° colpo, uguale a ogni livello; affinità fissa +15 su ogni attacco |
+| 3 | ciclo di 3 colpi che riparte sempre: danni +5/10/15% dal 1° al 3° colpo, uguale a ogni livello; affinità fissa +20 su ogni attacco |
 
 ## Dove si trova
 
@@ -34,7 +34,7 @@
 | [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Elmo (1 → 3) |
 | [Set Seltas](../armature/set-seltas.md) | C | Guanti (1 → 3) |
 | [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Stivali (1 → 2) |
-| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Torso (1) |
+| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Torso (1 → 2) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Guanti (1 → 2) |
 | [Set Rathalos](../armature/set-rathalos.md) | C | Cinta (1 → 2) |
 | [Set Kirin](../armature/set-kirin.md) | C | Torso (2) |
@@ -58,6 +58,7 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma fusa Incessante 2 · Lampo 2 | 2 | 1 |  | 0 |
+| Gemma fusa Incessante 2 · Furia 2 | 2 | 1 |  | 0 |
 | Gemma fusa Incessante 3 | 3 | 1 |  | 0 |
 | Gemma fusa Incessante 3 · Benedizione 1 | 3 | 1 |  | 0 |
 | Gemma fusa Incessante 3 · Stamina su 2 | 3 | 1 |  | 0 |
@@ -65,14 +66,15 @@
 | Gemma fusa Incessante 3 · Adrenalina 2 | 3 | 1 |  | 0 |
 | Gemma fusa Incessante 3 · Difesa su 2 | 3 | 1 |  | 0 |
 | Gemma Incessante I | 1 | 120 | Gioiello akito ×3<br>Astalos: Scaglia ×28 | 55.900 |
-| Gemma Incessante II | 2 | 250 | Gioiello scorrisangue ×8<br>Zinogre: Pelo ×50<br>Gravios: Carapace ×14 | 833.600 |
-| Gemma Incessante III | 3 | 350 | Gioiello lapislazuli ×10<br>Zinogre: Gemma ×161<br>Gravios: Gemma ×63 | 3.500.000 |
+| Gemma Incessante II | 2 | 250 | Gioiello scorrisangue ×8<br>Zinogre: Pelo ×60<br>Gravios: Carapace ×17 | 833.600 |
+| Gemma Incessante III | 3 | 350 | Gioiello lapislazuli ×10<br>Zinogre: Gemma ×242<br>Gravios: Gemma ×95 | 3.500.000 |
 
 ### Abilità combinate
 
 | Combinata | Livelli dati |
 |---|---|
 | [Furia](furia.md) | liv 2: +1, liv 3: +3 |
+| [Kickboxer](kickboxer.md) | liv 1: +1, liv 2: +2 |
 
 
 ## Vedi anche

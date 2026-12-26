@@ -53,7 +53,7 @@
 | [Set Gammoth](../armature/set-gammoth.md) | B | Guanti (1 → 2) |
 | [Set Mizutsune](../armature/set-mizutsune.md) | B | Torso (1 → 3) |
 | [Set Gravios](../armature/set-gravios.md) | B | Stivali (2) |
-| [Set Chameleos](../armature/set-chameleos.md) | B | Guanti (1) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Guanti (1 → 2) |
 | [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Stivali (1 → 2) |
 | [Set Najarala](../armature/set-najarala.md) | B | Elmo (1 → 3) |
 | [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Cinta (1 → 2) |
@@ -80,8 +80,8 @@
 | Gemma fusa Recupero 3 · Colpo fortunato 1 | 3 | 1 |  | 0 |
 | Gemma fusa Recupero 3 · Stamina su 2 | 3 | 1 |  | 0 |
 | Gemma Recupero I | 1 | 60 | Gioiello suiko ×3<br>Ludroth Reale: Scaglia ×17 | 20.200 |
-| Gemma Recupero II | 2 | 200 | Gioiello scorrisangue ×8<br>Mizutsune: Scaglia ×50<br>Glavenus: Coda ×14 | 833.600 |
-| Gemma Recupero III | 3 | 300 | Gioiello lapislazuli ×10<br>Mizutsune: Gemma ×161<br>Glavenus: Gemma ×63 | 2.500.000 |
+| Gemma Recupero II | 2 | 200 | Gioiello scorrisangue ×8<br>Mizutsune: Scaglia ×60<br>Glavenus: Coda ×17 | 833.600 |
+| Gemma Recupero III | 3 | 300 | Gioiello lapislazuli ×10<br>Mizutsune: Gemma ×242<br>Glavenus: Gemma ×95 | 2.500.000 |
 
 ### Gemme Maestro e Dio
 

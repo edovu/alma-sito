@@ -33,7 +33,6 @@
 | [Set Velociprey](../armature/set-velociprey.md) | D | Cinta (3), Stivali (1 → 2) |
 | [Set Ioprey](../armature/set-ioprey.md) | D | Stivali (2) |
 | [Set Cephalos](../armature/set-cephalos.md) | D | Cinta (2) |
-| [Set Bulldrome](../armature/set-bulldrome.md) | D | Cinta (2) |
 | [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Torso (2), Cinta (2), Stivali (1 → 2) |
 | [Set Gypceros](../armature/set-gypceros.md) | C | Torso (2) |
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Torso (1 → 2) |
@@ -52,8 +51,8 @@
 | Gemma fusa Evasione assoluta 3 | 3 | 1 |  | 0 |
 | Gemma fusa Evasione assoluta 3 · Occhio critico 2 | 3 | 1 |  | 0 |
 | Gemma Evasione assoluta I | 1 | 120 | Gioiello akito ×3<br>Nargacuga: Zanna ×28 | 42.600 |
-| Gemma Evasione assoluta II | 2 | 250 | Gioiello lucedisol ×8<br>Amatsu: Pleura ×50<br>Lunastra: Criniera ×14 | 385.500 |
-| Gemma Evasione assoluta III | 3 | 350 | Gioiello lapislazuli ×10<br>Amatsu: Gemma ×161<br>Lunastra: Gemma ×63 | 3.500.000 |
+| Gemma Evasione assoluta II | 2 | 250 | Gioiello lucedisol ×8<br>Amatsu: Pleura ×60<br>Lunastra: Criniera ×17 | 385.500 |
+| Gemma Evasione assoluta III | 3 | 350 | Gioiello lapislazuli ×10<br>Amatsu: Gemma ×242<br>Lunastra: Gemma ×95 | 3.500.000 |
 
 
 ## Vedi anche

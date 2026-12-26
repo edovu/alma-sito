@@ -10,9 +10,9 @@ Materiale **raro** del [Shen Gaoren](../mostri/097-shen-gaoren.md), il mostro di
 
 ## A cosa serve
 
-- **Armi:** Drago VI (tutte le classi, ×686); Drago VII (tutte le classi, ×892); Drago VIII (tutte le classi, ×1.153)
-- **Armature:** [Set Shen Gaoren](../armature/set-shen-gaoren.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
-- **Gemme:** [Gemma Sovraccarico III](gemma-sovraccarico-iii.md) ×161
+- **Armi:** Drago VI (tutte le classi, ×1.098); Drago VII (tutte le classi, ×1.517); Drago VIII (tutte le classi, ×2.076)
+- **Armature:** [Set Shen Gaoren](../armature/set-shen-gaoren.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Sovraccarico III](gemma-sovraccarico-iii.md) ×242
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

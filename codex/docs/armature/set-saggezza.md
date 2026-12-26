@@ -3,9 +3,8 @@
 Armatura di **rango C**, 5 pezzi. Essenza: [Saggezza](../abilita/saggezza.md).
 
 !!! abstract "Saggezza"
-    - **Livello 1** (2 pezzi): xp +10%
-    - **Livello 2** (3-4 pezzi): xp +20%
-    - **Livello 3** (5 pezzi): xp +35%
+    - **Livello 1** (2 pezzi): esperienza +10%; materiali dei mostri ×0,2 / ×0,3 in più, tirati con sfortuna
+    - **Livello 2** (3 o più pezzi): esperienza +20%; materiali dei mostri ×0,2 / ×0,3 in più, tirati con sfortuna
 
 ## Pezzi
 
@@ -77,11 +76,11 @@ Armatura di **rango C**, 5 pezzi. Essenza: [Saggezza](../abilita/saggezza.md).
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Saggezza | 677 | 2 | [Recupero](../abilita/recupero.md) 2 | [Fiore eterno](../oggetti/fiore-eterno.md) ×360<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×360<br>[Seme armatura](../oggetti/seme-armatura.md) ×108 | 219.550 |
-| Cotta Saggezza | 677 | 2 | [Vita su](../abilita/vita-su.md) 2 | [Fiore eterno](../oggetti/fiore-eterno.md) ×360<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×360<br>[Seme armatura](../oggetti/seme-armatura.md) ×108 | 219.550 |
-| Bracciali Saggezza | 677 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | [Fiore eterno](../oggetti/fiore-eterno.md) ×360<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×360<br>[Seme armatura](../oggetti/seme-armatura.md) ×108 | 219.550 |
-| Spira Saggezza | 677 | 1 | [Instancabile](../abilita/instancabile.md) 1 | [Fiore eterno](../oggetti/fiore-eterno.md) ×360<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×360<br>[Seme armatura](../oggetti/seme-armatura.md) ×108 | 219.550 |
-| Schinieri Saggezza | 677 | 1 | [Evasione](../abilita/evasione.md) 1 | [Fiore eterno](../oggetti/fiore-eterno.md) ×360<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×360<br>[Seme armatura](../oggetti/seme-armatura.md) ×108 | 219.550 |
+| Elmo Saggezza | 677 | 2 | [Recupero](../abilita/recupero.md) 2 | [Fiore eterno](../oggetti/fiore-eterno.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 219.550 |
+| Cotta Saggezza | 677 | 2 | [Vita su](../abilita/vita-su.md) 2 | [Fiore eterno](../oggetti/fiore-eterno.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 219.550 |
+| Bracciali Saggezza | 677 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | [Fiore eterno](../oggetti/fiore-eterno.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 219.550 |
+| Spira Saggezza | 677 | 1 | [Instancabile](../abilita/instancabile.md) 1 | [Fiore eterno](../oggetti/fiore-eterno.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 219.550 |
+| Schinieri Saggezza | 677 | 1 | [Evasione](../abilita/evasione.md) 1 | [Fiore eterno](../oggetti/fiore-eterno.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 219.550 |
 | **Totale** | **3.385** | **8** |  |  |  |
 
 </div>

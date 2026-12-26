@@ -1,11 +1,11 @@
 # Gemma Essenza dell'Alatreon II
 
-Gemma di **[Essenza dell'Alatreon](../abilita/essenza-dell-alatreon.md)** +2 (gemma essenza II: +1 livello dell'essenza, fino al suo massimo, solo se l'essenza è già attiva con i pezzi indossati). Fascia: essenza II.
+Gemma di **[Essenza dell'Alatreon](../abilita/essenza-dell-alatreon.md)** (gemma essenza II: +1 livello dell'essenza anche senza pezzi del set, fino al suo massimo). Fascia: essenza II.
 
 ## Dove si ottiene
 
-- Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza dell'Alatreon](gemma-essenza-dell-alatreon.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Alatreon: Placca](alatreon-placca.md) ×63, [Alatreon: Gemma](alatreon-gemma.md) ×21; 3.500.000 zenny.
+- Si crea al **Fabbro** dal livello **350**.
+- Costo: [Alatreon: Placca](alatreon-placca.md) ×45, [Alatreon: Gemma](alatreon-gemma.md) ×15; 300.000 zenny.
 
 ## A cosa serve
 

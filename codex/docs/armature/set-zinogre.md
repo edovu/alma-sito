@@ -3,7 +3,7 @@
 Armatura di **rango B**, con i materiali del [Zinogre](../mostri/063-zinogre.md) (grado 63), 5 pezzi. Essenza: [Essenza dello Zinogre](../abilita/essenza-dello-zinogre.md).
 
 !!! abstract "Essenza dello Zinogre"
-    Potenzia Incessante: +1 livello (2 pezzi) / +2 (3 pezzi) / +2 (5 pezzi); con 5 pezzi anche Adrenalina 2. Livello 1 con 2 pezzi, 2 con 3-4, 3 con 5.
+    Potenzia Incessante: +1 livelli, fino al massimo + 2. Livello 1 con 2 pezzi, 2 con 3 o più.
 
 ## Pezzi
 
@@ -75,11 +75,11 @@ Armatura di **rango B**, con i materiali del [Zinogre](../mostri/063-zinogre.md)
 
 | Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Zinogre | 679 | 2 | [Ripresa](../abilita/ripresa.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×360<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×216<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×48<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×144 | 222.910 |
-| Cotta Zinogre | 679 | 3 | [Furia](../abilita/furia.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×360<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×216<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×48<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×144 | 222.910 |
-| Bracciali Zinogre | 679 | 2 | [Furia](../abilita/furia.md) 3<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×360<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×216<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×48<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×144 | 222.910 |
-| Spira Zinogre | 679 | 2 | [Incessante](../abilita/incessante.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×360<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×216<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×48<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×144 | 222.910 |
-| Schinieri Zinogre | 679 | 2 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Attacco paralisi](../abilita/attacco-paralisi.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×360<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×216<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×48<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×144 | 222.910 |
+| Elmo Zinogre | 679 | 2 | [Ripresa](../abilita/ripresa.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
+| Cotta Zinogre | 679 | 3 | [Furia](../abilita/furia.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
+| Bracciali Zinogre | 679 | 2 | [Furia](../abilita/furia.md) 3<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
+| Spira Zinogre | 679 | 2 | [Incessante](../abilita/incessante.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
+| Schinieri Zinogre | 679 | 2 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Attacco paralisi](../abilita/attacco-paralisi.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
 | **Totale** | **3.395** | **11** |  |  |  |
 
 </div>

@@ -42,7 +42,7 @@
 | Gemma fusa Cartucciera 2 · Sovraccarico 2 | 2 | 1 |  | 0 |
 | Gemma fusa Cartucciera 2 · Vita su 2 | 2 | 1 |  | 0 |
 | Gemma Cartucciera I | 1 | 60 | Gioiello suiko ×3<br>Cephadrome: Scaglia ×17 | 20.200 |
-| Gemma Cartucciera II | 2 | 200 | Gioiello scorrisangue ×8<br>Lavasioth: Corazza ×50<br>Rathalos: Corazza ×14 | 833.600 |
+| Gemma Cartucciera II | 2 | 200 | Gioiello scorrisangue ×8<br>Lavasioth: Corazza ×60<br>Rathalos: Corazza ×17 | 833.600 |
 
 ### Abilità combinate
 

@@ -9,7 +9,7 @@
 | Categoria | Statistica |
 | Livello massimo | 3 (fino a 5 con [Essenza del Tigrex](essenza-del-tigrex.md)) |
 | Armi | tutte |
-| Si trova su | armature, gemme |
+| Si trova su | armature, gemme, abilità combinate |
 
 </div>
 
@@ -42,7 +42,7 @@
 | [Set Khezu](../armature/set-khezu.md) | C | Guanti (1 → 2) |
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Elmo (2) |
 | [Set Avidità](../armature/set-avidita.md) | C | Stivali (1) |
-| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Guanti (1) |
+| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Guanti (1 → 2) |
 | [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Cinta (1 → 2) |
 | [Set Rathian](../armature/set-rathian.md) | C | Guanti (1) |
 | [Set Plesioth](../armature/set-plesioth.md) | C | Elmo (1 → 2) |
@@ -77,8 +77,8 @@
 | Gemma fusa Guardia 3 · Schivata critica 2 | 3 | 1 |  | 0 |
 | Gemma fusa Guardia 3 · Lampo 2 | 3 | 1 |  | 0 |
 | Gemma Guardia I | 1 | 60 | Gioiello suiko ×3<br>Daimyo Hermitaur: Guscio ×17 | 20.200 |
-| Gemma Guardia II | 2 | 200 | Gioiello scorrisangue ×8<br>Uragaan: Mento ×50<br>Gravios nero: Midollo ×14 | 833.600 |
-| Gemma Guardia III | 3 | 300 | Gioiello lapislazuli ×10<br>Uragaan: Gemma ×161<br>Gravios nero: Gemma ×63 | 2.500.000 |
+| Gemma Guardia II | 2 | 200 | Gioiello scorrisangue ×8<br>Uragaan: Mento ×60<br>Gravios nero: Midollo ×17 | 833.600 |
+| Gemma Guardia III | 3 | 300 | Gioiello lapislazuli ×10<br>Uragaan: Gemma ×242<br>Gravios nero: Gemma ×95 | 2.500.000 |
 
 ### Gemme Maestro e Dio
 
@@ -86,16 +86,17 @@ Valgono solo con un'arma della loro classe.
 
 | Gemma | Classe d'arma | Punti |
 |---|---|---|
-| [Gemma Dio dello Spadone](../oggetti/gemma-dio-dello-spadone.md) | [Spadone](../armi/spadone.md) | 3 |
 | [Gemma Maestro dello Spadone V](../oggetti/gemma-maestro-dello-spadone-v.md) | [Spadone](../armi/spadone.md) | 3 |
-| [Gemma Dio della Spada e Scudo](../oggetti/gemma-dio-della-spada-e-scudo.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
 | [Gemma Maestro della Spada e Scudo V](../oggetti/gemma-maestro-della-spada-e-scudo-v.md) | [Spada e scudo](../armi/spada-e-scudo.md) | 3 |
-| [Gemma Dio della Lancia](../oggetti/gemma-dio-della-lancia.md) | [Lancia](../armi/lancia.md) | 3 |
 | [Gemma Maestro della Lancia V](../oggetti/gemma-maestro-della-lancia-v.md) | [Lancia](../armi/lancia.md) | 3 |
-| [Gemma Dio della Lama caricata](../oggetti/gemma-dio-della-lama-caricata.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
 | [Gemma Maestro della Lama caricata V](../oggetti/gemma-maestro-della-lama-caricata-v.md) | [Lama caricata](../armi/lama-caricata.md) | 3 |
-| [Gemma Dio della Lancia-fucile](../oggetti/gemma-dio-della-lancia-fucile.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
 | [Gemma Maestro della Lancia-fucile V](../oggetti/gemma-maestro-della-lancia-fucile-v.md) | [Lancia-fucile](../armi/lancia-fucile.md) | 3 |
+
+### Abilità combinate
+
+| Combinata | Livelli dati |
+|---|---|
+| [Roccaforte](roccaforte.md) | liv 1: +2, liv 2: +3 |
 
 
 ## Vedi anche

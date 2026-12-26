@@ -19,8 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | Balestra pesante: il colpo potenziato è più probabile, +10% per livello su ogni colpo del giro (livello 1: 20/30/40%, livello 2: 30/40/50%; senza 10/20/30%); Arco: danni +5%·1 |
-| 2 | Balestra pesante: il colpo potenziato è più probabile, +10% per livello su ogni colpo del giro (livello 1: 20/30/40%, livello 2: 30/40/50%; senza 10/20/30%); Arco: danni +5%·2 |
+| 1 | Balestra pesante: il colpo potenziato è più probabile, +10% per livello su ogni colpo del giro (livello 1: 20/30/40%, livello 2: 30/40/50%; senza 10/20/30%); Arco: danni ×1,1 / ×1,15 |
+| 2 | Balestra pesante: il colpo potenziato è più probabile, +10% per livello su ogni colpo del giro (livello 1: 20/30/40%, livello 2: 30/40/50%; senza 10/20/30%); Arco: danni ×1,1 / ×1,15 |
 
 ## Dove si trova
 
@@ -38,7 +38,7 @@
 |---|---|---|---|---|
 | Gemma fusa Balistica 2 · Stamina su 2 | 2 | 1 |  | 0 |
 | Gemma Balistica I | 1 | 60 | Gioiello suiko ×3<br>Shogun Ceanataur: Guscio ×17 | 20.200 |
-| Gemma Balistica II | 2 | 200 | Gioiello scorrisangue ×8<br>Plesioth verde: Squama ×50<br>Blangonga rame: Pelle ×14 | 833.600 |
+| Gemma Balistica II | 2 | 200 | Gioiello scorrisangue ×8<br>Plesioth verde: Squama ×60<br>Blangonga rame: Pelle ×17 | 833.600 |
 
 ### Abilità combinate
 

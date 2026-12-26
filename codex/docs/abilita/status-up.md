@@ -80,8 +80,8 @@
 | Gemma fusa Status up 3 | 3 | 1 |  | 0 |
 | Gemma fusa Status up 3 · Attacco paralisi 1 | 3 | 1 |  | 0 |
 | Gemma Status up I | 1 | 60 | Gioiello suiko ×3<br>Gypceros: Pelle ×17 | 20.200 |
-| Gemma Status up II | 2 | 200 | Gioiello scorrisangue ×8<br>Brachydios: Melma ×50<br>Yama Tsukami: Radice ×14 | 833.600 |
-| Gemma Status up III | 3 | 300 | Gioiello lapislazuli ×10<br>Brachydios: Gemma ×161<br>Yama Tsukami: Gemma ×63 | 2.500.000 |
+| Gemma Status up II | 2 | 200 | Gioiello scorrisangue ×8<br>Brachydios: Melma ×60<br>Yama Tsukami: Radice ×17 | 833.600 |
+| Gemma Status up III | 3 | 300 | Gioiello lapislazuli ×10<br>Brachydios: Gemma ×242<br>Yama Tsukami: Gemma ×95 | 2.500.000 |
 
 ### Abilità combinate
 

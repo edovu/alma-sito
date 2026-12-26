@@ -10,8 +10,8 @@ Materiale **non comune** del [Lavasioth](../mostri/048-lavasioth.md), il mostro 
 
 ## A cosa serve
 
-- **Armature:** [Set Lavasioth](../armature/set-lavasioth.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×216 a pezzo)
-- **Gemme:** [Gemma Cartucciera II](gemma-cartucciera-ii.md) ×50
+- **Armature:** [Set Lavasioth](../armature/set-lavasioth.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×270 a pezzo)
+- **Gemme:** [Gemma Cartucciera II](gemma-cartucciera-ii.md) ×60
 - **Villaggio:** [Miniera](../villaggio/miniera.md) livello 4 ×370 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

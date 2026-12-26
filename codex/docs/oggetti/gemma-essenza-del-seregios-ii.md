@@ -1,11 +1,11 @@
 # Gemma Essenza del Seregios II
 
-Gemma di **[Essenza del Seregios](../abilita/essenza-del-seregios.md)** +2 (gemma essenza II: +1 livello dell'essenza, fino al suo massimo, solo se l'essenza è già attiva con i pezzi indossati). Fascia: essenza II.
+Gemma di **[Essenza del Seregios](../abilita/essenza-del-seregios.md)** (gemma essenza II: +1 livello dell'essenza anche senza pezzi del set, fino al suo massimo). Fascia: essenza II.
 
 ## Dove si ottiene
 
-- Si crea al **Fabbro** dal livello **350**, potenziando la gemma del grado prima.
-- Costo: [Gemma Essenza del Seregios](gemma-essenza-del-seregios.md) ×1, [Gioiello lapislazuli](gioiello-lapislazuli.md) ×8, [Seregios: Scaglia](seregios-scaglia.md) ×63, [Seregios: Gemma](seregios-gemma.md) ×21; 3.500.000 zenny.
+- Si crea al **Fabbro** dal livello **350**.
+- Costo: [Seregios: Scaglia](seregios-scaglia.md) ×45, [Seregios: Gemma](seregios-gemma.md) ×15; 300.000 zenny.
 
 ## A cosa serve
 

@@ -9,7 +9,7 @@
 | Categoria | Set |
 | Livello massimo | 1 |
 | Armi | tutte |
-| Si trova su | armature |
+| Si trova su | armature, gemme |
 
 </div>
 
@@ -23,13 +23,24 @@
 
 ## Dove si trova
 
-**Essenza dei set:** [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md), [Set Rathian](../armature/set-rathian.md), [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md), [Set Rathian rosa](../armature/set-rathian-rosa.md) (basta 1 pezzo)
+**Essenza dei set:** [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md), [Set Rathian](../armature/set-rathian.md), [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md), [Set Rathian rosa](../armature/set-rathian-rosa.md) (2 pezzi)
 
 ### Pezzi di armatura
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Rathalos](../armature/set-rathalos.md) | C | Elmo (1), Torso (1), Guanti (1), Cinta (1), Stivali (1) |
 | [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Elmo (1), Torso (1), Guanti (1), Cinta (1), Stivali (1) |
+
+### Gemme
+
+| Gemma | Punti | Livello richiesto | Materiali | Zenny |
+|---|---|---|---|---|
+| Gemma Anima Rossa I | 1 | 300 | Rathalos: Scaglia ×10<br>Rathalos: Corazza ×6 | 20.000 |
+| Gemma Anima Rossa II | 2 | 350 | Rathalos: Corazza ×45<br>Rathalos: Gemma ×15 | 300.000 |
+| Gemma Anima Rossa III | 3 | 450 | Rathalos: Gemma ×150 | 2.500.000 |
+
+La gemma essenza I dà +1 livello se l'essenza è già attiva con i pezzi indossati; la II dà +1 livello anche senza pezzi; la III dà il livello massimo anche senza pezzi. Si arriva sempre al massimo dell'essenza, non oltre.
 
 
 ## Vedi anche

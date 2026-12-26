@@ -9,7 +9,7 @@
 | Categoria | Combinata |
 | Livello massimo | 2 |
 | Armi | disarmato |
-| Si trova su | armature, gemme |
+| Si trova su | armature, gemme, abilità combinate |
 
 </div>
 
@@ -19,8 +19,8 @@
 
 | Livello | Abilità ottenute |
 |---|---|
-| 1 | [Attacco su](attacco-su.md) +3, [Colpo disarmato](colpo-disarmato.md) +2 |
-| 2 | [Attacco su](attacco-su.md) +5, [Colpo disarmato](colpo-disarmato.md) +3 |
+| 1 | [Attacco su](attacco-su.md) +3, [Colpo disarmato](colpo-disarmato.md) +2, [Incessante](incessante.md) +1 |
+| 2 | [Attacco su](attacco-su.md) +5, [Colpo disarmato](colpo-disarmato.md) +3, [Incessante](incessante.md) +2 |
 
 ## Dove si trova
 
@@ -31,7 +31,6 @@
 | [Set Conga](../armature/set-conga.md) | D | Guanti (1 → 2) |
 | [Set Congalala](../armature/set-congalala.md) | C | Torso (1) |
 | [Set Blangonga](../armature/set-blangonga.md) | C | Guanti (1) |
-| [Set Glavenus](../armature/set-glavenus.md) | B | Guanti (2) |
 | [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Elmo (1 → 2) |
 | [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Cinta (1 → 2) |
 | [Set Rajang](../armature/set-rajang.md) | A | Stivali (2) |
@@ -43,7 +42,13 @@
 |---|---|---|---|---|
 | Gemma fusa Kickboxer 2 | 2 | 1 |  | 0 |
 | Gemma Kickboxer I | 1 | 120 | Gioiello akito ×3<br>Congalala smeraldo: Pelliccia ×28 | 42.600 |
-| Gemma Kickboxer II | 2 | 250 | Gioiello lucedisol ×8<br>Blangonga rame: Pelle ×50<br>Gore Magala: Corno ×14 | 385.500 |
+| Gemma Kickboxer II | 2 | 250 | Gioiello lucedisol ×8<br>Blangonga rame: Pelle ×60<br>Gore Magala: Corno ×17 | 385.500 |
+
+### Abilità combinate
+
+| Combinata | Livelli dati |
+|---|---|
+| [Re del Kickboxing](re-del-kickboxing.md) | liv 1: +2 |
 
 
 ## Vedi anche

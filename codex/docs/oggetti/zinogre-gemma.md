@@ -10,8 +10,8 @@ Materiale **raro** del [Zinogre](../mostri/063-zinogre.md), il mostro di grado 6
 
 ## A cosa serve
 
-- **Armature:** [Set Zinogre](../armature/set-zinogre.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
-- **Gemme:** [Gemma Incessante III](gemma-incessante-iii.md) ×161, [Gemma Essenza dello Zinogre](gemma-essenza-dello-zinogre.md) ×9, [Gemma Ripresa III](gemma-ripresa-iii.md) ×63, [Gemma Essenza dello Zinogre II](gemma-essenza-dello-zinogre-ii.md) ×21
+- **Armature:** [Set Zinogre](../armature/set-zinogre.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Incessante III](gemma-incessante-iii.md) ×242, [Gemma Ripresa III](gemma-ripresa-iii.md) ×95, [Gemma Essenza dello Zinogre II](gemma-essenza-dello-zinogre-ii.md) ×15, [Gemma Essenza dello Zinogre III](gemma-essenza-dello-zinogre-iii.md) ×150
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

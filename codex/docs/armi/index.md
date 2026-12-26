@@ -8,19 +8,19 @@ Ci sono **15 classi d'arma**, ognuna con la sua combo. Ogni classe ha **10 rami*
 |---|---|---|
 | [Spadone](spadone.md) | da taglio | Colpi lenti e potenti: le cariche crescono, e i critici fanno arrivare prima la carica più forte. |
 | [Spada e scudo](spada-e-scudo.md) | da taglio | Combo di tre colpi sempre più forti con oli che applicano stati; i critici fanno più danni che con le altre armi. |
-| [Duals (Doppie lame)](duals.md) | da taglio | Catene di colpi multipli che fanno sanguinare ed esplodere il mostro. |
+| [Duals (Doppie lame)](duals.md) | da taglio | Colpi rapidi che possono raddoppiare e fanno sanguinare ed esplodere il mostro. |
 | [Martello](martello.md) | contundente | Combo di colpi sempre più forti che mandano il mostro KO. |
 | [Corno da caccia](corno-da-caccia.md) | contundente | Due note e un recital, due volte: il recital è il colpo più forte e suona una melodia per tutta la squadra (attacco, affinità, difesa o recupero stamina secondo le note); il secondo fa più danno se hai suonato note diverse. |
-| [Lancia](lancia.md) | da taglio | Perfora la difesa del mostro e ne riduce i colpi; il critico avvelena. |
-| [Spada lunga](spada-lunga.md) | da taglio | Due giri da tre colpi, il secondo più forte; il critico fa sanguinare. |
-| [Falcione](falcione.md) | da taglio | Danno alto a ogni colpo: tre colpi raccolgono gli estratti, tre li sfruttano; ogni colpo avvelena. |
+| [Lancia](lancia.md) | da taglio | Passa la difesa del mostro (soprattutto al primo colpo) e ne riduce i colpi; il critico avvelena. |
+| [Spada lunga](spada-lunga.md) | da taglio | Giri da tre colpi che diventano più forti dal secondo giro in poi; il critico fa sanguinare. |
+| [Falcione](falcione.md) | da taglio | Tre colpi raccolgono gli estratti, tre li sfruttano; ogni colpo avvelena. |
 | [Lama caricata](lama-caricata.md) | da taglio | Carica le fiale e poi scarica; un critico sulla scarica trasforma l'arma fino al colpo finale dell'ascia. |
-| [Spadascia](spadascia.md) | da taglio | Applica una fiala, poi si trasforma in spada: il terzo colpo è molto forte e i successivi restano potenziati. |
-| [Lancia-fucile](lancia-fucile.md) | da taglio | Oltre ai colpi normali spara colpi che ignorano la difesa del mostro; ogni terzo colpo piazza un esplosivo. |
+| [Spadascia](spadascia.md) | da taglio | Tre colpi d'ascia, il primo applica una fiala; al terzo si trasforma in spada per altri tre colpi. |
+| [Lancia-fucile](lancia-fucile.md) | da taglio | Oltre ai colpi normali spara colpi che ignorano la difesa del mostro; ogni terzo colpo piazza un esplosivo e può sparare una raffica. |
 | [Balestra leggera](balestra-leggera.md) | a distanza | Proiettili con stati a caso; più stati ha il mostro, più fa danni. |
-| [Balestra pesante](balestra-pesante.md) | a distanza | Ogni tre colpi uno è potenziato e fa sanguinare il mostro. |
+| [Balestra pesante](balestra-pesante.md) | a distanza | Colpi potenziati sempre più probabili nel giro di tre, che fanno sanguinare il mostro. |
 | [Arco](arco.md) | a distanza | Tre colpi sempre più forti; schiva i contrattacchi. |
-| [Tonfa](tonfa.md) | da taglio e contundente | Ryuki che abbassa la difesa e lo fa esplodere al sesto colpo. |
+| [Tonfa](tonfa.md) | da taglio e contundente | Ryuki che abbassa la difesa e lo fa esplodere al terzo colpo; ogni colpo può mandare il mostro KO. |
 
 ## I rami
 

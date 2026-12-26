@@ -10,7 +10,8 @@ Materiale **comune** del [Kushala Daora](../mostri/033-kushala-daora.md), il mos
 
 ## A cosa serve
 
-- **Armature:** [Set Kushala Daora](../armature/set-kushala-daora.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×360 a pezzo)
+- **Armature:** [Set Kushala Daora](../armature/set-kushala-daora.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
+- **Gemme:** [Gemma Essenza del Kushala Daora I](gemma-essenza-del-kushala-daora-i.md) ×10
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

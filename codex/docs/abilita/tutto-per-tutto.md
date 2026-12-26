@@ -19,35 +19,32 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | consuma tutta la stamina per un solo colpo: danno × (0,25 × stamina consumata), senza minimo. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento non si moltiplicano. Con l'Essenza del Teostra sullo stesso colpo i bonus si sommano: ×(1 + (Teostra − 1) + (Tutto per tutto − 1)) |
-| 2 | consuma tutta la stamina per un solo colpo: danno × (0,3 × stamina consumata), senza minimo. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento non si moltiplicano. Con l'Essenza del Teostra sullo stesso colpo i bonus si sommano: ×(1 + (Teostra − 1) + (Tutto per tutto − 1)) |
-| 3 | consuma tutta la stamina per un solo colpo: danno × (0,4 × stamina consumata), senza minimo. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento non si moltiplicano. Con l'Essenza del Teostra sullo stesso colpo i bonus si sommano: ×(1 + (Teostra − 1) + (Tutto per tutto − 1)) |
+| 1 | consuma tutta la stamina per un solo colpo: danno × (0,3 × stamina consumata), senza minimo. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento non si moltiplicano. Con l'Essenza del Teostra sullo stesso colpo i bonus si sommano: ×(1 + (Teostra − 1) + (Tutto per tutto − 1)) |
+| 2 | consuma tutta la stamina per un solo colpo: danno × (0,4 × stamina consumata), senza minimo. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento non si moltiplicano. Con l'Essenza del Teostra sullo stesso colpo i bonus si sommano: ×(1 + (Teostra − 1) + (Tutto per tutto − 1)) |
+| 3 | consuma tutta la stamina per un solo colpo: danno × (0,6 × stamina consumata), senza minimo. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento non si moltiplicano. Con l'Essenza del Teostra sullo stesso colpo i bonus si sommano: ×(1 + (Teostra − 1) + (Tutto per tutto − 1)) |
 
 ## Esempi e consigli
 
-Il colpo vale **valore dell'abilità × stamina consumata**: 0,25 / 0,3 / 0,4 per ogni punto di stamina. Non c'è un minimo: con poca stamina il colpo fa **meno** di un colpo normale (sotto 4 stamina al livello 1, 3,3 al livello 2, 2,5 al livello 3).
+Il colpo vale **valore dell'abilità × stamina consumata**: 0,3 / 0,4 / 0,6 per ogni punto di stamina. Non c'è un minimo: con poca stamina il colpo fa **meno** di un colpo normale (sotto 3,3 stamina al livello 1, 2,5 al livello 2, 1,7 al livello 3).
 
-| Stamina consumata | Livello 1 (×0,25) | Livello 2 (×0,3) | Livello 3 (×0,4) |
+| Stamina consumata | Livello 1 (×0,3) | Livello 2 (×0,4) | Livello 3 (×0,6) |
 |---|---|---|---|
-| 2 | ×0,5 | ×0,6 | ×0,8 |
-| 3 | ×0,75 | ×0,9 | ×1,2 |
-| 4 | ×1 | ×1,2 | ×1,6 |
-| 6 | ×1,5 | ×1,8 | ×2,4 |
-| 8 | ×2 | ×2,4 | ×3,2 |
-| 10 | ×2,5 | ×3 | ×4 |
-| 12 | ×3 | ×3,6 | ×4,8 |
+| 2 | ×0,6 | ×0,8 | ×1,2 |
+| 3 | ×0,9 | ×1,2 | ×1,8 |
+| 4 | ×1,2 | ×1,6 | ×2,4 |
+| 6 | ×1,8 | ×2,4 | ×3,6 |
+| 8 | ×2,4 | ×3,2 | ×4,8 |
+| 10 | ×3 | ×4 | ×6 |
+| 12 | ×3,6 | ×4,8 | ×7,2 |
 
 Con Tutto per tutto ogni attacco usa **tutta la stamina**, che torna piena al mostro successivo: si fa quindi **un solo colpo per mostro**, ed è sempre il **primo colpo della combo** dell'arma. Conviene avere tanta stamina ([Stamina su](stamina-su.md), l'[Essenza del Lagiacrus](essenza-del-lagiacrus.md)) e un'arma con un primo colpo forte (vedi le [combo delle armi](../armi/index.md)):
 
-- **Spadone** ×1,6 (carica 1);
-- **Spada lunga** ×1,54;
-- ×1,5: Doppie lame, Martello, Falcione, Lancia-fucile, Arco;
-- ×1,4: Lama caricata, Spadascia;
-- ×1,3: Tonfa, Corno;
-- ×1,2: Spada e scudo, Lancia (+30% se è il primo colpo sul mostro), Balestra pesante;
-- **Balestra leggera** ×1,1 (+0,1 per ogni stato sul mostro).
+- **Spada lunga** ×1,32 (primo giro +10%);
+- **Lancia** ×1,2, ma ignora l'80% della difesa del mostro (e +30% se è il primo colpo in assoluto sul mostro);
+- **Balestra leggera** ×1,2 +0,05 per ogni stato sul mostro;
+- tutte le altre ×1,2 ([Maestria](maestria.md) aggiunge +0,05 / +0,1 / +0,2).
 
-Con l'[Essenza del Teostra](essenza-del-teostra.md) sullo stesso colpo i due bonus **si sommano**: ×(1 + (Teostra − 1) + (Tutto per tutto − 1)), per esempio Teostra ×2 e Tutto per tutto ×3,6 fanno ×4,6. Veleno e sanguinamento prendono solo il Teostra e non c'è Colpo doppio. Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, ma con 1 stamina vale solo ×0,25–0,4.
+Con l'[Essenza del Teostra](essenza-del-teostra.md) sullo stesso colpo i due bonus **si sommano**: ×(1 + (Teostra − 1) + (Tutto per tutto − 1)), per esempio Teostra ×1,8 e Tutto per tutto ×3,6 fanno ×4,4. Veleno e sanguinamento prendono solo il Teostra e non c'è Colpo doppio. Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, ma con 1 stamina vale solo ×0,3–0,6.
 
 ## Dove si trova
 
@@ -69,9 +66,10 @@ Con l'[Essenza del Teostra](essenza-del-teostra.md) sullo stesso colpo i due bon
 |---|---|---|---|---|
 | Gemma fusa Tutto per tutto 2 · Spaccamostri 1 | 2 | 1 |  | 0 |
 | Gemma fusa Tutto per tutto 3 · Lampo 2 | 3 | 1 |  | 0 |
+| Gemma fusa Tutto per tutto 3 · Occhio critico 2 | 3 | 1 |  | 0 |
 | Gemma Tutto per tutto I | 1 | 120 | Gioiello akito ×3<br>Teostra: Scaglia ×33<br>Teostra: Criniera ×11 | 128.500 |
-| Gemma Tutto per tutto II | 2 | 250 | Gioiello lapislazuli ×8<br>Amatsu: Pleura ×63<br>Rathalos argentato: Corazza ×21 | 1.188.500 |
-| Gemma Tutto per tutto III | 3 | 350 | Gioiello lapislazuli ×10<br>Amatsu: Gemma ×161<br>Rathalos argentato: Gemma ×63 | 3.500.000 |
+| Gemma Tutto per tutto II | 2 | 250 | Gioiello lapislazuli ×8<br>Amatsu: Pleura ×76<br>Rathalos argentato: Corazza ×26 | 1.188.500 |
+| Gemma Tutto per tutto III | 3 | 350 | Gioiello lapislazuli ×10<br>Amatsu: Gemma ×242<br>Rathalos argentato: Gemma ×95 | 3.500.000 |
 
 
 ## Vedi anche

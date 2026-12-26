@@ -10,8 +10,8 @@ Materiale **raro** del [Rathalos](../mostri/049-rathalos.md), il mostro di grado
 
 ## A cosa serve
 
-- **Armature:** [Set Rathalos](../armature/set-rathalos.md) (T4 ×9 a pezzo, T5 ×48 a pezzo)
-- **Gemme:** [Gemma Essenza del Rathalos](gemma-essenza-del-rathalos.md) ×9, [Gemma Essenza del Rathalos II](gemma-essenza-del-rathalos-ii.md) ×21
+- **Armature:** [Set Rathalos](../armature/set-rathalos.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Essenza del Rathalos II](gemma-essenza-del-rathalos-ii.md) ×15, [Gemma Essenza del Rathalos III](gemma-essenza-del-rathalos-iii.md) ×150, [Gemma Anima Rossa II](gemma-anima-rossa-ii.md) ×15, [Gemma Anima Rossa III](gemma-anima-rossa-iii.md) ×150
 - **Villaggio:** [Capo](../villaggio/capo.md) livello 6 ×565 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

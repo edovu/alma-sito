@@ -10,9 +10,9 @@ Materiale **non comune** del [Plesioth verde](../mostri/072-plesioth-verde.md), 
 
 ## A cosa serve
 
-- **Armi:** Acqua V (tutte le classi, ×832)
-- **Armature:** [Set Plesioth verde](../armature/set-plesioth-verde.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×216 a pezzo)
-- **Gemme:** [Gemma Balistica II](gemma-balistica-ii.md) ×50
+- **Armi:** Acqua V (tutte le classi, ×1.248)
+- **Armature:** [Set Plesioth verde](../armature/set-plesioth-verde.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×270 a pezzo)
+- **Gemme:** [Gemma Balistica II](gemma-balistica-ii.md) ×60
 - **Villaggio:** [Calderone](../villaggio/calderone.md) livello 4 ×758 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
