@@ -13662,8 +13662,84 @@ I buff dello stesso tipo non si sommano (conta il più forte); riusarne uno ne r
 <p>Con un <strong>ticket mostri</strong> posti una <strong>missione</strong>: compare il <strong>Bersaglio missione</strong>, un mostro a tua scelta del suo grado, <strong>accanto alla caccia normale</strong>, e chiunque può attaccarlo con le solite regole. I ticket sono cinque: <strong>Ticket mostri 1-20</strong>, <strong>21-40</strong>, <strong>41-60</strong>, <strong>61-80</strong> e <strong>81-100</strong>.</p>
 <p>Dal bottone 🎟️ <strong>Posta una missione</strong> della Bacheca: scegli il ticket, poi il mostro (compaiono solo quelli già raggiunti dalla Gilda, con scritto <em>fino al ciclo N</em>), poi <strong>Posta</strong> per il ciclo più alto o <strong>Scegli ciclo</strong>. Con il comando: <code>/missione</code> con le opzioni <strong>ticket</strong>, <strong>mostro</strong> (il numero del mostro) e <strong>ciclo</strong>.</p>
 <ul>
-<li>Scappa dopo <strong>15 minuti</strong> e dà <strong>solo materiali, raddoppiati</strong> (×2; niente esperienza né zenny). I materiali non comuni e rari escono con <strong>metà probabilità</strong> rispetto alla caccia (le quantità non cambiano).</li>
-<li><strong>Chi posta la missione</strong> riceve i materiali anche se non riesce ad attaccare.</li>
+<li>
+<p>Scappa dopo <strong>15 minuti</strong> e dà <strong>solo materiali, raddoppiati</strong> (×2; niente esperienza né zenny). Il materiale comune esce come nella caccia; non comuni e rari hanno probabilità proprie (oltre il 100% il materiale è sicuro e il resto è la probabilità di 2 pezzi in più; le quantità non cambiano):</p>
+<table>
+<thead>
+<tr>
+<th><abbr title="dopo il mostro 100 la caccia passa al ciclo successivo e riparte dal mostro 1, più forte e con bottino migliore (fino al ciclo 10, che poi si ripete)">Ciclo</abbr></th>
+<th>Comune</th>
+<th>Non comune</th>
+<th>Raro</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>100%</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>2</td>
+<td>120%</td>
+<td>30%</td>
+<td>–</td>
+</tr>
+<tr>
+<td>3</td>
+<td>140%</td>
+<td>60%</td>
+<td>–</td>
+</tr>
+<tr>
+<td>4</td>
+<td>160%</td>
+<td>90%</td>
+<td>–</td>
+</tr>
+<tr>
+<td>5</td>
+<td>180%</td>
+<td>120%</td>
+<td>5%</td>
+</tr>
+<tr>
+<td>6</td>
+<td>200%</td>
+<td>150%</td>
+<td>15%</td>
+</tr>
+<tr>
+<td>7</td>
+<td>200%</td>
+<td>180%</td>
+<td>30%</td>
+</tr>
+<tr>
+<td>8</td>
+<td>200%</td>
+<td>200%</td>
+<td>45%</td>
+</tr>
+<tr>
+<td>9</td>
+<td>200%</td>
+<td>200%</td>
+<td>60%</td>
+</tr>
+<tr>
+<td>10</td>
+<td>200%</td>
+<td>200%</td>
+<td>75%</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p><strong>Chi posta la missione</strong> riceve i materiali anche se non riesce ad attaccare.</p>
+</li>
 <li>Dopo la sconfitta, per <strong>60 secondi</strong> il bottone 🧺 <strong>Raccogli!</strong> dà una volta i materiali (×2) anche a chi non ha combattuto, come la Ricerca.</li>
 <li>Non sposta mai la caccia della Gilda.</li>
 <li>Quando viene sconfitto o scappa, dopo <strong>5 minuti</strong> i suoi messaggi spariscono dal canale (il mostro, la sconfitta o fuga, i materiali, la chiamata a raccolta), così non coprono la caccia della Gilda.</li>
