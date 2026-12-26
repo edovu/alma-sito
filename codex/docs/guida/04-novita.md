@@ -8,10 +8,12 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 - L'attacco dei rami elementali (Status, Tuono, Marea, Fiamma, Gelo, Drago, Antico) è più basso: il massimo ora è **5,66** (Fiamma VIII, era 10,7)
 - La riduzione cresce col grado: il grado I resta vicino ai rami Osso, Ferro e Brutale, che non cambiano. I rapporti tra i rami restano gli stessi
+- Tolta la classe **Varie** (Osso e Osso di draco): chi le aveva riceve indietro materiali e zenny spesi per crearle
 
 ### Caccia
 
 - Dopo un attacco non arriva più il messaggio privato: i dettagli dei tuoi attacchi sono nel nuovo bottone **Registro** del mostro, solo per te e dal più recente
+- **Missioni**: nuove probabilità dei materiali del bersaglio. Comune come prima; non comune 0% al ciclo 1, poi 30-60-90-120-150-180-200% dal ciclo 2 all'8 (200% dopo); raro 0% fino al ciclo 4, poi 5-15-30-45-60-75% dal ciclo 5 al 10
 
 ### Dungeon e Guild War
 
