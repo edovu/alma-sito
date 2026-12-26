@@ -3,7 +3,7 @@
 Armatura di **rango B**, con i materiali del [Rathian rosa](../mostri/068-rathian-rosa.md) (grado 68), 5 pezzi. Essenza: [Anima Rossa](../abilita/anima-rossa.md).
 
 !!! abstract "Anima Rossa"
-    Danni sempre ×1,05; il colpo che cambia l'anima da blu a rossa fa in più ×1,1; applica l'anima rossa (basta 1 pezzo); con anche l'Anima Blu le due anime si alternano, una per attacco. Si attiva con 2 pezzi.
+    Danni sempre ×1,05; se l'ultimo colpo con un'anima sul mostro è di un altro giocatore con l'Anima Blu, il colpo fa in più ×1,1 (cambio d'anima). Servono 2 pezzi (o una gemma II / III). Con anche l'Anima Blu vale solo quella del pezzo più in alto (Elmo, Torso, Guanti, Cinta, Stivali, talismano, arma). Si attiva con 2 pezzi.
 
 ## Pezzi
 

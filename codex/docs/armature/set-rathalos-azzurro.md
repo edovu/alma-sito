@@ -3,7 +3,7 @@
 Armatura di **rango B**, con i materiali del [Rathalos azzurro](../mostri/069-rathalos-azzurro.md) (grado 69), 5 pezzi. Essenza: [Anima Blu](../abilita/anima-blu.md).
 
 !!! abstract "Anima Blu"
-    Moltiplicatore critico +0,05 sempre; al cambio d'anima da rossa a blu critico +15 e +0,05; applica l'anima blu (basta 1 pezzo); con anche l'Anima Rossa le due anime si alternano, una per attacco. Si attiva con 2 pezzi.
+    Moltiplicatore critico +0,05 sempre; se l'ultimo colpo con un'anima sul mostro è di un altro giocatore con l'Anima Rossa, affinità +15 e critico +0,05 in più (cambio d'anima). Servono 2 pezzi (o una gemma II / III). Con anche l'Anima Rossa vale solo quella del pezzo più in alto (Elmo, Torso, Guanti, Cinta, Stivali, talismano, arma). Si attiva con 2 pezzi.
 
 ## Pezzi
 

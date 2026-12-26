@@ -9,6 +9,7 @@ Le note delle ultime versioni del bot, dalla più recente.
 - L'attacco dei rami elementali (Status, Tuono, Marea, Fiamma, Gelo, Drago, Antico) è più basso: il massimo ora è **5,66** (Fiamma VIII, era 10,7)
 - La riduzione cresce col grado: il grado I resta vicino ai rami Osso, Ferro e Brutale, che non cambiano. I rapporti tra i rami restano gli stessi
 - Tolta la classe **Varie** (Osso e Osso di draco): chi le aveva riceve indietro materiali e zenny spesi per crearle
+- **Anima Rossa** e **Anima Blu**: chi le attiva tutte e due ne tiene solo una, quella del pezzo più in alto (Elmo &gt; Torso &gt; Guanti &gt; Cinta &gt; Stivali &gt; talismano &gt; arma, contando anche le gemme). Servono sempre 2 pezzi
 
 ### Caccia
 
@@ -21,6 +22,8 @@ Le note delle ultime versioni del bot, dalla più recente.
 - I mostri dei dungeon sono più forti: **+10%** di vita, difesa e attacco già al primo piano, **+50%** al quinto (era +0% e +40%)
 - I dungeon si aprono solo lì, dal bottone **Dungeon** (scegli il ciclo) o con /dungeon
 - La classifica finale della Guild War arriva in quel canale
+- Un minuto dopo la fine di un dungeon il canale si svuota: resta solo la bacheca
+- **Segnala** su un mostro del dungeon tagga solo i partecipanti
 
 ### Comodità
 

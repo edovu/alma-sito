@@ -22,6 +22,8 @@ Per entrare serve un [Ticket dungeon](../oggetti/ticket-dungeon.md). Si trova:
 - Vita, difesa e attacco sono già a **+10%** al primo piano e salgono del 10% a ogni piano: **+50%** al 5°.
 - Ogni mostro ha **15 minuti**: se scappa, il dungeon **fallisce** (niente talismani e i ticket non tornano).
 - Combattono, e usano gli oggetti, **solo i partecipanti**; gli altri ricevono un avviso.
+- **Segnala** su un mostro del dungeon tagga solo i partecipanti.
+- Un minuto dopo la fine del dungeon (completato o fallito) il canale si svuota: resta solo la sua bacheca.
 - Ogni mostro sconfitto dà a chi l'ha colpito l'**esperienza** dell'uccisione del mostro 100 del ciclo **×0,8** e i suoi **materiali** del ciclo **×0,5**.
 
 ## Tra un piano e l'altro

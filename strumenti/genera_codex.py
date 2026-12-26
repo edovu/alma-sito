@@ -1018,7 +1018,7 @@ s = ["# Armature", "",
      "- Le [abilità combinate](../abilita/index.md) (come Furia o Lampo) al T1 non ci sono; al T2 solo nei set 81-100 (max 1 punto per set); dal T3 in quasi tutti i set. "
      "[Attacco forte](../abilita/attacco-forte.md) c'è solo dal T3.",
      "- Alcuni set hanno un'**[essenza](../abilita/index.md#essenze)**: si attiva con 2 pezzi dello stesso set (livello 1) o 3 e più (livello 2); "
-     "per Anima Rossa e Anima Blu basta 1 pezzo (se le hai tutte e due, si alternano: una per attacco).",
+     "Anima Rossa e Anima Blu hanno un livello solo; se le hai tutte e due vale solo quella del pezzo più in alto (Elmo, Torso, Guanti, Cinta, Stivali, talismano, arma).",
      "- Il **rango** (da D a S) indica quanto è avanzato il mostro da cui viene l'armatura.", "",
      "## Elenco delle armature", "",
      table(["Armatura", "Rango", "Mostro", "Pezzi", "Essenza", "Abilità (punti al T5, tutti i pezzi)"],
@@ -1127,7 +1127,7 @@ s = ["# Abilità", "",
             for a in sorted([a for a in abil if a["categoria"] != "Set"], key=lambda a: slug(a["nome"]))]), "",
      "## Essenze", "",
      "Le essenze sono abilità di set: si attivano indossando pezzi dello **stesso set** — livello 1 con 2 pezzi, 2 con 3 o più "
-     "(Anima Rossa e Anima Blu hanno un livello solo; tutte e due insieme si alternano, una per attacco). Le **gemme essenza I** (dal livello 300) danno **+1 livello** se l'essenza è già attiva con i pezzi indossati; le **gemme essenza II** (dal livello 350) danno +1 livello anche **senza pezzi**; le **gemme essenza III** (dal livello 450) danno il **livello massimo** dell'essenza anche senza pezzi.", "",
+     "(Anima Rossa e Anima Blu hanno un livello solo; se le hai tutte e due vale solo quella del pezzo più in alto: Elmo, Torso, Guanti, Cinta, Stivali, talismano, arma). Le **gemme essenza I** (dal livello 300) danno **+1 livello** se l'essenza è già attiva con i pezzi indossati; le **gemme essenza II** (dal livello 350) danno +1 livello anche **senza pezzi**; le **gemme essenza III** (dal livello 450) danno il **livello massimo** dell'essenza anche senza pezzi.", "",
      table(["Essenza", "Cosa fa", "Set", "Gemma"],
            [(f"[{a['nome']}]({ABSLUG[a['id']]}.md)", cosa_fa(a),
              ", ".join(f"[{SET_ID[x]['nome']}](../armature/{SSLUG[x]}.md)" for x in ESS_SET.get(a["id"], [])) or "—",

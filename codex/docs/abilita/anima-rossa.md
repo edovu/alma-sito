@@ -19,7 +19,7 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | danni sempre ×1,05; il colpo che cambia l'anima da blu a rossa fa in più ×1,1; applica l'anima rossa (basta 1 pezzo); con anche l'Anima Blu le due anime si alternano, una per attacco |
+| 1 | danni sempre ×1,05; se l'ultimo colpo con un'anima sul mostro è di un altro giocatore con l'Anima Blu, il colpo fa in più ×1,1 (cambio d'anima). Servono 2 pezzi (o una gemma II / III). Con anche l'Anima Blu vale solo quella del pezzo più in alto (Elmo, Torso, Guanti, Cinta, Stivali, talismano, arma) |
 
 ## Dove si trova
 
@@ -56,6 +56,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 | Versione | Modifica |
 |---|---|
 | 0.13 (parte 4) | **Anima Rossa** e **Anima Blu** anche in gemma, servono 2 pezzi. Rossa: Rathalos, Rathian rosa, Rathian dorata, Shogun terra, Daimyo. Blu: Rathian, Rathalos azzurro, Rathalos argentato, Shogun, Daimyo prugna |
+| 0.13a | **Anima Rossa** e **Anima Blu**: chi le attiva tutte e due ne tiene solo una, quella del pezzo più in alto (Elmo &gt; Torso &gt; Guanti &gt; Cinta &gt; Stivali &gt; talismano &gt; arma, contando anche le gemme). Servono sempre 2 pezzi |
 | 0.11.5 | **Anima Rossa** e **Anima Blu** insieme ora si **alternano**, una per attacco: prima valevano tutte e due in ogni attacco, con entrambi i bonus del cambio d'anima |
 | 0.11 | **Anima Rossa** su tutti i set Rathian e Daimyo Hermitaur, **Anima Blu** su tutti i set Rathalos e Shogun Ceanataur |
 
