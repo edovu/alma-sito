@@ -6,29 +6,28 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 ### Armi
 
-- L'attacco dei rami elementali (Status, Tuono, Marea, Fiamma, Gelo, Drago, Antico) è più basso: il massimo ora è **5,66** (Fiamma VIII, era 10,7)
-- La riduzione cresce col grado: il grado I resta vicino ai rami Osso, Ferro e Brutale, che non cambiano. I rapporti tra i rami restano gli stessi
-- Tolta la classe **Varie** (Osso e Osso di draco): chi le aveva riceve indietro materiali e zenny spesi per crearle
-- **Anima Rossa** e **Anima Blu**: chi le attiva tutte e due ne tiene solo una, quella del pezzo più in alto (Elmo &gt; Torso &gt; Guanti &gt; Cinta &gt; Stivali &gt; talismano &gt; arma, contando anche le gemme). Servono sempre 2 pezzi
+- L'attacco dei rami elementali (Status, Tuono, Marea, Fiamma, Gelo, Drago, Antico) è più basso: il massimo ora è **5,66** (Fiamma VIII, era 10,7). Il grado I resta vicino a Osso, Ferro e Brutale, che non cambiano
+- Tolta la classe **Varie** (Osso e Osso di draco): chi le aveva riceve indietro materiali e zenny
+- **Anima Rossa** e **Anima Blu**: servono 2 pezzi; chi le attiva tutte e due tiene solo quella del pezzo più in alto (Elmo &gt; Torso &gt; Guanti &gt; Cinta &gt; Stivali &gt; talismano &gt; arma, gemme comprese)
 
 ### Caccia
 
-- Dopo un attacco non arriva più il messaggio privato: i dettagli dei tuoi attacchi sono nel nuovo bottone **Registro** del mostro, solo per te e dal più recente
-- **Missioni**: nuove probabilità dei materiali del bersaglio. Comune come prima; non comune 0% al ciclo 1, poi 30-60-90-120-150-180-200% dal ciclo 2 all'8 (200% dopo); raro 0% fino al ciclo 4, poi 5-15-30-45-60-75% dal ciclo 5 al 10
+- Niente più messaggio privato dopo un attacco: i tuoi attacchi sono nel bottone **Registro** del mostro
+- **Missioni**, materiali del bersaglio: comune come prima; non comune 0% al ciclo 1, poi 30-60-90-120-150-180-200% dal ciclo 2 all'8; raro 0% fino al ciclo 4, poi 5-15-30-45-60-75% dal ciclo 5 al 10
 
 ### Dungeon e Guild War
 
-- Nuovo canale per i **dungeon** e la **Guild War**, con la sua bacheca: **Set**, **Spedizione** e **Dungeon**
-- I mostri dei dungeon sono più forti: **+10%** di vita, difesa e attacco già al primo piano, **+50%** al quinto (era +0% e +40%)
-- I dungeon si aprono solo lì, dal bottone **Dungeon** (scegli il ciclo) o con /dungeon
-- La classifica finale della Guild War arriva in quel canale
-- Un minuto dopo la fine di un dungeon il canale si svuota: resta solo la bacheca
-- **Segnala** su un mostro del dungeon tagga solo i partecipanti
+- Nuovo canale per **dungeon** e **Guild War**, con la bacheca **Set**, **Spedizione** e **Dungeon**. I dungeon si aprono solo lì: bottone **Dungeon** o **/dungeon apri**
+- Mostri del dungeon **+10%** di vita, difesa e attacco già al primo piano, **+50%** al quinto
+- Il dungeon finisce se **tutti i partecipanti** sono fuori combattimento
+- **/dungeon resa**: i partecipanti votano per 1 minuto; se i sì sono più dei no il dungeon si chiude
+- **Segnala** nel dungeon tagga solo i partecipanti
+- Un minuto dopo la fine il canale si svuota (resta la bacheca); lì arriva anche la classifica della Guild War
 
 ### Comodità
 
-- **Profilo** su due pagine: la prima con livello, combattimento e statistiche, la seconda (**Equipaggiamento**) con armi, armature, gemme e abilità
-- Fabbro: le gemme **I** e **II** si creano o migliorano **fino a 5 alla volta**
+- **Profilo** su due pagine: statistiche ed **Equipaggiamento**
+- Fabbro: gemme **I** e **II** fino a **5 alla volta**
 
 ## Versione 0.13 (parte 5)
 

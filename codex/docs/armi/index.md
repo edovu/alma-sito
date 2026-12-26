@@ -66,10 +66,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
-| 0.13a | L'attacco dei rami elementali (Status, Tuono, Marea, Fiamma, Gelo, Drago, Antico) è più basso: il massimo ora è **5,66** (Fiamma VIII, era 10,7) |
-| 0.13a | La riduzione cresce col grado: il grado I resta vicino ai rami Osso, Ferro e Brutale, che non cambiano. I rapporti tra i rami restano gli stessi |
-| 0.13a | Tolta la classe **Varie** (Osso e Osso di draco): chi le aveva riceve indietro materiali e zenny spesi per crearle |
-| 0.13a | **Anima Rossa** e **Anima Blu**: chi le attiva tutte e due ne tiene solo una, quella del pezzo più in alto (Elmo &gt; Torso &gt; Guanti &gt; Cinta &gt; Stivali &gt; talismano &gt; arma, contando anche le gemme). Servono sempre 2 pezzi |
+| 0.13a | L'attacco dei rami elementali (Status, Tuono, Marea, Fiamma, Gelo, Drago, Antico) è più basso: il massimo ora è **5,66** (Fiamma VIII, era 10,7). Il grado I resta vicino a Osso, Ferro e Brutale, che non cambiano |
+| 0.13a | Tolta la classe **Varie** (Osso e Osso di draco): chi le aveva riceve indietro materiali e zenny |
+| 0.13a | **Anima Rossa** e **Anima Blu**: servono 2 pezzi; chi le attiva tutte e due tiene solo quella del pezzo più in alto (Elmo &gt; Torso &gt; Guanti &gt; Cinta &gt; Stivali &gt; talismano &gt; arma, gemme comprese) |
 | 0.13 | Armi dal grado 1 al grado 8: dal **10%** all'**80%** di materiali in più (non Osso, Ferro e Brutale) |
 | 0.13 | Armature T5: **+25%** di materiali; nel passaggio T4 → T5 non cambia più l'abilità secondaria |
 | 0.13 | Gemme II **+20%** e gemme III **+50%** di materiali |

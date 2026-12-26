@@ -11,7 +11,7 @@ Per entrare serve un [Ticket dungeon](../oggetti/ticket-dungeon.md). Si trova:
 
 ## Come si parte
 
-- Con **/dungeon** o il bottone **Dungeon** scegli il **ciclo**: al massimo quello in cui la Gilda ha già raggiunto il **mostro 100**.
+- Con **/dungeon apri** o il bottone **Dungeon** scegli il **ciclo**: al massimo quello in cui la Gilda ha già raggiunto il **mostro 100**.
 - Nel canale dei **dungeon e della Guild War** (anche dal bottone **Dungeon** della sua bacheca) si apre una **lista d'attesa**. Chi propone il dungeon paga un ticket; **Partecipa** costa un ticket a ognuno, fino a **8** giocatori.
 - Solo chi l'ha proposto avvia con **Esplora dungeon**. All'avvio la lista sparisce e non entra più nessuno.
 - Se dopo **30 minuti** il dungeon non è partito, la lista si chiude e i ticket tornano a tutti.
@@ -21,6 +21,8 @@ Per entrare serve un [Ticket dungeon](../oggetti/ticket-dungeon.md). Si trova:
 - **5 mostri** a caso, uno dopo l'altro, con vita, difesa e attacco del **mostro 100** del ciclo scelto.
 - Vita, difesa e attacco sono già a **+10%** al primo piano e salgono del 10% a ogni piano: **+50%** al 5°.
 - Ogni mostro ha **15 minuti**: se scappa, il dungeon **fallisce** (niente talismani e i ticket non tornano).
+- Il dungeon fallisce anche se **tutti i partecipanti** sono fuori combattimento sul mostro in corso (chi non l'ha ancora attaccato non conta).
+- Con **/dungeon resa** un partecipante propone di arrendersi: per **60 secondi** votano i partecipanti (chi propone vota sì, il voto si può cambiare). Se vincono i sì il dungeon si chiude come fallito, altrimenti continua.
 - Combattono, e usano gli oggetti, **solo i partecipanti**; gli altri ricevono un avviso.
 - **Segnala** su un mostro del dungeon tagga solo i partecipanti.
 - Un minuto dopo la fine del dungeon (completato o fallito) il canale si svuota: resta solo la sua bacheca.
