@@ -712,7 +712,7 @@ D.CONFIG={
     const feeble=prob<0&&!e.s42;
     const pr=feeble?Math.min(100,-prob):Math.max(0,Math.min(100,prob));
     const normal=raw*sch*extra, critHit=feeble?normal*0.8:raw*cm*critPiu*sch*extra;
-    return {atk:Math.round(atk),passi,wa,mod,modMax,nota:[e.s42?(cl[2]?cl[2]+'; ':'')+'Compensazione: danno base ×1,8; critico sempre ×1':cl[2],e.s25&&e.s26?'Anima Rossa e Blu si alternano: qui il colpo rosso (×1,05); nel colpo blu niente ×1,05 ma critico +0,05':''].filter(Boolean).join('; '),raw:Math.round(raw),prob:conv?0:prob,pr,cm:Math.round(cm*100)/100,conv,feeble,
+    return {atk:Math.round(atk),passi,wa,mod,modMax,nota:[e.s42?(cl[2]?cl[2]+'; ':'')+'Compensazione: danno base ×1,8; critico sempre ×1':cl[2],e.s25&&e.s26?'Anima Rossa e Blu si alternano: qui il colpo rosso (×1,05); nel colpo blu niente ×1,05 ma critico +0,05':''].filter(Boolean).join('; '),raw:Math.round(raw),prob,pr,cm:Math.round(cm*100)/100,conv,feeble,
             normal:Math.round(normal),critHit:Math.round(critHit),medio:Math.round(normal*(1-pr/100)+critHit*pr/100),extra,sch};
   }
 };
@@ -760,7 +760,7 @@ const RECIPES={
   t1:{osso:1},t2:{cristallo:2},t3:{cristallo:2,zanna:1}
 };
 /* ===== versione della pagina: se sul server ce n'è una più nuova, chiede di aggiornare ===== */
-const FORGIA_VER='2026.12.26-1505-12950d';
+const FORGIA_VER='2026.12.26-2045-88f272';
 (function(){
   const ok=!FORGIA_VER.startsWith('__')&&location.protocol.startsWith('http');
   document.addEventListener('DOMContentLoaded',()=>{const el=document.getElementById('verLbl');if(el)el.textContent=ok||!FORGIA_VER.startsWith('__')?'versione '+FORGIA_VER:''});
