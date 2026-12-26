@@ -1471,6 +1471,8 @@ def tipo_ogg(i):
         return "ticket mostri"
     if i == 1430:
         return "ticket esperienza"
+    if 1601 <= i <= 1699:
+        return "gemma del gatto"
     return "consumabile"
 
 
@@ -1730,7 +1732,7 @@ def elenco_lettere(voci):
     return "\n".join(f"**{k}** · " + " · ".join(v) + "\n" for k, v in per.items())
 
 
-ALTRI = [("Consumabili", "consumabile"), ("Box di gilda", "box"), ("Ticket", "ticket")]
+ALTRI = [("Consumabili", "consumabile"), ("Gemme del gatto", "gemma del gatto"), ("Box di gilda", "box"), ("Ticket", "ticket")]
 s = ["# Oggetti", "",
      "Tutti gli oggetti della borsa del cacciatore, in ordine alfabetico. Apri un oggetto per sapere dove si ottiene, a cosa serve, quanto vale al mercato e i suoi limiti.", "",
      "| Elenco | Cosa contiene |", "|---|---|",
