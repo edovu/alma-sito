@@ -52,6 +52,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 3) | **Fortuna** oggetti x1,3/x1,5 · **Saggezza** materiali x0,2/x0,3 con sfortuna |
 | 0.11.4 | Nuove gemme: **Compensazione**, **Tenacia**, **Benedizione**, **Evasione assoluta** (I / II / III), essenze di **Avidità**, **Saggezza** e **Fortuna** |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

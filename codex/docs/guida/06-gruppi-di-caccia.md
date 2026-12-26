@@ -37,7 +37,7 @@ Capo o vice attivano **un bonus alla volta** per **24 ore**, per tutto il gruppo
 ## Festival Rosso / Blu
 
 - Un **weekend**, dal venerdì alle 15 alla domenica a mezzanotte, quando lo programmano gli admin.
-- Al via i gruppi sono divisi in squadra **Rossa** 🔴 e **Blu** 🔵 e restano bloccati fino alla fine; chi non ha un gruppo non partecipa.
+- Al via i gruppi sono divisi in squadra **Rossa** 🔴 e **Blu** 🔵 e restano bloccati fino alla fine: nessuno esce o viene cacciato, ma si può **entrare** in un gruppo. Chi non ha un gruppo non partecipa.
 - Un gruppo creato a Festival in corso entra da solo (entro un minuto) nella squadra con **meno gruppi** (a parità, meno membri; poi la Rossa), resta bloccato fino alla fine e viene annunciato nel canale delle cacce.
 - Si caccia normalmente: per ogni mostro ucciso la squadra prende **+1 punto** per ogni suo membro che l'ha colpito, **+1** in più se nella caccia c'erano almeno 2 membri dello stesso gruppo. Il punteggio è in bacheca.
 - Premi: la squadra vincente **100 Punti Gilda** a gruppo e **5 Box di gilda** (il più alto per il livello), la perdente **50** e **1 box**; in pareggio vincono tutte e due. I box vanno a chi ha colpito almeno **10 mostri** durante il Festival.

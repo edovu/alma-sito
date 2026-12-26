@@ -246,6 +246,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 2) | **Martello** 1,2 / 1,5 / 2, il critico non aggiunge danno, **+10%** su un mostro in KO |
 | 0.12.1 | **Martello**: x1,5 / 1,5 / 2 (era 1,4 / 1,4 / 2) |
 | 0.10.4 | **Martello**: il 3° colpo fa x2,4 (prima x2,0) |
 

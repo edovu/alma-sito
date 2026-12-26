@@ -86,7 +86,7 @@ Con un **ticket mostri** posti una **missione**: compare il **Bersaglio missione
 
 Dal bottone 🎟️ **Posta una missione** della Bacheca: scegli il ticket, poi il mostro (compaiono solo quelli già raggiunti dalla Gilda, con scritto *fino al ciclo N*), poi **Posta** per il ciclo più alto o **Scegli ciclo**. Con il comando: `/missione` con le opzioni **ticket**, **mostro** (il numero del mostro) e **ciclo**.
 
-- Scappa dopo **15 minuti** e dà **solo materiali, raddoppiati** (×2; niente esperienza né zenny).
+- Scappa dopo **15 minuti** e dà **solo materiali, raddoppiati** (×2; niente esperienza né zenny). I materiali non comuni e rari escono con **metà probabilità** rispetto alla caccia (le quantità non cambiano).
 - **Chi posta la missione** riceve i materiali anche se non riesce ad attaccare.
 - Dopo la sconfitta, per **60 secondi** il bottone 🧺 **Raccogli!** dà una volta i materiali (×2) anche a chi non ha combattuto, come la Ricerca.
 - Non sposta mai la caccia della Gilda.

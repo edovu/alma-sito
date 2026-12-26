@@ -12,21 +12,28 @@ Seme della **Fattoria**, disponibile dal livello 10 del cacciatore. Si usa anche
 ## A cosa serve
 
 - **Armature:** [Set Fortuna](../armature/set-fortuna.md) (T4 ×28 a pezzo, T5 ×108 a pezzo); [Set Avidità](../armature/set-avidita.md) (T4 ×28 a pezzo, T5 ×108 a pezzo); [Set Saggezza](../armature/set-saggezza.md) (T4 ×28 a pezzo, T5 ×108 a pezzo)
-- Si usa in caccia: difesa +10%.
+- Si usa in caccia: difesa +5%.
 
 ## Mercato
 
-- **Compra:** 810 zenny al livello 1, 11.000 al 100, 73.000 al 500 (cresce con il tuo livello), dal livello 10.
+- **Compra:** 890 zenny al livello 1, 12.000 al 100, 80.000 al 500 (cresce con il tuo livello), dal livello 10.
 - **Vendi:** non si vende.
 
 ## Limiti
 
-- Al Mercato se ne comprano al massimo **5 al giorno**.
-- Effetto: difesa +10%; durata: 3 contrattacchi +1 ogni 100 livelli. Vale solo per chi lo usa e solo sul mostro in corso.
+- Effetto: difesa +5%; durata: 3 contrattacchi +3 ogni 100 livelli. Vale solo per chi lo usa e solo sul mostro in corso.
 - Non si somma a Pillola armatura.
 
 ---
 
 [Tutti gli oggetti](index.md)
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.13 (parte 5) | **Seme armatura** difesa +5% · **Pillola armatura** +10% (+1% ogni 100 livelli), dal 250: 3 contrattacchi +3 ogni 100 livelli |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

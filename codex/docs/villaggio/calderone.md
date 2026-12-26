@@ -1,6 +1,6 @@
 # Calderone
 
-Livelli da 1 a **5**. Ogni **15 mostri meno il suo livello** uccisi dalla Gilda (14 al livello 1, 10 al livello 5) consegna a ogni cacciatore **1 materiale di mostro** a caso per livello del Calderone (×1-2 ciascuno; comune 60%, non comune 30%, raro 10%), dei mostri 1-20 al livello 1, 1-40 al 2 e così via. Permette anche di **scambiare materiali**: vedi [Calderone](#scambiare-materiali).
+Livelli da 1 a **5**. Ogni **15 mostri meno il suo livello** uccisi dalla Gilda (14 al livello 1, 10 al livello 5) consegna a ogni cacciatore **1 materiale di mostro** a caso per livello del Calderone (×1-2 ciascuno; comune 60%, non comune 30%, raro 10%), dei mostri 1-20 al livello 1, 1-40 al 2 e così via. Permette anche di **scambiare materiali** (vedi [Calderone](#scambiare-materiali)) e di **riciclare** e **fondere** i [talismani](../talismani/index.md#al-calderone).
 
 ## Livelli
 
@@ -28,6 +28,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 | Nel **Calderone** del villaggio: **Ricicla** 3 talismani in uno nuovo con abilità diverse (10% di salire di rarità) |
 | 0.11.8 | **Calderone**: ogni **15 mostri meno il suo livello** (al livello 5 ogni **10**) |
 | 0.10.11 | Nuovo edificio: il **Calderone** (livelli 1-5). Ogni **33 mostri** dà a tutti materiali di mostro casuali, uno per livello |
 

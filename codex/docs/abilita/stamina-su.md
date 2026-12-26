@@ -83,6 +83,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 4) | **Deviljho** Recupero +1/+2 · **Lagiacrus** Stamina su +1/+2 · **Tigrex** Guardia +1/+2 · **Zinogre** Incessante +1/+2 · **Seregios** Status su +1/+2 · **Valstrax** Lupo solitario +1/+2 · **Glavenus** Attacco perforante +1/+2 · **Rajang** Furia 2/3 · **Alatreon** limite abilità +1/+2 |
 | 0.12.1 | **Stamina su**: +1 / +2 / +3 / +4 / +6 stamina; nuova **Gemma Stamina su III** |
 | 0.12.1 | **Essenza del Lagiacrus**: Stamina su **+2 / +3 / +5** e Ripresa **1 / 2 / 2** |
 | 0.11.3 | **Stamina su**: danno −10% a ogni livello |

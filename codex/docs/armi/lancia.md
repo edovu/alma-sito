@@ -250,6 +250,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 2) | **Lancia** 1,2 / 1,4 / 1,7: il primo colpo ignora l'**80%** della difesa, poi tutti il **40%** |
 | 0.12.1 | **Attacco perforante**: solo sui colpi che ignorano la difesa (**Lancia** e armi **Tuono**) |
 | 0.12.1 | **Lancia**: x1,2 / 1,2 / 1,6 (era 1,4 / 1,4 / 2) |
 | 0.12 | Nuovi cicli d'attacco per **Corno**, **Lancia**, **Spada Lunga**, **Falcione**, **Lama caricata**, **Lancia-fucile**, **Balestra pesante**, **Arco** e **Tonfa** |

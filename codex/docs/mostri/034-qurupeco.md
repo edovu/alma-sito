@@ -171,4 +171,12 @@ Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e reg
 
 [← Kushala Daora](033-kushala-daora.md) · [Blangonga →](035-blangonga.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.13 (parte 4) | **Qurupeco**: il bersaglio della missione dà i materiali con fortuna (x2 al livello 2) |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

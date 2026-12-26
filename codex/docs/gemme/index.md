@@ -759,6 +759,11 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 | **Baluardo** (2 livelli): con un'arma con lo scudo, l'**1/2%** della tua difesa diventa danno |
+| 0.13 | **Roccaforte** (2 livelli): Guardia 2 + Baluardo 1 / Guardia 3 + Baluardo 2 |
+| 0.13 | **Maestria** (3 livelli): **+0,05/0,1/0,2** a ogni colpo della combo |
+| 0.13 | **Mutazione** (2 livelli): **+0,1/0,2** ai colpi dell'arma trasformata e **+0,1/0,15** al colpo che la trasforma (Lama caricata, Spadascia) |
+| 0.13 | **Bombarolo** (2 livelli): le Bombe botte fanno il **50/100%** di danno in più |
 | 0.10.3 | Ripresa e Tutto per tutto compaiono su alcune armature (Tutto per tutto anche sulla Cotta Teostra) |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

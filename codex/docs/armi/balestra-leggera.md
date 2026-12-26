@@ -240,6 +240,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 2) | **Balestra leggera** 1,2 **+0,05** per ogni stato sul mostro |
 | 0.12.1 | **Lancia-fucile**: x1,5 (era 1,3) · **Balestra leggera**: x1,1 (era 1,2) |
 | 0.11.4 | **Balestra leggera**: ×1,2 (prima 1,3) |
 | 0.10.3 | Probabilità di applicare uno stato a ogni colpo: dal 30% al 50% (in media 3 stati ogni 6 attacchi invece di 1-2). Visto che fa più danno per ogni stato sul mostro, anche il suo danno sale un po' |

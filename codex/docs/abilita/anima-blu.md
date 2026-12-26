@@ -45,6 +45,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 4) | **Anima Rossa** e **Anima Blu** anche in gemma, servono 2 pezzi. Rossa: Rathalos, Rathian rosa, Rathian dorata, Shogun terra, Daimyo. Blu: Rathian, Rathalos azzurro, Rathalos argentato, Shogun, Daimyo prugna |
 | 0.11.5 | **Anima Rossa** e **Anima Blu** insieme ora si **alternano**, una per attacco: prima valevano tutte e due in ogni attacco, con entrambi i bonus del cambio d'anima |
 | 0.11 | **Anima Rossa** su tutti i set Rathian e Daimyo Hermitaur, **Anima Blu** su tutti i set Rathalos e Shogun Ceanataur |
 

@@ -61,9 +61,9 @@ markdown_extensions:
 extra:
   homepage: /
 extra_css:
-  - stile.css?v=265ac733
+  - stile.css?v=52ed264b
 extra_javascript:
-  - js/selettore.js?v=265ac733
+  - js/selettore.js?v=52ed264b
 nav:
   - Home: index.md
   - Guida:
@@ -105,6 +105,7 @@ nav:
       - Achievement: achievement/index.md
       - "Domande frequenti": guida/05-domande-frequenti.md
       - "Gruppi di Caccia": guida/06-gruppi-di-caccia.md
+      - "Dungeon": guida/07-dungeon.md
       - Glossario: glossario/index.md
       - "Novità": guida/04-novita.md
   - Mostri:

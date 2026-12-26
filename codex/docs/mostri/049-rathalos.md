@@ -171,4 +171,12 @@ Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e reg
 
 [← Lavasioth](048-lavasioth.md) · [Kirin →](050-kirin.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.13 (parte 4) | **Fatalis** +8/10% di danno e −8/10% subito · **Teostra** x1,8/2,3 · **Garuga** veleno e sanguinamento x1,5/1,8 · **Rathalos** danno +10/15% |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

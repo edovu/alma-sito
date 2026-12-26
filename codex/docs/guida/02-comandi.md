@@ -35,13 +35,14 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 | `/missione ticket [mostro] [ciclo]` | Anche dal bottone 🎟️ **Posta una missione** della Bacheca. Usa un ticket mostri per postare una missione su un mostro del suo grado (**mostro** = il numero del mostro), accanto alla caccia normale (vedi [Le missioni](01-come-si-gioca.md#le-missioni)). |
 | `/avvisa azione [mostro]` | Ricevi un ping quando compare il mostro che scegli. Azioni: `Aggiungi`, `Rimuovi`, `Lista`. |
 | `/dummy` | Il **Manichino**: allenamento con lo stesso calcolo dei danni della caccia, ma senza esperienza, zenny, materiali né statistiche. Puoi impostare difesa, vita, minuti alla fuga e stati (Paralisi, Sonno, Fiala Fatica, KO, Buff del Corno). Mostra ultimo colpo, numero di colpi, danno totale e medio. |
+| `/dungeon` | Propone un [dungeon](07-dungeon.md): scegli il ciclo e si apre la lista d'attesa nel canale della caccia (un [Ticket dungeon](../oggetti/ticket-dungeon.md) a testa, fino a 8). |
 | `/record` | Il mostro più avanti (ciclo e numero) mai raggiunto dalla Gilda. |
 
 ## Spedizioni
 
 | Comando | A cosa serve |
 |---|---|
-| `/spedizione azione [luogo]` | Manda il Palico in [spedizione](../spedizioni/index.md) (`Invia`), guarda a che punto è (`Stato`) o richiamalo (`Richiama`). Quando il Palico è a casa, nel menu c'è anche 🔁 **Rimanda a &lt;luogo&gt;**. |
+| `/spedizione azione [luogo]` | Manda il Palico in [spedizione](../spedizioni/index.md) (`Invia`), guarda a che punto è (`Stato`) o richiamalo (`Richiama`). Quando il Palico è a casa, nel menu ci sono anche 🔁 **Rimanda a &lt;luogo&gt;** e **Rimanda in notturna**. |
 | `/rinomina nome` | Dà un nome al Palico: da 1 a 32 caratteri, senza simboli speciali (come @, *, _, ~, < e >) e senza parole vietate. Si può fare anche dal bottone **Rinomina** nel menu Spedizione. |
 
 ## Villaggio
@@ -62,7 +63,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 
 ## Market
 
-Il Market si apre **solo dal bottone Market** della bacheca di alma-village. Si comprano i consumabili, i **gioielli** per gemme e amuleti (prezzo fisso, senza limite al giorno) e i **ticket mostri** (al massimo 2 al giorno per tipo, solo se ne hai meno di 5). Il bottone ♻️ **Ricicla** ti restituisce il 75% di materiali e zenny di un'arma o un'armatura che non usi; 🔄 **Converti ticket** cambia i vecchi ticket di un solo mostro nei ticket per gradi. Vedi la pagina del [Mercato](../mercato/index.md).
+Il Market si apre **solo dal bottone Market** della bacheca di alma-village. Si comprano i consumabili (senza limite al giorno), i **gioielli** per gemme e amuleti (prezzo fisso, senza limite al giorno) e i **ticket mostri** (al massimo 5 al giorno per tipo, solo se ne hai meno di 5). Il bottone ♻️ **Ricicla** ti restituisce il 75% di materiali e zenny di un'arma o un'armatura che non usi; 🔄 **Converti ticket** cambia i vecchi ticket di un solo mostro nei ticket per gradi. Vedi la pagina del [Mercato](../mercato/index.md).
 
 - **Compra:** i consumabili, con un prezzo che dipende dal tuo livello (la Palla pittura dal ciclo della caccia), un livello minimo e un limite giornaliero per giocatore (il giorno cambia a mezzanotte).
 - **Vendi:** materiali, gemme non incastonate e talismani non indossati e non bloccati.

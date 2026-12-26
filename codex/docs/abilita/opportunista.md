@@ -113,6 +113,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 3) | **Adrenalina** 15/20/35% · **Opportunista** sotto il 25% della vita del mostro, affinità 5/10/15/20/25 |
 | 0.11.3 | **Opportunista**: con il mostro al **20%** della vita (prima 40%), attacco ×1,03 / 1,05 / 1,10 / 1,15 / 1,20 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

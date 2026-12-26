@@ -264,6 +264,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 2) | **Corno** 1,2 la prima nota, 1,4 la seconda, **2** il recital |
 | 0.12.3 | Nuova **nota gialla** 🟡: con la bianca, tutta la squadra ha il **10%** di recuperare **1 stamina** a ogni attacco; con due gialle il **15%** |
 | 0.12.3 | Gialla con rossa o blu vale come rossa o blu con la bianca |
 | 0.12.3 | Nuova **nota viola** 🟣: solo dopo il primo recital, **10%** di probabilità; dà **+10** a ogni potenziamento attivo della squadra (anche la stamina) |

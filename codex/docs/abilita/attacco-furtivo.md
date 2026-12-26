@@ -51,6 +51,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 3) | **Attacco furtivo** sopra l'80% della vita · **Pazienza** negli ultimi 10 minuti · **Tutto per tutto** 0,3/0,4/0,6 |
+| 0.13 (parte 3) | **Maestro del KO** anche +10% di danno con Corno e Martello · **Oscurità** dà Attacco furtivo 1/2 · **Indebolito** vale anche oltre la difesa |
 | 0.12 | Nuove abilità **solo gemme**: Rompiparti, Attacco status, Attacco furtivo, Punteggio e Attacco paralisi/veleno/fatica/sonno |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

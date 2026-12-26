@@ -60,6 +60,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 3) | **Carica su** x1,2 (cariche di Spadone e Martello, trasformazione di Lama caricata e Spadascia) |
 | 0.12.6 | **Carica su** non vale più sulla Balestra pesante |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

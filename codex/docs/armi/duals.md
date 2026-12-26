@@ -254,6 +254,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 2) | **Doppie lame** 1,2 / 1,4 / 1,4: a ogni colpo **20/30/40%** (doppio col critico) di un secondo colpo al 20% del danno |
 | 0.10.1 | **Doppie Lame** più forti: un attacco da 1, 2, 3, 4 o 5 colpi vale x1,5 / 2,0 / 2,4 / 2,7 / 2,9 (prima 1,4 / 1,9 / 2,3 / 2,6 / 2,8) e la difesa del mostro conta una volta sola anche quando un colpo è critico (prima veniva tolta due volte) |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -1,6 +1,6 @@
 # Pillola armatura
 
-Consumabile da usare in caccia: **difesa +20%** (durata: 3 contrattacchi +1 ogni 100 livelli).
+Consumabile da usare in caccia: **difesa +10% (+1% ogni 100 livelli)** (durata: 3 contrattacchi +3 ogni 100 livelli).
 
 ## Dove si ottiene
 
@@ -8,21 +8,28 @@ Consumabile da usare in caccia: **difesa +20%** (durata: 3 contrattacchi +1 ogni
 
 ## A cosa serve
 
-- Si usa in caccia: difesa +20%.
+- Si usa in caccia: difesa +10% (+1% ogni 100 livelli).
 
 ## Mercato
 
-- **Compra:** 1.300 zenny al livello 1, 19.000 al 100, 120.000 al 500 (cresce con il tuo livello), dal livello 100.
+- **Compra:** 1.600 zenny al livello 1, 23.000 al 100, 140.000 al 500 (cresce con il tuo livello), dal livello 250.
 - **Vendi:** non si vende.
 
 ## Limiti
 
-- Al Mercato se ne comprano al massimo **3 al giorno**.
-- Effetto: difesa +20%; durata: 3 contrattacchi +1 ogni 100 livelli. Vale solo per chi lo usa e solo sul mostro in corso.
+- Effetto: difesa +10% (+1% ogni 100 livelli); durata: 3 contrattacchi +3 ogni 100 livelli. Vale solo per chi lo usa e solo sul mostro in corso.
 - Non si somma a Seme armatura.
 
 ---
 
 [Tutti gli oggetti](index.md)
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.13 (parte 5) | **Seme armatura** difesa +5% · **Pillola armatura** +10% (+1% ogni 100 livelli), dal 250: 3 contrattacchi +3 ogni 100 livelli |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

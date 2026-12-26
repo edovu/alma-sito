@@ -24,4 +24,12 @@ Gemma **Dio** di [Balestra pesante](../armi/balestra-pesante.md): [Attacco forte
 
 [Tutte le gemme](gemme.md) · [Gemme: regole e fasce](../gemme/index.md#gemme-maestro)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.13 | Le gemme Dio con Guardia 3 ora hanno **Roccaforte 2**; la gemma Dio della Balestra pesante ha **Anormalità 3** al posto di Oscurità 2 |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

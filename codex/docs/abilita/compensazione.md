@@ -48,6 +48,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 3) | **Compensazione** x1,8 · **Scherma** 5/7/12% · **Incoraggiare** 1,25/1,5 · **Giocoliere** 1,4/1,6 (il cambio d'arma costa sempre 1 stamina in più) |
 | 0.12.5 | **Compensazione**: danno base x**1,6** (era 1,5) |
 | 0.11.4 | Nuove gemme: **Compensazione**, **Tenacia**, **Benedizione**, **Evasione assoluta** (I / II / III), essenze di **Avidità**, **Saggezza** e **Fortuna** |
 | 0.11.2 | **Compensazione**: danno base ×1,5 (prima ×1,7) |

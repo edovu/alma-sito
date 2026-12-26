@@ -172,4 +172,12 @@ Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e reg
 
 [← Rathalos](049-rathalos.md) · [Gypceros porpora →](051-gypceros-porpora.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.13 (parte 4) | **Kirin**: Colpo doppio fortunato (al 2 il secondo colpo +10%) |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

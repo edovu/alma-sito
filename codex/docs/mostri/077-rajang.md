@@ -171,4 +171,12 @@ Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e reg
 
 [← Diablos nera](076-diablos-nera.md) · [Valstrax →](078-valstrax.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.13 (parte 4) | **Deviljho** Recupero +1/+2 · **Lagiacrus** Stamina su +1/+2 · **Tigrex** Guardia +1/+2 · **Zinogre** Incessante +1/+2 · **Seregios** Status su +1/+2 · **Valstrax** Lupo solitario +1/+2 · **Glavenus** Attacco perforante +1/+2 · **Rajang** Furia 2/3 · **Alatreon** limite abilità +1/+2 |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

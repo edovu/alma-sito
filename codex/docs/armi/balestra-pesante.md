@@ -248,6 +248,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 3) | **Artiglieria** Balestra pesante 1,05/1,1/1,2, Lancia-fucile 1,1/1,2/1,4 · **Balistica** Arco 1,1/1,15 |
+| 0.13 (parte 2) | **Balestra pesante**: il colpo potenziato dà **3 sanguinamenti**, il critico ignora **metà** difesa |
+| 0.13 | Le gemme Dio con Guardia 3 ora hanno **Roccaforte 2**; la gemma Dio della Balestra pesante ha **Anormalità 3** al posto di Oscurità 2 |
 | 0.12.7 | Niente più colpo potenziato **garantito** ogni 3 colpi |
 | 0.12.7 | Nel ciclo di 3 colpi la probabilità di colpo potenziato sale: **10%**, **20%**, **30%** (anche dopo un colpo potenziato riuscito) |
 | 0.12.7 | **Balistica** la sposta in avanti: livello 1 **20/30/40%**, livello 2 **30/40/50%** |

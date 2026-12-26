@@ -48,4 +48,12 @@ Martello: probabilità di KO +15% a ogni colpo; Corno: il recital manda il mostr
 - [Come funzionano i punti abilità](../armature/index.md)
 - [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.13 (parte 3) | **Maestro del KO** anche +10% di danno con Corno e Martello · **Oscurità** dà Attacco furtivo 1/2 · **Indebolito** vale anche oltre la difesa |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

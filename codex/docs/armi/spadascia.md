@@ -240,4 +240,12 @@ Dal livello 400. Valgono **solo con un'arma Spadascia**; le Maestro si creano co
 | [Gemma Maestro della Spadascia V](../oggetti/gemma-maestro-della-spadascia-v.md) | [Anormalità](../abilita/anormalita.md) +3, [Scherma](../abilita/scherma.md) +3 | [Gemma Anormalità III](../oggetti/gemma-anormalita-iii.md) ×10<br>[Gemma Scherma III](../oggetti/gemma-scherma-iii.md) ×10 | 33.333.333 |
 | [Gemma Dio della Spadascia](../oggetti/gemma-dio-della-spadascia.md) | [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Anormalità](../abilita/anormalita.md) +3, [Allenato](../abilita/allenato.md) +2, [Scherma](../abilita/scherma.md) +3, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3 | [Gemma Maestro della Spadascia I](../oggetti/gemma-maestro-della-spadascia-i.md) ×1<br>[Gemma Maestro della Spadascia II](../oggetti/gemma-maestro-della-spadascia-ii.md) ×1<br>[Gemma Maestro della Spadascia III](../oggetti/gemma-maestro-della-spadascia-iii.md) ×1<br>[Gemma Maestro della Spadascia IV](../oggetti/gemma-maestro-della-spadascia-iv.md) ×1<br>[Gemma Maestro della Spadascia V](../oggetti/gemma-maestro-della-spadascia-v.md) ×1 | 166.666.665 |
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.13 (parte 2) | **Spadascia** 1,2 / 1,5 / 1,8 (al terzo si trasforma, **+20%**), poi 1,4 / 1,4 / 2; il critico applica **2 fiale** |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

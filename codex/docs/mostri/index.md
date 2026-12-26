@@ -3,7 +3,7 @@
 I **100 mostri** della caccia arrivano in ordine di grado, dal più facile al più difficile. Battuto l'ultimo si passa al **ciclo** dopo: gli stessi mostri, più forti e con bottino migliore. I cicli sono **10**; dopo il 10 si ripete il 10. Scegli il ciclo dal menu; apri un mostro per vedere cosa lascia.
 
 ??? info "Come crescono i mostri"
-    Dal **mostro 101** (cioè dal ciclo 2) i mostri hanno vita **×1,21** e difesa **×1,155**; la difesa di tutti i mostri della caccia è **−5%**. L'attacco cresce poco a poco lungo tutti i 1000 mostri, da +0% al mostro 1 fino a +15% al mostro 1000; l'esperienza scende poco a poco, fino a −70% al mostro 1000, ma non cala mai da un mostro al successivo (dal mostro 819 resta ferma). Le tabelle comprendono già tutto.
+    Dal **mostro 101** (cioè dal ciclo 2) i mostri hanno vita **×1,21** e difesa **×1,155**; la difesa di tutti i mostri della caccia è **−5%**. L'attacco cresce poco a poco lungo tutti i 1000 mostri, da +0% al mostro 1 fino a +15% al mostro 1000; l'esperienza scende poco a poco, fino a −70% al mostro 1000, ma non cala mai da un mostro al successivo (dal mostro 819 resta ferma). Salendo di ciclo, dal 1 al 10, la **vita** cresce fino a **+45%** e la **difesa** cala fino a **−25%**, e i pezzi dei drop calano fino a **−10%**.
 
     Il **livello consigliato** conta anche per l'[esperienza](../profilo/index.md#esperienza-e-livelli). La [Mensa e l'Elezione](../villaggio/index.md#mensa-ed-elezione) del Villaggio fanno salire o scendere la caccia di un ciclo.
 
@@ -1144,6 +1144,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 | Salendo di ciclo, dal 1 al 10, la **vita** dei mostri cresce fino a **+45%** e la **difesa** cala fino a **−25%** |
+| 0.13 | I pezzi dei drop calano fino a **−10%** salendo di ciclo |
+| 0.13 | Le **missioni** danno i materiali non comuni e rari con **metà probabilità** (le quantità non cambiano) |
 | 0.12 | Spedizione **Notturna**: 8 ore, bottino x5; box dai luoghi **25%** |
 | 0.12 | **Ticket sfida** 25% da ogni mostro; i sacchi danno anche box e ticket (15%) |
 | 0.12 | Talismani nei box: **+10%** a ogni box aperto senza |

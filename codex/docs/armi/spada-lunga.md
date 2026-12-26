@@ -244,6 +244,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 2) | **Spada lunga** 1,2 / 1,4 / 1,8: **+10%** per i primi 3 colpi, poi **+20%** per sempre |
 | 0.12 | Nuovi cicli d'attacco per **Corno**, **Lancia**, **Spada Lunga**, **Falcione**, **Lama caricata**, **Lancia-fucile**, **Balestra pesante**, **Arco** e **Tonfa** |
 | 0.10.10 | La **paralisi** dura **3 attacchi** (4 con **Status up**), ma non dà più bonus al critico né alla **Spada lunga** |
 | 0.10.4 | **Armi da taglio** (Spadone, Spada e scudo, Doppie lame, Lancia, Spada lunga, Lama caricata, Spadascia, Lancia-fucile, Tonfa): ogni attacco ha il 10% di recidere una parte del mostro. Allo scalco tutti quelli che l'hanno colpito ricevono 2 materiali in più, estratti con le normali regole del bottino |

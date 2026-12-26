@@ -172,4 +172,12 @@ Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e reg
 
 [← Blangonga rame](073-blangonga-rame.md) · [Seregios →](075-seregios.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.13 (parte 4) | **Gore Magala**: dopo un contrattacco oltre il 10% della vita, il colpo dopo x1,05/1,1 |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -106,6 +106,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 3) | **Occhio critico** 10/15/25/30/40 · **Bonus critico** +0,1/0,15/0,3 · **Punto debole** 25/30/40 (35/40/50 con parte recisa o testa rotta) |
 | 0.11.3 | **Punto debole**: con una parte recisa o la testa rotta +25 / 30 / 40 (prima 35 / 40 / 50) |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

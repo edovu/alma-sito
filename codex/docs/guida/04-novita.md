@@ -2,6 +2,129 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.13 (parte 5)
+
+### Dungeon
+
+- Nuovo **Ticket dungeon**: nei box di gilda e nelle spedizioni del Palico dal livello **200**
+- **/dungeon**: si apre una **lista d'attesa** nel canale della caccia, fino a **8** giocatori. **Partecipa** costa un ticket; solo chi l'ha proposto avvia con **Esplora dungeon**: da lì non entra più nessuno
+- 5 mostri a caso in fila, forti come il **mostro 100** del ciclo scelto (fino al record della Gilda), **+10%** di vita, difesa e attacco a ogni piano (**+40%** al 5°). Combattono solo i partecipanti, gli altri ricevono un avviso
+- Ogni mostro: esperienza **x0,8** e materiali del ciclo **x0,5**
+- Tra un piano e l'altro: **15%** di un **sacco** con oggetti del Market e zenny (solo per i partecipanti) e **10%** di un **mostro piccolo** in più, che dà esperienza **x1,5** e materiali **x2**
+- Completato il dungeon: **5 talismani** a testa. Comuni fino al ciclo 2, rari 3-4, epici 5-6, **leggendari dal 7**
+
+### Consumabili
+
+- Niente più limite di acquisti al giorno (tranne il **Ticket esperienza**)
+- **Ticket mostri**: **5** al giorno (erano 2), sempre solo se ne hai meno di 5
+- **Seme potenza** attacco +5% (+1% ogni 100 livelli) · **Pillola demoniaca** +10% (+1%), dal livello 250: 3 attacchi +3 ogni 100 livelli
+- **Seme armatura** difesa +5% · **Pillola armatura** +10% (+1% ogni 100 livelli), dal 250: 3 contrattacchi +3 ogni 100 livelli
+- **Cote** affinità +10 · **Mega cote** +20, dal 250 (+2 ogni 100 livelli): 4 attacchi + grado dell'arma
+- **Pozione** 30% della vita, nuova **Mega pozione** 50%: 1 a mostro +1 ogni 250 livelli. Nuova **Pozione max**: tutta la vita, 1 a mostro, dal 250
+- **Bomba botte** 0,5% della vita del mostro; nuove **Bomba botte +** 1%, **Mega bomba botte** 2%, **Mega bomba botte +** 3%
+- Prezzi: semi +10%, pillole +20%, coti +40%; salgono col livello come la pozione
+
+## Versione 0.13 (parte 4)
+
+### Essenze
+
+- Tutte le essenze hanno **1 o 2 livelli**: **2 pezzi** → 1, **3 pezzi** → 2
+- **Gemma essenza I**: +1 livello se 2 pezzi la attivano già · **II** (5 gemme I): +1 livello anche senza pezzi · **III** (10 gemme II, dal livello 450): il livello massimo senza pezzi
+- **Anima Rossa** e **Anima Blu** anche in gemma, servono 2 pezzi. Rossa: Rathalos, Rathian rosa, Rathian dorata, Shogun terra, Daimyo. Blu: Rathian, Rathalos azzurro, Rathalos argentato, Shogun, Daimyo prugna
+- **Nuova: Essenza del Chameleos** (set Chameleos): Giocoliere +0,2/+0,4
+- **Deviljho** Recupero +1/+2 · **Lagiacrus** Stamina su +1/+2 · **Tigrex** Guardia +1/+2 · **Zinogre** Incessante +1/+2 · **Seregios** Status su +1/+2 · **Valstrax** Lupo solitario +1/+2 · **Glavenus** Attacco perforante +1/+2 · **Rajang** Furia 2/3 · **Alatreon** limite abilità +1/+2
+- **Diablos** 35/50% di critico garantito, x+0,9/+1,4 · **Nargacuga** affinità 20/30, critico +0,15/0,3
+- **Fatalis** +8/10% di danno e −8/10% subito · **Teostra** x1,8/2,3 · **Garuga** veleno e sanguinamento x1,5/1,8 · **Rathalos** danno +10/15%
+- **Gore Magala**: dopo un contrattacco oltre il 10% della vita, il colpo dopo x1,05/1,1
+- **Kirin**: Colpo doppio fortunato (al 2 il secondo colpo +10%)
+- **Kushala Daora**: il mostro fa il 10/15% di danno in meno · **Mizutsune**: il giocatore dopo fa x1,1/1,15
+- **Qurupeco**: il bersaglio della missione dà i materiali con fortuna (x2 al livello 2)
+
+## Versione 0.13 (parte 3)
+
+### Abilità
+
+- **Adrenalina** 15/20/35% · **Opportunista** sotto il 25% della vita del mostro, affinità 5/10/15/20/25
+- **Attacco su** 1,08/1,13/1,18/1,25/1,3 · **Difesa su** +3/5/8/12/15%
+- **Occhio critico** 10/15/25/30/40 · **Bonus critico** +0,1/0,15/0,3 · **Punto debole** 25/30/40 (35/40/50 con parte recisa o testa rotta)
+- **Artiglieria** Balestra pesante 1,05/1,1/1,2, Lancia-fucile 1,1/1,2/1,4 · **Balistica** Arco 1,1/1,15
+- **Carica su** x1,2 (cariche di Spadone e Martello, trasformazione di Lama caricata e Spadascia)
+- **Colpo disarmato** x1,5/2/2,5 (+0,5 ogni 100 livelli) · **Kickboxer** e **Re del Kickboxing** solo senza arma
+- **Compensazione** x1,8 · **Scherma** 5/7/12% · **Incoraggiare** 1,25/1,5 · **Giocoliere** 1,4/1,6 (il cambio d'arma costa sempre 1 stamina in più)
+- **Incessante** affinità 10/15/20 · **Evasione potente** 10/15% · **Attacco perforante** +0,1 a livello
+- **Attacco furtivo** sopra l'80% della vita · **Pazienza** negli ultimi 10 minuti · **Tutto per tutto** 0,3/0,4/0,6
+- **Maestro del KO** anche +10% di danno con Corno e Martello · **Oscurità** dà Attacco furtivo 1/2 · **Indebolito** vale anche oltre la difesa
+- **Fortuna** oggetti x1,3/x1,5 · **Saggezza** materiali x0,2/x0,3 con sfortuna
+
+### Correzioni
+
+- Un mostro ucciso con la **bomba botte** dà di nuovo le ricompense e non segna la missione come fallita
+- Le abilità composte contano una volta sola nel limite delle abilità attive
+
+## Versione 0.13 (parte 2)
+
+### Combo delle armi
+
+- **Spadone** 1,2 / 1,8 / 2,5 / 3,2
+- **Spada e scudo** 1,2 / 1,4 / 1,4
+- **Doppie lame** 1,2 / 1,4 / 1,4: a ogni colpo **20/30/40%** (doppio col critico) di un secondo colpo al 20% del danno
+- **Martello** 1,2 / 1,5 / 2, il critico non aggiunge danno, **+10%** su un mostro in KO
+- **Corno** 1,2 la prima nota, 1,4 la seconda, **2** il recital
+- **Lancia** 1,2 / 1,4 / 1,7: il primo colpo ignora l'**80%** della difesa, poi tutti il **40%**
+- **Spada lunga** 1,2 / 1,4 / 1,8: **+10%** per i primi 3 colpi, poi **+20%** per sempre
+- **Falcione insetto** 1,2 / 1,4 / 1,7
+- **Lama caricata** 1,2 / 1,4, scarica 2,8; col critico si trasforma: **1,3 / 1,5 / 3**
+- **Spadascia** 1,2 / 1,5 / 1,8 (al terzo si trasforma, **+20%**), poi 1,4 / 1,4 / 2; il critico applica **2 fiale**
+- **Lancia-fucile** 1,2 / 1,4 / 1,8: se nei primi due colpi sono partiti meno di 2 spari, il terzo ne spara **3**
+- **Balestra leggera** 1,2 **+0,05** per ogni stato sul mostro
+- **Balestra pesante**: il colpo potenziato dà **3 sanguinamenti**, il critico ignora **metà** difesa
+- **Arco** 1,2 / 1,5 / 1,9: **25%** di schivare (**+15%** dopo un critico), il colpo dopo una schivata **+0,4**
+- **Tonfa** 1,2 / 1,5 / 1,5: ryuki al primo colpo, esplode al terzo (**+25%**), **20%** di KO, il critico dà sanguinamento ed esplosione
+
+### Gruppi
+
+- Durante il **Festival** si può entrare in un gruppo (uscire e cacciare restano bloccati)
+
+### Comodità
+
+- Spedizioni: nuovo bottone **Rimanda in notturna**
+- L'attesa delle missioni si legge in minuti e secondi
+- Messaggio quando il mostro è stanco
+- Spada e scudo: l'olio sulla lama ("olio sonno") ha la sua riga, separata dallo stato vero ("sonno")
+
+## Versione 0.13
+
+### Mostri
+
+- Salendo di ciclo, dal 1 al 10, la **vita** dei mostri cresce fino a **+45%** e la **difesa** cala fino a **−25%**
+- I pezzi dei drop calano fino a **−10%** salendo di ciclo
+- Le **missioni** danno i materiali non comuni e rari con **metà probabilità** (le quantità non cambiano)
+
+### Armi, armature e gemme
+
+- Armi dal grado 1 al grado 8: dal **10%** all'**80%** di materiali in più (non Osso, Ferro e Brutale)
+- Armature T5: **+25%** di materiali; nel passaggio T4 → T5 non cambia più l'abilità secondaria
+- Gemme II **+20%** e gemme III **+50%** di materiali
+- Le gemme Dio con Guardia 3 ora hanno **Roccaforte 2**; la gemma Dio della Balestra pesante ha **Anormalità 3** al posto di Oscurità 2
+
+### Nuove abilità (solo gemme)
+
+- **Baluardo** (2 livelli): con un'arma con lo scudo, l'**1/2%** della tua difesa diventa danno
+- **Roccaforte** (2 livelli): Guardia 2 + Baluardo 1 / Guardia 3 + Baluardo 2
+- **Maestria** (3 livelli): **+0,05/0,1/0,2** a ogni colpo della combo
+- **Mutazione** (2 livelli): **+0,1/0,2** ai colpi dell'arma trasformata e **+0,1/0,15** al colpo che la trasforma (Lama caricata, Spadascia)
+- **Bombarolo** (2 livelli): le Bombe botte fanno il **50/100%** di danno in più
+
+### Dungeon
+
+- Nuovo! Tutti i dettagli nella **parte 5**
+
+### Talismani
+
+- Nel **Calderone** del villaggio: **Ricicla** 3 talismani in uno nuovo con abilità diverse (10% di salire di rarità)
+- **Fondi** 2 talismani della stessa rarità con 2 abilità: un'abilità a caso da ognuno (20% di perdere uno slot, 20% che un'abilità perda un livello). Costa zenny e materiali rari
+- Corretto: alcune abilità uscivano con più punti del loro massimo (es. Ripresa 3); i talismani già trovati sono stati sistemati
+
 ## Versione 0.12.7
 
 ### Abilità

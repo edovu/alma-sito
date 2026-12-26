@@ -172,4 +172,12 @@ Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e reg
 
 [← Rathian rosa](068-rathian-rosa.md) · [Shogun Ceanataur terra →](070-shogun-ceanataur-terra.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.13 (parte 4) | **Anima Rossa** e **Anima Blu** anche in gemma, servono 2 pezzi. Rossa: Rathalos, Rathian rosa, Rathian dorata, Shogun terra, Daimyo. Blu: Rathian, Rathalos azzurro, Rathalos argentato, Shogun, Daimyo prugna |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -249,6 +249,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 2) | **Spadone** 1,2 / 1,8 / 2,5 / 3,2 |
 | 0.12.1 | **Spadone**: cariche x1,6 / 1,8 / 2 / 2,5 (era 1,3 / 1,6 / 2 / 2,5) |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

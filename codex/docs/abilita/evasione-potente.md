@@ -65,6 +65,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 3) | **Incessante** affinità 10/15/20 · **Evasione potente** 10/15% · **Attacco perforante** +0,1 a livello |
 | 0.11 | Nuove **Schivata critica**, **Evasione potente**, **Evasione assoluta** |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

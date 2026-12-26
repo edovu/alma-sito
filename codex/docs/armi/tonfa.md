@@ -244,6 +244,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 2) | **Tonfa** 1,2 / 1,5 / 1,5: ryuki al primo colpo, esplode al terzo (**+25%**), **20%** di KO, il critico dà sanguinamento ed esplosione |
 | 0.12.1 | **Tonfa**: x1,3 (era 1,4) · **Falcione**: x1,5 (era 1,6) |
 | 0.12 | Nuovi cicli d'attacco per **Corno**, **Lancia**, **Spada Lunga**, **Falcione**, **Lama caricata**, **Lancia-fucile**, **Balestra pesante**, **Arco** e **Tonfa** |
 | 0.11.4 | **Tonfa**: ×1,40 (prima 1,45); esplosione del ryuki +75% (prima +100%) |

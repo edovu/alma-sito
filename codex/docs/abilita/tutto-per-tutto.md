@@ -86,6 +86,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 3) | **Attacco furtivo** sopra l'80% della vita · **Pazienza** negli ultimi 10 minuti · **Tutto per tutto** 0,3/0,4/0,6 |
 | 0.12.7 | **Essenza del Teostra** e **Tutto per tutto** sullo stesso colpo ora si **sommano** invece di moltiplicarsi: x (1 + bonus del Teostra + bonus di Tutto per tutto). Es. Teostra x2 e Tutto per tutto x3,6: **x4,6** (prima x7,2) |
 | 0.12.7 | Il colpo potenziato ora può uscire anche con **Tutto per tutto**, pure senza Balistica |
 | 0.12.5 | Con **Tutto per tutto** il colpo potenziato c'è solo con **Balistica** |

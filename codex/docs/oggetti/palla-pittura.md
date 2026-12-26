@@ -17,7 +17,6 @@ Consumabile da usare in caccia: **marchia il mostro: se scappa, la prossima volt
 
 ## Limiti
 
-- Al Mercato se ne comprano al massimo **3 al giorno**.
 - Effetto: marchia il mostro: se scappa, la prossima volta che compare parte con il 10% di vita in meno; durata: fino al ritorno del mostro. Vale solo per chi lo usa e solo sul mostro in corso.
 - Basta una per mostro.
 

@@ -178,6 +178,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 4) | **Fatalis** +8/10% di danno e −8/10% subito · **Teostra** x1,8/2,3 · **Garuga** veleno e sanguinamento x1,5/1,8 · **Rathalos** danno +10/15% |
 | 0.11.7 | **Fulmine** diventa **Tuono** e **Fatalis** diventa **Antico** |
 | 0.11 | Nuovi rami: **Fulmine**, **Marea**, **Fiamma**, **Gelo**, **Status**, **Drago** e il finale **Fatalis** |
 

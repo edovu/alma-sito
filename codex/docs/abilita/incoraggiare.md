@@ -53,4 +53,12 @@
 - [Come funzionano i punti abilità](../armature/index.md)
 - [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.13 (parte 3) | **Compensazione** x1,8 · **Scherma** 5/7/12% · **Incoraggiare** 1,25/1,5 · **Giocoliere** 1,4/1,6 (il cambio d'arma costa sempre 1 stamina in più) |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

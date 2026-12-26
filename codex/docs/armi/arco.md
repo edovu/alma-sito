@@ -245,6 +245,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 2) | **Arco** 1,2 / 1,5 / 1,9: **25%** di schivare (**+15%** dopo un critico), il colpo dopo una schivata **+0,4** |
 | 0.12.1 | **Arco**: x1,5 / 1,7 / 2 (era 1,2 / 1,5 / 1,7) |
 | 0.12 | Nuovi cicli d'attacco per **Corno**, **Lancia**, **Spada Lunga**, **Falcione**, **Lama caricata**, **Lancia-fucile**, **Balestra pesante**, **Arco** e **Tonfa** |
 | 0.10.4 | **Arco**: il danno a soglia sale fino a x2,5 quando il mostro è quasi morto (prima x2,25); a vita piena resta x1,15 |

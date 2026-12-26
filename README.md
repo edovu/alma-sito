@@ -41,6 +41,8 @@ Dalla 0.12.7 del bot basta lo script del bot, che aggiorna anche il sito (`git p
 ~/Desktop/alma-bot/deploy/aggiorna.sh
 ```
 
+Dalla 0.13 si può aggiornare anche **da Discord**: `/aggiorna` (solo il proprietario) chiede conferma, spegne il bot e lascia la richiesta in `alma-dati/aggiorna.richiesta`; sul Pi l'unità `alma-aggiorna.path` lancia `deploy/aggiorna_da_discord.sh`, che esegue `deploy/aggiorna.sh` (sito compreso) e riaccende il bot. L'esito arriva nel canale dei log. Le unità si installano dal README del bot.
+
 Solo il sito, a mano:
 
 ```bash

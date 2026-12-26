@@ -244,6 +244,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 3) | **Carica su** x1,2 (cariche di Spadone e Martello, trasformazione di Lama caricata e Spadascia) |
+| 0.13 (parte 2) | **Lama caricata** 1,2 / 1,4, scarica 2,8; col critico si trasforma: **1,3 / 1,5 / 3** |
+| 0.13 | **Mutazione** (2 livelli): **+0,1/0,2** ai colpi dell'arma trasformata e **+0,1/0,15** al colpo che la trasforma (Lama caricata, Spadascia) |
 | 0.12.1 | **Lama caricata**: x1,4 (era 1,3), scarica x2,8 (era 2,6) |
 | 0.12 | Nuovi cicli d'attacco per **Corno**, **Lancia**, **Spada Lunga**, **Falcione**, **Lama caricata**, **Lancia-fucile**, **Balestra pesante**, **Arco** e **Tonfa** |
 | 0.10.4 | **Armi da taglio** (Spadone, Spada e scudo, Doppie lame, Lancia, Spada lunga, Lama caricata, Spadascia, Lancia-fucile, Tonfa): ogni attacco ha il 10% di recidere una parte del mostro. Allo scalco tutti quelli che l'hanno colpito ricevono 2 materiali in più, estratti con le normali regole del bottino |

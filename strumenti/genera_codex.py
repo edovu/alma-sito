@@ -24,7 +24,7 @@ def sheet(name):
 
 
 def slug(s):
-    s = unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode()
+    s = unicodedata.normalize("NFKD", str(s).replace(" +", " plus")).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
@@ -327,7 +327,7 @@ s = ["# Spedizioni", "",
      "## Box di gilda", "",
      "Si aprono con `/apri box` o con il bottone 🎁 **Box di gilda** della Bacheca. Ogni box dà **2 ticket mostri** del suo gruppo (il leggendario **3**), "
      "**2 oggetti comuni e 1 non comune** a caso tra quelli delle spedizioni dove si trova (dalla 0.12.1 solo dei luoghi che hai già sbloccato con il tuo livello), e a volte un [talismano casuale](../talismani/index.md#dai-box-di-gilda). "
-     "I box non si vendono.", "",
+     "Dal **livello 200** ogni box ha anche il **10%** di un [Ticket dungeon](../oggetti/ticket-dungeon.md) (vedi [Dungeon](../guida/07-dungeon.md)). I box non si vendono.", "",
      "Anche chi colpisce un mostro della caccia che viene ucciso (non dalle missioni) può trovare un box, in base al **proprio livello**: "
      "si tira per ogni box che il tuo Palico può già trovare, uno per uno. Il più alto sbloccato esce all'**1%**, quello prima al **2%**, gli altri al **3%**.", "",
      table(["Dal livello", "Box possibili dalla caccia"],
@@ -416,7 +416,7 @@ s = ["# Mostri", "",
      '??? info "Come crescono i mostri"',
      "    Dal **mostro 101** (cioè dal ciclo 2) i mostri hanno vita **×1,21** e difesa **×1,155**; dalla 0.11.1 la difesa di tutti i mostri della caccia è **−5%**. "
      "L'attacco cresce poco a poco lungo tutti i 1000 mostri, da +0% al mostro 1 fino a +15% al mostro 1000; l'esperienza scende poco a poco, fino a −70% al mostro 1000, "
-     "ma non cala mai da un mostro al successivo (dal mostro 819 resta ferma). Le tabelle comprendono già tutto.", "",
+     "ma non cala mai da un mostro al successivo (dal mostro 819 resta ferma). Salendo di ciclo, dal 1 al 10, la **vita** cresce fino a **+45%** e la **difesa** cala fino a **−25%**, e i pezzi dei drop calano fino a **−10%**.", "",
      "    Il **livello consigliato** conta anche per l'[esperienza](../profilo/index.md#esperienza-e-livelli). "
      "La [Mensa e l'Elezione](../villaggio/index.md#mensa-ed-elezione) del Villaggio fanno salire o scendere la caccia di un ciclo.", "",
      "## Elenco dei mostri", "",
@@ -1335,6 +1335,13 @@ s = ["# Talismani", "",
            [("sotto il 120", "—", "—"), ("120-200", "5%", "Raro"), ("201-300", "5%", "Epico"), ("oltre il 300", "5%", "Leggendario")]),
      "",
      "*Per ora nessun box dà talismani Comuni.*", "",
+     "### Dal Dungeon", "",
+     "Completato un [dungeon](../guida/07-dungeon.md), ogni partecipante riceve **5 talismani**: comuni fino al ciclo 2, rari ai cicli 3-4, epici ai 5-6, leggendari dal 7.", "",
+     "### Al Calderone", "",
+     "Nel [Calderone](../villaggio/calderone.md) del villaggio:", "",
+     "- **Ricicla**: 3 talismani diventano 1 talismano nuovo della rarità più bassa dei tre, con abilità diverse; **10%** di salire di una rarità.",
+     "- **Fondi**: 2 talismani della **stessa rarità** con **2 abilità** ciascuno diventano uno solo, con un'abilità a caso di ognuno e gli slot del migliore. "
+     "**20%** di perdere uno slot e **20%** che un'abilità perda un livello. Costa zenny e 2 materiali rari a caso.", "",
      "### Abilità che possono uscire", "",
      "Solo le abilità che hanno una gemma di fascia base, media o alta. "
      "Ogni abilità ha un peso in base alla fascia della sua gemma: **base 3, media 2, alta 1** (un'abilità di fascia base esce tre volte più spesso di una di fascia alta). "
@@ -1471,6 +1478,8 @@ def tipo_ogg(i):
         return "ticket mostri"
     if i == 1430:
         return "ticket esperienza"
+    if i == 1431:
+        return "ticket dungeon"
     if 1601 <= i <= 1699:
         return "gemma del gatto"
     return "consumabile"
@@ -1632,6 +1641,16 @@ def pagina_oggetto(o):
 
 for o in VISIBILI:
     pagina_oggetto(o)
+if 1431 in OSLUG:   # 0.13: Ticket dungeon
+    write(f"oggetti/{OSLUG[1431]}.md", "\n".join([
+        f"# {ogg_nome.get(1431, 'Ticket dungeon')}", "", "Ticket per entrare in un [dungeon](../guida/07-dungeon.md).", "",
+        "## Dove si ottiene", "",
+        "- Nei [Box di gilda](../spedizioni/index.md#box-di-gilda): **10%** a box, se chi lo apre è almeno al **livello 200**.",
+        "- Nelle [spedizioni](../spedizioni/index.md) del Palico nei luoghi dal **livello 200**: **5%**.", "",
+        "## A cosa serve", "",
+        "- Con **/dungeon** chi propone il dungeon paga un ticket, e **Partecipa** costa un ticket a ogni altro cacciatore (fino a 8).",
+        "- Se il dungeon non parte entro **30 minuti** i ticket tornano; se un mostro scappa, il dungeon fallisce e i ticket non tornano.", "",
+        "---", "", "[Tutti gli oggetti](index.md) · [Dungeon](../guida/07-dungeon.md)"]))
 
 # --- una pagina per gemma
 SUCC = collections.defaultdict(list)
@@ -1783,10 +1802,11 @@ write("oggetti/gemme.md", "\n".join(["# Gemme", "",
                                          for c in sorted(set(MG_CLASSE.values()))])]))
 
 # --- mercato
-LIVP = [1, 50, 100, 150, 200, 250, 300, 350, 400, 450, 500]
+LIVP = [1, 100, 250, 500]   # i livelli dei prezzi del bot (colonne L1 … L500 del foglio market)
+_LCOL = [1, 50, 100, 150, 200, 250, 300, 350, 400, 450, 500]
 righe = []
 for r in CONSUMABILI:
-    righe.append((olink(r[0], "../oggetti/", r[1]), "consumabile", r[2], f"{num(r[8])} zenny" if r[8] is not None else "5.000 × (8 × ciclo − 5)", r[5], r[6]))
+    righe.append((olink(r[0], "../oggetti/", r[1]), "consumabile", r[2], f"{num(r[8])} zenny" if r[8] is not None else "5.000 × (8 × ciclo − 5)", r[5], r[6] or "senza limite"))
 for r in GIOI_MKT.values():
     righe.append((olink(r[0], "../oggetti/", r[1]), "gioiello", r[2], f"{num(r[8])} zenny", r[5], r[6] or "senza limite"))
 for r in TICK_MKT.values():
@@ -1801,16 +1821,16 @@ s = ["# Mercato", "",
      table(["Oggetto", "Tipo", "Effetto", "Prezzo base", "Dal livello", "Al giorno"], righe), "",
      "### Consumabili", "",
      "Il prezzo dei consumabili **cresce con il tuo livello** (la Palla pittura invece con il ciclo della caccia: 15.000 al ciclo 1, 55.000 al 2, 95.000 al 3…). "
-     "Valgono solo per chi li usa e solo sul mostro in corso; non si rivendono.", "",
+     "Valgono solo per chi li usa e solo sul mostro in corso; non si rivendono e si comprano **senza limite al giorno**. Gli effetti che crescono col livello contano i livelli a centinaia: per esempio un Seme potenza al livello 250 dà attacco +7% per 9 attacchi.", "",
      selettore("prezzo", "Prezzi al livello", [(l, f"{l}") for l in LIVP])]
 for k, l in enumerate(LIVP):
     s.append(blocco("prezzo", l, f"Livello {l}", table(["Consumabile", f"Prezzo al livello {l}"],
-                                                       [(r[1], num(r[8 + k]) + " zenny") for r in CONSUMABILI if r[8] is not None])))
+                                                       [(r[1], num(r[8 + _LCOL.index(l)]) + " zenny") for r in CONSUMABILI if r[8] is not None])))
 s += ["### Gioielli", "",
       "Prezzo fisso, uguale a ogni livello, **senza limite al giorno** (dalla 0.11.8; prima 15 per tipo), con i bottoni da 1, 5 e 10. Comprati, vanno tra i materiali. "
       "Si trovano anche nelle spedizioni e nelle consegne di [Fattoria e Miniera](../villaggio/index.md#consegne-di-miniera-fattoria-e-calderone).", "",
       "### Ticket mostri", "",
-      "Prezzo fisso, al massimo **2 al giorno per tipo** e solo se ne hai **meno di 5**. Si posta una missione su un mostro a scelta del gruppo, fino al record della Gilda.", "",
+      "Prezzo fisso, al massimo **5 al giorno per tipo** e solo se ne hai **meno di 5**. Si posta una missione su un mostro a scelta del gruppo, fino al record della Gilda.", "",
       "### Ticket esperienza", "",
       "**Tre al giorno**, a **100.000 zenny** l'uno, solo fino a **metà del livello del giocatore più alto** del server: ognuno dà subito **+25.000 esperienza**, senza i limiti dell'esperienza dei mostri (dalla 0.11.6).", "",
       "## Vendere", "",
@@ -1838,7 +1858,7 @@ EFFETTI_EDIFICI = {  # dal codice del bot 0.10.8
     "Balista": "Livelli da 1 a **5** (dalla 0.12, al posto delle Barriere). Durante un raid colpisce **da sola** il mostro appena compare e poi **ogni 30 minuti**: **4 colpi** (minuti 0, 30, 60 e 90) da **3 × 2^livello** danni: 6, 12, 24, 48, 96 (dalla 0.12.2; nella 0.12 livello × 2^livello ogni ora). I livelli 4 e 5 chiedono anche una gemma rara di mostro.",
     "Miniera": "Consegna ogni **11 mostri meno il suo livello** uccisi dalla Gilda (10 al livello 1, **ogni mostro** al livello 10): a ogni cacciatore registrato (anche se non è presente) **3 minerali o oggetti gacha diversi** a caso tra quelli sbloccati dal suo livello, da **L+3 a L+4** pezzi ciascuno, con L il livello della Miniera (livello 1: 4-5, livello 3: 6-7), più **1-2 gioielli** (vedi sotto). Al livello 0 non consegna niente.",
     "Fattoria": "Consegna ogni **11 mostri meno il suo livello** uccisi dalla Gilda (10 al livello 1, **ogni mostro** al livello 10): a ogni cacciatore registrato (anche se non è presente) **3 oggetti diversi** tra piante, semi e insetti a caso tra quelli sbloccati dal suo livello, da **L+3 a L+4** pezzi ciascuno, con L il livello della Fattoria (livello 1: 4-5, livello 3: 6-7), più **1-2 gioielli** (vedi sotto). Al livello 0 non consegna niente.",
-    "Calderone": "Livelli da 1 a **5**. Ogni **15 mostri meno il suo livello** uccisi dalla Gilda (14 al livello 1, 10 al livello 5) consegna a ogni cacciatore **1 materiale di mostro** a caso per livello del Calderone (×1-2 ciascuno; comune 60%, non comune 30%, raro 10%), dei mostri 1-20 al livello 1, 1-40 al 2 e così via. Permette anche di **scambiare materiali**: vedi [Calderone](#scambiare-materiali-al-calderone).",
+    "Calderone": "Livelli da 1 a **5**. Ogni **15 mostri meno il suo livello** uccisi dalla Gilda (14 al livello 1, 10 al livello 5) consegna a ogni cacciatore **1 materiale di mostro** a caso per livello del Calderone (×1-2 ciascuno; comune 60%, non comune 30%, raro 10%), dei mostri 1-20 al livello 1, 1-40 al 2 e così via. Permette anche di **scambiare materiali** (vedi [Calderone](#scambiare-materiali-al-calderone)) e di **riciclare** e **fondere** i [talismani](../talismani/index.md#al-calderone).",
     "Esca": "Non ha livelli: si costruiscono **esche**, fino a **10 pronte**. Se un raid non viene respinto, il mostro si avventa su un'esca: l'attacco è parato del tutto e l'esca viene distrutta.",
 }
 req = collections.defaultdict(lambda: collections.defaultdict(list))
@@ -2132,11 +2152,12 @@ write("guida/index.md", "\n".join(x for x in [
     "| [Giocatori](../profilo/index.md) | statistiche per livello, sblocchi, esperienza e profilo |",
     riga_guida("03-stati-e-danni.md", "il calcolo dei danni, gli stati del mostro, le parti rotte, il contrattacco"),
     riga_guida("06-gruppi-di-caccia.md", "Gruppi di Caccia, Punti Gilda, Taverna, Guild War e Festival Rosso / Blu"),
+    riga_guida("07-dungeon.md", "Dungeon: ticket, lista d'attesa, piani, sacco e talismani"),
     "| [Spedizioni](../spedizioni/index.md) | il Palico, i luoghi e cosa si trova |",
     "| [Villaggio](../villaggio/index.md) | gli edifici della Gilda, la Balista e i raid |",
     "| [Mercato](../mercato/index.md) | cosa si compra e cosa si vende |",
     "| [Achievement](../achievement/index.md) | obiettivi, titoli e trofei |",
-    *[riga_guida(f, "") for f in guida if f not in ("01-come-si-gioca.md", "02-comandi.md", "03-stati-e-danni.md", "04-novita.md", "05-domande-frequenti.md", "06-gruppi-di-caccia.md")],
+    *[riga_guida(f, "") for f in guida if f not in ("01-come-si-gioca.md", "02-comandi.md", "03-stati-e-danni.md", "04-novita.md", "05-domande-frequenti.md", "06-gruppi-di-caccia.md", "07-dungeon.md")],
     riga_guida("05-domande-frequenti.md", "risposte brevi ai dubbi più comuni"),
     "| [Glossario](../glossario/index.md) | i termini del gioco |",
     riga_guida("04-novita.md", "cosa è cambiato nelle ultime versioni"),
@@ -2507,17 +2528,22 @@ def _patch_notes():
     if r.returncode:
         return None
     out = []
-    for v in sorted((f[:-3] for f in r.stdout.split() if f.endswith(".md")), key=_vkey):
+    # note scritte qui prima che il bot le abbia (es. la 0.13 prima del commit): strumenti/novita/<versione>.md
+    loc = os.path.join(os.path.dirname(OUT), "strumenti", "novita")
+    bot = {f[:-3] for f in r.stdout.split() if f.endswith(".md")}
+    extra = {f[:-3] for f in os.listdir(loc) if f.endswith(".md")} - bot if os.path.isdir(loc) else set()
+    for v in sorted(bot | extra, key=_vkey):
         if _vkey(v) <= [0, 10, 0]:
             continue
-        t = subprocess.run(["git", "-C", repo, "show", f"{ref}:patch_notes/{v}.md"], capture_output=True, text=True).stdout
+        t = (open(os.path.join(loc, v + ".md"), encoding="utf-8").read() if v in extra else
+             subprocess.run(["git", "-C", repo, "show", f"{ref}:patch_notes/{v}.md"], capture_output=True, text=True).stdout)
         sez = ""
         for l in t.splitlines():
             x = l.strip()
             if m := re.match(r"__(.+?)__$", x) or re.match(r"\*\* *(.+?) *\*\*$", x):
                 sez = m.group(1).strip()
             elif x.startswith("* "):
-                out.append((v.replace("-2", " (parte 2)"), _vkey(v), sez, x[2:].strip()))
+                out.append((re.sub(r"-(\d+)$", r" (parte \1)", v), _vkey(v), sez, x[2:].strip()))
     return out
 
 

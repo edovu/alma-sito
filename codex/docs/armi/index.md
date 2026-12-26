@@ -66,6 +66,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 | Armi dal grado 1 al grado 8: dal **10%** all'**80%** di materiali in più (non Osso, Ferro e Brutale) |
+| 0.13 | Armature T5: **+25%** di materiali; nel passaggio T4 → T5 non cambia più l'abilità secondaria |
+| 0.13 | Gemme II **+20%** e gemme III **+50%** di materiali |
 | 0.12.6 | Armi **Status**: danno +**5%** a tutti i livelli |
 | 0.12 | Stamina **3**, +1 ai livelli **31, 61, 91** (massimo **6**): vita dei mostri ricalcolata |
 | 0.11.7 | Nuovi gradi **VII** e **VIII** per ogni ramo e classe |

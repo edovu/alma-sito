@@ -38,6 +38,17 @@ Ogni Box di gilda (tutti: bronzo, argento, oro, platino, diamante e leggendario)
 
 *Per ora nessun box dà talismani Comuni.*
 
+### Dal Dungeon
+
+Completato un [dungeon](../guida/07-dungeon.md), ogni partecipante riceve **5 talismani**: comuni fino al ciclo 2, rari ai cicli 3-4, epici ai 5-6, leggendari dal 7.
+
+### Al Calderone
+
+Nel [Calderone](../villaggio/calderone.md) del villaggio:
+
+- **Ricicla**: 3 talismani diventano 1 talismano nuovo della rarità più bassa dei tre, con abilità diverse; **10%** di salire di una rarità.
+- **Fondi**: 2 talismani della **stessa rarità** con **2 abilità** ciascuno diventano uno solo, con un'abilità a caso di ognuno e gli slot del migliore. **20%** di perdere uno slot e **20%** che un'abilità perda un livello. Costa zenny e 2 materiali rari a caso.
+
 ### Abilità che possono uscire
 
 Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità ha un peso in base alla fascia della sua gemma: **base 3, media 2, alta 1** (un'abilità di fascia base esce tre volte più spesso di una di fascia alta). Le essenze non escono mai; le abilità combinate (che hanno una gemma) solo sui talismani Leggendari.

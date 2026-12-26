@@ -130,6 +130,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 3) | **Compensazione** x1,8 · **Scherma** 5/7/12% · **Incoraggiare** 1,25/1,5 · **Giocoliere** 1,4/1,6 (il cambio d'arma costa sempre 1 stamina in più) |
 | 0.11.2 | **Scherma**: +3 / 5 / 10% del danno finale (prima 5 / 8 / 15%) |
 | 0.10.10 | **Scherma**: +3/5/10% del danno finale (era 5/10/20%) |
 

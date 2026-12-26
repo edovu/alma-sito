@@ -245,6 +245,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 2) | **Spada e scudo** 1,2 / 1,4 / 1,4 |
+| 0.13 (parte 2) | Spada e scudo: l'olio sulla lama ("olio sonno") ha la sua riga, separata dallo stato vero ("sonno") |
 | 0.12.1 | **Spada e scudo**: x1,2 / 1,2 / 1,4 (era 1,2 / 1,5 / 1,7), critico x1,45 (era 1,5) |
 | 0.11.4 | **Spada e Scudo**: colpi ×1,2 / 1,5 / 1,7 (prima 1,3 / 1,6 / 1,8) |
 | 0.10.4 | **Armi da taglio** (Spadone, Spada e scudo, Doppie lame, Lancia, Spada lunga, Lama caricata, Spadascia, Lancia-fucile, Tonfa): ogni attacco ha il 10% di recidere una parte del mostro. Allo scalco tutti quelli che l'hanno colpito ricevono 2 materiali in più, estratti con le normali regole del bottino |

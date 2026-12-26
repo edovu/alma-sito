@@ -92,6 +92,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 4) | **Deviljho** Recupero +1/+2 · **Lagiacrus** Stamina su +1/+2 · **Tigrex** Guardia +1/+2 · **Zinogre** Incessante +1/+2 · **Seregios** Status su +1/+2 · **Valstrax** Lupo solitario +1/+2 · **Glavenus** Attacco perforante +1/+2 · **Rajang** Furia 2/3 · **Alatreon** limite abilità +1/+2 |
+| 0.13 (parte 3) | **Incessante** affinità 10/15/20 · **Evasione potente** 10/15% · **Attacco perforante** +0,1 a livello |
 | 0.12.1 | **Attacco perforante**: solo sui colpi che ignorano la difesa (**Lancia** e armi **Tuono**) |
 | 0.11.3 | **Attacco perforante**: solo sulla difesa ridotta dalla propria arma |
 | 0.10.9 | Nei tier alti alcune abilità si evolvono in un'abilità composta: **Occhio critico** e **Bonus critico** diventano **Lampo**, **Attacco su** diventa **Furia**, **Vita su** e **Difesa su** diventano **Fortezza**, **Attacco perforante** e **Indebolito** diventano **Oscurità** |

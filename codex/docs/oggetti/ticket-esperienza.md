@@ -30,6 +30,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.13 (parte 5) | Niente più limite di acquisti al giorno (tranne il **Ticket esperienza**) |
 | 0.11.8 | **Ticket esperienza**: non più 25.000 esperienza, ma quella per salire dal livello massimo per usarlo (metà del giocatore più alto) al successivo: ogni ticket vale **almeno 1 livello** |
 | 0.11.6 | **Ticket esperienza**: **3 al giorno**, **100.000** zenny l'uno, **+25.000** esperienza. Si può usare fino a **metà del livello** del giocatore più alto del server |
 | 0.11 | **Ticket esperienza** al Market |
