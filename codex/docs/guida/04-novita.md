@@ -2,6 +2,29 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.13a
+
+### Armi
+
+- L'attacco dei rami elementali (Status, Tuono, Marea, Fiamma, Gelo, Drago, Antico) è più basso: il massimo ora è **5,66** (Fiamma VIII, era 10,7)
+- La riduzione cresce col grado: il grado I resta vicino ai rami Osso, Ferro e Brutale, che non cambiano. I rapporti tra i rami restano gli stessi
+
+### Caccia
+
+- Dopo un attacco non arriva più il messaggio privato: i dettagli dei tuoi attacchi sono nel nuovo bottone **Registro** del mostro, solo per te e dal più recente
+
+### Dungeon e Guild War
+
+- Nuovo canale per i **dungeon** e la **Guild War**, con la sua bacheca: **Set**, **Spedizione** e **Dungeon**
+- I mostri dei dungeon sono più forti: **+10%** di vita, difesa e attacco già al primo piano, **+50%** al quinto (era +0% e +40%)
+- I dungeon si aprono solo lì, dal bottone **Dungeon** (scegli il ciclo) o con /dungeon
+- La classifica finale della Guild War arriva in quel canale
+
+### Comodità
+
+- **Profilo** su due pagine: la prima con livello, combattimento e statistiche, la seconda (**Equipaggiamento**) con armi, armature, gemme e abilità
+- Fabbro: le gemme **I** e **II** si creano o migliorano **fino a 5 alla volta**
+
 ## Versione 0.13 (parte 5)
 
 ### Dungeon

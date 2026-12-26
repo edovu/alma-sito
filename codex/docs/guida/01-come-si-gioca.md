@@ -5,10 +5,11 @@ Ogni cacciatore sale di livello, crea armi e armature, manda il suo Palico in sp
 
 ## La Bacheca della Gilda
 
-Ci sono due bacheche fisse, con bottoni che aprono gli stessi menu dei [comandi](02-comandi.md):
+Ci sono tre bacheche fisse, con bottoni che aprono gli stessi menu dei [comandi](02-comandi.md):
 
 - nel canale della caccia, la **Bacheca della Gilda**: 🧰 **Set**, **Spedizione**, **Posta una missione** e 🎁 **Box di gilda**, le cose che servono durante la caccia;
-- nel canale **alma-village**: **Fabbro**, **Market**, **Spedizione**, 🎁 **Box di gilda**, 📋 **Codice build**, 🧰 **Set**, **Villaggio**, **Profilo**, **Miaosmith** (l'equipaggiamento del Palico, vedi [Spedizioni](../spedizioni/index.md#miaosmith)), **Gruppo** (i [Gruppi di Caccia](06-gruppi-di-caccia.md)) e **Manichino**. Lì ci sono anche i **raid** e una copia della Cassetta delle lettere; il canale non viene mai ripulito.
+- nel canale **alma-village**: **Fabbro**, **Market**, **Spedizione**, 🎁 **Box di gilda**, 📋 **Codice build**, 🧰 **Set**, **Villaggio**, **Profilo**, **Miaosmith** (l'equipaggiamento del Palico, vedi [Spedizioni](../spedizioni/index.md#miaosmith)), **Gruppo** (i [Gruppi di Caccia](06-gruppi-di-caccia.md)) e **Manichino**.
+- nel canale dei **dungeon e della Guild War**: 🧰 **Set**, **Spedizione** e **Dungeon** (scegli il ciclo e apri la lista d'attesa di un [dungeon](07-dungeon.md)); lì arriva anche la classifica finale della Guild War. Lì ci sono anche i **raid** e una copia della Cassetta delle lettere; il canale non viene mai ripulito.
 
 - **Codice build**: incolla il codice **FG1** di una build fatta nella [Forgia di Gemma](/forgia/) (o usa `/build`). Per ogni pezzo Alma te lo fa indossare se lo hai; se no lo **migliora** dall'oggetto precedente che possiedi o lo **crea** al Fabbro se è un oggetto base (gemme comprese). I talismani casuali devono essere già tuoi. Se anche una sola cosa non si può avere, **non cambia niente**. Un pezzo vuoto nel codice lascia quello che indossi; il livello del codice non conta.
 - **Set**: salva l'equipaggiamento che indossi in uno di **10 set** e richiamalo quando vuoi (anche con `/set`). Caricando un set, un pezzo che non hai più resta quello che indossi.
@@ -22,11 +23,12 @@ Le risposte del bot sono visibili **solo a te** e si cancellano da sole: dopo **
 ## La caccia
 
 - I mostri compaiono **uno alla volta**, in ordine dal [mostro](../mostri/index.md) 1 al 100. Dopo il 100 parte il **ciclo** successivo, con mostri più forti, fino al ciclo 10 (che poi si ripete). Il messaggio della caccia ha come titolo il nome del mostro e sotto, in corsivo, *Ciclo X · Mostro N*.
-- Sotto al mostro ci sono quattro bottoni:
+- Sotto al mostro ci sono cinque bottoni:
     - **Attacca**: un clic è un attacco.
     - **Oggetti**: usa i [consumabili](../mercato/index.md#consumabili) comprati al Market, anche prima del primo colpo.
 - Sotto gli stati del mostro compaiono anche i **Buff** di squadra del Corno da caccia (per esempio *Buff: Atk +20% · Aff +20%*).
     - **Segnala**: tagga il ruolo della caccia, una volta per mostro.
+    - **Registro**: i dettagli dei tuoi attacchi su quel mostro (gli ultimi 30, dal più recente), visibili solo a te. Dopo un attacco non arriva un messaggio privato: i dettagli sono qui.
     - **Ricerca**: si attiva quando il mostro muore, **solo per chi non l'ha attaccato**. Dà l'esperienza dell'uccisione più quella di 2 colpi di stamina, zenny e qualche materiale, una volta per mostro.
 
 ### Stamina e vita

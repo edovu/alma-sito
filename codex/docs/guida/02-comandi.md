@@ -9,7 +9,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 
 | Comando | A cosa serve |
 |---|---|
-| `/profilo [utente]` | Il tuo profilo (o quello di un altro cacciatore): livello, esperienza, zenny, statistiche, equipaggiamento con le gemme e abilità attive. Dal bottone **Gestisci equipaggiamento** cambi cosa indossi. | Al massimo **16 abilità** e **4 essenze** sono attive insieme: se ne hai di più restano attive quelle di livello più alto (a parità, quella che viene prima nell'elenco) e le altre compaiono sotto **💤 Spente**. Se cambi armatura, gemme o talismano durante una caccia, abilità e difesa nuove valgono dal colpo dopo; vita e stamina massime restano quelle di inizio caccia.
+| `/profilo [utente]` | Il tuo profilo (o quello di un altro cacciatore) su due pagine: la prima con livello, esperienza, zenny, combattimento e statistiche; il bottone **Equipaggiamento** apre la seconda, con quello che indossi, le gemme e le abilità attive e spente. Dal bottone **Gestisci equipaggiamento** cambi cosa indossi. | Al massimo **16 abilità** e **4 essenze** sono attive insieme: se ne hai di più restano attive quelle di livello più alto (a parità, quella che viene prima nell'elenco) e le altre compaiono sotto **💤 Spente**. Se cambi armatura, gemme o talismano durante una caccia, abilità e difesa nuove valgono dal colpo dopo; vita e stamina massime restano quelle di inizio caccia.
 | `/equip [Armatura o Arma]` | Equipaggia o togli arma, pezzi d'armatura, talismano e gemme, con le differenze rispetto a quello che indossi. Se togli un pezzo, le sue gemme tornano nell'inventario. |
 | `/amuleto` | Apre l'equipaggiamento direttamente sul talismano. |
 | `/incastona tipo` | Incastona una gemma nel talismano (`Charm`) o in un pezzo d'armatura (`Armatura`). Nell'arma si incastona dal menu `/equip` → Gemme. |
@@ -21,7 +21,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 
 | Comando | A cosa serve |
 |---|---|
-| `/fabbro [tipo]` | Crea [armi](../armi/index.md), [armature](../armature/index.md), [gemme](../gemme/index.md) e [talismani](../talismani/index.md) con materiali e zenny. La scheda mostra statistiche, requisiti (✅/❌) e quante copie possiedi; **Crea** è attivo solo se hai tutto. Appena creato l'oggetto compare **Equipaggia** o **Incastona**. |
+| `/fabbro [tipo]` | Crea [armi](../armi/index.md), [armature](../armature/index.md), [gemme](../gemme/index.md) e [talismani](../talismani/index.md) con materiali e zenny. La scheda mostra statistiche, requisiti (✅/❌) e quante copie possiedi; **Crea** è attivo solo se hai tutto. Le gemme I e II si creano o migliorano **fino a 5 alla volta** (tendina *Quante?*). Appena creato l'oggetto compare **Equipaggia** o **Incastona**. |
 | `/migliora [tipo]` | Potenzia un oggetto che possiedi alla versione successiva (le armi possono avere più rami). Costa materiali e zenny; le gemme incastonate restano. |
 | `/inventario [cerca]` | I tuoi materiali, con ricerca per nome del materiale o del mostro. |
 | `/cassa` | Le armi e le armature che possiedi. |
@@ -35,7 +35,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 | `/missione ticket [mostro] [ciclo]` | Anche dal bottone 🎟️ **Posta una missione** della Bacheca. Usa un ticket mostri per postare una missione su un mostro del suo grado (**mostro** = il numero del mostro), accanto alla caccia normale (vedi [Le missioni](01-come-si-gioca.md#le-missioni)). |
 | `/avvisa azione [mostro]` | Ricevi un ping quando compare il mostro che scegli. Azioni: `Aggiungi`, `Rimuovi`, `Lista`. |
 | `/dummy` | Il **Manichino**: allenamento con lo stesso calcolo dei danni della caccia, ma senza esperienza, zenny, materiali né statistiche. Puoi impostare difesa, vita, minuti alla fuga e stati (Paralisi, Sonno, Fiala Fatica, KO, Buff del Corno). Mostra ultimo colpo, numero di colpi, danno totale e medio. |
-| `/dungeon` | Propone un [dungeon](07-dungeon.md): scegli il ciclo e si apre la lista d'attesa nel canale della caccia (un [Ticket dungeon](../oggetti/ticket-dungeon.md) a testa, fino a 8). |
+| `/dungeon` | Propone un [dungeon](07-dungeon.md): scegli il ciclo e si apre la lista d'attesa (un [Ticket dungeon](../oggetti/ticket-dungeon.md) a testa, fino a 8). Si usa solo nel canale dei dungeon, dove c'è anche il bottone **Dungeon** della bacheca. |
 | `/record` | Il mostro più avanti (ciclo e numero) mai raggiunto dalla Gilda. |
 
 ## Spedizioni

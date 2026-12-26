@@ -11,15 +11,15 @@ Per entrare serve un [Ticket dungeon](../oggetti/ticket-dungeon.md). Si trova:
 
 ## Come si parte
 
-- Con **/dungeon** scegli il **ciclo**: al massimo quello in cui la Gilda ha già raggiunto il **mostro 100**.
-- Nel canale della caccia si apre una **lista d'attesa**. Chi propone il dungeon paga un ticket; **Partecipa** costa un ticket a ognuno, fino a **8** giocatori.
+- Con **/dungeon** o il bottone **Dungeon** scegli il **ciclo**: al massimo quello in cui la Gilda ha già raggiunto il **mostro 100**.
+- Nel canale dei **dungeon e della Guild War** (anche dal bottone **Dungeon** della sua bacheca) si apre una **lista d'attesa**. Chi propone il dungeon paga un ticket; **Partecipa** costa un ticket a ognuno, fino a **8** giocatori.
 - Solo chi l'ha proposto avvia con **Esplora dungeon**. All'avvio la lista sparisce e non entra più nessuno.
 - Se dopo **30 minuti** il dungeon non è partito, la lista si chiude e i ticket tornano a tutti.
 
 ## I mostri
 
 - **5 mostri** a caso, uno dopo l'altro, con vita, difesa e attacco del **mostro 100** del ciclo scelto.
-- A ogni piano vita, difesa e attacco salgono del **10%**; al 5° piano sono a **+40%**.
+- Vita, difesa e attacco sono già a **+10%** al primo piano e salgono del 10% a ogni piano: **+50%** al 5°.
 - Ogni mostro ha **15 minuti**: se scappa, il dungeon **fallisce** (niente talismani e i ticket non tornano).
 - Combattono, e usano gli oggetti, **solo i partecipanti**; gli altri ricevono un avviso.
 - Ogni mostro sconfitto dà a chi l'ha colpito l'**esperienza** dell'uccisione del mostro 100 del ciclo **×0,8** e i suoi **materiali** del ciclo **×0,5**.
@@ -27,7 +27,7 @@ Per entrare serve un [Ticket dungeon](../oggetti/ticket-dungeon.md). Si trova:
 ## Tra un piano e l'altro
 
 - **15%** di trovare un **sacco**: lo apre una volta ogni partecipante, finché il dungeon è in corso. Contiene **3 consumabili del Market** diversi (1-2 l'uno) tra quelli del tuo livello, tranne il Ticket esperienza, e gli **zenny** di un mostro 100 del ciclo.
-- **10%** di un **mostro piccolo** in più (uno dei mostri 1-20), forte come il primo piano: dà esperienza **×1,5** e materiali **×2**. Se scappa, il dungeon continua.
+- **10%** di un **mostro piccolo** in più (uno dei mostri 1-20), forte come il primo piano (+10%): dà esperienza **×1,5** e materiali **×2**. Se scappa, il dungeon continua.
 
 ## Premio finale
 
