@@ -760,7 +760,7 @@ const RECIPES={
   t1:{osso:1},t2:{cristallo:2},t3:{cristallo:2,zanna:1}
 };
 /* ===== versione della pagina: se sul server ce n'è una più nuova, chiede di aggiornare ===== */
-const FORGIA_VER='2026.12.26-2153-5478c3';
+const FORGIA_VER='2026.12.27-1310-5da029';
 (function(){
   const ok=!FORGIA_VER.startsWith('__')&&location.protocol.startsWith('http');
   document.addEventListener('DOMContentLoaded',()=>{const el=document.getElementById('verLbl');if(el)el.textContent=ok||!FORGIA_VER.startsWith('__')?'versione '+FORGIA_VER:''});
@@ -1455,6 +1455,8 @@ $('impGOk').onclick=()=>{const r=leggiGiocatore($('impTesto').value.trim());if(r
 $('iApplica').onclick=applicaGiocatore;
 $('iDimentica').onclick=()=>{GIOC=null;try{localStorage.removeItem(GK);localStorage.removeItem(CK)}catch(e){};mostraInventario();render();toast('Dati del cacciatore eliminati da questo browser')};
 /* ===== Scorte: obiettivi -> materiali -> dove farmarli ===== */
+/* lista di creazione per il bot: 'FC1.' + JSON {v:1,c:[["g<id>",quantità],...]} in base64url (alma/craftlist.py) */
+const listaCreazione=()=>'FC1.'+b64e(JSON.stringify({v:1,c:SC.gemme.filter(([id,n])=>find('gem',id)&&n>0).slice(0,30).map(([id,n])=>[id,Math.min(99,n)])}));
 const SCK='forgia-scorte';
 let SC=null;try{SC=JSON.parse(localStorage.getItem(SCK)||'null')}catch(e){SC=null}
 if(!SC||typeof SC!=='object')SC={};
@@ -1505,7 +1507,9 @@ function mostraScorte(){
     <div class="sc-box"><h3>Gemme da fare</h3>
       ${SC.gemme.map(([id,n],i)=>{const it=find('gem',id);return it?`<div class="sc-g"><span>${escHtml(it.name)}</span><input type="number" min="1" max="99" value="${n}" data-scg="${i}" aria-label="Quante ${escHtml(it.name)}"><button class="btn" type="button" data-scx="${i}" aria-label="Togli">✕</button></div>`:''}).join('')||'<p class="hint" style="margin:0 0 4px">Nessuna gemma: aggiungine una.</p>'}
       <div class="sc-g" style="grid-template-columns:minmax(0,1fr) auto"><select id="scGem" aria-label="Gemma da aggiungere">${gemOpts()}</select><button class="btn" type="button" id="scGemAdd">Aggiungi</button></div>
-      <p class="hint">Contano anche i gradi prima (per una III servono la I e la II), partendo da quelli che hai.</p></div>
+      <p class="hint">Contano anche i gradi prima (per una III servono la I e la II), partendo da quelli che hai.</p>
+      ${SC.gemme.length?`<button class="btn" type="button" id="scLista" style="margin-top:6px">Copia lista di creazione</button>
+      <p class="hint">Incollala nel bot (bottone <b>Codice build</b> in bacheca o <code>/build</code>): Alma crea tutte queste gemme, con i gradi prima, usando quelle che hai già nell'inventario. Prima ti mostra cosa spende.</p>`:''}</div>
     <div class="sc-box"><h3>Villaggio</h3>
       <table class="sc-v"><tbody>${Object.keys(ED).map(n=>{const mx=edMax(n),[da,a]=SC.vill[n]||[0,0];
         const opt=(v0,v1,sel)=>Array.from({length:v1-v0+1},(_,i)=>v0+i).map(v=>`<option value="${v}"${v===sel?' selected':''}>${v}</option>`).join('');
@@ -1550,6 +1554,7 @@ function mostraScorte(){
   c.querySelectorAll('[data-sc]').forEach(el=>el.onchange=()=>{SC[el.dataset.sc]=el.checked;ag()});
   c.querySelectorAll('[data-scg]').forEach(el=>el.onchange=()=>{SC.gemme[+el.dataset.scg][1]=Math.max(1,Math.min(99,Math.round(+el.value)||1));ag()});
   c.querySelectorAll('[data-scx]').forEach(el=>el.onclick=()=>{SC.gemme.splice(+el.dataset.scx,1);ag()});
+  if($('scLista'))$('scLista').onclick=()=>copia(listaCreazione(),'Lista di creazione copiata: incollala nel bot');
   $('scGemAdd').onclick=()=>{const id=$('scGem').value,e=SC.gemme.find(x=>x[0]===id);if(e)e[1]=Math.min(99,e[1]+1);else SC.gemme.push([id,1]);ag()};
   c.querySelectorAll('[data-scv]').forEach(el=>el.onchange=()=>{const n=el.dataset.scv,v=SC.vill[n]||[0,0];v[+el.dataset.i]=+el.value;if(v[1]<v[0])v[1]=v[0];SC.vill[n]=v;ag()});
   $('scQuota').onchange=e=>{SC.quota=+e.target.value;ag()};
