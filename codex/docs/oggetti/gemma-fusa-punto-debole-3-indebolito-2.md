@@ -5,7 +5,6 @@ Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Indebolito](../abili
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Spira Seregios.
 
 ## A cosa serve
 

@@ -41,16 +41,16 @@ Si parte da un grado I qualsiasi, per esempio **Tonfa Osso I**. Ogni ramo parte 
 
 *Base, materiali facili (mostri piccoli).*
 
-| Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
+| Arma | Attacco | Affinità | Critico | Slot arma | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
 | Tonfa Osso I | +10% | — | — | — | — | — | Giaprey: Scaglia ×2 | 40 | — |
 | Tonfa Osso II | +21% | — | — | — | — | — | Conga: Pelliccia ×4<br>Minerale di ferro ×3 | 715 | Tonfa Osso I |
 | Tonfa Osso III | +33% | — | — | — | — | — | Velociprey: Scaglia ×6<br>Minerale di ferro ×4 | 1.601 | Tonfa Osso II |
 | Tonfa Osso IV | +46% | — | — | — | — | — | Remobra: Pelle ×14<br>Cristallo terra ×9 | 2.648 | Tonfa Osso III |
 | Tonfa Osso V | +61% | — | — | — | — | — | Hornetaur: Carapace ×16<br>Cristallo terra ×10 | 3.818 | Tonfa Osso IV |
-| Tonfa Osso VI | +77% | — | — | — | — | — | Cephalos: Scaglia ×18<br>Cristallo terra ×11<br>Ticket sfida I ×1 | 5.091 | Tonfa Osso V |
-| Tonfa Osso VII | +95% | — | — | — | — | — | Cephalos: Scaglia ×23<br>Cristallo terra ×14 | 6.364 | Tonfa Osso VI |
-| Tonfa Osso VIII | +114% | — | — | — | — | — | Cephalos: Scaglia ×31<br>Cristallo terra ×19 | 7.637 | Tonfa Osso VII |
+| Tonfa Osso VI | +77% | — | — | 1 | — | — | Cephalos: Scaglia ×18<br>Cristallo terra ×11<br>Ticket sfida I ×1 | 5.091 | Tonfa Osso V |
+| Tonfa Osso VII | +95% | — | — | 1 | — | — | Cephalos: Scaglia ×23<br>Cristallo terra ×14 | 6.364 | Tonfa Osso VI |
+| Tonfa Osso VIII | +114% | — | — | 1 | — | — | Cephalos: Scaglia ×31<br>Cristallo terra ×19 | 7.637 | Tonfa Osso VII |
 
 </div>
 
@@ -60,16 +60,16 @@ Si parte da un grado I qualsiasi, per esempio **Tonfa Osso I**. Ogni ramo parte 
 
 *Materiali di fattoria: l'Osso +10% al grado I, fino a +15% all'VIII.*
 
-| Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
+| Arma | Attacco | Affinità | Critico | Slot arma | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
 | Tonfa Ferro I | +21% | — | — | — | — | — | Pianta da linfa ×10<br>Insetto ercole ×10<br>Cristallo terra ×5 | 6.096 | — |
 | Tonfa Ferro II | +34% | — | — | — | — | — | Dosbiscus ×14<br>Insetto ercole ×14<br>Minerale di machalite ×7 | 14.416 | Tonfa Ferro I |
 | Tonfa Ferro III | +48% | — | — | — | — | — | Dosbiscus ×21<br>Mosca corno ×21<br>Minerale di dragonite ×11 | 24.291 | Tonfa Ferro II |
 | Tonfa Ferro IV | +64% | — | — | — | — | — | Grancorno ×46<br>Scarabeo farfalla ×46<br>Minerale di dragonite ×23 | 35.361 | Tonfa Ferro III |
 | Tonfa Ferro V | +82% | — | — | — | — | — | Tarassaco prismatico ×52<br>Insetto drago ×52<br>Minerale di carbalite ×27 | 47.423 | Tonfa Ferro IV |
-| Tonfa Ferro VI | +101% | — | — | — | — | — | Erba lunare ×59<br>Insetto drago ×59<br>Ticket sfida II ×1 | 60.344 | Tonfa Ferro V |
-| Tonfa Ferro VII | +123% | — | — | — | — | — | Erba lunare ×77<br>Insetto drago ×77 | 73.265 | Tonfa Ferro VI |
-| Tonfa Ferro VIII | +146% | — | — | — | — | — | Erba lunare ×100<br>Insetto drago ×100 | 86.186 | Tonfa Ferro VII |
+| Tonfa Ferro VI | +101% | — | — | 1 | — | — | Erba lunare ×59<br>Insetto drago ×59<br>Ticket sfida II ×1 | 60.344 | Tonfa Ferro V |
+| Tonfa Ferro VII | +123% | — | — | 1 | — | — | Erba lunare ×77<br>Insetto drago ×77 | 73.265 | Tonfa Ferro VI |
+| Tonfa Ferro VIII | +146% | — | — | 1 | — | — | Erba lunare ×100<br>Insetto drago ×100 | 86.186 | Tonfa Ferro VII |
 
 </div>
 
@@ -79,16 +79,16 @@ Si parte da un grado I qualsiasi, per esempio **Tonfa Osso I**. Ogni ramo parte 
 
 *Mostri senza elemento: il Ferro +10% di attacco, affinità -20%.*
 
-| Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
+| Arma | Attacco | Affinità | Critico | Slot arma | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
 | Tonfa Brutale I | +33% | -20% | — | — | — | — | Barroth: Guscio ×8<br>Minerale di machalite ×5 | 15.445 | — |
 | Tonfa Brutale II | +47% | -20% | — | — | — | — | Tetsucabra: Pelle ×11<br>Minerale di dragonite ×7 | 34.932 | Tonfa Brutale I |
 | Tonfa Brutale III | +63% | -20% | — | — | — | — | Tigrex: Scaglia ×23<br>Minerale di meldspar ×14 | 57.891 | Tonfa Brutale II |
 | Tonfa Brutale IV | +81% | -20% | — | — | — | — | Nargacuga: Pelle ×63<br>Nargacuga: Zanna ×126<br>Minerale di fucium ×37 | 83.543 | Tonfa Brutale III |
 | Tonfa Brutale V | +100% | -20% | — | — | — | — | Diablos nera: Corno ×92<br>Diablos nera: Guscio ×184<br>Minerale di eltalite ×52 | 111.442 | Tonfa Brutale IV |
-| Tonfa Brutale VI | +121% | -20% | — | — | — | — | Monoblos bianco: Gemma ×38<br>Monoblos bianco: Corno ×125<br>Ticket sfida III ×1 | 141.294 | Tonfa Brutale V |
-| Tonfa Brutale VII | +145% | -20% | — | — | — | — | Monoblos bianco: Gemma ×50<br>Monoblos bianco: Corno ×163 | 171.146 | Tonfa Brutale VI |
-| Tonfa Brutale VIII | +171% | -20% | — | — | — | — | Monoblos bianco: Gemma ×65<br>Monoblos bianco: Corno ×211 | 200.998 | Tonfa Brutale VII |
+| Tonfa Brutale VI | +121% | -20% | — | 1 | — | — | Monoblos bianco: Gemma ×38<br>Monoblos bianco: Corno ×125<br>Ticket sfida III ×1 | 141.294 | Tonfa Brutale V |
+| Tonfa Brutale VII | +145% | -20% | — | 1 | — | — | Monoblos bianco: Gemma ×50<br>Monoblos bianco: Corno ×163 | 171.146 | Tonfa Brutale VI |
+| Tonfa Brutale VIII | +171% | -20% | — | 1 | — | — | Monoblos bianco: Gemma ×65<br>Monoblos bianco: Corno ×211 | 200.998 | Tonfa Brutale VII |
 
 </div>
 
@@ -98,16 +98,16 @@ Si parte da un grado I qualsiasi, per esempio **Tonfa Osso I**. Ogni ramo parte 
 
 *Elementale: ignora il 15% della difesa del mostro.*
 
-| Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
+| Arma | Attacco | Affinità | Critico | Slot arma | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
 | Tonfa Tuono I | +96% | — | — | — | — | 15% | Grande Insetto Tuono: Nucleo tonante ×15<br>Khezu: Pelle ×30<br>Kirin: Pelliccia ×30 | 30.722 | — |
 | Tonfa Tuono II | +124% | — | — | — | — | 15% | Kirin: Pelliccia ×92<br>Kirin: Criniera ×182<br>Minerale di fucium ×50 | 83.543 | Tonfa Tuono I |
 | Tonfa Tuono III | +155% | — | — | — | — | 15% | Astalos: Membrana ×206<br>Astalos: Scaglia ×410<br>Pietra focaia ×114 | 147.479 | Tonfa Tuono II |
 | Tonfa Tuono IV | +192% | — | — | — | — | 15% | Zinogre: Pelo ×362<br>Zinogre: Artiglio ×721<br>Pietra Ultimas ×194 | 219.737 | Tonfa Tuono III |
 | Tonfa Tuono V | +233% | — | — | — | — | 15% | Khezu rosso: Gemma ×627<br>Khezu rosso: Pelle ×1.248<br>Pietra Ultimas ×296 | 298.827 | Tonfa Tuono IV |
-| Tonfa Tuono VI | +280% | — | — | — | — | 15% | Rajang furioso: Gemma ×895<br>Rajang furioso: Pelle ×1.784<br>Ticket sfida IV ×1 | 383.798 | Tonfa Tuono V |
-| Tonfa Tuono VII | +334% | — | — | — | — | 15% | Rajang furioso: Gemma ×1.235<br>Rajang furioso: Pelle ×2.465<br>Ticket sfida VI ×1 | 468.769 | Tonfa Tuono VI |
-| Tonfa Tuono VIII | +395% | — | — | — | — | 15% | Rajang furioso: Gemma ×1.689<br>Rajang furioso: Pelle ×3.372<br>Ticket sfida VI ×1 | 553.740 | Tonfa Tuono VII |
+| Tonfa Tuono VI | +280% | — | — | 1 | — | 15% | Rajang furioso: Gemma ×895<br>Rajang furioso: Pelle ×1.784<br>Ticket sfida IV ×1 | 383.798 | Tonfa Tuono V |
+| Tonfa Tuono VII | +334% | — | — | 1 | — | 15% | Rajang furioso: Gemma ×1.235<br>Rajang furioso: Pelle ×2.465<br>Ticket sfida VI ×1 | 468.769 | Tonfa Tuono VI |
+| Tonfa Tuono VIII | +395% | — | — | 1 | — | 15% | Rajang furioso: Gemma ×1.689<br>Rajang furioso: Pelle ×3.372<br>Ticket sfida VI ×1 | 553.740 | Tonfa Tuono VII |
 
 </div>
 
@@ -117,16 +117,16 @@ Si parte da un grado I qualsiasi, per esempio **Tonfa Osso I**. Ogni ramo parte 
 
 *Il Tuono ×0,9 di attacco; avvelena sempre il mostro al primo colpo del giocatore, poi la % (dal 10 al 50) vale per paralisi e sonno.*
 
-| Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
+| Arma | Attacco | Affinità | Critico | Slot arma | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
 | Tonfa Status I | +85% | — | — | — | 10% | — | Iodrome: Gemma ×15<br>Gypceros: Cresta ×30<br>Nerscylla: Seta ×30 | 26.657 | — |
 | Tonfa Status II | +111% | — | — | — | 16% | — | Gypceros: Cresta ×92<br>Gypceros: Pelle ×182<br>Minerale di fucium ×50 | 78.221 | Tonfa Status I |
 | Tonfa Status III | +141% | — | — | — | 21% | — | Nerscylla: Seta ×206<br>Nerscylla: Carapace ×410<br>Pietra focaia ×114 | 141.294 | Tonfa Status II |
 | Tonfa Status IV | +176% | — | — | — | 27% | — | Malfestio: Piuma ×362<br>Malfestio: Becco ×721<br>Pietra Ultimas ×194 | 212.868 | Tonfa Status III |
 | Tonfa Status V | +214% | — | — | — | 33% | — | Chameleos: Gemma ×627<br>Chameleos: Coda ×1.248<br>Pietra Ultimas ×296 | 291.383 | Tonfa Status IV |
-| Tonfa Status VI | +259% | — | — | — | 39% | — | Najarala: Gemma ×895<br>Najarala: Scaglia ×1.784<br>Ticket sfida IV ×1 | 375.850 | Tonfa Status V |
-| Tonfa Status VII | +310% | — | — | — | 44% | — | Najarala: Gemma ×1.235<br>Najarala: Scaglia ×2.465<br>Ticket sfida VI ×1 | 460.317 | Tonfa Status VI |
-| Tonfa Status VIII | +368% | — | — | — | 50% | — | Najarala: Gemma ×1.689<br>Najarala: Scaglia ×3.372<br>Ticket sfida VI ×1 | 544.784 | Tonfa Status VII |
+| Tonfa Status VI | +259% | — | — | 1 | 39% | — | Najarala: Gemma ×895<br>Najarala: Scaglia ×1.784<br>Ticket sfida IV ×1 | 375.850 | Tonfa Status V |
+| Tonfa Status VII | +310% | — | — | 1 | 44% | — | Najarala: Gemma ×1.235<br>Najarala: Scaglia ×2.465<br>Ticket sfida VI ×1 | 460.317 | Tonfa Status VI |
+| Tonfa Status VIII | +368% | — | — | 1 | 50% | — | Najarala: Gemma ×1.689<br>Najarala: Scaglia ×3.372<br>Ticket sfida VI ×1 | 544.784 | Tonfa Status VII |
 
 </div>
 
@@ -136,16 +136,16 @@ Si parte da un grado I qualsiasi, per esempio **Tonfa Osso I**. Ogni ramo parte 
 
 *Elementale: critico +0,2.*
 
-| Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
+| Arma | Attacco | Affinità | Critico | Slot arma | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
 | Tonfa Marea I | +96% | — | +20% | — | — | — | Ceanataur: Artiglio ×22<br>Daimyo Hermitaur: Chela ×44<br>Ludroth Reale: Criniera ×44 | 41.501 | — |
 | Tonfa Marea II | +124% | — | +20% | — | — | — | Ludroth Reale: Criniera ×113<br>Ludroth Reale: Scaglia ×227<br>Minerale di eltalite ×50 | 100.034 | Tonfa Marea I |
 | Tonfa Marea III | +155% | — | +20% | — | — | — | Gobul: Esca ×240<br>Gobul: Pelle ×480<br>Allfire Stone ×124 | 169.654 | Tonfa Marea II |
 | Tonfa Marea IV | +192% | — | +20% | — | — | — | Mizutsune: Scaglia ×408<br>Mizutsune: Pinna ×812<br>Pietra Ultimas ×216 | 247.764 | Tonfa Marea III |
 | Tonfa Marea V | +233% | — | +20% | — | — | — | Plesioth verde: Gemma ×627<br>Plesioth verde: Squama ×1.248<br>Cristallo dell'aurora ×323 | 332.920 | Tonfa Marea IV |
-| Tonfa Marea VI | +280% | — | +20% | — | — | — | Amatsu: Gemma ×962<br>Amatsu: Pleura ×1.920<br>Ticket sfida IV ×1 | 424.175 | Tonfa Marea V |
-| Tonfa Marea VII | +334% | — | +20% | — | — | — | Amatsu: Gemma ×1.328<br>Amatsu: Pleura ×2.654<br>Ticket sfida VI ×1 | 515.430 | Tonfa Marea VI |
-| Tonfa Marea VIII | +395% | — | +20% | — | — | — | Amatsu: Gemma ×1.817<br>Amatsu: Pleura ×3.631<br>Ticket sfida VI ×1 | 606.685 | Tonfa Marea VII |
+| Tonfa Marea VI | +280% | — | +20% | 1 | — | — | Amatsu: Gemma ×962<br>Amatsu: Pleura ×1.920<br>Ticket sfida IV ×1 | 424.175 | Tonfa Marea V |
+| Tonfa Marea VII | +334% | — | +20% | 1 | — | — | Amatsu: Gemma ×1.328<br>Amatsu: Pleura ×2.654<br>Ticket sfida VI ×1 | 515.430 | Tonfa Marea VI |
+| Tonfa Marea VIII | +395% | — | +20% | 1 | — | — | Amatsu: Gemma ×1.817<br>Amatsu: Pleura ×3.631<br>Ticket sfida VI ×1 | 606.685 | Tonfa Marea VII |
 
 </div>
 
@@ -155,16 +155,16 @@ Si parte da un grado I qualsiasi, per esempio **Tonfa Osso I**. Ogni ramo parte 
 
 *Elementale: l'attacco più alto (fino a ×10,70 all'VIII).*
 
-| Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
+| Arma | Attacco | Affinità | Critico | Slot arma | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
 | Tonfa Fiamma I | +124% | — | — | — | — | — | Rathalos azzurro: Gemma ×22<br>Uragaan: Mento ×44<br>Gravios nero: Midollo ×44 | 53.066 | — |
 | Tonfa Fiamma II | +156% | — | — | — | — | — | Brachydios: Melma ×113<br>Brachydios: Scaglia ×227<br>Minerale di eltalite ×60 | 114.344 | Tonfa Fiamma I |
 | Tonfa Fiamma III | +192% | — | — | — | — | — | Rathian dorata: Ala ×276<br>Rathian dorata: Scaglia ×546<br>Allfire Stone ×124 | 185.973 | Tonfa Fiamma II |
 | Tonfa Fiamma IV | +233% | — | — | — | — | — | Rathalos argentato: Corazza ×451<br>Rathalos argentato: Scaglia ×902<br>Pietra Ultimas ×216 | 265.715 | Tonfa Fiamma III |
 | Tonfa Fiamma V | +280% | — | — | — | — | — | Akantor: Gemma ×681<br>Akantor: Mascella ×1.362<br>Cristallo dell'aurora ×351 | 352.266 | Tonfa Fiamma IV |
-| Tonfa Fiamma VI | +334% | — | — | — | — | — | Lunastra: Gemma ×962<br>Lunastra: Criniera ×1.920<br>Ticket sfida V ×1 | 444.751 | Tonfa Fiamma V |
-| Tonfa Fiamma VII | +396% | — | — | — | — | — | Lunastra: Gemma ×1.328<br>Lunastra: Criniera ×2.654<br>Ticket sfida VI ×1 | 537.236 | Tonfa Fiamma VI |
-| Tonfa Fiamma VIII | +466% | — | — | — | — | — | Lunastra: Gemma ×1.817<br>Lunastra: Criniera ×3.631<br>Ticket sfida VI ×1 | 629.721 | Tonfa Fiamma VII |
+| Tonfa Fiamma VI | +334% | — | — | 1 | — | — | Lunastra: Gemma ×962<br>Lunastra: Criniera ×1.920<br>Ticket sfida V ×1 | 444.751 | Tonfa Fiamma V |
+| Tonfa Fiamma VII | +396% | — | — | 1 | — | — | Lunastra: Gemma ×1.328<br>Lunastra: Criniera ×2.654<br>Ticket sfida VI ×1 | 537.236 | Tonfa Fiamma VI |
+| Tonfa Fiamma VIII | +466% | — | — | 1 | — | — | Lunastra: Gemma ×1.817<br>Lunastra: Criniera ×3.631<br>Ticket sfida VI ×1 | 629.721 | Tonfa Fiamma VII |
 
 </div>
 
@@ -174,16 +174,16 @@ Si parte da un grado I qualsiasi, per esempio **Tonfa Osso I**. Ogni ramo parte 
 
 *Elementale: affinità 25%.*
 
-| Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
+| Arma | Attacco | Affinità | Critico | Slot arma | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
 | Tonfa Gelo I | +96% | +25% | — | — | — | — | Gammoth: Gemma ×30<br>Blangonga rame: Pelle ×59<br>Kushala Daora ruggine: Piastra ×59 | 78.221 | — |
 | Tonfa Gelo II | +124% | +25% | — | — | — | — | Kushala Daora ruggine: Piastra ×136<br>Kushala Daora ruggine: Scaglia ×273<br>Pietra focaia ×72 | 141.294 | Tonfa Gelo I |
 | Tonfa Gelo III | +155% | +25% | — | — | — | — | Akantor: Mascella ×276<br>Akantor: Scaglia ×546<br>Pietra Ultimas ×143 | 212.868 | Tonfa Gelo II |
 | Tonfa Gelo IV | +192% | +25% | — | — | — | — | Lunastra: Criniera ×499<br>Lunastra: Scaglia ×993<br>Pietra Ultimas ×233 | 291.383 | Tonfa Gelo III |
 | Tonfa Gelo V | +233% | +25% | — | — | — | — | Ukanlos: Gemma ×681<br>Ukanlos: Zanna ×1.362<br>Cristallo dell'aurora ×351 | 375.850 | Tonfa Gelo IV |
-| Tonfa Gelo VI | +280% | +25% | — | — | — | — | Shagaru Magala: Gemma ×1.032<br>Shagaru Magala: Mantello ×2.060<br>Ticket sfida V ×1 | 465.576 | Tonfa Gelo V |
-| Tonfa Gelo VII | +334% | +25% | — | — | — | — | Shagaru Magala: Gemma ×1.425<br>Shagaru Magala: Mantello ×2.843<br>Ticket sfida VI ×1 | 555.302 | Tonfa Gelo VI |
-| Tonfa Gelo VIII | +395% | +25% | — | — | — | — | Shagaru Magala: Gemma ×1.950<br>Shagaru Magala: Mantello ×3.890<br>Ticket sfida VI ×1 | 645.028 | Tonfa Gelo VII |
+| Tonfa Gelo VI | +280% | +25% | — | 1 | — | — | Shagaru Magala: Gemma ×1.032<br>Shagaru Magala: Mantello ×2.060<br>Ticket sfida V ×1 | 465.576 | Tonfa Gelo V |
+| Tonfa Gelo VII | +334% | +25% | — | 1 | — | — | Shagaru Magala: Gemma ×1.425<br>Shagaru Magala: Mantello ×2.843<br>Ticket sfida VI ×1 | 555.302 | Tonfa Gelo VI |
+| Tonfa Gelo VIII | +395% | +25% | — | 1 | — | — | Shagaru Magala: Gemma ×1.950<br>Shagaru Magala: Mantello ×3.890<br>Ticket sfida VI ×1 | 645.028 | Tonfa Gelo VII |
 
 </div>
 
@@ -193,7 +193,7 @@ Si parte da un grado I qualsiasi, per esempio **Tonfa Osso I**. Ogni ramo parte 
 
 *Elementale: slot gemma 1 / 2 / 3 (I-III, IV-VI, VII-VIII).*
 
-| Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
+| Arma | Attacco | Affinità | Critico | Slot arma | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
 | Tonfa Drago I | +96% | — | — | 1 | — | — | Chameleos: Gemma ×44<br>Gore Magala: Corno ×88<br>Valstrax: Scaglia ×88 | 135.179 | — |
 | Tonfa Drago II | +124% | — | — | 1 | — | — | Valstrax: Scaglia ×182<br>Valstrax: Membrana ×363<br>Allfire Stone ×92 | 200.986 | Tonfa Drago I |
@@ -212,7 +212,7 @@ Si parte da un grado I qualsiasi, per esempio **Tonfa Osso I**. Ogni ramo parte 
 
 *Il ramo dei Fatalis: affinità 10%, critico +0,1, ignora il 10% della difesa, 1 slot gemma (2 dal VI).*
 
-| Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
+| Arma | Attacco | Affinità | Critico | Slot arma | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
 | Tonfa Antico I | +115% | +10% | +10% | 1 | — | 10% | Fatalis: Gemma ×402<br>Fatalis: Occhio ×803<br>Cristallo dell'aurora ×176 | 546.898 | — |
 | Tonfa Antico II | +146% | +10% | +10% | 1 | — | 10% | Fatalis: Gemma ×662<br>Fatalis: Occhio ×1.323<br>Cristallo eterno ×311 | 573.268 | Tonfa Antico I |
@@ -245,6 +245,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 (parte 2) | **Tonfa**: Ryuki, Picchiatore, Danza |
 | 0.13 (parte 2) | **Tonfa** 1,2 / 1,5 / 1,5: ryuki al primo colpo, esplode al terzo (**+25%**), **20%** di KO, il critico dà sanguinamento ed esplosione |
 | 0.12.1 | **Tonfa**: x1,3 (era 1,4) · **Falcione**: x1,5 (era 1,6) |
 | 0.12 | Nuovi cicli d'attacco per **Corno**, **Lancia**, **Spada Lunga**, **Falcione**, **Lama caricata**, **Lancia-fucile**, **Balestra pesante**, **Arco** e **Tonfa** |

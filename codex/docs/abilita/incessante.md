@@ -33,18 +33,17 @@
 | [Set Cephalos](../armature/set-cephalos.md) | D | Guanti (1 → 3) |
 | [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Elmo (1 → 3) |
 | [Set Seltas](../armature/set-seltas.md) | C | Guanti (1 → 3) |
-| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Stivali (1 → 2) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Stivali (1 → 3) |
 | [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Torso (1 → 2) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Guanti (1 → 2) |
 | [Set Rathalos](../armature/set-rathalos.md) | C | Cinta (1 → 2) |
 | [Set Kirin](../armature/set-kirin.md) | C | Torso (2) |
-| [Set Nargacuga](../armature/set-nargacuga.md) | B | Torso (2) |
+| [Set Nargacuga](../armature/set-nargacuga.md) | B | Torso (2 → 3) |
 | [Set Astalos](../armature/set-astalos.md) | B | Guanti (1 → 3) |
 | [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Cinta (2) |
-| [Set Zinogre](../armature/set-zinogre.md) | B | Cinta (1 → 3) |
+| [Set Zinogre](../armature/set-zinogre.md) | B | Cinta (1 → 2) |
 | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Cinta (3) |
 | [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Stivali (1 → 2) |
-| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Elmo (2) |
 | [Set Seregios](../armature/set-seregios.md) | A | Elmo (1 → 2) |
 | [Set Valstrax](../armature/set-valstrax.md) | A | Torso (1 → 2) |
 | [Set Amatsu](../armature/set-amatsu.md) | A | Torso (1 → 2) |
@@ -65,6 +64,8 @@
 | Gemma fusa Incessante 3 · Lampo 2 | 3 | 1 |  | 0 |
 | Gemma fusa Incessante 3 · Adrenalina 2 | 3 | 1 |  | 0 |
 | Gemma fusa Incessante 3 · Difesa su 2 | 3 | 1 |  | 0 |
+| Gemma fusa Incessante 3 · Lupo solitario 2 | 3 | 1 |  | 0 |
+| Gemma fusa Incessante 3 · Attacco furtivo 2 | 3 | 1 |  | 0 |
 | Gemma Incessante I | 1 | 120 | Gioiello akito ×3<br>Astalos: Scaglia ×28 | 55.900 |
 | Gemma Incessante II | 2 | 250 | Gioiello scorrisangue ×8<br>Zinogre: Pelo ×60<br>Gravios: Carapace ×17 | 833.600 |
 | Gemma Incessante III | 3 | 350 | Gioiello lapislazuli ×10<br>Zinogre: Gemma ×242<br>Gravios: Gemma ×95 | 3.500.000 |

@@ -43,19 +43,17 @@
 | [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Guanti (1 → 2) |
 | [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Cinta (1 → 2) |
 | [Set Blangonga](../armature/set-blangonga.md) | C | Torso (2) |
-| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Elmo (1 → 2) |
-| [Set Rathian](../armature/set-rathian.md) | C | Stivali (1 → 2) |
+| [Set Rathian](../armature/set-rathian.md) | C | Stivali (1 → 3) |
 | [Set Plesioth](../armature/set-plesioth.md) | C | Stivali (1 → 2) |
-| [Set Monoblos](../armature/set-monoblos.md) | C | Stivali (1 → 2) |
+| [Set Monoblos](../armature/set-monoblos.md) | C | Stivali (1) |
 | [Set Gobul](../armature/set-gobul.md) | C | Cinta (1 → 2) |
 | [Set Basarios](../armature/set-basarios.md) | C | Stivali (1 → 2) |
-| [Set Malfestio](../armature/set-malfestio.md) | C | Cinta (1 → 2) |
 | [Set Lavasioth](../armature/set-lavasioth.md) | C | Elmo (1 → 2) |
-| [Set Kirin](../armature/set-kirin.md) | C | Elmo (2), Torso (1 → 2) |
+| [Set Kirin](../armature/set-kirin.md) | C | Torso (1 → 2) |
 | [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Cinta (2) |
-| [Set Nargacuga](../armature/set-nargacuga.md) | B | Elmo (1 → 3), Cinta (2) |
+| [Set Nargacuga](../armature/set-nargacuga.md) | B | Elmo (1 → 3) |
 | [Set Agnaktor](../armature/set-agnaktor.md) | B | Stivali (1 → 2) |
-| [Set Astalos](../armature/set-astalos.md) | B | Torso (2), Cinta (1 → 2) |
+| [Set Astalos](../armature/set-astalos.md) | B | Cinta (1 → 2) |
 | [Set Barioth](../armature/set-barioth.md) | B | Stivali (1 → 2) |
 | [Set Diablos](../armature/set-diablos.md) | B | Cinta (1 → 3) |
 | [Set Zinogre](../armature/set-zinogre.md) | B | Torso (2) |
@@ -77,7 +75,6 @@
 | [Set Akantor](../armature/set-akantor.md) | A | Guanti (2) |
 | [Set Lunastra](../armature/set-lunastra.md) | A | Elmo (1 → 2) |
 | [Set Ukanlos](../armature/set-ukanlos.md) | S | Stivali (1 → 3) |
-| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Cinta (1) |
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Torso (1 → 3) |
 | [Set Alatreon](../armature/set-alatreon.md) | S | Guanti (1 → 2) |
 | [Set Nakarkos](../armature/set-nakarkos.md) | S | Elmo (1 → 2) |
@@ -116,6 +113,7 @@
 | Gemma fusa Occhio critico 3 · Attacco fatica 1 | 3 | 1 |  | 0 |
 | Gemma fusa Occhio critico 3 · Stamina su 2 | 3 | 1 |  | 0 |
 | Gemma fusa Occhio critico 3 · Kickboxer 2 · Maledizione 1 | 3 | 1 |  | 0 |
+| Gemma fusa Occhio critico 3 · Adrenalina 2 | 3 | 1 |  | 0 |
 | Gemma Occhio critico I | 1 | 120 | Gioiello akito ×3<br>Rathian rosa: Scaglia ×33<br>Rathian rosa: Punta ×11 | 128.500 |
 | Gemma Occhio critico II | 2 | 250 | Gioiello lapislazuli ×8<br>Lunastra: Criniera ×76<br>Ukanlos: Zanna ×26 | 1.188.500 |
 | Gemma Occhio critico III | 3 | 350 | Gioiello lapislazuli ×10<br>Lunastra: Gemma ×242<br>Ukanlos: Gemma ×95 | 3.500.000 |

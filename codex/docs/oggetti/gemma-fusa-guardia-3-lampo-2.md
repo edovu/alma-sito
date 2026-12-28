@@ -5,7 +5,6 @@ Gemma fusa: [Guardia](../abilita/guardia.md) +3, [Lampo](../abilita/lampo.md) +2
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Spira Shagaru Magala.
 
 ## A cosa serve
 

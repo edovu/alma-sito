@@ -23,7 +23,7 @@
 
 ## Dove si trova
 
-**Essenza dei set:** [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md), [Set Rathian](../armature/set-rathian.md), [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md), [Set Rathian rosa](../armature/set-rathian-rosa.md) (2 pezzi)
+**Essenza dei set:** [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md), [Set Rathian rosa](../armature/set-rathian-rosa.md), [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) (2 pezzi)
 
 ### Pezzi di armatura
 

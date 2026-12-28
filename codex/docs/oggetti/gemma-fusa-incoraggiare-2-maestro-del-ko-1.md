@@ -5,7 +5,6 @@ Gemma fusa: [Incoraggiare](../abilita/incoraggiare.md) +2, [Maestro del Ko](../a
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Elmo Gobul.
 
 ## A cosa serve
 

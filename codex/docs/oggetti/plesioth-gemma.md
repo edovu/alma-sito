@@ -11,6 +11,7 @@ Materiale **raro** del [Plesioth](../mostri/040-plesioth.md), il mostro di grado
 ## A cosa serve
 
 - **Armature:** [Set Plesioth](../armature/set-plesioth.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Essenza del Plesioth II](gemma-essenza-del-plesioth-ii.md) ×15, [Gemma Essenza del Plesioth III](gemma-essenza-del-plesioth-iii.md) ×150
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

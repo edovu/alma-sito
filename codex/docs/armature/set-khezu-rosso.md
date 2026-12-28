@@ -10,7 +10,7 @@ Armatura di **rango B**, con i materiali del [Khezu rosso](../mostri/066-khezu-r
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Khezu rosso | 71 | 1 | [Evasione](../abilita/evasione.md) 1 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×10 | 3.460 |
 | Cotta Khezu rosso | 71 | 1 | [Adrenalina](../abilita/adrenalina.md) 1 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×10 | 3.460 |
@@ -25,13 +25,13 @@ Armatura di **rango B**, con i materiali del [Khezu rosso](../mostri/066-khezu-r
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Khezu rosso | 275 | 1 | [Evasione](../abilita/evasione.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×18<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×4 | 22.560 |
-| Cotta Khezu rosso | 275 | 1 | [Adrenalina](../abilita/adrenalina.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×18<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×4 | 22.560 |
-| Bracciali Khezu rosso | 275 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×18<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×4 | 22.560 |
-| Spira Khezu rosso | 275 | 1 | [Vita su](../abilita/vita-su.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×18<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×4 | 22.560 |
-| Schinieri Khezu rosso | 275 | 1 | [Recupero](../abilita/recupero.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×18<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×4 | 22.560 |
+| Elmo Khezu rosso | 275 | 2 | [Evasione](../abilita/evasione.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×18<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×4 | 22.560 |
+| Cotta Khezu rosso | 275 | 2 | [Adrenalina](../abilita/adrenalina.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×18<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×4 | 22.560 |
+| Bracciali Khezu rosso | 275 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×18<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×4 | 22.560 |
+| Spira Khezu rosso | 275 | 2 | [Vita su](../abilita/vita-su.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×18<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×4 | 22.560 |
+| Schinieri Khezu rosso | 275 | 2 | [Recupero](../abilita/recupero.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×18<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×4 | 22.560 |
 | **Totale** | **1.375** | **5** |  |  |  |
 
 </div>
@@ -40,13 +40,13 @@ Armatura di **rango B**, con i materiali del [Khezu rosso](../mostri/066-khezu-r
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Khezu rosso | 410 | 2 | [Evasione](../abilita/evasione.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×49<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.880 |
-| Cotta Khezu rosso | 410 | 2 | [Adrenalina](../abilita/adrenalina.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×49<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.880 |
-| Bracciali Khezu rosso | 410 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×49<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.880 |
-| Spira Khezu rosso | 410 | 1 | [Vita su](../abilita/vita-su.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×49<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.880 |
-| Schinieri Khezu rosso | 410 | 1 | [Recupero](../abilita/recupero.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×49<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.880 |
+| Elmo Khezu rosso | 410 | 2-1 | [Evasione](../abilita/evasione.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×49<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.880 |
+| Cotta Khezu rosso | 410 | 2-1 | [Adrenalina](../abilita/adrenalina.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×49<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.880 |
+| Bracciali Khezu rosso | 410 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×49<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.880 |
+| Spira Khezu rosso | 410 | 2 | [Vita su](../abilita/vita-su.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×49<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.880 |
+| Schinieri Khezu rosso | 410 | 2 | [Recupero](../abilita/recupero.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×49<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.880 |
 | **Totale** | **2.050** | **7** |  |  |  |
 
 </div>
@@ -55,13 +55,13 @@ Armatura di **rango B**, con i materiali del [Khezu rosso](../mostri/066-khezu-r
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Khezu rosso | 533 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×93<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×48<br>[Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.040 |
-| Cotta Khezu rosso | 533 | 2 | [Adrenalina](../abilita/adrenalina.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×93<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×48<br>[Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.040 |
-| Bracciali Khezu rosso | 533 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×93<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×48<br>[Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.040 |
-| Spira Khezu rosso | 533 | 1 | [Fortezza](../abilita/fortezza.md) 1<br>[Guardia](../abilita/guardia.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×93<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×48<br>[Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.040 |
-| Schinieri Khezu rosso | 533 | 2 | [Fortezza](../abilita/fortezza.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×93<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×48<br>[Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.040 |
+| Elmo Khezu rosso | 533 | 3-1 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×93<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×48<br>[Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.040 |
+| Cotta Khezu rosso | 533 | 3-2 | [Adrenalina](../abilita/adrenalina.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×93<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×48<br>[Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.040 |
+| Bracciali Khezu rosso | 533 | 3-2 | [Fortezza](../abilita/fortezza.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×93<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×48<br>[Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.040 |
+| Spira Khezu rosso | 533 | 3 | [Fortezza](../abilita/fortezza.md) 1<br>[Guardia](../abilita/guardia.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×93<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×48<br>[Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.040 |
+| Schinieri Khezu rosso | 533 | 3-2 | [Fortezza](../abilita/fortezza.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×93<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×48<br>[Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.040 |
 | **Totale** | **2.665** | **9** |  |  |  |
 
 </div>
@@ -70,16 +70,18 @@ Armatura di **rango B**, con i materiali del [Khezu rosso](../mostri/066-khezu-r
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Khezu rosso | 679 | 2 | [Scherma](../abilita/scherma.md) 3<br>[Evasione](../abilita/evasione.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×450<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×270<br>[Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.680 |
-| Cotta Khezu rosso | 679 | 3 | [Adrenalina](../abilita/adrenalina.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×450<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×270<br>[Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.680 |
-| Bracciali Khezu rosso | 679 | 2 | [Fortezza](../abilita/fortezza.md) 3<br>[Attacco su](../abilita/attacco-su.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×450<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×270<br>[Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.680 |
-| Spira Khezu rosso | 679 | 2 | [Fortezza](../abilita/fortezza.md) 3<br>[Guardia](../abilita/guardia.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×450<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×270<br>[Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.680 |
-| Schinieri Khezu rosso | 679 | 2 | [Medicina](../abilita/medicina.md) 3<br>[Recupero](../abilita/recupero.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×450<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×270<br>[Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.680 |
+| Elmo Khezu rosso | 679 | 3-2 | [Scherma](../abilita/scherma.md) 3<br>[Evasione](../abilita/evasione.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×450<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×270<br>[Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.680 |
+| Cotta Khezu rosso | 679 | 3-3-1 | [Adrenalina](../abilita/adrenalina.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×450<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×270<br>[Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.680 |
+| Bracciali Khezu rosso | 679 | 3-2 | [Fortezza](../abilita/fortezza.md) 3<br>[Attacco su](../abilita/attacco-su.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×450<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×270<br>[Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.680 |
+| Spira Khezu rosso | 679 | 3-2 | [Fortezza](../abilita/fortezza.md) 3<br>[Guardia](../abilita/guardia.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×450<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×270<br>[Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.680 |
+| Schinieri Khezu rosso | 679 | 3-2 | [Fortezza](../abilita/fortezza.md) 3<br>[Medicina](../abilita/medicina.md) 2 | [Khezu rosso: Fluido](../oggetti/khezu-rosso-fluido.md) ×450<br>[Khezu rosso: Pelle](../oggetti/khezu-rosso-pelle.md) ×270<br>[Khezu rosso: Gemma](../oggetti/khezu-rosso-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.680 |
 | **Totale** | **3.395** | **11** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -91,6 +93,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

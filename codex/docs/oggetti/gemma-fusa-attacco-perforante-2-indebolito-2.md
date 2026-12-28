@@ -5,7 +5,7 @@ Gemma fusa: [Attacco perforante](../abilita/attacco-perforante.md) +2, [Indeboli
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Bracciali Agnaktor, Cotta Monoblos.
+- Pezzi che danno questa gemma: Cotta Monoblos.
 
 ## A cosa serve
 

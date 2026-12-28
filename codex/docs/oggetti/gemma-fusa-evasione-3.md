@@ -5,7 +5,7 @@ Gemma fusa: [Evasione](../abilita/evasione.md) +3.
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Elmo Gypceros, Schinieri Giaprey, Schinieri Ioprey, Spira Cephalos.
+- Pezzi che danno questa gemma: Schinieri Giaprey.
 
 ## A cosa serve
 

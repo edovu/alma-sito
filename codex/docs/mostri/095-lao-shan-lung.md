@@ -172,4 +172,12 @@ Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e reg
 
 [← Alatreon](094-alatreon.md) · [Nakarkos →](096-nakarkos.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.14 (parte 6) | **Lao-Shan Lung**: danno +5 / 15% col mostro sopra il 75% o sotto il 25% della vita |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

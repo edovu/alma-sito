@@ -43,16 +43,16 @@ Si parte da un grado I qualsiasi, per esempio **Martello Osso I**. Ogni ramo par
 
 *Base, materiali facili (mostri piccoli).*
 
-| Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
+| Arma | Attacco | Affinità | Critico | Slot arma | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
 | Martello Osso I | +10% | — | — | — | — | — | Giaprey: Scaglia ×2 | 40 | — |
 | Martello Osso II | +21% | — | — | — | — | — | Conga: Pelliccia ×4<br>Minerale di ferro ×3 | 715 | Martello Osso I |
 | Martello Osso III | +33% | — | — | — | — | — | Velociprey: Scaglia ×6<br>Minerale di ferro ×4 | 1.601 | Martello Osso II |
 | Martello Osso IV | +46% | — | — | — | — | — | Remobra: Pelle ×14<br>Cristallo terra ×9 | 2.648 | Martello Osso III |
 | Martello Osso V | +61% | — | — | — | — | — | Hornetaur: Carapace ×16<br>Cristallo terra ×10 | 3.818 | Martello Osso IV |
-| Martello Osso VI | +77% | — | — | — | — | — | Cephalos: Scaglia ×18<br>Cristallo terra ×11<br>Ticket sfida I ×1 | 5.091 | Martello Osso V |
-| Martello Osso VII | +95% | — | — | — | — | — | Cephalos: Scaglia ×23<br>Cristallo terra ×14 | 6.364 | Martello Osso VI |
-| Martello Osso VIII | +114% | — | — | — | — | — | Cephalos: Scaglia ×31<br>Cristallo terra ×19 | 7.637 | Martello Osso VII |
+| Martello Osso VI | +77% | — | — | 1 | — | — | Cephalos: Scaglia ×18<br>Cristallo terra ×11<br>Ticket sfida I ×1 | 5.091 | Martello Osso V |
+| Martello Osso VII | +95% | — | — | 1 | — | — | Cephalos: Scaglia ×23<br>Cristallo terra ×14 | 6.364 | Martello Osso VI |
+| Martello Osso VIII | +114% | — | — | 1 | — | — | Cephalos: Scaglia ×31<br>Cristallo terra ×19 | 7.637 | Martello Osso VII |
 
 </div>
 
@@ -62,16 +62,16 @@ Si parte da un grado I qualsiasi, per esempio **Martello Osso I**. Ogni ramo par
 
 *Materiali di fattoria: l'Osso +10% al grado I, fino a +15% all'VIII.*
 
-| Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
+| Arma | Attacco | Affinità | Critico | Slot arma | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
 | Martello Ferro I | +21% | — | — | — | — | — | Pianta da linfa ×10<br>Insetto ercole ×10<br>Cristallo terra ×5 | 6.096 | — |
 | Martello Ferro II | +34% | — | — | — | — | — | Dosbiscus ×14<br>Insetto ercole ×14<br>Minerale di machalite ×7 | 14.416 | Martello Ferro I |
 | Martello Ferro III | +48% | — | — | — | — | — | Dosbiscus ×21<br>Mosca corno ×21<br>Minerale di dragonite ×11 | 24.291 | Martello Ferro II |
 | Martello Ferro IV | +64% | — | — | — | — | — | Grancorno ×46<br>Scarabeo farfalla ×46<br>Minerale di dragonite ×23 | 35.361 | Martello Ferro III |
 | Martello Ferro V | +82% | — | — | — | — | — | Tarassaco prismatico ×52<br>Insetto drago ×52<br>Minerale di carbalite ×27 | 47.423 | Martello Ferro IV |
-| Martello Ferro VI | +101% | — | — | — | — | — | Erba lunare ×59<br>Insetto drago ×59<br>Ticket sfida II ×1 | 60.344 | Martello Ferro V |
-| Martello Ferro VII | +123% | — | — | — | — | — | Erba lunare ×77<br>Insetto drago ×77 | 73.265 | Martello Ferro VI |
-| Martello Ferro VIII | +146% | — | — | — | — | — | Erba lunare ×100<br>Insetto drago ×100 | 86.186 | Martello Ferro VII |
+| Martello Ferro VI | +101% | — | — | 1 | — | — | Erba lunare ×59<br>Insetto drago ×59<br>Ticket sfida II ×1 | 60.344 | Martello Ferro V |
+| Martello Ferro VII | +123% | — | — | 1 | — | — | Erba lunare ×77<br>Insetto drago ×77 | 73.265 | Martello Ferro VI |
+| Martello Ferro VIII | +146% | — | — | 1 | — | — | Erba lunare ×100<br>Insetto drago ×100 | 86.186 | Martello Ferro VII |
 
 </div>
 
@@ -81,16 +81,16 @@ Si parte da un grado I qualsiasi, per esempio **Martello Osso I**. Ogni ramo par
 
 *Mostri senza elemento: il Ferro +10% di attacco, affinità -20%.*
 
-| Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
+| Arma | Attacco | Affinità | Critico | Slot arma | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
 | Martello Brutale I | +33% | -20% | — | — | — | — | Barroth: Guscio ×8<br>Minerale di machalite ×5 | 15.445 | — |
 | Martello Brutale II | +47% | -20% | — | — | — | — | Tetsucabra: Pelle ×11<br>Minerale di dragonite ×7 | 34.932 | Martello Brutale I |
 | Martello Brutale III | +63% | -20% | — | — | — | — | Tigrex: Scaglia ×23<br>Minerale di meldspar ×14 | 57.891 | Martello Brutale II |
 | Martello Brutale IV | +81% | -20% | — | — | — | — | Nargacuga: Pelle ×63<br>Nargacuga: Zanna ×126<br>Minerale di fucium ×37 | 83.543 | Martello Brutale III |
 | Martello Brutale V | +100% | -20% | — | — | — | — | Diablos nera: Corno ×92<br>Diablos nera: Guscio ×184<br>Minerale di eltalite ×52 | 111.442 | Martello Brutale IV |
-| Martello Brutale VI | +121% | -20% | — | — | — | — | Monoblos bianco: Gemma ×38<br>Monoblos bianco: Corno ×125<br>Ticket sfida III ×1 | 141.294 | Martello Brutale V |
-| Martello Brutale VII | +145% | -20% | — | — | — | — | Monoblos bianco: Gemma ×50<br>Monoblos bianco: Corno ×163 | 171.146 | Martello Brutale VI |
-| Martello Brutale VIII | +171% | -20% | — | — | — | — | Monoblos bianco: Gemma ×65<br>Monoblos bianco: Corno ×211 | 200.998 | Martello Brutale VII |
+| Martello Brutale VI | +121% | -20% | — | 1 | — | — | Monoblos bianco: Gemma ×38<br>Monoblos bianco: Corno ×125<br>Ticket sfida III ×1 | 141.294 | Martello Brutale V |
+| Martello Brutale VII | +145% | -20% | — | 1 | — | — | Monoblos bianco: Gemma ×50<br>Monoblos bianco: Corno ×163 | 171.146 | Martello Brutale VI |
+| Martello Brutale VIII | +171% | -20% | — | 1 | — | — | Monoblos bianco: Gemma ×65<br>Monoblos bianco: Corno ×211 | 200.998 | Martello Brutale VII |
 
 </div>
 
@@ -100,16 +100,16 @@ Si parte da un grado I qualsiasi, per esempio **Martello Osso I**. Ogni ramo par
 
 *Elementale: ignora il 15% della difesa del mostro.*
 
-| Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
+| Arma | Attacco | Affinità | Critico | Slot arma | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
 | Martello Tuono I | +96% | — | — | — | — | 15% | Grande Insetto Tuono: Nucleo tonante ×15<br>Khezu: Pelle ×30<br>Kirin: Pelliccia ×30 | 30.722 | — |
 | Martello Tuono II | +124% | — | — | — | — | 15% | Kirin: Pelliccia ×92<br>Kirin: Criniera ×182<br>Minerale di fucium ×50 | 83.543 | Martello Tuono I |
 | Martello Tuono III | +155% | — | — | — | — | 15% | Astalos: Membrana ×206<br>Astalos: Scaglia ×410<br>Pietra focaia ×114 | 147.479 | Martello Tuono II |
 | Martello Tuono IV | +192% | — | — | — | — | 15% | Zinogre: Pelo ×362<br>Zinogre: Artiglio ×721<br>Pietra Ultimas ×194 | 219.737 | Martello Tuono III |
 | Martello Tuono V | +233% | — | — | — | — | 15% | Khezu rosso: Gemma ×627<br>Khezu rosso: Pelle ×1.248<br>Pietra Ultimas ×296 | 298.827 | Martello Tuono IV |
-| Martello Tuono VI | +280% | — | — | — | — | 15% | Rajang furioso: Gemma ×895<br>Rajang furioso: Pelle ×1.784<br>Ticket sfida IV ×1 | 383.798 | Martello Tuono V |
-| Martello Tuono VII | +334% | — | — | — | — | 15% | Rajang furioso: Gemma ×1.235<br>Rajang furioso: Pelle ×2.465<br>Ticket sfida VI ×1 | 468.769 | Martello Tuono VI |
-| Martello Tuono VIII | +395% | — | — | — | — | 15% | Rajang furioso: Gemma ×1.689<br>Rajang furioso: Pelle ×3.372<br>Ticket sfida VI ×1 | 553.740 | Martello Tuono VII |
+| Martello Tuono VI | +280% | — | — | 1 | — | 15% | Rajang furioso: Gemma ×895<br>Rajang furioso: Pelle ×1.784<br>Ticket sfida IV ×1 | 383.798 | Martello Tuono V |
+| Martello Tuono VII | +334% | — | — | 1 | — | 15% | Rajang furioso: Gemma ×1.235<br>Rajang furioso: Pelle ×2.465<br>Ticket sfida VI ×1 | 468.769 | Martello Tuono VI |
+| Martello Tuono VIII | +395% | — | — | 1 | — | 15% | Rajang furioso: Gemma ×1.689<br>Rajang furioso: Pelle ×3.372<br>Ticket sfida VI ×1 | 553.740 | Martello Tuono VII |
 
 </div>
 
@@ -119,16 +119,16 @@ Si parte da un grado I qualsiasi, per esempio **Martello Osso I**. Ogni ramo par
 
 *Il Tuono ×0,9 di attacco; avvelena sempre il mostro al primo colpo del giocatore, poi la % (dal 10 al 50) vale per paralisi e sonno.*
 
-| Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
+| Arma | Attacco | Affinità | Critico | Slot arma | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
 | Martello Status I | +85% | — | — | — | 10% | — | Iodrome: Gemma ×15<br>Gypceros: Cresta ×30<br>Nerscylla: Seta ×30 | 26.657 | — |
 | Martello Status II | +111% | — | — | — | 16% | — | Gypceros: Cresta ×92<br>Gypceros: Pelle ×182<br>Minerale di fucium ×50 | 78.221 | Martello Status I |
 | Martello Status III | +141% | — | — | — | 21% | — | Nerscylla: Seta ×206<br>Nerscylla: Carapace ×410<br>Pietra focaia ×114 | 141.294 | Martello Status II |
 | Martello Status IV | +176% | — | — | — | 27% | — | Malfestio: Piuma ×362<br>Malfestio: Becco ×721<br>Pietra Ultimas ×194 | 212.868 | Martello Status III |
 | Martello Status V | +214% | — | — | — | 33% | — | Chameleos: Gemma ×627<br>Chameleos: Coda ×1.248<br>Pietra Ultimas ×296 | 291.383 | Martello Status IV |
-| Martello Status VI | +259% | — | — | — | 39% | — | Najarala: Gemma ×895<br>Najarala: Scaglia ×1.784<br>Ticket sfida IV ×1 | 375.850 | Martello Status V |
-| Martello Status VII | +310% | — | — | — | 44% | — | Najarala: Gemma ×1.235<br>Najarala: Scaglia ×2.465<br>Ticket sfida VI ×1 | 460.317 | Martello Status VI |
-| Martello Status VIII | +368% | — | — | — | 50% | — | Najarala: Gemma ×1.689<br>Najarala: Scaglia ×3.372<br>Ticket sfida VI ×1 | 544.784 | Martello Status VII |
+| Martello Status VI | +259% | — | — | 1 | 39% | — | Najarala: Gemma ×895<br>Najarala: Scaglia ×1.784<br>Ticket sfida IV ×1 | 375.850 | Martello Status V |
+| Martello Status VII | +310% | — | — | 1 | 44% | — | Najarala: Gemma ×1.235<br>Najarala: Scaglia ×2.465<br>Ticket sfida VI ×1 | 460.317 | Martello Status VI |
+| Martello Status VIII | +368% | — | — | 1 | 50% | — | Najarala: Gemma ×1.689<br>Najarala: Scaglia ×3.372<br>Ticket sfida VI ×1 | 544.784 | Martello Status VII |
 
 </div>
 
@@ -138,16 +138,16 @@ Si parte da un grado I qualsiasi, per esempio **Martello Osso I**. Ogni ramo par
 
 *Elementale: critico +0,2.*
 
-| Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
+| Arma | Attacco | Affinità | Critico | Slot arma | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
 | Martello Marea I | +96% | — | +20% | — | — | — | Ceanataur: Artiglio ×22<br>Daimyo Hermitaur: Chela ×44<br>Ludroth Reale: Criniera ×44 | 41.501 | — |
 | Martello Marea II | +124% | — | +20% | — | — | — | Ludroth Reale: Criniera ×113<br>Ludroth Reale: Scaglia ×227<br>Minerale di eltalite ×50 | 100.034 | Martello Marea I |
 | Martello Marea III | +155% | — | +20% | — | — | — | Gobul: Esca ×240<br>Gobul: Pelle ×480<br>Allfire Stone ×124 | 169.654 | Martello Marea II |
 | Martello Marea IV | +192% | — | +20% | — | — | — | Mizutsune: Scaglia ×408<br>Mizutsune: Pinna ×812<br>Pietra Ultimas ×216 | 247.764 | Martello Marea III |
 | Martello Marea V | +233% | — | +20% | — | — | — | Plesioth verde: Gemma ×627<br>Plesioth verde: Squama ×1.248<br>Cristallo dell'aurora ×323 | 332.920 | Martello Marea IV |
-| Martello Marea VI | +280% | — | +20% | — | — | — | Amatsu: Gemma ×962<br>Amatsu: Pleura ×1.920<br>Ticket sfida IV ×1 | 424.175 | Martello Marea V |
-| Martello Marea VII | +334% | — | +20% | — | — | — | Amatsu: Gemma ×1.328<br>Amatsu: Pleura ×2.654<br>Ticket sfida VI ×1 | 515.430 | Martello Marea VI |
-| Martello Marea VIII | +395% | — | +20% | — | — | — | Amatsu: Gemma ×1.817<br>Amatsu: Pleura ×3.631<br>Ticket sfida VI ×1 | 606.685 | Martello Marea VII |
+| Martello Marea VI | +280% | — | +20% | 1 | — | — | Amatsu: Gemma ×962<br>Amatsu: Pleura ×1.920<br>Ticket sfida IV ×1 | 424.175 | Martello Marea V |
+| Martello Marea VII | +334% | — | +20% | 1 | — | — | Amatsu: Gemma ×1.328<br>Amatsu: Pleura ×2.654<br>Ticket sfida VI ×1 | 515.430 | Martello Marea VI |
+| Martello Marea VIII | +395% | — | +20% | 1 | — | — | Amatsu: Gemma ×1.817<br>Amatsu: Pleura ×3.631<br>Ticket sfida VI ×1 | 606.685 | Martello Marea VII |
 
 </div>
 
@@ -157,16 +157,16 @@ Si parte da un grado I qualsiasi, per esempio **Martello Osso I**. Ogni ramo par
 
 *Elementale: l'attacco più alto (fino a ×10,70 all'VIII).*
 
-| Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
+| Arma | Attacco | Affinità | Critico | Slot arma | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
 | Martello Fiamma I | +124% | — | — | — | — | — | Rathalos azzurro: Gemma ×22<br>Uragaan: Mento ×44<br>Gravios nero: Midollo ×44 | 53.066 | — |
 | Martello Fiamma II | +156% | — | — | — | — | — | Brachydios: Melma ×113<br>Brachydios: Scaglia ×227<br>Minerale di eltalite ×60 | 114.344 | Martello Fiamma I |
 | Martello Fiamma III | +192% | — | — | — | — | — | Rathian dorata: Ala ×276<br>Rathian dorata: Scaglia ×546<br>Allfire Stone ×124 | 185.973 | Martello Fiamma II |
 | Martello Fiamma IV | +233% | — | — | — | — | — | Rathalos argentato: Corazza ×451<br>Rathalos argentato: Scaglia ×902<br>Pietra Ultimas ×216 | 265.715 | Martello Fiamma III |
 | Martello Fiamma V | +280% | — | — | — | — | — | Akantor: Gemma ×681<br>Akantor: Mascella ×1.362<br>Cristallo dell'aurora ×351 | 352.266 | Martello Fiamma IV |
-| Martello Fiamma VI | +334% | — | — | — | — | — | Lunastra: Gemma ×962<br>Lunastra: Criniera ×1.920<br>Ticket sfida V ×1 | 444.751 | Martello Fiamma V |
-| Martello Fiamma VII | +396% | — | — | — | — | — | Lunastra: Gemma ×1.328<br>Lunastra: Criniera ×2.654<br>Ticket sfida VI ×1 | 537.236 | Martello Fiamma VI |
-| Martello Fiamma VIII | +466% | — | — | — | — | — | Lunastra: Gemma ×1.817<br>Lunastra: Criniera ×3.631<br>Ticket sfida VI ×1 | 629.721 | Martello Fiamma VII |
+| Martello Fiamma VI | +334% | — | — | 1 | — | — | Lunastra: Gemma ×962<br>Lunastra: Criniera ×1.920<br>Ticket sfida V ×1 | 444.751 | Martello Fiamma V |
+| Martello Fiamma VII | +396% | — | — | 1 | — | — | Lunastra: Gemma ×1.328<br>Lunastra: Criniera ×2.654<br>Ticket sfida VI ×1 | 537.236 | Martello Fiamma VI |
+| Martello Fiamma VIII | +466% | — | — | 1 | — | — | Lunastra: Gemma ×1.817<br>Lunastra: Criniera ×3.631<br>Ticket sfida VI ×1 | 629.721 | Martello Fiamma VII |
 
 </div>
 
@@ -176,16 +176,16 @@ Si parte da un grado I qualsiasi, per esempio **Martello Osso I**. Ogni ramo par
 
 *Elementale: affinità 25%.*
 
-| Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
+| Arma | Attacco | Affinità | Critico | Slot arma | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
 | Martello Gelo I | +96% | +25% | — | — | — | — | Gammoth: Gemma ×30<br>Blangonga rame: Pelle ×59<br>Kushala Daora ruggine: Piastra ×59 | 78.221 | — |
 | Martello Gelo II | +124% | +25% | — | — | — | — | Kushala Daora ruggine: Piastra ×136<br>Kushala Daora ruggine: Scaglia ×273<br>Pietra focaia ×72 | 141.294 | Martello Gelo I |
 | Martello Gelo III | +155% | +25% | — | — | — | — | Akantor: Mascella ×276<br>Akantor: Scaglia ×546<br>Pietra Ultimas ×143 | 212.868 | Martello Gelo II |
 | Martello Gelo IV | +192% | +25% | — | — | — | — | Lunastra: Criniera ×499<br>Lunastra: Scaglia ×993<br>Pietra Ultimas ×233 | 291.383 | Martello Gelo III |
 | Martello Gelo V | +233% | +25% | — | — | — | — | Ukanlos: Gemma ×681<br>Ukanlos: Zanna ×1.362<br>Cristallo dell'aurora ×351 | 375.850 | Martello Gelo IV |
-| Martello Gelo VI | +280% | +25% | — | — | — | — | Shagaru Magala: Gemma ×1.032<br>Shagaru Magala: Mantello ×2.060<br>Ticket sfida V ×1 | 465.576 | Martello Gelo V |
-| Martello Gelo VII | +334% | +25% | — | — | — | — | Shagaru Magala: Gemma ×1.425<br>Shagaru Magala: Mantello ×2.843<br>Ticket sfida VI ×1 | 555.302 | Martello Gelo VI |
-| Martello Gelo VIII | +395% | +25% | — | — | — | — | Shagaru Magala: Gemma ×1.950<br>Shagaru Magala: Mantello ×3.890<br>Ticket sfida VI ×1 | 645.028 | Martello Gelo VII |
+| Martello Gelo VI | +280% | +25% | — | 1 | — | — | Shagaru Magala: Gemma ×1.032<br>Shagaru Magala: Mantello ×2.060<br>Ticket sfida V ×1 | 465.576 | Martello Gelo V |
+| Martello Gelo VII | +334% | +25% | — | 1 | — | — | Shagaru Magala: Gemma ×1.425<br>Shagaru Magala: Mantello ×2.843<br>Ticket sfida VI ×1 | 555.302 | Martello Gelo VI |
+| Martello Gelo VIII | +395% | +25% | — | 1 | — | — | Shagaru Magala: Gemma ×1.950<br>Shagaru Magala: Mantello ×3.890<br>Ticket sfida VI ×1 | 645.028 | Martello Gelo VII |
 
 </div>
 
@@ -195,7 +195,7 @@ Si parte da un grado I qualsiasi, per esempio **Martello Osso I**. Ogni ramo par
 
 *Elementale: slot gemma 1 / 2 / 3 (I-III, IV-VI, VII-VIII).*
 
-| Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
+| Arma | Attacco | Affinità | Critico | Slot arma | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
 | Martello Drago I | +96% | — | — | 1 | — | — | Chameleos: Gemma ×44<br>Gore Magala: Corno ×88<br>Valstrax: Scaglia ×88 | 135.179 | — |
 | Martello Drago II | +124% | — | — | 1 | — | — | Valstrax: Scaglia ×182<br>Valstrax: Membrana ×363<br>Allfire Stone ×92 | 200.986 | Martello Drago I |
@@ -214,7 +214,7 @@ Si parte da un grado I qualsiasi, per esempio **Martello Osso I**. Ogni ramo par
 
 *Il ramo dei Fatalis: affinità 10%, critico +0,1, ignora il 10% della difesa, 1 slot gemma (2 dal VI).*
 
-| Arma | Attacco | Affinità | Critico | Slot | Status | Perf. | Materiali | Zenny | Deriva da |
+| Arma | Attacco | Affinità | Critico | Slot arma | Status | Perf. | Materiali | Zenny | Deriva da |
 |---|---|---|---|---|---|---|---|---|---|
 | Martello Antico I | +115% | +10% | +10% | 1 | — | 10% | Fatalis: Gemma ×402<br>Fatalis: Occhio ×803<br>Cristallo dell'aurora ×176 | 546.898 | — |
 | Martello Antico II | +146% | +10% | +10% | 1 | — | 10% | Fatalis: Gemma ×662<br>Fatalis: Occhio ×1.323<br>Cristallo eterno ×311 | 573.268 | Martello Antico I |
@@ -247,6 +247,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 (parte 2) | **Martello**: Big bang, Rotazione, Schiacciamento |
 | 0.13 (parte 2) | **Martello** 1,2 / 1,5 / 2, il critico non aggiunge danno, **+10%** su un mostro in KO |
 | 0.12.1 | **Martello**: x1,5 / 1,5 / 2 (era 1,4 / 1,4 / 2) |
 | 0.10.4 | **Martello**: il 3° colpo fa x2,4 (prima x2,0) |

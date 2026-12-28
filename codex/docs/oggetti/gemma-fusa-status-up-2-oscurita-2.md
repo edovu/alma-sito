@@ -5,7 +5,7 @@ Gemma fusa: [Status up](../abilita/status-up.md) +2, [Oscurità](../abilita/oscu
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Elmo Glavenus, Elmo Seltas Regina.
+- Pezzi che danno questa gemma: Elmo Seltas Regina.
 
 ## A cosa serve
 

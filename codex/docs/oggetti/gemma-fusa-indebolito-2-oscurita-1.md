@@ -5,7 +5,6 @@ Gemma fusa: [Indebolito](../abilita/indebolito.md) +2, [Oscurità](../abilita/os
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Elmo Barioth.
 
 ## A cosa serve
 

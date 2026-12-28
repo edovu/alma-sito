@@ -13,7 +13,7 @@ Armatura di **rango C**, con i materiali del [Shogun Ceanataur](../mostri/031-sh
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Shogun Ceanataur | 37 | — | [Scherma](../abilita/scherma.md) 1 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×10<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×6 | 1.270 |
 | Cotta Shogun Ceanataur | 37 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×10<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×6 | 1.270 |
@@ -28,11 +28,11 @@ Armatura di **rango C**, con i materiali del [Shogun Ceanataur](../mostri/031-sh
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Shogun Ceanataur | 246 | 1 | [Scherma](../abilita/scherma.md) 2 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×18<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×4<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×10 | 18.650 |
-| Cotta Shogun Ceanataur | 246 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×18<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×4<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×10 | 18.650 |
-| Bracciali Shogun Ceanataur | 246 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×18<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×4<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×10 | 18.650 |
+| Elmo Shogun Ceanataur | 246 | 2 | [Scherma](../abilita/scherma.md) 2 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×18<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×4<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×10 | 18.650 |
+| Cotta Shogun Ceanataur | 246 | 2 | [Punto debole](../abilita/punto-debole.md) 2 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×18<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×4<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×10 | 18.650 |
+| Bracciali Shogun Ceanataur | 246 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×18<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×4<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×10 | 18.650 |
 | Spira Shogun Ceanataur | 246 | — | [Amicizia](../abilita/amicizia.md) 2 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×18<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×4<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×10 | 18.650 |
 | Schinieri Shogun Ceanataur | 246 | — | [Incessante](../abilita/incessante.md) 2 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×18<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×4<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×10 | 18.650 |
 | **Totale** | **1.230** | **3** |  |  |  |
@@ -43,13 +43,13 @@ Armatura di **rango C**, con i materiali del [Shogun Ceanataur](../mostri/031-sh
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Shogun Ceanataur | 390 | 1 | [Scherma](../abilita/scherma.md) 2 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×49<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×20<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.390 |
-| Cotta Shogun Ceanataur | 390 | 1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×49<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×20<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.390 |
-| Bracciali Shogun Ceanataur | 390 | 1 | [Lampo](../abilita/lampo.md) 1 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×49<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×20<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.390 |
-| Spira Shogun Ceanataur | 390 | 1 | [Amicizia](../abilita/amicizia.md) 2<br>[Benedizione](../abilita/benedizione.md) 1 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×49<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×20<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.390 |
-| Schinieri Shogun Ceanataur | 390 | 1 | [Incessante](../abilita/incessante.md) 2 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×49<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×20<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.390 |
+| Elmo Shogun Ceanataur | 390 | 2 | [Scherma](../abilita/scherma.md) 2 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×49<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×20<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.390 |
+| Cotta Shogun Ceanataur | 390 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×49<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×20<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.390 |
+| Bracciali Shogun Ceanataur | 390 | 2 | [Lampo](../abilita/lampo.md) 1 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×49<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×20<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.390 |
+| Spira Shogun Ceanataur | 390 | 2 | [Amicizia](../abilita/amicizia.md) 2<br>[Benedizione](../abilita/benedizione.md) 1 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×49<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×20<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.390 |
+| Schinieri Shogun Ceanataur | 390 | 2 | [Incessante](../abilita/incessante.md) 2 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×49<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×20<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.390 |
 | **Totale** | **1.950** | **5** |  |  |  |
 
 </div>
@@ -58,13 +58,13 @@ Armatura di **rango C**, con i materiali del [Shogun Ceanataur](../mostri/031-sh
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Shogun Ceanataur | 518 | 2 | [Scherma](../abilita/scherma.md) 2 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×93<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×48<br>[Shogun Ceanataur: Gemma](../oggetti/shogun-ceanataur-gemma.md) ×9<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.660 |
-| Cotta Shogun Ceanataur | 518 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×93<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×48<br>[Shogun Ceanataur: Gemma](../oggetti/shogun-ceanataur-gemma.md) ×9<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.660 |
-| Bracciali Shogun Ceanataur | 518 | 1 | [Lampo](../abilita/lampo.md) 1 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×93<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×48<br>[Shogun Ceanataur: Gemma](../oggetti/shogun-ceanataur-gemma.md) ×9<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.660 |
-| Spira Shogun Ceanataur | 518 | 1 | [Amicizia](../abilita/amicizia.md) 3<br>[Benedizione](../abilita/benedizione.md) 1 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×93<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×48<br>[Shogun Ceanataur: Gemma](../oggetti/shogun-ceanataur-gemma.md) ×9<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.660 |
-| Schinieri Shogun Ceanataur | 518 | 1 | [Incessante](../abilita/incessante.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×93<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×48<br>[Shogun Ceanataur: Gemma](../oggetti/shogun-ceanataur-gemma.md) ×9<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.660 |
+| Elmo Shogun Ceanataur | 518 | 3-2 | [Scherma](../abilita/scherma.md) 2 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×93<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×48<br>[Shogun Ceanataur: Gemma](../oggetti/shogun-ceanataur-gemma.md) ×9<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.660 |
+| Cotta Shogun Ceanataur | 518 | 3-1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×93<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×48<br>[Shogun Ceanataur: Gemma](../oggetti/shogun-ceanataur-gemma.md) ×9<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.660 |
+| Bracciali Shogun Ceanataur | 518 | 3 | [Lampo](../abilita/lampo.md) 1 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×93<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×48<br>[Shogun Ceanataur: Gemma](../oggetti/shogun-ceanataur-gemma.md) ×9<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.660 |
+| Spira Shogun Ceanataur | 518 | 2 | [Amicizia](../abilita/amicizia.md) 3<br>[Benedizione](../abilita/benedizione.md) 1 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×93<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×48<br>[Shogun Ceanataur: Gemma](../oggetti/shogun-ceanataur-gemma.md) ×9<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.660 |
+| Schinieri Shogun Ceanataur | 518 | 3 | [Incessante](../abilita/incessante.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×93<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×48<br>[Shogun Ceanataur: Gemma](../oggetti/shogun-ceanataur-gemma.md) ×9<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.660 |
 | **Totale** | **2.590** | **7** |  |  |  |
 
 </div>
@@ -73,16 +73,18 @@ Armatura di **rango C**, con i materiali del [Shogun Ceanataur](../mostri/031-sh
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Shogun Ceanataur | 673 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Indebolito](../abilita/indebolito.md) 2 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×450<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×270<br>[Shogun Ceanataur: Gemma](../oggetti/shogun-ceanataur-gemma.md) ×60<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.670 |
-| Cotta Shogun Ceanataur | 673 | 2 | [Furia](../abilita/furia.md) 2<br>[Opportunista](../abilita/opportunista.md) 2 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×450<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×270<br>[Shogun Ceanataur: Gemma](../oggetti/shogun-ceanataur-gemma.md) ×60<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.670 |
-| Bracciali Shogun Ceanataur | 673 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 2 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×450<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×270<br>[Shogun Ceanataur: Gemma](../oggetti/shogun-ceanataur-gemma.md) ×60<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.670 |
-| Spira Shogun Ceanataur | 673 | 1 | [Amicizia](../abilita/amicizia.md) 2<br>[Benedizione](../abilita/benedizione.md) 1 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×450<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×270<br>[Shogun Ceanataur: Gemma](../oggetti/shogun-ceanataur-gemma.md) ×60<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.670 |
-| Schinieri Shogun Ceanataur | 673 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×450<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×270<br>[Shogun Ceanataur: Gemma](../oggetti/shogun-ceanataur-gemma.md) ×60<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.670 |
+| Elmo Shogun Ceanataur | 673 | 3-2 | [Scherma](../abilita/scherma.md) 3<br>[Punto debole](../abilita/punto-debole.md) 1 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×450<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×270<br>[Shogun Ceanataur: Gemma](../oggetti/shogun-ceanataur-gemma.md) ×60<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.670 |
+| Cotta Shogun Ceanataur | 673 | 3-2 | [Punto debole](../abilita/punto-debole.md) 3<br>[Opportunista](../abilita/opportunista.md) 2 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×450<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×270<br>[Shogun Ceanataur: Gemma](../oggetti/shogun-ceanataur-gemma.md) ×60<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.670 |
+| Bracciali Shogun Ceanataur | 673 | 3-3 | [Lampo](../abilita/lampo.md) 2<br>[Benedizione](../abilita/benedizione.md) 1 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×450<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×270<br>[Shogun Ceanataur: Gemma](../oggetti/shogun-ceanataur-gemma.md) ×60<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.670 |
+| Spira Shogun Ceanataur | 673 | 3 | [Amicizia](../abilita/amicizia.md) 2<br>[Benedizione](../abilita/benedizione.md) 1 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×450<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×270<br>[Shogun Ceanataur: Gemma](../oggetti/shogun-ceanataur-gemma.md) ×60<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.670 |
+| Schinieri Shogun Ceanataur | 673 | 3-2 | [Incessante](../abilita/incessante.md) 3<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | [Shogun Ceanataur: Guscio](../oggetti/shogun-ceanataur-guscio.md) ×450<br>[Shogun Ceanataur: Lama](../oggetti/shogun-ceanataur-lama.md) ×270<br>[Shogun Ceanataur: Gemma](../oggetti/shogun-ceanataur-gemma.md) ×60<br>[Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.670 |
 | **Totale** | **3.365** | **9** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -94,6 +96,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

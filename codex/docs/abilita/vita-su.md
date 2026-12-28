@@ -29,13 +29,13 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Bullfango](../armature/set-bullfango.md) | D | Cinta (1 → 3) |
+| [Set Bullfango](../armature/set-bullfango.md) | D | Cinta (1 → 2) |
 | [Set Conga](../armature/set-conga.md) | D | Torso (1 → 3) |
 | [Set Blango](../armature/set-blango.md) | D | Stivali (1 → 2) |
 | [Set Hermitaur](../armature/set-hermitaur.md) | D | Elmo (1 → 3) |
 | [Set Giadrome](../armature/set-giadrome.md) | D | Cinta (1 → 2) |
 | [Set Fortuna](../armature/set-fortuna.md) | D | Cinta (1) |
-| [Set Ioprey](../armature/set-ioprey.md) | D | Cinta (1 → 3) |
+| [Set Ioprey](../armature/set-ioprey.md) | D | Cinta (2 → 3), Stivali (1) |
 | [Set Gendrome](../armature/set-gendrome.md) | D | Stivali (1) |
 | [Set Velocidrome](../armature/set-velocidrome.md) | D | Guanti (1) |
 | [Set Iodrome](../armature/set-iodrome.md) | D | Cinta (1 → 2) |
@@ -50,7 +50,7 @@
 | [Set Nerscylla](../armature/set-nerscylla.md) | C | Cinta (1 → 2) |
 | [Set Plesioth](../armature/set-plesioth.md) | C | Guanti (2) |
 | [Set Gobul](../armature/set-gobul.md) | C | Stivali (1 → 2) |
-| [Set Tigrex](../armature/set-tigrex.md) | C | Stivali (2) |
+| [Set Tigrex](../armature/set-tigrex.md) | C | Stivali (1) |
 | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Guanti (2) |
 | [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Stivali (1 → 2) |
 | [Set Rathalos](../armature/set-rathalos.md) | C | Cinta (1 → 2) |
@@ -91,11 +91,13 @@
 | Gemma fusa Vita su 2 · Fortezza 2 | 2 | 1 |  | 0 |
 | Gemma fusa Vita su 2 · Difesa su 2 | 2 | 1 |  | 0 |
 | Gemma fusa Vita su 2 | 2 | 1 |  | 0 |
+| Gemma fusa Vita su 2 · Metabolismo 2 | 2 | 1 |  | 0 |
 | Gemma fusa Vita su 3 | 3 | 1 |  | 0 |
 | Gemma fusa Vita su 3 · Ripresa 2 | 3 | 1 |  | 0 |
 | Gemma fusa Vita su 3 · Colpo doppio 2 | 3 | 1 |  | 0 |
 | Gemma fusa Vita su 3 · Schivata critica 2 · Pacifico 1 | 3 | 1 |  | 0 |
 | Gemma fusa Vita su 3 · Lampo 2 | 3 | 1 |  | 0 |
+| Gemma fusa Vita su 3 · Rifornimento 1 | 3 | 1 |  | 0 |
 | Gemma Vita su I | 1 | 60 | Gioiello suiko ×3<br>Bulldrome: Zanna ×17 | 20.200 |
 | Gemma Vita su II | 2 | 200 | Gioiello scorrisangue ×8<br>Gammoth: Zanna ×60<br>Astalos: Membrana ×17 | 833.600 |
 | Gemma Vita su III | 3 | 300 | Gioiello lapislazuli ×10<br>Gammoth: Gemma ×242<br>Astalos: Gemma ×95 | 2.500.000 |

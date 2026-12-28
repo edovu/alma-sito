@@ -12,7 +12,7 @@ Materiale **non comune** del [Deviljho](../mostri/085-deviljho.md), il mostro di
 
 - **Armi:** Drago III (tutte le classi, ×341)
 - **Armature:** [Set Deviljho](../armature/set-deviljho.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×270 a pezzo)
-- **Gemme:** [Gemma Attacco su II](gemma-attacco-su-ii.md) ×76, [Gemma Amicizia II](gemma-amicizia-ii.md) ×17, [Gemma Furia II](gemma-furia-ii.md) ×60, [Gemma Essenza del Deviljho I](gemma-essenza-del-deviljho-i.md) ×6, [Gemma Essenza del Deviljho II](gemma-essenza-del-deviljho-ii.md) ×45
+- **Gemme:** [Gemma Attacco su II](gemma-attacco-su-ii.md) ×76, [Gemma Amicizia II](gemma-amicizia-ii.md) ×17, [Gemma Furia II](gemma-furia-ii.md) ×60, [Gemma Essenza del Deviljho I](gemma-essenza-del-deviljho-i.md) ×6, [Gemma Essenza del Deviljho II](gemma-essenza-del-deviljho-ii.md) ×45, [Gemma Metabolismo II](gemma-metabolismo-ii.md) ×72
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

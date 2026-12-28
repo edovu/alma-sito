@@ -5,7 +5,6 @@ Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Evasione potente](../abilita
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Cotta Basarios, Cotta Kushala Daora.
 
 ## A cosa serve
 

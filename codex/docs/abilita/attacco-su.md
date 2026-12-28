@@ -31,7 +31,7 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Bullfango](../armature/set-bullfango.md) | D | Torso (1 → 3) |
+| [Set Bullfango](../armature/set-bullfango.md) | D | Torso (1 → 2) |
 | [Set Giadrome](../armature/set-giadrome.md) | D | Torso (1 → 3) |
 | [Set Hornetaur](../armature/set-hornetaur.md) | D | Torso (1 → 3) |
 | [Set Gendrome](../armature/set-gendrome.md) | D | Cinta (1) |
@@ -46,16 +46,15 @@
 | [Set Blangonga](../armature/set-blangonga.md) | C | Torso (1 → 2) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Cinta (2) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Guanti (2) |
-| [Set Gobul](../armature/set-gobul.md) | C | Cinta (1), Stivali (1 → 2) |
+| [Set Gobul](../armature/set-gobul.md) | C | Elmo (1), Cinta (1) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Cinta (1 → 2) |
 | [Set Basarios](../armature/set-basarios.md) | C | Cinta (1 → 2) |
 | [Set Rathalos](../armature/set-rathalos.md) | C | Guanti (1 → 2) |
 | [Set Kirin](../armature/set-kirin.md) | C | Guanti (1 → 2) |
-| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Stivali (1 → 2) |
+| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Stivali (1 → 3) |
 | [Set Nargacuga](../armature/set-nargacuga.md) | B | Stivali (1 → 2) |
 | [Set Teostra](../armature/set-teostra.md) | B | Torso (1 → 2) |
 | [Set Gammoth](../armature/set-gammoth.md) | B | Cinta (1 → 2) |
-| [Set Glavenus](../armature/set-glavenus.md) | B | Cinta (1 → 3) |
 | [Set Barioth](../armature/set-barioth.md) | B | Torso (1 → 2) |
 | [Set Diablos](../armature/set-diablos.md) | B | Elmo (1 → 2) |
 | [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Elmo (1 → 3) |
@@ -86,7 +85,6 @@
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Cinta (2) |
 | [Set Nakarkos](../armature/set-nakarkos.md) | S | Stivali (1 → 2) |
 | [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Elmo (2) |
-| [Set Fatalis](../armature/set-fatalis.md) | S | Guanti (1) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Torso (1), Stivali (1 → 2) |
 | [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Cinta (1 → 2) |
 
@@ -104,6 +102,9 @@
 | Gemma fusa Attacco su 2 · Stamina su 2 | 2 | 1 |  | 0 |
 | Gemma fusa Attacco su 2 · Anormalità 2 | 2 | 1 |  | 0 |
 | Gemma fusa Attacco su 2 · Fortezza 2 | 2 | 1 |  | 0 |
+| Gemma fusa Attacco su 2 · Lampo 2 | 2 | 1 |  | 0 |
+| Gemma fusa Attacco su 2 · Allenato 2 | 2 | 1 |  | 0 |
+| Gemma fusa Attacco su 2 · Ricercatore 2 | 2 | 1 |  | 0 |
 | Gemma fusa Attacco su 3 | 3 | 1 |  | 0 |
 | Gemma fusa Attacco su 3 · Colpo doppio 2 | 3 | 1 |  | 0 |
 | Gemma fusa Attacco su 3 · Pazienza 1 | 3 | 1 |  | 0 |
@@ -113,6 +114,7 @@
 | Gemma fusa Attacco su 3 · Ricerca dello status 1 | 3 | 1 |  | 0 |
 | Gemma fusa Attacco su 3 · Conversione critica 1 | 3 | 1 |  | 0 |
 | Gemma fusa Attacco su 3 · Oscurità 2 | 3 | 1 |  | 0 |
+| Gemma fusa Attacco su 3 · Attacco Status 2 | 3 | 1 |  | 0 |
 | Gemma Attacco su I | 1 | 120 | Gioiello akito ×3<br>Tigrex: Scaglia ×33<br>Tigrex: Zanna ×11 | 128.500 |
 | Gemma Attacco su II | 2 | 250 | Gioiello lapislazuli ×8<br>Deviljho: Zanna ×76<br>Amatsu: Pleura ×26 | 1.188.500 |
 | Gemma Attacco su III | 3 | 350 | Gioiello lapislazuli ×10<br>Deviljho: Gemma ×242<br>Amatsu: Gemma ×95 | 3.500.000 |

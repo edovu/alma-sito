@@ -54,7 +54,6 @@ Le **armi Status** aggiungono veleno, paralisi, sonno e fatica a quelli della lo
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Stivali (1) |
 | [Set Qurupeco](../armature/set-qurupeco.md) | C | Stivali (1) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Torso (1) |
-| [Set Rathian](../armature/set-rathian.md) | C | Cinta (1) |
 | [Set Plesioth](../armature/set-plesioth.md) | C | Elmo (1) |
 | [Set Malfestio](../armature/set-malfestio.md) | C | Torso (1) |
 | [Set Chameleos](../armature/set-chameleos.md) | B | Elmo (1) |

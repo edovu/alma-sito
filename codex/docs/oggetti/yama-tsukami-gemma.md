@@ -11,7 +11,7 @@ Materiale **raro** del [Yama Tsukami](../mostri/083-yama-tsukami.md), il mostro 
 ## A cosa serve
 
 - **Armature:** [Set Yama Tsukami](../armature/set-yama-tsukami.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
-- **Gemme:** [Gemma Status up III](gemma-status-up-iii.md) ×95
+- **Gemme:** [Gemma Status up III](gemma-status-up-iii.md) ×95, [Gemma Economo II](gemma-economo-ii.md) ×20, [Gemma Economo III](gemma-economo-iii.md) ×242, [Gemma Essenza dello Yama Tsukami II](gemma-essenza-dello-yama-tsukami-ii.md) ×15, [Gemma Essenza dello Yama Tsukami III](gemma-essenza-dello-yama-tsukami-iii.md) ×150
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

@@ -5,7 +5,6 @@ Gemma fusa: [Vita su](../abilita/vita-su.md) +2, [Difesa su](../abilita/difesa-s
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Schinieri Tigrex.
 
 ## A cosa serve
 

@@ -30,10 +30,10 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Genprey](../armature/set-genprey.md) | D | Stivali (3) |
-| [Set Velociprey](../armature/set-velociprey.md) | D | Cinta (3), Stivali (1 → 2) |
-| [Set Ioprey](../armature/set-ioprey.md) | D | Stivali (2) |
-| [Set Cephalos](../armature/set-cephalos.md) | D | Cinta (2) |
-| [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Torso (2), Cinta (2), Stivali (1 → 2) |
+| [Set Velociprey](../armature/set-velociprey.md) | D | Cinta (1), Stivali (1 → 2) |
+| [Set Ioprey](../armature/set-ioprey.md) | D | Stivali (2 → 3) |
+| [Set Cephalos](../armature/set-cephalos.md) | D | Cinta (2 → 3) |
+| [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Torso (1), Cinta (2), Stivali (1 → 2) |
 | [Set Gypceros](../armature/set-gypceros.md) | C | Torso (2) |
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Torso (1 → 2) |
 | [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Guanti (2) |
@@ -41,7 +41,8 @@
 | [Set Nargacuga](../armature/set-nargacuga.md) | B | Guanti (2) |
 | [Set Gammoth](../armature/set-gammoth.md) | B | Torso (2) |
 | [Set Chameleos](../armature/set-chameleos.md) | B | Stivali (3) |
-| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Stivali (2) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Stivali (2 → 3) |
+| [Set Raviente](../armature/set-raviente.md) | S | Elmo (1), Torso (1), Guanti (1), Cinta (1), Stivali (1) |
 
 ### Gemme
 
@@ -50,6 +51,9 @@
 | Gemma fusa Evasione assoluta 2 | 2 | 1 |  | 0 |
 | Gemma fusa Evasione assoluta 3 | 3 | 1 |  | 0 |
 | Gemma fusa Evasione assoluta 3 · Occhio critico 2 | 3 | 1 |  | 0 |
+| Gemma fusa Evasione assoluta 3 · Vita su 1 | 3 | 1 |  | 0 |
+| Gemma fusa Evasione assoluta 3 · Attacco perforante 1 | 3 | 1 |  | 0 |
+| Gemma fusa Evasione assoluta 3 · Difesa su 2 | 3 | 1 |  | 0 |
 | Gemma Evasione assoluta I | 1 | 120 | Gioiello akito ×3<br>Nargacuga: Zanna ×28 | 42.600 |
 | Gemma Evasione assoluta II | 2 | 250 | Gioiello lucedisol ×8<br>Amatsu: Pleura ×60<br>Lunastra: Criniera ×17 | 385.500 |
 | Gemma Evasione assoluta III | 3 | 350 | Gioiello lapislazuli ×10<br>Amatsu: Gemma ×242<br>Lunastra: Gemma ×95 | 3.500.000 |
@@ -67,6 +71,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 (parte 6) | Ogni pezzo ha **Evasione assoluta, Amicizia, Instancabile, Maledizione e Maestria**; non si scioglie |
 | 0.11.4 | Nuove gemme: **Compensazione**, **Tenacia**, **Benedizione**, **Evasione assoluta** (I / II / III), essenze di **Avidità**, **Saggezza** e **Fortuna** |
 | 0.11 | Nuove **Schivata critica**, **Evasione potente**, **Evasione assoluta** |
 

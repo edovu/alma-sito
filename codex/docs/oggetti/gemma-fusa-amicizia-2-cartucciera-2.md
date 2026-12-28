@@ -5,7 +5,6 @@ Gemma fusa: [Amicizia](../abilita/amicizia.md) +2, [Cartucciera](../abilita/cart
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Elmo Yian Kut-Ku blu.
 
 ## A cosa serve
 

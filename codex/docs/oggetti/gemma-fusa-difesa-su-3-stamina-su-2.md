@@ -5,7 +5,7 @@ Gemma fusa: [Difesa su](../abilita/difesa-su.md) +3, [Stamina su](../abilita/sta
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Schinieri Lao-Shan Lung, Spira Deviljho.
+- Pezzi che danno questa gemma: Schinieri Lao-Shan Lung.
 
 ## A cosa serve
 

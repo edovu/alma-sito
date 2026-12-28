@@ -14,7 +14,7 @@ Armatura di **rango A**, con i materiali del [Rajang](../mostri/077-rajang.md) (
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Rajang | 81 | 1 | [Spartito d'attacco](../abilita/spartito-d-attacco.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×10 | 4.260 |
 | Cotta Rajang | 81 | 1 | [Vita su](../abilita/vita-su.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×10 | 4.260 |
@@ -29,13 +29,13 @@ Armatura di **rango A**, con i materiali del [Rajang](../mostri/077-rajang.md) (
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rajang | 283 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Spartito d'attacco](../abilita/spartito-d-attacco.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×18<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×4 | 23.830 |
-| Cotta Rajang | 283 | 2 | [Vita su](../abilita/vita-su.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×18<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×4 | 23.830 |
-| Bracciali Rajang | 283 | 1 | [Adrenalina](../abilita/adrenalina.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×18<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×4 | 23.830 |
-| Spira Rajang | 283 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×18<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×4 | 23.830 |
-| Schinieri Rajang | 283 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×18<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×4 | 23.830 |
+| Elmo Rajang | 283 | 1-1 | [Recupero](../abilita/recupero.md) 2<br>[Spartito d'attacco](../abilita/spartito-d-attacco.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×18<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×4 | 23.830 |
+| Cotta Rajang | 283 | 1-1 | [Vita su](../abilita/vita-su.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×18<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×4 | 23.830 |
+| Bracciali Rajang | 283 | 2 | [Adrenalina](../abilita/adrenalina.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×18<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×4 | 23.830 |
+| Spira Rajang | 283 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×18<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×4 | 23.830 |
+| Schinieri Rajang | 283 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×18<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×4 | 23.830 |
 | **Totale** | **1.415** | **7** |  |  |  |
 
 </div>
@@ -44,13 +44,13 @@ Armatura di **rango A**, con i materiali del [Rajang](../mostri/077-rajang.md) (
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rajang | 416 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Spartito d'attacco](../abilita/spartito-d-attacco.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×49<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.950 |
-| Cotta Rajang | 416 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×49<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.950 |
-| Bracciali Rajang | 416 | 2 | [Adrenalina](../abilita/adrenalina.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×49<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.950 |
-| Spira Rajang | 416 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×49<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.950 |
-| Schinieri Rajang | 416 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×49<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.950 |
+| Elmo Rajang | 416 | 2-1 | [Recupero](../abilita/recupero.md) 2<br>[Spartito d'attacco](../abilita/spartito-d-attacco.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×49<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.950 |
+| Cotta Rajang | 416 | 2-1 | [Vita su](../abilita/vita-su.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×49<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.950 |
+| Bracciali Rajang | 416 | 2-1 | [Adrenalina](../abilita/adrenalina.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×49<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.950 |
+| Spira Rajang | 416 | 2 | [Attacco su](../abilita/attacco-su.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×49<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.950 |
+| Schinieri Rajang | 416 | 2-1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×49<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.950 |
 | **Totale** | **2.080** | **9** |  |  |  |
 
 </div>
@@ -59,13 +59,13 @@ Armatura di **rango A**, con i materiali del [Rajang](../mostri/077-rajang.md) (
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rajang | 538 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Spartito d'attacco](../abilita/spartito-d-attacco.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×93<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×48<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.390 |
-| Cotta Rajang | 538 | 3 | [Vita su](../abilita/vita-su.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×93<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×48<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.390 |
-| Bracciali Rajang | 538 | 2 | [Adrenalina](../abilita/adrenalina.md) 3 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×93<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×48<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.390 |
-| Spira Rajang | 538 | 2 | [Furia](../abilita/furia.md) 1<br>[Scherma](../abilita/scherma.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×93<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×48<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.390 |
-| Schinieri Rajang | 538 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×93<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×48<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.390 |
+| Elmo Rajang | 538 | 3-1 | [Recupero](../abilita/recupero.md) 2<br>[Spartito d'attacco](../abilita/spartito-d-attacco.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×93<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×48<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.390 |
+| Cotta Rajang | 538 | 2-2-1 | [Vita su](../abilita/vita-su.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×93<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×48<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.390 |
+| Bracciali Rajang | 538 | 3-1 | [Adrenalina](../abilita/adrenalina.md) 3 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×93<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×48<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.390 |
+| Spira Rajang | 538 | 3-1 | [Furia](../abilita/furia.md) 1<br>[Scherma](../abilita/scherma.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×93<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×48<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.390 |
+| Schinieri Rajang | 538 | 3-1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×93<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×48<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.390 |
 | **Totale** | **2.690** | **11** |  |  |  |
 
 </div>
@@ -74,16 +74,18 @@ Armatura di **rango A**, con i materiali del [Rajang](../mostri/077-rajang.md) (
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rajang | 682 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Spartito d'attacco](../abilita/spartito-d-attacco.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×450<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×270<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.540 |
-| Cotta Rajang | 682 | 3 | [Fortezza](../abilita/fortezza.md) 3<br>[Opportunista](../abilita/opportunista.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×450<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×270<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.540 |
-| Bracciali Rajang | 682 | 3 | [Adrenalina](../abilita/adrenalina.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×450<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×270<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.540 |
-| Spira Rajang | 682 | 2 | [Furia](../abilita/furia.md) 3<br>[Scherma](../abilita/scherma.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×450<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×270<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.540 |
-| Schinieri Rajang | 682 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Kickboxer](../abilita/kickboxer.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×450<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×270<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.540 |
+| Elmo Rajang | 682 | 3-3-1 | [Recupero](../abilita/recupero.md) 3<br>[Spartito d'attacco](../abilita/spartito-d-attacco.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×450<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×270<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.540 |
+| Cotta Rajang | 682 | 3-2-1 | [Fortezza](../abilita/fortezza.md) 3<br>[Opportunista](../abilita/opportunista.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×450<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×270<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.540 |
+| Bracciali Rajang | 682 | 3-3-1 | [Adrenalina](../abilita/adrenalina.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×450<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×270<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.540 |
+| Spira Rajang | 682 | 3-2 | [Furia](../abilita/furia.md) 3<br>[Scherma](../abilita/scherma.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×450<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×270<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.540 |
+| Schinieri Rajang | 682 | 3-2 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Kickboxer](../abilita/kickboxer.md) 2 | [Rajang: Artiglio](../oggetti/rajang-artiglio.md) ×450<br>[Rajang: Pelliccia](../oggetti/rajang-pelliccia.md) ×270<br>[Rajang: Gemma](../oggetti/rajang-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.540 |
 | **Totale** | **3.410** | **13** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -95,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

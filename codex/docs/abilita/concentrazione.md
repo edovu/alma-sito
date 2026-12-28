@@ -48,6 +48,9 @@
 | Gemma fusa Concentrazione 2 · Attacco su 2 | 2 | 1 |  | 0 |
 | Gemma fusa Concentrazione 2 · Schivata critica 2 | 2 | 1 |  | 0 |
 | Gemma fusa Concentrazione 2 · Bonus critico 2 | 2 | 1 |  | 0 |
+| Gemma fusa Concentrazione 2 · Benedizione 1 | 2 | 1 |  | 0 |
+| Gemma fusa Concentrazione 2 · Spirito di gruppo 2 | 2 | 1 |  | 0 |
+| Gemma fusa Concentrazione 2 · Specialista delle parti 2 | 2 | 1 |  | 0 |
 | Gemma Concentrazione I | 1 | 120 | Gioiello akito ×3<br>Malfestio: Becco ×28 | 55.900 |
 | Gemma Concentrazione II | 2 | 250 | Gioiello scorrisangue ×8<br>Shagaru Magala: Mantello ×60<br>Rajang furioso: Pelle ×17 | 833.600 |
 

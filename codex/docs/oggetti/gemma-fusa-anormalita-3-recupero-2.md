@@ -5,7 +5,6 @@ Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Recupero](../abilita/re
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Bracciali Chameleos.
 
 ## A cosa serve
 

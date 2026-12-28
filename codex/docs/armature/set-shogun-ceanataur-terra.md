@@ -1,9 +1,9 @@
 # Set Shogun Ceanataur terra
 
-Armatura di **rango B**, con i materiali del [Shogun Ceanataur terra](../mostri/070-shogun-ceanataur-terra.md) (grado 70), 5 pezzi. Essenza: [Anima Blu](../abilita/anima-blu.md).
+Armatura di **rango B**, con i materiali del [Shogun Ceanataur terra](../mostri/070-shogun-ceanataur-terra.md) (grado 70), 5 pezzi. Essenza: [Anima Rossa](../abilita/anima-rossa.md).
 
-!!! abstract "Anima Blu"
-    Moltiplicatore critico +0,05 sempre; se l'ultimo colpo con un'anima sul mostro è di un altro giocatore con l'Anima Rossa, affinità +15 e critico +0,05 in più (cambio d'anima). Servono 2 pezzi (o una gemma II / III). Con anche l'Anima Rossa vale solo quella del pezzo più in alto (Elmo, Torso, Guanti, Cinta, Stivali, talismano, arma). Si attiva con 2 pezzi.
+!!! abstract "Anima Rossa"
+    Danni sempre ×1,05; se l'ultimo colpo con un'anima sul mostro è di un altro giocatore con l'Anima Blu, il colpo fa in più ×1,1 (cambio d'anima). Servono 2 pezzi (o una gemma II / III). Con anche l'Anima Blu vale solo quella del pezzo più in alto (Elmo, Torso, Guanti, Cinta, Stivali, talismano, arma). Si attiva con 2 pezzi.
 
 ## Pezzi
 
@@ -13,10 +13,10 @@ Armatura di **rango B**, con i materiali del [Shogun Ceanataur terra](../mostri/
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Shogun Ceanataur terra | 75 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×10 | 3.750 |
-| Cotta Shogun Ceanataur terra | 75 | 1 | [Scherma](../abilita/scherma.md) 1 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×10 | 3.750 |
+| Cotta Shogun Ceanataur terra | 75 | 1 | [Spirito di gruppo](../abilita/spirito-di-gruppo.md) 1 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×10 | 3.750 |
 | Bracciali Shogun Ceanataur terra | 75 | 1 | [Amicizia](../abilita/amicizia.md) 1 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×10 | 3.750 |
 | Spira Shogun Ceanataur terra | 75 | — | [Opportunista](../abilita/opportunista.md) 1 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×10 | 3.750 |
 | Schinieri Shogun Ceanataur terra | 75 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×10 | 3.750 |
@@ -28,13 +28,13 @@ Armatura di **rango B**, con i materiali del [Shogun Ceanataur terra](../mostri/
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Shogun Ceanataur terra | 278 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×18<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×4 | 23.020 |
-| Cotta Shogun Ceanataur terra | 278 | 1 | [Scherma](../abilita/scherma.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×18<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×4 | 23.020 |
-| Bracciali Shogun Ceanataur terra | 278 | 1 | [Amicizia](../abilita/amicizia.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×18<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×4 | 23.020 |
-| Spira Shogun Ceanataur terra | 278 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×18<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×4 | 23.020 |
-| Schinieri Shogun Ceanataur terra | 278 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×18<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×4 | 23.020 |
+| Elmo Shogun Ceanataur terra | 278 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×18<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×4 | 23.020 |
+| Cotta Shogun Ceanataur terra | 278 | 2 | [Spirito di gruppo](../abilita/spirito-di-gruppo.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×18<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×4 | 23.020 |
+| Bracciali Shogun Ceanataur terra | 278 | 2 | [Amicizia](../abilita/amicizia.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×18<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×4 | 23.020 |
+| Spira Shogun Ceanataur terra | 278 | 2 | [Opportunista](../abilita/opportunista.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×18<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×4 | 23.020 |
+| Schinieri Shogun Ceanataur terra | 278 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×18<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×4 | 23.020 |
 | **Totale** | **1.390** | **5** |  |  |  |
 
 </div>
@@ -43,13 +43,13 @@ Armatura di **rango B**, con i materiali del [Shogun Ceanataur terra](../mostri/
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Shogun Ceanataur terra | 413 | 2 | [Lampo](../abilita/lampo.md) 1 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×49<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.630 |
-| Cotta Shogun Ceanataur terra | 413 | 2 | [Scherma](../abilita/scherma.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×49<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.630 |
-| Bracciali Shogun Ceanataur terra | 413 | 1 | [Amicizia](../abilita/amicizia.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×49<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.630 |
-| Spira Shogun Ceanataur terra | 413 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×49<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.630 |
-| Schinieri Shogun Ceanataur terra | 413 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×49<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.630 |
+| Elmo Shogun Ceanataur terra | 413 | 2-2 | [Lampo](../abilita/lampo.md) 1 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×49<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.630 |
+| Cotta Shogun Ceanataur terra | 413 | 2-1 | [Spirito di gruppo](../abilita/spirito-di-gruppo.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×49<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.630 |
+| Bracciali Shogun Ceanataur terra | 413 | 2 | [Amicizia](../abilita/amicizia.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×49<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.630 |
+| Spira Shogun Ceanataur terra | 413 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×49<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.630 |
+| Schinieri Shogun Ceanataur terra | 413 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×49<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.630 |
 | **Totale** | **2.065** | **7** |  |  |  |
 
 </div>
@@ -58,13 +58,13 @@ Armatura di **rango B**, con i materiali del [Shogun Ceanataur terra](../mostri/
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Shogun Ceanataur terra | 535 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×93<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×48<br>[Shogun Ceanataur terra: Gemma](../oggetti/shogun-ceanataur-terra-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.900 |
-| Cotta Shogun Ceanataur terra | 535 | 2 | [Scherma](../abilita/scherma.md) 3 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×93<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×48<br>[Shogun Ceanataur terra: Gemma](../oggetti/shogun-ceanataur-terra-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.900 |
-| Bracciali Shogun Ceanataur terra | 535 | 2 | [Amicizia](../abilita/amicizia.md) 3 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×93<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×48<br>[Shogun Ceanataur terra: Gemma](../oggetti/shogun-ceanataur-terra-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.900 |
-| Spira Shogun Ceanataur terra | 535 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×93<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×48<br>[Shogun Ceanataur terra: Gemma](../oggetti/shogun-ceanataur-terra-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.900 |
-| Schinieri Shogun Ceanataur terra | 535 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Incessante](../abilita/incessante.md) 1 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×93<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×48<br>[Shogun Ceanataur terra: Gemma](../oggetti/shogun-ceanataur-terra-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.900 |
+| Elmo Shogun Ceanataur terra | 535 | 3-1 | [Lampo](../abilita/lampo.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×93<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×48<br>[Shogun Ceanataur terra: Gemma](../oggetti/shogun-ceanataur-terra-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.900 |
+| Cotta Shogun Ceanataur terra | 535 | 3-1 | [Spirito di gruppo](../abilita/spirito-di-gruppo.md) 3 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×93<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×48<br>[Shogun Ceanataur terra: Gemma](../oggetti/shogun-ceanataur-terra-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.900 |
+| Bracciali Shogun Ceanataur terra | 535 | 3-1 | [Amicizia](../abilita/amicizia.md) 3 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×93<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×48<br>[Shogun Ceanataur terra: Gemma](../oggetti/shogun-ceanataur-terra-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.900 |
+| Spira Shogun Ceanataur terra | 535 | 3 | [Opportunista](../abilita/opportunista.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×93<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×48<br>[Shogun Ceanataur terra: Gemma](../oggetti/shogun-ceanataur-terra-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.900 |
+| Schinieri Shogun Ceanataur terra | 535 | 3-1 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Incessante](../abilita/incessante.md) 1 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×93<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×48<br>[Shogun Ceanataur terra: Gemma](../oggetti/shogun-ceanataur-terra-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.900 |
 | **Totale** | **2.675** | **9** |  |  |  |
 
 </div>
@@ -73,16 +73,18 @@ Armatura di **rango B**, con i materiali del [Shogun Ceanataur terra](../mostri/
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Shogun Ceanataur terra | 680 | 2 | [Punto debole](../abilita/punto-debole.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×450<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×270<br>[Shogun Ceanataur terra: Gemma](../oggetti/shogun-ceanataur-terra-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 224.720 |
-| Cotta Shogun Ceanataur terra | 680 | 3 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Scherma](../abilita/scherma.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×450<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×270<br>[Shogun Ceanataur terra: Gemma](../oggetti/shogun-ceanataur-terra-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 224.720 |
-| Bracciali Shogun Ceanataur terra | 680 | 2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Amicizia](../abilita/amicizia.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×450<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×270<br>[Shogun Ceanataur terra: Gemma](../oggetti/shogun-ceanataur-terra-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 224.720 |
-| Spira Shogun Ceanataur terra | 680 | 2 | [Furia](../abilita/furia.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×450<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×270<br>[Shogun Ceanataur terra: Gemma](../oggetti/shogun-ceanataur-terra-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 224.720 |
-| Schinieri Shogun Ceanataur terra | 680 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Incessante](../abilita/incessante.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×450<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×270<br>[Shogun Ceanataur terra: Gemma](../oggetti/shogun-ceanataur-terra-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 224.720 |
+| Elmo Shogun Ceanataur terra | 680 | 3-2 | [Punto debole](../abilita/punto-debole.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×450<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×270<br>[Shogun Ceanataur terra: Gemma](../oggetti/shogun-ceanataur-terra-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 224.720 |
+| Cotta Shogun Ceanataur terra | 680 | 3-2-1 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Spirito di gruppo](../abilita/spirito-di-gruppo.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×450<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×270<br>[Shogun Ceanataur terra: Gemma](../oggetti/shogun-ceanataur-terra-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 224.720 |
+| Bracciali Shogun Ceanataur terra | 680 | 3-2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Amicizia](../abilita/amicizia.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×450<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×270<br>[Shogun Ceanataur terra: Gemma](../oggetti/shogun-ceanataur-terra-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 224.720 |
+| Spira Shogun Ceanataur terra | 680 | 3-2 | [Furia](../abilita/furia.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×450<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×270<br>[Shogun Ceanataur terra: Gemma](../oggetti/shogun-ceanataur-terra-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 224.720 |
+| Schinieri Shogun Ceanataur terra | 680 | 3-2 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Incessante](../abilita/incessante.md) 2 | [Shogun Ceanataur terra: Guscio](../oggetti/shogun-ceanataur-terra-guscio.md) ×450<br>[Shogun Ceanataur terra: Corazza](../oggetti/shogun-ceanataur-terra-corazza.md) ×270<br>[Shogun Ceanataur terra: Gemma](../oggetti/shogun-ceanataur-terra-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 224.720 |
 | **Totale** | **3.400** | **11** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -94,6 +96,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

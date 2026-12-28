@@ -11,6 +11,7 @@ Materiale **comune** del [Shen Gaoren](../mostri/097-shen-gaoren.md), il mostro 
 ## A cosa serve
 
 - **Armature:** [Set Shen Gaoren](../armature/set-shen-gaoren.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
+- **Gemme:** [Gemma Ferite aperte I](gemma-ferite-aperte-i.md) ×28, [Gemma Essenza dello Shen Gaoren I](gemma-essenza-dello-shen-gaoren-i.md) ×10
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

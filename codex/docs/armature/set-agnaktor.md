@@ -1,6 +1,10 @@
 # Set Agnaktor
 
-Armatura di **rango B**, con i materiali del [Agnaktor](../mostri/054-agnaktor.md) (grado 54), 5 pezzi.
+Armatura di **rango B**, con i materiali del [Agnaktor](../mostri/054-agnaktor.md) (grado 54), 5 pezzi. Essenza: [Essenza dell'Agnaktor](../abilita/essenza-dell-agnaktor.md).
+
+!!! abstract "Essenza dell'Agnaktor"
+    - **Livello 1** (2 pezzi): le armi del ramo Fiamma fanno ×1,05 di attacco
+    - **Livello 2** (3 o più pezzi): le armi del ramo Fiamma fanno ×1,1 di attacco
 
 ## Pezzi
 
@@ -10,7 +14,7 @@ Armatura di **rango B**, con i materiali del [Agnaktor](../mostri/054-agnaktor.m
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Agnaktor | 60 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 1 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×10 | 2.650 |
 | Cotta Agnaktor | 60 | 1 | [Amicizia](../abilita/amicizia.md) 1 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×10 | 2.650 |
@@ -25,13 +29,13 @@ Armatura di **rango B**, con i materiali del [Agnaktor](../mostri/054-agnaktor.m
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Agnaktor | 265 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×18<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×4 | 21.200 |
-| Cotta Agnaktor | 265 | 1 | [Amicizia](../abilita/amicizia.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×18<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×4 | 21.200 |
-| Bracciali Agnaktor | 265 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×18<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×4 | 21.200 |
-| Spira Agnaktor | 265 | 1 | [Status up](../abilita/status-up.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×18<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×4 | 21.200 |
-| Schinieri Agnaktor | 265 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×18<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×4 | 21.200 |
+| Elmo Agnaktor | 265 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×18<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×4 | 21.200 |
+| Cotta Agnaktor | 265 | 2 | [Amicizia](../abilita/amicizia.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×18<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×4 | 21.200 |
+| Bracciali Agnaktor | 265 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×18<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×4 | 21.200 |
+| Spira Agnaktor | 265 | 2 | [Status up](../abilita/status-up.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×18<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×4 | 21.200 |
+| Schinieri Agnaktor | 265 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×18<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×4 | 21.200 |
 | **Totale** | **1.325** | **5** |  |  |  |
 
 </div>
@@ -40,13 +44,13 @@ Armatura di **rango B**, con i materiali del [Agnaktor](../mostri/054-agnaktor.m
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Agnaktor | 403 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×49<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.640 |
-| Cotta Agnaktor | 403 | 2 | [Amicizia](../abilita/amicizia.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×49<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.640 |
-| Bracciali Agnaktor | 403 | 1 | [Oscurità](../abilita/oscurita.md) 1 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×49<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.640 |
-| Spira Agnaktor | 403 | 1 | [Status up](../abilita/status-up.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×49<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.640 |
-| Schinieri Agnaktor | 403 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×49<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.640 |
+| Elmo Agnaktor | 403 | 2-1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×49<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.640 |
+| Cotta Agnaktor | 403 | 2-1 | [Amicizia](../abilita/amicizia.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×49<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.640 |
+| Bracciali Agnaktor | 403 | 2 | [Oscurità](../abilita/oscurita.md) 1 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×49<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.640 |
+| Spira Agnaktor | 403 | 2 | [Status up](../abilita/status-up.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×49<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.640 |
+| Schinieri Agnaktor | 403 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×49<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.640 |
 | **Totale** | **2.015** | **7** |  |  |  |
 
 </div>
@@ -55,13 +59,13 @@ Armatura di **rango B**, con i materiali del [Agnaktor](../mostri/054-agnaktor.m
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Agnaktor | 528 | 2 | [Oscurità](../abilita/oscurita.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×93<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×48<br>[Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.500 |
-| Cotta Agnaktor | 528 | 2 | [Amicizia](../abilita/amicizia.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×93<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×48<br>[Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.500 |
-| Bracciali Agnaktor | 528 | 2 | [Oscurità](../abilita/oscurita.md) 1 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×93<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×48<br>[Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.500 |
-| Spira Agnaktor | 528 | 1 | [Status up](../abilita/status-up.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×93<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×48<br>[Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.500 |
-| Schinieri Agnaktor | 528 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×93<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×48<br>[Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.500 |
+| Elmo Agnaktor | 528 | 3-2 | [Oscurità](../abilita/oscurita.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×93<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×48<br>[Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.500 |
+| Cotta Agnaktor | 528 | 3-2 | [Amicizia](../abilita/amicizia.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×93<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×48<br>[Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.500 |
+| Bracciali Agnaktor | 528 | 3-2 | [Oscurità](../abilita/oscurita.md) 1 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×93<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×48<br>[Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.500 |
+| Spira Agnaktor | 528 | 3 | [Status up](../abilita/status-up.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×93<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×48<br>[Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.500 |
+| Schinieri Agnaktor | 528 | 3-1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×93<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×48<br>[Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.500 |
 | **Totale** | **2.640** | **9** |  |  |  |
 
 </div>
@@ -70,16 +74,18 @@ Armatura di **rango B**, con i materiali del [Agnaktor](../mostri/054-agnaktor.m
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Agnaktor | 677 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Punto debole](../abilita/punto-debole.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×450<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×270<br>[Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.580 |
-| Cotta Agnaktor | 677 | 3 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Amicizia](../abilita/amicizia.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×450<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×270<br>[Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.580 |
-| Bracciali Agnaktor | 677 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Indebolito](../abilita/indebolito.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×450<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×270<br>[Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.580 |
-| Spira Agnaktor | 677 | 2 | [Anormalità](../abilita/anormalita.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×450<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×270<br>[Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.580 |
-| Schinieri Agnaktor | 677 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Instancabile](../abilita/instancabile.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×450<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×270<br>[Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.580 |
+| Elmo Agnaktor | 677 | 3-2 | [Oscurità](../abilita/oscurita.md) 2<br>[Punto debole](../abilita/punto-debole.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×450<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×270<br>[Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.580 |
+| Cotta Agnaktor | 677 | 3-3-1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Amicizia](../abilita/amicizia.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×450<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×270<br>[Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.580 |
+| Bracciali Agnaktor | 677 | 3-2 | [Oscurità](../abilita/oscurita.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×450<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×270<br>[Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.580 |
+| Spira Agnaktor | 677 | 3-2 | [Anormalità](../abilita/anormalita.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×450<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×270<br>[Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.580 |
+| Schinieri Agnaktor | 677 | 3-2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Instancabile](../abilita/instancabile.md) 2 | [Agnaktor: Scaglia](../oggetti/agnaktor-scaglia.md) ×450<br>[Agnaktor: Corazza](../oggetti/agnaktor-corazza.md) ×270<br>[Agnaktor: Gemma](../oggetti/agnaktor-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.580 |
 | **Totale** | **3.385** | **11** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -91,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

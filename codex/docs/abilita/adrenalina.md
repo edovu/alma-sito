@@ -35,7 +35,7 @@
 | [Set Khezu](../armature/set-khezu.md) | C | Stivali (1 → 2) |
 | [Set Rathian](../armature/set-rathian.md) | C | Stivali (1 → 2) |
 | [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Torso (1 → 3) |
-| [Set Gore Magala](../armature/set-gore-magala.md) | A | Cinta (1 → 2) |
+| [Set Gore Magala](../armature/set-gore-magala.md) | A | Cinta (1 → 3) |
 | [Set Rajang](../armature/set-rajang.md) | A | Guanti (1 → 3) |
 | [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Stivali (1 → 3) |
 | [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Cinta (2) |
@@ -54,6 +54,7 @@
 | Gemma fusa Adrenalina 3 · Tenacia 1 | 3 | 1 |  | 0 |
 | Gemma fusa Adrenalina 3 · Stamina su 2 | 3 | 1 |  | 0 |
 | Gemma fusa Adrenalina 3 · Lampo 2 | 3 | 1 |  | 0 |
+| Gemma fusa Adrenalina 3 · Scherma 2 | 3 | 1 |  | 0 |
 | Gemma Adrenalina I | 1 | 120 | Gioiello akito ×3<br>Khezu rosso: Fluido ×28 | 55.900 |
 | Gemma Adrenalina II | 2 | 250 | Gioiello scorrisangue ×8<br>Rajang furioso: Pelle ×60<br>Alatreon: Placca ×17 | 833.600 |
 | Gemma Adrenalina III | 3 | 350 | Gioiello lapislazuli ×10<br>Rajang furioso: Gemma ×242<br>Alatreon: Gemma ×95 | 3.500.000 |

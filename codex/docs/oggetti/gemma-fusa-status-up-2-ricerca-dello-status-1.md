@@ -5,7 +5,6 @@ Gemma fusa: [Status up](../abilita/status-up.md) +2, [Ricerca dello status](../a
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Spira Rathian.
 
 ## A cosa serve
 

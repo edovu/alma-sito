@@ -11,6 +11,7 @@ Materiale **comune** del [Yama Tsukami](../mostri/083-yama-tsukami.md), il mostr
 ## A cosa serve
 
 - **Armature:** [Set Yama Tsukami](../armature/set-yama-tsukami.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
+- **Gemme:** [Gemma Economo I](gemma-economo-i.md) ×34, [Gemma Essenza dello Yama Tsukami I](gemma-essenza-dello-yama-tsukami-i.md) ×10
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

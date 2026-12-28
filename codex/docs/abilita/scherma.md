@@ -35,17 +35,16 @@
 | [Set Bulldrome](../armature/set-bulldrome.md) | D | Guanti (1 → 2) |
 | [Set Seltas](../armature/set-seltas.md) | C | Elmo (1 → 2) |
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Cinta (1) |
-| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Elmo (1 → 2) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Elmo (1 → 3) |
 | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Stivali (1 → 2) |
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Elmo (1 → 2) |
 | [Set Gammoth](../armature/set-gammoth.md) | B | Torso (1 → 2) |
 | [Set Astalos](../armature/set-astalos.md) | B | Stivali (1 → 2) |
-| [Set Mizutsune](../armature/set-mizutsune.md) | B | Elmo (1 → 2) |
+| [Set Mizutsune](../armature/set-mizutsune.md) | B | Elmo (1 → 3) |
 | [Set Diablos](../armature/set-diablos.md) | B | Elmo (2) |
-| [Set Zinogre](../armature/set-zinogre.md) | B | Stivali (2) |
+| [Set Zinogre](../armature/set-zinogre.md) | B | Stivali (2 → 3) |
 | [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Elmo (1 → 3) |
 | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Guanti (1 → 2) |
-| [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Torso (1 → 3) |
 | [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Stivali (2) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Cinta (1 → 2) |
 | [Set Diablos nera](../armature/set-diablos-nera.md) | A | Stivali (1 → 3) |
@@ -77,6 +76,9 @@
 | Gemma fusa Scherma 3 · Tenacia 1 | 3 | 1 |  | 0 |
 | Gemma fusa Scherma 3 · Conversione critica 1 | 3 | 1 |  | 0 |
 | Gemma fusa Scherma 3 · Colpo fortunato 1 | 3 | 1 |  | 0 |
+| Gemma fusa Scherma 3 · Lampo 1 | 3 | 1 |  | 0 |
+| Gemma fusa Scherma 3 · Punto debole 1 | 3 | 1 |  | 0 |
+| Gemma fusa Scherma 3 · Attacco paralisi 1 | 3 | 1 |  | 0 |
 | Gemma Scherma I | 1 | 120 | Gioiello akito ×3<br>Yian Kut-Ku blu: Scaglia ×28 | 55.900 |
 | Gemma Scherma II | 2 | 250 | Gioiello scorrisangue ×8<br>Seregios: Scaglia ×60<br>Diablos nera: Corno ×17 | 833.600 |
 | Gemma Scherma III | 3 | 350 | Gioiello lapislazuli ×10<br>Seregios: Gemma ×242<br>Diablos nera: Gemma ×95 | 3.500.000 |

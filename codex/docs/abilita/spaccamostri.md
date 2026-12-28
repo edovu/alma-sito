@@ -9,7 +9,7 @@
 | Categoria | Statistica |
 | Livello massimo | 3 |
 | Armi | tutte |
-| Si trova su | armature, gemme |
+| Si trova su | armature, gemme, abilità combinate |
 
 </div>
 
@@ -41,6 +41,12 @@
 | Gemma Spaccamostri I | 1 | 120 | Gioiello akito ×3<br>Monoblos: Guscio ×28 | 55.900 |
 | Gemma Spaccamostri II | 2 | 250 | Gioiello scorrisangue ×8<br>Monoblos bianco: Corno ×60<br>Uragaan: Mento ×17 | 833.600 |
 | Gemma Spaccamostri III | 3 | 350 | Gioiello lapislazuli ×10<br>Monoblos bianco: Gemma ×242<br>Uragaan: Gemma ×95 | 3.500.000 |
+
+### Abilità combinate
+
+| Combinata | Livelli dati |
+|---|---|
+| [Ferite aperte](ferite-aperte.md) | liv 1: +2, liv 2: +3 |
 
 
 ## Vedi anche

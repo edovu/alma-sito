@@ -11,6 +11,7 @@ Materiale **comune** del [Ukanlos](../mostri/091-ukanlos.md), il mostro di grado
 ## A cosa serve
 
 - **Armature:** [Set Ukanlos](../armature/set-ukanlos.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
+- **Gemme:** [Gemma Sopravvivenza I](gemma-sopravvivenza-i.md) ×28
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

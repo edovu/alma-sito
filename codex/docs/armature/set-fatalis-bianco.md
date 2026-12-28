@@ -14,7 +14,7 @@ Armatura di **rango S**, con i materiali del [Fatalis bianco](../mostri/100-fata
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Fatalis bianco | 102 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×10 | 6.040 |
 | Cotta Fatalis bianco | 102 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×10 | 6.040 |
@@ -29,13 +29,13 @@ Armatura di **rango S**, con i materiali del [Fatalis bianco](../mostri/100-fata
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Fatalis bianco | 301 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×18<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×4 | 26.530 |
-| Cotta Fatalis bianco | 301 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×18<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×4 | 26.530 |
-| Bracciali Fatalis bianco | 301 | 1 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Indebolito](../abilita/indebolito.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×18<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×4 | 26.530 |
-| Spira Fatalis bianco | 301 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×18<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×4 | 26.530 |
-| Schinieri Fatalis bianco | 301 | 2 | [Incessante](../abilita/incessante.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×18<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×4 | 26.530 |
+| Elmo Fatalis bianco | 301 | 2 | [Bonus critico](../abilita/bonus-critico.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×18<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×4 | 26.530 |
+| Cotta Fatalis bianco | 301 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×18<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×4 | 26.530 |
+| Bracciali Fatalis bianco | 301 | 2 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Indebolito](../abilita/indebolito.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×18<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×4 | 26.530 |
+| Spira Fatalis bianco | 301 | 2 | [Attacco su](../abilita/attacco-su.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×18<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×4 | 26.530 |
+| Schinieri Fatalis bianco | 301 | 1-1 | [Incessante](../abilita/incessante.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×18<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×4 | 26.530 |
 | **Totale** | **1.505** | **6** |  |  |  |
 
 </div>
@@ -44,13 +44,13 @@ Armatura di **rango S**, con i materiali del [Fatalis bianco](../mostri/100-fata
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Fatalis bianco | 430 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×49<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 71.350 |
-| Cotta Fatalis bianco | 430 | 3 | [Lampo](../abilita/lampo.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×49<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 71.350 |
-| Bracciali Fatalis bianco | 430 | 2 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Scherma](../abilita/scherma.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×49<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 71.350 |
-| Spira Fatalis bianco | 430 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×49<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 71.350 |
-| Schinieri Fatalis bianco | 430 | 2 | [Incessante](../abilita/incessante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×49<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 71.350 |
+| Elmo Fatalis bianco | 430 | 2-1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×49<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 71.350 |
+| Cotta Fatalis bianco | 430 | 2-1-1 | [Lampo](../abilita/lampo.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×49<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 71.350 |
+| Bracciali Fatalis bianco | 430 | 2-1 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Scherma](../abilita/scherma.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×49<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 71.350 |
+| Spira Fatalis bianco | 430 | 2-1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×49<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 71.350 |
+| Schinieri Fatalis bianco | 430 | 2-1 | [Incessante](../abilita/incessante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×49<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 71.350 |
 | **Totale** | **2.150** | **11** |  |  |  |
 
 </div>
@@ -59,13 +59,13 @@ Armatura di **rango S**, con i materiali del [Fatalis bianco](../mostri/100-fata
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Fatalis bianco | 547 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×93<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×48<br>[Fatalis bianco: Gemma](../oggetti/fatalis-bianco-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 112.350 |
-| Cotta Fatalis bianco | 547 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×93<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×48<br>[Fatalis bianco: Gemma](../oggetti/fatalis-bianco-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 112.350 |
-| Bracciali Fatalis bianco | 547 | 3 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Scherma](../abilita/scherma.md) 2 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×93<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×48<br>[Fatalis bianco: Gemma](../oggetti/fatalis-bianco-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 112.350 |
-| Spira Fatalis bianco | 547 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×93<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×48<br>[Fatalis bianco: Gemma](../oggetti/fatalis-bianco-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 112.350 |
-| Schinieri Fatalis bianco | 547 | 2 | [Incessante](../abilita/incessante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×93<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×48<br>[Fatalis bianco: Gemma](../oggetti/fatalis-bianco-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 112.350 |
+| Elmo Fatalis bianco | 547 | 2-2-1 | [Lampo](../abilita/lampo.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×93<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×48<br>[Fatalis bianco: Gemma](../oggetti/fatalis-bianco-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 112.350 |
+| Cotta Fatalis bianco | 547 | 2-2-1 | [Lampo](../abilita/lampo.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×93<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×48<br>[Fatalis bianco: Gemma](../oggetti/fatalis-bianco-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 112.350 |
+| Bracciali Fatalis bianco | 547 | 2-2-1 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1<br>[Scherma](../abilita/scherma.md) 2 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×93<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×48<br>[Fatalis bianco: Gemma](../oggetti/fatalis-bianco-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 112.350 |
+| Spira Fatalis bianco | 547 | 3-1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×93<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×48<br>[Fatalis bianco: Gemma](../oggetti/fatalis-bianco-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 112.350 |
+| Schinieri Fatalis bianco | 547 | 3-1 | [Incessante](../abilita/incessante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×93<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×48<br>[Fatalis bianco: Gemma](../oggetti/fatalis-bianco-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 112.350 |
 | **Totale** | **2.735** | **13** |  |  |  |
 
 </div>
@@ -74,16 +74,18 @@ Armatura di **rango S**, con i materiali del [Fatalis bianco](../mostri/100-fata
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Fatalis bianco | 685 | 3 | [Lampo](../abilita/lampo.md) 2<br>[Indebolito](../abilita/indebolito.md) 2 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×450<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×270<br>[Fatalis bianco: Gemma](../oggetti/fatalis-bianco-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.530 |
-| Cotta Fatalis bianco | 685 | 3 | [Punto debole](../abilita/punto-debole.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×450<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×270<br>[Fatalis bianco: Gemma](../oggetti/fatalis-bianco-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.530 |
-| Bracciali Fatalis bianco | 685 | 3 | [Scherma](../abilita/scherma.md) 3<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×450<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×270<br>[Fatalis bianco: Gemma](../oggetti/fatalis-bianco-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.530 |
-| Spira Fatalis bianco | 685 | 3 | [Furia](../abilita/furia.md) 3<br>[Vita su](../abilita/vita-su.md) 2 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×450<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×270<br>[Fatalis bianco: Gemma](../oggetti/fatalis-bianco-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.530 |
-| Schinieri Fatalis bianco | 685 | 3 | [Incessante](../abilita/incessante.md) 3<br>[Difesa su](../abilita/difesa-su.md) 2 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×450<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×270<br>[Fatalis bianco: Gemma](../oggetti/fatalis-bianco-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.530 |
+| Elmo Fatalis bianco | 685 | 3-3-1 | [Lampo](../abilita/lampo.md) 2<br>[Indebolito](../abilita/indebolito.md) 2 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×450<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×270<br>[Fatalis bianco: Gemma](../oggetti/fatalis-bianco-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.530 |
+| Cotta Fatalis bianco | 685 | 3-2-1 | [Punto debole](../abilita/punto-debole.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×450<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×270<br>[Fatalis bianco: Gemma](../oggetti/fatalis-bianco-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.530 |
+| Bracciali Fatalis bianco | 685 | 3-3-1 | [Scherma](../abilita/scherma.md) 3<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×450<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×270<br>[Fatalis bianco: Gemma](../oggetti/fatalis-bianco-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.530 |
+| Spira Fatalis bianco | 685 | 3-2-1 | [Furia](../abilita/furia.md) 3<br>[Vita su](../abilita/vita-su.md) 2 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×450<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×270<br>[Fatalis bianco: Gemma](../oggetti/fatalis-bianco-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.530 |
+| Schinieri Fatalis bianco | 685 | 3-2-1 | [Incessante](../abilita/incessante.md) 3<br>[Difesa su](../abilita/difesa-su.md) 2 | [Fatalis bianco: Scaglia](../oggetti/fatalis-bianco-scaglia.md) ×450<br>[Fatalis bianco: Mantello](../oggetti/fatalis-bianco-mantello.md) ×270<br>[Fatalis bianco: Gemma](../oggetti/fatalis-bianco-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.530 |
 | **Totale** | **3.425** | **15** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -95,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

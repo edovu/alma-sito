@@ -43,6 +43,8 @@
 |---|---|---|---|---|
 | Gemma fusa Evasione potente 2 · Evasione assoluta 2 | 2 | 1 |  | 0 |
 | Gemma fusa Evasione potente 2 · Attacco furtivo 2 | 2 | 1 |  | 0 |
+| Gemma fusa Evasione potente 2 · Sopravvivenza 2 | 2 | 1 |  | 0 |
+| Gemma fusa Evasione potente 2 · Dinamitardo 2 | 2 | 1 |  | 0 |
 | Gemma Evasione potente I | 1 | 60 | Gioiello suiko ×3<br>Yian Kut-Ku: Scaglia ×17 | 20.200 |
 | Gemma Evasione potente II | 2 | 200 | Gioiello scorrisangue ×8<br>Nargacuga: Pelle ×60<br>Agnaktor: Corazza ×17 | 833.600 |
 

@@ -2,6 +2,153 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.14 (parte 6)
+
+### Raviente
+
+- Ogni giorno alle **14**, alle **18** e alle **22** il **Raviente** arriva nel canale del villaggio: **10.000.000** di vita, si combatte come una caccia
+- Resta **un'ora**, poi se ne va
+- Chi l'ha colpito riceve **150 Raviente: Scaglia**, **100 Raviente: Spina** e **50 Raviente: Gemma** per la quota di vita che ha perso (tutto se viene sconfitto), con un caso tra -10% e +10%. Niente altera la ricompensa
+
+### Set Raviente
+
+- Solo **T5**, si crea dal Fabbro (gruppo Raviente): ogni pezzo costa 1222 Scaglie, 1222 Spine e 666 Gemme
+- Ogni pezzo ha **Evasione assoluta, Amicizia, Instancabile, Maledizione e Maestria**; non si scioglie
+- **Essenza del Raviente** (tutti e 5 i pezzi, nessuna gemma): danno base +100, difesa +200, affinità +50%, critico +0,2, **+2 essenze attive e -4 abilità attive**
+
+__Essenze nuove__ (sul set del mostro, con le gemme I, II e III)
+- **Brachydios**: ogni colpo carica l'esplosione, che fa x1,1 / x1,2
+- **Akantor**: ignora il 10 / 20% della difesa del mostro, ma il contrattacco subito è +10 / 15%
+- **Lao-Shan Lung**: danno +5 / 15% col mostro sopra il 75% o sotto il 25% della vita
+- **Gravios**: rimanda al mostro il 5 / 10% del contrattacco subito
+- **Yama Tsukami**: +10 / 20% degli oggetti della spedizione al riscatto
+- **Shen Gaoren**: +10 / 20% di probabilità di recidere una parte o rompere la testa
+- **Rami**: le armi del ramo fanno +5 / 10% d'attacco. Astalos Tuono, Agnaktor Fiamma, Barioth Gelo, Plesioth Marea, Nakarkos Drago, Najarala Status, Amatsu Antico
+
+### Festival
+
+- Il **Festival Rosso / Blu** si fa **ogni settimana**, da solo: dal venerdì alle 16 al lunedì alle 16
+
+## Versione 0.14 (parte 5)
+
+### Dungeon
+
+- Ora servono per **livellare**: esperienza **x1,3** e materiali **x0,4** a mostro (erano x0,8 e x0,5), zenny dei sacchi x0,7
+- **Livello massimo**: il dungeon del ciclo c si apre sotto il livello 50 + 50 x c (ciclo 1 sotto il 100...); il ciclo 10 non ha limite
+- **Modificatori** a caso (1 nei cicli 1-3, fino a 4 nel 10): Nebbia, Furia, Veleno, Fortuna, Deposito, Nido, Sommerso (10 minuti per tutto il dungeon), Riserva, Torre (un sesto mostro)
+- **Bivio** tra un piano e l'altro: piano normale o più difficile con esperienza x1,5
+- **Frammenti di dungeon** e **Mercato del dungeon**: talismani (fino alla rarità del tuo livello), materiali dei mostri, Ticket dungeon
+- Dopo un riavvio il Ticket dungeon torna a tutti i partecipanti
+
+### Bilanciamento
+
+- **Tutto per tutto**: x0,4 / 0,5 / 0,7 per stamina usata (era 0,3 / 0,4 / 0,6)
+- **Conversione critica**: +0,5% di danno per punto di affinità oltre il 100% (era +1%)
+- Il mostro 1 di ogni ciclo ha almeno il **15%** di vita in più del mostro 100 del ciclo prima
+- Danno minimo del colpo (0,7% della vita del mostro) calcolato senza veleno e sanguinamento, che si aggiungono dopo
+- Chi è molto sotto il mostro prende dei **materiali** la stessa quota dell'esperienza (almeno 1 pezzo); gli zenny restano interi
+- **Essenza del Valstrax**: solo Lupo solitario
+- **Mensa**: 1 ticket sfida (erano 5)
+
+### Forgia
+
+- **Lista di creazione** (pagina Scorte): incollala in **Codice build** e il bot crea tutte le gemme della lista
+
+## Versione 0.14 (parte 4)
+
+### Road
+
+- Nuovo contenuto di fine gioco nel canale dei dungeon: bottone **Road** della bacheca, dal livello **400**, fino a **4** cacciatori, gratis
+- A ogni piano votate con le reaction tra **3 mostri** del ciclo 10 (10 secondi). Vita x2 al primo piano, poi sempre di più; **5 minuti** a piano; a ogni piano recuperate l'**80%** della vita
+- Si esce solo ogni **10 piani** (votazione): uscendo si portano via esperienza, zenny, materiali e punti Road accumulati. **Chi perde perde tutto**
+- **Punti Road** a mostro: **25** ai piani 1-9, **+50** ogni 10 piani. **10%** a piano di punti doppi
+- Ogni **20 piani** tra le scelte c'è **???**: l'**OG Fatalis**, vita +50%, **1.000** punti x piano/20
+- Record dei 10 migliori nel menu **Road**. Dopo un riavvio la Road riprende dal piano dopo l'ultimo superato
+
+### Mercato Road e armi Road
+
+- **Frammenti** rosso, bianco, blu, giallo e viola: **5** punti l'uno
+- **Armi Road**, una per classe: **250** punti, dopo la prima Road da almeno 10 piani
+- Si potenziano coi frammenti, ogni potenziamento costa x1,5 il precedente (viola x2): attacco fino a **x6,3**, affinità fino a **50%**, critico fino a **+1**, difesa ignorata fino a **25%**, fino a **3 slot arma**
+- **Gemme arma**: vedi la parte 2
+
+## Versione 0.14 (parte 3)
+
+### Abilità nuove
+
+- **Specialista delle parti** (3): danno +5 / 10 / 15% al mostro con una parte recisa o la testa rotta
+- **Esperto di micce** (3): esplosione +3 / 5 / 10%
+- **Economo** (3): 10 / 20 / 30% di non consumare il consumabile
+- **Rifornimento** (1): +1 stamina dopo una schivata (Evasione, Arco)
+- **Cacciatore notturno** (2): danno +5 / 10% dalle 23 alle 7
+- **Ricercatore** (3): la Ricerca dà +5 / 10 / 20% di esperienza e materiali, se il mostro è almeno 100 livelli sopra di te
+- **Versatile** (1): cambiare arma non costa stamina in più
+- **Metabolismo** (3): semi, pillole e coti durano +1 / 2 / 3 attacchi
+- **Spirito di gruppo** (3): danno x1,03 / 1,05 / 1,1 se attacca anche un compagno del tuo Gruppo di Caccia
+
+### Abilità combinate nuove
+
+- **Ferite aperte**: Spaccamostri 2 + Specialista delle parti 1 · Spaccamostri 3 + Specialista delle parti 2
+- **Dinamitardo**: Esperto di micce 1 + Bombarolo 1 · 2 + 1 · 3 + 2
+- **Sopravvivenza**: Recupero 2 + Tenacia 1 · Recupero 3 + Tenacia 1
+- **Dea bendata**: Colpo fortunato 1 + Benedizione 1 (gemma dal livello 350)
+- Ogni abilità nuova ha la sua gemma
+
+### Abilità attive
+
+- Tetto: **14 abilità** e **5 essenze** (erano 16 e 4). Oltre il tetto restano accese in quest'ordine: malus, offensive, difensive, utilità (prima le combinate)
+
+## Versione 0.14 (parte 2)
+
+### Gemme arma
+
+- Gli slot delle armi diventano **slot arma**: accettano solo le nuove **gemme arma**
+- Tutte le armi dal **grado VI** hanno almeno 1 slot arma; Drago, Antico e armi Road tengono i loro
+- **Slot 1**: una gemma di **stile** della classe dell'arma, **Abilità +1** o **Essenza +1**. **Slot dopo il primo**: gemme **status**
+- Si comprano al **Mercato Road**: stile **5.000** punti, Abilità +1 ed Essenza +1 **7.500**, status I / II / III **1.000 / 2.500 / 5.000**
+- Cambiando arma le gemme tornano nell'inventario
+- **Abilità +1** / **Essenza +1**: +1 al tetto delle abilità o delle essenze attive
+- **Gemme status** (Veleno, Paralisi, Sonno, Fatica, Esplosione, Sanguinamento): +5 / 10 / 15% a ogni attacco di applicare lo status
+
+### Gemme di stile
+
+- Ognuna ha un vantaggio e uno svantaggio: i dettagli sono al **Mercato Road**
+- **Spadone**: Carica piena, Spallata, Lama larga
+- **Spada e scudo**: Scudo pesante, Colpo di scudo, Oli doppi
+- **Doppie lame**: Demone, Danza, Lame insanguinate
+- **Martello**: Big bang, Rotazione, Schiacciamento
+- **Corno da caccia**: Virtuoso, Eco, Percussione
+- **Lancia**: Carica, Contrattacco, Muro
+- **Spada lunga**: Spirito rosso, Iai, Spaccaelmi
+- **Falcione insetto**: Caccia estratti, Insetto curativo, Volo
+- **Lama caricata**: Scarica, Guardia, Ascia
+- **Spadascia**: Spada, Fiale, Ascia
+- **Lancia-fucile**: Lunga, Diffusione, Normale
+- **Balestra leggera**: Specialista, Fuoco rapido, Cecchino
+- **Balestra pesante**: Wyvernheart, Perforante, Bombe
+- **Arco**: Schivata lunga, Arco pesante, Contrattacco
+- **Tonfa**: Ryuki, Picchiatore, Danza
+
+## Versione 0.14
+
+### Slot delle armature
+
+- Ogni slot delle armature ha un **livello** (1, 2 o 3): una gemma entra solo in uno slot del suo livello o più alto
+- Livello della gemma: i suoi punti (Furia II → 2, anche essenze e combinate); **Maestro** e **Dio** sono di livello **3**
+- Forme degli slot: **T1** 1 · **T2** 2 o 1-1 · **T3** 2-1 o 2-2 · **T4** 3-1, 3-2 o 2-2-1 · **T5** 3-1-1, 3-2-1 o 3-3-1. Più punti abilità ha il pezzo, più deboli sono i suoi slot
+- I **talismani** restano aperti a qualsiasi gemma
+- ⚠️ Con l'aggiornamento **tutte le gemme incastonate tornano nell'inventario** (armature, armi e talismani) e i set salvati perdono le gemme di armi e armature: rimettetele dal menu **Gemme**
+
+### Armature
+
+- Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano
+- Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier
+
+### Gatto
+
+- Abilità del gatto: al massimo **3 punti** (Velocista **2**, Visore notturno e Ninja Tabi **1**)
+- Niente più limite di una gemma per tipo nelle armature del gatto
+
 ## Versione 0.13a
 
 ### Armi

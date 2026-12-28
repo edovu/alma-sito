@@ -9,7 +9,7 @@
 | Categoria | Set |
 | Livello massimo | 2 |
 | Armi | tutte |
-| Si trova su | gemme |
+| Si trova su | armature, gemme |
 
 </div>
 
@@ -23,6 +23,8 @@
 | 2 | Giocoliere: +0,4 al moltiplicatore |
 
 ## Dove si trova
+
+**Essenza dei set:** [Set Chameleos](../armature/set-chameleos.md) (2 pezzi = liv 1, 3 o più pezzi = liv 2)
 
 ### Gemme
 

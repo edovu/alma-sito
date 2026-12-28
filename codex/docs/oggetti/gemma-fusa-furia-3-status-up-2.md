@@ -5,7 +5,6 @@ Gemma fusa: [Furia](../abilita/furia.md) +3, [Status up](../abilita/status-up.md
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Schinieri Monoblos bianco.
 
 ## A cosa serve
 

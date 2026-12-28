@@ -9,7 +9,7 @@
 | Categoria | Statistica |
 | Livello massimo | 1 |
 | Armi | tutte |
-| Si trova su | armature, gemme |
+| Si trova su | armature, gemme, abilità combinate |
 
 </div>
 
@@ -29,7 +29,6 @@ Una volta per caccia, un colpo letale lascia a 1 di vita.
 | [Set Monoblos](../armature/set-monoblos.md) | C | Cinta (1) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Torso (1) |
 | [Set Basarios](../armature/set-basarios.md) | C | Cinta (1) |
-| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Elmo (1) |
 | [Set Diablos](../armature/set-diablos.md) | B | Torso (1) |
 | [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Torso (1) |
 | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Torso (1) |
@@ -47,6 +46,12 @@ Una volta per caccia, un colpo letale lascia a 1 di vita.
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Tenacia I | 1 | 120 | Gioiello akito ×3<br>Gammoth: Pelliccia ×28 | 55.900 |
+
+### Abilità combinate
+
+| Combinata | Livelli dati |
+|---|---|
+| [Sopravvivenza](sopravvivenza.md) | liv 1: +1, liv 2: +1 |
 
 
 ## Vedi anche

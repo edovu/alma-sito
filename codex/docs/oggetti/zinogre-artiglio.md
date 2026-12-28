@@ -12,7 +12,7 @@ Materiale **comune** del [Zinogre](../mostri/063-zinogre.md), il mostro di grado
 
 - **Armi:** Tuono IV (tutte le classi, ×721)
 - **Armature:** [Set Zinogre](../armature/set-zinogre.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
-- **Gemme:** [Gemma Furia I](gemma-furia-i.md) ×28, [Gemma Essenza dello Zinogre I](gemma-essenza-dello-zinogre-i.md) ×10
+- **Gemme:** [Gemma Furia I](gemma-furia-i.md) ×28, [Gemma Essenza dello Zinogre I](gemma-essenza-dello-zinogre-i.md) ×10, [Gemma Versatile I](gemma-versatile-i.md) ×34
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

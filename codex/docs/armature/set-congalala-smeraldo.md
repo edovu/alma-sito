@@ -10,10 +10,10 @@ Armatura di **rango A**, con i materiali del [Congalala smeraldo](../mostri/071-
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Congalala smeraldo | 76 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 1 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×10 | 3.820 |
-| Cotta Congalala smeraldo | 76 | 1 | [Opportunista](../abilita/opportunista.md) 1 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×10 | 3.820 |
+| Cotta Congalala smeraldo | 76 | 1 | [Economo](../abilita/economo.md) 1 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×10 | 3.820 |
 | Bracciali Congalala smeraldo | 76 | 1 | [Medicina](../abilita/medicina.md) 1 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×10 | 3.820 |
 | Spira Congalala smeraldo | 76 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 1 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×10 | 3.820 |
 | Schinieri Congalala smeraldo | 76 | 1 | [Status up](../abilita/status-up.md) 1 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×10 | 3.820 |
@@ -25,13 +25,13 @@ Armatura di **rango A**, con i materiali del [Congalala smeraldo](../mostri/071-
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Congalala smeraldo | 278 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×18<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×4 | 23.130 |
-| Cotta Congalala smeraldo | 278 | 2 | [Opportunista](../abilita/opportunista.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×18<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×4 | 23.130 |
-| Bracciali Congalala smeraldo | 278 | 1 | [Medicina](../abilita/medicina.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×18<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×4 | 23.130 |
-| Spira Congalala smeraldo | 278 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×18<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×4 | 23.130 |
-| Schinieri Congalala smeraldo | 278 | 1 | [Status up](../abilita/status-up.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×18<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×4 | 23.130 |
+| Elmo Congalala smeraldo | 278 | 1-1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×18<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×4 | 23.130 |
+| Cotta Congalala smeraldo | 278 | 1-1 | [Economo](../abilita/economo.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×18<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×4 | 23.130 |
+| Bracciali Congalala smeraldo | 278 | 2 | [Medicina](../abilita/medicina.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×18<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×4 | 23.130 |
+| Spira Congalala smeraldo | 278 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×18<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×4 | 23.130 |
+| Schinieri Congalala smeraldo | 278 | 2 | [Status up](../abilita/status-up.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×18<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×4 | 23.130 |
 | **Totale** | **1.390** | **7** |  |  |  |
 
 </div>
@@ -40,13 +40,13 @@ Armatura di **rango A**, con i materiali del [Congalala smeraldo](../mostri/071-
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Congalala smeraldo | 413 | 2 | [Kickboxer](../abilita/kickboxer.md) 1 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×49<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 65.820 |
-| Cotta Congalala smeraldo | 413 | 2 | [Opportunista](../abilita/opportunista.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×49<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 65.820 |
-| Bracciali Congalala smeraldo | 413 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Evasione](../abilita/evasione.md) 1 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×49<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 65.820 |
-| Spira Congalala smeraldo | 413 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×49<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 65.820 |
-| Schinieri Congalala smeraldo | 413 | 2 | [Status up](../abilita/status-up.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×49<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 65.820 |
+| Elmo Congalala smeraldo | 413 | 2-2 | [Kickboxer](../abilita/kickboxer.md) 1 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×49<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 65.820 |
+| Cotta Congalala smeraldo | 413 | 2-1 | [Economo](../abilita/economo.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×49<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 65.820 |
+| Bracciali Congalala smeraldo | 413 | 2-1 | [Medicina](../abilita/medicina.md) 2<br>[Evasione](../abilita/evasione.md) 1 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×49<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 65.820 |
+| Spira Congalala smeraldo | 413 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×49<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 65.820 |
+| Schinieri Congalala smeraldo | 413 | 2-1 | [Status up](../abilita/status-up.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×49<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 65.820 |
 | **Totale** | **2.065** | **9** |  |  |  |
 
 </div>
@@ -55,13 +55,13 @@ Armatura di **rango A**, con i materiali del [Congalala smeraldo](../mostri/071-
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Congalala smeraldo | 535 | 2 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×93<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×48<br>[Congalala smeraldo: Gemma](../oggetti/congalala-smeraldo-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.110 |
-| Cotta Congalala smeraldo | 535 | 3 | [Opportunista](../abilita/opportunista.md) 2<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×93<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×48<br>[Congalala smeraldo: Gemma](../oggetti/congalala-smeraldo-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.110 |
-| Bracciali Congalala smeraldo | 535 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Evasione](../abilita/evasione.md) 1 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×93<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×48<br>[Congalala smeraldo: Gemma](../oggetti/congalala-smeraldo-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.110 |
-| Spira Congalala smeraldo | 535 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×93<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×48<br>[Congalala smeraldo: Gemma](../oggetti/congalala-smeraldo-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.110 |
-| Schinieri Congalala smeraldo | 535 | 2 | [Status up](../abilita/status-up.md) 3 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×93<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×48<br>[Congalala smeraldo: Gemma](../oggetti/congalala-smeraldo-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.110 |
+| Elmo Congalala smeraldo | 535 | 3-1 | [Kickboxer](../abilita/kickboxer.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×93<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×48<br>[Congalala smeraldo: Gemma](../oggetti/congalala-smeraldo-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.110 |
+| Cotta Congalala smeraldo | 535 | 2-2-1 | [Economo](../abilita/economo.md) 2<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×93<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×48<br>[Congalala smeraldo: Gemma](../oggetti/congalala-smeraldo-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.110 |
+| Bracciali Congalala smeraldo | 535 | 3-1 | [Medicina](../abilita/medicina.md) 2<br>[Evasione](../abilita/evasione.md) 1 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×93<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×48<br>[Congalala smeraldo: Gemma](../oggetti/congalala-smeraldo-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.110 |
+| Spira Congalala smeraldo | 535 | 3-1 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×93<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×48<br>[Congalala smeraldo: Gemma](../oggetti/congalala-smeraldo-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.110 |
+| Schinieri Congalala smeraldo | 535 | 3-1 | [Status up](../abilita/status-up.md) 3 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×93<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×48<br>[Congalala smeraldo: Gemma](../oggetti/congalala-smeraldo-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.110 |
 | **Totale** | **2.675** | **11** |  |  |  |
 
 </div>
@@ -70,16 +70,18 @@ Armatura di **rango A**, con i materiali del [Congalala smeraldo](../mostri/071-
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Congalala smeraldo | 680 | 3 | [Attacco su](../abilita/attacco-su.md) 3<br>[Kickboxer](../abilita/kickboxer.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×450<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×270<br>[Congalala smeraldo: Gemma](../oggetti/congalala-smeraldo-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 224.980 |
-| Cotta Congalala smeraldo | 680 | 3 | [Opportunista](../abilita/opportunista.md) 3<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×450<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×270<br>[Congalala smeraldo: Gemma](../oggetti/congalala-smeraldo-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 224.980 |
-| Bracciali Congalala smeraldo | 680 | 3 | [Medicina](../abilita/medicina.md) 3<br>[Evasione](../abilita/evasione.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×450<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×270<br>[Congalala smeraldo: Gemma](../oggetti/congalala-smeraldo-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 224.980 |
-| Spira Congalala smeraldo | 680 | 2 | [Vita su](../abilita/vita-su.md) 3<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×450<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×270<br>[Congalala smeraldo: Gemma](../oggetti/congalala-smeraldo-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 224.980 |
-| Schinieri Congalala smeraldo | 680 | 2 | [Anormalità](../abilita/anormalita.md) 3<br>[Scherma](../abilita/scherma.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×450<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×270<br>[Congalala smeraldo: Gemma](../oggetti/congalala-smeraldo-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 224.980 |
+| Elmo Congalala smeraldo | 680 | 3-2-1 | [Attacco su](../abilita/attacco-su.md) 3<br>[Kickboxer](../abilita/kickboxer.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×450<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×270<br>[Congalala smeraldo: Gemma](../oggetti/congalala-smeraldo-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 224.980 |
+| Cotta Congalala smeraldo | 680 | 3-3-1 | [Economo](../abilita/economo.md) 3<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×450<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×270<br>[Congalala smeraldo: Gemma](../oggetti/congalala-smeraldo-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 224.980 |
+| Bracciali Congalala smeraldo | 680 | 3-2-1 | [Medicina](../abilita/medicina.md) 3<br>[Evasione](../abilita/evasione.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×450<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×270<br>[Congalala smeraldo: Gemma](../oggetti/congalala-smeraldo-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 224.980 |
+| Spira Congalala smeraldo | 680 | 3-2 | [Vita su](../abilita/vita-su.md) 3<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×450<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×270<br>[Congalala smeraldo: Gemma](../oggetti/congalala-smeraldo-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 224.980 |
+| Schinieri Congalala smeraldo | 680 | 3-2 | [Anormalità](../abilita/anormalita.md) 3<br>[Scherma](../abilita/scherma.md) 2 | [Congalala smeraldo: Pelliccia](../oggetti/congalala-smeraldo-pelliccia.md) ×450<br>[Congalala smeraldo: Artiglio](../oggetti/congalala-smeraldo-artiglio.md) ×270<br>[Congalala smeraldo: Gemma](../oggetti/congalala-smeraldo-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 224.980 |
 | **Totale** | **3.400** | **13** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -91,6 +93,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

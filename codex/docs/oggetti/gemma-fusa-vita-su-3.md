@@ -5,7 +5,7 @@ Gemma fusa: [Vita su](../abilita/vita-su.md) +3.
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Cotta Conga, Elmo Hermitaur, Spira Bullfango, Spira Ioprey.
+- Pezzi che danno questa gemma: Cotta Conga, Elmo Hermitaur.
 
 ## A cosa serve
 

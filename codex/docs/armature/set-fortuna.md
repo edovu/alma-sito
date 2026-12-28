@@ -14,7 +14,7 @@ Armatura di **rango D**, 5 pezzi. Essenza: [Fortuna](../abilita/fortuna.md).
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Fortuna | 16 | — | [Benedizione](../abilita/benedizione.md) 1 | [Erba](../oggetti/erba.md) ×12<br>[Insettamaro](../oggetti/insettamaro.md) ×12 | 300 |
 | Cotta Fortuna | 16 | — | [Instancabile](../abilita/instancabile.md) 1 | [Erba](../oggetti/erba.md) ×12<br>[Insettamaro](../oggetti/insettamaro.md) ×12 | 300 |
@@ -29,10 +29,10 @@ Armatura di **rango D**, 5 pezzi. Essenza: [Fortuna](../abilita/fortuna.md).
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Fortuna | 228 | 1 | [Benedizione](../abilita/benedizione.md) 1 | [Pianta da linfa](../oggetti/pianta-da-linfa.md) ×18<br>[Larva serpente](../oggetti/larva-serpente.md) ×18 | 16.400 |
-| Cotta Fortuna | 228 | 1 | [Instancabile](../abilita/instancabile.md) 1 | [Pianta da linfa](../oggetti/pianta-da-linfa.md) ×18<br>[Larva serpente](../oggetti/larva-serpente.md) ×18 | 16.400 |
+| Elmo Fortuna | 228 | 2 | [Benedizione](../abilita/benedizione.md) 1 | [Pianta da linfa](../oggetti/pianta-da-linfa.md) ×18<br>[Larva serpente](../oggetti/larva-serpente.md) ×18 | 16.400 |
+| Cotta Fortuna | 228 | 2 | [Instancabile](../abilita/instancabile.md) 1 | [Pianta da linfa](../oggetti/pianta-da-linfa.md) ×18<br>[Larva serpente](../oggetti/larva-serpente.md) ×18 | 16.400 |
 | Bracciali Fortuna | 228 | — | [Difesa su](../abilita/difesa-su.md) 1 | [Pianta da linfa](../oggetti/pianta-da-linfa.md) ×18<br>[Larva serpente](../oggetti/larva-serpente.md) ×18 | 16.400 |
 | Spira Fortuna | 228 | — | [Vita su](../abilita/vita-su.md) 1 | [Pianta da linfa](../oggetti/pianta-da-linfa.md) ×18<br>[Larva serpente](../oggetti/larva-serpente.md) ×18 | 16.400 |
 | Schinieri Fortuna | 228 | — | [Evasione](../abilita/evasione.md) 1 | [Pianta da linfa](../oggetti/pianta-da-linfa.md) ×18<br>[Larva serpente](../oggetti/larva-serpente.md) ×18 | 16.400 |
@@ -44,13 +44,13 @@ Armatura di **rango D**, 5 pezzi. Essenza: [Fortuna](../abilita/fortuna.md).
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Fortuna | 377 | 1 | [Benedizione](../abilita/benedizione.md) 1 | [Dosbiscus](../oggetti/dosbiscus.md) ×49<br>[Insetto ercole](../oggetti/insetto-ercole.md) ×49 | 54.590 |
-| Cotta Fortuna | 377 | 1 | [Instancabile](../abilita/instancabile.md) 1 | [Dosbiscus](../oggetti/dosbiscus.md) ×49<br>[Insetto ercole](../oggetti/insetto-ercole.md) ×49 | 54.590 |
-| Bracciali Fortuna | 377 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | [Dosbiscus](../oggetti/dosbiscus.md) ×49<br>[Insetto ercole](../oggetti/insetto-ercole.md) ×49 | 54.590 |
+| Elmo Fortuna | 377 | 2 | [Benedizione](../abilita/benedizione.md) 1 | [Dosbiscus](../oggetti/dosbiscus.md) ×49<br>[Insetto ercole](../oggetti/insetto-ercole.md) ×49 | 54.590 |
+| Cotta Fortuna | 377 | 2 | [Instancabile](../abilita/instancabile.md) 1 | [Dosbiscus](../oggetti/dosbiscus.md) ×49<br>[Insetto ercole](../oggetti/insetto-ercole.md) ×49 | 54.590 |
+| Bracciali Fortuna | 377 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | [Dosbiscus](../oggetti/dosbiscus.md) ×49<br>[Insetto ercole](../oggetti/insetto-ercole.md) ×49 | 54.590 |
 | Spira Fortuna | 377 | — | [Fortezza](../abilita/fortezza.md) 1 | [Dosbiscus](../oggetti/dosbiscus.md) ×49<br>[Insetto ercole](../oggetti/insetto-ercole.md) ×49 | 54.590 |
-| Schinieri Fortuna | 377 | 1 | [Evasione](../abilita/evasione.md) 1 | [Dosbiscus](../oggetti/dosbiscus.md) ×49<br>[Insetto ercole](../oggetti/insetto-ercole.md) ×49 | 54.590 |
+| Schinieri Fortuna | 377 | 2 | [Evasione](../abilita/evasione.md) 1 | [Dosbiscus](../oggetti/dosbiscus.md) ×49<br>[Insetto ercole](../oggetti/insetto-ercole.md) ×49 | 54.590 |
 | **Totale** | **1.885** | **4** |  |  |  |
 
 </div>
@@ -59,13 +59,13 @@ Armatura di **rango D**, 5 pezzi. Essenza: [Fortuna](../abilita/fortuna.md).
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Fortuna | 508 | 1 | [Benedizione](../abilita/benedizione.md) 1 | [Grancorno](../oggetti/grancorno.md) ×93<br>[Mosca corno](../oggetti/mosca-corno.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 93.300 |
-| Cotta Fortuna | 508 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Grancorno](../oggetti/grancorno.md) ×93<br>[Mosca corno](../oggetti/mosca-corno.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 93.300 |
-| Bracciali Fortuna | 508 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | [Grancorno](../oggetti/grancorno.md) ×93<br>[Mosca corno](../oggetti/mosca-corno.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 93.300 |
-| Spira Fortuna | 508 | 1 | [Vita su](../abilita/vita-su.md) 1 | [Grancorno](../oggetti/grancorno.md) ×93<br>[Mosca corno](../oggetti/mosca-corno.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 93.300 |
-| Schinieri Fortuna | 508 | 1 | [Evasione](../abilita/evasione.md) 1 | [Grancorno](../oggetti/grancorno.md) ×93<br>[Mosca corno](../oggetti/mosca-corno.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 93.300 |
+| Elmo Fortuna | 508 | 3 | [Benedizione](../abilita/benedizione.md) 1 | [Grancorno](../oggetti/grancorno.md) ×93<br>[Mosca corno](../oggetti/mosca-corno.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 93.300 |
+| Cotta Fortuna | 508 | 3-2 | [Instancabile](../abilita/instancabile.md) 2 | [Grancorno](../oggetti/grancorno.md) ×93<br>[Mosca corno](../oggetti/mosca-corno.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 93.300 |
+| Bracciali Fortuna | 508 | 3 | [Difesa su](../abilita/difesa-su.md) 1 | [Grancorno](../oggetti/grancorno.md) ×93<br>[Mosca corno](../oggetti/mosca-corno.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 93.300 |
+| Spira Fortuna | 508 | 3 | [Vita su](../abilita/vita-su.md) 1 | [Grancorno](../oggetti/grancorno.md) ×93<br>[Mosca corno](../oggetti/mosca-corno.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 93.300 |
+| Schinieri Fortuna | 508 | 3 | [Evasione](../abilita/evasione.md) 1 | [Grancorno](../oggetti/grancorno.md) ×93<br>[Mosca corno](../oggetti/mosca-corno.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 93.300 |
 | **Totale** | **2.540** | **6** |  |  |  |
 
 </div>
@@ -74,16 +74,18 @@ Armatura di **rango D**, 5 pezzi. Essenza: [Fortuna](../abilita/fortuna.md).
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Fortuna | 667 | 2 | [Benedizione](../abilita/benedizione.md) 1 | [Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×450<br>[Scarabeo farfalla](../oggetti/scarabeo-farfalla.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 209.310 |
-| Cotta Fortuna | 667 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×450<br>[Scarabeo farfalla](../oggetti/scarabeo-farfalla.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 209.310 |
-| Bracciali Fortuna | 667 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | [Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×450<br>[Scarabeo farfalla](../oggetti/scarabeo-farfalla.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 209.310 |
-| Spira Fortuna | 667 | 1 | [Vita su](../abilita/vita-su.md) 1 | [Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×450<br>[Scarabeo farfalla](../oggetti/scarabeo-farfalla.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 209.310 |
-| Schinieri Fortuna | 667 | 1 | [Evasione](../abilita/evasione.md) 1 | [Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×450<br>[Scarabeo farfalla](../oggetti/scarabeo-farfalla.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 209.310 |
+| Elmo Fortuna | 667 | 3-3 | [Benedizione](../abilita/benedizione.md) 1 | [Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×450<br>[Scarabeo farfalla](../oggetti/scarabeo-farfalla.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 209.310 |
+| Cotta Fortuna | 667 | 3-3 | [Instancabile](../abilita/instancabile.md) 2 | [Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×450<br>[Scarabeo farfalla](../oggetti/scarabeo-farfalla.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 209.310 |
+| Bracciali Fortuna | 667 | 3-3 | [Difesa su](../abilita/difesa-su.md) 1 | [Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×450<br>[Scarabeo farfalla](../oggetti/scarabeo-farfalla.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 209.310 |
+| Spira Fortuna | 667 | 3 | [Vita su](../abilita/vita-su.md) 1 | [Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×450<br>[Scarabeo farfalla](../oggetti/scarabeo-farfalla.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 209.310 |
+| Schinieri Fortuna | 667 | 3 | [Evasione](../abilita/evasione.md) 1 | [Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×450<br>[Scarabeo farfalla](../oggetti/scarabeo-farfalla.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 209.310 |
 | **Totale** | **3.335** | **8** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -95,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

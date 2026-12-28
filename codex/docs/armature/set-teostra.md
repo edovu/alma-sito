@@ -14,7 +14,7 @@ Armatura di **rango B**, con i materiali del [Teostra](../mostri/055-teostra.md)
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Teostra | 61 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×10 | 2.710 |
 | Cotta Teostra | 61 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×10 | 2.710 |
@@ -29,13 +29,13 @@ Armatura di **rango B**, con i materiali del [Teostra](../mostri/055-teostra.md)
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Teostra | 266 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×18<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×4 | 21.310 |
-| Cotta Teostra | 266 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×18<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×4 | 21.310 |
-| Bracciali Teostra | 266 | 1 | [Amicizia](../abilita/amicizia.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×18<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×4 | 21.310 |
-| Spira Teostra | 266 | 1 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×18<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×4 | 21.310 |
-| Schinieri Teostra | 266 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×18<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×4 | 21.310 |
+| Elmo Teostra | 266 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×18<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×4 | 21.310 |
+| Cotta Teostra | 266 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×18<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×4 | 21.310 |
+| Bracciali Teostra | 266 | 2 | [Amicizia](../abilita/amicizia.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×18<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×4 | 21.310 |
+| Spira Teostra | 266 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×18<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×4 | 21.310 |
+| Schinieri Teostra | 266 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×18<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×4 | 21.310 |
 | **Totale** | **1.330** | **5** |  |  |  |
 
 </div>
@@ -44,13 +44,13 @@ Armatura di **rango B**, con i materiali del [Teostra](../mostri/055-teostra.md)
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Teostra | 404 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×49<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.820 |
-| Cotta Teostra | 404 | 2 | [Furia](../abilita/furia.md) 1 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×49<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.820 |
-| Bracciali Teostra | 404 | 1 | [Amicizia](../abilita/amicizia.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×49<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.820 |
-| Spira Teostra | 404 | 1 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×49<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.820 |
-| Schinieri Teostra | 404 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×49<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.820 |
+| Elmo Teostra | 404 | 2-1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×49<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.820 |
+| Cotta Teostra | 404 | 2-2 | [Furia](../abilita/furia.md) 1 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×49<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.820 |
+| Bracciali Teostra | 404 | 2 | [Amicizia](../abilita/amicizia.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×49<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.820 |
+| Spira Teostra | 404 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×49<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.820 |
+| Schinieri Teostra | 404 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×49<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.820 |
 | **Totale** | **2.020** | **7** |  |  |  |
 
 </div>
@@ -59,13 +59,13 @@ Armatura di **rango B**, con i materiali del [Teostra](../mostri/055-teostra.md)
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Teostra | 528 | 2 | [Bonus critico](../abilita/bonus-critico.md) 3 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×93<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×48<br>[Teostra: Gemma](../oggetti/teostra-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.710 |
-| Cotta Teostra | 528 | 2 | [Furia](../abilita/furia.md) 1 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×93<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×48<br>[Teostra: Gemma](../oggetti/teostra-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.710 |
-| Bracciali Teostra | 528 | 2 | [Amicizia](../abilita/amicizia.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×93<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×48<br>[Teostra: Gemma](../oggetti/teostra-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.710 |
-| Spira Teostra | 528 | 1 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×93<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×48<br>[Teostra: Gemma](../oggetti/teostra-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.710 |
-| Schinieri Teostra | 528 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×93<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×48<br>[Teostra: Gemma](../oggetti/teostra-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.710 |
+| Elmo Teostra | 528 | 3-1 | [Bonus critico](../abilita/bonus-critico.md) 3 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×93<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×48<br>[Teostra: Gemma](../oggetti/teostra-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.710 |
+| Cotta Teostra | 528 | 3-2 | [Furia](../abilita/furia.md) 1 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×93<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×48<br>[Teostra: Gemma](../oggetti/teostra-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.710 |
+| Bracciali Teostra | 528 | 3-1 | [Amicizia](../abilita/amicizia.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×93<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×48<br>[Teostra: Gemma](../oggetti/teostra-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.710 |
+| Spira Teostra | 528 | 3 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×93<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×48<br>[Teostra: Gemma](../oggetti/teostra-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.710 |
+| Schinieri Teostra | 528 | 3-1 | [Stamina su](../abilita/stamina-su.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×93<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×48<br>[Teostra: Gemma](../oggetti/teostra-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.710 |
 | **Totale** | **2.640** | **9** |  |  |  |
 
 </div>
@@ -74,16 +74,18 @@ Armatura di **rango B**, con i materiali del [Teostra](../mostri/055-teostra.md)
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Teostra | 677 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Instancabile](../abilita/instancabile.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×450<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×270<br>[Teostra: Gemma](../oggetti/teostra-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.840 |
-| Cotta Teostra | 677 | 3 | [Furia](../abilita/furia.md) 2<br>[Ripresa](../abilita/ripresa.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×450<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×270<br>[Teostra: Gemma](../oggetti/teostra-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.840 |
-| Bracciali Teostra | 677 | 2 | [Amicizia](../abilita/amicizia.md) 2<br>[Punto debole](../abilita/punto-debole.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×450<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×270<br>[Teostra: Gemma](../oggetti/teostra-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.840 |
-| Spira Teostra | 677 | 2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2<br>[Lampo](../abilita/lampo.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×450<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×270<br>[Teostra: Gemma](../oggetti/teostra-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.840 |
-| Schinieri Teostra | 677 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×450<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×270<br>[Teostra: Gemma](../oggetti/teostra-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.840 |
+| Elmo Teostra | 677 | 3-2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Instancabile](../abilita/instancabile.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×450<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×270<br>[Teostra: Gemma](../oggetti/teostra-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.840 |
+| Cotta Teostra | 677 | 3-3-1 | [Furia](../abilita/furia.md) 2<br>[Ripresa](../abilita/ripresa.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×450<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×270<br>[Teostra: Gemma](../oggetti/teostra-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.840 |
+| Bracciali Teostra | 677 | 3-2 | [Amicizia](../abilita/amicizia.md) 2<br>[Punto debole](../abilita/punto-debole.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×450<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×270<br>[Teostra: Gemma](../oggetti/teostra-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.840 |
+| Spira Teostra | 677 | 3-2 | [Tutto per tutto](../abilita/tutto-per-tutto.md) 2<br>[Lampo](../abilita/lampo.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×450<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×270<br>[Teostra: Gemma](../oggetti/teostra-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.840 |
+| Schinieri Teostra | 677 | 3-2 | [Stamina su](../abilita/stamina-su.md) 3<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | [Teostra: Scaglia](../oggetti/teostra-scaglia.md) ×450<br>[Teostra: Criniera](../oggetti/teostra-criniera.md) ×270<br>[Teostra: Gemma](../oggetti/teostra-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.840 |
 | **Totale** | **3.385** | **11** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -95,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

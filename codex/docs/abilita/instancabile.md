@@ -32,7 +32,7 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Genprey](../armature/set-genprey.md) | D | Torso (1 → 3) |
-| [Set Blango](../armature/set-blango.md) | D | Guanti (1 → 3) |
+| [Set Blango](../armature/set-blango.md) | D | Guanti (1 → 2) |
 | [Set Vespoid](../armature/set-vespoid.md) | D | Stivali (1 → 3) |
 | [Set Fortuna](../armature/set-fortuna.md) | D | Torso (1 → 2) |
 | [Set Insetto Tuono](../armature/set-insetto-tuono.md) | D | Elmo (1 → 2) |
@@ -40,7 +40,6 @@
 | [Set Avidità](../armature/set-avidita.md) | C | Torso (1 → 2) |
 | [Set Qurupeco](../armature/set-qurupeco.md) | C | Elmo (1 → 2) |
 | [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Elmo (1 → 2) |
-| [Set Kirin](../armature/set-kirin.md) | C | Guanti (1 → 2) |
 | [Set Saggezza](../armature/set-saggezza.md) | C | Cinta (1) |
 | [Set Agnaktor](../armature/set-agnaktor.md) | B | Stivali (1 → 2) |
 | [Set Teostra](../armature/set-teostra.md) | B | Elmo (2) |
@@ -49,7 +48,7 @@
 | [Set Barioth](../armature/set-barioth.md) | B | Guanti (1 → 2) |
 | [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Guanti (2) |
 | [Set Gravios](../armature/set-gravios.md) | B | Cinta (1 → 3) |
-| [Set Chameleos](../armature/set-chameleos.md) | B | Guanti (1 → 2) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Guanti (1 → 3) |
 | [Set Najarala](../armature/set-najarala.md) | B | Torso (2) |
 | [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Torso (2) |
 | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Stivali (2 → 3) |
@@ -58,7 +57,6 @@
 | [Set Diablos nera](../armature/set-diablos-nera.md) | A | Stivali (1 → 2) |
 | [Set Gravios nero](../armature/set-gravios-nero.md) | A | Stivali (1 → 3) |
 | [Set Brachydios](../armature/set-brachydios.md) | A | Elmo (1) |
-| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Guanti (1 → 3) |
 | [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Elmo (2) |
 | [Set Amatsu](../armature/set-amatsu.md) | A | Stivali (1 → 3) |
 | [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Stivali (1 → 3) |
@@ -68,6 +66,7 @@
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Elmo (1 → 3) |
 | [Set Nakarkos](../armature/set-nakarkos.md) | S | Cinta (1 → 3) |
 | [Set Fatalis](../armature/set-fatalis.md) | S | Cinta (1 → 3) |
+| [Set Raviente](../armature/set-raviente.md) | S | Elmo (1), Torso (1), Guanti (1), Cinta (1), Stivali (1) |
 
 ### Gemme
 
@@ -77,6 +76,7 @@
 | Gemma fusa Instancabile 2 · Tutto per tutto 2 | 2 | 1 |  | 0 |
 | Gemma fusa Instancabile 2 · Evasione 2 | 2 | 1 |  | 0 |
 | Gemma fusa Instancabile 2 | 2 | 1 |  | 0 |
+| Gemma fusa Instancabile 2 · Evasione 2 · Rifornimento 1 | 2 | 1 |  | 0 |
 | Gemma fusa Instancabile 3 | 3 | 1 |  | 0 |
 | Gemma fusa Instancabile 3 · Guardia 2 | 3 | 1 |  | 0 |
 | Gemma fusa Instancabile 3 · Lampo 2 | 3 | 1 |  | 0 |
@@ -85,6 +85,7 @@
 | Gemma fusa Instancabile 3 · Giocoliere 1 | 3 | 1 |  | 0 |
 | Gemma fusa Instancabile 3 · Colpo fortunato 1 | 3 | 1 |  | 0 |
 | Gemma fusa Instancabile 3 · Oscurità 2 | 3 | 1 |  | 0 |
+| Gemma fusa Instancabile 3 · Recupero 2 | 3 | 1 |  | 0 |
 | Gemma Instancabile I | 1 | 60 | Gioiello suiko ×3<br>Velocidrome: Pelle ×17 | 20.200 |
 | Gemma Instancabile II | 2 | 200 | Gioiello scorrisangue ×8<br>Barioth: Zanna ×60<br>Diablos: Coda ×17 | 833.600 |
 | Gemma Instancabile III | 3 | 300 | Gioiello lapislazuli ×10<br>Barioth: Gemma ×242<br>Diablos: Gemma ×95 | 2.500.000 |

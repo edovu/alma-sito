@@ -10,13 +10,13 @@ Armatura di **rango C**, con i materiali del [Congalala](../mostri/026-congalala
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Congalala | 33 | — | [Attacco su](../abilita/attacco-su.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×10<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×6 | 1.010 |
 | Cotta Congalala | 33 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×10<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×6 | 1.010 |
 | Bracciali Congalala | 33 | — | [Recupero](../abilita/recupero.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×10<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×6 | 1.010 |
 | Spira Congalala | 33 | — | [Attacco perforante](../abilita/attacco-perforante.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×10<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×6 | 1.010 |
-| Schinieri Congalala | 33 | — | [Opportunista](../abilita/opportunista.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×10<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×6 | 1.010 |
+| Schinieri Congalala | 33 | — | [Esperto di micce](../abilita/esperto-di-micce.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×10<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×6 | 1.010 |
 | **Totale** | **165** | **1** |  |  |  |
 
 </div>
@@ -25,13 +25,13 @@ Armatura di **rango C**, con i materiali del [Congalala](../mostri/026-congalala
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Congalala | 241 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×18<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×4<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×10 | 18.110 |
-| Cotta Congalala | 241 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×18<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×4<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×10 | 18.110 |
-| Bracciali Congalala | 241 | 1 | [Recupero](../abilita/recupero.md) 2 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×18<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×4<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×10 | 18.110 |
+| Elmo Congalala | 241 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×18<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×4<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×10 | 18.110 |
+| Cotta Congalala | 241 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×18<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×4<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×10 | 18.110 |
+| Bracciali Congalala | 241 | 2 | [Recupero](../abilita/recupero.md) 2 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×18<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×4<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×10 | 18.110 |
 | Spira Congalala | 241 | — | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×18<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×4<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×10 | 18.110 |
-| Schinieri Congalala | 241 | — | [Opportunista](../abilita/opportunista.md) 2 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×18<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×4<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×10 | 18.110 |
+| Schinieri Congalala | 241 | — | [Esperto di micce](../abilita/esperto-di-micce.md) 2 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×18<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×4<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×10 | 18.110 |
 | **Totale** | **1.205** | **3** |  |  |  |
 
 </div>
@@ -40,13 +40,13 @@ Armatura di **rango C**, con i materiali del [Congalala](../mostri/026-congalala
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Congalala | 386 | 1 | [Furia](../abilita/furia.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×49<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×20<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.480 |
-| Cotta Congalala | 386 | 1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2<br>[Kickboxer](../abilita/kickboxer.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×49<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×20<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.480 |
-| Bracciali Congalala | 386 | 1 | [Recupero](../abilita/recupero.md) 2 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×49<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×20<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.480 |
-| Spira Congalala | 386 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×49<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×20<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.480 |
-| Schinieri Congalala | 386 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×49<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×20<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.480 |
+| Elmo Congalala | 386 | 2 | [Furia](../abilita/furia.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×49<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×20<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.480 |
+| Cotta Congalala | 386 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2<br>[Kickboxer](../abilita/kickboxer.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×49<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×20<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.480 |
+| Bracciali Congalala | 386 | 2 | [Recupero](../abilita/recupero.md) 2 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×49<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×20<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.480 |
+| Spira Congalala | 386 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×49<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×20<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.480 |
+| Schinieri Congalala | 386 | 2 | [Esperto di micce](../abilita/esperto-di-micce.md) 2 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×49<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×20<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.480 |
 | **Totale** | **1.930** | **5** |  |  |  |
 
 </div>
@@ -55,13 +55,13 @@ Armatura di **rango C**, con i materiali del [Congalala](../mostri/026-congalala
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Congalala | 515 | 2 | [Furia](../abilita/furia.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×93<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×48<br>[Congalala: Gemma](../oggetti/congalala-gemma.md) ×9<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.620 |
-| Cotta Congalala | 515 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 3<br>[Re del Kickboxing](../abilita/re-del-kickboxing.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×93<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×48<br>[Congalala: Gemma](../oggetti/congalala-gemma.md) ×9<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.620 |
-| Bracciali Congalala | 515 | 1 | [Recupero](../abilita/recupero.md) 2 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×93<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×48<br>[Congalala: Gemma](../oggetti/congalala-gemma.md) ×9<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.620 |
-| Spira Congalala | 515 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×93<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×48<br>[Congalala: Gemma](../oggetti/congalala-gemma.md) ×9<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.620 |
-| Schinieri Congalala | 515 | 1 | [Opportunista](../abilita/opportunista.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×93<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×48<br>[Congalala: Gemma](../oggetti/congalala-gemma.md) ×9<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.620 |
+| Elmo Congalala | 515 | 3-2 | [Furia](../abilita/furia.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×93<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×48<br>[Congalala: Gemma](../oggetti/congalala-gemma.md) ×9<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.620 |
+| Cotta Congalala | 515 | 3-1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 3<br>[Re del Kickboxing](../abilita/re-del-kickboxing.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×93<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×48<br>[Congalala: Gemma](../oggetti/congalala-gemma.md) ×9<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.620 |
+| Bracciali Congalala | 515 | 3 | [Recupero](../abilita/recupero.md) 2 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×93<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×48<br>[Congalala: Gemma](../oggetti/congalala-gemma.md) ×9<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.620 |
+| Spira Congalala | 515 | 3 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×93<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×48<br>[Congalala: Gemma](../oggetti/congalala-gemma.md) ×9<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.620 |
+| Schinieri Congalala | 515 | 3 | [Esperto di micce](../abilita/esperto-di-micce.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×93<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×48<br>[Congalala: Gemma](../oggetti/congalala-gemma.md) ×9<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.620 |
 | **Totale** | **2.575** | **7** |  |  |  |
 
 </div>
@@ -70,16 +70,18 @@ Armatura di **rango C**, con i materiali del [Congalala](../mostri/026-congalala
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Congalala | 672 | 2 | [Furia](../abilita/furia.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 2 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×450<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×270<br>[Congalala: Gemma](../oggetti/congalala-gemma.md) ×60<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.390 |
-| Cotta Congalala | 672 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 3<br>[Re del Kickboxing](../abilita/re-del-kickboxing.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×450<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×270<br>[Congalala: Gemma](../oggetti/congalala-gemma.md) ×60<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.390 |
-| Bracciali Congalala | 672 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×450<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×270<br>[Congalala: Gemma](../oggetti/congalala-gemma.md) ×60<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.390 |
-| Spira Congalala | 672 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×450<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×270<br>[Congalala: Gemma](../oggetti/congalala-gemma.md) ×60<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.390 |
-| Schinieri Congalala | 672 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×450<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×270<br>[Congalala: Gemma](../oggetti/congalala-gemma.md) ×60<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.390 |
+| Elmo Congalala | 672 | 3-2 | [Furia](../abilita/furia.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 2 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×450<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×270<br>[Congalala: Gemma](../oggetti/congalala-gemma.md) ×60<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.390 |
+| Cotta Congalala | 672 | 3-2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 3<br>[Re del Kickboxing](../abilita/re-del-kickboxing.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×450<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×270<br>[Congalala: Gemma](../oggetti/congalala-gemma.md) ×60<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.390 |
+| Bracciali Congalala | 672 | 3-3 | [Recupero](../abilita/recupero.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×450<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×270<br>[Congalala: Gemma](../oggetti/congalala-gemma.md) ×60<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.390 |
+| Spira Congalala | 672 | 3 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×450<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×270<br>[Congalala: Gemma](../oggetti/congalala-gemma.md) ×60<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.390 |
+| Schinieri Congalala | 672 | 3-3 | [Esperto di micce](../abilita/esperto-di-micce.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | [Congalala: Artiglio](../oggetti/congalala-artiglio.md) ×450<br>[Congalala: Pelliccia](../oggetti/congalala-pelliccia.md) ×270<br>[Congalala: Gemma](../oggetti/congalala-gemma.md) ×60<br>[Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.390 |
 | **Totale** | **3.360** | **9** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -91,6 +93,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

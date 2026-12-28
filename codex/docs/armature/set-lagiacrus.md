@@ -13,7 +13,7 @@ Armatura di **rango B**, con i materiali del [Lagiacrus](../mostri/062-lagiacrus
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Lagiacrus | 67 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 1 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×10 | 3.180 |
 | Cotta Lagiacrus | 67 | 1 | [Stamina su](../abilita/stamina-su.md) 1 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×10 | 3.180 |
@@ -28,13 +28,13 @@ Armatura di **rango B**, con i materiali del [Lagiacrus](../mostri/062-lagiacrus
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Lagiacrus | 271 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×18<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×4 | 22.100 |
-| Cotta Lagiacrus | 271 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×18<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×4 | 22.100 |
-| Bracciali Lagiacrus | 271 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×18<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×4 | 22.100 |
-| Spira Lagiacrus | 271 | 1 | [Cartucciera](../abilita/cartucciera.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×18<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×4 | 22.100 |
-| Schinieri Lagiacrus | 271 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×18<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×4 | 22.100 |
+| Elmo Lagiacrus | 271 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×18<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×4 | 22.100 |
+| Cotta Lagiacrus | 271 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×18<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×4 | 22.100 |
+| Bracciali Lagiacrus | 271 | 2 | [Artiglieria](../abilita/artiglieria.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×18<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×4 | 22.100 |
+| Spira Lagiacrus | 271 | 2 | [Cartucciera](../abilita/cartucciera.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×18<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×4 | 22.100 |
+| Schinieri Lagiacrus | 271 | 2 | [Ripresa](../abilita/ripresa.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×18<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×4 | 22.100 |
 | **Totale** | **1.355** | **5** |  |  |  |
 
 </div>
@@ -43,13 +43,13 @@ Armatura di **rango B**, con i materiali del [Lagiacrus](../mostri/062-lagiacrus
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Lagiacrus | 408 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×49<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.130 |
-| Cotta Lagiacrus | 408 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×49<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.130 |
-| Bracciali Lagiacrus | 408 | 1 | [Sovraccarico](../abilita/sovraccarico.md) 1 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×49<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.130 |
-| Spira Lagiacrus | 408 | 1 | [Cartucciera](../abilita/cartucciera.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×49<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.130 |
-| Schinieri Lagiacrus | 408 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×49<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.130 |
+| Elmo Lagiacrus | 408 | 2-1 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×49<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.130 |
+| Cotta Lagiacrus | 408 | 2-1 | [Stamina su](../abilita/stamina-su.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×49<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.130 |
+| Bracciali Lagiacrus | 408 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×49<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.130 |
+| Spira Lagiacrus | 408 | 2 | [Cartucciera](../abilita/cartucciera.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×49<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.130 |
+| Schinieri Lagiacrus | 408 | 2 | [Ripresa](../abilita/ripresa.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×49<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.130 |
 | **Totale** | **2.040** | **7** |  |  |  |
 
 </div>
@@ -58,13 +58,13 @@ Armatura di **rango B**, con i materiali del [Lagiacrus](../mostri/062-lagiacrus
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Lagiacrus | 532 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×93<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×48<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.190 |
-| Cotta Lagiacrus | 532 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×93<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×48<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.190 |
-| Bracciali Lagiacrus | 532 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×93<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×48<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.190 |
-| Spira Lagiacrus | 532 | 1 | [Cartucciera](../abilita/cartucciera.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×93<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×48<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.190 |
-| Schinieri Lagiacrus | 532 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×93<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×48<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.190 |
+| Elmo Lagiacrus | 532 | 3-1 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Attacco su](../abilita/attacco-su.md) 1 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×93<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×48<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.190 |
+| Cotta Lagiacrus | 532 | 3-2 | [Stamina su](../abilita/stamina-su.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×93<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×48<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.190 |
+| Bracciali Lagiacrus | 532 | 3-1 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×93<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×48<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.190 |
+| Spira Lagiacrus | 532 | 3 | [Cartucciera](../abilita/cartucciera.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×93<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×48<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.190 |
+| Schinieri Lagiacrus | 532 | 3-1 | [Ripresa](../abilita/ripresa.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×93<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×48<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.190 |
 | **Totale** | **2.660** | **9** |  |  |  |
 
 </div>
@@ -73,16 +73,18 @@ Armatura di **rango B**, con i materiali del [Lagiacrus](../mostri/062-lagiacrus
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Lagiacrus | 679 | 2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×450<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×270<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.650 |
-| Cotta Lagiacrus | 679 | 3 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×450<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×270<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.650 |
-| Bracciali Lagiacrus | 679 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Instancabile](../abilita/instancabile.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×450<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×270<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.650 |
-| Spira Lagiacrus | 679 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Incessante](../abilita/incessante.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×450<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×270<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.650 |
-| Schinieri Lagiacrus | 679 | 2 | [Vita su](../abilita/vita-su.md) 3<br>[Ripresa](../abilita/ripresa.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×450<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×270<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.650 |
+| Elmo Lagiacrus | 679 | 3-2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×450<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×270<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.650 |
+| Cotta Lagiacrus | 679 | 3-2-1 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×450<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×270<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.650 |
+| Bracciali Lagiacrus | 679 | 3-2 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Instancabile](../abilita/instancabile.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×450<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×270<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.650 |
+| Spira Lagiacrus | 679 | 3-2 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Incessante](../abilita/incessante.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×450<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×270<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.650 |
+| Schinieri Lagiacrus | 679 | 3-2 | [Vita su](../abilita/vita-su.md) 3<br>[Ripresa](../abilita/ripresa.md) 2 | [Lagiacrus: Scaglia](../oggetti/lagiacrus-scaglia.md) ×450<br>[Lagiacrus: Artiglio](../oggetti/lagiacrus-artiglio.md) ×270<br>[Lagiacrus: Gemma](../oggetti/lagiacrus-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.650 |
 | **Totale** | **3.395** | **11** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -94,6 +96,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

@@ -5,7 +5,6 @@ Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +2, [Difesa su](../ab
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Spira Kushala Daora, Spira Malfestio, Spira Nargacuga.
 
 ## A cosa serve
 

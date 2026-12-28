@@ -5,7 +5,7 @@ Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3.
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Schinieri Genprey, Spira Velociprey.
+- Pezzi che danno questa gemma: Schinieri Genprey.
 
 ## A cosa serve
 

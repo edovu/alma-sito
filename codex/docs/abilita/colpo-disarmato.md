@@ -32,11 +32,9 @@
 | [Set Conga](../armature/set-conga.md) | D | Guanti (1 → 2) |
 | [Set Congalala](../armature/set-congalala.md) | C | Torso (1 → 3) |
 | [Set Blangonga](../armature/set-blangonga.md) | C | Guanti (1 → 3) |
-| [Set Malfestio](../armature/set-malfestio.md) | C | Stivali (2) |
 | [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Elmo (1 → 2) |
 | [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Cinta (1 → 2) |
 | [Set Rajang](../armature/set-rajang.md) | A | Stivali (1 → 2) |
-| [Set Brachydios](../armature/set-brachydios.md) | A | Elmo (1) |
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Torso (1 → 3) |
 
 ### Gemme

@@ -19,23 +19,23 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | consuma tutta la stamina per un solo colpo: danno × (0,3 × stamina consumata), senza minimo. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento non si moltiplicano. Con l'Essenza del Teostra sullo stesso colpo i bonus si sommano: ×(1 + (Teostra − 1) + (Tutto per tutto − 1)) |
-| 2 | consuma tutta la stamina per un solo colpo: danno × (0,4 × stamina consumata), senza minimo. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento non si moltiplicano. Con l'Essenza del Teostra sullo stesso colpo i bonus si sommano: ×(1 + (Teostra − 1) + (Tutto per tutto − 1)) |
-| 3 | consuma tutta la stamina per un solo colpo: danno × (0,6 × stamina consumata), senza minimo. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento non si moltiplicano. Con l'Essenza del Teostra sullo stesso colpo i bonus si sommano: ×(1 + (Teostra − 1) + (Tutto per tutto − 1)) |
+| 1 | consuma tutta la stamina per un solo colpo: danno × (0,4 × stamina consumata), senza minimo. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento non si moltiplicano. Con l'Essenza del Teostra sullo stesso colpo i bonus si sommano: ×(1 + (Teostra − 1) + (Tutto per tutto − 1)) |
+| 2 | consuma tutta la stamina per un solo colpo: danno × (0,5 × stamina consumata), senza minimo. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento non si moltiplicano. Con l'Essenza del Teostra sullo stesso colpo i bonus si sommano: ×(1 + (Teostra − 1) + (Tutto per tutto − 1)) |
+| 3 | consuma tutta la stamina per un solo colpo: danno × (0,7 × stamina consumata), senza minimo. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento non si moltiplicano. Con l'Essenza del Teostra sullo stesso colpo i bonus si sommano: ×(1 + (Teostra − 1) + (Tutto per tutto − 1)) |
 
 ## Esempi e consigli
 
-Il colpo vale **valore dell'abilità × stamina consumata**: 0,3 / 0,4 / 0,6 per ogni punto di stamina. Non c'è un minimo: con poca stamina il colpo fa **meno** di un colpo normale (sotto 3,3 stamina al livello 1, 2,5 al livello 2, 1,7 al livello 3).
+Il colpo vale **valore dell'abilità × stamina consumata**: 0,4 / 0,5 / 0,7 per ogni punto di stamina. Non c'è un minimo: con poca stamina il colpo fa **meno** di un colpo normale (sotto 2,5 stamina al livello 1, 2 al livello 2, 1,4 al livello 3).
 
-| Stamina consumata | Livello 1 (×0,3) | Livello 2 (×0,4) | Livello 3 (×0,6) |
+| Stamina consumata | Livello 1 (×0,4) | Livello 2 (×0,5) | Livello 3 (×0,7) |
 |---|---|---|---|
-| 2 | ×0,6 | ×0,8 | ×1,2 |
-| 3 | ×0,9 | ×1,2 | ×1,8 |
-| 4 | ×1,2 | ×1,6 | ×2,4 |
-| 6 | ×1,8 | ×2,4 | ×3,6 |
-| 8 | ×2,4 | ×3,2 | ×4,8 |
-| 10 | ×3 | ×4 | ×6 |
-| 12 | ×3,6 | ×4,8 | ×7,2 |
+| 2 | ×0,8 | ×1 | ×1,4 |
+| 3 | ×1,2 | ×1,5 | ×2,1 |
+| 4 | ×1,6 | ×2 | ×2,8 |
+| 6 | ×2,4 | ×3 | ×4,2 |
+| 8 | ×3,2 | ×4 | ×5,6 |
+| 10 | ×4 | ×5 | ×7 |
+| 12 | ×4,8 | ×6 | ×8,4 |
 
 Con Tutto per tutto ogni attacco usa **tutta la stamina**, che torna piena al mostro successivo: si fa quindi **un solo colpo per mostro**, ed è sempre il **primo colpo della combo** dell'arma. Conviene avere tanta stamina ([Stamina su](stamina-su.md), l'[Essenza del Lagiacrus](essenza-del-lagiacrus.md)) e un'arma con un primo colpo forte (vedi le [combo delle armi](../armi/index.md)):
 
@@ -44,7 +44,7 @@ Con Tutto per tutto ogni attacco usa **tutta la stamina**, che torna piena al mo
 - **Balestra leggera** ×1,2 +0,05 per ogni stato sul mostro;
 - tutte le altre ×1,2 ([Maestria](maestria.md) aggiunge +0,05 / +0,1 / +0,2).
 
-Con l'[Essenza del Teostra](essenza-del-teostra.md) sullo stesso colpo i due bonus **si sommano**: ×(1 + (Teostra − 1) + (Tutto per tutto − 1)), per esempio Teostra ×1,8 e Tutto per tutto ×3,6 fanno ×4,4. Veleno e sanguinamento prendono solo il Teostra e non c'è Colpo doppio. Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, ma con 1 stamina vale solo ×0,3–0,6.
+Con l'[Essenza del Teostra](essenza-del-teostra.md) sullo stesso colpo i due bonus **si sommano**: ×(1 + (Teostra − 1) + (Tutto per tutto − 1)), per esempio Teostra ×1,8 e Tutto per tutto ×3,5 fanno ×4,3. Veleno e sanguinamento prendono solo il Teostra e non c'è Colpo doppio. Con [Ripresa](ripresa.md) puoi recuperare 1 stamina e fare un secondo colpo, ma con 1 stamina vale solo ×0,4–0,7.
 
 ## Dove si trova
 
@@ -54,8 +54,6 @@ Con l'[Essenza del Teostra](essenza-del-teostra.md) sullo stesso colpo i due bon
 |---|---|---|
 | [Set Barroth](../armature/set-barroth.md) | C | Elmo (1 → 2) |
 | [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Elmo (2) |
-| [Set Rathian](../armature/set-rathian.md) | C | Stivali (2) |
-| [Set Basarios](../armature/set-basarios.md) | C | Guanti (2) |
 | [Set Teostra](../armature/set-teostra.md) | B | Cinta (1 → 2) |
 | [Set Gammoth](../armature/set-gammoth.md) | B | Elmo (2) |
 | [Set Lunastra](../armature/set-lunastra.md) | A | Elmo (1 → 3) |
@@ -65,6 +63,7 @@ Con l'[Essenza del Teostra](essenza-del-teostra.md) sullo stesso colpo i due bon
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma fusa Tutto per tutto 2 · Spaccamostri 1 | 2 | 1 |  | 0 |
+| Gemma fusa Tutto per tutto 2 · Sopravvivenza 2 | 2 | 1 |  | 0 |
 | Gemma fusa Tutto per tutto 3 · Lampo 2 | 3 | 1 |  | 0 |
 | Gemma fusa Tutto per tutto 3 · Occhio critico 2 | 3 | 1 |  | 0 |
 | Gemma Tutto per tutto I | 1 | 120 | Gioiello akito ×3<br>Teostra: Scaglia ×33<br>Teostra: Criniera ×11 | 128.500 |
@@ -84,6 +83,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 (parte 5) | **Tutto per tutto**: x0,4 / 0,5 / 0,7 per stamina usata (era 0,3 / 0,4 / 0,6) |
 | 0.13 (parte 3) | **Attacco furtivo** sopra l'80% della vita · **Pazienza** negli ultimi 10 minuti · **Tutto per tutto** 0,3/0,4/0,6 |
 | 0.12.7 | **Essenza del Teostra** e **Tutto per tutto** sullo stesso colpo ora si **sommano** invece di moltiplicarsi: x (1 + bonus del Teostra + bonus di Tutto per tutto). Es. Teostra x2 e Tutto per tutto x3,6: **x4,6** (prima x7,2) |
 | 0.12.7 | Il colpo potenziato ora può uscire anche con **Tutto per tutto**, pure senza Balistica |

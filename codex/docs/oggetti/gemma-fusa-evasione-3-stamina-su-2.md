@@ -5,7 +5,6 @@ Gemma fusa: [Evasione](../abilita/evasione.md) +3, [Stamina su](../abilita/stami
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Bracciali Lunastra.
 
 ## A cosa serve
 

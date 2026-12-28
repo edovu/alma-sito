@@ -5,7 +5,6 @@ Gemma fusa: [Ripresa](../abilita/ripresa.md) +2, [Giocoliere](../abilita/giocoli
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Schinieri Ludroth Reale.
 
 ## A cosa serve
 

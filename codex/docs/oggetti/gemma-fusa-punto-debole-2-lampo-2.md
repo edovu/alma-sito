@@ -5,7 +5,7 @@ Gemma fusa: [Punto debole](../abilita/punto-debole.md) +2, [Lampo](../abilita/la
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Elmo Nargacuga.
+- Pezzi che danno questa gemma: Cotta Astalos, Elmo Nargacuga, Schinieri Barioth.
 
 ## A cosa serve
 

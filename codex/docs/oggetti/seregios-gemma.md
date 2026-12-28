@@ -11,7 +11,7 @@ Materiale **raro** del [Seregios](../mostri/075-seregios.md), il mostro di grado
 ## A cosa serve
 
 - **Armature:** [Set Seregios](../armature/set-seregios.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
-- **Gemme:** [Gemma Scherma III](gemma-scherma-iii.md) ×242, [Gemma Essenza del Seregios II](gemma-essenza-del-seregios-ii.md) ×15, [Gemma Essenza del Seregios III](gemma-essenza-del-seregios-iii.md) ×150
+- **Gemme:** [Gemma Scherma III](gemma-scherma-iii.md) ×242, [Gemma Essenza del Seregios II](gemma-essenza-del-seregios-ii.md) ×15, [Gemma Essenza del Seregios III](gemma-essenza-del-seregios-iii.md) ×150, [Gemma Spirito di gruppo III](gemma-spirito-di-gruppo-iii.md) ×95
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

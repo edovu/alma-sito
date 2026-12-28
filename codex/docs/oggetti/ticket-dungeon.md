@@ -22,6 +22,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 (parte 5) | **Frammenti di dungeon** e **Mercato del dungeon**: talismani (fino alla rarità del tuo livello), materiali dei mostri, Ticket dungeon |
+| 0.14 (parte 5) | Dopo un riavvio il Ticket dungeon torna a tutti i partecipanti |
 | 0.13 (parte 5) | Nuovo **Ticket dungeon**: nei box di gilda e nelle spedizioni del Palico dal livello **200** |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

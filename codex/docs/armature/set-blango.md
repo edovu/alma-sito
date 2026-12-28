@@ -10,7 +10,7 @@ Armatura di **rango D**, con i materiali del [Blango](../mostri/005-blango.md) (
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Blango | 1 | — | [Guardia](../abilita/guardia.md) 1 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×10 | 140 |
 | Cotta Blango | 1 | — | [Difesa su](../abilita/difesa-su.md) 1 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×10 | 140 |
@@ -25,7 +25,7 @@ Armatura di **rango D**, con i materiali del [Blango](../mostri/005-blango.md) (
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Blango | 223 | — | [Guardia](../abilita/guardia.md) 2 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×18<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×4 | 15.880 |
 | Cotta Blango | 223 | — | [Difesa su](../abilita/difesa-su.md) 2 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×18<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×4 | 15.880 |
@@ -40,13 +40,13 @@ Armatura di **rango D**, con i materiali del [Blango](../mostri/005-blango.md) (
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Blango | 373 | 1 | [Guardia](../abilita/guardia.md) 2 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×49<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.690 |
-| Cotta Blango | 373 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×49<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.690 |
-| Bracciali Blango | 373 | 1 | [Instancabile](../abilita/instancabile.md) 2 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×49<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.690 |
-| Spira Blango | 373 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×49<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.690 |
-| Schinieri Blango | 373 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×49<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.690 |
+| Elmo Blango | 373 | 2 | [Guardia](../abilita/guardia.md) 2 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×49<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.690 |
+| Cotta Blango | 373 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×49<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.690 |
+| Bracciali Blango | 373 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×49<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.690 |
+| Spira Blango | 373 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×49<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.690 |
+| Schinieri Blango | 373 | 2 | [Fortezza](../abilita/fortezza.md) 1 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×49<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 53.690 |
 | **Totale** | **1.865** | **5** |  |  |  |
 
 </div>
@@ -55,13 +55,13 @@ Armatura di **rango D**, con i materiali del [Blango](../mostri/005-blango.md) (
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Blango | 505 | 1 | [Guardia](../abilita/guardia.md) 3 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×93<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×48<br>[Blango: Artiglio gelido](../oggetti/blango-artiglio-gelido.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 92.270 |
-| Cotta Blango | 505 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×93<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×48<br>[Blango: Artiglio gelido](../oggetti/blango-artiglio-gelido.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 92.270 |
-| Bracciali Blango | 505 | 1 | [Fortezza](../abilita/fortezza.md) 2 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×93<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×48<br>[Blango: Artiglio gelido](../oggetti/blango-artiglio-gelido.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 92.270 |
-| Spira Blango | 505 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 3 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×93<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×48<br>[Blango: Artiglio gelido](../oggetti/blango-artiglio-gelido.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 92.270 |
-| Schinieri Blango | 505 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×93<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×48<br>[Blango: Artiglio gelido](../oggetti/blango-artiglio-gelido.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 92.270 |
+| Elmo Blango | 505 | 3 | [Guardia](../abilita/guardia.md) 3 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×93<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×48<br>[Blango: Artiglio gelido](../oggetti/blango-artiglio-gelido.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 92.270 |
+| Cotta Blango | 505 | 3 | [Difesa su](../abilita/difesa-su.md) 3 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×93<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×48<br>[Blango: Artiglio gelido](../oggetti/blango-artiglio-gelido.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 92.270 |
+| Bracciali Blango | 505 | 3 | [Fortezza](../abilita/fortezza.md) 2 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×93<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×48<br>[Blango: Artiglio gelido](../oggetti/blango-artiglio-gelido.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 92.270 |
+| Spira Blango | 505 | 3 | [Colpo doppio](../abilita/colpo-doppio.md) 3 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×93<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×48<br>[Blango: Artiglio gelido](../oggetti/blango-artiglio-gelido.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 92.270 |
+| Schinieri Blango | 505 | 3 | [Fortezza](../abilita/fortezza.md) 1 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×93<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×48<br>[Blango: Artiglio gelido](../oggetti/blango-artiglio-gelido.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 92.270 |
 | **Totale** | **2.525** | **5** |  |  |  |
 
 </div>
@@ -70,16 +70,18 @@ Armatura di **rango D**, con i materiali del [Blango](../mostri/005-blango.md) (
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Blango | 667 | 1 | [Guardia](../abilita/guardia.md) 3 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×450<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×270<br>[Blango: Artiglio gelido](../oggetti/blango-artiglio-gelido.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 208.040 |
-| Cotta Blango | 667 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×450<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×270<br>[Blango: Artiglio gelido](../oggetti/blango-artiglio-gelido.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 208.040 |
-| Bracciali Blango | 667 | 1 | [Instancabile](../abilita/instancabile.md) 3 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×450<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×270<br>[Blango: Artiglio gelido](../oggetti/blango-artiglio-gelido.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 208.040 |
-| Spira Blango | 667 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 3 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×450<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×270<br>[Blango: Artiglio gelido](../oggetti/blango-artiglio-gelido.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 208.040 |
-| Schinieri Blango | 667 | 1 | [Fortezza](../abilita/fortezza.md) 2 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×450<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×270<br>[Blango: Artiglio gelido](../oggetti/blango-artiglio-gelido.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 208.040 |
+| Elmo Blango | 667 | 3 | [Guardia](../abilita/guardia.md) 3 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×450<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×270<br>[Blango: Artiglio gelido](../oggetti/blango-artiglio-gelido.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 208.040 |
+| Cotta Blango | 667 | 3 | [Difesa su](../abilita/difesa-su.md) 3 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×450<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×270<br>[Blango: Artiglio gelido](../oggetti/blango-artiglio-gelido.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 208.040 |
+| Bracciali Blango | 667 | 3 | [Fortezza](../abilita/fortezza.md) 3<br>[Instancabile](../abilita/instancabile.md) 1 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×450<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×270<br>[Blango: Artiglio gelido](../oggetti/blango-artiglio-gelido.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 208.040 |
+| Spira Blango | 667 | 3 | [Colpo doppio](../abilita/colpo-doppio.md) 3 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×450<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×270<br>[Blango: Artiglio gelido](../oggetti/blango-artiglio-gelido.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 208.040 |
+| Schinieri Blango | 667 | 3 | [Fortezza](../abilita/fortezza.md) 2 | [Blango: Pelliccia](../oggetti/blango-pelliccia.md) ×450<br>[Blango: Zanna](../oggetti/blango-zanna.md) ×270<br>[Blango: Artiglio gelido](../oggetti/blango-artiglio-gelido.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 208.040 |
 | **Totale** | **3.335** | **5** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -91,6 +93,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

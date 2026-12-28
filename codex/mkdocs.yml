@@ -61,9 +61,9 @@ markdown_extensions:
 extra:
   homepage: /
 extra_css:
-  - stile.css?v=09d3e455
+  - stile.css?v=6ddc54d0
 extra_javascript:
-  - js/selettore.js?v=09d3e455
+  - js/selettore.js?v=6ddc54d0
 nav:
   - Home: index.md
   - Guida:
@@ -106,6 +106,8 @@ nav:
       - "Domande frequenti": guida/05-domande-frequenti.md
       - "Gruppi di Caccia": guida/06-gruppi-di-caccia.md
       - "Dungeon": guida/07-dungeon.md
+      - "Road": guida/08-road.md
+      - "Raviente": guida/09-raviente.md
       - Glossario: glossario/index.md
       - "Novità": guida/04-novita.md
   - Mostri:
@@ -344,6 +346,7 @@ nav:
               - "Set Fatalis": armature/set-fatalis.md
               - "Set Fatalis cremisi": armature/set-fatalis-cremisi.md
               - "Set Fatalis bianco": armature/set-fatalis-bianco.md
+              - "Set Raviente": armature/set-raviente.md
       - Abilità:
           - abilita/index.md
           - Offensiva:
@@ -363,6 +366,7 @@ nav:
               - "Amicizia": abilita/amicizia.md
               - "Attacco furtivo": abilita/attacco-furtivo.md
               - "Bombarolo": abilita/bombarolo.md
+              - "Cacciatore notturno": abilita/cacciatore-notturno.md
               - "Compensazione": abilita/compensazione.md
               - "Evasione potente": abilita/evasione-potente.md
               - "Giocoliere": abilita/giocoliere.md
@@ -373,6 +377,8 @@ nav:
               - "Pazienza": abilita/pazienza.md
               - "Peso piuma": abilita/peso-piuma.md
               - "Schivata critica": abilita/schivata-critica.md
+              - "Specialista delle parti": abilita/specialista-delle-parti.md
+              - "Spirito di gruppo": abilita/spirito-di-gruppo.md
           - Statistica:
               - "Attacco Status": abilita/attacco-status.md
               - "Attacco fatica": abilita/attacco-fatica.md
@@ -384,13 +390,17 @@ nav:
               - "Evasione": abilita/evasione.md
               - "Guardia": abilita/guardia.md
               - "Instancabile": abilita/instancabile.md
+              - "Metabolismo": abilita/metabolismo.md
               - "Recupero": abilita/recupero.md
+              - "Rifornimento": abilita/rifornimento.md
               - "Ripresa": abilita/ripresa.md
               - "Spaccamostri": abilita/spaccamostri.md
               - "Stamina su": abilita/stamina-su.md
               - "Tenacia": abilita/tenacia.md
+              - "Versatile": abilita/versatile.md
               - "Vita su": abilita/vita-su.md
           - Status:
+              - "Esperto di micce": abilita/esperto-di-micce.md
               - "Medicina": abilita/medicina.md
               - "Ricerca dello status": abilita/ricerca-dello-status.md
               - "Status up": abilita/status-up.md
@@ -413,7 +423,10 @@ nav:
           - Combinata:
               - "Allenato": abilita/allenato.md
               - "Anormalità": abilita/anormalita.md
+              - "Dea bendata": abilita/dea-bendata.md
+              - "Dinamitardo": abilita/dinamitardo.md
               - "Evasione assoluta": abilita/evasione-assoluta.md
+              - "Ferite aperte": abilita/ferite-aperte.md
               - "Fomentare": abilita/fomentare.md
               - "Fortezza": abilita/fortezza.md
               - "Furia": abilita/furia.md
@@ -422,11 +435,14 @@ nav:
               - "Oscurità": abilita/oscurita.md
               - "Re del Kickboxing": abilita/re-del-kickboxing.md
               - "Roccaforte": abilita/roccaforte.md
+              - "Sopravvivenza": abilita/sopravvivenza.md
               - "Sovraccarico": abilita/sovraccarico.md
           - Set:
               - "Anima Blu": abilita/anima-blu.md
               - "Anima Rossa": abilita/anima-rossa.md
               - "Avidità": abilita/avidita.md
+              - "Essenza del Barioth": abilita/essenza-del-barioth.md
+              - "Essenza del Brachydios": abilita/essenza-del-brachydios.md
               - "Essenza del Chameleos": abilita/essenza-del-chameleos.md
               - "Essenza del Deviljho": abilita/essenza-del-deviljho.md
               - "Essenza del Diablos": abilita/essenza-del-diablos.md
@@ -434,24 +450,38 @@ nav:
               - "Essenza del Garuga": abilita/essenza-del-garuga.md
               - "Essenza del Glavenus": abilita/essenza-del-glavenus.md
               - "Essenza del Gore Magala": abilita/essenza-del-gore-magala.md
+              - "Essenza del Gravios": abilita/essenza-del-gravios.md
               - "Essenza del Kirin": abilita/essenza-del-kirin.md
               - "Essenza del Kushala Daora": abilita/essenza-del-kushala-daora.md
               - "Essenza del Lagiacrus": abilita/essenza-del-lagiacrus.md
+              - "Essenza del Lao-Shan Lung": abilita/essenza-del-lao-shan-lung.md
               - "Essenza del Mizutsune": abilita/essenza-del-mizutsune.md
+              - "Essenza del Najarala": abilita/essenza-del-najarala.md
+              - "Essenza del Nakarkos": abilita/essenza-del-nakarkos.md
               - "Essenza del Nargacuga": abilita/essenza-del-nargacuga.md
+              - "Essenza del Plesioth": abilita/essenza-del-plesioth.md
               - "Essenza del Qurupeco": abilita/essenza-del-qurupeco.md
               - "Essenza del Rajang": abilita/essenza-del-rajang.md
               - "Essenza del Rathalos": abilita/essenza-del-rathalos.md
+              - "Essenza del Raviente": abilita/essenza-del-raviente.md
               - "Essenza del Seregios": abilita/essenza-del-seregios.md
               - "Essenza del Teostra": abilita/essenza-del-teostra.md
               - "Essenza del Tigrex": abilita/essenza-del-tigrex.md
               - "Essenza del Valstrax": abilita/essenza-del-valstrax.md
+              - "Essenza dell'Agnaktor": abilita/essenza-dell-agnaktor.md
+              - "Essenza dell'Akantor": abilita/essenza-dell-akantor.md
               - "Essenza dell'Alatreon": abilita/essenza-dell-alatreon.md
+              - "Essenza dell'Amatsu": abilita/essenza-dell-amatsu.md
+              - "Essenza dell'Astalos": abilita/essenza-dell-astalos.md
+              - "Essenza dello Shen Gaoren": abilita/essenza-dello-shen-gaoren.md
+              - "Essenza dello Yama Tsukami": abilita/essenza-dello-yama-tsukami.md
               - "Essenza dello Zinogre": abilita/essenza-dello-zinogre.md
               - "Fortuna": abilita/fortuna.md
               - "Saggezza": abilita/saggezza.md
           - Raccolta:
               - "Benedizione": abilita/benedizione.md
+              - "Economo": abilita/economo.md
+              - "Ricercatore": abilita/ricercatore.md
           - Negativa:
               - "Maledizione": abilita/maledizione.md
               - "Pacifico": abilita/pacifico.md

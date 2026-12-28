@@ -171,4 +171,12 @@ Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e reg
 
 [← Brachydios](082-brachydios.md) · [Rathian dorata →](084-rathian-dorata.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.14 (parte 6) | **Yama Tsukami**: +10 / 20% degli oggetti della spedizione al riscatto |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

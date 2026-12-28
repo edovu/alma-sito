@@ -33,21 +33,20 @@
 |---|---|---|
 | [Set Bullfango](../armature/set-bullfango.md) | D | Elmo (1 → 3) |
 | [Set Blango](../armature/set-blango.md) | D | Elmo (1 → 3) |
-| [Set Hermitaur](../armature/set-hermitaur.md) | D | Guanti (1 → 3) |
+| [Set Hermitaur](../armature/set-hermitaur.md) | D | Guanti (1 → 3), Cinta (1) |
 | [Set Remobra](../armature/set-remobra.md) | D | Guanti (1) |
 | [Set Hornetaur](../armature/set-hornetaur.md) | D | Stivali (1 → 2) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Torso (1) |
 | [Set Gypceros](../armature/set-gypceros.md) | C | Stivali (2) |
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Torso (1 → 2) |
-| [Set Khezu](../armature/set-khezu.md) | C | Guanti (1 → 2) |
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Elmo (2) |
 | [Set Avidità](../armature/set-avidita.md) | C | Stivali (1) |
 | [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Guanti (1 → 2) |
-| [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Cinta (1 → 2) |
+| [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Cinta (1 → 3) |
 | [Set Rathian](../armature/set-rathian.md) | C | Guanti (1) |
-| [Set Plesioth](../armature/set-plesioth.md) | C | Elmo (1 → 2) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Elmo (1 → 3) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Stivali (1 → 3) |
-| [Set Basarios](../armature/set-basarios.md) | C | Guanti (1 → 2) |
+| [Set Basarios](../armature/set-basarios.md) | C | Guanti (1 → 3) |
 | [Set Gravios](../armature/set-gravios.md) | B | Cinta (1 → 2) |
 | [Set Chameleos](../armature/set-chameleos.md) | B | Torso (2) |
 | [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Cinta (2) |
@@ -76,6 +75,11 @@
 | Gemma fusa Guardia 3 · Carica su 1 | 3 | 1 |  | 0 |
 | Gemma fusa Guardia 3 · Schivata critica 2 | 3 | 1 |  | 0 |
 | Gemma fusa Guardia 3 · Lampo 2 | 3 | 1 |  | 0 |
+| Gemma fusa Guardia 3 · Occhio critico 2 | 3 | 1 |  | 0 |
+| Gemma fusa Guardia 3 · Ricerca dello status 1 | 3 | 1 |  | 0 |
+| Gemma fusa Guardia 3 · Vita su 1 | 3 | 1 |  | 0 |
+| Gemma fusa Guardia 3 · Fortezza 1 | 3 | 1 |  | 0 |
+| Gemma fusa Guardia 3 · Lampo 2 · Dea bendata 1 | 3 | 1 |  | 0 |
 | Gemma Guardia I | 1 | 60 | Gioiello suiko ×3<br>Daimyo Hermitaur: Guscio ×17 | 20.200 |
 | Gemma Guardia II | 2 | 200 | Gioiello scorrisangue ×8<br>Uragaan: Mento ×60<br>Gravios nero: Midollo ×17 | 833.600 |
 | Gemma Guardia III | 3 | 300 | Gioiello lapislazuli ×10<br>Uragaan: Gemma ×242<br>Gravios nero: Gemma ×95 | 2.500.000 |

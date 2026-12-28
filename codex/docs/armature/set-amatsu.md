@@ -1,6 +1,10 @@
 # Set Amatsu
 
-Armatura di **rango A**, con i materiali del [Amatsu](../mostri/086-amatsu.md) (grado 86), 5 pezzi.
+Armatura di **rango A**, con i materiali del [Amatsu](../mostri/086-amatsu.md) (grado 86), 5 pezzi. Essenza: [Essenza dell'Amatsu](../abilita/essenza-dell-amatsu.md).
+
+!!! abstract "Essenza dell'Amatsu"
+    - **Livello 1** (2 pezzi): le armi del ramo Antico fanno ×1,05 di attacco
+    - **Livello 2** (3 o più pezzi): le armi del ramo Antico fanno ×1,1 di attacco
 
 ## Pezzi
 
@@ -10,7 +14,7 @@ Armatura di **rango A**, con i materiali del [Amatsu](../mostri/086-amatsu.md) (
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Amatsu | 89 | 1 | [Stamina su](../abilita/stamina-su.md) 1 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×10 | 4.940 |
 | Cotta Amatsu | 89 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×10 | 4.940 |
@@ -25,13 +29,13 @@ Armatura di **rango A**, con i materiali del [Amatsu](../mostri/086-amatsu.md) (
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Amatsu | 290 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×18<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×4 | 24.880 |
-| Cotta Amatsu | 290 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×18<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×4 | 24.880 |
-| Bracciali Amatsu | 290 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×18<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×4 | 24.880 |
-| Spira Amatsu | 290 | 1 | [Conversione critica](../abilita/conversione-critica.md) 1 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×18<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×4 | 24.880 |
-| Schinieri Amatsu | 290 | 1 | [Instancabile](../abilita/instancabile.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×18<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×4 | 24.880 |
+| Elmo Amatsu | 290 | 1-1 | [Stamina su](../abilita/stamina-su.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×18<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×4 | 24.880 |
+| Cotta Amatsu | 290 | 1-1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×18<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×4 | 24.880 |
+| Bracciali Amatsu | 290 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×18<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×4 | 24.880 |
+| Spira Amatsu | 290 | 2 | [Conversione critica](../abilita/conversione-critica.md) 1 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×18<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×4 | 24.880 |
+| Schinieri Amatsu | 290 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×18<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×4 | 24.880 |
 | **Totale** | **1.450** | **7** |  |  |  |
 
 </div>
@@ -40,13 +44,13 @@ Armatura di **rango A**, con i materiali del [Amatsu](../mostri/086-amatsu.md) (
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Amatsu | 421 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×49<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.660 |
-| Cotta Amatsu | 421 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×49<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.660 |
-| Bracciali Amatsu | 421 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×49<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.660 |
-| Spira Amatsu | 421 | 1 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×49<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.660 |
-| Schinieri Amatsu | 421 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×49<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.660 |
+| Elmo Amatsu | 421 | 2-1 | [Stamina su](../abilita/stamina-su.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×49<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.660 |
+| Cotta Amatsu | 421 | 2-1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×49<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.660 |
+| Bracciali Amatsu | 421 | 2-1 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×49<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.660 |
+| Spira Amatsu | 421 | 2 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×49<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.660 |
+| Schinieri Amatsu | 421 | 2-1 | [Instancabile](../abilita/instancabile.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×49<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.660 |
 | **Totale** | **2.105** | **9** |  |  |  |
 
 </div>
@@ -55,13 +59,13 @@ Armatura di **rango A**, con i materiali del [Amatsu](../mostri/086-amatsu.md) (
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Amatsu | 542 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×93<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×48<br>[Amatsu: Gemma](../oggetti/amatsu-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.320 |
-| Cotta Amatsu | 542 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Incessante](../abilita/incessante.md) 1 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×93<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×48<br>[Amatsu: Gemma](../oggetti/amatsu-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.320 |
-| Bracciali Amatsu | 542 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 3 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×93<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×48<br>[Amatsu: Gemma](../oggetti/amatsu-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.320 |
-| Spira Amatsu | 542 | 2 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×93<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×48<br>[Amatsu: Gemma](../oggetti/amatsu-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.320 |
-| Schinieri Amatsu | 542 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×93<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×48<br>[Amatsu: Gemma](../oggetti/amatsu-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.320 |
+| Elmo Amatsu | 542 | 3-1 | [Stamina su](../abilita/stamina-su.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×93<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×48<br>[Amatsu: Gemma](../oggetti/amatsu-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.320 |
+| Cotta Amatsu | 542 | 2-2-1 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Incessante](../abilita/incessante.md) 1 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×93<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×48<br>[Amatsu: Gemma](../oggetti/amatsu-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.320 |
+| Bracciali Amatsu | 542 | 3-1 | [Colpo doppio](../abilita/colpo-doppio.md) 3 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×93<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×48<br>[Amatsu: Gemma](../oggetti/amatsu-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.320 |
+| Spira Amatsu | 542 | 3-1 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×93<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×48<br>[Amatsu: Gemma](../oggetti/amatsu-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.320 |
+| Schinieri Amatsu | 542 | 3-2 | [Instancabile](../abilita/instancabile.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×93<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×48<br>[Amatsu: Gemma](../oggetti/amatsu-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.320 |
 | **Totale** | **2.710** | **11** |  |  |  |
 
 </div>
@@ -70,16 +74,18 @@ Armatura di **rango A**, con i materiali del [Amatsu](../mostri/086-amatsu.md) (
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Amatsu | 683 | 3 | [Stamina su](../abilita/stamina-su.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×450<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×270<br>[Amatsu: Gemma](../oggetti/amatsu-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.880 |
-| Cotta Amatsu | 683 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Incessante](../abilita/incessante.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×450<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×270<br>[Amatsu: Gemma](../oggetti/amatsu-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.880 |
-| Bracciali Amatsu | 683 | 3 | [Scherma](../abilita/scherma.md) 3<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×450<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×270<br>[Amatsu: Gemma](../oggetti/amatsu-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.880 |
-| Spira Amatsu | 683 | 2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Conversione critica](../abilita/conversione-critica.md) 1 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×450<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×270<br>[Amatsu: Gemma](../oggetti/amatsu-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.880 |
-| Schinieri Amatsu | 683 | 2 | [Instancabile](../abilita/instancabile.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×450<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×270<br>[Amatsu: Gemma](../oggetti/amatsu-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.880 |
+| Elmo Amatsu | 683 | 3-3-1 | [Stamina su](../abilita/stamina-su.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×450<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×270<br>[Amatsu: Gemma](../oggetti/amatsu-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.880 |
+| Cotta Amatsu | 683 | 3-2-1 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Incessante](../abilita/incessante.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×450<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×270<br>[Amatsu: Gemma](../oggetti/amatsu-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.880 |
+| Bracciali Amatsu | 683 | 3-2-1 | [Scherma](../abilita/scherma.md) 3<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×450<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×270<br>[Amatsu: Gemma](../oggetti/amatsu-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.880 |
+| Spira Amatsu | 683 | 3-2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Conversione critica](../abilita/conversione-critica.md) 1 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×450<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×270<br>[Amatsu: Gemma](../oggetti/amatsu-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.880 |
+| Schinieri Amatsu | 683 | 3-2 | [Instancabile](../abilita/instancabile.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Amatsu: Scaglia](../oggetti/amatsu-scaglia.md) ×450<br>[Amatsu: Pleura](../oggetti/amatsu-pleura.md) ×270<br>[Amatsu: Gemma](../oggetti/amatsu-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.880 |
 | **Totale** | **3.415** | **13** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -91,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

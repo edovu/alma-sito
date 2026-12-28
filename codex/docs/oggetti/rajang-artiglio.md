@@ -11,7 +11,7 @@ Materiale **comune** del [Rajang](../mostri/077-rajang.md), il mostro di grado 7
 ## A cosa serve
 
 - **Armature:** [Set Rajang](../armature/set-rajang.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
-- **Gemme:** [Gemma Essenza del Rajang I](gemma-essenza-del-rajang-i.md) ×10
+- **Gemme:** [Gemma Essenza del Rajang I](gemma-essenza-del-rajang-i.md) ×10, [Gemma Spirito di gruppo I](gemma-spirito-di-gruppo-i.md) ×34
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

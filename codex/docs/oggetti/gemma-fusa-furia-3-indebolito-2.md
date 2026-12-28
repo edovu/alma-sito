@@ -5,7 +5,7 @@ Gemma fusa: [Furia](../abilita/furia.md) +3, [Indebolito](../abilita/indebolito.
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Bracciali Diablos nera, Spira Shogun Ceanataur terra.
+- Pezzi che danno questa gemma: Spira Shogun Ceanataur terra.
 
 ## A cosa serve
 

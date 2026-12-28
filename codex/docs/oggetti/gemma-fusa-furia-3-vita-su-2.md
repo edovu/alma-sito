@@ -5,7 +5,7 @@ Gemma fusa: [Furia](../abilita/furia.md) +3, [Vita su](../abilita/vita-su.md) +2
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Schinieri Nakarkos, Spira Fatalis bianco, Spira Rathalos argentato.
+- Pezzi che danno questa gemma: Cotta Tetsucabra, Schinieri Nakarkos, Spira Fatalis bianco, Spira Rathalos argentato.
 
 ## A cosa serve
 

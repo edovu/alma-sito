@@ -14,10 +14,10 @@ Armatura di **rango S**, con i materiali del [Rajang furioso](../mostri/093-raja
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rajang furioso | 95 | 2 | [Attacco su](../abilita/attacco-su.md) 1 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×10 | 5.480 |
-| Cotta Rajang furioso | 95 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 1<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×10 | 5.480 |
+| Elmo Rajang furioso | 95 | 1-1 | [Attacco su](../abilita/attacco-su.md) 1 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×10 | 5.480 |
+| Cotta Rajang furioso | 95 | 1-1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 1<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×10 | 5.480 |
 | Bracciali Rajang furioso | 95 | 1 | [Vita su](../abilita/vita-su.md) 1 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×10 | 5.480 |
 | Spira Rajang furioso | 95 | 1 | [Recupero](../abilita/recupero.md) 1 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×10 | 5.480 |
 | Schinieri Rajang furioso | 95 | 1 | [Adrenalina](../abilita/adrenalina.md) 1 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×10 | 5.480 |
@@ -29,13 +29,13 @@ Armatura di **rango S**, con i materiali del [Rajang furioso](../mostri/093-raja
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rajang furioso | 295 | 2 | [Furia](../abilita/furia.md) 1 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×18<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×4 | 25.700 |
-| Cotta Rajang furioso | 295 | 2 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×18<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×4 | 25.700 |
-| Bracciali Rajang furioso | 295 | 2 | [Vita su](../abilita/vita-su.md) 2 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×18<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×4 | 25.700 |
-| Spira Rajang furioso | 295 | 1 | [Recupero](../abilita/recupero.md) 2 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×18<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×4 | 25.700 |
-| Schinieri Rajang furioso | 295 | 2 | [Adrenalina](../abilita/adrenalina.md) 2 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×18<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×4 | 25.700 |
+| Elmo Rajang furioso | 295 | 1-1 | [Furia](../abilita/furia.md) 1 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×18<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×4 | 25.700 |
+| Cotta Rajang furioso | 295 | 1-1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×18<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×4 | 25.700 |
+| Bracciali Rajang furioso | 295 | 1-1 | [Vita su](../abilita/vita-su.md) 2 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×18<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×4 | 25.700 |
+| Spira Rajang furioso | 295 | 2 | [Recupero](../abilita/recupero.md) 2 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×18<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×4 | 25.700 |
+| Schinieri Rajang furioso | 295 | 1-1 | [Adrenalina](../abilita/adrenalina.md) 2 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×18<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×4 | 25.700 |
 | **Totale** | **1.475** | **9** |  |  |  |
 
 </div>
@@ -44,13 +44,13 @@ Armatura di **rango S**, con i materiali del [Rajang furioso](../mostri/093-raja
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rajang furioso | 426 | 2 | [Furia](../abilita/furia.md) 1 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×49<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.000 |
-| Cotta Rajang furioso | 426 | 3 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×49<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.000 |
-| Bracciali Rajang furioso | 426 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×49<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.000 |
-| Spira Rajang furioso | 426 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×49<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.000 |
-| Schinieri Rajang furioso | 426 | 2 | [Adrenalina](../abilita/adrenalina.md) 2 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×49<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.000 |
+| Elmo Rajang furioso | 426 | 2-2 | [Furia](../abilita/furia.md) 1 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×49<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.000 |
+| Cotta Rajang furioso | 426 | 1-1-1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 2<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×49<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.000 |
+| Bracciali Rajang furioso | 426 | 2-1 | [Vita su](../abilita/vita-su.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×49<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.000 |
+| Spira Rajang furioso | 426 | 2-1 | [Recupero](../abilita/recupero.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×49<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.000 |
+| Schinieri Rajang furioso | 426 | 2-1 | [Adrenalina](../abilita/adrenalina.md) 2 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×49<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.000 |
 | **Totale** | **2.130** | **11** |  |  |  |
 
 </div>
@@ -59,13 +59,13 @@ Armatura di **rango S**, con i materiali del [Rajang furioso](../mostri/093-raja
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rajang furioso | 545 | 3 | [Furia](../abilita/furia.md) 1<br>[Scherma](../abilita/scherma.md) 2 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×93<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×48<br>[Rajang furioso: Gemma](../oggetti/rajang-furioso-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 110.830 |
-| Cotta Rajang furioso | 545 | 3 | [Colpo disarmato](../abilita/colpo-disarmato.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 1<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×93<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×48<br>[Rajang furioso: Gemma](../oggetti/rajang-furioso-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 110.830 |
-| Bracciali Rajang furioso | 545 | 3 | [Fortezza](../abilita/fortezza.md) 1<br>[Opportunista](../abilita/opportunista.md) 2 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×93<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×48<br>[Rajang furioso: Gemma](../oggetti/rajang-furioso-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 110.830 |
-| Spira Rajang furioso | 545 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×93<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×48<br>[Rajang furioso: Gemma](../oggetti/rajang-furioso-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 110.830 |
-| Schinieri Rajang furioso | 545 | 2 | [Adrenalina](../abilita/adrenalina.md) 3 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×93<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×48<br>[Rajang furioso: Gemma](../oggetti/rajang-furioso-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 110.830 |
+| Elmo Rajang furioso | 545 | 2-2-1 | [Furia](../abilita/furia.md) 1<br>[Scherma](../abilita/scherma.md) 2 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×93<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×48<br>[Rajang furioso: Gemma](../oggetti/rajang-furioso-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 110.830 |
+| Cotta Rajang furioso | 545 | 2-1-1 | [Colpo disarmato](../abilita/colpo-disarmato.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 1<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×93<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×48<br>[Rajang furioso: Gemma](../oggetti/rajang-furioso-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 110.830 |
+| Bracciali Rajang furioso | 545 | 2-2-1 | [Fortezza](../abilita/fortezza.md) 1<br>[Opportunista](../abilita/opportunista.md) 2 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×93<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×48<br>[Rajang furioso: Gemma](../oggetti/rajang-furioso-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 110.830 |
+| Spira Rajang furioso | 545 | 3-1 | [Recupero](../abilita/recupero.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×93<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×48<br>[Rajang furioso: Gemma](../oggetti/rajang-furioso-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 110.830 |
+| Schinieri Rajang furioso | 545 | 3-1 | [Adrenalina](../abilita/adrenalina.md) 3 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×93<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×48<br>[Rajang furioso: Gemma](../oggetti/rajang-furioso-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 110.830 |
 | **Totale** | **2.725** | **13** |  |  |  |
 
 </div>
@@ -74,16 +74,18 @@ Armatura di **rango S**, con i materiali del [Rajang furioso](../mostri/093-raja
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rajang furioso | 684 | 3 | [Furia](../abilita/furia.md) 3<br>[Scherma](../abilita/scherma.md) 2 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×450<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×270<br>[Rajang furioso: Gemma](../oggetti/rajang-furioso-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 230.700 |
-| Cotta Rajang furioso | 684 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Kickboxer](../abilita/kickboxer.md) 2<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×450<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×270<br>[Rajang furioso: Gemma](../oggetti/rajang-furioso-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 230.700 |
-| Bracciali Rajang furioso | 684 | 3 | [Fortezza](../abilita/fortezza.md) 3<br>[Opportunista](../abilita/opportunista.md) 2 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×450<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×270<br>[Rajang furioso: Gemma](../oggetti/rajang-furioso-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 230.700 |
-| Spira Rajang furioso | 684 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Recupero](../abilita/recupero.md) 2 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×450<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×270<br>[Rajang furioso: Gemma](../oggetti/rajang-furioso-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 230.700 |
-| Schinieri Rajang furioso | 684 | 3 | [Adrenalina](../abilita/adrenalina.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×450<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×270<br>[Rajang furioso: Gemma](../oggetti/rajang-furioso-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 230.700 |
+| Elmo Rajang furioso | 684 | 3-2-1 | [Furia](../abilita/furia.md) 3<br>[Scherma](../abilita/scherma.md) 2 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×450<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×270<br>[Rajang furioso: Gemma](../oggetti/rajang-furioso-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 230.700 |
+| Cotta Rajang furioso | 684 | 3-1-1 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Kickboxer](../abilita/kickboxer.md) 2<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×450<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×270<br>[Rajang furioso: Gemma](../oggetti/rajang-furioso-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 230.700 |
+| Bracciali Rajang furioso | 684 | 3-2-1 | [Fortezza](../abilita/fortezza.md) 3<br>[Opportunista](../abilita/opportunista.md) 2 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×450<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×270<br>[Rajang furioso: Gemma](../oggetti/rajang-furioso-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 230.700 |
+| Spira Rajang furioso | 684 | 3-2-1 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Recupero](../abilita/recupero.md) 2 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×450<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×270<br>[Rajang furioso: Gemma](../oggetti/rajang-furioso-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 230.700 |
+| Schinieri Rajang furioso | 684 | 3-3-1 | [Adrenalina](../abilita/adrenalina.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Rajang furioso: Pelliccia](../oggetti/rajang-furioso-pelliccia.md) ×450<br>[Rajang furioso: Pelle](../oggetti/rajang-furioso-pelle.md) ×270<br>[Rajang furioso: Gemma](../oggetti/rajang-furioso-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 230.700 |
 | **Totale** | **3.420** | **15** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -95,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

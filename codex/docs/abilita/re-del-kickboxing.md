@@ -29,7 +29,6 @@
 |---|---|---|
 | [Set Congalala](../armature/set-congalala.md) | C | Torso (1) |
 | [Set Blangonga](../armature/set-blangonga.md) | C | Guanti (1) |
-| [Set Brachydios](../armature/set-brachydios.md) | A | Elmo (1) |
 
 ### Gemme
 

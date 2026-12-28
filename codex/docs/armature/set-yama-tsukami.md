@@ -1,6 +1,10 @@
 # Set Yama Tsukami
 
-Armatura di **rango A**, con i materiali del [Yama Tsukami](../mostri/083-yama-tsukami.md) (grado 83), 5 pezzi.
+Armatura di **rango A**, con i materiali del [Yama Tsukami](../mostri/083-yama-tsukami.md) (grado 83), 5 pezzi. Essenza: [Essenza dello Yama Tsukami](../abilita/essenza-dello-yama-tsukami.md).
+
+!!! abstract "Essenza dello Yama Tsukami"
+    - **Livello 1** (2 pezzi): +10% degli oggetti della spedizione al riscatto
+    - **Livello 2** (3 o più pezzi): +20% degli oggetti della spedizione al riscatto
 
 ## Pezzi
 
@@ -10,11 +14,11 @@ Armatura di **rango A**, con i materiali del [Yama Tsukami](../mostri/083-yama-t
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Yama Tsukami | 87 | 1 | [Vita su](../abilita/vita-su.md) 1 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×10 | 4.710 |
 | Cotta Yama Tsukami | 87 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×10 | 4.710 |
-| Bracciali Yama Tsukami | 87 | 1 | [Instancabile](../abilita/instancabile.md) 1 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×10 | 4.710 |
+| Bracciali Yama Tsukami | 87 | 1 | [Ricercatore](../abilita/ricercatore.md) 1 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×10 | 4.710 |
 | Spira Yama Tsukami | 87 | 1 | [Recupero](../abilita/recupero.md) 1 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×10 | 4.710 |
 | Schinieri Yama Tsukami | 87 | 1 | [Stamina su](../abilita/stamina-su.md) 1 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×10 | 4.710 |
 | **Totale** | **435** | **5** |  |  |  |
@@ -25,13 +29,13 @@ Armatura di **rango A**, con i materiali del [Yama Tsukami](../mostri/083-yama-t
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Yama Tsukami | 288 | 2 | [Fortezza](../abilita/fortezza.md) 1 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×18<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×4 | 24.530 |
-| Cotta Yama Tsukami | 288 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×18<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×4 | 24.530 |
-| Bracciali Yama Tsukami | 288 | 1 | [Instancabile](../abilita/instancabile.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×18<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×4 | 24.530 |
-| Spira Yama Tsukami | 288 | 1 | [Recupero](../abilita/recupero.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×18<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×4 | 24.530 |
-| Schinieri Yama Tsukami | 288 | 1 | [Stamina su](../abilita/stamina-su.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×18<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×4 | 24.530 |
+| Elmo Yama Tsukami | 288 | 1-1 | [Fortezza](../abilita/fortezza.md) 1 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×18<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×4 | 24.530 |
+| Cotta Yama Tsukami | 288 | 1-1 | [Attacco su](../abilita/attacco-su.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×18<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×4 | 24.530 |
+| Bracciali Yama Tsukami | 288 | 2 | [Ricercatore](../abilita/ricercatore.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×18<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×4 | 24.530 |
+| Spira Yama Tsukami | 288 | 2 | [Recupero](../abilita/recupero.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×18<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×4 | 24.530 |
+| Schinieri Yama Tsukami | 288 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×18<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×4 | 24.530 |
 | **Totale** | **1.440** | **7** |  |  |  |
 
 </div>
@@ -40,13 +44,13 @@ Armatura di **rango A**, con i materiali del [Yama Tsukami](../mostri/083-yama-t
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Yama Tsukami | 420 | 2 | [Fortezza](../abilita/fortezza.md) 1 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×49<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.090 |
-| Cotta Yama Tsukami | 420 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Guardia](../abilita/guardia.md) 1 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×49<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.090 |
-| Bracciali Yama Tsukami | 420 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×49<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.090 |
-| Spira Yama Tsukami | 420 | 1 | [Recupero](../abilita/recupero.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×49<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.090 |
-| Schinieri Yama Tsukami | 420 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Adrenalina](../abilita/adrenalina.md) 1 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×49<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.090 |
+| Elmo Yama Tsukami | 420 | 2-2 | [Fortezza](../abilita/fortezza.md) 1 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×49<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.090 |
+| Cotta Yama Tsukami | 420 | 2-1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Guardia](../abilita/guardia.md) 1 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×49<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.090 |
+| Bracciali Yama Tsukami | 420 | 2-1 | [Ricercatore](../abilita/ricercatore.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×49<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.090 |
+| Spira Yama Tsukami | 420 | 2 | [Recupero](../abilita/recupero.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×49<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.090 |
+| Schinieri Yama Tsukami | 420 | 2-1 | [Stamina su](../abilita/stamina-su.md) 2<br>[Adrenalina](../abilita/adrenalina.md) 1 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×49<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.090 |
 | **Totale** | **2.100** | **9** |  |  |  |
 
 </div>
@@ -55,13 +59,13 @@ Armatura di **rango A**, con i materiali del [Yama Tsukami](../mostri/083-yama-t
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Yama Tsukami | 540 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×93<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×48<br>[Yama Tsukami: Gemma](../oggetti/yama-tsukami-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.680 |
-| Cotta Yama Tsukami | 540 | 3 | [Furia](../abilita/furia.md) 1<br>[Guardia](../abilita/guardia.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×93<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×48<br>[Yama Tsukami: Gemma](../oggetti/yama-tsukami-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.680 |
-| Bracciali Yama Tsukami | 540 | 2 | [Instancabile](../abilita/instancabile.md) 3 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×93<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×48<br>[Yama Tsukami: Gemma](../oggetti/yama-tsukami-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.680 |
-| Spira Yama Tsukami | 540 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×93<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×48<br>[Yama Tsukami: Gemma](../oggetti/yama-tsukami-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.680 |
-| Schinieri Yama Tsukami | 540 | 2 | [Stamina su](../abilita/stamina-su.md) 2<br>[Adrenalina](../abilita/adrenalina.md) 1 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×93<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×48<br>[Yama Tsukami: Gemma](../oggetti/yama-tsukami-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.680 |
+| Elmo Yama Tsukami | 540 | 3-1 | [Fortezza](../abilita/fortezza.md) 1<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×93<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×48<br>[Yama Tsukami: Gemma](../oggetti/yama-tsukami-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.680 |
+| Cotta Yama Tsukami | 540 | 2-2-1 | [Furia](../abilita/furia.md) 1<br>[Guardia](../abilita/guardia.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×93<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×48<br>[Yama Tsukami: Gemma](../oggetti/yama-tsukami-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.680 |
+| Bracciali Yama Tsukami | 540 | 3-1 | [Ricercatore](../abilita/ricercatore.md) 3 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×93<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×48<br>[Yama Tsukami: Gemma](../oggetti/yama-tsukami-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.680 |
+| Spira Yama Tsukami | 540 | 3-1 | [Recupero](../abilita/recupero.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×93<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×48<br>[Yama Tsukami: Gemma](../oggetti/yama-tsukami-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.680 |
+| Schinieri Yama Tsukami | 540 | 3-1 | [Stamina su](../abilita/stamina-su.md) 2<br>[Adrenalina](../abilita/adrenalina.md) 1 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×93<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×48<br>[Yama Tsukami: Gemma](../oggetti/yama-tsukami-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.680 |
 | **Totale** | **2.700** | **11** |  |  |  |
 
 </div>
@@ -70,16 +74,18 @@ Armatura di **rango A**, con i materiali del [Yama Tsukami](../mostri/083-yama-t
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Yama Tsukami | 683 | 3 | [Fortezza](../abilita/fortezza.md) 3<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×450<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×270<br>[Yama Tsukami: Gemma](../oggetti/yama-tsukami-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.100 |
-| Cotta Yama Tsukami | 683 | 3 | [Furia](../abilita/furia.md) 3<br>[Guardia](../abilita/guardia.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×450<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×270<br>[Yama Tsukami: Gemma](../oggetti/yama-tsukami-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.100 |
-| Bracciali Yama Tsukami | 683 | 3 | [Instancabile](../abilita/instancabile.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×450<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×270<br>[Yama Tsukami: Gemma](../oggetti/yama-tsukami-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.100 |
-| Spira Yama Tsukami | 683 | 2 | [Difesa su](../abilita/difesa-su.md) 3<br>[Recupero](../abilita/recupero.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×450<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×270<br>[Yama Tsukami: Gemma](../oggetti/yama-tsukami-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.100 |
-| Schinieri Yama Tsukami | 683 | 2 | [Adrenalina](../abilita/adrenalina.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×450<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×270<br>[Yama Tsukami: Gemma](../oggetti/yama-tsukami-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.100 |
+| Elmo Yama Tsukami | 683 | 3-2-1 | [Fortezza](../abilita/fortezza.md) 3<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×450<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×270<br>[Yama Tsukami: Gemma](../oggetti/yama-tsukami-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.100 |
+| Cotta Yama Tsukami | 683 | 3-2-1 | [Furia](../abilita/furia.md) 3<br>[Guardia](../abilita/guardia.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×450<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×270<br>[Yama Tsukami: Gemma](../oggetti/yama-tsukami-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.100 |
+| Bracciali Yama Tsukami | 683 | 3-3-1 | [Ricercatore](../abilita/ricercatore.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×450<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×270<br>[Yama Tsukami: Gemma](../oggetti/yama-tsukami-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.100 |
+| Spira Yama Tsukami | 683 | 3-2 | [Difesa su](../abilita/difesa-su.md) 3<br>[Recupero](../abilita/recupero.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×450<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×270<br>[Yama Tsukami: Gemma](../oggetti/yama-tsukami-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.100 |
+| Schinieri Yama Tsukami | 683 | 3-2 | [Adrenalina](../abilita/adrenalina.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Yama Tsukami: Tentacolo](../oggetti/yama-tsukami-tentacolo.md) ×450<br>[Yama Tsukami: Radice](../oggetti/yama-tsukami-radice.md) ×270<br>[Yama Tsukami: Gemma](../oggetti/yama-tsukami-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.100 |
 | **Totale** | **3.415** | **13** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -91,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

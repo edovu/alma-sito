@@ -172,4 +172,12 @@ Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e reg
 
 [← Gravios nero](081-gravios-nero.md) · [Yama Tsukami →](083-yama-tsukami.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.14 (parte 6) | **Brachydios**: ogni colpo carica l'esplosione, che fa x1,1 / x1,2 |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

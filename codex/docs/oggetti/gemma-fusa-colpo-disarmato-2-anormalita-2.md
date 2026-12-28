@@ -5,7 +5,6 @@ Gemma fusa: [Colpo disarmato](../abilita/colpo-disarmato.md) +2, [Anormalità](.
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Schinieri Malfestio.
 
 ## A cosa serve
 

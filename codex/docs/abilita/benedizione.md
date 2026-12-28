@@ -9,7 +9,7 @@
 | Categoria | Raccolta |
 | Livello massimo | 1 |
 | Armi | tutte |
-| Si trova su | armature, gemme |
+| Si trova su | armature, gemme, abilità combinate |
 
 </div>
 
@@ -27,7 +27,7 @@ La scelta del materiale dei mostri è Lucky (tende verso il raro).
 |---|---|---|
 | [Set Fortuna](../armature/set-fortuna.md) | D | Elmo (1) |
 | [Set Seltas](../armature/set-seltas.md) | C | Guanti (1) |
-| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Cinta (1) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Guanti (1), Cinta (1) |
 | [Set Qurupeco](../armature/set-qurupeco.md) | C | Stivali (1) |
 
 ### Gemme
@@ -36,6 +36,12 @@ La scelta del materiale dei mostri è Lucky (tende verso il raro).
 |---|---|---|---|---|
 | Gemma fusa Benedizione 1 | 1 | 1 |  | 0 |
 | Gemma Benedizione I | 1 | 120 | Gioiello akito ×3<br>Kirin: Criniera ×28 | 55.900 |
+
+### Abilità combinate
+
+| Combinata | Livelli dati |
+|---|---|
+| [Dea bendata](dea-bendata.md) | liv 1: +1 |
 
 
 ## Vedi anche

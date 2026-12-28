@@ -5,7 +5,6 @@ Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +2, [Attacco furtivo](../
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Cotta Nargacuga.
 
 ## A cosa serve
 

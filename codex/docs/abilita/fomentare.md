@@ -30,8 +30,7 @@
 |---|---|---|
 | [Set Qurupeco](../armature/set-qurupeco.md) | C | Elmo (1 → 2), Guanti (2) |
 | [Set Gobul](../armature/set-gobul.md) | C | Elmo (2), Cinta (1 → 2) |
-| [Set Mizutsune](../armature/set-mizutsune.md) | B | Elmo (2), Guanti (1 → 2) |
-| [Set Uragaan](../armature/set-uragaan.md) | A | Cinta (1 → 2) |
+| [Set Mizutsune](../armature/set-mizutsune.md) | B | Guanti (1 → 2) |
 
 ### Gemme
 
@@ -41,6 +40,7 @@
 | Gemma fusa Fomentare 2 · Instancabile 2 | 2 | 1 |  | 0 |
 | Gemma fusa Fomentare 2 · Stamina su 2 | 2 | 1 |  | 0 |
 | Gemma fusa Fomentare 2 · Evasione potente 2 | 2 | 1 |  | 0 |
+| Gemma fusa Fomentare 2 · Attacco su 1 | 2 | 1 |  | 0 |
 | Gemma Fomentare I | 1 | 120 | Gioiello akito ×3<br>Qurupeco: Piuma ×28 | 42.600 |
 | Gemma Fomentare II | 2 | 250 | Gioiello lucedisol ×8<br>Gobul: Esca ×60<br>Tigrex: Zanna ×17 | 385.500 |
 

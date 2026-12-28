@@ -12,7 +12,7 @@ Materiale **non comune** del [Brachydios](../mostri/082-brachydios.md), il mostr
 
 - **Armi:** Fuoco II (tutte le classi, ×113)
 - **Armature:** [Set Brachydios](../armature/set-brachydios.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×270 a pezzo)
-- **Gemme:** [Gemma Status up II](gemma-status-up-ii.md) ×60, [Gemma Attacco Status II](gemma-attacco-status-ii.md) ×60, [Gemma Mutazione II](gemma-mutazione-ii.md) ×20
+- **Gemme:** [Gemma Status up II](gemma-status-up-ii.md) ×60, [Gemma Attacco Status II](gemma-attacco-status-ii.md) ×60, [Gemma Mutazione II](gemma-mutazione-ii.md) ×20, [Gemma Esperto di micce II](gemma-esperto-di-micce-ii.md) ×72, [Gemma Dinamitardo II](gemma-dinamitardo-ii.md) ×60, [Gemma Essenza del Brachydios I](gemma-essenza-del-brachydios-i.md) ×6, [Gemma Essenza del Brachydios II](gemma-essenza-del-brachydios-ii.md) ×45
 - **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 6 ×630, [Miniera](../villaggio/miniera.md) livello 7 ×767 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

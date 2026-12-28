@@ -11,7 +11,7 @@ Materiale **non comune** del [Barioth](../mostri/060-barioth.md), il mostro di g
 ## A cosa serve
 
 - **Armature:** [Set Barioth](../armature/set-barioth.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×270 a pezzo)
-- **Gemme:** [Gemma Instancabile II](gemma-instancabile-ii.md) ×60
+- **Gemme:** [Gemma Instancabile II](gemma-instancabile-ii.md) ×60, [Gemma Essenza del Barioth I](gemma-essenza-del-barioth-i.md) ×6, [Gemma Essenza del Barioth II](gemma-essenza-del-barioth-ii.md) ×45
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

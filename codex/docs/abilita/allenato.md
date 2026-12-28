@@ -29,8 +29,7 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Cinta (2) |
-| [Set Qurupeco](../armature/set-qurupeco.md) | C | Stivali (2) |
-| [Set Monoblos](../armature/set-monoblos.md) | C | Guanti (1) |
+| [Set Monoblos](../armature/set-monoblos.md) | C | Guanti (1 → 2) |
 | [Set Diablos](../armature/set-diablos.md) | B | Stivali (2) |
 | [Set Uragaan](../armature/set-uragaan.md) | A | Elmo (2) |
 

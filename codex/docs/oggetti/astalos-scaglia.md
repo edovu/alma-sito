@@ -12,7 +12,7 @@ Materiale **comune** del [Astalos](../mostri/057-astalos.md), il mostro di grado
 
 - **Armi:** Tuono III (tutte le classi, ×410)
 - **Armature:** [Set Astalos](../armature/set-astalos.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
-- **Gemme:** [Gemma Incessante I](gemma-incessante-i.md) ×28, [Gemma Lampo I](gemma-lampo-i.md) ×28, [Gemma Attacco furtivo I](gemma-attacco-furtivo-i.md) ×28
+- **Gemme:** [Gemma Incessante I](gemma-incessante-i.md) ×28, [Gemma Lampo I](gemma-lampo-i.md) ×28, [Gemma Attacco furtivo I](gemma-attacco-furtivo-i.md) ×28, [Gemma Essenza dell'Astalos I](gemma-essenza-dell-astalos-i.md) ×10
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

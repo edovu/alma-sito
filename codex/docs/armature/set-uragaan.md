@@ -10,7 +10,7 @@ Armatura di **rango A**, con i materiali del [Uragaan](../mostri/080-uragaan.md)
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Uragaan | 84 | 1 | [Concentrazione](../abilita/concentrazione.md) 1 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×10 | 4.480 |
 | Cotta Uragaan | 84 | 1 | [Attacco fatica](../abilita/attacco-fatica.md) 1 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×10 | 4.480 |
@@ -25,13 +25,13 @@ Armatura di **rango A**, con i materiali del [Uragaan](../mostri/080-uragaan.md)
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Uragaan | 286 | 2 | [Concentrazione](../abilita/concentrazione.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×18<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×4 | 24.180 |
-| Cotta Uragaan | 286 | 2 | [Attacco fatica](../abilita/attacco-fatica.md) 1 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×18<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×4 | 24.180 |
-| Bracciali Uragaan | 286 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×18<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×4 | 24.180 |
-| Spira Uragaan | 286 | 1 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1<br>[Punto debole](../abilita/punto-debole.md) 1 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×18<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×4 | 24.180 |
-| Schinieri Uragaan | 286 | 1 | [Evasione](../abilita/evasione.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×18<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×4 | 24.180 |
+| Elmo Uragaan | 286 | 1-1 | [Concentrazione](../abilita/concentrazione.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×18<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×4 | 24.180 |
+| Cotta Uragaan | 286 | 1-1 | [Attacco fatica](../abilita/attacco-fatica.md) 1 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×18<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×4 | 24.180 |
+| Bracciali Uragaan | 286 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×18<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×4 | 24.180 |
+| Spira Uragaan | 286 | 2 | [Maestro del Ko](../abilita/maestro-del-ko.md) 1<br>[Punto debole](../abilita/punto-debole.md) 1 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×18<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×4 | 24.180 |
+| Schinieri Uragaan | 286 | 2 | [Evasione](../abilita/evasione.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×18<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×4 | 24.180 |
 | **Totale** | **1.430** | **7** |  |  |  |
 
 </div>
@@ -40,13 +40,13 @@ Armatura di **rango A**, con i materiali del [Uragaan](../mostri/080-uragaan.md)
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Uragaan | 419 | 2 | [Concentrazione](../abilita/concentrazione.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×49<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.520 |
-| Cotta Uragaan | 419 | 2 | [Attacco fatica](../abilita/attacco-fatica.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×49<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.520 |
-| Bracciali Uragaan | 419 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Guardia](../abilita/guardia.md) 1 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×49<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.520 |
-| Spira Uragaan | 419 | 1 | [Fomentare](../abilita/fomentare.md) 1<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×49<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.520 |
-| Schinieri Uragaan | 419 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×49<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.520 |
+| Elmo Uragaan | 419 | 2-1 | [Concentrazione](../abilita/concentrazione.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×49<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.520 |
+| Cotta Uragaan | 419 | 2-1 | [Attacco fatica](../abilita/attacco-fatica.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×49<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.520 |
+| Bracciali Uragaan | 419 | 2-1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Guardia](../abilita/guardia.md) 1 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×49<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.520 |
+| Spira Uragaan | 419 | 2 | [Dinamitardo](../abilita/dinamitardo.md) 1<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×49<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.520 |
+| Schinieri Uragaan | 419 | 2-1 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×49<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.520 |
 | **Totale** | **2.095** | **9** |  |  |  |
 
 </div>
@@ -55,13 +55,13 @@ Armatura di **rango A**, con i materiali del [Uragaan](../mostri/080-uragaan.md)
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Uragaan | 539 | 2 | [Concentrazione](../abilita/concentrazione.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×93<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×48<br>[Uragaan: Gemma](../oggetti/uragaan-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.040 |
-| Cotta Uragaan | 539 | 3 | [Attacco fatica](../abilita/attacco-fatica.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×93<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×48<br>[Uragaan: Gemma](../oggetti/uragaan-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.040 |
-| Bracciali Uragaan | 539 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Guardia](../abilita/guardia.md) 1 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×93<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×48<br>[Uragaan: Gemma](../oggetti/uragaan-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.040 |
-| Spira Uragaan | 539 | 2 | [Fomentare](../abilita/fomentare.md) 1<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×93<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×48<br>[Uragaan: Gemma](../oggetti/uragaan-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.040 |
-| Schinieri Uragaan | 539 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×93<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×48<br>[Uragaan: Gemma](../oggetti/uragaan-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.040 |
+| Elmo Uragaan | 539 | 3-2 | [Concentrazione](../abilita/concentrazione.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×93<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×48<br>[Uragaan: Gemma](../oggetti/uragaan-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.040 |
+| Cotta Uragaan | 539 | 2-2-1 | [Attacco fatica](../abilita/attacco-fatica.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×93<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×48<br>[Uragaan: Gemma](../oggetti/uragaan-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.040 |
+| Bracciali Uragaan | 539 | 3-1 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Guardia](../abilita/guardia.md) 1 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×93<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×48<br>[Uragaan: Gemma](../oggetti/uragaan-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.040 |
+| Spira Uragaan | 539 | 3-1 | [Dinamitardo](../abilita/dinamitardo.md) 1<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×93<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×48<br>[Uragaan: Gemma](../oggetti/uragaan-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.040 |
+| Schinieri Uragaan | 539 | 3-1 | [Evasione](../abilita/evasione.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×93<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×48<br>[Uragaan: Gemma](../oggetti/uragaan-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.040 |
 | **Totale** | **2.695** | **11** |  |  |  |
 
 </div>
@@ -70,16 +70,18 @@ Armatura di **rango A**, con i materiali del [Uragaan](../mostri/080-uragaan.md)
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Uragaan | 682 | 3 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Allenato](../abilita/allenato.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×450<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×270<br>[Uragaan: Gemma](../oggetti/uragaan-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.320 |
-| Cotta Uragaan | 682 | 3 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Attacco fatica](../abilita/attacco-fatica.md) 1 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×450<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×270<br>[Uragaan: Gemma](../oggetti/uragaan-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.320 |
-| Bracciali Uragaan | 682 | 3 | [Attacco perforante](../abilita/attacco-perforante.md) 3<br>[Guardia](../abilita/guardia.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×450<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×270<br>[Uragaan: Gemma](../oggetti/uragaan-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.320 |
-| Spira Uragaan | 682 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 3<br>[Fomentare](../abilita/fomentare.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×450<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×270<br>[Uragaan: Gemma](../oggetti/uragaan-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.320 |
-| Schinieri Uragaan | 682 | 2 | [Scherma](../abilita/scherma.md) 3<br>[Evasione](../abilita/evasione.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×450<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×270<br>[Uragaan: Gemma](../oggetti/uragaan-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.320 |
+| Elmo Uragaan | 682 | 3-2-1 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Allenato](../abilita/allenato.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×450<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×270<br>[Uragaan: Gemma](../oggetti/uragaan-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.320 |
+| Cotta Uragaan | 682 | 3-3-1 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Attacco fatica](../abilita/attacco-fatica.md) 1 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×450<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×270<br>[Uragaan: Gemma](../oggetti/uragaan-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.320 |
+| Bracciali Uragaan | 682 | 3-2-1 | [Attacco perforante](../abilita/attacco-perforante.md) 3<br>[Guardia](../abilita/guardia.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×450<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×270<br>[Uragaan: Gemma](../oggetti/uragaan-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.320 |
+| Spira Uragaan | 682 | 3-2 | [Colpo doppio](../abilita/colpo-doppio.md) 3<br>[Dinamitardo](../abilita/dinamitardo.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×450<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×270<br>[Uragaan: Gemma](../oggetti/uragaan-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.320 |
+| Schinieri Uragaan | 682 | 3-2 | [Scherma](../abilita/scherma.md) 3<br>[Evasione](../abilita/evasione.md) 2 | [Uragaan: Scaglia](../oggetti/uragaan-scaglia.md) ×450<br>[Uragaan: Mento](../oggetti/uragaan-mento.md) ×270<br>[Uragaan: Gemma](../oggetti/uragaan-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.320 |
 | **Totale** | **3.410** | **13** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -91,6 +93,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

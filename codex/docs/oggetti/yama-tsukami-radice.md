@@ -11,7 +11,7 @@ Materiale **non comune** del [Yama Tsukami](../mostri/083-yama-tsukami.md), il m
 ## A cosa serve
 
 - **Armature:** [Set Yama Tsukami](../armature/set-yama-tsukami.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×270 a pezzo)
-- **Gemme:** [Gemma Status up II](gemma-status-up-ii.md) ×17, [Gemma Attacco Status II](gemma-attacco-status-ii.md) ×17
+- **Gemme:** [Gemma Status up II](gemma-status-up-ii.md) ×17, [Gemma Attacco Status II](gemma-attacco-status-ii.md) ×17, [Gemma Economo II](gemma-economo-ii.md) ×72, [Gemma Essenza dello Yama Tsukami I](gemma-essenza-dello-yama-tsukami-i.md) ×6, [Gemma Essenza dello Yama Tsukami II](gemma-essenza-dello-yama-tsukami-ii.md) ×45
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

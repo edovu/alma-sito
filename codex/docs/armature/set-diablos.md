@@ -14,7 +14,7 @@ Armatura di **rango B**, con i materiali del [Diablos](../mostri/061-diablos.md)
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Diablos | 66 | 1 | [Attacco su](../abilita/attacco-su.md) 1<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×10 | 3.120 |
 | Cotta Diablos | 66 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×10 | 3.120 |
@@ -29,13 +29,13 @@ Armatura di **rango B**, con i materiali del [Diablos](../mostri/061-diablos.md)
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Diablos | 271 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×18<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×4 | 21.990 |
 | Cotta Diablos | 271 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×18<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×4 | 21.990 |
-| Bracciali Diablos | 271 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×18<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×4 | 21.990 |
-| Spira Diablos | 271 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×18<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×4 | 21.990 |
-| Schinieri Diablos | 271 | 1 | [Carica su](../abilita/carica-su.md) 1 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×18<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×4 | 21.990 |
+| Bracciali Diablos | 271 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×18<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×4 | 21.990 |
+| Spira Diablos | 271 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×18<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×4 | 21.990 |
+| Schinieri Diablos | 271 | 2 | [Carica su](../abilita/carica-su.md) 1 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×18<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×4 | 21.990 |
 | **Totale** | **1.355** | **5** |  |  |  |
 
 </div>
@@ -44,13 +44,13 @@ Armatura di **rango B**, con i materiali del [Diablos](../mostri/061-diablos.md)
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Diablos | 408 | 2 | [Furia](../abilita/furia.md) 1<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×49<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.940 |
-| Cotta Diablos | 408 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Tenacia](../abilita/tenacia.md) 1<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×49<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.940 |
-| Bracciali Diablos | 408 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×49<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.940 |
-| Spira Diablos | 408 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×49<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.940 |
-| Schinieri Diablos | 408 | 1 | [Carica su](../abilita/carica-su.md) 1<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×49<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.940 |
+| Elmo Diablos | 408 | 2-1 | [Furia](../abilita/furia.md) 1<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×49<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.940 |
+| Cotta Diablos | 408 | 2-1 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Tenacia](../abilita/tenacia.md) 1<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×49<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.940 |
+| Bracciali Diablos | 408 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×49<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.940 |
+| Spira Diablos | 408 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×49<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.940 |
+| Schinieri Diablos | 408 | 2 | [Carica su](../abilita/carica-su.md) 1<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×49<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.940 |
 | **Totale** | **2.040** | **7** |  |  |  |
 
 </div>
@@ -59,13 +59,13 @@ Armatura di **rango B**, con i materiali del [Diablos](../mostri/061-diablos.md)
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Diablos | 530 | 2 | [Furia](../abilita/furia.md) 1<br>[Scherma](../abilita/scherma.md) 2<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×93<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×48<br>[Diablos: Gemma](../oggetti/diablos-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 103.980 |
-| Cotta Diablos | 530 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Tenacia](../abilita/tenacia.md) 1<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×93<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×48<br>[Diablos: Gemma](../oggetti/diablos-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 103.980 |
-| Bracciali Diablos | 530 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Evasione](../abilita/evasione.md) 1 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×93<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×48<br>[Diablos: Gemma](../oggetti/diablos-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 103.980 |
-| Spira Diablos | 530 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×93<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×48<br>[Diablos: Gemma](../oggetti/diablos-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 103.980 |
-| Schinieri Diablos | 530 | 2 | [Carica su](../abilita/carica-su.md) 1<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×93<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×48<br>[Diablos: Gemma](../oggetti/diablos-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 103.980 |
+| Elmo Diablos | 530 | 3-1 | [Furia](../abilita/furia.md) 1<br>[Scherma](../abilita/scherma.md) 2<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×93<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×48<br>[Diablos: Gemma](../oggetti/diablos-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 103.980 |
+| Cotta Diablos | 530 | 3-1 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Tenacia](../abilita/tenacia.md) 1<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×93<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×48<br>[Diablos: Gemma](../oggetti/diablos-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 103.980 |
+| Bracciali Diablos | 530 | 3-1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Evasione](../abilita/evasione.md) 1 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×93<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×48<br>[Diablos: Gemma](../oggetti/diablos-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 103.980 |
+| Spira Diablos | 530 | 3 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×93<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×48<br>[Diablos: Gemma](../oggetti/diablos-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 103.980 |
+| Schinieri Diablos | 530 | 3-1 | [Carica su](../abilita/carica-su.md) 1<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×93<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×48<br>[Diablos: Gemma](../oggetti/diablos-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 103.980 |
 | **Totale** | **2.650** | **9** |  |  |  |
 
 </div>
@@ -74,16 +74,18 @@ Armatura di **rango B**, con i materiali del [Diablos](../mostri/061-diablos.md)
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Diablos | 678 | 2 | [Furia](../abilita/furia.md) 3<br>[Scherma](../abilita/scherma.md) 2<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×450<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×270<br>[Diablos: Gemma](../oggetti/diablos-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.390 |
-| Cotta Diablos | 678 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Tenacia](../abilita/tenacia.md) 1<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×450<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×270<br>[Diablos: Gemma](../oggetti/diablos-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.390 |
-| Bracciali Diablos | 678 | 2 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Evasione](../abilita/evasione.md) 2 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×450<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×270<br>[Diablos: Gemma](../oggetti/diablos-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.390 |
-| Spira Diablos | 678 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Concentrazione](../abilita/concentrazione.md) 2 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×450<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×270<br>[Diablos: Gemma](../oggetti/diablos-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.390 |
-| Schinieri Diablos | 678 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 3<br>[Allenato](../abilita/allenato.md) 2 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×450<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×270<br>[Diablos: Gemma](../oggetti/diablos-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.390 |
+| Elmo Diablos | 678 | 3-2 | [Furia](../abilita/furia.md) 3<br>[Scherma](../abilita/scherma.md) 2<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×450<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×270<br>[Diablos: Gemma](../oggetti/diablos-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.390 |
+| Cotta Diablos | 678 | 3-2-1 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Tenacia](../abilita/tenacia.md) 1<br>[Pacifico](../abilita/pacifico.md) 1<br>[Pacifico](../abilita/pacifico.md) 1 *(negativa)* | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×450<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×270<br>[Diablos: Gemma](../oggetti/diablos-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.390 |
+| Bracciali Diablos | 678 | 3-2 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Evasione](../abilita/evasione.md) 2 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×450<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×270<br>[Diablos: Gemma](../oggetti/diablos-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.390 |
+| Spira Diablos | 678 | 3-2 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Concentrazione](../abilita/concentrazione.md) 2 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×450<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×270<br>[Diablos: Gemma](../oggetti/diablos-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.390 |
+| Schinieri Diablos | 678 | 3-2 | [Colpo doppio](../abilita/colpo-doppio.md) 3<br>[Allenato](../abilita/allenato.md) 2 | [Diablos: Guscio](../oggetti/diablos-guscio.md) ×450<br>[Diablos: Coda](../oggetti/diablos-coda.md) ×270<br>[Diablos: Gemma](../oggetti/diablos-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.390 |
 | **Totale** | **3.390** | **11** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -95,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

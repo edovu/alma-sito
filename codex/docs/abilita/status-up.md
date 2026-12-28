@@ -48,7 +48,7 @@
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Guanti (1 → 2) |
 | [Set Rathian](../armature/set-rathian.md) | C | Cinta (1 → 2) |
 | [Set Plesioth](../armature/set-plesioth.md) | C | Guanti (1 → 2) |
-| [Set Monoblos](../armature/set-monoblos.md) | C | Stivali (1 → 2) |
+| [Set Monoblos](../armature/set-monoblos.md) | C | Stivali (1 → 3) |
 | [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Elmo (2) |
 | [Set Malfestio](../armature/set-malfestio.md) | C | Elmo (1 → 2) |
 | [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Torso (1 → 2) |
@@ -61,7 +61,6 @@
 | [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Stivali (1 → 3) |
 | [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Elmo (1 → 2) |
 | [Set Seregios](../armature/set-seregios.md) | A | Stivali (1 → 2) |
-| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Stivali (2) |
 | [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Torso (1) |
 | [Set Lunastra](../armature/set-lunastra.md) | A | Torso (1) |
 | [Set Alatreon](../armature/set-alatreon.md) | S | Cinta (1 → 2) |
@@ -77,8 +76,10 @@
 | Gemma fusa Status up 2 · Oscurità 2 | 2 | 1 |  | 0 |
 | Gemma fusa Status up 2 · Ripresa 2 | 2 | 1 |  | 0 |
 | Gemma fusa Status up 2 · Fortezza 2 | 2 | 1 |  | 0 |
+| Gemma fusa Status up 2 · Ferite aperte 2 | 2 | 1 |  | 0 |
 | Gemma fusa Status up 3 | 3 | 1 |  | 0 |
 | Gemma fusa Status up 3 · Attacco paralisi 1 | 3 | 1 |  | 0 |
+| Gemma fusa Status up 3 · Lampo 2 | 3 | 1 |  | 0 |
 | Gemma Status up I | 1 | 60 | Gioiello suiko ×3<br>Gypceros: Pelle ×17 | 20.200 |
 | Gemma Status up II | 2 | 200 | Gioiello scorrisangue ×8<br>Brachydios: Melma ×60<br>Yama Tsukami: Radice ×17 | 833.600 |
 | Gemma Status up III | 3 | 300 | Gioiello lapislazuli ×10<br>Brachydios: Gemma ×242<br>Yama Tsukami: Gemma ×95 | 2.500.000 |

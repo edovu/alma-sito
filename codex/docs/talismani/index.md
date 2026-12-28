@@ -51,26 +51,18 @@ Nel [Calderone](../villaggio/calderone.md) del villaggio:
 
 ### Abilità che possono uscire
 
-Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità ha un peso in base alla fascia della sua gemma: **base 3, media 2, alta 1** (un'abilità di fascia base esce tre volte più spesso di una di fascia alta). Le essenze non escono mai; le abilità combinate (che hanno una gemma) solo sui talismani Leggendari.
+Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità ha un peso in base alla fascia della sua gemma: **base 3, media 2, alta 1** (un'abilità di fascia base esce tre volte più spesso di una di fascia alta). Le essenze e le abilità che esistono solo come gemma (per esempio Maestria, Bombarolo e quelle nuove dei set a tema) non escono mai; le abilità combinate (che hanno una gemma) solo sui talismani Leggendari.
 
 | Abilità | Fascia | Livello max |
 |---|---|---|
 | [Adrenalina](../abilita/adrenalina.md) | media | 3 |
 | [Amicizia](../abilita/amicizia.md) | base | 3 |
 | [Artiglieria](../abilita/artiglieria.md) | base | 3 |
-| [Attacco Status](../abilita/attacco-status.md) | base | 2 |
-| [Attacco fatica](../abilita/attacco-fatica.md) | base | 1 |
 | [Attacco forte](../abilita/attacco-forte.md) | alta | 3 |
-| [Attacco furtivo](../abilita/attacco-furtivo.md) | media | 2 |
-| [Attacco paralisi](../abilita/attacco-paralisi.md) | base | 1 |
 | [Attacco perforante](../abilita/attacco-perforante.md) | media | 3 |
-| [Attacco sonno](../abilita/attacco-sonno.md) | base | 1 |
 | [Attacco su](../abilita/attacco-su.md) | alta | 5 |
-| [Attacco veleno](../abilita/attacco-veleno.md) | base | 1 |
 | [Balistica](../abilita/balistica.md) | base | 2 |
-| [Baluardo](../abilita/baluardo.md) | media | 2 |
 | [Benedizione](../abilita/benedizione.md) | media | 1 |
-| [Bombarolo](../abilita/bombarolo.md) | media | 2 |
 | [Bonus critico](../abilita/bonus-critico.md) | alta | 3 |
 | [Carica su](../abilita/carica-su.md) | media | 1 |
 | [Cartucciera](../abilita/cartucciera.md) | base | 2 |
@@ -90,11 +82,9 @@ Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità
 | [Indebolito](../abilita/indebolito.md) | media | 2 |
 | [Instancabile](../abilita/instancabile.md) | base | 5 |
 | [Lupo solitario](../abilita/lupo-solitario.md) | base | 3 |
-| [Maestria](../abilita/maestria.md) | media | 3 |
 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) | base | 1 |
 | [Maestro del Ko](../abilita/maestro-del-ko.md) | base | 1 |
 | [Medicina](../abilita/medicina.md) | base | 3 |
-| [Mutazione](../abilita/mutazione.md) | media | 2 |
 | [Occhio critico](../abilita/occhio-critico.md) | alta | 5 |
 | [Opportunista](../abilita/opportunista.md) | media | 5 |
 | [Pazienza](../abilita/pazienza.md) | base | 1 |
@@ -103,13 +93,8 @@ Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità
 | [Recupero](../abilita/recupero.md) | base | 3 |
 | [Ricerca dello status](../abilita/ricerca-dello-status.md) | base | 1 |
 | [Ripresa](../abilita/ripresa.md) | base | 2 |
-| [Roccaforte](../abilita/roccaforte.md) | media | 2 |
 | [Scherma](../abilita/scherma.md) | media | 3 |
 | [Schivata critica](../abilita/schivata-critica.md) | base | 3 |
-| [Spaccamostri](../abilita/spaccamostri.md) | media | 3 |
-| [Spartito d'affinità](../abilita/spartito-d-affinita.md) | base | 1 |
-| [Spartito d'attacco](../abilita/spartito-d-attacco.md) | base | 1 |
-| [Spartito della stamina](../abilita/spartito-della-stamina.md) | base | 1 |
 | [Stamina su](../abilita/stamina-su.md) | alta | 3 |
 | [Status up](../abilita/status-up.md) | base | 3 |
 | [Tenacia](../abilita/tenacia.md) | media | 1 |

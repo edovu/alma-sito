@@ -9,7 +9,7 @@
 | Categoria | Arma |
 | Livello massimo | 3 |
 | Armi | tutte |
-| Si trova su | gemme |
+| Si trova su | armature, gemme |
 
 </div>
 
@@ -24,6 +24,12 @@
 | 3 | +0,2 al moltiplicatore di ogni colpo della combo |
 
 ## Dove si trova
+
+### Pezzi di armatura
+
+| Armatura | Rango | Pezzi (punti dal T1 al T5) |
+|---|---|---|
+| [Set Raviente](../armature/set-raviente.md) | S | Elmo (1), Torso (1), Guanti (1), Cinta (1), Stivali (1) |
 
 ### Gemme
 

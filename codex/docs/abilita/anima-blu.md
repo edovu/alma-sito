@@ -23,7 +23,7 @@
 
 ## Dove si trova
 
-**Essenza dei set:** [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md), [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md), [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) (2 pezzi)
+**Essenza dei set:** [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md), [Set Rathian](../armature/set-rathian.md), [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md), [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) (2 pezzi)
 
 ### Pezzi di armatura
 

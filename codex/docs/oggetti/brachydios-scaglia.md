@@ -12,7 +12,7 @@ Materiale **comune** del [Brachydios](../mostri/082-brachydios.md), il mostro di
 
 - **Armi:** Fuoco II (tutte le classi, ×227)
 - **Armature:** [Set Brachydios](../armature/set-brachydios.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
-- **Gemme:** [Gemma Re del Kickboxing I](gemma-re-del-kickboxing-i.md) ×28, [Gemma Maestria II](gemma-maestria-ii.md) ×20
+- **Gemme:** [Gemma Re del Kickboxing I](gemma-re-del-kickboxing-i.md) ×28, [Gemma Maestria II](gemma-maestria-ii.md) ×20, [Gemma Esperto di micce I](gemma-esperto-di-micce-i.md) ×34, [Gemma Dinamitardo I](gemma-dinamitardo-i.md) ×28, [Gemma Essenza del Brachydios I](gemma-essenza-del-brachydios-i.md) ×10
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

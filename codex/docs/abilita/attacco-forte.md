@@ -41,6 +41,7 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma fusa Attacco Forte 3 · Scherma 2 | 3 | 1 |  | 0 |
+| Gemma fusa Attacco Forte 3 · Furia 2 | 3 | 1 |  | 0 |
 | Gemma Attacco forte I | 1 | 120 | Gioiello akito ×3<br>Diablos nera: Guscio ×33<br>Diablos nera: Corno ×11 | 128.500 |
 | Gemma Attacco forte II | 2 | 250 | Gioiello lapislazuli ×8<br>Lao-Shan Lung: Roccia ×76<br>Nakarkos: Nucleo ×26 | 1.188.500 |
 | Gemma Attacco forte III | 3 | 350 | Gioiello lapislazuli ×10<br>Lao-Shan Lung: Gemma ×242<br>Nakarkos: Gemma ×95 | 3.500.000 |

@@ -10,9 +10,9 @@ Armatura di **rango D**, con i materiali del [Velocidrome](../mostri/017-velocid
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Velocidrome | 24 | — | [Punto debole](../abilita/punto-debole.md) 1 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×10<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×6 | 580 |
+| Elmo Velocidrome | 24 | — | [Versatile](../abilita/versatile.md) 1 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×10<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×6 | 580 |
 | Cotta Velocidrome | 24 | — | [Amicizia](../abilita/amicizia.md) 1 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×10<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×6 | 580 |
 | Bracciali Velocidrome | 24 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×10<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×6 | 580 |
 | Spira Velocidrome | 24 | — | [Attacco su](../abilita/attacco-su.md) 1 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×10<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×6 | 580 |
@@ -25,10 +25,10 @@ Armatura di **rango D**, con i materiali del [Velocidrome](../mostri/017-velocid
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Velocidrome | 234 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×18<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×4<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×10 | 17.150 |
-| Cotta Velocidrome | 234 | 1 | [Amicizia](../abilita/amicizia.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×18<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×4<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×10 | 17.150 |
+| Elmo Velocidrome | 234 | 1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Versatile](../abilita/versatile.md) 1 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×18<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×4<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×10 | 17.150 |
+| Cotta Velocidrome | 234 | 2 | [Amicizia](../abilita/amicizia.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×18<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×4<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×10 | 17.150 |
 | Bracciali Velocidrome | 234 | — | [Bonus critico](../abilita/bonus-critico.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×18<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×4<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×10 | 17.150 |
 | Spira Velocidrome | 234 | — | [Attacco su](../abilita/attacco-su.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×18<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×4<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×10 | 17.150 |
 | Schinieri Velocidrome | 234 | — | [Opportunista](../abilita/opportunista.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×18<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×4<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×10 | 17.150 |
@@ -40,13 +40,13 @@ Armatura di **rango D**, con i materiali del [Velocidrome](../mostri/017-velocid
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Velocidrome | 382 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×49<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×20<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.850 |
-| Cotta Velocidrome | 382 | 1 | [Amicizia](../abilita/amicizia.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×49<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×20<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.850 |
-| Bracciali Velocidrome | 382 | 1 | [Lampo](../abilita/lampo.md) 1 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×49<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×20<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.850 |
-| Spira Velocidrome | 382 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×49<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×20<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.850 |
-| Schinieri Velocidrome | 382 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×49<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×20<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.850 |
+| Elmo Velocidrome | 382 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Versatile](../abilita/versatile.md) 1 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×49<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×20<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.850 |
+| Cotta Velocidrome | 382 | 2 | [Amicizia](../abilita/amicizia.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×49<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×20<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.850 |
+| Bracciali Velocidrome | 382 | 2 | [Lampo](../abilita/lampo.md) 1 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×49<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×20<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.850 |
+| Spira Velocidrome | 382 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×49<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×20<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.850 |
+| Schinieri Velocidrome | 382 | 2 | [Opportunista](../abilita/opportunista.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×49<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×20<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×30<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.850 |
 | **Totale** | **1.910** | **5** |  |  |  |
 
 </div>
@@ -55,13 +55,13 @@ Armatura di **rango D**, con i materiali del [Velocidrome](../mostri/017-velocid
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Velocidrome | 511 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×93<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×48<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×9<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.750 |
-| Cotta Velocidrome | 511 | 2 | [Amicizia](../abilita/amicizia.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×93<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×48<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×9<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.750 |
-| Bracciali Velocidrome | 511 | 1 | [Lampo](../abilita/lampo.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×93<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×48<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×9<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.750 |
-| Spira Velocidrome | 511 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×93<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×48<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×9<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.750 |
-| Schinieri Velocidrome | 511 | 1 | [Furia](../abilita/furia.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×93<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×48<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×9<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.750 |
+| Elmo Velocidrome | 511 | 3 | [Punto debole](../abilita/punto-debole.md) 2<br>[Versatile](../abilita/versatile.md) 1 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×93<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×48<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×9<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.750 |
+| Cotta Velocidrome | 511 | 3-2 | [Amicizia](../abilita/amicizia.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×93<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×48<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×9<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.750 |
+| Bracciali Velocidrome | 511 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×93<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×48<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×9<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.750 |
+| Spira Velocidrome | 511 | 3 | [Attacco su](../abilita/attacco-su.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×93<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×48<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×9<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.750 |
+| Schinieri Velocidrome | 511 | 3 | [Furia](../abilita/furia.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×93<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×48<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×9<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×66<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.750 |
 | **Totale** | **2.555** | **6** |  |  |  |
 
 </div>
@@ -70,16 +70,18 @@ Armatura di **rango D**, con i materiali del [Velocidrome](../mostri/017-velocid
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Velocidrome | 671 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×450<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×270<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×60<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×360<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 211.090 |
-| Cotta Velocidrome | 671 | 2 | [Amicizia](../abilita/amicizia.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×450<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×270<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×60<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×360<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 211.090 |
-| Bracciali Velocidrome | 671 | 2 | [Lampo](../abilita/lampo.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×450<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×270<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×60<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×360<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 211.090 |
-| Spira Velocidrome | 671 | 1 | [Attacco su](../abilita/attacco-su.md) 3 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×450<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×270<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×60<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×360<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 211.090 |
-| Schinieri Velocidrome | 671 | 1 | [Opportunista](../abilita/opportunista.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×450<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×270<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×60<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×360<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 211.090 |
+| Elmo Velocidrome | 671 | 3-2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Indebolito](../abilita/indebolito.md) 1<br>[Versatile](../abilita/versatile.md) 1 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×450<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×270<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×60<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×360<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 211.090 |
+| Cotta Velocidrome | 671 | 3-3 | [Amicizia](../abilita/amicizia.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×450<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×270<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×60<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×360<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 211.090 |
+| Bracciali Velocidrome | 671 | 3-3 | [Lampo](../abilita/lampo.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×450<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×270<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×60<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×360<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 211.090 |
+| Spira Velocidrome | 671 | 3 | [Attacco su](../abilita/attacco-su.md) 3 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×450<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×270<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×60<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×360<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 211.090 |
+| Schinieri Velocidrome | 671 | 3 | [Furia](../abilita/furia.md) 3<br>[Indebolito](../abilita/indebolito.md) 1 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×450<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×270<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×60<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×360<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 211.090 |
 | **Totale** | **3.355** | **8** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -91,6 +93,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

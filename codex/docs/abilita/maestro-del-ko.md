@@ -26,7 +26,6 @@ Martello: probabilità di KO +15% a ogni colpo; Corno: il recital manda il mostr
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Qurupeco](../armature/set-qurupeco.md) | C | Guanti (1) |
-| [Set Gobul](../armature/set-gobul.md) | C | Elmo (1) |
 | [Set Uragaan](../armature/set-uragaan.md) | A | Cinta (1) |
 
 ### Gemme

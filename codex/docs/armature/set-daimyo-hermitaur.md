@@ -13,7 +13,7 @@ Armatura di **rango C**, con i materiali del [Daimyo Hermitaur](../mostri/028-da
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Daimyo Hermitaur | 35 | — | [Attacco perforante](../abilita/attacco-perforante.md) 1 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×10<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×6 | 1.110 |
 | Cotta Daimyo Hermitaur | 35 | 1 | [Guardia](../abilita/guardia.md) 1 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×10<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×6 | 1.110 |
@@ -28,11 +28,11 @@ Armatura di **rango C**, con i materiali del [Daimyo Hermitaur](../mostri/028-da
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Daimyo Hermitaur | 244 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×18<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×4<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×10 | 18.330 |
-| Cotta Daimyo Hermitaur | 244 | 1 | [Guardia](../abilita/guardia.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×18<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×4<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×10 | 18.330 |
-| Bracciali Daimyo Hermitaur | 244 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×18<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×4<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×10 | 18.330 |
+| Elmo Daimyo Hermitaur | 244 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×18<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×4<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×10 | 18.330 |
+| Cotta Daimyo Hermitaur | 244 | 2 | [Guardia](../abilita/guardia.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×18<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×4<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×10 | 18.330 |
+| Bracciali Daimyo Hermitaur | 244 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×18<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×4<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×10 | 18.330 |
 | Spira Daimyo Hermitaur | 244 | — | [Recupero](../abilita/recupero.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×18<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×4<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×10 | 18.330 |
 | Schinieri Daimyo Hermitaur | 244 | — | [Vita su](../abilita/vita-su.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×18<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×4<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×10 | 18.330 |
 | **Totale** | **1.220** | **3** |  |  |  |
@@ -43,13 +43,13 @@ Armatura di **rango C**, con i materiali del [Daimyo Hermitaur](../mostri/028-da
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Daimyo Hermitaur | 388 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×49<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×20<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.850 |
-| Cotta Daimyo Hermitaur | 388 | 1 | [Guardia](../abilita/guardia.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×49<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×20<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.850 |
-| Bracciali Daimyo Hermitaur | 388 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×49<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×20<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.850 |
-| Spira Daimyo Hermitaur | 388 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×49<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×20<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.850 |
-| Schinieri Daimyo Hermitaur | 388 | 1 | [Vita su](../abilita/vita-su.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×49<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×20<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.850 |
+| Elmo Daimyo Hermitaur | 388 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×49<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×20<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.850 |
+| Cotta Daimyo Hermitaur | 388 | 2 | [Guardia](../abilita/guardia.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×49<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×20<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.850 |
+| Bracciali Daimyo Hermitaur | 388 | 2 | [Fortezza](../abilita/fortezza.md) 1 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×49<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×20<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.850 |
+| Spira Daimyo Hermitaur | 388 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×49<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×20<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.850 |
+| Schinieri Daimyo Hermitaur | 388 | 2 | [Vita su](../abilita/vita-su.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×49<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×20<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.850 |
 | **Totale** | **1.940** | **5** |  |  |  |
 
 </div>
@@ -58,13 +58,13 @@ Armatura di **rango C**, con i materiali del [Daimyo Hermitaur](../mostri/028-da
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Daimyo Hermitaur | 516 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×93<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×48<br>[Daimyo Hermitaur: Gemma](../oggetti/daimyo-hermitaur-gemma.md) ×9<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.040 |
-| Cotta Daimyo Hermitaur | 516 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Status up](../abilita/status-up.md) 1 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×93<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×48<br>[Daimyo Hermitaur: Gemma](../oggetti/daimyo-hermitaur-gemma.md) ×9<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.040 |
-| Bracciali Daimyo Hermitaur | 516 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×93<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×48<br>[Daimyo Hermitaur: Gemma](../oggetti/daimyo-hermitaur-gemma.md) ×9<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.040 |
-| Spira Daimyo Hermitaur | 516 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×93<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×48<br>[Daimyo Hermitaur: Gemma](../oggetti/daimyo-hermitaur-gemma.md) ×9<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.040 |
-| Schinieri Daimyo Hermitaur | 516 | 1 | [Vita su](../abilita/vita-su.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×93<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×48<br>[Daimyo Hermitaur: Gemma](../oggetti/daimyo-hermitaur-gemma.md) ×9<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.040 |
+| Elmo Daimyo Hermitaur | 516 | 3-2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×93<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×48<br>[Daimyo Hermitaur: Gemma](../oggetti/daimyo-hermitaur-gemma.md) ×9<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.040 |
+| Cotta Daimyo Hermitaur | 516 | 3-1 | [Guardia](../abilita/guardia.md) 2<br>[Status up](../abilita/status-up.md) 1 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×93<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×48<br>[Daimyo Hermitaur: Gemma](../oggetti/daimyo-hermitaur-gemma.md) ×9<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.040 |
+| Bracciali Daimyo Hermitaur | 516 | 3 | [Fortezza](../abilita/fortezza.md) 1 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×93<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×48<br>[Daimyo Hermitaur: Gemma](../oggetti/daimyo-hermitaur-gemma.md) ×9<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.040 |
+| Spira Daimyo Hermitaur | 516 | 3 | [Recupero](../abilita/recupero.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×93<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×48<br>[Daimyo Hermitaur: Gemma](../oggetti/daimyo-hermitaur-gemma.md) ×9<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.040 |
+| Schinieri Daimyo Hermitaur | 516 | 3 | [Vita su](../abilita/vita-su.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×93<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×48<br>[Daimyo Hermitaur: Gemma](../oggetti/daimyo-hermitaur-gemma.md) ×9<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.040 |
 | **Totale** | **2.580** | **7** |  |  |  |
 
 </div>
@@ -73,16 +73,18 @@ Armatura di **rango C**, con i materiali del [Daimyo Hermitaur](../mostri/028-da
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Daimyo Hermitaur | 672 | 2 | [Oscurità](../abilita/oscurita.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×450<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×270<br>[Daimyo Hermitaur: Gemma](../oggetti/daimyo-hermitaur-gemma.md) ×60<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.900 |
-| Cotta Daimyo Hermitaur | 672 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Status up](../abilita/status-up.md) 1 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×450<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×270<br>[Daimyo Hermitaur: Gemma](../oggetti/daimyo-hermitaur-gemma.md) ×60<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.900 |
-| Bracciali Daimyo Hermitaur | 672 | 2 | [Fortezza](../abilita/fortezza.md) 2<br>[Evasione](../abilita/evasione.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×450<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×270<br>[Daimyo Hermitaur: Gemma](../oggetti/daimyo-hermitaur-gemma.md) ×60<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.900 |
-| Spira Daimyo Hermitaur | 672 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×450<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×270<br>[Daimyo Hermitaur: Gemma](../oggetti/daimyo-hermitaur-gemma.md) ×60<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.900 |
-| Schinieri Daimyo Hermitaur | 672 | 2 | [Fortezza](../abilita/fortezza.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×450<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×270<br>[Daimyo Hermitaur: Gemma](../oggetti/daimyo-hermitaur-gemma.md) ×60<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.900 |
+| Elmo Daimyo Hermitaur | 672 | 3-3 | [Oscurità](../abilita/oscurita.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×450<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×270<br>[Daimyo Hermitaur: Gemma](../oggetti/daimyo-hermitaur-gemma.md) ×60<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.900 |
+| Cotta Daimyo Hermitaur | 672 | 3-3 | [Guardia](../abilita/guardia.md) 2<br>[Status up](../abilita/status-up.md) 1 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×450<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×270<br>[Daimyo Hermitaur: Gemma](../oggetti/daimyo-hermitaur-gemma.md) ×60<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.900 |
+| Bracciali Daimyo Hermitaur | 672 | 3-2 | [Fortezza](../abilita/fortezza.md) 2<br>[Evasione](../abilita/evasione.md) 2 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×450<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×270<br>[Daimyo Hermitaur: Gemma](../oggetti/daimyo-hermitaur-gemma.md) ×60<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.900 |
+| Spira Daimyo Hermitaur | 672 | 3 | [Recupero](../abilita/recupero.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×450<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×270<br>[Daimyo Hermitaur: Gemma](../oggetti/daimyo-hermitaur-gemma.md) ×60<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.900 |
+| Schinieri Daimyo Hermitaur | 672 | 3-3 | [Fortezza](../abilita/fortezza.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | [Daimyo Hermitaur: Guscio](../oggetti/daimyo-hermitaur-guscio.md) ×450<br>[Daimyo Hermitaur: Chela](../oggetti/daimyo-hermitaur-chela.md) ×270<br>[Daimyo Hermitaur: Gemma](../oggetti/daimyo-hermitaur-gemma.md) ×60<br>[Hermitaur: Corazza](../oggetti/hermitaur-corazza.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.900 |
 | **Totale** | **3.360** | **9** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -94,6 +96,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

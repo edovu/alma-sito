@@ -1,6 +1,10 @@
 # Set Gravios
 
-Armatura di **rango B**, con i materiali del [Gravios](../mostri/064-gravios.md) (grado 64), 5 pezzi.
+Armatura di **rango B**, con i materiali del [Gravios](../mostri/064-gravios.md) (grado 64), 5 pezzi. Essenza: [Essenza del Gravios](../abilita/essenza-del-gravios.md).
+
+!!! abstract "Essenza del Gravios"
+    - **Livello 1** (2 pezzi): rimanda al mostro il 5% del danno del contrattacco subito
+    - **Livello 2** (3 o più pezzi): rimanda al mostro il 10% del danno del contrattacco subito
 
 ## Pezzi
 
@@ -10,7 +14,7 @@ Armatura di **rango B**, con i materiali del [Gravios](../mostri/064-gravios.md)
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Gravios | 69 | 1 | [Vita su](../abilita/vita-su.md) 1 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×10 | 3.320 |
 | Cotta Gravios | 69 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×10 | 3.320 |
@@ -25,13 +29,13 @@ Armatura di **rango B**, con i materiali del [Gravios](../mostri/064-gravios.md)
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gravios | 274 | 1 | [Vita su](../abilita/vita-su.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×18<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×4 | 22.330 |
-| Cotta Gravios | 274 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×18<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×4 | 22.330 |
-| Bracciali Gravios | 274 | 1 | [Balistica](../abilita/balistica.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×18<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×4 | 22.330 |
-| Spira Gravios | 274 | 1 | [Guardia](../abilita/guardia.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×18<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×4 | 22.330 |
-| Schinieri Gravios | 274 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×18<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×4 | 22.330 |
+| Elmo Gravios | 274 | 2 | [Vita su](../abilita/vita-su.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×18<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×4 | 22.330 |
+| Cotta Gravios | 274 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×18<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×4 | 22.330 |
+| Bracciali Gravios | 274 | 2 | [Balistica](../abilita/balistica.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×18<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×4 | 22.330 |
+| Spira Gravios | 274 | 2 | [Guardia](../abilita/guardia.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×18<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×4 | 22.330 |
+| Schinieri Gravios | 274 | 2 | [Artiglieria](../abilita/artiglieria.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×18<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×4 | 22.330 |
 | **Totale** | **1.370** | **5** |  |  |  |
 
 </div>
@@ -40,13 +44,13 @@ Armatura di **rango B**, con i materiali del [Gravios](../mostri/064-gravios.md)
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gravios | 409 | 2 | [Fortezza](../abilita/fortezza.md) 1 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×49<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.500 |
-| Cotta Gravios | 409 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×49<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.500 |
-| Bracciali Gravios | 409 | 1 | [Balistica](../abilita/balistica.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×49<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.500 |
-| Spira Gravios | 409 | 1 | [Guardia](../abilita/guardia.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×49<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.500 |
-| Schinieri Gravios | 409 | 1 | [Artiglieria](../abilita/artiglieria.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×49<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.500 |
+| Elmo Gravios | 409 | 2-2 | [Fortezza](../abilita/fortezza.md) 1 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×49<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.500 |
+| Cotta Gravios | 409 | 2-1 | [Difesa su](../abilita/difesa-su.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×49<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.500 |
+| Bracciali Gravios | 409 | 2 | [Balistica](../abilita/balistica.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×49<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.500 |
+| Spira Gravios | 409 | 2 | [Guardia](../abilita/guardia.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×49<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.500 |
+| Schinieri Gravios | 409 | 2 | [Artiglieria](../abilita/artiglieria.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×49<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.500 |
 | **Totale** | **2.045** | **7** |  |  |  |
 
 </div>
@@ -55,13 +59,13 @@ Armatura di **rango B**, con i materiali del [Gravios](../mostri/064-gravios.md)
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gravios | 533 | 2 | [Fortezza](../abilita/fortezza.md) 1 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×93<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×48<br>[Gravios: Gemma](../oggetti/gravios-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.620 |
-| Cotta Gravios | 533 | 2 | [Fortezza](../abilita/fortezza.md) 1<br>[Evasione](../abilita/evasione.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×93<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×48<br>[Gravios: Gemma](../oggetti/gravios-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.620 |
-| Bracciali Gravios | 533 | 2 | [Balistica](../abilita/balistica.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×93<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×48<br>[Gravios: Gemma](../oggetti/gravios-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.620 |
-| Spira Gravios | 533 | 1 | [Guardia](../abilita/guardia.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×93<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×48<br>[Gravios: Gemma](../oggetti/gravios-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.620 |
-| Schinieri Gravios | 533 | 2 | [Artiglieria](../abilita/artiglieria.md) 3 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×93<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×48<br>[Gravios: Gemma](../oggetti/gravios-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.620 |
+| Elmo Gravios | 533 | 3-2 | [Fortezza](../abilita/fortezza.md) 1 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×93<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×48<br>[Gravios: Gemma](../oggetti/gravios-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.620 |
+| Cotta Gravios | 533 | 3-1 | [Fortezza](../abilita/fortezza.md) 1<br>[Evasione](../abilita/evasione.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×93<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×48<br>[Gravios: Gemma](../oggetti/gravios-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.620 |
+| Bracciali Gravios | 533 | 3-1 | [Balistica](../abilita/balistica.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×93<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×48<br>[Gravios: Gemma](../oggetti/gravios-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.620 |
+| Spira Gravios | 533 | 3 | [Guardia](../abilita/guardia.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×93<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×48<br>[Gravios: Gemma](../oggetti/gravios-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.620 |
+| Schinieri Gravios | 533 | 3-1 | [Artiglieria](../abilita/artiglieria.md) 3 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×93<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×48<br>[Gravios: Gemma](../oggetti/gravios-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.620 |
 | **Totale** | **2.665** | **9** |  |  |  |
 
 </div>
@@ -70,16 +74,18 @@ Armatura di **rango B**, con i materiali del [Gravios](../mostri/064-gravios.md)
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gravios | 679 | 2 | [Fortezza](../abilita/fortezza.md) 3<br>[Cartucciera](../abilita/cartucciera.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×450<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×270<br>[Gravios: Gemma](../oggetti/gravios-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.170 |
-| Cotta Gravios | 679 | 3 | [Fortezza](../abilita/fortezza.md) 3<br>[Evasione](../abilita/evasione.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×450<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×270<br>[Gravios: Gemma](../oggetti/gravios-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.170 |
-| Bracciali Gravios | 679 | 2 | [Balistica](../abilita/balistica.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×450<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×270<br>[Gravios: Gemma](../oggetti/gravios-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.170 |
-| Spira Gravios | 679 | 2 | [Instancabile](../abilita/instancabile.md) 3<br>[Guardia](../abilita/guardia.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×450<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×270<br>[Gravios: Gemma](../oggetti/gravios-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.170 |
-| Schinieri Gravios | 679 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Recupero](../abilita/recupero.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×450<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×270<br>[Gravios: Gemma](../oggetti/gravios-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.170 |
+| Elmo Gravios | 679 | 3-2 | [Fortezza](../abilita/fortezza.md) 3<br>[Cartucciera](../abilita/cartucciera.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×450<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×270<br>[Gravios: Gemma](../oggetti/gravios-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.170 |
+| Cotta Gravios | 679 | 3-2-1 | [Fortezza](../abilita/fortezza.md) 3<br>[Evasione](../abilita/evasione.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×450<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×270<br>[Gravios: Gemma](../oggetti/gravios-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.170 |
+| Bracciali Gravios | 679 | 3-2 | [Balistica](../abilita/balistica.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×450<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×270<br>[Gravios: Gemma](../oggetti/gravios-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.170 |
+| Spira Gravios | 679 | 3-2 | [Instancabile](../abilita/instancabile.md) 3<br>[Guardia](../abilita/guardia.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×450<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×270<br>[Gravios: Gemma](../oggetti/gravios-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.170 |
+| Schinieri Gravios | 679 | 3-2 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Recupero](../abilita/recupero.md) 2 | [Gravios: Guscio](../oggetti/gravios-guscio.md) ×450<br>[Gravios: Carapace](../oggetti/gravios-carapace.md) ×270<br>[Gravios: Gemma](../oggetti/gravios-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.170 |
 | **Totale** | **3.395** | **11** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -91,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

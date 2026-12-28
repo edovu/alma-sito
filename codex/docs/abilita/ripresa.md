@@ -30,24 +30,20 @@
 |---|---|---|
 | [Set Gendrome](../armature/set-gendrome.md) | D | Elmo (1 → 2) |
 | [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Cinta (1 → 2) |
-| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Stivali (1 → 2) |
 | [Set Barroth](../armature/set-barroth.md) | C | Guanti (1) |
 | [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Torso (1 → 2) |
 | [Set Seltas](../armature/set-seltas.md) | C | Torso (1) |
 | [Set Khezu](../armature/set-khezu.md) | C | Guanti (1) |
-| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Guanti (1 → 2) |
-| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Stivali (2) |
-| [Set Nerscylla](../armature/set-nerscylla.md) | C | Elmo (2), Torso (2) |
+| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Guanti (1 → 3) |
+| [Set Nerscylla](../armature/set-nerscylla.md) | C | Torso (2) |
 | [Set Rathian](../armature/set-rathian.md) | C | Elmo (2) |
-| [Set Plesioth](../armature/set-plesioth.md) | C | Torso (2) |
-| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Cinta (1 → 2) |
-| [Set Malfestio](../armature/set-malfestio.md) | C | Stivali (1 → 2) |
-| [Set Lavasioth](../armature/set-lavasioth.md) | C | Torso (2) |
-| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Elmo (2), Torso (2) |
+| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Cinta (1 → 3) |
+| [Set Malfestio](../armature/set-malfestio.md) | C | Stivali (1 → 3) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Torso (1) |
+| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Elmo (1), Torso (1) |
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Cinta (2) |
 | [Set Teostra](../armature/set-teostra.md) | B | Torso (2) |
-| [Set Gammoth](../armature/set-gammoth.md) | B | Guanti (2), Cinta (1 → 2) |
-| [Set Mizutsune](../armature/set-mizutsune.md) | B | Torso (2) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Guanti (1), Cinta (1 → 2) |
 | [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Stivali (1 → 2) |
 | [Set Zinogre](../armature/set-zinogre.md) | B | Elmo (1 → 3) |
 | [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Elmo (2) |
@@ -69,6 +65,10 @@
 | Gemma fusa Ripresa 2 · Recupero 1 | 2 | 1 |  | 0 |
 | Gemma fusa Ripresa 3 · Indebolito 2 | 3 | 1 |  | 0 |
 | Gemma fusa Ripresa 3 · Re del Kickboxing 1 | 3 | 1 |  | 0 |
+| Gemma fusa Ripresa 3 · Guardia 2 | 3 | 1 |  | 0 |
+| Gemma fusa Ripresa 3 · Fortezza 2 | 3 | 1 |  | 0 |
+| Gemma fusa Ripresa 3 · Anormalità 2 | 3 | 1 |  | 0 |
+| Gemma fusa Ripresa 3 · Dinamitardo 1 | 3 | 1 |  | 0 |
 | Gemma Ripresa I | 1 | 60 | Gioiello suiko ×3<br>Nerscylla: Carapace ×17 | 20.200 |
 | Gemma Ripresa II | 2 | 200 | Gioiello scorrisangue ×8<br>Lagiacrus: Artiglio ×60<br>Zinogre: Pelo ×17 | 833.600 |
 | Gemma Ripresa III | 3 | 300 | Gioiello lapislazuli ×10<br>Lagiacrus: Gemma ×242<br>Zinogre: Gemma ×95 | 2.500.000 |

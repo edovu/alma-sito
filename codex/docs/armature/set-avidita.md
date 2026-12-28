@@ -14,7 +14,7 @@ Armatura di **rango C**, 5 pezzi. Essenza: [Avidità](../abilita/avidita.md).
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Avidità | 37 | — | [Recupero](../abilita/recupero.md) 1 | [Dosbiscus](../oggetti/dosbiscus.md) ×12<br>[Granzucca](../oggetti/granzucca.md) ×12 | 1.210 |
 | Cotta Avidità | 37 | — | [Instancabile](../abilita/instancabile.md) 1 | [Dosbiscus](../oggetti/dosbiscus.md) ×12<br>[Granzucca](../oggetti/granzucca.md) ×12 | 1.210 |
@@ -29,10 +29,10 @@ Armatura di **rango C**, 5 pezzi. Essenza: [Avidità](../abilita/avidita.md).
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Avidità | 245 | 1 | [Recupero](../abilita/recupero.md) 1 | [Grancorno](../oggetti/grancorno.md) ×18<br>[Mosca corno](../oggetti/mosca-corno.md) ×18 | 18.540 |
-| Cotta Avidità | 245 | 1 | [Instancabile](../abilita/instancabile.md) 1 | [Grancorno](../oggetti/grancorno.md) ×18<br>[Mosca corno](../oggetti/mosca-corno.md) ×18 | 18.540 |
+| Elmo Avidità | 245 | 2 | [Recupero](../abilita/recupero.md) 1 | [Grancorno](../oggetti/grancorno.md) ×18<br>[Mosca corno](../oggetti/mosca-corno.md) ×18 | 18.540 |
+| Cotta Avidità | 245 | 2 | [Instancabile](../abilita/instancabile.md) 1 | [Grancorno](../oggetti/grancorno.md) ×18<br>[Mosca corno](../oggetti/mosca-corno.md) ×18 | 18.540 |
 | Bracciali Avidità | 245 | — | [Difesa su](../abilita/difesa-su.md) 1 | [Grancorno](../oggetti/grancorno.md) ×18<br>[Mosca corno](../oggetti/mosca-corno.md) ×18 | 18.540 |
 | Spira Avidità | 245 | — | [Vita su](../abilita/vita-su.md) 1 | [Grancorno](../oggetti/grancorno.md) ×18<br>[Mosca corno](../oggetti/mosca-corno.md) ×18 | 18.540 |
 | Schinieri Avidità | 245 | — | [Guardia](../abilita/guardia.md) 1 | [Grancorno](../oggetti/grancorno.md) ×18<br>[Mosca corno](../oggetti/mosca-corno.md) ×18 | 18.540 |
@@ -44,13 +44,13 @@ Armatura di **rango C**, 5 pezzi. Essenza: [Avidità](../abilita/avidita.md).
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Avidità | 389 | 1 | [Recupero](../abilita/recupero.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×49<br>[Insetto drago](../oggetti/insetto-drago.md) ×49 | 58.210 |
-| Cotta Avidità | 389 | 1 | [Instancabile](../abilita/instancabile.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×49<br>[Insetto drago](../oggetti/insetto-drago.md) ×49 | 58.210 |
-| Bracciali Avidità | 389 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×49<br>[Insetto drago](../oggetti/insetto-drago.md) ×49 | 58.210 |
+| Elmo Avidità | 389 | 2 | [Recupero](../abilita/recupero.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×49<br>[Insetto drago](../oggetti/insetto-drago.md) ×49 | 58.210 |
+| Cotta Avidità | 389 | 2 | [Instancabile](../abilita/instancabile.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×49<br>[Insetto drago](../oggetti/insetto-drago.md) ×49 | 58.210 |
+| Bracciali Avidità | 389 | 2 | [Fortezza](../abilita/fortezza.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×49<br>[Insetto drago](../oggetti/insetto-drago.md) ×49 | 58.210 |
 | Spira Avidità | 389 | — | [Vita su](../abilita/vita-su.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×49<br>[Insetto drago](../oggetti/insetto-drago.md) ×49 | 58.210 |
-| Schinieri Avidità | 389 | 1 | [Guardia](../abilita/guardia.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×49<br>[Insetto drago](../oggetti/insetto-drago.md) ×49 | 58.210 |
+| Schinieri Avidità | 389 | 2 | [Guardia](../abilita/guardia.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×49<br>[Insetto drago](../oggetti/insetto-drago.md) ×49 | 58.210 |
 | **Totale** | **1.945** | **4** |  |  |  |
 
 </div>
@@ -59,13 +59,13 @@ Armatura di **rango C**, 5 pezzi. Essenza: [Avidità](../abilita/avidita.md).
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Avidità | 518 | 1 | [Recupero](../abilita/recupero.md) 2 | [Erba lunare](../oggetti/erba-lunare.md) ×93<br>[Fungo dorato](../oggetti/fungo-dorato.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 97.460 |
-| Cotta Avidità | 518 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Erba lunare](../oggetti/erba-lunare.md) ×93<br>[Fungo dorato](../oggetti/fungo-dorato.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 97.460 |
-| Bracciali Avidità | 518 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | [Erba lunare](../oggetti/erba-lunare.md) ×93<br>[Fungo dorato](../oggetti/fungo-dorato.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 97.460 |
-| Spira Avidità | 518 | 1 | [Vita su](../abilita/vita-su.md) 1 | [Erba lunare](../oggetti/erba-lunare.md) ×93<br>[Fungo dorato](../oggetti/fungo-dorato.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 97.460 |
-| Schinieri Avidità | 518 | 1 | [Guardia](../abilita/guardia.md) 1 | [Erba lunare](../oggetti/erba-lunare.md) ×93<br>[Fungo dorato](../oggetti/fungo-dorato.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 97.460 |
+| Elmo Avidità | 518 | 3 | [Recupero](../abilita/recupero.md) 2 | [Erba lunare](../oggetti/erba-lunare.md) ×93<br>[Fungo dorato](../oggetti/fungo-dorato.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 97.460 |
+| Cotta Avidità | 518 | 3-2 | [Instancabile](../abilita/instancabile.md) 2 | [Erba lunare](../oggetti/erba-lunare.md) ×93<br>[Fungo dorato](../oggetti/fungo-dorato.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 97.460 |
+| Bracciali Avidità | 518 | 3 | [Difesa su](../abilita/difesa-su.md) 1 | [Erba lunare](../oggetti/erba-lunare.md) ×93<br>[Fungo dorato](../oggetti/fungo-dorato.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 97.460 |
+| Spira Avidità | 518 | 3 | [Vita su](../abilita/vita-su.md) 1 | [Erba lunare](../oggetti/erba-lunare.md) ×93<br>[Fungo dorato](../oggetti/fungo-dorato.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 97.460 |
+| Schinieri Avidità | 518 | 3 | [Guardia](../abilita/guardia.md) 1 | [Erba lunare](../oggetti/erba-lunare.md) ×93<br>[Fungo dorato](../oggetti/fungo-dorato.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 97.460 |
 | **Totale** | **2.590** | **6** |  |  |  |
 
 </div>
@@ -74,16 +74,18 @@ Armatura di **rango C**, 5 pezzi. Essenza: [Avidità](../abilita/avidita.md).
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Avidità | 673 | 2 | [Recupero](../abilita/recupero.md) 2 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
-| Cotta Avidità | 673 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
-| Bracciali Avidità | 673 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
-| Spira Avidità | 673 | 1 | [Vita su](../abilita/vita-su.md) 1 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
-| Schinieri Avidità | 673 | 1 | [Guardia](../abilita/guardia.md) 1 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
+| Elmo Avidità | 673 | 3-3 | [Recupero](../abilita/recupero.md) 2 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
+| Cotta Avidità | 673 | 3-3 | [Instancabile](../abilita/instancabile.md) 2 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
+| Bracciali Avidità | 673 | 3-3 | [Difesa su](../abilita/difesa-su.md) 1 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
+| Spira Avidità | 673 | 3 | [Vita su](../abilita/vita-su.md) 1 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
+| Schinieri Avidità | 673 | 3 | [Guardia](../abilita/guardia.md) 1 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
 | **Totale** | **3.365** | **8** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -95,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

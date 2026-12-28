@@ -9,7 +9,7 @@
 | Categoria | Condizionale |
 | Livello massimo | 2 |
 | Armi | tutte |
-| Si trova su | gemme |
+| Si trova su | gemme, abilità combinate |
 
 </div>
 
@@ -30,6 +30,12 @@
 |---|---|---|---|---|
 | Gemma Bombarolo I | 1 | 120 | Gioiello akito ×3<br>Monoblos bianco: Corno ×34 | 55.900 |
 | Gemma Bombarolo II | 2 | 250 | Gioiello scorrisangue ×8<br>Monoblos bianco: Corno ×72<br>Gravios nero: Gemma ×20 | 833.600 |
+
+### Abilità combinate
+
+| Combinata | Livelli dati |
+|---|---|
+| [Dinamitardo](dinamitardo.md) | liv 1: +1, liv 2: +1, liv 3: +2 |
 
 
 ## Vedi anche

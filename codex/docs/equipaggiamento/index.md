@@ -5,9 +5,9 @@ Tutto quello che il cacciatore indossa: un'**arma**, cinque **pezzi di armatura*
 | Pagina | Cosa trovi |
 |---|---|
 | [Armi](../armi/index.md) | le 15 classi, le combo e tutte le 1200 armi con i rami di potenziamento |
-| [Armature](../armature/index.md) | le 103 armature, pezzo per pezzo e tier per tier |
-| [Abilità](../abilita/index.md) | le 99 abilità, cosa fanno e dove trovarle |
-| [Gemme](../gemme/index.md) | le 739 gemme, con materiali e livello richiesto |
+| [Armature](../armature/index.md) | le 104 armature, pezzo per pezzo e tier per tier |
+| [Abilità](../abilita/index.md) | le 126 abilità, cosa fanno e dove trovarle |
+| [Gemme](../gemme/index.md) | le 917 gemme, con materiali e livello richiesto |
 | [Talismani](../talismani/index.md) | talismani del Fabbro e dei Box di gilda |
 
 !!! tip "Prova prima di costruire"

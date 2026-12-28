@@ -10,7 +10,7 @@ Armatura di **rango D**, con i materiali del [Grande Insetto Tuono](../mostri/01
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Grande Insetto Tuono | 23 | — | [Instancabile](../abilita/instancabile.md) 1 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×10<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×6<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×6 | 540 |
 | Cotta Grande Insetto Tuono | 23 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×10<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×6<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×6 | 540 |
@@ -25,10 +25,10 @@ Armatura di **rango D**, con i materiali del [Grande Insetto Tuono](../mostri/01
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Grande Insetto Tuono | 233 | 1 | [Instancabile](../abilita/instancabile.md) 1 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×18<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×4<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×10<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×10 | 17.040 |
-| Cotta Grande Insetto Tuono | 233 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×18<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×4<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×10<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×10 | 17.040 |
+| Elmo Grande Insetto Tuono | 233 | 2 | [Instancabile](../abilita/instancabile.md) 1 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×18<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×4<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×10<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×10 | 17.040 |
+| Cotta Grande Insetto Tuono | 233 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×18<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×4<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×10<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×10 | 17.040 |
 | Bracciali Grande Insetto Tuono | 233 | — | [Medicina](../abilita/medicina.md) 1 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×18<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×4<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×10<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×10 | 17.040 |
 | Spira Grande Insetto Tuono | 233 | — | [Indebolito](../abilita/indebolito.md) 1 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×18<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×4<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×10<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×10 | 17.040 |
 | Schinieri Grande Insetto Tuono | 233 | — | [Punto debole](../abilita/punto-debole.md) 1 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×18<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×4<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×10<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×10 | 17.040 |
@@ -40,13 +40,13 @@ Armatura di **rango D**, con i materiali del [Grande Insetto Tuono](../mostri/01
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Grande Insetto Tuono | 380 | 1 | [Instancabile](../abilita/instancabile.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×49<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×20<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×30<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×30 | 55.670 |
-| Cotta Grande Insetto Tuono | 380 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×49<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×20<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×30<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×30 | 55.670 |
-| Bracciali Grande Insetto Tuono | 380 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Medicina](../abilita/medicina.md) 1 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×49<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×20<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×30<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×30 | 55.670 |
+| Elmo Grande Insetto Tuono | 380 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×49<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×20<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×30<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×30 | 55.670 |
+| Cotta Grande Insetto Tuono | 380 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×49<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×20<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×30<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×30 | 55.670 |
+| Bracciali Grande Insetto Tuono | 380 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Medicina](../abilita/medicina.md) 1 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×49<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×20<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×30<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×30 | 55.670 |
 | Spira Grande Insetto Tuono | 380 | — | [Indebolito](../abilita/indebolito.md) 1 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×49<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×20<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×30<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×30 | 55.670 |
-| Schinieri Grande Insetto Tuono | 380 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×49<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×20<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×30<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×30 | 55.670 |
+| Schinieri Grande Insetto Tuono | 380 | 2 | [Punto debole](../abilita/punto-debole.md) 1 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×49<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×20<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×30<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×30 | 55.670 |
 | **Totale** | **1.900** | **4** |  |  |  |
 
 </div>
@@ -55,13 +55,13 @@ Armatura di **rango D**, con i materiali del [Grande Insetto Tuono](../mostri/01
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Grande Insetto Tuono | 510 | 1 | [Instancabile](../abilita/instancabile.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×93<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×48<br>[Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) ×9<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×53<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×53 | 94.540 |
-| Cotta Grande Insetto Tuono | 510 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×93<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×48<br>[Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) ×9<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×53<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×53 | 94.540 |
-| Bracciali Grande Insetto Tuono | 510 | 1 | [Medicina](../abilita/medicina.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×93<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×48<br>[Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) ×9<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×53<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×53 | 94.540 |
-| Spira Grande Insetto Tuono | 510 | 1 | [Indebolito](../abilita/indebolito.md) 1 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×93<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×48<br>[Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) ×9<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×53<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×53 | 94.540 |
-| Schinieri Grande Insetto Tuono | 510 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×93<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×48<br>[Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) ×9<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×53<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×53 | 94.540 |
+| Elmo Grande Insetto Tuono | 510 | 3 | [Instancabile](../abilita/instancabile.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×93<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×48<br>[Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) ×9<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×53<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×53 | 94.540 |
+| Cotta Grande Insetto Tuono | 510 | 3-2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×93<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×48<br>[Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) ×9<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×53<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×53 | 94.540 |
+| Bracciali Grande Insetto Tuono | 510 | 3 | [Medicina](../abilita/medicina.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×93<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×48<br>[Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) ×9<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×53<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×53 | 94.540 |
+| Spira Grande Insetto Tuono | 510 | 3 | [Indebolito](../abilita/indebolito.md) 1 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×93<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×48<br>[Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) ×9<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×53<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×53 | 94.540 |
+| Schinieri Grande Insetto Tuono | 510 | 3 | [Punto debole](../abilita/punto-debole.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×93<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×48<br>[Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) ×9<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×53<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×53 | 94.540 |
 | **Totale** | **2.550** | **6** |  |  |  |
 
 </div>
@@ -70,16 +70,18 @@ Armatura di **rango D**, con i materiali del [Grande Insetto Tuono](../mostri/01
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Grande Insetto Tuono | 670 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×450<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×270<br>[Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) ×60<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×270<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×270 | 210.840 |
-| Cotta Grande Insetto Tuono | 670 | 2 | [Occhio critico](../abilita/occhio-critico.md) 3 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×450<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×270<br>[Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) ×60<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×270<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×270 | 210.840 |
-| Bracciali Grande Insetto Tuono | 670 | 2 | [Medicina](../abilita/medicina.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×450<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×270<br>[Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) ×60<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×270<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×270 | 210.840 |
-| Spira Grande Insetto Tuono | 670 | 1 | [Indebolito](../abilita/indebolito.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×450<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×270<br>[Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) ×60<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×270<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×270 | 210.840 |
-| Schinieri Grande Insetto Tuono | 670 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×450<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×270<br>[Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) ×60<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×270<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×270 | 210.840 |
+| Elmo Grande Insetto Tuono | 670 | 3-3 | [Instancabile](../abilita/instancabile.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×450<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×270<br>[Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) ×60<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×270<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×270 | 210.840 |
+| Cotta Grande Insetto Tuono | 670 | 3-3 | [Occhio critico](../abilita/occhio-critico.md) 3 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×450<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×270<br>[Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) ×60<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×270<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×270 | 210.840 |
+| Bracciali Grande Insetto Tuono | 670 | 3-3 | [Medicina](../abilita/medicina.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×450<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×270<br>[Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) ×60<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×270<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×270 | 210.840 |
+| Spira Grande Insetto Tuono | 670 | 3 | [Indebolito](../abilita/indebolito.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×450<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×270<br>[Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) ×60<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×270<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×270 | 210.840 |
+| Schinieri Grande Insetto Tuono | 670 | 3 | [Punto debole](../abilita/punto-debole.md) 2 | [Grande Insetto Tuono: Ala](../oggetti/grande-insetto-tuono-ala.md) ×450<br>[Grande Insetto Tuono: Fluido](../oggetti/grande-insetto-tuono-fluido.md) ×270<br>[Grande Insetto Tuono: Nucleo tonante](../oggetti/grande-insetto-tuono-nucleo-tonante.md) ×60<br>[Pianta da linfa](../oggetti/pianta-da-linfa.md) ×270<br>[Cristallo di luce](../oggetti/cristallo-di-luce.md) ×270 | 210.840 |
 | **Totale** | **3.350** | **8** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -91,6 +93,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

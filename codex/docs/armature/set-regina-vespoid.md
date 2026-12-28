@@ -10,7 +10,7 @@ Armatura di **rango C**, con i materiali del [Regina Vespoid](../mostri/024-regi
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Regina Vespoid | 31 | — | [Status up](../abilita/status-up.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×10<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×6 | 910 |
 | Cotta Regina Vespoid | 31 | 1 | [Ripresa](../abilita/ripresa.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×10<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×6 | 910 |
@@ -25,11 +25,11 @@ Armatura di **rango C**, con i materiali del [Regina Vespoid](../mostri/024-regi
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Regina Vespoid | 240 | 1 | [Status up](../abilita/status-up.md) 2 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×18<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×4<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×10 | 17.900 |
-| Cotta Regina Vespoid | 240 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×18<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×4<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×10 | 17.900 |
-| Bracciali Regina Vespoid | 240 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×18<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×4<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×10 | 17.900 |
+| Elmo Regina Vespoid | 240 | 2 | [Status up](../abilita/status-up.md) 2 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×18<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×4<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×10 | 17.900 |
+| Cotta Regina Vespoid | 240 | 2 | [Ripresa](../abilita/ripresa.md) 2 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×18<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×4<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×10 | 17.900 |
+| Bracciali Regina Vespoid | 240 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×18<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×4<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×10 | 17.900 |
 | Spira Regina Vespoid | 240 | — | [Medicina](../abilita/medicina.md) 2<br>[Compensazione](../abilita/compensazione.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×18<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×4<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×10 | 17.900 |
 | Schinieri Regina Vespoid | 240 | — | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×18<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×4<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×10 | 17.900 |
 | **Totale** | **1.200** | **3** |  |  |  |
@@ -40,13 +40,13 @@ Armatura di **rango C**, con i materiali del [Regina Vespoid](../mostri/024-regi
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Regina Vespoid | 385 | 1 | [Status up](../abilita/status-up.md) 2 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×49<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×20<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.120 |
-| Cotta Regina Vespoid | 385 | 1 | [Ripresa](../abilita/ripresa.md) 2 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×49<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×20<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.120 |
-| Bracciali Regina Vespoid | 385 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×49<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×20<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.120 |
-| Spira Regina Vespoid | 385 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Compensazione](../abilita/compensazione.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×49<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×20<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.120 |
-| Schinieri Regina Vespoid | 385 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Indebolito](../abilita/indebolito.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×49<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×20<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.120 |
+| Elmo Regina Vespoid | 385 | 2 | [Status up](../abilita/status-up.md) 2 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×49<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×20<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.120 |
+| Cotta Regina Vespoid | 385 | 2 | [Ripresa](../abilita/ripresa.md) 2 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×49<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×20<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.120 |
+| Bracciali Regina Vespoid | 385 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×49<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×20<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.120 |
+| Spira Regina Vespoid | 385 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Compensazione](../abilita/compensazione.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×49<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×20<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.120 |
+| Schinieri Regina Vespoid | 385 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Indebolito](../abilita/indebolito.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×49<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×20<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×30<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.120 |
 | **Totale** | **1.925** | **5** |  |  |  |
 
 </div>
@@ -55,13 +55,13 @@ Armatura di **rango C**, con i materiali del [Regina Vespoid](../mostri/024-regi
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Regina Vespoid | 514 | 2 | [Status up](../abilita/status-up.md) 3 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×93<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×48<br>[Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) ×9<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.200 |
-| Cotta Regina Vespoid | 514 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×93<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×48<br>[Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) ×9<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.200 |
-| Bracciali Regina Vespoid | 514 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×93<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×48<br>[Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) ×9<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.200 |
-| Spira Regina Vespoid | 514 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Compensazione](../abilita/compensazione.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×93<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×48<br>[Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) ×9<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.200 |
-| Schinieri Regina Vespoid | 514 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×93<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×48<br>[Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) ×9<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.200 |
+| Elmo Regina Vespoid | 514 | 3-1 | [Status up](../abilita/status-up.md) 3 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×93<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×48<br>[Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) ×9<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.200 |
+| Cotta Regina Vespoid | 514 | 3-1 | [Ripresa](../abilita/ripresa.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×93<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×48<br>[Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) ×9<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.200 |
+| Bracciali Regina Vespoid | 514 | 3 | [Attacco su](../abilita/attacco-su.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×93<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×48<br>[Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) ×9<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.200 |
+| Spira Regina Vespoid | 514 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Compensazione](../abilita/compensazione.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×93<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×48<br>[Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) ×9<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.200 |
+| Schinieri Regina Vespoid | 514 | 3 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×93<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×48<br>[Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) ×9<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×66<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.200 |
 | **Totale** | **2.570** | **7** |  |  |  |
 
 </div>
@@ -70,16 +70,18 @@ Armatura di **rango C**, con i materiali del [Regina Vespoid](../mostri/024-regi
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Regina Vespoid | 672 | 2 | [Anormalità](../abilita/anormalita.md) 2<br>[Opportunista](../abilita/opportunista.md) 2 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×450<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×270<br>[Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) ×60<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.880 |
-| Cotta Regina Vespoid | 672 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×450<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×270<br>[Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) ×60<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.880 |
-| Bracciali Regina Vespoid | 672 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×450<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×270<br>[Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) ×60<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.880 |
-| Spira Regina Vespoid | 672 | 1 | [Anormalità](../abilita/anormalita.md) 2<br>[Compensazione](../abilita/compensazione.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×450<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×270<br>[Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) ×60<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.880 |
-| Schinieri Regina Vespoid | 672 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×450<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×270<br>[Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) ×60<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.880 |
+| Elmo Regina Vespoid | 672 | 3-2 | [Anormalità](../abilita/anormalita.md) 2<br>[Opportunista](../abilita/opportunista.md) 2 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×450<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×270<br>[Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) ×60<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.880 |
+| Cotta Regina Vespoid | 672 | 3-3 | [Ripresa](../abilita/ripresa.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×450<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×270<br>[Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) ×60<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.880 |
+| Bracciali Regina Vespoid | 672 | 3-3 | [Attacco su](../abilita/attacco-su.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×450<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×270<br>[Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) ×60<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.880 |
+| Spira Regina Vespoid | 672 | 3 | [Anormalità](../abilita/anormalita.md) 2<br>[Compensazione](../abilita/compensazione.md) 1 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×450<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×270<br>[Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) ×60<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.880 |
+| Schinieri Regina Vespoid | 672 | 3-3 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Indebolito](../abilita/indebolito.md) 2 | [Regina Vespoid: Carapace](../oggetti/regina-vespoid-carapace.md) ×450<br>[Regina Vespoid: Aculeo](../oggetti/regina-vespoid-aculeo.md) ×270<br>[Regina Vespoid: Gemma](../oggetti/regina-vespoid-gemma.md) ×60<br>[Vespoid: Ala](../oggetti/vespoid-ala.md) ×360<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.880 |
 | **Totale** | **3.360** | **9** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -91,6 +93,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

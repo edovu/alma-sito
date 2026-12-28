@@ -173,4 +173,12 @@ Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e reg
 
 [← Kushala Daora ruggine](088-kushala-daora-ruggine.md) · [Lunastra →](090-lunastra.md)
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.14 (parte 6) | **Akantor**: ignora il 10 / 20% della difesa del mostro, ma il contrattacco subito è +10 / 15% |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

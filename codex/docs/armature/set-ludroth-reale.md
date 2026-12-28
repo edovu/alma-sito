@@ -10,7 +10,7 @@ Armatura di **rango C**, con i materiali del [Ludroth Reale](../mostri/036-ludro
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Ludroth Reale | 42 | — | [Instancabile](../abilita/instancabile.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×10 | 1.540 |
 | Cotta Ludroth Reale | 42 | 1 | [Medicina](../abilita/medicina.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×10 | 1.540 |
@@ -25,11 +25,11 @@ Armatura di **rango C**, con i materiali del [Ludroth Reale](../mostri/036-ludro
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Ludroth Reale | 250 | 1 | [Instancabile](../abilita/instancabile.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×18<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×4 | 19.200 |
-| Cotta Ludroth Reale | 250 | 1 | [Medicina](../abilita/medicina.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×18<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×4 | 19.200 |
-| Bracciali Ludroth Reale | 250 | 1 | [Vita su](../abilita/vita-su.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×18<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×4 | 19.200 |
+| Elmo Ludroth Reale | 250 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×18<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×4 | 19.200 |
+| Cotta Ludroth Reale | 250 | 2 | [Medicina](../abilita/medicina.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×18<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×4 | 19.200 |
+| Bracciali Ludroth Reale | 250 | 2 | [Vita su](../abilita/vita-su.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×18<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×4 | 19.200 |
 | Spira Ludroth Reale | 250 | — | [Difesa su](../abilita/difesa-su.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×18<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×4 | 19.200 |
 | Schinieri Ludroth Reale | 250 | — | [Recupero](../abilita/recupero.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×18<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×4 | 19.200 |
 | **Totale** | **1.250** | **3** |  |  |  |
@@ -40,13 +40,13 @@ Armatura di **rango C**, con i materiali del [Ludroth Reale](../mostri/036-ludro
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Ludroth Reale | 392 | 1 | [Instancabile](../abilita/instancabile.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×49<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.310 |
-| Cotta Ludroth Reale | 392 | 1 | [Medicina](../abilita/medicina.md) 2<br>[Incessante](../abilita/incessante.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×49<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.310 |
-| Bracciali Ludroth Reale | 392 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×49<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.310 |
-| Spira Ludroth Reale | 392 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×49<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.310 |
-| Schinieri Ludroth Reale | 392 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Giocoliere](../abilita/giocoliere.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×49<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.310 |
+| Elmo Ludroth Reale | 392 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×49<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.310 |
+| Cotta Ludroth Reale | 392 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Incessante](../abilita/incessante.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×49<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.310 |
+| Bracciali Ludroth Reale | 392 | 2 | [Fortezza](../abilita/fortezza.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×49<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.310 |
+| Spira Ludroth Reale | 392 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×49<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.310 |
+| Schinieri Ludroth Reale | 392 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Giocoliere](../abilita/giocoliere.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×49<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 59.310 |
 | **Totale** | **1.960** | **5** |  |  |  |
 
 </div>
@@ -55,13 +55,13 @@ Armatura di **rango C**, con i materiali del [Ludroth Reale](../mostri/036-ludro
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Ludroth Reale | 521 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×93<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×48<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 98.710 |
-| Cotta Ludroth Reale | 521 | 2 | [Medicina](../abilita/medicina.md) 2<br>[Incessante](../abilita/incessante.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×93<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×48<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 98.710 |
-| Bracciali Ludroth Reale | 521 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×93<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×48<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 98.710 |
-| Spira Ludroth Reale | 521 | 1 | [Difesa su](../abilita/difesa-su.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×93<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×48<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 98.710 |
-| Schinieri Ludroth Reale | 521 | 1 | [Recupero](../abilita/recupero.md) 3<br>[Giocoliere](../abilita/giocoliere.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×93<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×48<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 98.710 |
+| Elmo Ludroth Reale | 521 | 3-2 | [Instancabile](../abilita/instancabile.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×93<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×48<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 98.710 |
+| Cotta Ludroth Reale | 521 | 3-1 | [Medicina](../abilita/medicina.md) 2<br>[Incessante](../abilita/incessante.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×93<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×48<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 98.710 |
+| Bracciali Ludroth Reale | 521 | 3 | [Fortezza](../abilita/fortezza.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×93<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×48<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 98.710 |
+| Spira Ludroth Reale | 521 | 3 | [Difesa su](../abilita/difesa-su.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×93<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×48<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 98.710 |
+| Schinieri Ludroth Reale | 521 | 2 | [Recupero](../abilita/recupero.md) 3<br>[Giocoliere](../abilita/giocoliere.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×93<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×48<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 98.710 |
 | **Totale** | **2.605** | **7** |  |  |  |
 
 </div>
@@ -70,16 +70,18 @@ Armatura di **rango C**, con i materiali del [Ludroth Reale](../mostri/036-ludro
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Ludroth Reale | 674 | 2 | [Instancabile](../abilita/instancabile.md) 2<br>[Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×450<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×270<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.950 |
-| Cotta Ludroth Reale | 674 | 2 | [Furia](../abilita/furia.md) 2<br>[Incessante](../abilita/incessante.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×450<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×270<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.950 |
-| Bracciali Ludroth Reale | 674 | 2 | [Fortezza](../abilita/fortezza.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×450<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×270<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.950 |
-| Spira Ludroth Reale | 674 | 1 | [Fortezza](../abilita/fortezza.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×450<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×270<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.950 |
-| Schinieri Ludroth Reale | 674 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Giocoliere](../abilita/giocoliere.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×450<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×270<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.950 |
+| Elmo Ludroth Reale | 674 | 3-2 | [Instancabile](../abilita/instancabile.md) 2<br>[Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×450<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×270<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.950 |
+| Cotta Ludroth Reale | 674 | 3-2 | [Medicina](../abilita/medicina.md) 3<br>[Incessante](../abilita/incessante.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×450<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×270<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.950 |
+| Bracciali Ludroth Reale | 674 | 3-2 | [Fortezza](../abilita/fortezza.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×450<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×270<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.950 |
+| Spira Ludroth Reale | 674 | 3 | [Fortezza](../abilita/fortezza.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×450<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×270<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.950 |
+| Schinieri Ludroth Reale | 674 | 3-2 | [Recupero](../abilita/recupero.md) 3<br>[Giocoliere](../abilita/giocoliere.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×450<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×270<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.950 |
 | **Totale** | **3.370** | **9** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -91,6 +93,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

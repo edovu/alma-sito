@@ -34,11 +34,10 @@
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Elmo (2) |
 | [Set Blangonga](../armature/set-blangonga.md) | C | Stivali (1 → 2) |
 | [Set Gobul](../armature/set-gobul.md) | C | Torso (2) |
-| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Elmo (2), Cinta (1), Stivali (2) |
+| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Elmo (2), Cinta (1 → 2), Stivali (2) |
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Guanti (2) |
-| [Set Agnaktor](../armature/set-agnaktor.md) | B | Elmo (2), Guanti (1) |
-| [Set Glavenus](../armature/set-glavenus.md) | B | Elmo (2) |
-| [Set Barioth](../armature/set-barioth.md) | B | Elmo (1 → 2) |
+| [Set Agnaktor](../armature/set-agnaktor.md) | B | Elmo (2), Guanti (1 → 2) |
+| [Set Barioth](../armature/set-barioth.md) | B | Elmo (2) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Stivali (2) |
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Torso (1 → 2) |
 | [Set Akantor](../armature/set-akantor.md) | A | Torso (2), Stivali (1 → 2) |
@@ -53,6 +52,7 @@
 | Gemma fusa Oscurità 2 · Colpo doppio 2 | 2 | 1 |  | 0 |
 | Gemma fusa Oscurità 2 · Vita su 2 | 2 | 1 |  | 0 |
 | Gemma fusa Oscurità 2 · Carica su 1 | 2 | 1 |  | 0 |
+| Gemma fusa Oscurità 2 · Giocoliere 1 | 2 | 1 |  | 0 |
 | Gemma Oscurità I | 1 | 120 | Gioiello akito ×3<br>Gore Magala: Scaglia ×28 | 42.600 |
 | Gemma Oscurità II | 2 | 250 | Gioiello lucedisol ×8<br>Shagaru Magala: Mantello ×60<br>Rajang furioso: Pelle ×17 | 385.500 |
 

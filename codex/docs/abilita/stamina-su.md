@@ -38,8 +38,8 @@
 | [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Cinta (1 → 2) |
 | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Torso (2) |
 | [Set Kirin](../armature/set-kirin.md) | C | Cinta (2) |
-| [Set Teostra](../armature/set-teostra.md) | B | Stivali (1 → 2) |
-| [Set Astalos](../armature/set-astalos.md) | B | Elmo (1 → 2) |
+| [Set Teostra](../armature/set-teostra.md) | B | Stivali (1 → 3) |
+| [Set Astalos](../armature/set-astalos.md) | B | Elmo (2) |
 | [Set Barioth](../armature/set-barioth.md) | B | Cinta (1 → 2) |
 | [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Torso (1 → 2) |
 | [Set Zinogre](../armature/set-zinogre.md) | B | Cinta (2) |
@@ -53,7 +53,6 @@
 | [Set Amatsu](../armature/set-amatsu.md) | A | Elmo (1 → 2) |
 | [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Torso (2) |
 | [Set Akantor](../armature/set-akantor.md) | A | Elmo (2) |
-| [Set Lunastra](../armature/set-lunastra.md) | A | Guanti (1 → 2) |
 | [Set Ukanlos](../armature/set-ukanlos.md) | S | Stivali (2) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Cinta (1) |
 | [Set Alatreon](../armature/set-alatreon.md) | S | Torso (2) |
@@ -66,6 +65,7 @@
 |---|---|---|---|---|
 | Gemma fusa Stamina su 2 | 2 | 1 |  | 0 |
 | Gemma fusa Stamina su 2 · Pazienza 1 | 2 | 1 |  | 0 |
+| Gemma fusa Stamina su 3 · Lupo solitario 2 | 3 | 1 |  | 0 |
 | Gemma Stamina su I | 1 | 120 | Gioiello akito ×3<br>Plesioth: Scaglia ×33<br>Plesioth: Pinna ×11 | 128.500 |
 | Gemma Stamina su II | 2 | 250 | Gioiello lapislazuli ×8<br>Kushala Daora ruggine: Piastra ×76<br>Akantor: Mascella ×26 | 1.188.500 |
 | Gemma Stamina su III | 3 | 350 | Gioiello lapislazuli ×10<br>Akantor: Mascella ×242<br>Lunastra: Criniera ×95 | 3.500.000 |

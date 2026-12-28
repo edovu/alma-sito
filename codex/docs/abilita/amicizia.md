@@ -34,8 +34,8 @@
 | [Set Iodrome](../armature/set-iodrome.md) | D | Guanti (1) |
 | [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Cinta (1 → 3) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Elmo (1 → 2) |
-| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Elmo (2) |
-| [Set Lavasioth](../armature/set-lavasioth.md) | C | Torso (1 → 2) |
+| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Elmo (1) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Torso (1 → 3) |
 | [Set Agnaktor](../armature/set-agnaktor.md) | B | Torso (1 → 2) |
 | [Set Teostra](../armature/set-teostra.md) | B | Guanti (1 → 2) |
 | [Set Najarala](../armature/set-najarala.md) | B | Stivali (2) |
@@ -44,6 +44,7 @@
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Stivali (3) |
 | [Set Brachydios](../armature/set-brachydios.md) | A | Cinta (1 → 3) |
 | [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Guanti (1 → 3) |
+| [Set Raviente](../armature/set-raviente.md) | S | Elmo (1), Torso (1), Guanti (1), Cinta (1), Stivali (1) |
 
 ### Gemme
 
@@ -57,6 +58,8 @@
 | Gemma fusa Amicizia 3 · Oscurità 2 | 3 | 1 |  | 0 |
 | Gemma fusa Amicizia 3 · Vita su 2 | 3 | 1 |  | 0 |
 | Gemma fusa Amicizia 3 · Difesa su 2 | 3 | 1 |  | 0 |
+| Gemma fusa Amicizia 3 · Anormalità 1 | 3 | 1 |  | 0 |
+| Gemma fusa Amicizia 3 · Ripresa 1 | 3 | 1 |  | 0 |
 | Gemma Amicizia I | 1 | 60 | Gioiello suiko ×3<br>Qurupeco: Piuma ×17 | 20.200 |
 | Gemma Amicizia II | 2 | 200 | Gioiello scorrisangue ×8<br>Rathian dorata: Ala ×60<br>Deviljho: Zanna ×17 | 833.600 |
 | Gemma Amicizia III | 3 | 300 | Gioiello lapislazuli ×10<br>Rathian dorata: Gemma ×242<br>Deviljho: Gemma ×95 | 2.500.000 |

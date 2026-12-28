@@ -5,7 +5,6 @@ Gemma fusa: [Ripresa](../abilita/ripresa.md) +2, [Colpo fortunato](../abilita/co
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Bracciali Gammoth.
 
 ## A cosa serve
 

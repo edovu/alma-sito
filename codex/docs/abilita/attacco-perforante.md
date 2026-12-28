@@ -30,7 +30,7 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Conga](../armature/set-conga.md) | D | Stivali (1 → 3) |
-| [Set Cephalos](../armature/set-cephalos.md) | D | Torso (1 → 3) |
+| [Set Cephalos](../armature/set-cephalos.md) | D | Torso (1 → 3), Cinta (1) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Guanti (1 → 2) |
 | [Set Congalala](../armature/set-congalala.md) | C | Cinta (1 → 2) |
 | [Set Seltas](../armature/set-seltas.md) | C | Stivali (1 → 2) |
@@ -41,9 +41,8 @@
 | [Set Lavasioth](../armature/set-lavasioth.md) | C | Guanti (1 → 2) |
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Cinta (1 → 3) |
 | [Set Agnaktor](../armature/set-agnaktor.md) | B | Elmo (1 → 2), Guanti (1 → 2) |
-| [Set Astalos](../armature/set-astalos.md) | B | Stivali (1 → 2) |
-| [Set Glavenus](../armature/set-glavenus.md) | B | Elmo (1 → 3) |
-| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Cinta (1 → 2) |
+| [Set Astalos](../armature/set-astalos.md) | B | Stivali (1 → 3) |
+| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Cinta (1 → 3) |
 | [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Cinta (2 → 3) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Stivali (1 → 3) |
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Torso (1 → 2) |
@@ -67,6 +66,8 @@
 | Gemma fusa Attacco perforante 3 · Kickboxer 2 | 3 | 1 |  | 0 |
 | Gemma fusa Attacco perforante 3 · Guardia 2 | 3 | 1 |  | 0 |
 | Gemma fusa Attacco perforante 3 · Stamina su 2 | 3 | 1 |  | 0 |
+| Gemma fusa Attacco perforante 3 · Scherma 2 | 3 | 1 |  | 0 |
+| Gemma fusa Attacco perforante 3 · Difesa su 2 | 3 | 1 |  | 0 |
 | Gemma Attacco perforante I | 1 | 120 | Gioiello akito ×3<br>Monoblos: Guscio ×28 | 55.900 |
 | Gemma Attacco perforante II | 2 | 250 | Gioiello scorrisangue ×8<br>Monoblos bianco: Corno ×60<br>Uragaan: Mento ×17 | 833.600 |
 | Gemma Attacco perforante III | 3 | 350 | Gioiello lapislazuli ×10<br>Monoblos bianco: Gemma ×242<br>Uragaan: Gemma ×95 | 3.500.000 |

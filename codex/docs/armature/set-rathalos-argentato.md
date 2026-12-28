@@ -14,7 +14,7 @@ Armatura di **rango A**, con i materiali del [Rathalos argentato](../mostri/087-
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Rathalos argentato | 90 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×10 | 5.010 |
 | Cotta Rathalos argentato | 90 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×10 | 5.010 |
@@ -29,13 +29,13 @@ Armatura di **rango A**, con i materiali del [Rathalos argentato](../mostri/087-
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathalos argentato | 292 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×18<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×4 | 24.990 |
-| Cotta Rathalos argentato | 292 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×18<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×4 | 24.990 |
-| Bracciali Rathalos argentato | 292 | 1 | [Amicizia](../abilita/amicizia.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×18<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×4 | 24.990 |
-| Spira Rathalos argentato | 292 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×18<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×4 | 24.990 |
-| Schinieri Rathalos argentato | 292 | 1 | [Indebolito](../abilita/indebolito.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×18<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×4 | 24.990 |
+| Elmo Rathalos argentato | 292 | 1-1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×18<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×4 | 24.990 |
+| Cotta Rathalos argentato | 292 | 1-1 | [Lampo](../abilita/lampo.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×18<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×4 | 24.990 |
+| Bracciali Rathalos argentato | 292 | 2 | [Amicizia](../abilita/amicizia.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×18<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×4 | 24.990 |
+| Spira Rathalos argentato | 292 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×18<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×4 | 24.990 |
+| Schinieri Rathalos argentato | 292 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×18<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×4 | 24.990 |
 | **Totale** | **1.460** | **7** |  |  |  |
 
 </div>
@@ -44,13 +44,13 @@ Armatura di **rango A**, con i materiali del [Rathalos argentato](../mostri/087-
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathalos argentato | 422 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×49<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.850 |
-| Cotta Rathalos argentato | 422 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×49<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.850 |
-| Bracciali Rathalos argentato | 422 | 2 | [Amicizia](../abilita/amicizia.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×49<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.850 |
-| Spira Rathalos argentato | 422 | 1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×49<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.850 |
-| Schinieri Rathalos argentato | 422 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Instancabile](../abilita/instancabile.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×49<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.850 |
+| Elmo Rathalos argentato | 422 | 2-1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×49<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.850 |
+| Cotta Rathalos argentato | 422 | 2-2 | [Lampo](../abilita/lampo.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×49<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.850 |
+| Bracciali Rathalos argentato | 422 | 2-1 | [Amicizia](../abilita/amicizia.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×49<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.850 |
+| Spira Rathalos argentato | 422 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×49<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.850 |
+| Schinieri Rathalos argentato | 422 | 2-1 | [Indebolito](../abilita/indebolito.md) 2<br>[Instancabile](../abilita/instancabile.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×49<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.850 |
 | **Totale** | **2.110** | **9** |  |  |  |
 
 </div>
@@ -59,13 +59,13 @@ Armatura di **rango A**, con i materiali del [Rathalos argentato](../mostri/087-
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathalos argentato | 542 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Incessante](../abilita/incessante.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×93<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×48<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.540 |
-| Cotta Rathalos argentato | 542 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×93<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×48<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.540 |
-| Bracciali Rathalos argentato | 542 | 2 | [Amicizia](../abilita/amicizia.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×93<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×48<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.540 |
-| Spira Rathalos argentato | 542 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×93<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×48<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.540 |
-| Schinieri Rathalos argentato | 542 | 2 | [Indebolito](../abilita/indebolito.md) 2<br>[Instancabile](../abilita/instancabile.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×93<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×48<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.540 |
+| Elmo Rathalos argentato | 542 | 3-1 | [Lampo](../abilita/lampo.md) 1<br>[Incessante](../abilita/incessante.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×93<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×48<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.540 |
+| Cotta Rathalos argentato | 542 | 2-2-1 | [Lampo](../abilita/lampo.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×93<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×48<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.540 |
+| Bracciali Rathalos argentato | 542 | 3-1 | [Amicizia](../abilita/amicizia.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×93<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×48<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.540 |
+| Spira Rathalos argentato | 542 | 3-1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Vita su](../abilita/vita-su.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×93<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×48<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.540 |
+| Schinieri Rathalos argentato | 542 | 3-1 | [Indebolito](../abilita/indebolito.md) 2<br>[Instancabile](../abilita/instancabile.md) 1<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×93<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×48<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.540 |
 | **Totale** | **2.710** | **11** |  |  |  |
 
 </div>
@@ -74,16 +74,18 @@ Armatura di **rango A**, con i materiali del [Rathalos argentato](../mostri/087-
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathalos argentato | 683 | 3 | [Incessante](../abilita/incessante.md) 3<br>[Lampo](../abilita/lampo.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×450<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×270<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.140 |
-| Cotta Rathalos argentato | 683 | 3 | [Punto debole](../abilita/punto-debole.md) 3<br>[Lampo](../abilita/lampo.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×450<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×270<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.140 |
-| Bracciali Rathalos argentato | 683 | 3 | [Amicizia](../abilita/amicizia.md) 3<br>[Difesa su](../abilita/difesa-su.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×450<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×270<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.140 |
-| Spira Rathalos argentato | 683 | 2 | [Furia](../abilita/furia.md) 3<br>[Vita su](../abilita/vita-su.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×450<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×270<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.140 |
-| Schinieri Rathalos argentato | 683 | 2 | [Instancabile](../abilita/instancabile.md) 3<br>[Indebolito](../abilita/indebolito.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×450<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×270<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.140 |
+| Elmo Rathalos argentato | 683 | 3-2-1 | [Incessante](../abilita/incessante.md) 3<br>[Lampo](../abilita/lampo.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×450<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×270<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.140 |
+| Cotta Rathalos argentato | 683 | 3-2-1 | [Punto debole](../abilita/punto-debole.md) 3<br>[Lampo](../abilita/lampo.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×450<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×270<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.140 |
+| Bracciali Rathalos argentato | 683 | 3-2-1 | [Amicizia](../abilita/amicizia.md) 3<br>[Difesa su](../abilita/difesa-su.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×450<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×270<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.140 |
+| Spira Rathalos argentato | 683 | 3-2 | [Furia](../abilita/furia.md) 3<br>[Vita su](../abilita/vita-su.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×450<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×270<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.140 |
+| Schinieri Rathalos argentato | 683 | 3-2 | [Instancabile](../abilita/instancabile.md) 3<br>[Indebolito](../abilita/indebolito.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×450<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×270<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.140 |
 | **Totale** | **3.415** | **13** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -95,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

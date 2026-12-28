@@ -5,7 +5,7 @@ Gemma fusa: [Furia](../abilita/furia.md) +2, [Difesa su](../abilita/difesa-su.md
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Bracciali Malfestio, Bracciali Seltas Regina.
+- Pezzi che danno questa gemma: Bracciali Seltas Regina.
 
 ## A cosa serve
 

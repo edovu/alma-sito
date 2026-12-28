@@ -5,7 +5,7 @@ Gemma fusa: [Attacco su](../abilita/attacco-su.md) +3.
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Cotta Bullfango, Cotta Giadrome, Cotta Hornetaur, Spira Velocidrome.
+- Pezzi che danno questa gemma: Cotta Giadrome, Cotta Hornetaur, Spira Velocidrome.
 
 ## A cosa serve
 

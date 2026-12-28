@@ -1,6 +1,10 @@
 # Set Nakarkos
 
-Armatura di **rango S**, con i materiali del [Nakarkos](../mostri/096-nakarkos.md) (grado 96), 5 pezzi.
+Armatura di **rango S**, con i materiali del [Nakarkos](../mostri/096-nakarkos.md) (grado 96), 5 pezzi. Essenza: [Essenza del Nakarkos](../abilita/essenza-del-nakarkos.md).
+
+!!! abstract "Essenza del Nakarkos"
+    - **Livello 1** (2 pezzi): le armi del ramo Drago fanno ×1,05 di attacco
+    - **Livello 2** (3 o più pezzi): le armi del ramo Drago fanno ×1,1 di attacco
 
 ## Pezzi
 
@@ -10,7 +14,7 @@ Armatura di **rango S**, con i materiali del [Nakarkos](../mostri/096-nakarkos.m
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Nakarkos | 98 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×10 | 5.720 |
 | Cotta Nakarkos | 98 | 1 | [Conversione critica](../abilita/conversione-critica.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×10 | 5.720 |
@@ -25,13 +29,13 @@ Armatura di **rango S**, con i materiali del [Nakarkos](../mostri/096-nakarkos.m
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Nakarkos | 298 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×18<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×4 | 26.060 |
-| Cotta Nakarkos | 298 | 1 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Stamina su](../abilita/stamina-su.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×18<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×4 | 26.060 |
-| Bracciali Nakarkos | 298 | 1 | [Indebolito](../abilita/indebolito.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×18<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×4 | 26.060 |
-| Spira Nakarkos | 298 | 1 | [Oscurità](../abilita/oscurita.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×18<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×4 | 26.060 |
-| Schinieri Nakarkos | 298 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×18<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×4 | 26.060 |
+| Elmo Nakarkos | 298 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×18<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×4 | 26.060 |
+| Cotta Nakarkos | 298 | 2 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Stamina su](../abilita/stamina-su.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×18<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×4 | 26.060 |
+| Bracciali Nakarkos | 298 | 2 | [Indebolito](../abilita/indebolito.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×18<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×4 | 26.060 |
+| Spira Nakarkos | 298 | 2 | [Oscurità](../abilita/oscurita.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×18<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×4 | 26.060 |
+| Schinieri Nakarkos | 298 | 1-1 | [Attacco su](../abilita/attacco-su.md) 2 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×18<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×4 | 26.060 |
 | **Totale** | **1.490** | **6** |  |  |  |
 
 </div>
@@ -40,13 +44,13 @@ Armatura di **rango S**, con i materiali del [Nakarkos](../mostri/096-nakarkos.m
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Nakarkos | 427 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Evasione](../abilita/evasione.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×49<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.580 |
-| Cotta Nakarkos | 427 | 3 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Scherma](../abilita/scherma.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×49<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.580 |
-| Bracciali Nakarkos | 427 | 2 | [Indebolito](../abilita/indebolito.md) 2 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×49<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.580 |
-| Spira Nakarkos | 427 | 2 | [Oscurità](../abilita/oscurita.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×49<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.580 |
-| Schinieri Nakarkos | 427 | 2 | [Furia](../abilita/furia.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×49<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.580 |
+| Elmo Nakarkos | 427 | 2-1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Evasione](../abilita/evasione.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×49<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.580 |
+| Cotta Nakarkos | 427 | 2-1-1 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Scherma](../abilita/scherma.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×49<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.580 |
+| Bracciali Nakarkos | 427 | 2-1 | [Indebolito](../abilita/indebolito.md) 2 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×49<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.580 |
+| Spira Nakarkos | 427 | 2-2 | [Oscurità](../abilita/oscurita.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×49<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.580 |
+| Schinieri Nakarkos | 427 | 2-1 | [Furia](../abilita/furia.md) 1<br>[Vita su](../abilita/vita-su.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×49<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 70.580 |
 | **Totale** | **2.135** | **11** |  |  |  |
 
 </div>
@@ -55,13 +59,13 @@ Armatura di **rango S**, con i materiali del [Nakarkos](../mostri/096-nakarkos.m
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Nakarkos | 546 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Evasione](../abilita/evasione.md) 2 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×93<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×48<br>[Nakarkos: Gemma](../oggetti/nakarkos-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.480 |
-| Cotta Nakarkos | 546 | 3 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Scherma](../abilita/scherma.md) 2 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×93<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×48<br>[Nakarkos: Gemma](../oggetti/nakarkos-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.480 |
-| Bracciali Nakarkos | 546 | 3 | [Indebolito](../abilita/indebolito.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×93<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×48<br>[Nakarkos: Gemma](../oggetti/nakarkos-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.480 |
-| Spira Nakarkos | 546 | 2 | [Oscurità](../abilita/oscurita.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×93<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×48<br>[Nakarkos: Gemma](../oggetti/nakarkos-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.480 |
-| Schinieri Nakarkos | 546 | 2 | [Furia](../abilita/furia.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×93<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×48<br>[Nakarkos: Gemma](../oggetti/nakarkos-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.480 |
+| Elmo Nakarkos | 546 | 2-2-1 | [Lampo](../abilita/lampo.md) 1<br>[Evasione](../abilita/evasione.md) 2 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×93<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×48<br>[Nakarkos: Gemma](../oggetti/nakarkos-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.480 |
+| Cotta Nakarkos | 546 | 2-2-1 | [Conversione critica](../abilita/conversione-critica.md) 1<br>[Scherma](../abilita/scherma.md) 2 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×93<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×48<br>[Nakarkos: Gemma](../oggetti/nakarkos-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.480 |
+| Bracciali Nakarkos | 546 | 2-2-1 | [Indebolito](../abilita/indebolito.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×93<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×48<br>[Nakarkos: Gemma](../oggetti/nakarkos-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.480 |
+| Spira Nakarkos | 546 | 3-1 | [Oscurità](../abilita/oscurita.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×93<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×48<br>[Nakarkos: Gemma](../oggetti/nakarkos-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.480 |
+| Schinieri Nakarkos | 546 | 3-1 | [Furia](../abilita/furia.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×93<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×48<br>[Nakarkos: Gemma](../oggetti/nakarkos-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 111.480 |
 | **Totale** | **2.730** | **13** |  |  |  |
 
 </div>
@@ -70,16 +74,18 @@ Armatura di **rango S**, con i materiali del [Nakarkos](../mostri/096-nakarkos.m
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Nakarkos | 684 | 3 | [Evasione](../abilita/evasione.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×450<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×270<br>[Nakarkos: Gemma](../oggetti/nakarkos-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 231.490 |
-| Cotta Nakarkos | 684 | 3 | [Scherma](../abilita/scherma.md) 3<br>[Conversione critica](../abilita/conversione-critica.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×450<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×270<br>[Nakarkos: Gemma](../oggetti/nakarkos-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 231.490 |
-| Bracciali Nakarkos | 684 | 3 | [Colpo doppio](../abilita/colpo-doppio.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×450<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×270<br>[Nakarkos: Gemma](../oggetti/nakarkos-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 231.490 |
-| Spira Nakarkos | 684 | 3 | [Instancabile](../abilita/instancabile.md) 3<br>[Oscurità](../abilita/oscurita.md) 2 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×450<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×270<br>[Nakarkos: Gemma](../oggetti/nakarkos-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 231.490 |
-| Schinieri Nakarkos | 684 | 3 | [Furia](../abilita/furia.md) 3<br>[Vita su](../abilita/vita-su.md) 2 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×450<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×270<br>[Nakarkos: Gemma](../oggetti/nakarkos-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 231.490 |
+| Elmo Nakarkos | 684 | 3-2-1 | [Evasione](../abilita/evasione.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×450<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×270<br>[Nakarkos: Gemma](../oggetti/nakarkos-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 231.490 |
+| Cotta Nakarkos | 684 | 3-3-1 | [Scherma](../abilita/scherma.md) 3<br>[Conversione critica](../abilita/conversione-critica.md) 1 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×450<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×270<br>[Nakarkos: Gemma](../oggetti/nakarkos-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 231.490 |
+| Bracciali Nakarkos | 684 | 3-2-1 | [Colpo doppio](../abilita/colpo-doppio.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×450<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×270<br>[Nakarkos: Gemma](../oggetti/nakarkos-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 231.490 |
+| Spira Nakarkos | 684 | 3-2-1 | [Instancabile](../abilita/instancabile.md) 3<br>[Oscurità](../abilita/oscurita.md) 2 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×450<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×270<br>[Nakarkos: Gemma](../oggetti/nakarkos-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 231.490 |
+| Schinieri Nakarkos | 684 | 3-2-1 | [Furia](../abilita/furia.md) 3<br>[Vita su](../abilita/vita-su.md) 2 | [Nakarkos: Osso](../oggetti/nakarkos-osso.md) ×450<br>[Nakarkos: Nucleo](../oggetti/nakarkos-nucleo.md) ×270<br>[Nakarkos: Gemma](../oggetti/nakarkos-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 231.490 |
 | **Totale** | **3.420** | **15** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -91,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

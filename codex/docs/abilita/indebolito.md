@@ -30,11 +30,10 @@
 |---|---|---|
 | [Set Giadrome](../armature/set-giadrome.md) | D | Guanti (1 → 2) |
 | [Set Insetto Tuono](../armature/set-insetto-tuono.md) | D | Cinta (1 → 2) |
-| [Set Velocidrome](../armature/set-velocidrome.md) | D | Elmo (1) |
+| [Set Velocidrome](../armature/set-velocidrome.md) | D | Elmo (1), Stivali (1) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Guanti (2) |
 | [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Stivali (1 → 2) |
 | [Set Seltas](../armature/set-seltas.md) | C | Cinta (1 → 2) |
-| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Elmo (2) |
 | [Set Nerscylla](../armature/set-nerscylla.md) | C | Stivali (1 → 2) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Torso (1 → 2) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Torso (2) |
@@ -43,10 +42,9 @@
 | [Set Kirin](../armature/set-kirin.md) | C | Elmo (1 → 2) |
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Guanti (1 → 2) |
 | [Set Nargacuga](../armature/set-nargacuga.md) | B | Guanti (2) |
-| [Set Agnaktor](../armature/set-agnaktor.md) | B | Guanti (2) |
 | [Set Astalos](../armature/set-astalos.md) | B | Elmo (1 → 2) |
 | [Set Glavenus](../armature/set-glavenus.md) | B | Torso (1 → 2) |
-| [Set Barioth](../armature/set-barioth.md) | B | Elmo (1 → 2) |
+| [Set Barioth](../armature/set-barioth.md) | B | Elmo (1) |
 | [Set Zinogre](../armature/set-zinogre.md) | B | Elmo (1 → 2) |
 | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Elmo (2) |
 | [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Cinta (1 → 2) |
@@ -75,6 +73,9 @@
 | Gemma fusa Indebolito 2 · Giocoliere 1 | 2 | 1 |  | 0 |
 | Gemma fusa Indebolito 2 | 2 | 1 |  | 0 |
 | Gemma fusa Indebolito 2 · Oscurità 1 | 2 | 1 |  | 0 |
+| Gemma fusa Indebolito 2 · Spirito di gruppo 2 | 2 | 1 |  | 0 |
+| Gemma fusa Indebolito 2 · Anormalità 2 | 2 | 1 |  | 0 |
+| Gemma fusa Indebolito 2 · Stamina su 2 · Versatile 1 | 2 | 1 |  | 0 |
 | Gemma Indebolito I | 1 | 120 | Gioiello akito ×3<br>Seltas Regina: Carapace ×28 | 55.900 |
 | Gemma Indebolito II | 2 | 250 | Gioiello scorrisangue ×8<br>Gore Magala: Corno ×60<br>Seregios: Scaglia ×17 | 833.600 |
 

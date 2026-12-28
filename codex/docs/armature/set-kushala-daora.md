@@ -14,7 +14,7 @@ Armatura di **rango C**, con i materiali del [Kushala Daora](../mostri/033-kusha
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Kushala Daora | 39 | — | [Spartito della stamina](../abilita/spartito-della-stamina.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×10 | 1.380 |
 | Cotta Kushala Daora | 39 | 1 | [Difesa su](../abilita/difesa-su.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×10 | 1.380 |
@@ -29,11 +29,11 @@ Armatura di **rango C**, con i materiali del [Kushala Daora](../mostri/033-kusha
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Kushala Daora | 247 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Spartito della stamina](../abilita/spartito-della-stamina.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×18<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×4 | 18.870 |
-| Cotta Kushala Daora | 247 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×18<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×4 | 18.870 |
-| Bracciali Kushala Daora | 247 | 1 | [Evasione](../abilita/evasione.md) 2 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×18<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×4 | 18.870 |
+| Cotta Kushala Daora | 247 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×18<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×4 | 18.870 |
+| Bracciali Kushala Daora | 247 | 2 | [Evasione](../abilita/evasione.md) 2 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×18<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×4 | 18.870 |
 | Spira Kushala Daora | 247 | — | [Guardia](../abilita/guardia.md) 2 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×18<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×4 | 18.870 |
 | Schinieri Kushala Daora | 247 | — | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×18<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×4 | 18.870 |
 | **Totale** | **1.235** | **3** |  |  |  |
@@ -44,13 +44,13 @@ Armatura di **rango C**, con i materiali del [Kushala Daora](../mostri/033-kusha
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Kushala Daora | 391 | 1 | [Recupero](../abilita/recupero.md) 2<br>[Spartito della stamina](../abilita/spartito-della-stamina.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×49<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.760 |
-| Cotta Kushala Daora | 391 | 1 | [Fortezza](../abilita/fortezza.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×49<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.760 |
-| Bracciali Kushala Daora | 391 | 1 | [Evasione](../abilita/evasione.md) 2<br>[Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×49<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.760 |
-| Spira Kushala Daora | 391 | 1 | [Guardia](../abilita/guardia.md) 2 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×49<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.760 |
-| Schinieri Kushala Daora | 391 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×49<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.760 |
+| Elmo Kushala Daora | 391 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Spartito della stamina](../abilita/spartito-della-stamina.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×49<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.760 |
+| Cotta Kushala Daora | 391 | 2 | [Sopravvivenza](../abilita/sopravvivenza.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×49<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.760 |
+| Bracciali Kushala Daora | 391 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×49<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.760 |
+| Spira Kushala Daora | 391 | 2 | [Guardia](../abilita/guardia.md) 2 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×49<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.760 |
+| Schinieri Kushala Daora | 391 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×49<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.760 |
 | **Totale** | **1.955** | **5** |  |  |  |
 
 </div>
@@ -59,13 +59,13 @@ Armatura di **rango C**, con i materiali del [Kushala Daora](../mostri/033-kusha
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Kushala Daora | 520 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Spartito della stamina](../abilita/spartito-della-stamina.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×93<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×48<br>[Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 98.080 |
-| Cotta Kushala Daora | 520 | 2 | [Fortezza](../abilita/fortezza.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×93<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×48<br>[Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 98.080 |
-| Bracciali Kushala Daora | 520 | 1 | [Evasione](../abilita/evasione.md) 3<br>[Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×93<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×48<br>[Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 98.080 |
-| Spira Kushala Daora | 520 | 1 | [Guardia](../abilita/guardia.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×93<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×48<br>[Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 98.080 |
-| Schinieri Kushala Daora | 520 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×93<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×48<br>[Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 98.080 |
+| Elmo Kushala Daora | 520 | 3-1 | [Recupero](../abilita/recupero.md) 2<br>[Spartito della stamina](../abilita/spartito-della-stamina.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×93<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×48<br>[Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 98.080 |
+| Cotta Kushala Daora | 520 | 3-2 | [Sopravvivenza](../abilita/sopravvivenza.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×93<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×48<br>[Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 98.080 |
+| Bracciali Kushala Daora | 520 | 2 | [Evasione](../abilita/evasione.md) 3<br>[Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×93<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×48<br>[Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 98.080 |
+| Spira Kushala Daora | 520 | 3 | [Guardia](../abilita/guardia.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×93<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×48<br>[Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 98.080 |
+| Schinieri Kushala Daora | 520 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×93<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×48<br>[Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 98.080 |
 | **Totale** | **2.600** | **7** |  |  |  |
 
 </div>
@@ -74,16 +74,18 @@ Armatura di **rango C**, con i materiali del [Kushala Daora](../mostri/033-kusha
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Kushala Daora | 673 | 2 | [Fortezza](../abilita/fortezza.md) 2<br>[Spartito della stamina](../abilita/spartito-della-stamina.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×450<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×270<br>[Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.180 |
-| Cotta Kushala Daora | 673 | 2 | [Fortezza](../abilita/fortezza.md) 2<br>[Evasione potente](../abilita/evasione-potente.md) 2 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×450<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×270<br>[Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.180 |
-| Bracciali Kushala Daora | 673 | 2 | [Evasione](../abilita/evasione.md) 2<br>[Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×450<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×270<br>[Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.180 |
-| Spira Kushala Daora | 673 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×450<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×270<br>[Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.180 |
-| Schinieri Kushala Daora | 673 | 2 | [Furia](../abilita/furia.md) 2<br>[Opportunista](../abilita/opportunista.md) 2 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×450<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×270<br>[Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.180 |
+| Elmo Kushala Daora | 673 | 3-2 | [Recupero](../abilita/recupero.md) 3<br>[Spartito della stamina](../abilita/spartito-della-stamina.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×450<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×270<br>[Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.180 |
+| Cotta Kushala Daora | 673 | 3-2 | [Sopravvivenza](../abilita/sopravvivenza.md) 2<br>[Evasione potente](../abilita/evasione-potente.md) 2 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×450<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×270<br>[Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.180 |
+| Bracciali Kushala Daora | 673 | 3-3 | [Evasione](../abilita/evasione.md) 2<br>[Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×450<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×270<br>[Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.180 |
+| Spira Kushala Daora | 673 | 3 | [Guardia](../abilita/guardia.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 2 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×450<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×270<br>[Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.180 |
+| Schinieri Kushala Daora | 673 | 3-2 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Furia](../abilita/furia.md) 1 | [Kushala Daora: Scaglia](../oggetti/kushala-daora-scaglia.md) ×450<br>[Kushala Daora: Membrana](../oggetti/kushala-daora-membrana.md) ×270<br>[Kushala Daora: Gemma](../oggetti/kushala-daora-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.180 |
 | **Totale** | **3.365** | **9** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -95,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

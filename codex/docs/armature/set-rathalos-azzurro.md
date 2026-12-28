@@ -13,7 +13,7 @@ Armatura di **rango B**, con i materiali del [Rathalos azzurro](../mostri/069-ra
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Rathalos azzurro | 74 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×10 | 3.670 |
 | Cotta Rathalos azzurro | 74 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×10 | 3.670 |
@@ -28,13 +28,13 @@ Armatura di **rango B**, con i materiali del [Rathalos azzurro](../mostri/069-ra
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathalos azzurro | 277 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×18<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×4 | 22.900 |
-| Cotta Rathalos azzurro | 277 | 1 | [Punto debole](../abilita/punto-debole.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×18<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×4 | 22.900 |
-| Bracciali Rathalos azzurro | 277 | 1 | [Scherma](../abilita/scherma.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×18<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×4 | 22.900 |
-| Spira Rathalos azzurro | 277 | 1 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×18<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×4 | 22.900 |
-| Schinieri Rathalos azzurro | 277 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×18<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×4 | 22.900 |
+| Elmo Rathalos azzurro | 277 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×18<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×4 | 22.900 |
+| Cotta Rathalos azzurro | 277 | 2 | [Punto debole](../abilita/punto-debole.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×18<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×4 | 22.900 |
+| Bracciali Rathalos azzurro | 277 | 2 | [Scherma](../abilita/scherma.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×18<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×4 | 22.900 |
+| Spira Rathalos azzurro | 277 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×18<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×4 | 22.900 |
+| Schinieri Rathalos azzurro | 277 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×18<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×4 | 22.900 |
 | **Totale** | **1.385** | **5** |  |  |  |
 
 </div>
@@ -43,13 +43,13 @@ Armatura di **rango B**, con i materiali del [Rathalos azzurro](../mostri/069-ra
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathalos azzurro | 413 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×49<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.440 |
-| Cotta Rathalos azzurro | 413 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×49<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.440 |
-| Bracciali Rathalos azzurro | 413 | 1 | [Scherma](../abilita/scherma.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×49<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.440 |
-| Spira Rathalos azzurro | 413 | 1 | [Lampo](../abilita/lampo.md) 1 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×49<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.440 |
-| Schinieri Rathalos azzurro | 413 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×49<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.440 |
+| Elmo Rathalos azzurro | 413 | 2-1 | [Attacco su](../abilita/attacco-su.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×49<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.440 |
+| Cotta Rathalos azzurro | 413 | 2-1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×49<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.440 |
+| Bracciali Rathalos azzurro | 413 | 2 | [Scherma](../abilita/scherma.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×49<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.440 |
+| Spira Rathalos azzurro | 413 | 2 | [Lampo](../abilita/lampo.md) 1 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×49<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.440 |
+| Schinieri Rathalos azzurro | 413 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×49<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.440 |
 | **Totale** | **2.065** | **7** |  |  |  |
 
 </div>
@@ -58,13 +58,13 @@ Armatura di **rango B**, con i materiali del [Rathalos azzurro](../mostri/069-ra
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathalos azzurro | 534 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×93<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×48<br>[Rathalos azzurro: Gemma](../oggetti/rathalos-azzurro-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.680 |
-| Cotta Rathalos azzurro | 534 | 2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×93<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×48<br>[Rathalos azzurro: Gemma](../oggetti/rathalos-azzurro-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.680 |
-| Bracciali Rathalos azzurro | 534 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×93<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×48<br>[Rathalos azzurro: Gemma](../oggetti/rathalos-azzurro-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.680 |
-| Spira Rathalos azzurro | 534 | 1 | [Lampo](../abilita/lampo.md) 1 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×93<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×48<br>[Rathalos azzurro: Gemma](../oggetti/rathalos-azzurro-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.680 |
-| Schinieri Rathalos azzurro | 534 | 2 | [Lampo](../abilita/lampo.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×93<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×48<br>[Rathalos azzurro: Gemma](../oggetti/rathalos-azzurro-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.680 |
+| Elmo Rathalos azzurro | 534 | 3-2 | [Attacco su](../abilita/attacco-su.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×93<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×48<br>[Rathalos azzurro: Gemma](../oggetti/rathalos-azzurro-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.680 |
+| Cotta Rathalos azzurro | 534 | 3-1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Tenacia](../abilita/tenacia.md) 1 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×93<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×48<br>[Rathalos azzurro: Gemma](../oggetti/rathalos-azzurro-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.680 |
+| Bracciali Rathalos azzurro | 534 | 3-1 | [Scherma](../abilita/scherma.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×93<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×48<br>[Rathalos azzurro: Gemma](../oggetti/rathalos-azzurro-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.680 |
+| Spira Rathalos azzurro | 534 | 3 | [Lampo](../abilita/lampo.md) 1 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×93<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×48<br>[Rathalos azzurro: Gemma](../oggetti/rathalos-azzurro-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.680 |
+| Schinieri Rathalos azzurro | 534 | 3-1 | [Lampo](../abilita/lampo.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×93<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×48<br>[Rathalos azzurro: Gemma](../oggetti/rathalos-azzurro-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.680 |
 | **Totale** | **2.670** | **9** |  |  |  |
 
 </div>
@@ -73,16 +73,18 @@ Armatura di **rango B**, con i materiali del [Rathalos azzurro](../mostri/069-ra
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Rathalos azzurro | 680 | 2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×450<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×270<br>[Rathalos azzurro: Gemma](../oggetti/rathalos-azzurro-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 224.460 |
-| Cotta Rathalos azzurro | 680 | 3 | [Punto debole](../abilita/punto-debole.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×450<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×270<br>[Rathalos azzurro: Gemma](../oggetti/rathalos-azzurro-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 224.460 |
-| Bracciali Rathalos azzurro | 680 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Scherma](../abilita/scherma.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×450<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×270<br>[Rathalos azzurro: Gemma](../oggetti/rathalos-azzurro-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 224.460 |
-| Spira Rathalos azzurro | 680 | 2 | [Incessante](../abilita/incessante.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×450<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×270<br>[Rathalos azzurro: Gemma](../oggetti/rathalos-azzurro-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 224.460 |
-| Schinieri Rathalos azzurro | 680 | 2 | [Instancabile](../abilita/instancabile.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×450<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×270<br>[Rathalos azzurro: Gemma](../oggetti/rathalos-azzurro-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 224.460 |
+| Elmo Rathalos azzurro | 680 | 3-2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×450<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×270<br>[Rathalos azzurro: Gemma](../oggetti/rathalos-azzurro-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 224.460 |
+| Cotta Rathalos azzurro | 680 | 3-3-1 | [Punto debole](../abilita/punto-debole.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×450<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×270<br>[Rathalos azzurro: Gemma](../oggetti/rathalos-azzurro-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 224.460 |
+| Bracciali Rathalos azzurro | 680 | 3-2 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Scherma](../abilita/scherma.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×450<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×270<br>[Rathalos azzurro: Gemma](../oggetti/rathalos-azzurro-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 224.460 |
+| Spira Rathalos azzurro | 680 | 3-2 | [Incessante](../abilita/incessante.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×450<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×270<br>[Rathalos azzurro: Gemma](../oggetti/rathalos-azzurro-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 224.460 |
+| Schinieri Rathalos azzurro | 680 | 3-2 | [Instancabile](../abilita/instancabile.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Rathalos azzurro: Scaglia](../oggetti/rathalos-azzurro-scaglia.md) ×450<br>[Rathalos azzurro: Corazza](../oggetti/rathalos-azzurro-corazza.md) ×270<br>[Rathalos azzurro: Gemma](../oggetti/rathalos-azzurro-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 224.460 |
 | **Totale** | **3.400** | **11** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -94,6 +96,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

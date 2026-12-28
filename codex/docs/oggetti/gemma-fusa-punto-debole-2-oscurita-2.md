@@ -5,7 +5,7 @@ Gemma fusa: [Punto debole](../abilita/punto-debole.md) +2, [Oscurità](../abilit
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Bracciali Daimyo Hermitaur prugna, Schinieri Seltas.
+- Pezzi che danno questa gemma: Bracciali Daimyo Hermitaur prugna, Elmo Agnaktor, Schinieri Seltas, Spira Seltas Regina.
 
 ## A cosa serve
 

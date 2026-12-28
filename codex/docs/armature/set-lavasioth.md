@@ -10,13 +10,13 @@ Armatura di **rango C**, con i materiali del [Lavasioth](../mostri/048-lavasioth
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Lavasioth | 54 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×10 | 2.260 |
 | Cotta Lavasioth | 54 | 1 | [Amicizia](../abilita/amicizia.md) 1 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×10 | 2.260 |
 | Bracciali Lavasioth | 54 | — | [Attacco perforante](../abilita/attacco-perforante.md) 1 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×10 | 2.260 |
 | Spira Lavasioth | 54 | — | [Evasione potente](../abilita/evasione-potente.md) 1 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×10 | 2.260 |
-| Schinieri Lavasioth | 54 | — | [Difesa su](../abilita/difesa-su.md) 1 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×10 | 2.260 |
+| Schinieri Lavasioth | 54 | — | [Esperto di micce](../abilita/esperto-di-micce.md) 1 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×10 | 2.260 |
 | **Totale** | **270** | **1** |  |  |  |
 
 </div>
@@ -25,13 +25,13 @@ Armatura di **rango C**, con i materiali del [Lavasioth](../mostri/048-lavasioth
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Lavasioth | 260 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×18<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×4 | 20.530 |
-| Cotta Lavasioth | 260 | 1 | [Amicizia](../abilita/amicizia.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×18<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×4 | 20.530 |
-| Bracciali Lavasioth | 260 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×18<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×4 | 20.530 |
+| Elmo Lavasioth | 260 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×18<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×4 | 20.530 |
+| Cotta Lavasioth | 260 | 2 | [Amicizia](../abilita/amicizia.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×18<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×4 | 20.530 |
+| Bracciali Lavasioth | 260 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×18<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×4 | 20.530 |
 | Spira Lavasioth | 260 | — | [Evasione potente](../abilita/evasione-potente.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×18<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×4 | 20.530 |
-| Schinieri Lavasioth | 260 | — | [Difesa su](../abilita/difesa-su.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×18<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×4 | 20.530 |
+| Schinieri Lavasioth | 260 | — | [Esperto di micce](../abilita/esperto-di-micce.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×18<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×4 | 20.530 |
 | **Totale** | **1.300** | **3** |  |  |  |
 
 </div>
@@ -40,13 +40,13 @@ Armatura di **rango C**, con i materiali del [Lavasioth](../mostri/048-lavasioth
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Lavasioth | 400 | 1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×49<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.520 |
-| Cotta Lavasioth | 400 | 1 | [Amicizia](../abilita/amicizia.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×49<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.520 |
-| Bracciali Lavasioth | 400 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×49<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.520 |
-| Spira Lavasioth | 400 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×49<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.520 |
-| Schinieri Lavasioth | 400 | 1 | [Difesa su](../abilita/difesa-su.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×49<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.520 |
+| Elmo Lavasioth | 400 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×49<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.520 |
+| Cotta Lavasioth | 400 | 2 | [Amicizia](../abilita/amicizia.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×49<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.520 |
+| Bracciali Lavasioth | 400 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×49<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.520 |
+| Spira Lavasioth | 400 | 2 | [Evasione potente](../abilita/evasione-potente.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×49<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.520 |
+| Schinieri Lavasioth | 400 | 2 | [Esperto di micce](../abilita/esperto-di-micce.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×49<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.520 |
 | **Totale** | **2.000** | **5** |  |  |  |
 
 </div>
@@ -55,13 +55,13 @@ Armatura di **rango C**, con i materiali del [Lavasioth](../mostri/048-lavasioth
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Lavasioth | 526 | 2 | [Lampo](../abilita/lampo.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×93<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×48<br>[Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.230 |
-| Cotta Lavasioth | 526 | 2 | [Amicizia](../abilita/amicizia.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×93<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×48<br>[Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.230 |
-| Bracciali Lavasioth | 526 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×93<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×48<br>[Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.230 |
-| Spira Lavasioth | 526 | 1 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×93<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×48<br>[Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.230 |
-| Schinieri Lavasioth | 526 | 1 | [Difesa su](../abilita/difesa-su.md) 3 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×93<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×48<br>[Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.230 |
+| Elmo Lavasioth | 526 | 3-1 | [Lampo](../abilita/lampo.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 1 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×93<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×48<br>[Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.230 |
+| Cotta Lavasioth | 526 | 3-2 | [Amicizia](../abilita/amicizia.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×93<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×48<br>[Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.230 |
+| Bracciali Lavasioth | 526 | 3 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×93<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×48<br>[Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.230 |
+| Spira Lavasioth | 526 | 3 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×93<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×48<br>[Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.230 |
+| Schinieri Lavasioth | 526 | 3 | [Esperto di micce](../abilita/esperto-di-micce.md) 3 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×93<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×48<br>[Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 101.230 |
 | **Totale** | **2.630** | **7** |  |  |  |
 
 </div>
@@ -70,16 +70,18 @@ Armatura di **rango C**, con i materiali del [Lavasioth](../mostri/048-lavasioth
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Lavasioth | 676 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×450<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×270<br>[Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 219.040 |
-| Cotta Lavasioth | 676 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Lampo](../abilita/lampo.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×450<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×270<br>[Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 219.040 |
-| Bracciali Lavasioth | 676 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Evasione](../abilita/evasione.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×450<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×270<br>[Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 219.040 |
-| Spira Lavasioth | 676 | 1 | [Lampo](../abilita/lampo.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×450<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×270<br>[Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 219.040 |
-| Schinieri Lavasioth | 676 | 2 | [Fortezza](../abilita/fortezza.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×450<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×270<br>[Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 219.040 |
+| Elmo Lavasioth | 676 | 3-2 | [Lampo](../abilita/lampo.md) 2<br>[Lupo solitario](../abilita/lupo-solitario.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×450<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×270<br>[Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 219.040 |
+| Cotta Lavasioth | 676 | 3-2 | [Amicizia](../abilita/amicizia.md) 3<br>[Ripresa](../abilita/ripresa.md) 1 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×450<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×270<br>[Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 219.040 |
+| Bracciali Lavasioth | 676 | 3-2 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Evasione](../abilita/evasione.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×450<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×270<br>[Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 219.040 |
+| Spira Lavasioth | 676 | 3 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×450<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×270<br>[Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 219.040 |
+| Schinieri Lavasioth | 676 | 3-2 | [Fortezza](../abilita/fortezza.md) 2<br>[Esperto di micce](../abilita/esperto-di-micce.md) 2 | [Lavasioth: Scaglia](../oggetti/lavasioth-scaglia.md) ×450<br>[Lavasioth: Corazza](../oggetti/lavasioth-corazza.md) ×270<br>[Lavasioth: Gemma](../oggetti/lavasioth-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 219.040 |
 | **Totale** | **3.380** | **9** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -91,6 +93,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

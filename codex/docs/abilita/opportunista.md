@@ -39,23 +39,18 @@
 | [Set Velocidrome](../armature/set-velocidrome.md) | D | Stivali (1 → 2) |
 | [Set Iodrome](../armature/set-iodrome.md) | D | Torso (1 → 2) |
 | [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Elmo (2) |
-| [Set Congalala](../armature/set-congalala.md) | C | Stivali (1 → 2) |
-| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Torso (1 → 2), Stivali (2) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Torso (1 → 2) |
 | [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Torso (1 → 2), Cinta (2) |
-| [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Stivali (2) |
 | [Set Blangonga](../armature/set-blangonga.md) | C | Elmo (1 → 2) |
 | [Set Nerscylla](../armature/set-nerscylla.md) | C | Cinta (1 → 2) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Stivali (1 → 2) |
-| [Set Gobul](../armature/set-gobul.md) | C | Guanti (2) |
 | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Stivali (1 → 2) |
 | [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Guanti (1 → 2) |
-| [Set Rathalos](../armature/set-rathalos.md) | C | Elmo (2), Torso (1 → 2) |
-| [Set Teostra](../armature/set-teostra.md) | B | Stivali (2) |
+| [Set Rathalos](../armature/set-rathalos.md) | C | Torso (1 → 2) |
 | [Set Glavenus](../armature/set-glavenus.md) | B | Guanti (1 → 2) |
 | [Set Zinogre](../armature/set-zinogre.md) | B | Torso (1 → 2) |
 | [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Guanti (2) |
 | [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Cinta (1 → 2) |
-| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Torso (1 → 3) |
 | [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Torso (1 → 3) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Torso (1 → 2) |
 | [Set Diablos nera](../armature/set-diablos-nera.md) | A | Torso (1 → 3), Guanti (1 → 2) |
@@ -83,6 +78,7 @@
 | Gemma fusa Opportunista 2 · Stamina su 2 | 2 | 1 |  | 0 |
 | Gemma fusa Opportunista 2 · Kickboxer 2 | 2 | 1 |  | 0 |
 | Gemma fusa Opportunista 2 · Scherma 2 | 2 | 1 |  | 0 |
+| Gemma fusa Opportunista 2 · Allenato 2 | 2 | 1 |  | 0 |
 | Gemma fusa Opportunista 3 | 3 | 1 |  | 0 |
 | Gemma fusa Opportunista 3 · Ricerca dello status 1 | 3 | 1 |  | 0 |
 | Gemma fusa Opportunista 3 · Instancabile 2 | 3 | 1 |  | 0 |

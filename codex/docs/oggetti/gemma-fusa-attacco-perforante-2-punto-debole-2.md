@@ -5,7 +5,6 @@ Gemma fusa: [Attacco perforante](../abilita/attacco-perforante.md) +2, [Punto de
 ## Dove si ottiene
 
 - Dal **Fabbro**, **sciogliendo** un pezzo d'armatura **T5** che non indossi: la gemma ha le stesse abilità del pezzo, tranne quella del set.
-- Pezzi che danno questa gemma: Elmo Agnaktor, Spira Seltas Regina.
 
 ## A cosa serve
 

@@ -10,9 +10,9 @@ Armatura di **rango C**, con i materiali del [Gypceros](../mostri/025-gypceros.m
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gypceros | 32 | — | [Evasione](../abilita/evasione.md) 1 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×10 | 960 |
+| Elmo Gypceros | 32 | — | [Economo](../abilita/economo.md) 1 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×10 | 960 |
 | Cotta Gypceros | 32 | 1 | [Recupero](../abilita/recupero.md) 1 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×10 | 960 |
 | Bracciali Gypceros | 32 | — | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×10 | 960 |
 | Spira Gypceros | 32 | — | [Status up](../abilita/status-up.md) 1 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×10 | 960 |
@@ -25,11 +25,11 @@ Armatura di **rango C**, con i materiali del [Gypceros](../mostri/025-gypceros.m
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gypceros | 241 | 1 | [Evasione](../abilita/evasione.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×18<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×4 | 18.000 |
-| Cotta Gypceros | 241 | 1 | [Recupero](../abilita/recupero.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×18<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×4 | 18.000 |
-| Bracciali Gypceros | 241 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×18<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×4 | 18.000 |
+| Elmo Gypceros | 241 | 2 | [Economo](../abilita/economo.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×18<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×4 | 18.000 |
+| Cotta Gypceros | 241 | 2 | [Recupero](../abilita/recupero.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×18<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×4 | 18.000 |
+| Bracciali Gypceros | 241 | 2 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×18<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×4 | 18.000 |
 | Spira Gypceros | 241 | — | [Status up](../abilita/status-up.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×18<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×4 | 18.000 |
 | Schinieri Gypceros | 241 | — | [Attacco Status](../abilita/attacco-status.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×18<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×4 | 18.000 |
 | **Totale** | **1.205** | **3** |  |  |  |
@@ -40,13 +40,13 @@ Armatura di **rango C**, con i materiali del [Gypceros](../mostri/025-gypceros.m
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gypceros | 386 | 1 | [Evasione](../abilita/evasione.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×49<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.300 |
-| Cotta Gypceros | 386 | 1 | [Recupero](../abilita/recupero.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×49<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.300 |
-| Bracciali Gypceros | 386 | 1 | [Status up](../abilita/status-up.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×49<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.300 |
-| Spira Gypceros | 386 | 1 | [Status up](../abilita/status-up.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×49<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.300 |
-| Schinieri Gypceros | 386 | 1 | [Guardia](../abilita/guardia.md) 2<br>[Attacco Status](../abilita/attacco-status.md) 1 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×49<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.300 |
+| Elmo Gypceros | 386 | 2 | [Economo](../abilita/economo.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×49<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.300 |
+| Cotta Gypceros | 386 | 2 | [Recupero](../abilita/recupero.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×49<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.300 |
+| Bracciali Gypceros | 386 | 2 | [Status up](../abilita/status-up.md) 1<br>[Difesa su](../abilita/difesa-su.md) 1 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×49<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.300 |
+| Spira Gypceros | 386 | 2 | [Status up](../abilita/status-up.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×49<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.300 |
+| Schinieri Gypceros | 386 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Attacco Status](../abilita/attacco-status.md) 1 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×49<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 57.300 |
 | **Totale** | **1.930** | **5** |  |  |  |
 
 </div>
@@ -55,13 +55,13 @@ Armatura di **rango C**, con i materiali del [Gypceros](../mostri/025-gypceros.m
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gypceros | 515 | 2 | [Evasione](../abilita/evasione.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×93<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×48<br>[Gypceros: Gemma](../oggetti/gypceros-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.410 |
-| Cotta Gypceros | 515 | 2 | [Recupero](../abilita/recupero.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×93<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×48<br>[Gypceros: Gemma](../oggetti/gypceros-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.410 |
-| Bracciali Gypceros | 515 | 1 | [Anormalità](../abilita/anormalita.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×93<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×48<br>[Gypceros: Gemma](../oggetti/gypceros-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.410 |
-| Spira Gypceros | 515 | 1 | [Status up](../abilita/status-up.md) 3 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×93<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×48<br>[Gypceros: Gemma](../oggetti/gypceros-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.410 |
-| Schinieri Gypceros | 515 | 1 | [Guardia](../abilita/guardia.md) 2<br>[Attacco Status](../abilita/attacco-status.md) 1 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×93<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×48<br>[Gypceros: Gemma](../oggetti/gypceros-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.410 |
+| Elmo Gypceros | 515 | 3-2 | [Economo](../abilita/economo.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×93<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×48<br>[Gypceros: Gemma](../oggetti/gypceros-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.410 |
+| Cotta Gypceros | 515 | 3-2 | [Recupero](../abilita/recupero.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×93<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×48<br>[Gypceros: Gemma](../oggetti/gypceros-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.410 |
+| Bracciali Gypceros | 515 | 3 | [Anormalità](../abilita/anormalita.md) 1<br>[Difesa su](../abilita/difesa-su.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×93<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×48<br>[Gypceros: Gemma](../oggetti/gypceros-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.410 |
+| Spira Gypceros | 515 | 3 | [Status up](../abilita/status-up.md) 3 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×93<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×48<br>[Gypceros: Gemma](../oggetti/gypceros-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.410 |
+| Schinieri Gypceros | 515 | 3 | [Guardia](../abilita/guardia.md) 2<br>[Attacco Status](../abilita/attacco-status.md) 1 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×93<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×48<br>[Gypceros: Gemma](../oggetti/gypceros-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 96.410 |
 | **Totale** | **2.575** | **7** |  |  |  |
 
 </div>
@@ -70,16 +70,18 @@ Armatura di **rango C**, con i materiali del [Gypceros](../mostri/025-gypceros.m
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gypceros | 672 | 2 | [Evasione](../abilita/evasione.md) 3 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×450<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×270<br>[Gypceros: Gemma](../oggetti/gypceros-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.130 |
-| Cotta Gypceros | 672 | 2 | [Recupero](../abilita/recupero.md) 2<br>[Evasione assoluta](../abilita/evasione-assoluta.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×450<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×270<br>[Gypceros: Gemma](../oggetti/gypceros-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.130 |
-| Bracciali Gypceros | 672 | 2 | [Anormalità](../abilita/anormalita.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×450<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×270<br>[Gypceros: Gemma](../oggetti/gypceros-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.130 |
-| Spira Gypceros | 672 | 1 | [Anormalità](../abilita/anormalita.md) 2<br>[Medicina](../abilita/medicina.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×450<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×270<br>[Gypceros: Gemma](../oggetti/gypceros-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.130 |
-| Schinieri Gypceros | 672 | 2 | [Guardia](../abilita/guardia.md) 2<br>[Attacco Status](../abilita/attacco-status.md) 1 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×450<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×270<br>[Gypceros: Gemma](../oggetti/gypceros-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.130 |
+| Elmo Gypceros | 672 | 3-3 | [Economo](../abilita/economo.md) 3 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×450<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×270<br>[Gypceros: Gemma](../oggetti/gypceros-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.130 |
+| Cotta Gypceros | 672 | 3-2 | [Recupero](../abilita/recupero.md) 2<br>[Evasione assoluta](../abilita/evasione-assoluta.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×450<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×270<br>[Gypceros: Gemma](../oggetti/gypceros-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.130 |
+| Bracciali Gypceros | 672 | 3-2 | [Anormalità](../abilita/anormalita.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×450<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×270<br>[Gypceros: Gemma](../oggetti/gypceros-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.130 |
+| Spira Gypceros | 672 | 3 | [Anormalità](../abilita/anormalita.md) 2<br>[Medicina](../abilita/medicina.md) 2 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×450<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×270<br>[Gypceros: Gemma](../oggetti/gypceros-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.130 |
+| Schinieri Gypceros | 672 | 3-3 | [Guardia](../abilita/guardia.md) 2<br>[Attacco Status](../abilita/attacco-status.md) 1 | [Gypceros: Pelle](../oggetti/gypceros-pelle.md) ×450<br>[Gypceros: Cresta](../oggetti/gypceros-cresta.md) ×270<br>[Gypceros: Gemma](../oggetti/gypceros-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 213.130 |
 | **Totale** | **3.360** | **9** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -91,6 +93,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |

@@ -1,6 +1,10 @@
 # Set Najarala
 
-Armatura di **rango B**, con i materiali del [Najarala](../mostri/067-najarala.md) (grado 67), 5 pezzi.
+Armatura di **rango B**, con i materiali del [Najarala](../mostri/067-najarala.md) (grado 67), 5 pezzi. Essenza: [Essenza del Najarala](../abilita/essenza-del-najarala.md).
+
+!!! abstract "Essenza del Najarala"
+    - **Livello 1** (2 pezzi): le armi del ramo Status fanno ×1,05 di attacco
+    - **Livello 2** (3 o più pezzi): le armi del ramo Status fanno ×1,1 di attacco
 
 ## Pezzi
 
@@ -10,7 +14,7 @@ Armatura di **rango B**, con i materiali del [Najarala](../mostri/067-najarala.m
 
 <p class="blocco-titolo">Tier T1</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Najarala | 72 | 1 | [Attacco veleno](../abilita/attacco-veleno.md) 1 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×10 | 3.530 |
 | Cotta Najarala | 72 | 1 | [Status up](../abilita/status-up.md) 1 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×10 | 3.530 |
@@ -25,13 +29,13 @@ Armatura di **rango B**, con i materiali del [Najarala](../mostri/067-najarala.m
 
 <p class="blocco-titolo">Tier T2</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Najarala | 276 | 1 | [Attacco veleno](../abilita/attacco-veleno.md) 1<br>[Stamina su](../abilita/stamina-su.md) 1 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×18<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×4 | 22.670 |
-| Cotta Najarala | 276 | 1 | [Status up](../abilita/status-up.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×18<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×4 | 22.670 |
-| Bracciali Najarala | 276 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×18<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×4 | 22.670 |
-| Spira Najarala | 276 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×18<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×4 | 22.670 |
-| Schinieri Najarala | 276 | 1 | [Medicina](../abilita/medicina.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×18<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×4 | 22.670 |
+| Elmo Najarala | 276 | 2 | [Attacco veleno](../abilita/attacco-veleno.md) 1<br>[Stamina su](../abilita/stamina-su.md) 1 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×18<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×4 | 22.670 |
+| Cotta Najarala | 276 | 2 | [Status up](../abilita/status-up.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×18<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×4 | 22.670 |
+| Bracciali Najarala | 276 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×18<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×4 | 22.670 |
+| Spira Najarala | 276 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×18<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×4 | 22.670 |
+| Schinieri Najarala | 276 | 2 | [Medicina](../abilita/medicina.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×18<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×4 | 22.670 |
 | **Totale** | **1.380** | **5** |  |  |  |
 
 </div>
@@ -40,13 +44,13 @@ Armatura di **rango B**, con i materiali del [Najarala](../mostri/067-najarala.m
 
 <p class="blocco-titolo">Tier T3</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Najarala | 412 | 2 | [Attacco veleno](../abilita/attacco-veleno.md) 1<br>[Recupero](../abilita/recupero.md) 1 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×49<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.070 |
-| Cotta Najarala | 412 | 2 | [Anormalità](../abilita/anormalita.md) 1 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×49<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.070 |
-| Bracciali Najarala | 412 | 1 | [Attacco su](../abilita/attacco-su.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×49<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.070 |
-| Spira Najarala | 412 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×49<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.070 |
-| Schinieri Najarala | 412 | 1 | [Medicina](../abilita/medicina.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×49<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.070 |
+| Elmo Najarala | 412 | 2-1 | [Attacco veleno](../abilita/attacco-veleno.md) 1<br>[Recupero](../abilita/recupero.md) 1 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×49<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.070 |
+| Cotta Najarala | 412 | 2-2 | [Anormalità](../abilita/anormalita.md) 1 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×49<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.070 |
+| Bracciali Najarala | 412 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×49<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.070 |
+| Spira Najarala | 412 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×49<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.070 |
+| Schinieri Najarala | 412 | 2 | [Medicina](../abilita/medicina.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×49<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 65.070 |
 | **Totale** | **2.060** | **7** |  |  |  |
 
 </div>
@@ -55,13 +59,13 @@ Armatura di **rango B**, con i materiali del [Najarala](../mostri/067-najarala.m
 
 <p class="blocco-titolo">Tier T4</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Najarala | 534 | 2 | [Attacco veleno](../abilita/attacco-veleno.md) 1<br>[Recupero](../abilita/recupero.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×93<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×48<br>[Najarala: Gemma](../oggetti/najarala-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.260 |
-| Cotta Najarala | 534 | 2 | [Anormalità](../abilita/anormalita.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×93<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×48<br>[Najarala: Gemma](../oggetti/najarala-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.260 |
-| Bracciali Najarala | 534 | 2 | [Attacco su](../abilita/attacco-su.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×93<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×48<br>[Najarala: Gemma](../oggetti/najarala-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.260 |
-| Spira Najarala | 534 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 3 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×93<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×48<br>[Najarala: Gemma](../oggetti/najarala-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.260 |
-| Schinieri Najarala | 534 | 2 | [Medicina](../abilita/medicina.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×93<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×48<br>[Najarala: Gemma](../oggetti/najarala-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.260 |
+| Elmo Najarala | 534 | 3-1 | [Attacco veleno](../abilita/attacco-veleno.md) 1<br>[Recupero](../abilita/recupero.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×93<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×48<br>[Najarala: Gemma](../oggetti/najarala-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.260 |
+| Cotta Najarala | 534 | 3-1 | [Anormalità](../abilita/anormalita.md) 1<br>[Instancabile](../abilita/instancabile.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×93<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×48<br>[Najarala: Gemma](../oggetti/najarala-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.260 |
+| Bracciali Najarala | 534 | 3-1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×93<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×48<br>[Najarala: Gemma](../oggetti/najarala-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.260 |
+| Spira Najarala | 534 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 3 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×93<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×48<br>[Najarala: Gemma](../oggetti/najarala-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.260 |
+| Schinieri Najarala | 534 | 3-2 | [Medicina](../abilita/medicina.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×93<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×48<br>[Najarala: Gemma](../oggetti/najarala-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 105.260 |
 | **Totale** | **2.670** | **9** |  |  |  |
 
 </div>
@@ -70,16 +74,18 @@ Armatura di **rango B**, con i materiali del [Najarala](../mostri/067-najarala.m
 
 <p class="blocco-titolo">Tier T5</p>
 
-| Pezzo | Difesa | Slot | Abilità | Materiali | Zenny |
+| Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Najarala | 679 | 2 | [Recupero](../abilita/recupero.md) 3<br>[Attacco veleno](../abilita/attacco-veleno.md) 1 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×450<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×270<br>[Najarala: Gemma](../oggetti/najarala-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.940 |
-| Cotta Najarala | 679 | 3 | [Anormalità](../abilita/anormalita.md) 3<br>[Instancabile](../abilita/instancabile.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×450<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×270<br>[Najarala: Gemma](../oggetti/najarala-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.940 |
-| Bracciali Najarala | 679 | 2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Pazienza](../abilita/pazienza.md) 1 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×450<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×270<br>[Najarala: Gemma](../oggetti/najarala-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.940 |
-| Spira Najarala | 679 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×450<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×270<br>[Najarala: Gemma](../oggetti/najarala-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.940 |
-| Schinieri Najarala | 679 | 2 | [Anormalità](../abilita/anormalita.md) 3<br>[Amicizia](../abilita/amicizia.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×450<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×270<br>[Najarala: Gemma](../oggetti/najarala-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.940 |
+| Elmo Najarala | 679 | 3-2 | [Recupero](../abilita/recupero.md) 3<br>[Attacco veleno](../abilita/attacco-veleno.md) 1 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×450<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×270<br>[Najarala: Gemma](../oggetti/najarala-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.940 |
+| Cotta Najarala | 679 | 3-2-1 | [Anormalità](../abilita/anormalita.md) 3<br>[Instancabile](../abilita/instancabile.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×450<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×270<br>[Najarala: Gemma](../oggetti/najarala-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.940 |
+| Bracciali Najarala | 679 | 3-2 | [Attacco su](../abilita/attacco-su.md) 3<br>[Pazienza](../abilita/pazienza.md) 1 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×450<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×270<br>[Najarala: Gemma](../oggetti/najarala-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.940 |
+| Spira Najarala | 679 | 3-2 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×450<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×270<br>[Najarala: Gemma](../oggetti/najarala-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.940 |
+| Schinieri Najarala | 679 | 3-2 | [Anormalità](../abilita/anormalita.md) 3<br>[Amicizia](../abilita/amicizia.md) 2 | [Najarala: Pelle](../oggetti/najarala-pelle.md) ×450<br>[Najarala: Scaglia](../oggetti/najarala-scaglia.md) ×270<br>[Najarala: Gemma](../oggetti/najarala-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 223.940 |
 | **Totale** | **3.395** | **11** |  |  |  |
 
 </div>
+
+Gli slot sono scritti col loro **livello**: 3-2-1 vuol dire uno slot di livello 3, uno di livello 2 e uno di livello 1 (vedi [Gemme](../gemme/index.md)).
 
 Al tier 1 il pezzo si costruisce; dal T2 si potenzia il pezzo del tier prima, con i materiali e gli zenny della tabella.
 
@@ -91,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
+| 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
 | 0.12.6 | Materiali richiesti: armature **T4** +**25%**, armature **T5** **x2** |
 | 0.12 (parte 2) | Le **T5** si sciolgono al Fabbro nella **gemma fusa** con le loro abilità |
