@@ -765,7 +765,7 @@ const RECIPES={
   t1:{osso:1},t2:{cristallo:2},t3:{cristallo:2,zanna:1}
 };
 /* ===== versione della pagina: se sul server ce n'è una più nuova, chiede di aggiornare ===== */
-const FORGIA_VER='2026.12.28-1846-996d53';
+const FORGIA_VER='2026.12.28-1919-919e47';
 (function(){
   const ok=!FORGIA_VER.startsWith('__')&&location.protocol.startsWith('http');
   document.addEventListener('DOMContentLoaded',()=>{const el=document.getElementById('verLbl');if(el)el.textContent=ok||!FORGIA_VER.startsWith('__')?'versione '+FORGIA_VER:''});
@@ -963,7 +963,7 @@ const capWG=()=>{const c={ab:0,ess:0};if(FD)(state.wgems||[]).forEach(id=>{const
 
 /* ===== picker con ricerca ===== */
 let openPk=null;
-function picker(host,{options,value,onPick,emptyLabel,face,label,nascosti}){
+function picker(host,{options,value,onPick,emptyLabel,face,label,nascosti,inizio}){
   host.className='pk';
   const cur=options.find(o=>o.id===value);
   host.innerHTML=`<button type="button" class="pk-btn" aria-haspopup="listbox" aria-expanded="false"${label?` aria-label="${label}"`:''}>
@@ -990,6 +990,9 @@ function picker(host,{options,value,onPick,emptyLabel,face,label,nascosti}){
     if(openPk)openPk();
     host.classList.add('open');btn.setAttribute('aria-expanded','true');openPk=close;
     inp.value='';act=-1;draw();inp.focus();
+    /* gruppo da cui partire (gemme: quelle del livello dello slot); se c'è già una scelta, parte da quella */
+    const da=(value!=null&&ul.querySelector('.pk-o.sel'))||(inizio?[...ul.querySelectorAll('.pk-g')].find(x=>x.textContent===inizio):null);
+    ul.scrollTop=da?Math.max(0,da.offsetTop-ul.offsetTop):0;
   };
   ul.onclick=e=>{const li=e.target.closest('.pk-o');if(li)choose(+li.dataset.i)};
   inp.oninput=()=>{act=-1;draw()};
@@ -1185,7 +1188,7 @@ function render(note){
       const gOk=DATA.gem.filter(g=>g.id===state.gems[s.k][i]||passa('gem',g));
       picker(host,{nascosti:DATA.gem.length-gOk.length,
         options:gOk.map(g=>({id:g.id,name:g.name,icon:'i-gem',group:g.group||`Gemme livello ${g.lvl}`,d:desc(g),dis:lvOf(g.id)>l?(FD?`Slot di livello ${l}: entrano solo gemme fino al livello ${l}`:`Con le gemme già inserite questo slot accetta fino al liv ${l}`):''})),
-        value:state.gems[s.k][i],emptyLabel:'Slot vuoto',label:`${s.label}, slot ${i+1}, fino al livello ${l}`,
+        value:state.gems[s.k][i],emptyLabel:'Slot vuoto',label:`${s.label}, slot ${i+1}, fino al livello ${l}`,inizio:`Gemme livello ${l}`,
         face:cur=>`${sock(cur?lvOf(cur.id):l)}<span class="v${cur?'':' empty'}">${cur?cur.name.replace('Gemma ',''):FD?'Slot vuoto':`Vuoto · max ${l}`}</span>`,
         onPick:id=>{state.gems[s.k][i]=id;render()}
       });
@@ -1843,7 +1846,7 @@ function mostraCerca(){
   c.querySelectorAll('[data-csk]').forEach(el=>el.onchange=()=>{const r=CS.req[+el.dataset.csk];r[0]=el.value;r[1]=Math.min(r[1],csMaxLv(el.value));ag()});
   c.querySelectorAll('[data-csl]').forEach(el=>el.onchange=()=>{CS.req[+el.dataset.csl][1]=+el.value;ag()});
   c.querySelectorAll('[data-csx]').forEach(el=>el.onclick=()=>{CS.req.splice(+el.dataset.csx,1);ag()});
-  $('csAgg').onclick=()=>{const k=$('csNuova').value;if(!k)return;const e=CS.req.find(r=>r[0]===k);if(e)e[1]=Math.min(csMaxLv(k),e[1]+1);else CS.req.push([k,1]);ag()};
+  $('csAgg').onclick=()=>{const k=$('csNuova').value;if(!k)return;const e=CS.req.find(r=>r[0]===k);if(e)e[1]=Math.min(csMaxLv(k),e[1]+1);else CS.req.push([k,csMX(k)]);ag()};  /* un'abilità nuova parte dal suo livello massimo */
   $('csNuova').onchange=()=>$('csAgg').click();
   $('csArma').onchange=e=>{CS.arma=e.target.value;ag()};
   $('csTier').onchange=e=>{CS.tier=+e.target.value;ag()};
