@@ -11,6 +11,7 @@ theme:
     - navigation.tabs.sticky
     - navigation.top
     - navigation.indexes
+    - navigation.prune   # 0.14.1: ogni pagina ha solo la sezione aperta del menu (era 150 KB di menu per pagina)
     - navigation.tracking
     - navigation.footer
     - navigation.path
@@ -61,9 +62,9 @@ markdown_extensions:
 extra:
   homepage: /
 extra_css:
-  - stile.css?v=6ddc54d0
+  - stile.css?v=1237d2dc
 extra_javascript:
-  - js/selettore.js?v=6ddc54d0
+  - js/selettore.js?v=1237d2dc
 nav:
   - Home: index.md
   - Guida:

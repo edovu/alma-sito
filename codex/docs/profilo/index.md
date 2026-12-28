@@ -541,7 +541,7 @@ Cosa si sblocca salendo di livello.
 | 301 | **Talismani:** [casuali Leggendario](../talismani/index.md#dai-box-di-gilda) dai Box di gilda (5%, +10% a ogni box senza talismano) |
 | 310 | **Spedizione:** [Faglia di brace](../spedizioni/faglia-di-brace.md)<br>**Miniera:** [Pietra focaia](../oggetti/pietra-focaia.md) |
 | 320 | **Fattoria:** [Fiore del drago](../oggetti/fiore-del-drago.md) |
-| 350 | **Spedizione:** [Lago di ossidiana](../spedizioni/lago-di-ossidiana.md)<br>**Miniera:** [Allfire Stone](../oggetti/allfire-stone.md)<br>**Gemme:** III fascia media, III fascia alta, III combinate, I combinate, essenza II<br>**Talismani:** [Amuleto della leggenda](../talismani/index.md#talismani-base) (3 slot) |
+| 350 | **Spedizione:** [Lago di ossidiana](../spedizioni/lago-di-ossidiana.md)<br>**Miniera:** [Allfire Stone](../oggetti/allfire-stone.md)<br>**Gemme:** III fascia media, III fascia alta, I combinate, III combinate, essenza II<br>**Talismani:** [Amuleto della leggenda](../talismani/index.md#talismani-base) (3 slot) |
 | 370 | **Fattoria:** [Radice antica](../oggetti/radice-antica.md) |
 | 390 | **Spedizione:** [Abisso cristallino](../spedizioni/abisso-cristallino.md)<br>**Miniera:** [Pietra Ultimas](../oggetti/pietra-ultimas.md) |
 | 400 | **Gemme:** Maestro e Dio |
