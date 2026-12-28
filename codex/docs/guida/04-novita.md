@@ -2,6 +2,29 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.14.1
+
+### Raviente
+
+- **Veleno** e **sanguinamento** sul Raviente fanno solo **1/10** del danno normale
+- Il messaggio del Raviente non scrive più "(±10%)" accanto alle ricompense
+
+### Spedizioni
+
+- "Tornerà tra…" ora mostra la durata **vera** della spedizione, con **Velocista**, **Ninja Tabi** e **Taverna** (prima diceva sempre 20 minuti)
+
+### Missioni
+
+- Una missione finita resta nel canale **almeno 1 minuto**, anche se intanto finisce la caccia della Gilda: c'è sempre il tempo di usare **Raccogli!**
+
+### Fabbro
+
+- **Crea gemma**: le gemme essenza si scelgono per grado (**I**, **II**, **III**) e le altre gemme a gruppi, così si trovano tutte (prima alcune, come **Essenza dello Zinogre III**, non comparivano)
+
+### Forgia
+
+- La **stamina** ora è quella del bot: 3, +1 ai livelli 31, 61 e 91, più Stamina su
+
 ## Versione 0.14 (parte 6)
 
 ### Raviente

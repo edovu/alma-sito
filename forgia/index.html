@@ -765,7 +765,7 @@ const RECIPES={
   t1:{osso:1},t2:{cristallo:2},t3:{cristallo:2,zanna:1}
 };
 /* ===== versione della pagina: se sul server ce n'è una più nuova, chiede di aggiornare ===== */
-const FORGIA_VER='2026.12.28-1919-919e47';
+const FORGIA_VER='2026.12.28-2151-0bd4a1';
 (function(){
   const ok=!FORGIA_VER.startsWith('__')&&location.protocol.startsWith('http');
   document.addEventListener('DOMContentLoaded',()=>{const el=document.getElementById('verLbl');if(el)el.textContent=ok||!FORGIA_VER.startsWith('__')?'versione '+FORGIA_VER:''});
@@ -1982,7 +1982,7 @@ function difesa(t){
   const wt=t.w&&t.w.type,lan=wt===6,arco=wt===14;
   const rav=CONFIG.RAVIENTE&&L(CONFIG.RAVIENTE.ess)?CONFIG.RAVIENTE.dif:0,ak=V('s116')?[1.1,1.15][Math.min(L('s116'),2)-1]:1;  /* 0.14: Raviente difesa +200, Akantor contrattacco subito +10/15% */
   const def=Math.round((t.def+rav)*(1+ds/100)),hpBase=100+20*lv,hp=Math.round(hpBase*(1+vs/100));
-  const stB=3+Math.floor(17*(lv-1)/499),stBon=st||0;  // 0.11: Stamina su +1/+2 (+3/+4 col Lagiacrus)
+  const stB=3+[31,61,91].filter(x=>lv>=x).length,stBon=st||0;  // 0.12 (balance.player_max_stamina): 3, +1 ai livelli 31, 61, 91; Stamina su +1/+2/+3 (+4/+6 col Lagiacrus)
   const red=(1-gu/100)*(1-fa/100)*(lan?0.93:1)*ak;
   const pc=x=>String(Math.round(x*10)/10).replace('.',',')+'%',nf=x=>x.toLocaleString('it-IT');
   $('defBig').textContent=nf(def);
@@ -2003,7 +2003,7 @@ function difesa(t){
     ['Recupero',re?`+${nf(Math.max(1,Math.round(hp*re/100)))} vita dopo ogni attacco, prima del contrattacco (${pc(re)})`:''],
     ['Stamina',`${stB} dal livello${stBon?` + ${stBon} da Stamina su (danno di ogni attacco ×0,9)`:''}`],
     ['Instancabile',inst?`${pc(inst)} di non consumare stamina`:''],
-    ['Ripresa',rip?`${pc(rip)} di recuperare 1 stamina a ogni colpo (max 20)`:''],
+    ['Ripresa',rip?`${pc(rip)} di recuperare 1 stamina a ogni colpo (max 6)`:''],
   ];
   $('dfList').innerHTML=r.filter(x=>x[1]).map(([n,v])=>`<li><span>${n}</span><b>${v}</b></li>`).join('')+
     (r.slice(0,8).some(x=>x[1])?'':'<li class="off"><span>Riduzioni dei danni</span><b>nessuna (Guardia, Evasione, Tenacia, Recupero…)</b></li>');
