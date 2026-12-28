@@ -2,6 +2,21 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.14.2
+
+### Comandi
+
+- Tolti i comandi doppi **/migliora**, **/amuleto**, **/incastona** e **/rimuovi_gemma**: fanno le stesse cose dei menu
+- **Migliorare**: `/fabbro` → **Migliora**
+- **Talismano**: `/equip` → **Armatura**
+- **Gemme**: `/equip` ha la scelta nuova **Gemme**, per incastonare o togliere le gemme da arma, armatura e talismano (c'è anche **Togli tutte le gemme**)
+- **/gemme** resta: l'elenco delle gemme che hai nell'inventario
+
+### Dietro le quinte
+
+- Le pulizie dei canali (caccia, alma-village, dungeon) usano un elenco solo dei messaggi da tenere
+- Liste d'attesa di **Dungeon** e **Road** e conferme (`/aggiorna`, lista di creazione della Forgia) rifatte su una base comune: per i giocatori non cambia niente
+
 ## Versione 0.14.1
 
 ### Raviente

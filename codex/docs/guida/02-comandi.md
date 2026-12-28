@@ -10,10 +10,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 | Comando | A cosa serve |
 |---|---|
 | `/profilo [utente]` | Il tuo profilo (o quello di un altro cacciatore) su due pagine: la prima con livello, esperienza, zenny, combattimento e statistiche; il bottone **Equipaggiamento** apre la seconda, con quello che indossi, le gemme e le abilità attive e spente. Dal bottone **Gestisci equipaggiamento** cambi cosa indossi. | Al massimo **16 abilità** e **5 essenze** sono attive insieme (le gemme arma Abilità +1 ed Essenza +1 ne aggiungono una): se ne hai di più restano attive, in quest'ordine, i malus, le offensive, le difensive e quelle di utilità (in ogni gruppo prima le combinate), e le altre compaiono sotto **💤 Spente**. Se cambi armatura, gemme o talismano durante una caccia, abilità e difesa nuove valgono dal colpo dopo; vita e stamina massime restano quelle di inizio caccia.
-| `/equip [Armatura o Arma]` | Equipaggia o togli arma, pezzi d'armatura, talismano e gemme, con le differenze rispetto a quello che indossi. Se togli un pezzo, le sue gemme tornano nell'inventario. |
-| `/amuleto` | Apre l'equipaggiamento direttamente sul talismano. |
-| `/incastona tipo` | Incastona una gemma nel talismano (`Charm`) o in un pezzo d'armatura (`Armatura`). Nell'arma si incastona dal menu `/equip` → Gemme. |
-| `/rimuovi_gemma tipo` | Toglie le gemme dal talismano, dall'armatura o da tutto (`Tutte`); tornano nell'inventario. |
+| `/equip [Armatura, Arma o Gemme]` | Equipaggia o togli arma, pezzi d'armatura e talismano, con le differenze rispetto a quello che indossi; da **Gemme** incastoni o togli le gemme da arma, armatura e talismano (c'è anche **Togli tutte le gemme**). Se togli un pezzo, le sue gemme tornano nell'inventario. |
 | `/set salva numero [nome]`<br>`/set carica numero`<br>`/set elenco` | Salva l'equipaggiamento che indossi in un set (da 1 a 10), lo indossa di nuovo, o apre l'elenco con **Salva qui**, **Carica** e **Rinomina**. Anche dal bottone 🧰 **Set** della Bacheca. Caricando, un pezzo che non hai più resta quello che indossi. |
 | `/build codice` | Incolla un codice **FG1** della [Forgia di Gemma](/forgia/): Alma ti fa indossare la build, migliorando o creando quello che manca; se anche una sola cosa non si può avere non cambia niente. Anche dal bottone 📋 **Codice build** della bacheca di alma-village. |
 
@@ -21,8 +18,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 
 | Comando | A cosa serve |
 |---|---|
-| `/fabbro [tipo]` | Crea [armi](../armi/index.md), [armature](../armature/index.md), [gemme](../gemme/index.md) e [talismani](../talismani/index.md) con materiali e zenny. La scheda mostra statistiche, requisiti (✅/❌) e quante copie possiedi; **Crea** è attivo solo se hai tutto. Le gemme I e II si creano o migliorano **fino a 5 alla volta** (tendina *Quante?*). Appena creato l'oggetto compare **Equipaggia** o **Incastona**. |
-| `/migliora [tipo]` | Potenzia un oggetto che possiedi alla versione successiva (le armi possono avere più rami). Costa materiali e zenny; le gemme incastonate restano. |
+| `/fabbro [tipo]` | Crea [armi](../armi/index.md), [armature](../armature/index.md), [gemme](../gemme/index.md) e [talismani](../talismani/index.md) con materiali e zenny. La scheda mostra statistiche, requisiti (✅/❌) e quante copie possiedi; **Crea** è attivo solo se hai tutto. Le gemme I e II si creano o migliorano **fino a 5 alla volta** (tendina *Quante?*). Appena creato l'oggetto compare **Equipaggia** o **Incastona**. Senza tipo si apre il menu con **Crea** e **Migliora**: Migliora potenzia un oggetto che possiedi alla versione successiva (le armi possono avere più rami), con materiali e zenny; le gemme incastonate restano. |
 | `/inventario [cerca]` | I tuoi materiali, con ricerca per nome del materiale o del mostro. |
 | `/cassa` | Le armi e le armature che possiedi. |
 | `/gemme` | Le gemme nell'inventario (quelle non incastonate). |
