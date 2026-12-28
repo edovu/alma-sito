@@ -4,7 +4,12 @@
 Ascolta su 127.0.0.1:8090; nginx inoltra /forgia/api/ a questo servizio.
   GET    /forgia/api/build?arma=<classe>   elenco (più recenti prima; arma="-" = senza arma necessaria)
   POST   /forgia/api/build                 {utente, nome, codice, arma, note} -> {id, token}
+  POST   /forgia/api/build/<id>            modifica: {utente, nome, codice, arma, note}, intestazione X-Token
   DELETE /forgia/api/build/<id>            intestazione X-Token: il token ricevuto alla pubblicazione
+
+Solo in locale (nginx inoltra soltanto /forgia/api/, quindi da fuori non si raggiungono), per la Dashboard:
+  GET    /interno/build                    elenco completo, per l'amministrazione
+  DELETE /interno/build/<id>               toglie una build qualsiasi
 
 Uso da riga di comando (amministrazione):
   sudo python3 bacheca.py lista             ultime build pubblicate
@@ -18,6 +23,7 @@ from urllib.parse import parse_qs, urlparse
 DB = os.environ.get("ALMA_BACHECA_DB", "/var/lib/alma-bacheca/bacheca.db")
 HOST, PORT = "127.0.0.1", int(os.environ.get("ALMA_BACHECA_PORT", "8090"))
 BASE = "/forgia/api/build"
+INTERNO = "/interno/build"     # per la Dashboard (_pi/admin.py): nginx non lo inoltra
 
 MAX_BODY = 6000
 LIM = {"utente": 32, "nome": 60, "arma": 40, "note": 1000, "codice": 2000}
@@ -39,6 +45,8 @@ def connetti():
         id INTEGER PRIMARY KEY AUTOINCREMENT, creato INTEGER NOT NULL, utente TEXT NOT NULL, nome TEXT NOT NULL,
         codice TEXT NOT NULL, arma TEXT NOT NULL DEFAULT '', note TEXT NOT NULL DEFAULT '', token TEXT NOT NULL)""")
     c.execute("CREATE INDEX IF NOT EXISTS build_arma ON build (arma, creato)")
+    if "modificato" not in {r[1] for r in c.execute("PRAGMA table_info(build)")}:
+        c.execute("ALTER TABLE build ADD COLUMN modificato INTEGER NOT NULL DEFAULT 0")
     return c
 
 
@@ -131,24 +139,37 @@ class Gestore(BaseHTTPRequestHandler):
     def errore(self, codice, msg):
         self.rispondi(codice, {"errore": msg})
 
+    def interno(self):
+        """Le richieste per la Dashboard: solo da 127.0.0.1 e non passate da nginx."""
+        return self.client_address[0] in ("127.0.0.1", "::1") and not self.headers.get("X-Forwarded-For")
+
     def do_GET(self):
         u = urlparse(self.path)
+        if u.path == INTERNO:
+            if not self.interno():
+                return self.errore(404, "Indirizzo sconosciuto")
+            with db() as c:
+                righe = c.execute("SELECT id, creato, modificato, utente, nome, arma, note FROM build ORDER BY id DESC").fetchall()
+            k = ("id", "creato", "modificato", "utente", "nome", "arma", "note")
+            return self.rispondi(200, {"build": [dict(zip(k, r)) for r in righe]})
         if u.path != BASE:
             return self.errore(404, "Indirizzo sconosciuto")
         arma = parse_qs(u.query).get("arma", [""])[0]
         with db() as c:
-            q = "SELECT id, creato, utente, nome, codice, arma, note FROM build"
+            q = "SELECT id, creato, modificato, utente, nome, codice, arma, note FROM build"
             par = ()
             if arma == "-":
                 q += " WHERE arma = ''"
             elif arma:
                 q += " WHERE arma = ?"; par = (arma,)
             righe = c.execute(q + " ORDER BY creato DESC, id DESC LIMIT ?", par + (MAX_ELENCO,)).fetchall()
-        k = ("id", "creato", "utente", "nome", "codice", "arma", "note")
+        k = ("id", "creato", "modificato", "utente", "nome", "codice", "arma", "note")
         self.rispondi(200, {"build": [dict(zip(k, r)) for r in righe]})
 
     def do_POST(self):
-        if urlparse(self.path).path != BASE:
+        percorso = urlparse(self.path).path
+        m = re.match(r"^%s/(\d{1,9})$" % re.escape(BASE), percorso)
+        if percorso != BASE and not m:
             return self.errore(404, "Indirizzo sconosciuto")
         try:
             n = int(self.headers.get("Content-Length", "0"))
@@ -172,6 +193,8 @@ class Gestore(BaseHTTPRequestHandler):
             return self.errore(400, "Codice della Forgia non valido")
         if not LIMITI.consenti(self.ip()):
             return self.errore(429, "Troppe pubblicazioni: riprova tra qualche minuto")
+        if m:
+            return self.modifica(int(m.group(1)), v)
         token = secrets.token_urlsafe(18)
         with db() as c:
             if c.execute("SELECT 1 FROM build WHERE codice = ? AND lower(utente) = lower(?)", (v["codice"], v["utente"])).fetchone():
@@ -181,17 +204,42 @@ class Gestore(BaseHTTPRequestHandler):
                              hashlib.sha256(token.encode()).hexdigest()))
         self.rispondi(201, {"id": cur.lastrowid, "token": token})
 
+    def proprietario(self, c, id_build, azione):
+        """None se il token (X-Token) è quello della build, altrimenti la risposta d'errore già mandata."""
+        h = hashlib.sha256(self.headers.get("X-Token", "").encode()).hexdigest()
+        r = c.execute("SELECT token FROM build WHERE id = ?", (id_build,)).fetchone()
+        if not r:
+            return self.errore(404, "Build non trovata") or True
+        if not secrets.compare_digest(r[0], h):
+            return self.errore(403, f"Puoi {azione} solo le build pubblicate da questo browser") or True
+        return None
+
+    def modifica(self, id_build, v):
+        with db() as c:
+            if self.proprietario(c, id_build, "modificare"):
+                return
+            if c.execute("SELECT 1 FROM build WHERE codice = ? AND lower(utente) = lower(?) AND id != ?",
+                         (v["codice"], v["utente"], id_build)).fetchone():
+                return self.errore(409, "Hai già pubblicato un'altra build con questo codice")
+            c.execute("UPDATE build SET utente = ?, nome = ?, codice = ?, arma = ?, note = ?, modificato = ? WHERE id = ?",
+                      (v["utente"], v["nome"], v["codice"], v["arma"], v["note"], int(time.time()), id_build))
+        self.rispondi(200, {"id": id_build})
+
     def do_DELETE(self):
-        m = re.match(r"^%s/(\d{1,9})$" % re.escape(BASE), urlparse(self.path).path)
+        percorso = urlparse(self.path).path
+        m = re.match(r"^%s/(\d{1,9})$" % re.escape(INTERNO), percorso)
+        if m:
+            if not self.interno():
+                return self.errore(404, "Indirizzo sconosciuto")
+            with db() as c:
+                n = c.execute("DELETE FROM build WHERE id = ?", (int(m.group(1)),)).rowcount
+            return self.rispondi(200, {"ok": True}) if n else self.errore(404, "Build non trovata")
+        m = re.match(r"^%s/(\d{1,9})$" % re.escape(BASE), percorso)
         if not m:
             return self.errore(404, "Indirizzo sconosciuto")
-        h = hashlib.sha256(self.headers.get("X-Token", "").encode()).hexdigest()
         with db() as c:
-            r = c.execute("SELECT token FROM build WHERE id = ?", (int(m.group(1)),)).fetchone()
-            if not r:
-                return self.errore(404, "Build non trovata")
-            if not secrets.compare_digest(r[0], h):
-                return self.errore(403, "Puoi eliminare solo le build pubblicate da questo browser")
+            if self.proprietario(c, int(m.group(1)), "eliminare"):
+                return
             c.execute("DELETE FROM build WHERE id = ?", (int(m.group(1)),))
         self.rispondi(200, {"ok": True})
 

@@ -6,7 +6,7 @@
 | `/forgia/` | Forgia di Gemma, simulatore di set (file unico con i dati) |
 | `/forgia/#bacheca` | Bacheca della Forgia: build condivise dai giocatori (servizio `_pi/bacheca.py`) |
 | `/infodati/` | Infodati: il report di ogni giorno (`/infodati/AAAA-MM-GG`, `/infodati/oggi`), dal database di alma-stats (servizio `_pi/infodati.py`) |
-| `/admin/` | Dashboard: parametri e catalogo del bot senza riavviarlo, **con login** (servizio `_pi/admin.py`) |
+| `/admin/` | Dashboard: parametri e catalogo del bot senza riavviarlo, moderazione della Bacheca, **con login** (servizio `_pi/admin.py`) |
 | `/forgia/#inventario` | Il mio cacciatore: i dati del giocatore, chiesti al bot con il codice personale (`/forgia/api/giocatore`) |
 | `/wiki/` | Codex di Alma: **pagine pubblicate**, costruite in automatico da `codex/` |
 | `codex/` | sorgenti del Codex (Markdown): **qui si modifica** |
@@ -63,7 +63,9 @@ sudo cp _pi/nginx-alma.conf /etc/nginx/sites-available/alma && sudo nginx -t && 
 
 Dopo un `git pull` che cambia `_pi/bacheca.py`: `sudo systemctl restart alma-bacheca`.
 
-Moderazione: ognuno può eliminare le build pubblicate dal proprio browser. Per toglierne una a mano:
+Moderazione: ognuno può **modificare ed eliminare** le build pubblicate dal proprio browser. Chi entra nella
+**Dashboard** (`/admin/`, pagina **Bacheca**) vede tutte le build e può eliminarne qualsiasi: la Dashboard parla con
+un indirizzo interno della bacheca (`/interno/build`, solo da 127.0.0.1) che nginx non inoltra. In alternativa, a mano:
 
 ```bash
 sudo python3 /var/www/alma/_pi/bacheca.py lista                       # ultime 50 (id | data | utente | nome | arma)

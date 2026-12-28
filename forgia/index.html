@@ -315,7 +315,7 @@ textarea.code{min-height:96px;word-break:break-all}
 .dlg-b .err{color:#ff8a6b;font-size:14px;margin:8px 0 0;min-height:1em}
 .dlg-b .ok{color:var(--teal);font-size:14px;margin:8px 0 0}
 #bacheca{margin-top:22px}
-#bacheca[hidden],.grid[hidden]{display:none}
+#bacheca[hidden],.grid[hidden],#bAnnulla[hidden]{display:none}
 .bgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px;align-items:start}
 @media(max-width:900px){.bgrid{grid-template-columns:minmax(0,1fr)}}
 .bbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
@@ -420,7 +420,7 @@ textarea.code{min-height:96px;word-break:break-all}
         <div id="bLista"><p class="bempty">Caricamento…</p></div>
       </div>
       <form class="card" id="bForm" autocomplete="off">
-        <h2><svg class="ic"><use href="#i-import"></use></svg>Pubblica una build</h2>
+        <h2><svg class="ic"><use href="#i-import"></use></svg><span id="bTitolo">Pubblica una build</span></h2>
         <div class="bform">
           <label>Nome utente<input class="txt" id="bUtente" maxlength="32" required placeholder="come ti chiamano su Discord"></label>
           <label>Nome della build<input class="txt" id="bNome" maxlength="60" required placeholder="es. Critico con lo Spadone"></label>
@@ -429,8 +429,8 @@ textarea.code{min-height:96px;word-break:break-all}
           <label>Arma necessaria<select id="bArma"></select></label>
           <label>Note<textarea class="txt" id="bNote" maxlength="1000" rows="4" style="font-family:inherit" placeholder="come si usa, contro quali mostri, cosa manca…"></textarea></label>
           <p class="err" id="bErr"></p>
-          <button class="btn pri" type="submit" id="bInvia">Pubblica</button>
-          <p class="note" style="margin:0">Il codice si ottiene con <b>Esporta build</b>. Puoi eliminare solo le build pubblicate da questo browser.</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn pri" type="submit" id="bInvia">Pubblica</button><button class="btn" type="button" id="bAnnulla" hidden>Annulla</button></div>
+          <p class="note" style="margin:0">Il codice si ottiene con <b>Esporta build</b>. Puoi modificare ed eliminare solo le build pubblicate da questo browser.</p>
         </div>
       </form>
     </div>
@@ -760,7 +760,7 @@ const RECIPES={
   t1:{osso:1},t2:{cristallo:2},t3:{cristallo:2,zanna:1}
 };
 /* ===== versione della pagina: se sul server ce n'è una più nuova, chiede di aggiornare ===== */
-const FORGIA_VER='2026.12.27-1310-5da029';
+const FORGIA_VER='2026.12.28-0010-f4b28b';
 (function(){
   const ok=!FORGIA_VER.startsWith('__')&&location.protocol.startsWith('http');
   document.addEventListener('DOMContentLoaded',()=>{const el=document.getElementById('verLbl');if(el)el.textContent=ok||!FORGIA_VER.startsWith('__')?'versione '+FORGIA_VER:''});
@@ -1277,14 +1277,14 @@ function mostraBacheca(){
   const mie=tokens();
   $('bCount').textContent=BUILD.length?BUILD.length+' build':'';
   $('bLista').innerHTML=BUILD.length?BUILD.map(b=>{
-    const r=leggiCodice(b.codice),data=new Date(b.creato*1000).toLocaleDateString('it-IT');
+    const r=leggiCodice(b.codice),data=new Date(b.creato*1000).toLocaleDateString('it-IT')+(b.modificato?' · modificata il '+new Date(b.modificato*1000).toLocaleDateString('it-IT'):'');
     return `<article class="bcard"><h3>${esc(b.nome)}</h3>
       <div class="bmeta">di <b>${esc(b.utente)}</b> · ${data} · ${b.arma?'arma: <b>'+esc(b.arma)+'</b>':'nessuna arma necessaria'}</div>
       <p class="bsum">${r.err?'<span class="warn">'+esc(r.err)+'</span>':esc(riassunto(r.d))}</p>
       ${b.note?`<p class="bnote">${esc(b.note)}</p>`:''}
       <div class="bact">${r.err?'':`<button class="btn pri" type="button" data-apri="${b.id}">Apri nella Forgia</button>`}
         <button class="btn" type="button" data-copia="${b.id}">Copia codice</button>
-        ${mie[b.id]?`<button class="btn" type="button" data-elimina="${b.id}">Elimina</button>`:''}</div></article>`;
+        ${mie[b.id]?`<button class="btn" type="button" data-modifica="${b.id}">Modifica</button><button class="btn" type="button" data-elimina="${b.id}">Elimina</button>`:''}</div></article>`;
   }).join(''):'<p class="bempty">Nessuna build pubblicata'+($('bFiltro').value?' per questo filtro':'')+'.</p>';
 }
 /* risposta della bacheca: JSON {…} oppure un errore leggibile (servizio spento, rete…) */
@@ -1305,12 +1305,13 @@ function caricaBacheca(){
 $('bFiltro').onchange=caricaBacheca;$('bAggiorna').onclick=caricaBacheca;
 $('bLista').onclick=e=>{
   const t=e.target.closest('button');if(!t)return;
-  const id=+(t.dataset.apri||t.dataset.copia||t.dataset.elimina),b=BUILD.find(x=>x.id===id);if(!b)return;
-  if(t.dataset.apri){applicaCodice(leggiCodice(b.codice).d);$('setName').value=b.nome;location.hash='';toast('Build caricata nella Forgia')}
+  const id=+(t.dataset.apri||t.dataset.copia||t.dataset.elimina||t.dataset.modifica),b=BUILD.find(x=>x.id===id);if(!b)return;
+  if(t.dataset.modifica)modificaBuild(b);
+  else if(t.dataset.apri){applicaCodice(leggiCodice(b.codice).d);$('setName').value=b.nome;location.hash='';toast('Build caricata nella Forgia')}
   else if(t.dataset.copia)copia(b.codice,'Codice copiato negli appunti');
   else if(confirm('Eliminare la build "'+b.nome+'"?')){
     bachJSON(API+'/'+id,{method:'DELETE',headers:{'X-Token':tokens()[id]}}).then(j=>{
-      const m=tokens();delete m[id];localStorage.setItem(TOK,JSON.stringify(m));toast('Build eliminata');caricaBacheca()})
+      const m=tokens();delete m[id];localStorage.setItem(TOK,JSON.stringify(m));if(bModifica===id)fineModifica();toast('Build eliminata');caricaBacheca()})
       .catch(err=>toast(err.message||'Eliminazione non riuscita'));
   }
 };
@@ -1324,6 +1325,19 @@ function controllaCodice(impostaArma){
   return r;
 }
 $('bCodice').oninput=()=>controllaCodice(true);
+/* modifica di una build pubblicata da questo browser: il modulo passa in modalità modifica */
+let bModifica=0;
+function modificaBuild(b){
+  bModifica=b.id;$('bUtente').value=b.utente;$('bNome').value=b.nome;$('bCodice').value=b.codice;$('bNote').value=b.note||'';
+  controllaCodice(false);$('bArma').value=b.arma||'';$('bErr').textContent='';
+  $('bTitolo').textContent='Modifica la build';$('bInvia').textContent='Salva le modifiche';$('bAnnulla').hidden=false;
+  $('bForm').scrollIntoView({behavior:'smooth',block:'start'});$('bNome').focus();
+}
+function fineModifica(){
+  bModifica=0;$('bNome').value='';$('bCodice').value='';$('bNote').value='';$('bCodiceMsg').textContent='';$('bErr').textContent='';
+  $('bTitolo').textContent='Pubblica una build';$('bInvia').textContent='Pubblica';$('bAnnulla').hidden=true;
+}
+$('bAnnulla').onclick=fineModifica;
 $('bForm').onsubmit=e=>{
   e.preventDefault();$('bErr').textContent='';
   const r=controllaCodice(false);if(!r){$('bErr').textContent='Serve un codice valido della Forgia.';return}
@@ -1331,6 +1345,14 @@ $('bForm').onsubmit=e=>{
   if(!dati.utente||!dati.nome){$('bErr').textContent='Nome utente e nome della build sono obbligatori.';return}
   try{localStorage.setItem('forgia-bacheca-utente',dati.utente)}catch(e){}
   $('bInvia').disabled=true;
+  if(bModifica){
+    const id=bModifica;
+    bachJSON(API+'/'+id,{method:'POST',headers:{'Content-Type':'application/json','X-Token':tokens()[id]||''},body:JSON.stringify(dati)})
+      .then(()=>{fineModifica();toast('Build modificata');caricaBacheca()})
+      .catch(err=>{$('bErr').textContent=err.message})
+      .then(()=>{$('bInvia').disabled=false});
+    return;
+  }
   bachJSON(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(dati)})
     .then(j=>{
       const m=tokens();m[j.id]=j.token;try{localStorage.setItem(TOK,JSON.stringify(m))}catch(e){}

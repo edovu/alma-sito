@@ -14,10 +14,13 @@ Ascolta su 127.0.0.1:8093; nginx inoltra /admin/ a questo servizio.
   GET  /admin/catalogo/<tabella>/<chiave>      modifica di una riga
   POST /admin/catalogo/<tabella>/<chiave>      prova (anteprima) o applica, oppure torna al valore del repo
   GET  /admin/storico                  ultime modifiche
+  GET  /admin/bacheca                  build della Bacheca della Forgia
+  POST /admin/bacheca/<id>             elimina una build (parla con alma-bacheca, solo in locale)
 
 Impostazioni (variabili d'ambiente):
   ALMA_ADMIN_TOKEN   la stessa chiave del .env del bot (in /etc/alma-admin.env, letto da systemd)
   ALMA_ADMIN_API     indirizzo dell'API del bot          (predefinito http://127.0.0.1:8091/admin/api)
+  ALMA_BACHECA_API   indirizzo interno della bacheca     (predefinito http://127.0.0.1:8090/interno/build)
   ADMIN_PORT         porta                               (predefinita 8093)
   ADMIN_FINTO        1 = dati finti in memoria, per provare la dashboard senza il bot
   ADMIN_FINTO_CATALOGO  cartella catalogo/ da cui il backend finto legge le tabelle
@@ -31,6 +34,7 @@ HOST, PORT = "127.0.0.1", int(os.environ.get("ADMIN_PORT", "8093"))
 API = os.environ.get("ALMA_ADMIN_API", "http://127.0.0.1:8091/admin/api").rstrip("/")
 TOKEN = os.environ.get("ALMA_ADMIN_TOKEN", "")
 FINTO = os.environ.get("ADMIN_FINTO") == "1"
+BACHECA = os.environ.get("ALMA_BACHECA_API", "http://127.0.0.1:8090/interno/build").rstrip("/")
 BASE = "/admin/"
 PER_PAGINA = 50
 SEGRETO = secrets.token_bytes(32)          # firma dei moduli (CSRF): cambia a ogni avvio
@@ -192,6 +196,23 @@ code{font-size:.85em}.campi{display:grid;grid-template-columns:minmax(8rem,14rem
 """
 
 
+# ---------------------------------------------------------------- bacheca della Forgia
+def bacheca(metodo, percorso=""):
+    """Chiama l'indirizzo interno di alma-bacheca (_pi/bacheca.py), che nginx non inoltra."""
+    req = urllib.request.Request(BACHECA + percorso, method=metodo)
+    try:
+        with urllib.request.urlopen(req, timeout=10) as r:
+            return json.loads(r.read() or b"null")
+    except urllib.error.HTTPError as e:
+        try:
+            msg = json.loads(e.read()).get("errore") or e.reason
+        except Exception:
+            msg = e.reason
+        raise ErroreBot(e.code, f"Bacheca: {msg}")
+    except (urllib.error.URLError, OSError):
+        raise ErroreBot(503, "La bacheca non risponde: il servizio alma-bacheca è spento o va aggiornato (sudo systemctl restart alma-bacheca).")
+
+
 def firma(chi, azione):
     return hmac.new(SEGRETO, f"{chi}|{azione}".encode(), hashlib.sha256).hexdigest()[:32]
 
@@ -200,7 +221,7 @@ def pagina(titolo, corpo, chi):
     return (f'<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<meta name="robots" content="noindex"><title>{E(titolo)} · Dashboard · Alma</title><style>{CSS}</style></head><body>'
             f'<header><b>Alma · Dashboard{" (dati finti)" if FINTO else ""}</b><a href="{BASE}">Parametri</a><a href="{BASE}catalogo/">Catalogo</a>'
-            f'<a href="{BASE}storico">Storico</a><span class="mu">{E(chi)}</span></header><main>{corpo}</main></body></html>')
+            f'<a href="{BASE}storico">Storico</a><a href="{BASE}bacheca">Bacheca</a><span class="mu">{E(chi)}</span></header><main>{corpo}</main></body></html>')
 
 
 def messaggio(q):
@@ -332,9 +353,29 @@ def p_storico(chi, q):
                   f"<tbody>{righe or '<tr><td colspan=4>Nessuna modifica.</td></tr>'}</tbody></table></div>", chi)
 
 
+def p_bacheca(chi, q):
+    try:
+        lista = bacheca("GET")["build"]
+    except ErroreBot as e:
+        return pagina("Bacheca", f'<h1>Bacheca della Forgia</h1><div class="msg err">{E(e.messaggio)}</div>', chi)
+    def riga(b):
+        mod = f'<br><span class="mu">modificata {E(quando(b["modificato"]))}</span>' if b.get("modificato") else ""
+        note = f'<br><span class="mu">{E(b["note"][:200])}{"…" if len(b["note"]) > 200 else ""}</span>' if b.get("note") else ""
+        return (f'<tr><td class="mu">{b["id"]}</td><td class="mu">{E(quando(b["creato"]))}{mod}</td><td>{E(b["utente"])}</td>'
+                f'<td><b>{E(b["nome"])}</b>{note}</td><td>{E(b["arma"] or "-")}</td>'
+                f'<td><form class="in" method="post" action="{BASE}bacheca/{b["id"]}">'
+                f'<input type="hidden" name="f" value="{firma(chi, "bacheca|" + str(b["id"]))}">'
+                f'<button class="no" type="submit">Elimina</button></form></td></tr>')
+    righe = "".join(riga(b) for b in lista)
+    return pagina("Bacheca", f'<h1>Bacheca della Forgia</h1><p class="sub">{len(lista)} build pubblicate. Eliminare una build è definitivo.</p>{messaggio(q)}'
+                  f'<div class="tab"><table><thead><tr><th>Id</th><th>Pubblicata</th><th>Utente</th><th>Build</th><th>Arma</th><th></th></tr></thead>'
+                  f'<tbody>{righe or "<tr><td colspan=6>Nessuna build.</td></tr>"}</tbody></table></div>', chi)
+
+
 # ---------------------------------------------------------------- server
 TABELLA = re.compile(r"^catalogo/([a-z_]+)$")
 RIGA = re.compile(r"^catalogo/([a-z_]+)/(.+)$")
+BUILD = re.compile(r"^bacheca/(\d{1,9})$")
 
 
 class Gestore(BaseHTTPRequestHandler):
@@ -385,6 +426,8 @@ class Gestore(BaseHTTPRequestHandler):
                 return self.manda(200, p_tabelle(chi, q))
             if p == "storico":
                 return self.manda(200, p_storico(chi, q))
+            if p == "bacheca":
+                return self.manda(200, p_bacheca(chi, q))
             m = TABELLA.match(p)
             if m:
                 return self.manda(200, p_righe(chi, m[1], q))
@@ -421,6 +464,17 @@ class Gestore(BaseHTTPRequestHandler):
                         return self.vai(BASE, err=f"{nome}: {e.messaggio}")
                     raise
                 return self.vai(BASE, ok=f"{nome} = {mostra(v)}: attivo da subito.")
+            m = BUILD.match(p)
+            if m:
+                dove = f"{BASE}bacheca"
+                if not hmac.compare_digest(f.get("f", ""), firma(chi, "bacheca|" + m[1])):
+                    return self.vai(dove, err="Modulo scaduto: ricarica la pagina e riprova.")
+                try:
+                    bacheca("DELETE", "/" + m[1])
+                except ErroreBot as e:
+                    return self.vai(dove, err=e.messaggio)
+                print(f"bacheca: {chi} ha eliminato la build {m[1]}", flush=True)
+                return self.vai(dove, ok=f"Build {m[1]} eliminata.")
             m = RIGA.match(p)
             if m:
                 nome, chiave = m[1], m[2]; az = f"riga|{nome}|{chiave}"; dove = f"{BASE}catalogo/{nome}/{urllib.parse.quote(chiave, safe='')}"
