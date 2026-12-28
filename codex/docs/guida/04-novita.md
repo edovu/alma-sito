@@ -28,6 +28,7 @@ __Essenze nuove__ (sul set del mostro, con le gemme I, II e III)
 ### Festival
 
 - Il **Festival Rosso / Blu** si fa **ogni settimana**, da solo: dal venerdì alle 16 al lunedì alle 16
+- Tutti i **Punti Gilda** ripartono da **0**
 
 ## Versione 0.14 (parte 5)
 
