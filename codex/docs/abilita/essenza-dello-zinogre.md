@@ -40,4 +40,12 @@ La gemma essenza I dà +1 livello se l'essenza è già attiva con i pezzi indoss
 - [Come funzionano i punti abilità](../armature/index.md)
 - [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
 
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.14.1 | **Crea gemma**: le gemme essenza si scelgono per grado (**I**, **II**, **III**) e le altre gemme a gruppi, così si trovano tutte (prima alcune, come **Essenza dello Zinogre III**, non comparivano) |
+
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

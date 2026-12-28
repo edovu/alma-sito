@@ -9,6 +9,15 @@ Le note delle ultime versioni del bot, dalla più recente.
 - **Veleno** e **sanguinamento** sul Raviente fanno solo **1/10** del danno normale
 - Il messaggio del Raviente non scrive più "(±10%)" accanto alle ricompense
 
+### Abilità
+
+- Il tetto torna a **16 abilità** attive insieme (erano 14); le essenze restano **5**
+
+### Canali
+
+- Dopo un **riavvio** o un **update** il canale dei dungeon si pulisce, come alla fine di un dungeon (resta la bacheca)
+- **alma-village**: un raid finito sparisce **1 ora** dopo la fine (prima restava fino al raid successivo)
+
 ### Spedizioni
 
 - "Tornerà tra…" ora mostra la durata **vera** della spedizione, con **Velocista**, **Ninja Tabi** e **Taverna** (prima diceva sempre 20 minuti)

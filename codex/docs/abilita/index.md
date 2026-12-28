@@ -152,6 +152,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 | Il tetto torna a **16 abilità** attive insieme (erano 14); le essenze restano **5** |
 | 0.14 (parte 3) | Ogni abilità nuova ha la sua gemma |
 | 0.14 (parte 3) | Tetto: **14 abilità** e **5 essenze** (erano 16 e 4). Oltre il tetto restano accese in quest'ordine: malus, offensive, difensive, utilità (prima le combinate) |
 | 0.12.7 | Da soli funzionano come prima |

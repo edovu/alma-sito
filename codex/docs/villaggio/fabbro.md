@@ -29,6 +29,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 | **Crea gemma**: le gemme essenza si scelgono per grado (**I**, **II**, **III**) e le altre gemme a gruppi, così si trovano tutte (prima alcune, come **Essenza dello Zinogre III**, non comparivano) |
 | 0.10.9 | Nuove gemme di **livello III** da 3 punti, dal livello 300 o 350: si fanno migliorando la gemma II al **Fabbro**. Non c'è la gemma III per le abilità che arrivano solo a 2 punti |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

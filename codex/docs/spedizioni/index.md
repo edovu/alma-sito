@@ -85,6 +85,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 | "Tornerà tra…" ora mostra la durata **vera** della spedizione, con **Velocista**, **Ninja Tabi** e **Taverna** (prima diceva sempre 20 minuti) |
 | 0.12.4 | Nuovo set del Palico: **Ninja Tabi** (ai piedi, si indossano insieme a elmo e cotta): la spedizione notturna dura **6 ore** invece di 8 |
 | 0.12.4 | Si creano con Tarassaco prismatico, Minerale di meldspar e Insetto drago; sciogliendoli si ottiene la **Gemma del gatto Ninja Tabi** |
 | 0.12.2 | Nuovo set del Palico: **Visore notturno** (solo elmo): le spedizioni notturne danno il bottino **x6** invece di x5 |

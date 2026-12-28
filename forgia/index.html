@@ -676,7 +676,7 @@ const CONFIG_SCUDO=[2,6,9,11];
 const BOOST={s64:'s60',s66:'s62',s67:'s6',s70:'s49',s71:'s13',s72:'s19',s73:'s8'};  // essenze che potenziano un'abilità (0.13: +1/+2)
 D.CONFIG={
   maxLv:500, CLASSE, BOOST, BOOST_LVS:[1,2],
-  MAX_SKILLS:14, MAX_ESS:5,  // 0.13.1: al massimo 14 abilità e 5 essenze attive, nell'ordine di D.ORDER
+  MAX_SKILLS:16, MAX_ESS:5,  // 0.14.1: al massimo 16 abilità e 5 essenze attive, nell'ordine di D.ORDER
   RAJANG:{ess:'s68',furia:'s33',lv:[2,3]},  // 0.13: l'Essenza del Rajang dà Furia 2 / 3
   EXTRA:{},  // 0.13.1: il Valstrax non dà più Pazienza
   ALATREON:{ess:'s74',cap:[1,2]},  // 0.13: Alatreon, abilità attive in più
@@ -765,7 +765,7 @@ const RECIPES={
   t1:{osso:1},t2:{cristallo:2},t3:{cristallo:2,zanna:1}
 };
 /* ===== versione della pagina: se sul server ce n'è una più nuova, chiede di aggiornare ===== */
-const FORGIA_VER='2026.12.28-2151-0bd4a1';
+const FORGIA_VER='2026.12.28-2241-44a554';
 (function(){
   const ok=!FORGIA_VER.startsWith('__')&&location.protocol.startsWith('http');
   document.addEventListener('DOMContentLoaded',()=>{const el=document.getElementById('verLbl');if(el)el.textContent=ok||!FORGIA_VER.startsWith('__')?'versione '+FORGIA_VER:''});
@@ -1043,7 +1043,7 @@ function totals(){
         if(ha('s25')){tiene='s25';break}if(ha('s26')){tiene='s26';break}}
       const via=tiene==='s26'?'s25':'s26';animaVia=[via,eff[via],true,'anima'];eff[via]=0}
   }
-  /* 0.13.1: al massimo 14 abilità e 5 essenze attive; oltre restano quelle più in alto nella lista di priorità del bot
+  /* 0.14.1: al massimo 16 abilità e 5 essenze attive; oltre restano quelle più in alto nella lista di priorità del bot
      (malus, offensive, difensive, utilità; prima le combinate), prima delle abilità date dalle essenze e delle combinate.
      Le gemme arma Abilità +1 ed Essenza +1 alzano il tetto */
   const cw=capWG(),RANK={};(FD&&FD.ORDER||[]).forEach((k,i)=>RANK[k]=i);const rk=k=>k in RANK?RANK[k]:1000+(+k.slice(1));
