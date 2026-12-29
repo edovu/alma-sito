@@ -2,6 +2,37 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.14.4
+
+### Livello delle armi
+
+- I punti ora contano la **stamina consumata**, non gli attacchi: **1 punto per ogni stamina**. Chi usa **Tutto per tutto** sale come tutti gli altri
+- Un attacco gratis di **Instancabile** non dà punti, un attacco con il cambio d'arma ne dà 2
+- Contro un mostro più di **100 livelli** sotto il tuo ogni stamina vale sempre **mezzo punto**
+- Ogni livello ora dà **+2% all'attacco dell'arma** (prima +1,5%), fino a **+20%** al livello 10
+- I punti già guadagnati restano
+
+### Attacco per livello
+
+- Cresce in modo più regolare, con un **salto ogni 50 livelli** sempre più alto (+31 al 50, +310 al 500)
+- Livello 100: **233** (era 115). 200: **843** (310). 300: **1.841** (649). 400: **3.227** (1.953). 500: **5.000** (5.819)
+- **Vita e difesa dei mostri** ricalcolate sulla nuova curva: più alte nei cicli bassi e medi, più basse nei cicli 9 e 10
+- La **Guild War** non cambia
+
+### Essenza del Raviente
+
+- Danno base **+250 ogni 100 livelli** (prima +20 per livello)
+- Tolto il malus di **−1000 difesa**
+- Spegne le **schivate** (Evasione, Evasione assoluta, Evasione potente, Schivata critica, Arco, Iai) e il **recupero di stamina** (Ripresa, Rifornimento, nota gialla del Corno). **Instancabile** resta attivo
+- Le abilità spente non occupano posto tra quelle attive
+
+### Arco e schivate
+
+- **Arco**: colpi ×1,1 / 1,4 / 1,8 (prima 1,2 / 1,5 / 1,9), dopo una schivata **+0,3** (prima +0,4)
+- Gemme dell'Arco: **Schivata lunga** ×1 / 1,3 / 1,7, **Arco pesante** ×1,2 / 1,5 / 2, **Contrattacco** +0,6 dopo una schivata
+- **Evasione potente**: +5 / 10% di danno (prima 10 / 15%)
+- **Schivata critica**: critico +0,05 (prima +0,1); l'affinità non cambia
+
 ## Versione 0.14.3
 
 ### Penalità

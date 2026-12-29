@@ -19,8 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | dopo una schivata (Evasione o Arco), l'attacco successivo fa +0,1 di danno |
-| 2 | dopo una schivata (Evasione o Arco), l'attacco successivo fa +0,15 di danno |
+| 1 | dopo una schivata (Evasione o Arco), l'attacco successivo fa +0,05 di danno |
+| 2 | dopo una schivata (Evasione o Arco), l'attacco successivo fa +0,1 di danno |
 
 ## Dove si trova
 
@@ -74,6 +74,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.4 | Spegne le **schivate** (Evasione, Evasione assoluta, Evasione potente, Schivata critica, Arco, Iai) e il **recupero di stamina** (Ripresa, Rifornimento, nota gialla del Corno). **Instancabile** resta attivo |
+| 0.14.4 | **Evasione potente**: +5 / 10% di danno (prima 10 / 15%) |
 | 0.13 (parte 3) | **Incessante** affinità 10/15/20 · **Evasione potente** 10/15% · **Attacco perforante** +0,1 a livello |
 | 0.11 | Nuove **Schivata critica**, **Evasione potente**, **Evasione assoluta** |
 

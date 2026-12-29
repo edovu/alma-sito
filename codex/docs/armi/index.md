@@ -26,22 +26,22 @@ Ci sono **15 classi d'arma**, ognuna con la sua combo. Ogni classe ha **10 rami*
 
 Ogni classe ha un **livello**, da 0 a 10, che sale usandola. Vale per **tutte le armi della classe**: migliorare l'arma o cambiare ramo non fa perdere niente.
 
-- Ogni attacco dà **1 punto**, qualunque sia il danno. Contro un mostro più di 100 livelli sotto il tuo vale mezzo punto; il manichino non ne dà.
-- Ogni livello dà **+1,5% all'attacco dell'arma**.
+- Ogni **stamina consumata** dà **1 punto**, qualunque sia il danno: con [Tutto per tutto](../abilita/tutto-per-tutto.md) un attacco solo ne dà tanti quanta stamina usa, un attacco gratis di [Instancabile](../abilita/instancabile.md) nessuno. Contro un mostro più di 100 livelli sotto il tuo ogni stamina vale mezzo punto; il manichino non ne dà.
+- Ogni livello dà **+2% all'attacco dell'arma**.
 - Vale in caccia, missioni, dungeon, Road e Raviente. In [Guild War](../guida/06-gruppi-di-caccia.md#guild-war) non vale e non sale.
 
 | Livello | Punti in tutto | Attacco dell'arma |
 |---|---|---|
-| 1 | 50 | +1,5% |
-| 2 | 150 | +3% |
-| 3 | 300 | +4,5% |
-| 4 | 500 | +6% |
-| 5 | 800 | +7,5% |
-| 6 | 1.200 | +9% |
-| 7 | 1.800 | +10,5% |
-| 8 | 2.600 | +12% |
-| 9 | 3.600 | +13,5% |
-| 10 | 5.000 | +15% |
+| 1 | 50 | +2% |
+| 2 | 150 | +4% |
+| 3 | 300 | +6% |
+| 4 | 500 | +8% |
+| 5 | 800 | +10% |
+| 6 | 1.200 | +12% |
+| 7 | 1.800 | +14% |
+| 8 | 2.600 | +16% |
+| 9 | 3.600 | +18% |
+| 10 | 5.000 | +20% |
 
 Il livello e i punti si vedono in **Equip** › Arma e nel **Profilo**, pagina Equipaggiamento.
 

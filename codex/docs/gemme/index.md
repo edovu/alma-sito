@@ -97,9 +97,9 @@ Ognuna cambia il modo di combattere della sua classe: un vantaggio e uno svantag
 | Balestra pesante | Gemma Wyvernheart | colpo potenziato +15% di probabilità; potenziato ×1,1-1,3 | 5.000 |
 | Balestra pesante | Gemma Perforante | il critico ignora il 75% della difesa; niente sanguinamento | 5.000 |
 | Balestra pesante | Gemma Bombe | il colpo potenziato dà esplosione invece del sanguinamento ed è +10% | 5.000 |
-| Arco | Gemma Schivata lunga | schivata 35%; ciclo ×1,1 / ×1,4 / ×1,8 | 5.000 |
-| Arco | Gemma Arco pesante | ciclo ×1,3 / ×1,6 / ×2,1; schivata 15% | 5.000 |
-| Arco | Gemma Contrattacco | dopo una schivata +0,7; niente schivata in più dopo il critico | 5.000 |
+| Arco | Gemma Schivata lunga | schivata 35%; ciclo ×1 / ×1,3 / ×1,7 | 5.000 |
+| Arco | Gemma Arco pesante | ciclo ×1,2 / ×1,5 / ×2; schivata 15% | 5.000 |
+| Arco | Gemma Contrattacco | dopo una schivata +0,6; niente schivata in più dopo il critico | 5.000 |
 | Tonfa | Gemma Ryuki | esplosione del ryuki +45%; KO 10% | 5.000 |
 | Tonfa | Gemma Picchiatore | KO 35%; esplosione del ryuki +15% | 5.000 |
 | Tonfa | Gemma Danza | il critico dà 2 stack di sanguinamento e l'esplosione; colpi 2 e 3 ×1,4 | 5.000 |

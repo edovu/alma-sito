@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Danno base +20 per livello, difesa -1000 (mai sotto 0), critico +0,2; 3 essenze attive in più e 3 abilità attive in meno. Solo con tutti e 5 i pezzi del set Raviente, nessuna gemma.
+Danno base +250 ogni 100 livelli, critico +0,2; 3 essenze attive in più e 3 abilità attive in meno. Niente schivate e niente recupero di stamina (Instancabile resta attivo). Solo con tutti e 5 i pezzi del set Raviente, nessuna gemma.
 
 ## Dove si trova
 
@@ -36,6 +36,10 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.4 | Danno base **+250 ogni 100 livelli** (prima +20 per livello) |
+| 0.14.4 | Tolto il malus di **−1000 difesa** |
+| 0.14.4 | Spegne le **schivate** (Evasione, Evasione assoluta, Evasione potente, Schivata critica, Arco, Iai) e il **recupero di stamina** (Ripresa, Rifornimento, nota gialla del Corno). **Instancabile** resta attivo |
+| 0.14.4 | Le abilità spente non occupano posto tra quelle attive |
 | 0.14.1 (parte 2) | Solo con tutti e 5 i pezzi del set, nessuna gemma |
 | 0.14.1 (parte 2) | Danno base **+20 per ogni tuo livello** (livello 100: **+2.000**, livello 500: **+10.000**), prima +100 fisso |
 | 0.14.1 (parte 2) | Difesa **−1000** (era +200); la difesa non scende mai sotto 0 |

@@ -3,7 +3,7 @@
 I **100 mostri** della caccia arrivano in ordine di grado, dal più facile al più difficile. Battuto l'ultimo si passa al **ciclo** dopo: gli stessi mostri, più forti e con bottino migliore. I cicli sono **10**; dopo il 10 si ripete il 10. Scegli il ciclo dal menu; apri un mostro per vedere cosa lascia.
 
 ??? info "Come crescono i mostri"
-    Dal **mostro 101** (cioè dal ciclo 2) i mostri hanno vita **×1,21** e difesa **×1,155**; la difesa di tutti i mostri della caccia è **−5%**. L'attacco cresce poco a poco lungo tutti i 1000 mostri, da +0% al mostro 1 fino a +15% al mostro 1000; l'esperienza scende poco a poco, fino a −70% al mostro 1000, ma non cala mai da un mostro al successivo (dal mostro 819 resta ferma). Salendo di ciclo, dal 1 al 10, la **vita** cresce fino a **+45%** e la **difesa** cala fino a **−25%**, e i pezzi dei drop calano fino a **−10%**.
+    Dal **mostro 101** (cioè dal ciclo 2) i mostri hanno vita **×1,21** e difesa **×1,155**; la difesa di tutti i mostri della caccia è **−5%**. L'attacco cresce poco a poco lungo tutti i 1000 mostri, da +0% al mostro 1 fino a +15% al mostro 1000; l'esperienza scende poco a poco, fino a −70% al mostro 1000, ma non cala mai da un mostro al successivo (dal mostro 819 resta ferma). Tra un ciclo e l'altro la **vita** fa un salto: il mostro 1 di un ciclo ha almeno il **15%** di vita in più del mostro 100 del ciclo prima. Salendo di ciclo la **difesa** cala fino a **−25%** e i pezzi dei drop calano fino a **−10%**.
 
     Il **livello consigliato** conta anche per l'[esperienza](../profilo/index.md#esperienza-e-livelli). La [Mensa e l'Elezione](../villaggio/index.md#mensa-ed-elezione) del Villaggio fanno salire o scendere la caccia di un ciclo.
 
@@ -17,106 +17,106 @@ I **100 mostri** della caccia arrivano in ordine di grado, dal più facile al pi
 
 | Grado | Mostro | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|---|
-| 1 | [Giaprey](001-giaprey.md) | 1 | 108 | 0 | 48 | 28 | 21 |
-| 2 | [Bullfango](002-bullfango.md) | 3 | 111 | 9 | 62 | 55 | 41 |
-| 3 | [Conga](003-conga.md) | 4 | 150 | 10 | 76 | 90 | 68 |
-| 4 | [Genprey](004-genprey.md) | 6 | 167 | 10 | 113 | 131 | 98 |
-| 5 | [Blango](005-blango.md) | 8 | 190 | 11 | 172 | 175 | 132 |
-| 6 | [Velociprey](006-velociprey.md) | 10 | 206 | 12 | 204 | 223 | 168 |
-| 7 | [Vespoid](007-vespoid.md) | 11 | 222 | 13 | 227 | 274 | 206 |
-| 8 | [Hermitaur](008-hermitaur.md) | 13 | 237 | 14 | 251 | 328 | 247 |
-| 9 | [Giadrome](009-giadrome.md) | 15 | 253 | 15 | 275 | 385 | 290 |
-| 10 | [Remobra](010-remobra.md) | 16 | 270 | 16 | 298 | 443 | 334 |
-| 11 | [Ioprey](011-ioprey.md) | 18 | 287 | 17 | 322 | 504 | 381 |
-| 12 | [Hornetaur](012-hornetaur.md) | 20 | 304 | 18 | 346 | 567 | 429 |
-| 13 | [Ceanataur](013-ceanataur.md) | 21 | 322 | 20 | 369 | 632 | 478 |
-| 14 | [Cephalos](014-cephalos.md) | 23 | 340 | 21 | 392 | 699 | 528 |
-| 15 | [Gendrome](015-gendrome.md) | 25 | 358 | 22 | 415 | 766 | 580 |
-| 16 | [Grande Insetto Tuono](016-grande-insetto-tuono.md) | 26 | 377 | 23 | 438 | 836 | 634 |
-| 17 | [Velocidrome](017-velocidrome.md) | 28 | 395 | 24 | 461 | 908 | 688 |
-| 18 | [Bulldrome](018-bulldrome.md) | 30 | 415 | 25 | 484 | 980 | 744 |
-| 19 | [Re Shakalaka](019-re-shakalaka.md) | 31 | 579 | 27 | 496 | 1.055 | 801 |
-| 20 | [Iodrome](020-iodrome.md) | 33 | 606 | 28 | 496 | 1.130 | 859 |
-| 21 | [Cephadrome](021-cephadrome.md) | 34 | 632 | 28 | 496 | 1.206 | 917 |
-| 22 | [Yian Kut-Ku](022-yian-kut-ku.md) | 36 | 660 | 30 | 497 | 1.284 | 977 |
-| 23 | [Barroth](023-barroth.md) | 38 | 688 | 31 | 501 | 1.363 | 1.038 |
-| 24 | [Regina Vespoid](024-regina-vespoid.md) | 39 | 717 | 32 | 520 | 1.443 | 1.100 |
-| 25 | [Gypceros](025-gypceros.md) | 41 | 745 | 34 | 538 | 1.525 | 1.163 |
-| 26 | [Congalala](026-congalala.md) | 42 | 774 | 35 | 557 | 1.607 | 1.227 |
-| 27 | [Seltas](027-seltas.md) | 44 | 804 | 37 | 576 | 1.691 | 1.291 |
-| 28 | [Daimyo Hermitaur](028-daimyo-hermitaur.md) | 46 | 834 | 38 | 594 | 1.775 | 1.357 |
-| 29 | [Khezu](029-khezu.md) | 47 | 864 | 39 | 613 | 1.860 | 1.423 |
-| 30 | [Hypnocatrice](030-hypnocatrice.md) | 49 | 896 | 41 | 632 | 1.947 | 1.490 |
-| 31 | [Shogun Ceanataur](031-shogun-ceanataur.md) | 50 | 927 | 42 | 650 | 2.033 | 1.558 |
-| 32 | [Tetsucabra](032-tetsucabra.md) | 52 | 959 | 44 | 668 | 2.122 | 1.627 |
-| 33 | [Kushala Daora](033-kushala-daora.md) | 53 | 991 | 45 | 687 | 2.210 | 1.696 |
-| 34 | [Qurupeco](034-qurupeco.md) | 55 | 1.023 | 47 | 705 | 2.301 | 1.766 |
-| 35 | [Blangonga](035-blangonga.md) | 56 | 1.057 | 48 | 724 | 2.392 | 1.837 |
-| 36 | [Ludroth Reale](036-ludroth-reale.md) | 58 | 1.091 | 49 | 742 | 2.483 | 1.909 |
-| 37 | [Nerscylla](037-nerscylla.md) | 60 | 1.124 | 51 | 776 | 2.575 | 1.981 |
-| 38 | [Yian Garuga](038-yian-garuga.md) | 61 | 1.448 | 52 | 751 | 2.668 | 2.054 |
-| 39 | [Rathian](039-rathian.md) | 63 | 1.492 | 54 | 751 | 2.761 | 2.128 |
-| 40 | [Plesioth](040-plesioth.md) | 64 | 1.536 | 56 | 751 | 2.857 | 2.202 |
-| 41 | [Monoblos](041-monoblos.md) | 66 | 1.580 | 58 | 751 | 2.952 | 2.278 |
-| 42 | [Gobul](042-gobul.md) | 67 | 1.625 | 59 | 758 | 3.048 | 2.353 |
-| 43 | [Tigrex](043-tigrex.md) | 69 | 1.670 | 61 | 774 | 3.145 | 2.430 |
-| 44 | [Yian Kut-Ku blu](044-yian-kut-ku-blu.md) | 70 | 1.717 | 63 | 789 | 3.241 | 2.507 |
-| 45 | [Basarios](045-basarios.md) | 72 | 1.763 | 65 | 805 | 3.340 | 2.584 |
-| 46 | [Seltas Regina](046-seltas-regina.md) | 73 | 1.810 | 66 | 822 | 3.438 | 2.663 |
-| 47 | [Malfestio](047-malfestio.md) | 75 | 1.858 | 67 | 837 | 3.537 | 2.741 |
-| 48 | [Lavasioth](048-lavasioth.md) | 76 | 1.906 | 69 | 852 | 3.637 | 2.821 |
-| 49 | [Rathalos](049-rathalos.md) | 78 | 1.954 | 71 | 868 | 3.738 | 2.901 |
-| 50 | [Kirin](050-kirin.md) | 79 | 2.003 | 73 | 883 | 3.839 | 2.982 |
-| 51 | [Gypceros porpora](051-gypceros-porpora.md) | 80 | 2.053 | 75 | 899 | 3.941 | 3.063 |
-| 52 | [Daimyo Hermitaur prugna](052-daimyo-hermitaur-prugna.md) | 82 | 2.103 | 77 | 915 | 4.043 | 3.145 |
-| 53 | [Nargacuga](053-nargacuga.md) | 83 | 2.154 | 79 | 930 | 4.145 | 3.227 |
-| 54 | [Agnaktor](054-agnaktor.md) | 85 | 2.205 | 80 | 945 | 4.249 | 3.310 |
-| 55 | [Teostra](055-teostra.md) | 86 | 2.257 | 82 | 961 | 4.353 | 3.393 |
-| 56 | [Gammoth](056-gammoth.md) | 88 | 2.309 | 84 | 976 | 4.457 | 3.477 |
-| 57 | [Astalos](057-astalos.md) | 89 | 2.361 | 86 | 991 | 4.563 | 3.562 |
-| 58 | [Mizutsune](058-mizutsune.md) | 91 | 2.897 | 87 | 991 | 4.668 | 3.647 |
-| 59 | [Glavenus](059-glavenus.md) | 92 | 2.961 | 90 | 992 | 4.774 | 3.732 |
-| 60 | [Barioth](060-barioth.md) | 93 | 3.026 | 92 | 992 | 4.881 | 3.818 |
-| 61 | [Diablos](061-diablos.md) | 95 | 3.091 | 94 | 992 | 4.987 | 3.905 |
-| 62 | [Lagiacrus](062-lagiacrus.md) | 96 | 3.157 | 96 | 992 | 5.095 | 3.992 |
-| 63 | [Zinogre](063-zinogre.md) | 98 | 3.224 | 98 | 998 | 5.203 | 4.079 |
-| 64 | [Gravios](064-gravios.md) | 99 | 3.291 | 100 | 1.011 | 5.311 | 4.167 |
-| 65 | [Chameleos](065-chameleos.md) | 100 | 3.358 | 102 | 1.026 | 5.420 | 4.256 |
-| 66 | [Khezu rosso](066-khezu-rosso.md) | 102 | 3.427 | 104 | 1.039 | 5.529 | 4.345 |
-| 67 | [Najarala](067-najarala.md) | 103 | 3.496 | 106 | 1.053 | 5.639 | 4.434 |
-| 68 | [Rathian rosa](068-rathian-rosa.md) | 105 | 3.565 | 108 | 1.067 | 5.749 | 4.524 |
-| 69 | [Rathalos azzurro](069-rathalos-azzurro.md) | 106 | 3.635 | 110 | 1.080 | 5.860 | 4.615 |
-| 70 | [Shogun Ceanataur terra](070-shogun-ceanataur-terra.md) | 107 | 3.705 | 112 | 1.093 | 5.971 | 4.706 |
-| 71 | [Congalala smeraldo](071-congalala-smeraldo.md) | 109 | 3.777 | 115 | 1.108 | 6.082 | 4.797 |
-| 72 | [Plesioth verde](072-plesioth-verde.md) | 110 | 3.848 | 117 | 1.121 | 6.194 | 4.889 |
-| 73 | [Blangonga rame](073-blangonga-rame.md) | 111 | 3.920 | 119 | 1.134 | 6.306 | 4.981 |
-| 74 | [Gore Magala](074-gore-magala.md) | 113 | 3.993 | 121 | 1.147 | 6.419 | 5.074 |
-| 75 | [Seregios](075-seregios.md) | 114 | 4.066 | 124 | 1.161 | 6.532 | 5.167 |
-| 76 | [Diablos nera](076-diablos-nera.md) | 115 | 4.140 | 125 | 1.174 | 6.645 | 5.260 |
-| 77 | [Rajang](077-rajang.md) | 117 | 4.214 | 128 | 1.187 | 6.759 | 5.354 |
-| 78 | [Valstrax](078-valstrax.md) | 118 | 4.290 | 130 | 1.201 | 6.873 | 5.449 |
-| 79 | [Monoblos bianco](079-monoblos-bianco.md) | 119 | 4.365 | 132 | 1.222 | 6.987 | 5.544 |
-| 80 | [Uragaan](080-uragaan.md) | 121 | 4.441 | 135 | 1.222 | 7.103 | 5.639 |
-| 81 | [Gravios nero](081-gravios-nero.md) | 122 | 4.518 | 137 | 1.223 | 7.217 | 5.735 |
-| 82 | [Brachydios](082-brachydios.md) | 123 | 4.595 | 140 | 1.223 | 7.333 | 5.831 |
-| 83 | [Yama Tsukami](083-yama-tsukami.md) | 125 | 4.672 | 142 | 1.224 | 7.449 | 5.927 |
-| 84 | [Rathian dorata](084-rathian-dorata.md) | 126 | 4.750 | 144 | 1.227 | 7.565 | 6.024 |
-| 85 | [Deviljho](085-deviljho.md) | 127 | 4.829 | 146 | 1.240 | 7.682 | 6.122 |
-| 86 | [Amatsu](086-amatsu.md) | 129 | 4.908 | 149 | 1.251 | 7.798 | 6.219 |
-| 87 | [Rathalos argentato](087-rathalos-argentato.md) | 130 | 4.989 | 151 | 1.264 | 7.915 | 6.318 |
-| 88 | [Kushala Daora ruggine](088-kushala-daora-ruggine.md) | 131 | 5.069 | 154 | 1.276 | 8.033 | 6.416 |
-| 89 | [Akantor](089-akantor.md) | 133 | 5.150 | 156 | 1.289 | 8.151 | 6.515 |
-| 90 | [Lunastra](090-lunastra.md) | 134 | 5.230 | 159 | 1.300 | 8.269 | 6.614 |
-| 91 | [Ukanlos](091-ukanlos.md) | 135 | 5.313 | 162 | 1.313 | 8.387 | 6.714 |
-| 92 | [Shagaru Magala](092-shagaru-magala.md) | 136 | 5.395 | 163 | 1.325 | 8.507 | 6.814 |
-| 93 | [Rajang furioso](093-rajang-furioso.md) | 138 | 5.477 | 166 | 1.337 | 8.626 | 6.915 |
-| 94 | [Alatreon](094-alatreon.md) | 139 | 5.561 | 169 | 1.350 | 8.744 | 7.016 |
-| 95 | [Lao-Shan Lung](095-lao-shan-lung.md) | 140 | 5.645 | 171 | 1.361 | 8.864 | 7.117 |
-| 96 | [Nakarkos](096-nakarkos.md) | 141 | 5.729 | 174 | 1.373 | 8.984 | 7.219 |
-| 97 | [Shen Gaoren](097-shen-gaoren.md) | 143 | 5.814 | 177 | 1.385 | 9.104 | 7.321 |
-| 98 | [Fatalis](098-fatalis.md) | 144 | 5.900 | 179 | 1.397 | 9.224 | 7.423 |
-| 99 | [Fatalis cremisi](099-fatalis-cremisi.md) | 145 | 5.986 | 181 | 1.409 | 9.345 | 7.526 |
-| 100 | [Fatalis bianco](100-fatalis-bianco.md) | 146 | 6.072 | 184 | 1.421 | 9.466 | 7.629 |
+| 1 | [Giaprey](001-giaprey.md) | 1 | 108 | 0 | 48 | 31 | 21 |
+| 2 | [Bullfango](002-bullfango.md) | 3 | 111 | 9 | 62 | 61 | 41 |
+| 3 | [Conga](003-conga.md) | 4 | 150 | 10 | 76 | 99 | 68 |
+| 4 | [Genprey](004-genprey.md) | 6 | 167 | 10 | 113 | 144 | 98 |
+| 5 | [Blango](005-blango.md) | 8 | 190 | 11 | 172 | 193 | 132 |
+| 6 | [Velociprey](006-velociprey.md) | 10 | 206 | 12 | 204 | 245 | 168 |
+| 7 | [Vespoid](007-vespoid.md) | 11 | 222 | 13 | 227 | 301 | 206 |
+| 8 | [Hermitaur](008-hermitaur.md) | 13 | 237 | 14 | 251 | 361 | 247 |
+| 9 | [Giadrome](009-giadrome.md) | 15 | 253 | 15 | 275 | 424 | 290 |
+| 10 | [Remobra](010-remobra.md) | 16 | 270 | 16 | 298 | 487 | 334 |
+| 11 | [Ioprey](011-ioprey.md) | 18 | 287 | 17 | 322 | 554 | 381 |
+| 12 | [Hornetaur](012-hornetaur.md) | 20 | 304 | 18 | 346 | 624 | 429 |
+| 13 | [Ceanataur](013-ceanataur.md) | 21 | 322 | 20 | 369 | 695 | 478 |
+| 14 | [Cephalos](014-cephalos.md) | 23 | 340 | 21 | 392 | 769 | 528 |
+| 15 | [Gendrome](015-gendrome.md) | 25 | 358 | 22 | 415 | 843 | 580 |
+| 16 | [Grande Insetto Tuono](016-grande-insetto-tuono.md) | 26 | 377 | 23 | 438 | 920 | 634 |
+| 17 | [Velocidrome](017-velocidrome.md) | 28 | 395 | 24 | 461 | 999 | 688 |
+| 18 | [Bulldrome](018-bulldrome.md) | 30 | 415 | 25 | 484 | 1.078 | 744 |
+| 19 | [Re Shakalaka](019-re-shakalaka.md) | 31 | 579 | 27 | 496 | 1.160 | 801 |
+| 20 | [Iodrome](020-iodrome.md) | 33 | 606 | 28 | 496 | 1.243 | 859 |
+| 21 | [Cephadrome](021-cephadrome.md) | 34 | 632 | 28 | 496 | 1.327 | 917 |
+| 22 | [Yian Kut-Ku](022-yian-kut-ku.md) | 36 | 660 | 30 | 497 | 1.412 | 977 |
+| 23 | [Barroth](023-barroth.md) | 38 | 688 | 31 | 501 | 1.499 | 1.038 |
+| 24 | [Regina Vespoid](024-regina-vespoid.md) | 39 | 717 | 32 | 520 | 1.587 | 1.100 |
+| 25 | [Gypceros](025-gypceros.md) | 41 | 745 | 34 | 538 | 1.678 | 1.163 |
+| 26 | [Congalala](026-congalala.md) | 42 | 774 | 35 | 557 | 1.768 | 1.227 |
+| 27 | [Seltas](027-seltas.md) | 44 | 804 | 37 | 576 | 1.860 | 1.291 |
+| 28 | [Daimyo Hermitaur](028-daimyo-hermitaur.md) | 46 | 834 | 38 | 594 | 1.953 | 1.357 |
+| 29 | [Khezu](029-khezu.md) | 47 | 864 | 39 | 613 | 2.046 | 1.423 |
+| 30 | [Hypnocatrice](030-hypnocatrice.md) | 49 | 896 | 41 | 632 | 2.142 | 1.490 |
+| 31 | [Shogun Ceanataur](031-shogun-ceanataur.md) | 50 | 985 | 45 | 650 | 2.236 | 1.558 |
+| 32 | [Tetsucabra](032-tetsucabra.md) | 52 | 1.043 | 48 | 668 | 2.334 | 1.627 |
+| 33 | [Kushala Daora](033-kushala-daora.md) | 53 | 1.102 | 50 | 687 | 2.431 | 1.696 |
+| 34 | [Qurupeco](034-qurupeco.md) | 55 | 1.162 | 53 | 705 | 2.531 | 1.766 |
+| 35 | [Blangonga](035-blangonga.md) | 56 | 1.224 | 56 | 724 | 2.631 | 1.837 |
+| 36 | [Ludroth Reale](036-ludroth-reale.md) | 58 | 1.288 | 59 | 742 | 2.731 | 1.909 |
+| 37 | [Nerscylla](037-nerscylla.md) | 60 | 1.354 | 62 | 776 | 2.833 | 1.981 |
+| 38 | [Yian Garuga](038-yian-garuga.md) | 61 | 1.776 | 65 | 751 | 2.935 | 2.054 |
+| 39 | [Rathian](039-rathian.md) | 63 | 1.863 | 67 | 751 | 3.037 | 2.128 |
+| 40 | [Plesioth](040-plesioth.md) | 64 | 1.952 | 71 | 751 | 3.143 | 2.202 |
+| 41 | [Monoblos](041-monoblos.md) | 66 | 2.043 | 74 | 751 | 3.247 | 2.278 |
+| 42 | [Gobul](042-gobul.md) | 67 | 2.135 | 78 | 758 | 3.353 | 2.353 |
+| 43 | [Tigrex](043-tigrex.md) | 69 | 2.230 | 81 | 774 | 3.460 | 2.430 |
+| 44 | [Yian Kut-Ku blu](044-yian-kut-ku-blu.md) | 70 | 2.327 | 85 | 789 | 3.565 | 2.507 |
+| 45 | [Basarios](045-basarios.md) | 72 | 2.427 | 88 | 805 | 3.674 | 2.584 |
+| 46 | [Seltas Regina](046-seltas-regina.md) | 73 | 2.528 | 92 | 822 | 3.782 | 2.663 |
+| 47 | [Malfestio](047-malfestio.md) | 75 | 2.632 | 96 | 837 | 3.891 | 2.741 |
+| 48 | [Lavasioth](048-lavasioth.md) | 76 | 2.737 | 100 | 852 | 4.001 | 2.821 |
+| 49 | [Rathalos](049-rathalos.md) | 78 | 2.844 | 104 | 868 | 4.112 | 2.901 |
+| 50 | [Kirin](050-kirin.md) | 79 | 2.954 | 107 | 883 | 4.223 | 2.982 |
+| 51 | [Gypceros porpora](051-gypceros-porpora.md) | 80 | 3.066 | 111 | 899 | 4.335 | 3.063 |
+| 52 | [Daimyo Hermitaur prugna](052-daimyo-hermitaur-prugna.md) | 82 | 3.179 | 116 | 915 | 4.447 | 3.145 |
+| 53 | [Nargacuga](053-nargacuga.md) | 83 | 3.295 | 120 | 930 | 4.560 | 3.227 |
+| 54 | [Agnaktor](054-agnaktor.md) | 85 | 3.413 | 124 | 945 | 4.674 | 3.310 |
+| 55 | [Teostra](055-teostra.md) | 86 | 3.533 | 128 | 961 | 4.788 | 3.393 |
+| 56 | [Gammoth](056-gammoth.md) | 88 | 3.655 | 133 | 976 | 4.903 | 3.477 |
+| 57 | [Astalos](057-astalos.md) | 89 | 3.778 | 138 | 991 | 5.019 | 3.562 |
+| 58 | [Mizutsune](058-mizutsune.md) | 91 | 4.685 | 142 | 991 | 5.135 | 3.647 |
+| 59 | [Glavenus](059-glavenus.md) | 92 | 4.839 | 146 | 992 | 5.251 | 3.732 |
+| 60 | [Barioth](060-barioth.md) | 93 | 4.995 | 151 | 992 | 5.369 | 3.818 |
+| 61 | [Diablos](061-diablos.md) | 95 | 5.153 | 157 | 992 | 5.486 | 3.905 |
+| 62 | [Lagiacrus](062-lagiacrus.md) | 96 | 5.313 | 162 | 992 | 5.604 | 3.992 |
+| 63 | [Zinogre](063-zinogre.md) | 98 | 5.477 | 166 | 998 | 5.723 | 4.079 |
+| 64 | [Gravios](064-gravios.md) | 99 | 5.641 | 171 | 1.011 | 5.842 | 4.167 |
+| 65 | [Chameleos](065-chameleos.md) | 100 | 5.810 | 176 | 1.026 | 5.962 | 4.256 |
+| 66 | [Khezu rosso](066-khezu-rosso.md) | 102 | 5.980 | 181 | 1.039 | 6.082 | 4.345 |
+| 67 | [Najarala](067-najarala.md) | 103 | 6.151 | 186 | 1.053 | 6.203 | 4.434 |
+| 68 | [Rathian rosa](068-rathian-rosa.md) | 105 | 6.327 | 192 | 1.067 | 6.324 | 4.524 |
+| 69 | [Rathalos azzurro](069-rathalos-azzurro.md) | 106 | 6.503 | 198 | 1.080 | 6.446 | 4.615 |
+| 70 | [Shogun Ceanataur terra](070-shogun-ceanataur-terra.md) | 107 | 6.683 | 202 | 1.093 | 6.568 | 4.706 |
+| 71 | [Congalala smeraldo](071-congalala-smeraldo.md) | 109 | 6.865 | 208 | 1.108 | 6.690 | 4.797 |
+| 72 | [Plesioth verde](072-plesioth-verde.md) | 110 | 7.048 | 214 | 1.121 | 6.813 | 4.889 |
+| 73 | [Blangonga rame](073-blangonga-rame.md) | 111 | 7.234 | 219 | 1.134 | 6.937 | 4.981 |
+| 74 | [Gore Magala](074-gore-magala.md) | 113 | 7.423 | 225 | 1.147 | 7.061 | 5.074 |
+| 75 | [Seregios](075-seregios.md) | 114 | 7.613 | 231 | 1.161 | 7.185 | 5.167 |
+| 76 | [Diablos nera](076-diablos-nera.md) | 115 | 7.806 | 237 | 1.174 | 7.310 | 5.260 |
+| 77 | [Rajang](077-rajang.md) | 117 | 8.002 | 242 | 1.187 | 7.435 | 5.354 |
+| 78 | [Valstrax](078-valstrax.md) | 118 | 8.199 | 249 | 1.201 | 7.560 | 5.449 |
+| 79 | [Monoblos bianco](079-monoblos-bianco.md) | 119 | 8.398 | 255 | 1.222 | 7.686 | 5.544 |
+| 80 | [Uragaan](080-uragaan.md) | 121 | 8.601 | 261 | 1.222 | 7.813 | 5.639 |
+| 81 | [Gravios nero](081-gravios-nero.md) | 122 | 8.805 | 267 | 1.223 | 7.939 | 5.735 |
+| 82 | [Brachydios](082-brachydios.md) | 123 | 9.011 | 274 | 1.223 | 8.066 | 5.831 |
+| 83 | [Yama Tsukami](083-yama-tsukami.md) | 125 | 9.219 | 279 | 1.224 | 8.194 | 5.927 |
+| 84 | [Rathian dorata](084-rathian-dorata.md) | 126 | 9.430 | 286 | 1.227 | 8.322 | 6.024 |
+| 85 | [Deviljho](085-deviljho.md) | 127 | 9.643 | 293 | 1.240 | 8.450 | 6.122 |
+| 86 | [Amatsu](086-amatsu.md) | 129 | 9.858 | 299 | 1.251 | 8.578 | 6.219 |
+| 87 | [Rathalos argentato](087-rathalos-argentato.md) | 130 | 10.075 | 306 | 1.264 | 8.706 | 6.318 |
+| 88 | [Kushala Daora ruggine](088-kushala-daora-ruggine.md) | 131 | 10.295 | 313 | 1.276 | 8.836 | 6.416 |
+| 89 | [Akantor](089-akantor.md) | 133 | 10.516 | 319 | 1.289 | 8.966 | 6.515 |
+| 90 | [Lunastra](090-lunastra.md) | 134 | 10.740 | 326 | 1.300 | 9.096 | 6.614 |
+| 91 | [Ukanlos](091-ukanlos.md) | 135 | 10.966 | 332 | 1.313 | 9.226 | 6.714 |
+| 92 | [Shagaru Magala](092-shagaru-magala.md) | 136 | 11.194 | 339 | 1.325 | 9.358 | 6.814 |
+| 93 | [Rajang furioso](093-rajang-furioso.md) | 138 | 11.423 | 347 | 1.337 | 9.489 | 6.915 |
+| 94 | [Alatreon](094-alatreon.md) | 139 | 11.656 | 353 | 1.350 | 9.618 | 7.016 |
+| 95 | [Lao-Shan Lung](095-lao-shan-lung.md) | 140 | 11.890 | 361 | 1.361 | 9.750 | 7.117 |
+| 96 | [Nakarkos](096-nakarkos.md) | 141 | 12.126 | 368 | 1.373 | 9.882 | 7.219 |
+| 97 | [Shen Gaoren](097-shen-gaoren.md) | 143 | 12.365 | 375 | 1.385 | 10.014 | 7.321 |
+| 98 | [Fatalis](098-fatalis.md) | 144 | 12.605 | 382 | 1.397 | 10.146 | 7.423 |
+| 99 | [Fatalis cremisi](099-fatalis-cremisi.md) | 145 | 12.848 | 390 | 1.409 | 10.280 | 7.526 |
+| 100 | [Fatalis bianco](100-fatalis-bianco.md) | 146 | 13.092 | 397 | 1.421 | 10.413 | 7.629 |
 
 </div>
 
@@ -126,106 +126,106 @@ I **100 mostri** della caccia arrivano in ordine di grado, dal più facile al pi
 
 | Grado | Mostro | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|---|
-| 1 | [Giaprey](001-giaprey.md) | 148 | 7.452 | 216 | 1.446 | 9.588 | 7.732 |
-| 2 | [Bullfango](002-bullfango.md) | 149 | 7.558 | 218 | 1.446 | 9.709 | 7.836 |
-| 3 | [Conga](003-conga.md) | 150 | 7.664 | 222 | 1.447 | 9.830 | 7.940 |
-| 4 | [Genprey](004-genprey.md) | 151 | 7.772 | 225 | 1.448 | 9.953 | 8.045 |
-| 5 | [Blango](005-blango.md) | 153 | 7.880 | 228 | 1.448 | 10.074 | 8.150 |
-| 6 | [Velociprey](006-velociprey.md) | 154 | 7.987 | 232 | 1.449 | 10.197 | 8.255 |
-| 7 | [Vespoid](007-vespoid.md) | 155 | 8.096 | 235 | 1.456 | 10.320 | 8.361 |
-| 8 | [Hermitaur](008-hermitaur.md) | 156 | 8.206 | 238 | 1.467 | 10.443 | 8.467 |
-| 9 | [Giadrome](009-giadrome.md) | 157 | 8.315 | 240 | 1.479 | 10.566 | 8.573 |
-| 10 | [Remobra](010-remobra.md) | 159 | 8.425 | 244 | 1.490 | 10.689 | 8.680 |
-| 11 | [Ioprey](011-ioprey.md) | 160 | 8.538 | 247 | 1.501 | 10.813 | 8.787 |
-| 12 | [Hornetaur](012-hornetaur.md) | 161 | 8.649 | 250 | 1.512 | 10.937 | 8.894 |
-| 13 | [Ceanataur](013-ceanataur.md) | 162 | 8.762 | 253 | 1.523 | 11.060 | 9.002 |
-| 14 | [Cephalos](014-cephalos.md) | 163 | 8.874 | 257 | 1.535 | 11.184 | 9.110 |
-| 15 | [Gendrome](015-gendrome.md) | 165 | 8.988 | 260 | 1.545 | 11.309 | 9.218 |
-| 16 | [Grande Insetto Tuono](016-grande-insetto-tuono.md) | 166 | 9.102 | 263 | 1.556 | 11.434 | 9.327 |
-| 17 | [Velocidrome](017-velocidrome.md) | 167 | 9.217 | 267 | 1.567 | 11.558 | 9.436 |
-| 18 | [Bulldrome](018-bulldrome.md) | 168 | 9.332 | 270 | 1.578 | 11.684 | 9.545 |
-| 19 | [Re Shakalaka](019-re-shakalaka.md) | 169 | 9.446 | 273 | 1.588 | 11.809 | 9.655 |
-| 20 | [Iodrome](020-iodrome.md) | 170 | 9.564 | 277 | 1.600 | 11.934 | 9.765 |
-| 21 | [Cephadrome](021-cephadrome.md) | 172 | 9.680 | 280 | 1.611 | 12.060 | 9.875 |
-| 22 | [Yian Kut-Ku](022-yian-kut-ku.md) | 173 | 9.797 | 284 | 1.622 | 12.185 | 9.986 |
-| 23 | [Barroth](023-barroth.md) | 174 | 9.915 | 287 | 1.632 | 12.311 | 10.097 |
-| 24 | [Regina Vespoid](024-regina-vespoid.md) | 175 | 10.035 | 291 | 1.643 | 12.437 | 10.208 |
-| 25 | [Gypceros](025-gypceros.md) | 176 | 10.153 | 294 | 1.653 | 12.564 | 10.319 |
-| 26 | [Congalala](026-congalala.md) | 177 | 10.273 | 297 | 1.664 | 12.690 | 10.431 |
-| 27 | [Seltas](027-seltas.md) | 178 | 10.393 | 301 | 1.682 | 12.817 | 10.543 |
-| 28 | [Daimyo Hermitaur](028-daimyo-hermitaur.md) | 180 | 10.514 | 304 | 1.683 | 12.944 | 10.656 |
-| 29 | [Khezu](029-khezu.md) | 181 | 10.635 | 308 | 1.683 | 13.070 | 10.769 |
-| 30 | [Hypnocatrice](030-hypnocatrice.md) | 182 | 10.757 | 312 | 1.684 | 13.198 | 10.882 |
-| 31 | [Shogun Ceanataur](031-shogun-ceanataur.md) | 183 | 10.879 | 315 | 1.685 | 13.325 | 10.995 |
-| 32 | [Tetsucabra](032-tetsucabra.md) | 184 | 11.003 | 318 | 1.685 | 13.452 | 11.109 |
-| 33 | [Kushala Daora](033-kushala-daora.md) | 185 | 11.126 | 323 | 1.695 | 13.580 | 11.223 |
-| 34 | [Qurupeco](034-qurupeco.md) | 186 | 11.249 | 326 | 1.705 | 13.708 | 11.337 |
-| 35 | [Blangonga](035-blangonga.md) | 187 | 11.374 | 329 | 1.715 | 13.835 | 11.452 |
-| 36 | [Ludroth Reale](036-ludroth-reale.md) | 189 | 11.499 | 332 | 1.725 | 13.964 | 11.567 |
-| 37 | [Nerscylla](037-nerscylla.md) | 190 | 11.624 | 337 | 1.736 | 14.092 | 11.682 |
-| 38 | [Yian Garuga](038-yian-garuga.md) | 191 | 11.750 | 340 | 1.746 | 14.220 | 11.798 |
-| 39 | [Rathian](039-rathian.md) | 192 | 11.877 | 343 | 1.755 | 14.349 | 11.914 |
-| 40 | [Plesioth](040-plesioth.md) | 193 | 12.004 | 348 | 1.765 | 14.478 | 12.030 |
-| 41 | [Monoblos](041-monoblos.md) | 194 | 12.133 | 351 | 1.775 | 14.606 | 12.146 |
-| 42 | [Gobul](042-gobul.md) | 195 | 12.261 | 356 | 1.785 | 14.736 | 12.263 |
-| 43 | [Tigrex](043-tigrex.md) | 196 | 12.389 | 359 | 1.795 | 14.865 | 12.380 |
-| 44 | [Yian Kut-Ku blu](044-yian-kut-ku-blu.md) | 197 | 12.519 | 362 | 1.805 | 14.993 | 12.497 |
-| 45 | [Basarios](045-basarios.md) | 198 | 12.648 | 366 | 1.815 | 15.123 | 12.615 |
-| 46 | [Seltas Regina](046-seltas-regina.md) | 199 | 12.778 | 370 | 1.825 | 15.252 | 12.733 |
-| 47 | [Malfestio](047-malfestio.md) | 200 | 12.909 | 374 | 1.834 | 15.381 | 12.851 |
-| 48 | [Lavasioth](048-lavasioth.md) | 201 | 13.040 | 377 | 1.844 | 15.511 | 12.969 |
-| 49 | [Rathalos](049-rathalos.md) | 203 | 13.172 | 382 | 1.853 | 15.641 | 13.088 |
-| 50 | [Kirin](050-kirin.md) | 204 | 13.304 | 385 | 1.863 | 15.771 | 13.207 |
-| 51 | [Gypceros porpora](051-gypceros-porpora.md) | 205 | 13.437 | 390 | 1.873 | 15.900 | 13.326 |
-| 52 | [Daimyo Hermitaur prugna](052-daimyo-hermitaur-prugna.md) | 206 | 13.570 | 393 | 1.883 | 16.031 | 13.446 |
-| 53 | [Nargacuga](053-nargacuga.md) | 207 | 13.704 | 397 | 1.904 | 16.161 | 13.566 |
-| 54 | [Agnaktor](054-agnaktor.md) | 208 | 13.839 | 400 | 1.904 | 16.291 | 13.686 |
-| 55 | [Teostra](055-teostra.md) | 209 | 13.973 | 405 | 1.905 | 16.422 | 13.806 |
-| 56 | [Gammoth](056-gammoth.md) | 210 | 14.109 | 408 | 1.906 | 16.552 | 13.927 |
-| 57 | [Astalos](057-astalos.md) | 211 | 14.244 | 413 | 1.907 | 16.683 | 14.048 |
-| 58 | [Mizutsune](058-mizutsune.md) | 212 | 14.381 | 416 | 1.908 | 16.814 | 14.169 |
-| 59 | [Glavenus](059-glavenus.md) | 213 | 14.518 | 420 | 1.910 | 16.945 | 14.290 |
-| 60 | [Barioth](060-barioth.md) | 214 | 14.654 | 425 | 1.919 | 17.075 | 14.412 |
-| 61 | [Diablos](061-diablos.md) | 215 | 14.792 | 428 | 1.928 | 17.206 | 14.534 |
-| 62 | [Lagiacrus](062-lagiacrus.md) | 216 | 14.930 | 432 | 1.938 | 17.337 | 14.656 |
-| 63 | [Zinogre](063-zinogre.md) | 217 | 15.069 | 437 | 1.947 | 17.468 | 14.779 |
-| 64 | [Gravios](064-gravios.md) | 218 | 15.207 | 440 | 1.956 | 17.600 | 14.901 |
-| 65 | [Chameleos](065-chameleos.md) | 219 | 15.348 | 444 | 1.965 | 17.731 | 15.024 |
-| 66 | [Khezu rosso](066-khezu-rosso.md) | 220 | 15.488 | 449 | 1.974 | 17.862 | 15.148 |
-| 67 | [Najarala](067-najarala.md) | 221 | 15.628 | 452 | 1.983 | 17.994 | 15.271 |
-| 68 | [Rathian rosa](068-rathian-rosa.md) | 222 | 15.770 | 456 | 1.992 | 18.125 | 15.395 |
-| 69 | [Rathalos azzurro](069-rathalos-azzurro.md) | 223 | 15.910 | 461 | 2.001 | 18.256 | 15.519 |
-| 70 | [Shogun Ceanataur terra](070-shogun-ceanataur-terra.md) | 224 | 16.053 | 465 | 2.010 | 18.388 | 15.644 |
-| 71 | [Congalala smeraldo](071-congalala-smeraldo.md) | 225 | 16.195 | 469 | 2.019 | 18.520 | 15.768 |
-| 72 | [Plesioth verde](072-plesioth-verde.md) | 226 | 16.339 | 473 | 2.028 | 18.652 | 15.893 |
-| 73 | [Blangonga rame](073-blangonga-rame.md) | 227 | 16.481 | 477 | 2.037 | 18.784 | 16.018 |
-| 74 | [Gore Magala](074-gore-magala.md) | 228 | 16.625 | 482 | 2.046 | 18.916 | 16.144 |
-| 75 | [Seregios](075-seregios.md) | 229 | 16.769 | 486 | 2.055 | 19.047 | 16.269 |
-| 76 | [Diablos nera](076-diablos-nera.md) | 230 | 16.915 | 489 | 2.063 | 19.179 | 16.395 |
-| 77 | [Rajang](077-rajang.md) | 231 | 17.060 | 494 | 2.072 | 19.311 | 16.521 |
-| 78 | [Valstrax](078-valstrax.md) | 232 | 17.205 | 498 | 2.081 | 19.444 | 16.648 |
-| 79 | [Monoblos bianco](079-monoblos-bianco.md) | 233 | 17.351 | 503 | 2.090 | 19.576 | 16.774 |
-| 80 | [Uragaan](080-uragaan.md) | 234 | 17.498 | 507 | 2.097 | 19.709 | 16.901 |
-| 81 | [Gravios nero](081-gravios-nero.md) | 234 | 17.645 | 511 | 2.106 | 19.840 | 17.028 |
-| 82 | [Brachydios](082-brachydios.md) | 235 | 17.793 | 515 | 2.115 | 19.973 | 17.156 |
-| 83 | [Yama Tsukami](083-yama-tsukami.md) | 236 | 17.941 | 519 | 2.131 | 20.105 | 17.283 |
-| 84 | [Rathian dorata](084-rathian-dorata.md) | 237 | 18.088 | 523 | 2.132 | 20.238 | 17.411 |
-| 85 | [Deviljho](085-deviljho.md) | 238 | 18.237 | 528 | 2.133 | 20.371 | 17.539 |
-| 86 | [Amatsu](086-amatsu.md) | 239 | 18.387 | 532 | 2.134 | 20.503 | 17.667 |
-| 87 | [Rathalos argentato](087-rathalos-argentato.md) | 240 | 18.536 | 537 | 2.134 | 20.636 | 17.796 |
-| 88 | [Kushala Daora ruggine](088-kushala-daora-ruggine.md) | 241 | 18.687 | 541 | 2.135 | 20.768 | 17.925 |
-| 89 | [Akantor](089-akantor.md) | 242 | 18.837 | 545 | 2.139 | 20.901 | 18.054 |
-| 90 | [Lunastra](090-lunastra.md) | 243 | 18.989 | 550 | 2.147 | 21.033 | 18.183 |
-| 91 | [Ukanlos](091-ukanlos.md) | 244 | 19.140 | 554 | 2.156 | 21.166 | 18.313 |
-| 92 | [Shagaru Magala](092-shagaru-magala.md) | 245 | 19.292 | 559 | 2.164 | 21.299 | 18.443 |
-| 93 | [Rajang furioso](093-rajang-furioso.md) | 246 | 19.443 | 563 | 2.172 | 21.432 | 18.573 |
-| 94 | [Alatreon](094-alatreon.md) | 247 | 19.597 | 567 | 2.180 | 21.565 | 18.703 |
-| 95 | [Lao-Shan Lung](095-lao-shan-lung.md) | 247 | 19.750 | 572 | 2.188 | 21.698 | 18.833 |
-| 96 | [Nakarkos](096-nakarkos.md) | 248 | 19.903 | 576 | 2.197 | 21.831 | 18.964 |
-| 97 | [Shen Gaoren](097-shen-gaoren.md) | 249 | 20.057 | 580 | 2.205 | 21.963 | 19.095 |
-| 98 | [Fatalis](098-fatalis.md) | 250 | 20.212 | 585 | 2.213 | 22.096 | 19.226 |
-| 99 | [Fatalis cremisi](099-fatalis-cremisi.md) | 251 | 20.368 | 589 | 2.221 | 22.229 | 19.358 |
-| 100 | [Fatalis bianco](100-fatalis-bianco.md) | 252 | 20.525 | 595 | 2.229 | 22.363 | 19.489 |
+| 1 | [Giaprey](001-giaprey.md) | 148 | 16.140 | 454 | 1.446 | 10.547 | 7.732 |
+| 2 | [Bullfango](002-bullfango.md) | 149 | 16.441 | 463 | 1.446 | 10.680 | 7.836 |
+| 3 | [Conga](003-conga.md) | 150 | 16.745 | 472 | 1.447 | 10.813 | 7.940 |
+| 4 | [Genprey](004-genprey.md) | 151 | 17.050 | 480 | 1.448 | 10.948 | 8.045 |
+| 5 | [Blango](005-blango.md) | 153 | 17.359 | 489 | 1.448 | 11.081 | 8.150 |
+| 6 | [Velociprey](006-velociprey.md) | 154 | 17.670 | 497 | 1.449 | 11.217 | 8.255 |
+| 7 | [Vespoid](007-vespoid.md) | 155 | 17.983 | 507 | 1.456 | 11.352 | 8.361 |
+| 8 | [Hermitaur](008-hermitaur.md) | 156 | 18.299 | 515 | 1.467 | 11.487 | 8.467 |
+| 9 | [Giadrome](009-giadrome.md) | 157 | 18.617 | 524 | 1.479 | 11.623 | 8.573 |
+| 10 | [Remobra](010-remobra.md) | 159 | 18.938 | 534 | 1.490 | 11.758 | 8.680 |
+| 11 | [Ioprey](011-ioprey.md) | 160 | 19.261 | 542 | 1.501 | 11.894 | 8.787 |
+| 12 | [Hornetaur](012-hornetaur.md) | 161 | 19.585 | 551 | 1.512 | 12.031 | 8.894 |
+| 13 | [Ceanataur](013-ceanataur.md) | 162 | 19.913 | 560 | 1.523 | 12.166 | 9.002 |
+| 14 | [Cephalos](014-cephalos.md) | 163 | 20.243 | 570 | 1.535 | 12.302 | 9.110 |
+| 15 | [Gendrome](015-gendrome.md) | 165 | 20.575 | 579 | 1.545 | 12.440 | 9.218 |
+| 16 | [Grande Insetto Tuono](016-grande-insetto-tuono.md) | 166 | 20.910 | 589 | 1.556 | 12.577 | 9.327 |
+| 17 | [Velocidrome](017-velocidrome.md) | 167 | 21.246 | 599 | 1.567 | 12.714 | 9.436 |
+| 18 | [Bulldrome](018-bulldrome.md) | 168 | 21.586 | 608 | 1.578 | 12.852 | 9.545 |
+| 19 | [Re Shakalaka](019-re-shakalaka.md) | 169 | 21.928 | 617 | 1.588 | 12.990 | 9.655 |
+| 20 | [Iodrome](020-iodrome.md) | 170 | 22.272 | 627 | 1.600 | 13.127 | 9.765 |
+| 21 | [Cephadrome](021-cephadrome.md) | 172 | 22.619 | 637 | 1.611 | 13.266 | 9.875 |
+| 22 | [Yian Kut-Ku](022-yian-kut-ku.md) | 173 | 22.967 | 647 | 1.622 | 13.404 | 9.986 |
+| 23 | [Barroth](023-barroth.md) | 174 | 23.318 | 656 | 1.632 | 13.542 | 10.097 |
+| 24 | [Regina Vespoid](024-regina-vespoid.md) | 175 | 23.670 | 667 | 1.643 | 13.681 | 10.208 |
+| 25 | [Gypceros](025-gypceros.md) | 176 | 24.026 | 677 | 1.653 | 13.820 | 10.319 |
+| 26 | [Congalala](026-congalala.md) | 177 | 24.384 | 686 | 1.664 | 13.959 | 10.431 |
+| 27 | [Seltas](027-seltas.md) | 178 | 24.743 | 697 | 1.682 | 14.099 | 10.543 |
+| 28 | [Daimyo Hermitaur](028-daimyo-hermitaur.md) | 180 | 25.105 | 706 | 1.683 | 14.238 | 10.656 |
+| 29 | [Khezu](029-khezu.md) | 181 | 25.471 | 717 | 1.683 | 14.377 | 10.769 |
+| 30 | [Hypnocatrice](030-hypnocatrice.md) | 182 | 25.837 | 727 | 1.684 | 14.518 | 10.882 |
+| 31 | [Shogun Ceanataur](031-shogun-ceanataur.md) | 183 | 26.205 | 737 | 1.685 | 14.658 | 10.995 |
+| 32 | [Tetsucabra](032-tetsucabra.md) | 184 | 26.576 | 748 | 1.685 | 14.797 | 11.109 |
+| 33 | [Kushala Daora](033-kushala-daora.md) | 185 | 26.950 | 758 | 1.695 | 14.938 | 11.223 |
+| 34 | [Qurupeco](034-qurupeco.md) | 186 | 27.325 | 769 | 1.705 | 15.079 | 11.337 |
+| 35 | [Blangonga](035-blangonga.md) | 187 | 27.703 | 780 | 1.715 | 15.219 | 11.452 |
+| 36 | [Ludroth Reale](036-ludroth-reale.md) | 189 | 28.083 | 790 | 1.725 | 15.360 | 11.567 |
+| 37 | [Nerscylla](037-nerscylla.md) | 190 | 28.465 | 801 | 1.736 | 15.501 | 11.682 |
+| 38 | [Yian Garuga](038-yian-garuga.md) | 191 | 28.849 | 812 | 1.746 | 15.642 | 11.798 |
+| 39 | [Rathian](039-rathian.md) | 192 | 29.235 | 822 | 1.755 | 15.784 | 11.914 |
+| 40 | [Plesioth](040-plesioth.md) | 193 | 29.623 | 834 | 1.765 | 15.926 | 12.030 |
+| 41 | [Monoblos](041-monoblos.md) | 194 | 30.014 | 845 | 1.775 | 16.067 | 12.146 |
+| 42 | [Gobul](042-gobul.md) | 195 | 30.406 | 856 | 1.785 | 16.210 | 12.263 |
+| 43 | [Tigrex](043-tigrex.md) | 196 | 30.802 | 867 | 1.795 | 16.352 | 12.380 |
+| 44 | [Yian Kut-Ku blu](044-yian-kut-ku-blu.md) | 197 | 31.197 | 878 | 1.805 | 16.492 | 12.497 |
+| 45 | [Basarios](045-basarios.md) | 198 | 31.597 | 890 | 1.815 | 16.635 | 12.615 |
+| 46 | [Seltas Regina](046-seltas-regina.md) | 199 | 31.998 | 900 | 1.825 | 16.777 | 12.733 |
+| 47 | [Malfestio](047-malfestio.md) | 200 | 32.401 | 912 | 1.834 | 16.919 | 12.851 |
+| 48 | [Lavasioth](048-lavasioth.md) | 201 | 32.807 | 924 | 1.844 | 17.062 | 12.969 |
+| 49 | [Rathalos](049-rathalos.md) | 203 | 33.213 | 934 | 1.853 | 17.205 | 13.088 |
+| 50 | [Kirin](050-kirin.md) | 204 | 33.623 | 946 | 1.863 | 17.348 | 13.207 |
+| 51 | [Gypceros porpora](051-gypceros-porpora.md) | 205 | 34.035 | 958 | 1.873 | 17.490 | 13.326 |
+| 52 | [Daimyo Hermitaur prugna](052-daimyo-hermitaur-prugna.md) | 206 | 34.447 | 969 | 1.883 | 17.634 | 13.446 |
+| 53 | [Nargacuga](053-nargacuga.md) | 207 | 34.863 | 981 | 1.904 | 17.777 | 13.566 |
+| 54 | [Agnaktor](054-agnaktor.md) | 208 | 35.281 | 994 | 1.904 | 17.920 | 13.686 |
+| 55 | [Teostra](055-teostra.md) | 209 | 35.701 | 1.005 | 1.905 | 18.064 | 13.806 |
+| 56 | [Gammoth](056-gammoth.md) | 210 | 36.122 | 1.017 | 1.906 | 18.207 | 13.927 |
+| 57 | [Astalos](057-astalos.md) | 211 | 36.546 | 1.029 | 1.907 | 18.351 | 14.048 |
+| 58 | [Mizutsune](058-mizutsune.md) | 212 | 36.972 | 1.041 | 1.908 | 18.495 | 14.169 |
+| 59 | [Glavenus](059-glavenus.md) | 213 | 37.399 | 1.053 | 1.910 | 18.640 | 14.290 |
+| 60 | [Barioth](060-barioth.md) | 214 | 37.828 | 1.065 | 1.919 | 18.782 | 14.412 |
+| 61 | [Diablos](061-diablos.md) | 215 | 38.259 | 1.077 | 1.928 | 18.927 | 14.534 |
+| 62 | [Lagiacrus](062-lagiacrus.md) | 216 | 38.693 | 1.089 | 1.938 | 19.071 | 14.656 |
+| 63 | [Zinogre](063-zinogre.md) | 217 | 39.129 | 1.101 | 1.947 | 19.215 | 14.779 |
+| 64 | [Gravios](064-gravios.md) | 218 | 39.566 | 1.114 | 1.956 | 19.360 | 14.901 |
+| 65 | [Chameleos](065-chameleos.md) | 219 | 40.005 | 1.127 | 1.965 | 19.504 | 15.024 |
+| 66 | [Khezu rosso](066-khezu-rosso.md) | 220 | 40.445 | 1.138 | 1.974 | 19.648 | 15.148 |
+| 67 | [Najarala](067-najarala.md) | 221 | 40.890 | 1.151 | 1.983 | 19.793 | 15.271 |
+| 68 | [Rathian rosa](068-rathian-rosa.md) | 222 | 41.334 | 1.164 | 1.992 | 19.938 | 15.395 |
+| 69 | [Rathalos azzurro](069-rathalos-azzurro.md) | 223 | 41.781 | 1.175 | 2.001 | 20.082 | 15.519 |
+| 70 | [Shogun Ceanataur terra](070-shogun-ceanataur-terra.md) | 224 | 42.230 | 1.188 | 2.010 | 20.227 | 15.644 |
+| 71 | [Congalala smeraldo](071-congalala-smeraldo.md) | 225 | 42.682 | 1.202 | 2.019 | 20.372 | 15.768 |
+| 72 | [Plesioth verde](072-plesioth-verde.md) | 226 | 43.133 | 1.214 | 2.028 | 20.517 | 15.893 |
+| 73 | [Blangonga rame](073-blangonga-rame.md) | 227 | 43.588 | 1.227 | 2.037 | 20.662 | 16.018 |
+| 74 | [Gore Magala](074-gore-magala.md) | 228 | 44.044 | 1.240 | 2.046 | 20.808 | 16.144 |
+| 75 | [Seregios](075-seregios.md) | 229 | 44.503 | 1.252 | 2.055 | 20.952 | 16.269 |
+| 76 | [Diablos nera](076-diablos-nera.md) | 230 | 44.964 | 1.265 | 2.063 | 21.097 | 16.395 |
+| 77 | [Rajang](077-rajang.md) | 231 | 45.425 | 1.279 | 2.072 | 21.242 | 16.521 |
+| 78 | [Valstrax](078-valstrax.md) | 232 | 45.889 | 1.292 | 2.081 | 21.388 | 16.648 |
+| 79 | [Monoblos bianco](079-monoblos-bianco.md) | 233 | 46.355 | 1.305 | 2.090 | 21.534 | 16.774 |
+| 80 | [Uragaan](080-uragaan.md) | 234 | 46.822 | 1.318 | 2.097 | 21.680 | 16.901 |
+| 81 | [Gravios nero](081-gravios-nero.md) | 234 | 47.292 | 1.331 | 2.106 | 21.824 | 17.028 |
+| 82 | [Brachydios](082-brachydios.md) | 235 | 47.762 | 1.345 | 2.115 | 21.970 | 17.156 |
+| 83 | [Yama Tsukami](083-yama-tsukami.md) | 236 | 48.235 | 1.358 | 2.131 | 22.116 | 17.283 |
+| 84 | [Rathian dorata](084-rathian-dorata.md) | 237 | 48.711 | 1.371 | 2.132 | 22.262 | 17.411 |
+| 85 | [Deviljho](085-deviljho.md) | 238 | 49.187 | 1.384 | 2.133 | 22.408 | 17.539 |
+| 86 | [Amatsu](086-amatsu.md) | 239 | 49.666 | 1.398 | 2.134 | 22.553 | 17.667 |
+| 87 | [Rathalos argentato](087-rathalos-argentato.md) | 240 | 50.146 | 1.412 | 2.134 | 22.700 | 17.796 |
+| 88 | [Kushala Daora ruggine](088-kushala-daora-ruggine.md) | 241 | 50.628 | 1.425 | 2.135 | 22.845 | 17.925 |
+| 89 | [Akantor](089-akantor.md) | 242 | 51.112 | 1.439 | 2.139 | 22.991 | 18.054 |
+| 90 | [Lunastra](090-lunastra.md) | 243 | 51.597 | 1.452 | 2.147 | 23.136 | 18.183 |
+| 91 | [Ukanlos](091-ukanlos.md) | 244 | 52.083 | 1.466 | 2.156 | 23.283 | 18.313 |
+| 92 | [Shagaru Magala](092-shagaru-magala.md) | 245 | 52.573 | 1.480 | 2.164 | 23.429 | 18.443 |
+| 93 | [Rajang furioso](093-rajang-furioso.md) | 246 | 53.063 | 1.493 | 2.172 | 23.575 | 18.573 |
+| 94 | [Alatreon](094-alatreon.md) | 247 | 53.557 | 1.507 | 2.180 | 23.722 | 18.703 |
+| 95 | [Lao-Shan Lung](095-lao-shan-lung.md) | 247 | 54.051 | 1.522 | 2.188 | 23.868 | 18.833 |
+| 96 | [Nakarkos](096-nakarkos.md) | 248 | 54.547 | 1.535 | 2.197 | 24.014 | 18.964 |
+| 97 | [Shen Gaoren](097-shen-gaoren.md) | 249 | 55.044 | 1.549 | 2.205 | 24.159 | 19.095 |
+| 98 | [Fatalis](098-fatalis.md) | 250 | 55.544 | 1.564 | 2.213 | 24.306 | 19.226 |
+| 99 | [Fatalis cremisi](099-fatalis-cremisi.md) | 251 | 56.045 | 1.578 | 2.221 | 24.452 | 19.358 |
+| 100 | [Fatalis bianco](100-fatalis-bianco.md) | 252 | 56.547 | 1.592 | 2.229 | 24.599 | 19.489 |
 
 </div>
 
@@ -235,106 +235,106 @@ I **100 mostri** della caccia arrivano in ordine di grado, dal più facile al pi
 
 | Grado | Mostro | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|---|
-| 1 | [Giaprey](001-giaprey.md) | 253 | 20.684 | 599 | 2.237 | 22.496 | 19.621 |
-| 2 | [Bullfango](002-bullfango.md) | 254 | 20.843 | 603 | 2.245 | 22.629 | 19.753 |
-| 3 | [Conga](003-conga.md) | 255 | 21.006 | 608 | 2.253 | 22.761 | 19.886 |
-| 4 | [Genprey](004-genprey.md) | 255 | 21.169 | 613 | 2.261 | 22.894 | 20.018 |
-| 5 | [Blango](005-blango.md) | 256 | 21.335 | 618 | 2.269 | 23.027 | 20.151 |
-| 6 | [Velociprey](006-velociprey.md) | 257 | 21.502 | 622 | 2.277 | 23.161 | 20.284 |
-| 7 | [Vespoid](007-vespoid.md) | 258 | 21.670 | 628 | 2.284 | 23.294 | 20.418 |
-| 8 | [Hermitaur](008-hermitaur.md) | 259 | 21.841 | 632 | 2.292 | 23.427 | 20.551 |
-| 9 | [Giadrome](009-giadrome.md) | 260 | 22.012 | 638 | 2.300 | 23.560 | 20.685 |
-| 10 | [Remobra](010-remobra.md) | 261 | 22.185 | 642 | 2.308 | 23.693 | 20.819 |
-| 11 | [Ioprey](011-ioprey.md) | 262 | 22.361 | 647 | 2.316 | 23.826 | 20.953 |
-| 12 | [Hornetaur](012-hornetaur.md) | 262 | 22.539 | 653 | 2.323 | 23.959 | 21.087 |
-| 13 | [Ceanataur](013-ceanataur.md) | 263 | 22.717 | 657 | 2.331 | 24.093 | 21.222 |
-| 14 | [Cephalos](014-cephalos.md) | 264 | 22.897 | 663 | 2.339 | 24.226 | 21.357 |
-| 15 | [Gendrome](015-gendrome.md) | 265 | 23.080 | 668 | 2.347 | 24.359 | 21.492 |
-| 16 | [Grande Insetto Tuono](016-grande-insetto-tuono.md) | 266 | 23.263 | 674 | 2.365 | 24.492 | 21.627 |
-| 17 | [Velocidrome](017-velocidrome.md) | 267 | 23.450 | 679 | 2.366 | 24.625 | 21.763 |
-| 18 | [Bulldrome](018-bulldrome.md) | 267 | 23.637 | 685 | 2.367 | 24.758 | 21.898 |
-| 19 | [Re Shakalaka](019-re-shakalaka.md) | 268 | 23.827 | 690 | 2.368 | 24.891 | 22.034 |
-| 20 | [Iodrome](020-iodrome.md) | 269 | 24.019 | 696 | 2.368 | 25.024 | 22.170 |
-| 21 | [Cephadrome](021-cephadrome.md) | 270 | 24.212 | 701 | 2.369 | 25.157 | 22.307 |
-| 22 | [Yian Kut-Ku](022-yian-kut-ku.md) | 271 | 24.407 | 707 | 2.370 | 25.290 | 22.443 |
-| 23 | [Barroth](023-barroth.md) | 272 | 24.604 | 712 | 2.375 | 25.424 | 22.580 |
-| 24 | [Regina Vespoid](024-regina-vespoid.md) | 272 | 24.804 | 718 | 2.382 | 25.556 | 22.717 |
-| 25 | [Gypceros](025-gypceros.md) | 273 | 25.005 | 724 | 2.389 | 25.689 | 22.854 |
-| 26 | [Congalala](026-congalala.md) | 274 | 25.207 | 730 | 2.397 | 25.823 | 22.992 |
-| 27 | [Seltas](027-seltas.md) | 275 | 25.412 | 736 | 2.404 | 25.955 | 23.129 |
-| 28 | [Daimyo Hermitaur](028-daimyo-hermitaur.md) | 276 | 25.619 | 742 | 2.411 | 26.089 | 23.267 |
-| 29 | [Khezu](029-khezu.md) | 276 | 25.827 | 748 | 2.418 | 26.221 | 23.405 |
-| 30 | [Hypnocatrice](030-hypnocatrice.md) | 277 | 26.038 | 754 | 2.426 | 26.355 | 23.544 |
-| 31 | [Shogun Ceanataur](031-shogun-ceanataur.md) | 278 | 26.251 | 760 | 2.433 | 26.487 | 23.682 |
-| 32 | [Tetsucabra](032-tetsucabra.md) | 279 | 26.466 | 766 | 2.440 | 26.620 | 23.821 |
-| 33 | [Kushala Daora](033-kushala-daora.md) | 280 | 26.683 | 772 | 2.447 | 26.754 | 23.960 |
-| 34 | [Qurupeco](034-qurupeco.md) | 280 | 26.902 | 779 | 2.454 | 26.886 | 24.099 |
-| 35 | [Blangonga](035-blangonga.md) | 281 | 27.123 | 786 | 2.461 | 27.019 | 24.238 |
-| 36 | [Ludroth Reale](036-ludroth-reale.md) | 282 | 27.346 | 792 | 2.470 | 27.152 | 24.378 |
-| 37 | [Nerscylla](037-nerscylla.md) | 283 | 27.571 | 799 | 2.477 | 27.284 | 24.518 |
-| 38 | [Yian Garuga](038-yian-garuga.md) | 284 | 27.799 | 805 | 2.484 | 27.417 | 24.658 |
-| 39 | [Rathian](039-rathian.md) | 284 | 28.028 | 812 | 2.491 | 27.550 | 24.798 |
-| 40 | [Plesioth](040-plesioth.md) | 285 | 28.261 | 819 | 2.498 | 27.683 | 24.938 |
-| 41 | [Monoblos](041-monoblos.md) | 286 | 28.494 | 825 | 2.505 | 27.815 | 25.079 |
-| 42 | [Gobul](042-gobul.md) | 287 | 28.730 | 832 | 2.512 | 27.948 | 25.220 |
-| 43 | [Tigrex](043-tigrex.md) | 288 | 28.969 | 838 | 2.519 | 28.080 | 25.361 |
-| 44 | [Yian Kut-Ku blu](044-yian-kut-ku-blu.md) | 288 | 29.209 | 846 | 2.526 | 28.212 | 25.502 |
-| 45 | [Basarios](045-basarios.md) | 289 | 29.453 | 853 | 2.533 | 28.345 | 25.643 |
-| 46 | [Seltas Regina](046-seltas-regina.md) | 290 | 29.697 | 860 | 2.540 | 28.478 | 25.785 |
-| 47 | [Malfestio](047-malfestio.md) | 291 | 29.945 | 867 | 2.546 | 28.610 | 25.927 |
-| 48 | [Lavasioth](048-lavasioth.md) | 291 | 30.194 | 875 | 2.553 | 28.742 | 26.069 |
-| 49 | [Rathalos](049-rathalos.md) | 292 | 30.447 | 881 | 2.560 | 28.875 | 26.211 |
-| 50 | [Kirin](050-kirin.md) | 293 | 30.701 | 889 | 2.567 | 29.007 | 26.353 |
-| 51 | [Gypceros porpora](051-gypceros-porpora.md) | 294 | 30.958 | 896 | 2.574 | 29.139 | 26.496 |
-| 52 | [Daimyo Hermitaur prugna](052-daimyo-hermitaur-prugna.md) | 294 | 31.217 | 904 | 2.581 | 29.271 | 26.639 |
-| 53 | [Nargacuga](053-nargacuga.md) | 295 | 31.478 | 912 | 2.595 | 29.404 | 26.782 |
-| 54 | [Agnaktor](054-agnaktor.md) | 296 | 31.742 | 919 | 2.596 | 29.536 | 26.925 |
-| 55 | [Teostra](055-teostra.md) | 297 | 32.008 | 927 | 2.597 | 29.668 | 27.068 |
-| 56 | [Gammoth](056-gammoth.md) | 297 | 32.278 | 935 | 2.597 | 29.800 | 27.212 |
-| 57 | [Astalos](057-astalos.md) | 298 | 32.549 | 943 | 2.598 | 29.931 | 27.356 |
-| 58 | [Mizutsune](058-mizutsune.md) | 299 | 32.822 | 950 | 2.599 | 30.063 | 27.500 |
-| 59 | [Glavenus](059-glavenus.md) | 300 | 33.098 | 958 | 2.600 | 30.196 | 27.644 |
-| 60 | [Barioth](060-barioth.md) | 300 | 33.378 | 967 | 2.604 | 30.327 | 27.788 |
-| 61 | [Diablos](061-diablos.md) | 301 | 33.659 | 974 | 2.610 | 30.459 | 27.933 |
-| 62 | [Lagiacrus](062-lagiacrus.md) | 302 | 33.943 | 983 | 2.617 | 30.590 | 28.078 |
-| 63 | [Zinogre](063-zinogre.md) | 302 | 34.230 | 991 | 2.623 | 30.722 | 28.223 |
-| 64 | [Gravios](064-gravios.md) | 303 | 34.518 | 1.000 | 2.630 | 30.854 | 28.368 |
-| 65 | [Chameleos](065-chameleos.md) | 304 | 34.810 | 1.008 | 2.636 | 30.985 | 28.513 |
-| 66 | [Khezu rosso](066-khezu-rosso.md) | 305 | 35.105 | 1.016 | 2.643 | 31.117 | 28.659 |
-| 67 | [Najarala](067-najarala.md) | 305 | 35.401 | 1.025 | 2.649 | 31.248 | 28.804 |
-| 68 | [Rathian rosa](068-rathian-rosa.md) | 306 | 35.701 | 1.034 | 2.655 | 31.378 | 28.950 |
-| 69 | [Rathalos azzurro](069-rathalos-azzurro.md) | 307 | 36.004 | 1.042 | 2.662 | 31.510 | 29.096 |
-| 70 | [Shogun Ceanataur terra](070-shogun-ceanataur-terra.md) | 307 | 36.308 | 1.051 | 2.668 | 31.641 | 29.243 |
-| 71 | [Congalala smeraldo](071-congalala-smeraldo.md) | 308 | 36.616 | 1.060 | 2.676 | 31.772 | 29.389 |
-| 72 | [Plesioth verde](072-plesioth-verde.md) | 309 | 36.927 | 1.069 | 2.682 | 31.903 | 29.536 |
-| 73 | [Blangonga rame](073-blangonga-rame.md) | 309 | 37.240 | 1.079 | 2.688 | 32.034 | 29.683 |
-| 74 | [Gore Magala](074-gore-magala.md) | 310 | 37.556 | 1.087 | 2.694 | 32.165 | 29.830 |
-| 75 | [Seregios](075-seregios.md) | 311 | 37.874 | 1.096 | 2.701 | 32.296 | 29.977 |
-| 76 | [Diablos nera](076-diablos-nera.md) | 312 | 38.196 | 1.106 | 2.707 | 32.426 | 30.125 |
-| 77 | [Rajang](077-rajang.md) | 312 | 38.522 | 1.115 | 2.713 | 32.557 | 30.272 |
-| 78 | [Valstrax](078-valstrax.md) | 313 | 38.848 | 1.125 | 2.719 | 32.688 | 30.420 |
-| 79 | [Monoblos bianco](079-monoblos-bianco.md) | 314 | 39.180 | 1.135 | 2.726 | 32.819 | 30.568 |
-| 80 | [Uragaan](080-uragaan.md) | 314 | 39.513 | 1.144 | 2.732 | 32.948 | 30.716 |
-| 81 | [Gravios nero](081-gravios-nero.md) | 315 | 39.849 | 1.153 | 2.738 | 33.079 | 30.865 |
-| 82 | [Brachydios](082-brachydios.md) | 316 | 40.188 | 1.163 | 2.744 | 33.209 | 31.013 |
-| 83 | [Yama Tsukami](083-yama-tsukami.md) | 316 | 40.530 | 1.173 | 2.750 | 33.339 | 31.162 |
-| 84 | [Rathian dorata](084-rathian-dorata.md) | 317 | 40.875 | 1.184 | 2.756 | 33.469 | 31.311 |
-| 85 | [Deviljho](085-deviljho.md) | 318 | 41.222 | 1.194 | 2.762 | 33.600 | 31.460 |
-| 86 | [Amatsu](086-amatsu.md) | 318 | 41.574 | 1.204 | 2.769 | 33.729 | 31.609 |
-| 87 | [Rathalos argentato](087-rathalos-argentato.md) | 319 | 41.928 | 1.214 | 2.775 | 33.859 | 31.759 |
-| 88 | [Kushala Daora ruggine](088-kushala-daora-ruggine.md) | 320 | 42.286 | 1.225 | 2.781 | 33.989 | 31.909 |
-| 89 | [Akantor](089-akantor.md) | 320 | 42.646 | 1.234 | 2.787 | 34.119 | 32.058 |
-| 90 | [Lunastra](090-lunastra.md) | 321 | 43.009 | 1.245 | 2.793 | 34.249 | 32.208 |
-| 91 | [Ukanlos](091-ukanlos.md) | 322 | 43.376 | 1.256 | 2.799 | 34.378 | 32.359 |
-| 92 | [Shagaru Magala](092-shagaru-magala.md) | 322 | 43.746 | 1.266 | 2.805 | 34.507 | 32.509 |
-| 93 | [Rajang furioso](093-rajang-furioso.md) | 323 | 44.119 | 1.277 | 2.811 | 34.636 | 32.660 |
-| 94 | [Alatreon](094-alatreon.md) | 324 | 44.494 | 1.288 | 2.827 | 34.766 | 32.810 |
-| 95 | [Lao-Shan Lung](095-lao-shan-lung.md) | 324 | 44.874 | 1.299 | 2.827 | 34.894 | 32.961 |
-| 96 | [Nakarkos](096-nakarkos.md) | 325 | 45.256 | 1.310 | 2.828 | 35.024 | 33.112 |
-| 97 | [Shen Gaoren](097-shen-gaoren.md) | 326 | 45.642 | 1.321 | 2.829 | 35.153 | 33.264 |
-| 98 | [Fatalis](098-fatalis.md) | 326 | 46.032 | 1.333 | 2.830 | 35.282 | 33.415 |
-| 99 | [Fatalis cremisi](099-fatalis-cremisi.md) | 327 | 46.424 | 1.344 | 2.831 | 35.411 | 33.567 |
-| 100 | [Fatalis bianco](100-fatalis-bianco.md) | 327 | 46.820 | 1.355 | 2.832 | 35.539 | 33.719 |
+| 1 | [Giaprey](001-giaprey.md) | 253 | 65.029 | 1.559 | 2.237 | 24.746 | 19.621 |
+| 2 | [Bullfango](002-bullfango.md) | 254 | 65.606 | 1.574 | 2.245 | 24.892 | 19.753 |
+| 3 | [Conga](003-conga.md) | 255 | 66.184 | 1.588 | 2.253 | 25.037 | 19.886 |
+| 4 | [Genprey](004-genprey.md) | 255 | 66.765 | 1.602 | 2.261 | 25.183 | 20.018 |
+| 5 | [Blango](005-blango.md) | 256 | 67.349 | 1.616 | 2.269 | 25.330 | 20.151 |
+| 6 | [Velociprey](006-velociprey.md) | 257 | 67.933 | 1.630 | 2.277 | 25.477 | 20.284 |
+| 7 | [Vespoid](007-vespoid.md) | 258 | 68.519 | 1.643 | 2.284 | 25.623 | 20.418 |
+| 8 | [Hermitaur](008-hermitaur.md) | 259 | 69.106 | 1.658 | 2.292 | 25.770 | 20.551 |
+| 9 | [Giadrome](009-giadrome.md) | 260 | 69.697 | 1.673 | 2.300 | 25.916 | 20.685 |
+| 10 | [Remobra](010-remobra.md) | 261 | 70.290 | 1.686 | 2.308 | 26.062 | 20.819 |
+| 11 | [Ioprey](011-ioprey.md) | 262 | 70.883 | 1.701 | 2.316 | 26.209 | 20.953 |
+| 12 | [Hornetaur](012-hornetaur.md) | 262 | 71.479 | 1.715 | 2.323 | 26.355 | 21.087 |
+| 13 | [Ceanataur](013-ceanataur.md) | 263 | 72.078 | 1.729 | 2.331 | 26.502 | 21.222 |
+| 14 | [Cephalos](014-cephalos.md) | 264 | 72.676 | 1.743 | 2.339 | 26.649 | 21.357 |
+| 15 | [Gendrome](015-gendrome.md) | 265 | 73.278 | 1.758 | 2.347 | 26.795 | 21.492 |
+| 16 | [Grande Insetto Tuono](016-grande-insetto-tuono.md) | 266 | 73.880 | 1.772 | 2.365 | 26.941 | 21.627 |
+| 17 | [Velocidrome](017-velocidrome.md) | 267 | 74.485 | 1.787 | 2.366 | 27.088 | 21.763 |
+| 18 | [Bulldrome](018-bulldrome.md) | 267 | 75.093 | 1.801 | 2.367 | 27.234 | 21.898 |
+| 19 | [Re Shakalaka](019-re-shakalaka.md) | 268 | 75.700 | 1.815 | 2.368 | 27.380 | 22.034 |
+| 20 | [Iodrome](020-iodrome.md) | 269 | 76.310 | 1.831 | 2.368 | 27.526 | 22.170 |
+| 21 | [Cephadrome](021-cephadrome.md) | 270 | 76.923 | 1.845 | 2.369 | 27.673 | 22.307 |
+| 22 | [Yian Kut-Ku](022-yian-kut-ku.md) | 271 | 77.536 | 1.861 | 2.370 | 27.819 | 22.443 |
+| 23 | [Barroth](023-barroth.md) | 272 | 78.153 | 1.875 | 2.375 | 27.966 | 22.580 |
+| 24 | [Regina Vespoid](024-regina-vespoid.md) | 272 | 78.771 | 1.890 | 2.382 | 28.112 | 22.717 |
+| 25 | [Gypceros](025-gypceros.md) | 273 | 79.389 | 1.905 | 2.389 | 28.258 | 22.854 |
+| 26 | [Congalala](026-congalala.md) | 274 | 80.010 | 1.919 | 2.397 | 28.405 | 22.992 |
+| 27 | [Seltas](027-seltas.md) | 275 | 80.632 | 1.935 | 2.404 | 28.551 | 23.129 |
+| 28 | [Daimyo Hermitaur](028-daimyo-hermitaur.md) | 276 | 81.258 | 1.949 | 2.411 | 28.698 | 23.267 |
+| 29 | [Khezu](029-khezu.md) | 276 | 81.884 | 1.964 | 2.418 | 28.843 | 23.405 |
+| 30 | [Hypnocatrice](030-hypnocatrice.md) | 277 | 82.510 | 1.980 | 2.426 | 28.991 | 23.544 |
+| 31 | [Shogun Ceanataur](031-shogun-ceanataur.md) | 278 | 83.141 | 1.995 | 2.433 | 29.136 | 23.682 |
+| 32 | [Tetsucabra](032-tetsucabra.md) | 279 | 83.773 | 2.010 | 2.440 | 29.282 | 23.821 |
+| 33 | [Kushala Daora](033-kushala-daora.md) | 280 | 84.406 | 2.025 | 2.447 | 29.429 | 23.960 |
+| 34 | [Qurupeco](034-qurupeco.md) | 280 | 85.041 | 2.040 | 2.454 | 29.575 | 24.099 |
+| 35 | [Blangonga](035-blangonga.md) | 281 | 85.676 | 2.055 | 2.461 | 29.721 | 24.238 |
+| 36 | [Ludroth Reale](036-ludroth-reale.md) | 282 | 86.315 | 2.070 | 2.470 | 29.867 | 24.378 |
+| 37 | [Nerscylla](037-nerscylla.md) | 283 | 86.955 | 2.086 | 2.477 | 30.012 | 24.518 |
+| 38 | [Yian Garuga](038-yian-garuga.md) | 284 | 87.596 | 2.101 | 2.484 | 30.159 | 24.658 |
+| 39 | [Rathian](039-rathian.md) | 284 | 88.240 | 2.117 | 2.491 | 30.305 | 24.798 |
+| 40 | [Plesioth](040-plesioth.md) | 285 | 88.884 | 2.133 | 2.498 | 30.451 | 24.938 |
+| 41 | [Monoblos](041-monoblos.md) | 286 | 89.531 | 2.149 | 2.505 | 30.597 | 25.079 |
+| 42 | [Gobul](042-gobul.md) | 287 | 90.179 | 2.164 | 2.512 | 30.743 | 25.220 |
+| 43 | [Tigrex](043-tigrex.md) | 288 | 90.829 | 2.180 | 2.519 | 30.888 | 25.361 |
+| 44 | [Yian Kut-Ku blu](044-yian-kut-ku-blu.md) | 288 | 91.480 | 2.195 | 2.526 | 31.033 | 25.502 |
+| 45 | [Basarios](045-basarios.md) | 289 | 92.134 | 2.210 | 2.533 | 31.180 | 25.643 |
+| 46 | [Seltas Regina](046-seltas-regina.md) | 290 | 92.788 | 2.226 | 2.540 | 31.326 | 25.785 |
+| 47 | [Malfestio](047-malfestio.md) | 291 | 93.445 | 2.241 | 2.546 | 31.471 | 25.927 |
+| 48 | [Lavasioth](048-lavasioth.md) | 291 | 94.104 | 2.258 | 2.553 | 31.616 | 26.069 |
+| 49 | [Rathalos](049-rathalos.md) | 292 | 94.762 | 2.273 | 2.560 | 31.763 | 26.211 |
+| 50 | [Kirin](050-kirin.md) | 293 | 95.422 | 2.289 | 2.567 | 31.908 | 26.353 |
+| 51 | [Gypceros porpora](051-gypceros-porpora.md) | 294 | 96.086 | 2.304 | 2.574 | 32.053 | 26.496 |
+| 52 | [Daimyo Hermitaur prugna](052-daimyo-hermitaur-prugna.md) | 294 | 96.751 | 2.321 | 2.581 | 32.198 | 26.639 |
+| 53 | [Nargacuga](053-nargacuga.md) | 295 | 97.417 | 2.337 | 2.595 | 32.344 | 26.782 |
+| 54 | [Agnaktor](054-agnaktor.md) | 296 | 98.085 | 2.354 | 2.596 | 32.490 | 26.925 |
+| 55 | [Teostra](055-teostra.md) | 297 | 98.754 | 2.369 | 2.597 | 32.635 | 27.068 |
+| 56 | [Gammoth](056-gammoth.md) | 297 | 99.424 | 2.386 | 2.597 | 32.780 | 27.212 |
+| 57 | [Astalos](057-astalos.md) | 298 | 100.097 | 2.401 | 2.598 | 32.924 | 27.356 |
+| 58 | [Mizutsune](058-mizutsune.md) | 299 | 100.770 | 2.418 | 2.599 | 33.069 | 27.500 |
+| 59 | [Glavenus](059-glavenus.md) | 300 | 101.446 | 2.434 | 2.600 | 33.216 | 27.644 |
+| 60 | [Barioth](060-barioth.md) | 300 | 102.123 | 2.450 | 2.604 | 33.360 | 27.788 |
+| 61 | [Diablos](061-diablos.md) | 301 | 102.802 | 2.466 | 2.610 | 33.505 | 27.933 |
+| 62 | [Lagiacrus](062-lagiacrus.md) | 302 | 103.482 | 2.483 | 2.617 | 33.649 | 28.078 |
+| 63 | [Zinogre](063-zinogre.md) | 302 | 104.164 | 2.498 | 2.623 | 33.794 | 28.223 |
+| 64 | [Gravios](064-gravios.md) | 303 | 104.846 | 2.515 | 2.630 | 33.939 | 28.368 |
+| 65 | [Chameleos](065-chameleos.md) | 304 | 105.533 | 2.532 | 2.636 | 34.084 | 28.513 |
+| 66 | [Khezu rosso](066-khezu-rosso.md) | 305 | 106.218 | 2.548 | 2.643 | 34.229 | 28.659 |
+| 67 | [Najarala](067-najarala.md) | 305 | 106.906 | 2.565 | 2.649 | 34.373 | 28.804 |
+| 68 | [Rathian rosa](068-rathian-rosa.md) | 306 | 107.596 | 2.581 | 2.655 | 34.516 | 28.950 |
+| 69 | [Rathalos azzurro](069-rathalos-azzurro.md) | 307 | 108.285 | 2.598 | 2.662 | 34.661 | 29.096 |
+| 70 | [Shogun Ceanataur terra](070-shogun-ceanataur-terra.md) | 307 | 108.977 | 2.614 | 2.668 | 34.805 | 29.243 |
+| 71 | [Congalala smeraldo](071-congalala-smeraldo.md) | 308 | 109.672 | 2.631 | 2.676 | 34.949 | 29.389 |
+| 72 | [Plesioth verde](072-plesioth-verde.md) | 309 | 110.368 | 2.647 | 2.682 | 35.093 | 29.536 |
+| 73 | [Blangonga rame](073-blangonga-rame.md) | 309 | 111.064 | 2.664 | 2.688 | 35.237 | 29.683 |
+| 74 | [Gore Magala](074-gore-magala.md) | 310 | 111.762 | 2.681 | 2.694 | 35.382 | 29.830 |
+| 75 | [Seregios](075-seregios.md) | 311 | 112.462 | 2.698 | 2.701 | 35.526 | 29.977 |
+| 76 | [Diablos nera](076-diablos-nera.md) | 312 | 113.164 | 2.715 | 2.707 | 35.669 | 30.125 |
+| 77 | [Rajang](077-rajang.md) | 312 | 113.866 | 2.731 | 2.713 | 35.813 | 30.272 |
+| 78 | [Valstrax](078-valstrax.md) | 313 | 114.570 | 2.748 | 2.719 | 35.957 | 30.420 |
+| 79 | [Monoblos bianco](079-monoblos-bianco.md) | 314 | 115.276 | 2.766 | 2.726 | 36.101 | 30.568 |
+| 80 | [Uragaan](080-uragaan.md) | 314 | 115.982 | 2.782 | 2.732 | 36.243 | 30.716 |
+| 81 | [Gravios nero](081-gravios-nero.md) | 315 | 116.691 | 2.799 | 2.738 | 36.387 | 30.865 |
+| 82 | [Brachydios](082-brachydios.md) | 316 | 117.402 | 2.816 | 2.744 | 36.530 | 31.013 |
+| 83 | [Yama Tsukami](083-yama-tsukami.md) | 316 | 118.113 | 2.833 | 2.750 | 36.673 | 31.162 |
+| 84 | [Rathian dorata](084-rathian-dorata.md) | 317 | 118.825 | 2.851 | 2.756 | 36.816 | 31.311 |
+| 85 | [Deviljho](085-deviljho.md) | 318 | 119.540 | 2.867 | 2.762 | 36.960 | 31.460 |
+| 86 | [Amatsu](086-amatsu.md) | 318 | 120.256 | 2.885 | 2.769 | 37.102 | 31.609 |
+| 87 | [Rathalos argentato](087-rathalos-argentato.md) | 319 | 120.973 | 2.902 | 2.775 | 37.245 | 31.759 |
+| 88 | [Kushala Daora ruggine](088-kushala-daora-ruggine.md) | 320 | 121.691 | 2.919 | 2.781 | 37.388 | 31.909 |
+| 89 | [Akantor](089-akantor.md) | 320 | 122.411 | 2.937 | 2.787 | 37.531 | 32.058 |
+| 90 | [Lunastra](090-lunastra.md) | 321 | 123.133 | 2.954 | 2.793 | 37.674 | 32.208 |
+| 91 | [Ukanlos](091-ukanlos.md) | 322 | 123.855 | 2.971 | 2.799 | 37.816 | 32.359 |
+| 92 | [Shagaru Magala](092-shagaru-magala.md) | 322 | 124.579 | 2.988 | 2.805 | 37.958 | 32.509 |
+| 93 | [Rajang furioso](093-rajang-furioso.md) | 323 | 125.306 | 3.006 | 2.811 | 38.100 | 32.660 |
+| 94 | [Alatreon](094-alatreon.md) | 324 | 126.031 | 3.024 | 2.827 | 38.243 | 32.810 |
+| 95 | [Lao-Shan Lung](095-lao-shan-lung.md) | 324 | 126.761 | 3.041 | 2.827 | 38.383 | 32.961 |
+| 96 | [Nakarkos](096-nakarkos.md) | 325 | 127.490 | 3.058 | 2.828 | 38.526 | 33.112 |
+| 97 | [Shen Gaoren](097-shen-gaoren.md) | 326 | 128.221 | 3.076 | 2.829 | 38.668 | 33.264 |
+| 98 | [Fatalis](098-fatalis.md) | 326 | 128.954 | 3.093 | 2.830 | 38.810 | 33.415 |
+| 99 | [Fatalis cremisi](099-fatalis-cremisi.md) | 327 | 129.688 | 3.111 | 2.831 | 38.952 | 33.567 |
+| 100 | [Fatalis bianco](100-fatalis-bianco.md) | 327 | 130.423 | 3.129 | 2.832 | 39.093 | 33.719 |
 
 </div>
 
@@ -344,106 +344,106 @@ I **100 mostri** della caccia arrivano in ordine di grado, dal più facile al pi
 
 | Grado | Mostro | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|---|
-| 1 | [Giaprey](001-giaprey.md) | 328 | 47.219 | 1.367 | 2.832 | 35.668 | 33.871 |
-| 2 | [Bullfango](002-bullfango.md) | 329 | 47.622 | 1.379 | 2.835 | 35.796 | 34.023 |
-| 3 | [Conga](003-conga.md) | 329 | 48.029 | 1.390 | 2.841 | 35.924 | 34.175 |
-| 4 | [Genprey](004-genprey.md) | 330 | 48.438 | 1.402 | 2.846 | 36.052 | 34.328 |
-| 5 | [Blango](005-blango.md) | 331 | 48.850 | 1.414 | 2.852 | 36.181 | 34.481 |
-| 6 | [Velociprey](006-velociprey.md) | 331 | 49.266 | 1.426 | 2.859 | 36.309 | 34.633 |
-| 7 | [Vespoid](007-vespoid.md) | 332 | 49.686 | 1.438 | 2.864 | 36.437 | 34.786 |
-| 8 | [Hermitaur](008-hermitaur.md) | 333 | 50.110 | 1.451 | 2.870 | 36.565 | 34.940 |
-| 9 | [Giadrome](009-giadrome.md) | 333 | 50.536 | 1.464 | 2.876 | 36.693 | 35.093 |
-| 10 | [Remobra](010-remobra.md) | 334 | 50.966 | 1.476 | 2.881 | 36.821 | 35.247 |
-| 11 | [Ioprey](011-ioprey.md) | 334 | 51.401 | 1.488 | 2.887 | 36.948 | 35.400 |
-| 12 | [Hornetaur](012-hornetaur.md) | 335 | 51.838 | 1.501 | 2.892 | 37.075 | 35.554 |
-| 13 | [Ceanataur](013-ceanataur.md) | 336 | 52.279 | 1.513 | 2.898 | 37.202 | 35.709 |
-| 14 | [Cephalos](014-cephalos.md) | 336 | 52.725 | 1.526 | 2.904 | 37.330 | 35.863 |
-| 15 | [Gendrome](015-gendrome.md) | 337 | 53.172 | 1.539 | 2.909 | 37.457 | 36.017 |
-| 16 | [Grande Insetto Tuono](016-grande-insetto-tuono.md) | 337 | 53.625 | 1.553 | 2.915 | 37.584 | 36.172 |
-| 17 | [Velocidrome](017-velocidrome.md) | 338 | 54.081 | 1.566 | 2.920 | 37.711 | 36.327 |
-| 18 | [Bulldrome](018-bulldrome.md) | 339 | 54.541 | 1.579 | 2.926 | 37.838 | 36.482 |
-| 19 | [Re Shakalaka](019-re-shakalaka.md) | 339 | 55.003 | 1.592 | 2.931 | 37.964 | 36.637 |
-| 20 | [Iodrome](020-iodrome.md) | 340 | 55.471 | 1.606 | 2.937 | 38.091 | 36.792 |
-| 21 | [Cephadrome](021-cephadrome.md) | 340 | 55.942 | 1.620 | 2.942 | 38.217 | 36.948 |
-| 22 | [Yian Kut-Ku](022-yian-kut-ku.md) | 341 | 56.416 | 1.634 | 2.948 | 38.344 | 37.103 |
-| 23 | [Barroth](023-barroth.md) | 342 | 56.895 | 1.647 | 2.953 | 38.470 | 37.259 |
-| 24 | [Regina Vespoid](024-regina-vespoid.md) | 342 | 57.377 | 1.661 | 2.958 | 38.596 | 37.415 |
-| 25 | [Gypceros](025-gypceros.md) | 343 | 57.863 | 1.676 | 2.964 | 38.722 | 37.571 |
-| 26 | [Congalala](026-congalala.md) | 343 | 58.353 | 1.690 | 2.969 | 38.848 | 37.728 |
-| 27 | [Seltas](027-seltas.md) | 344 | 58.848 | 1.704 | 2.974 | 38.974 | 37.884 |
-| 28 | [Daimyo Hermitaur](028-daimyo-hermitaur.md) | 345 | 59.347 | 1.718 | 2.980 | 39.099 | 38.041 |
-| 29 | [Khezu](029-khezu.md) | 345 | 59.849 | 1.733 | 2.985 | 39.225 | 38.198 |
-| 30 | [Hypnocatrice](030-hypnocatrice.md) | 346 | 60.355 | 1.748 | 2.990 | 39.350 | 38.355 |
-| 31 | [Shogun Ceanataur](031-shogun-ceanataur.md) | 346 | 60.865 | 1.762 | 2.997 | 39.476 | 38.512 |
-| 32 | [Tetsucabra](032-tetsucabra.md) | 347 | 61.380 | 1.778 | 3.002 | 39.601 | 38.669 |
-| 33 | [Kushala Daora](033-kushala-daora.md) | 347 | 61.898 | 1.792 | 3.007 | 39.726 | 38.827 |
-| 34 | [Qurupeco](034-qurupeco.md) | 348 | 62.420 | 1.807 | 3.013 | 39.851 | 38.984 |
-| 35 | [Blangonga](035-blangonga.md) | 349 | 62.947 | 1.823 | 3.018 | 39.975 | 39.142 |
-| 36 | [Ludroth Reale](036-ludroth-reale.md) | 349 | 63.478 | 1.838 | 3.023 | 40.100 | 39.300 |
-| 37 | [Nerscylla](037-nerscylla.md) | 350 | 64.013 | 1.853 | 3.028 | 40.225 | 39.458 |
-| 38 | [Yian Garuga](038-yian-garuga.md) | 350 | 64.552 | 1.869 | 3.033 | 40.349 | 39.616 |
-| 39 | [Rathian](039-rathian.md) | 351 | 65.094 | 1.885 | 3.039 | 40.473 | 39.775 |
-| 40 | [Plesioth](040-plesioth.md) | 351 | 65.639 | 1.900 | 3.044 | 40.597 | 39.934 |
-| 41 | [Monoblos](041-monoblos.md) | 352 | 66.187 | 1.916 | 3.049 | 40.721 | 40.092 |
-| 42 | [Gobul](042-gobul.md) | 352 | 66.738 | 1.932 | 3.054 | 40.845 | 40.251 |
-| 43 | [Tigrex](043-tigrex.md) | 353 | 67.291 | 1.949 | 3.059 | 40.969 | 40.411 |
-| 44 | [Yian Kut-Ku blu](044-yian-kut-ku-blu.md) | 354 | 67.847 | 1.964 | 3.073 | 41.092 | 40.570 |
-| 45 | [Basarios](045-basarios.md) | 354 | 68.406 | 1.981 | 3.074 | 41.216 | 40.729 |
-| 46 | [Seltas Regina](046-seltas-regina.md) | 355 | 68.969 | 1.997 | 3.075 | 41.339 | 40.889 |
-| 47 | [Malfestio](047-malfestio.md) | 355 | 69.533 | 2.013 | 3.076 | 41.463 | 41.049 |
-| 48 | [Lavasioth](048-lavasioth.md) | 356 | 70.100 | 2.030 | 3.077 | 41.586 | 41.209 |
-| 49 | [Rathalos](049-rathalos.md) | 356 | 70.671 | 2.046 | 3.077 | 41.708 | 41.369 |
-| 50 | [Kirin](050-kirin.md) | 357 | 71.244 | 2.063 | 3.078 | 41.831 | 41.529 |
-| 51 | [Gypceros porpora](051-gypceros-porpora.md) | 357 | 71.820 | 2.079 | 3.079 | 41.954 | 41.690 |
-| 52 | [Daimyo Hermitaur prugna](052-daimyo-hermitaur-prugna.md) | 358 | 72.399 | 2.096 | 3.080 | 42.076 | 41.850 |
-| 53 | [Nargacuga](053-nargacuga.md) | 358 | 72.980 | 2.113 | 3.083 | 42.198 | 42.011 |
-| 54 | [Agnaktor](054-agnaktor.md) | 359 | 73.564 | 2.130 | 3.088 | 42.321 | 42.172 |
-| 55 | [Teostra](055-teostra.md) | 359 | 74.152 | 2.147 | 3.093 | 42.443 | 42.333 |
-| 56 | [Gammoth](056-gammoth.md) | 360 | 74.743 | 2.164 | 3.097 | 42.565 | 42.494 |
-| 57 | [Astalos](057-astalos.md) | 361 | 75.336 | 2.181 | 3.102 | 42.687 | 42.655 |
-| 58 | [Mizutsune](058-mizutsune.md) | 361 | 75.931 | 2.199 | 3.107 | 42.808 | 42.817 |
-| 59 | [Glavenus](059-glavenus.md) | 362 | 76.530 | 2.215 | 3.112 | 42.930 | 42.979 |
-| 60 | [Barioth](060-barioth.md) | 362 | 77.131 | 2.233 | 3.117 | 43.052 | 43.141 |
-| 61 | [Diablos](061-diablos.md) | 363 | 77.736 | 2.250 | 3.122 | 43.173 | 43.303 |
-| 62 | [Lagiacrus](062-lagiacrus.md) | 363 | 78.344 | 2.268 | 3.127 | 43.294 | 43.465 |
-| 63 | [Zinogre](063-zinogre.md) | 364 | 78.954 | 2.286 | 3.131 | 43.415 | 43.627 |
-| 64 | [Gravios](064-gravios.md) | 364 | 79.566 | 2.304 | 3.136 | 43.535 | 43.790 |
-| 65 | [Chameleos](065-chameleos.md) | 365 | 80.182 | 2.322 | 3.141 | 43.656 | 43.952 |
-| 66 | [Khezu rosso](066-khezu-rosso.md) | 365 | 80.800 | 2.339 | 3.146 | 43.776 | 44.115 |
-| 67 | [Najarala](067-najarala.md) | 366 | 81.422 | 2.357 | 3.151 | 43.897 | 44.278 |
-| 68 | [Rathian rosa](068-rathian-rosa.md) | 366 | 82.046 | 2.376 | 3.155 | 44.017 | 44.441 |
-| 69 | [Rathalos azzurro](069-rathalos-azzurro.md) | 367 | 82.673 | 2.394 | 3.160 | 44.137 | 44.604 |
-| 70 | [Shogun Ceanataur terra](070-shogun-ceanataur-terra.md) | 367 | 83.304 | 2.412 | 3.165 | 44.257 | 44.768 |
-| 71 | [Congalala smeraldo](071-congalala-smeraldo.md) | 368 | 83.936 | 2.430 | 3.170 | 44.377 | 44.931 |
-| 72 | [Plesioth verde](072-plesioth-verde.md) | 368 | 84.572 | 2.449 | 3.174 | 44.496 | 45.095 |
-| 73 | [Blangonga rame](073-blangonga-rame.md) | 369 | 85.211 | 2.467 | 3.179 | 44.616 | 45.259 |
-| 74 | [Gore Magala](074-gore-magala.md) | 369 | 85.853 | 2.485 | 3.184 | 44.735 | 45.423 |
-| 75 | [Seregios](075-seregios.md) | 370 | 86.497 | 2.504 | 3.188 | 44.854 | 45.587 |
-| 76 | [Diablos nera](076-diablos-nera.md) | 370 | 87.144 | 2.523 | 3.193 | 44.973 | 45.752 |
-| 77 | [Rajang](077-rajang.md) | 371 | 87.794 | 2.542 | 3.198 | 45.092 | 45.916 |
-| 78 | [Valstrax](078-valstrax.md) | 371 | 88.447 | 2.561 | 3.202 | 45.210 | 46.081 |
-| 79 | [Monoblos bianco](079-monoblos-bianco.md) | 372 | 89.103 | 2.580 | 3.207 | 45.329 | 46.246 |
-| 80 | [Uragaan](080-uragaan.md) | 372 | 89.761 | 2.599 | 3.211 | 45.448 | 46.411 |
-| 81 | [Gravios nero](081-gravios-nero.md) | 373 | 90.423 | 2.618 | 3.216 | 45.566 | 46.576 |
-| 82 | [Brachydios](082-brachydios.md) | 373 | 91.088 | 2.638 | 3.221 | 45.683 | 46.741 |
-| 83 | [Yama Tsukami](083-yama-tsukami.md) | 374 | 91.756 | 2.656 | 3.225 | 45.802 | 46.907 |
-| 84 | [Rathian dorata](084-rathian-dorata.md) | 374 | 92.425 | 2.676 | 3.230 | 45.919 | 47.072 |
-| 85 | [Deviljho](085-deviljho.md) | 375 | 93.099 | 2.696 | 3.234 | 46.037 | 47.238 |
-| 86 | [Amatsu](086-amatsu.md) | 375 | 93.774 | 2.715 | 3.239 | 46.154 | 47.404 |
-| 87 | [Rathalos argentato](087-rathalos-argentato.md) | 376 | 94.453 | 2.734 | 3.243 | 46.271 | 47.570 |
-| 88 | [Kushala Daora ruggine](088-kushala-daora-ruggine.md) | 376 | 95.135 | 2.754 | 3.248 | 46.388 | 47.736 |
-| 89 | [Akantor](089-akantor.md) | 377 | 95.819 | 2.774 | 3.252 | 46.506 | 47.902 |
-| 90 | [Lunastra](090-lunastra.md) | 377 | 96.506 | 2.795 | 3.257 | 46.622 | 48.069 |
-| 91 | [Ukanlos](091-ukanlos.md) | 377 | 97.197 | 2.814 | 3.261 | 46.739 | 48.235 |
-| 92 | [Shagaru Magala](092-shagaru-magala.md) | 378 | 97.890 | 2.834 | 3.266 | 46.855 | 48.402 |
-| 93 | [Rajang furioso](093-rajang-furioso.md) | 378 | 98.586 | 2.854 | 3.270 | 46.971 | 48.569 |
-| 94 | [Alatreon](094-alatreon.md) | 379 | 99.284 | 2.875 | 3.275 | 47.087 | 48.736 |
-| 95 | [Lao-Shan Lung](095-lao-shan-lung.md) | 379 | 99.986 | 2.895 | 3.279 | 47.203 | 48.903 |
-| 96 | [Nakarkos](096-nakarkos.md) | 380 | 100.690 | 2.915 | 3.283 | 47.319 | 49.071 |
-| 97 | [Shen Gaoren](097-shen-gaoren.md) | 380 | 101.398 | 2.936 | 3.288 | 47.434 | 49.238 |
-| 98 | [Fatalis](098-fatalis.md) | 381 | 102.108 | 2.956 | 3.292 | 47.550 | 49.406 |
-| 99 | [Fatalis cremisi](099-fatalis-cremisi.md) | 381 | 102.822 | 2.977 | 3.297 | 47.665 | 49.574 |
-| 100 | [Fatalis bianco](100-fatalis-bianco.md) | 382 | 103.537 | 2.998 | 3.301 | 47.780 | 49.742 |
+| 1 | [Giaprey](001-giaprey.md) | 328 | 149.986 | 3.053 | 2.832 | 39.235 | 33.871 |
+| 2 | [Bullfango](002-bullfango.md) | 329 | 150.830 | 3.071 | 2.835 | 39.376 | 34.023 |
+| 3 | [Conga](003-conga.md) | 329 | 151.676 | 3.089 | 2.841 | 39.516 | 34.175 |
+| 4 | [Genprey](004-genprey.md) | 330 | 152.521 | 3.106 | 2.846 | 39.657 | 34.328 |
+| 5 | [Blango](005-blango.md) | 331 | 153.370 | 3.123 | 2.852 | 39.799 | 34.481 |
+| 6 | [Velociprey](006-velociprey.md) | 331 | 154.221 | 3.140 | 2.859 | 39.940 | 34.633 |
+| 7 | [Vespoid](007-vespoid.md) | 332 | 155.072 | 3.157 | 2.864 | 40.081 | 34.786 |
+| 8 | [Hermitaur](008-hermitaur.md) | 333 | 155.926 | 3.175 | 2.870 | 40.222 | 34.940 |
+| 9 | [Giadrome](009-giadrome.md) | 333 | 156.778 | 3.193 | 2.876 | 40.362 | 35.093 |
+| 10 | [Remobra](010-remobra.md) | 334 | 157.635 | 3.209 | 2.881 | 40.503 | 35.247 |
+| 11 | [Ioprey](011-ioprey.md) | 334 | 158.494 | 3.228 | 2.887 | 40.643 | 35.400 |
+| 12 | [Hornetaur](012-hornetaur.md) | 335 | 159.353 | 3.245 | 2.892 | 40.782 | 35.554 |
+| 13 | [Ceanataur](013-ceanataur.md) | 336 | 160.212 | 3.262 | 2.898 | 40.922 | 35.709 |
+| 14 | [Cephalos](014-cephalos.md) | 336 | 161.075 | 3.280 | 2.904 | 41.063 | 35.863 |
+| 15 | [Gendrome](015-gendrome.md) | 337 | 161.937 | 3.297 | 2.909 | 41.203 | 36.017 |
+| 16 | [Grande Insetto Tuono](016-grande-insetto-tuono.md) | 337 | 162.803 | 3.316 | 2.915 | 41.342 | 36.172 |
+| 17 | [Velocidrome](017-velocidrome.md) | 338 | 163.670 | 3.332 | 2.920 | 41.482 | 36.327 |
+| 18 | [Bulldrome](018-bulldrome.md) | 339 | 164.538 | 3.350 | 2.926 | 41.622 | 36.482 |
+| 19 | [Re Shakalaka](019-re-shakalaka.md) | 339 | 165.407 | 3.369 | 2.931 | 41.760 | 36.637 |
+| 20 | [Iodrome](020-iodrome.md) | 340 | 166.278 | 3.385 | 2.937 | 41.900 | 36.792 |
+| 21 | [Cephadrome](021-cephadrome.md) | 340 | 167.150 | 3.404 | 2.942 | 42.039 | 36.948 |
+| 22 | [Yian Kut-Ku](022-yian-kut-ku.md) | 341 | 168.025 | 3.422 | 2.948 | 42.178 | 37.103 |
+| 23 | [Barroth](023-barroth.md) | 342 | 168.899 | 3.438 | 2.953 | 42.317 | 37.259 |
+| 24 | [Regina Vespoid](024-regina-vespoid.md) | 342 | 169.776 | 3.457 | 2.958 | 42.456 | 37.415 |
+| 25 | [Gypceros](025-gypceros.md) | 343 | 170.655 | 3.475 | 2.964 | 42.594 | 37.571 |
+| 26 | [Congalala](026-congalala.md) | 343 | 171.535 | 3.493 | 2.969 | 42.733 | 37.728 |
+| 27 | [Seltas](027-seltas.md) | 344 | 172.414 | 3.510 | 2.974 | 42.871 | 37.884 |
+| 28 | [Daimyo Hermitaur](028-daimyo-hermitaur.md) | 345 | 173.298 | 3.528 | 2.980 | 43.009 | 38.041 |
+| 29 | [Khezu](029-khezu.md) | 345 | 174.181 | 3.547 | 2.985 | 43.148 | 38.198 |
+| 30 | [Hypnocatrice](030-hypnocatrice.md) | 346 | 175.067 | 3.565 | 2.990 | 43.285 | 38.355 |
+| 31 | [Shogun Ceanataur](031-shogun-ceanataur.md) | 346 | 175.953 | 3.582 | 2.997 | 43.424 | 38.512 |
+| 32 | [Tetsucabra](032-tetsucabra.md) | 347 | 176.842 | 3.601 | 3.002 | 43.561 | 38.669 |
+| 33 | [Kushala Daora](033-kushala-daora.md) | 347 | 177.731 | 3.619 | 3.007 | 43.699 | 38.827 |
+| 34 | [Qurupeco](034-qurupeco.md) | 348 | 178.623 | 3.637 | 3.013 | 43.836 | 38.984 |
+| 35 | [Blangonga](035-blangonga.md) | 349 | 179.516 | 3.655 | 3.018 | 43.972 | 39.142 |
+| 36 | [Ludroth Reale](036-ludroth-reale.md) | 349 | 180.410 | 3.673 | 3.023 | 44.110 | 39.300 |
+| 37 | [Nerscylla](037-nerscylla.md) | 350 | 181.304 | 3.691 | 3.028 | 44.248 | 39.458 |
+| 38 | [Yian Garuga](038-yian-garuga.md) | 350 | 182.201 | 3.711 | 3.033 | 44.384 | 39.616 |
+| 39 | [Rathian](039-rathian.md) | 351 | 183.099 | 3.729 | 3.039 | 44.520 | 39.775 |
+| 40 | [Plesioth](040-plesioth.md) | 351 | 183.999 | 3.746 | 3.044 | 44.657 | 39.934 |
+| 41 | [Monoblos](041-monoblos.md) | 352 | 184.900 | 3.765 | 3.049 | 44.793 | 40.092 |
+| 42 | [Gobul](042-gobul.md) | 352 | 185.802 | 3.783 | 3.054 | 44.930 | 40.251 |
+| 43 | [Tigrex](043-tigrex.md) | 353 | 186.704 | 3.802 | 3.059 | 45.066 | 40.411 |
+| 44 | [Yian Kut-Ku blu](044-yian-kut-ku-blu.md) | 354 | 187.609 | 3.820 | 3.073 | 45.201 | 40.570 |
+| 45 | [Basarios](045-basarios.md) | 354 | 188.516 | 3.838 | 3.074 | 45.338 | 40.729 |
+| 46 | [Seltas Regina](046-seltas-regina.md) | 355 | 189.424 | 3.857 | 3.075 | 45.473 | 40.889 |
+| 47 | [Malfestio](047-malfestio.md) | 355 | 190.333 | 3.876 | 3.076 | 45.609 | 41.049 |
+| 48 | [Lavasioth](048-lavasioth.md) | 356 | 191.243 | 3.895 | 3.077 | 45.745 | 41.209 |
+| 49 | [Rathalos](049-rathalos.md) | 356 | 192.155 | 3.912 | 3.077 | 45.879 | 41.369 |
+| 50 | [Kirin](050-kirin.md) | 357 | 193.067 | 3.932 | 3.078 | 46.014 | 41.529 |
+| 51 | [Gypceros porpora](051-gypceros-porpora.md) | 357 | 193.982 | 3.950 | 3.079 | 46.149 | 41.690 |
+| 52 | [Daimyo Hermitaur prugna](052-daimyo-hermitaur-prugna.md) | 358 | 194.899 | 3.969 | 3.080 | 46.284 | 41.850 |
+| 53 | [Nargacuga](053-nargacuga.md) | 358 | 195.815 | 3.987 | 3.083 | 46.418 | 42.011 |
+| 54 | [Agnaktor](054-agnaktor.md) | 359 | 196.734 | 4.006 | 3.088 | 46.553 | 42.172 |
+| 55 | [Teostra](055-teostra.md) | 359 | 197.654 | 4.024 | 3.093 | 46.687 | 42.333 |
+| 56 | [Gammoth](056-gammoth.md) | 360 | 198.574 | 4.043 | 3.097 | 46.822 | 42.494 |
+| 57 | [Astalos](057-astalos.md) | 361 | 199.497 | 4.063 | 3.102 | 46.956 | 42.655 |
+| 58 | [Mizutsune](058-mizutsune.md) | 361 | 200.421 | 4.081 | 3.107 | 47.089 | 42.817 |
+| 59 | [Glavenus](059-glavenus.md) | 362 | 201.346 | 4.099 | 3.112 | 47.223 | 42.979 |
+| 60 | [Barioth](060-barioth.md) | 362 | 202.274 | 4.119 | 3.117 | 47.357 | 43.141 |
+| 61 | [Diablos](061-diablos.md) | 363 | 203.200 | 4.138 | 3.122 | 47.490 | 43.303 |
+| 62 | [Lagiacrus](062-lagiacrus.md) | 363 | 204.130 | 4.156 | 3.127 | 47.623 | 43.465 |
+| 63 | [Zinogre](063-zinogre.md) | 364 | 205.060 | 4.175 | 3.131 | 47.757 | 43.627 |
+| 64 | [Gravios](064-gravios.md) | 364 | 205.992 | 4.195 | 3.136 | 47.889 | 43.790 |
+| 65 | [Chameleos](065-chameleos.md) | 365 | 206.926 | 4.213 | 3.141 | 48.022 | 43.952 |
+| 66 | [Khezu rosso](066-khezu-rosso.md) | 365 | 207.860 | 4.232 | 3.146 | 48.154 | 44.115 |
+| 67 | [Najarala](067-najarala.md) | 366 | 208.795 | 4.252 | 3.151 | 48.287 | 44.278 |
+| 68 | [Rathian rosa](068-rathian-rosa.md) | 366 | 209.732 | 4.271 | 3.155 | 48.419 | 44.441 |
+| 69 | [Rathalos azzurro](069-rathalos-azzurro.md) | 367 | 210.670 | 4.290 | 3.160 | 48.551 | 44.604 |
+| 70 | [Shogun Ceanataur terra](070-shogun-ceanataur-terra.md) | 367 | 211.610 | 4.309 | 3.165 | 48.683 | 44.768 |
+| 71 | [Congalala smeraldo](071-congalala-smeraldo.md) | 368 | 212.551 | 4.328 | 3.170 | 48.815 | 44.931 |
+| 72 | [Plesioth verde](072-plesioth-verde.md) | 368 | 213.494 | 4.347 | 3.174 | 48.946 | 45.095 |
+| 73 | [Blangonga rame](073-blangonga-rame.md) | 369 | 214.436 | 4.366 | 3.179 | 49.078 | 45.259 |
+| 74 | [Gore Magala](074-gore-magala.md) | 369 | 215.381 | 4.385 | 3.184 | 49.209 | 45.423 |
+| 75 | [Seregios](075-seregios.md) | 370 | 216.327 | 4.405 | 3.188 | 49.339 | 45.587 |
+| 76 | [Diablos nera](076-diablos-nera.md) | 370 | 217.273 | 4.425 | 3.193 | 49.470 | 45.752 |
+| 77 | [Rajang](077-rajang.md) | 371 | 218.224 | 4.444 | 3.198 | 49.601 | 45.916 |
+| 78 | [Valstrax](078-valstrax.md) | 371 | 219.173 | 4.462 | 3.202 | 49.731 | 46.081 |
+| 79 | [Monoblos bianco](079-monoblos-bianco.md) | 372 | 220.124 | 4.482 | 3.207 | 49.862 | 46.246 |
+| 80 | [Uragaan](080-uragaan.md) | 372 | 221.077 | 4.502 | 3.211 | 49.993 | 46.411 |
+| 81 | [Gravios nero](081-gravios-nero.md) | 373 | 222.028 | 4.521 | 3.216 | 50.123 | 46.576 |
+| 82 | [Brachydios](082-brachydios.md) | 373 | 222.985 | 4.540 | 3.221 | 50.251 | 46.741 |
+| 83 | [Yama Tsukami](083-yama-tsukami.md) | 374 | 223.941 | 4.560 | 3.225 | 50.382 | 46.907 |
+| 84 | [Rathian dorata](084-rathian-dorata.md) | 374 | 224.897 | 4.580 | 3.230 | 50.511 | 47.072 |
+| 85 | [Deviljho](085-deviljho.md) | 375 | 225.857 | 4.599 | 3.234 | 50.641 | 47.238 |
+| 86 | [Amatsu](086-amatsu.md) | 375 | 226.816 | 4.619 | 3.239 | 50.769 | 47.404 |
+| 87 | [Rathalos argentato](087-rathalos-argentato.md) | 376 | 227.777 | 4.637 | 3.243 | 50.898 | 47.570 |
+| 88 | [Kushala Daora ruggine](088-kushala-daora-ruggine.md) | 376 | 228.740 | 4.658 | 3.248 | 51.027 | 47.736 |
+| 89 | [Akantor](089-akantor.md) | 377 | 229.703 | 4.677 | 3.252 | 51.157 | 47.902 |
+| 90 | [Lunastra](090-lunastra.md) | 377 | 230.668 | 4.697 | 3.257 | 51.284 | 48.069 |
+| 91 | [Ukanlos](091-ukanlos.md) | 377 | 231.633 | 4.716 | 3.261 | 51.413 | 48.235 |
+| 92 | [Shagaru Magala](092-shagaru-magala.md) | 378 | 232.601 | 4.736 | 3.266 | 51.541 | 48.402 |
+| 93 | [Rajang furioso](093-rajang-furioso.md) | 378 | 233.569 | 4.756 | 3.270 | 51.668 | 48.569 |
+| 94 | [Alatreon](094-alatreon.md) | 379 | 234.539 | 4.776 | 3.275 | 51.796 | 48.736 |
+| 95 | [Lao-Shan Lung](095-lao-shan-lung.md) | 379 | 235.510 | 4.796 | 3.279 | 51.923 | 48.903 |
+| 96 | [Nakarkos](096-nakarkos.md) | 380 | 236.482 | 4.815 | 3.283 | 52.051 | 49.071 |
+| 97 | [Shen Gaoren](097-shen-gaoren.md) | 380 | 237.455 | 4.834 | 3.288 | 52.177 | 49.238 |
+| 98 | [Fatalis](098-fatalis.md) | 381 | 238.430 | 4.855 | 3.292 | 52.305 | 49.406 |
+| 99 | [Fatalis cremisi](099-fatalis-cremisi.md) | 381 | 239.406 | 4.875 | 3.297 | 52.432 | 49.574 |
+| 100 | [Fatalis bianco](100-fatalis-bianco.md) | 382 | 240.383 | 4.894 | 3.301 | 52.558 | 49.742 |
 
 </div>
 
@@ -453,106 +453,106 @@ I **100 mostri** della caccia arrivano in ordine di grado, dal più facile al pi
 
 | Grado | Mostro | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|---|
-| 1 | [Giaprey](001-giaprey.md) | 382 | 104.256 | 3.019 | 3.305 | 47.894 | 49.910 |
-| 2 | [Bullfango](002-bullfango.md) | 383 | 104.978 | 3.039 | 3.319 | 48.010 | 50.078 |
-| 3 | [Conga](003-conga.md) | 383 | 105.703 | 3.060 | 3.320 | 48.124 | 50.246 |
-| 4 | [Genprey](004-genprey.md) | 383 | 106.430 | 3.081 | 3.321 | 48.238 | 50.415 |
-| 5 | [Blango](005-blango.md) | 384 | 107.161 | 3.103 | 3.322 | 48.352 | 50.584 |
-| 6 | [Velociprey](006-velociprey.md) | 384 | 107.894 | 3.124 | 3.322 | 48.466 | 50.753 |
-| 7 | [Vespoid](007-vespoid.md) | 385 | 108.630 | 3.145 | 3.323 | 48.580 | 50.922 |
-| 8 | [Hermitaur](008-hermitaur.md) | 385 | 109.369 | 3.167 | 3.324 | 48.694 | 51.091 |
-| 9 | [Giadrome](009-giadrome.md) | 386 | 110.111 | 3.189 | 3.325 | 48.808 | 51.260 |
-| 10 | [Remobra](010-remobra.md) | 386 | 110.855 | 3.209 | 3.326 | 48.920 | 51.429 |
-| 11 | [Ioprey](011-ioprey.md) | 387 | 111.603 | 3.231 | 3.326 | 49.034 | 51.599 |
-| 12 | [Hornetaur](012-hornetaur.md) | 387 | 112.353 | 3.253 | 3.327 | 49.147 | 51.769 |
-| 13 | [Ceanataur](013-ceanataur.md) | 387 | 113.107 | 3.275 | 3.331 | 49.259 | 51.939 |
-| 14 | [Cephalos](014-cephalos.md) | 388 | 113.863 | 3.297 | 3.335 | 49.372 | 52.109 |
-| 15 | [Gendrome](015-gendrome.md) | 388 | 114.622 | 3.319 | 3.339 | 49.484 | 52.279 |
-| 16 | [Grande Insetto Tuono](016-grande-insetto-tuono.md) | 389 | 115.384 | 3.341 | 3.343 | 49.596 | 52.449 |
-| 17 | [Velocidrome](017-velocidrome.md) | 389 | 116.149 | 3.363 | 3.348 | 49.708 | 52.619 |
-| 18 | [Bulldrome](018-bulldrome.md) | 390 | 116.916 | 3.385 | 3.352 | 49.820 | 52.790 |
-| 19 | [Re Shakalaka](019-re-shakalaka.md) | 390 | 117.686 | 3.407 | 3.356 | 49.932 | 52.961 |
-| 20 | [Iodrome](020-iodrome.md) | 390 | 118.460 | 3.430 | 3.360 | 50.043 | 53.132 |
-| 21 | [Cephadrome](021-cephadrome.md) | 391 | 119.236 | 3.452 | 3.364 | 50.155 | 53.303 |
-| 22 | [Yian Kut-Ku](022-yian-kut-ku.md) | 391 | 120.015 | 3.475 | 3.368 | 50.265 | 53.474 |
-| 23 | [Barroth](023-barroth.md) | 392 | 120.797 | 3.497 | 3.372 | 50.377 | 53.645 |
-| 24 | [Regina Vespoid](024-regina-vespoid.md) | 392 | 121.582 | 3.520 | 3.376 | 50.487 | 53.816 |
-| 25 | [Gypceros](025-gypceros.md) | 393 | 122.369 | 3.543 | 3.380 | 50.598 | 53.988 |
-| 26 | [Congalala](026-congalala.md) | 393 | 123.160 | 3.566 | 3.384 | 50.708 | 54.160 |
-| 27 | [Seltas](027-seltas.md) | 393 | 123.952 | 3.589 | 3.389 | 50.818 | 54.332 |
-| 28 | [Daimyo Hermitaur](028-daimyo-hermitaur.md) | 394 | 124.749 | 3.612 | 3.393 | 50.928 | 54.504 |
-| 29 | [Khezu](029-khezu.md) | 394 | 125.547 | 3.635 | 3.397 | 51.038 | 54.676 |
-| 30 | [Hypnocatrice](030-hypnocatrice.md) | 395 | 126.349 | 3.658 | 3.401 | 51.148 | 54.848 |
-| 31 | [Shogun Ceanataur](031-shogun-ceanataur.md) | 395 | 127.154 | 3.681 | 3.405 | 51.257 | 55.020 |
-| 32 | [Tetsucabra](032-tetsucabra.md) | 395 | 127.961 | 3.705 | 3.409 | 51.366 | 55.193 |
-| 33 | [Kushala Daora](033-kushala-daora.md) | 396 | 128.772 | 3.728 | 3.413 | 51.475 | 55.366 |
-| 34 | [Qurupeco](034-qurupeco.md) | 396 | 129.585 | 3.751 | 3.417 | 51.584 | 55.539 |
-| 35 | [Blangonga](035-blangonga.md) | 397 | 130.400 | 3.776 | 3.421 | 51.693 | 55.712 |
-| 36 | [Ludroth Reale](036-ludroth-reale.md) | 397 | 131.220 | 3.800 | 3.424 | 51.801 | 55.885 |
-| 37 | [Nerscylla](037-nerscylla.md) | 398 | 132.041 | 3.823 | 3.428 | 51.909 | 56.058 |
-| 38 | [Yian Garuga](038-yian-garuga.md) | 398 | 132.865 | 3.847 | 3.432 | 52.017 | 56.231 |
-| 39 | [Rathian](039-rathian.md) | 398 | 133.693 | 3.871 | 3.436 | 52.125 | 56.405 |
-| 40 | [Plesioth](040-plesioth.md) | 399 | 134.523 | 3.895 | 3.440 | 52.233 | 56.578 |
-| 41 | [Monoblos](041-monoblos.md) | 399 | 135.355 | 3.919 | 3.444 | 52.340 | 56.752 |
-| 42 | [Gobul](042-gobul.md) | 400 | 136.192 | 3.944 | 3.448 | 52.448 | 56.926 |
-| 43 | [Tigrex](043-tigrex.md) | 400 | 137.030 | 3.968 | 3.452 | 52.555 | 57.100 |
-| 44 | [Yian Kut-Ku blu](044-yian-kut-ku-blu.md) | 400 | 137.871 | 3.992 | 3.456 | 52.661 | 57.275 |
-| 45 | [Basarios](045-basarios.md) | 401 | 138.716 | 4.016 | 3.460 | 52.768 | 57.449 |
-| 46 | [Seltas Regina](046-seltas-regina.md) | 401 | 139.563 | 4.041 | 3.463 | 52.874 | 57.623 |
-| 47 | [Malfestio](047-malfestio.md) | 401 | 140.412 | 4.065 | 3.467 | 52.981 | 57.798 |
-| 48 | [Lavasioth](048-lavasioth.md) | 402 | 141.265 | 4.091 | 3.471 | 53.087 | 57.973 |
-| 49 | [Rathalos](049-rathalos.md) | 402 | 142.121 | 4.115 | 3.475 | 53.192 | 58.148 |
-| 50 | [Kirin](050-kirin.md) | 403 | 142.978 | 4.140 | 3.479 | 53.298 | 58.323 |
-| 51 | [Gypceros porpora](051-gypceros-porpora.md) | 403 | 143.840 | 4.165 | 3.483 | 53.403 | 58.498 |
-| 52 | [Daimyo Hermitaur prugna](052-daimyo-hermitaur-prugna.md) | 403 | 144.704 | 4.189 | 3.486 | 53.509 | 58.673 |
-| 53 | [Nargacuga](053-nargacuga.md) | 404 | 145.570 | 4.215 | 3.489 | 53.614 | 58.849 |
-| 54 | [Agnaktor](054-agnaktor.md) | 404 | 146.439 | 4.240 | 3.493 | 53.719 | 59.024 |
-| 55 | [Teostra](055-teostra.md) | 405 | 147.311 | 4.265 | 3.497 | 53.823 | 59.200 |
-| 56 | [Gammoth](056-gammoth.md) | 405 | 148.186 | 4.290 | 3.501 | 53.928 | 59.376 |
-| 57 | [Astalos](057-astalos.md) | 405 | 149.065 | 4.315 | 3.504 | 54.032 | 59.552 |
-| 58 | [Mizutsune](058-mizutsune.md) | 406 | 149.944 | 4.342 | 3.508 | 54.136 | 59.728 |
-| 59 | [Glavenus](059-glavenus.md) | 406 | 150.829 | 4.367 | 3.512 | 54.240 | 59.904 |
-| 60 | [Barioth](060-barioth.md) | 406 | 151.715 | 4.392 | 3.516 | 54.344 | 60.081 |
-| 61 | [Diablos](061-diablos.md) | 407 | 152.604 | 4.419 | 3.519 | 54.447 | 60.257 |
-| 62 | [Lagiacrus](062-lagiacrus.md) | 407 | 153.496 | 4.444 | 3.523 | 54.550 | 60.434 |
-| 63 | [Zinogre](063-zinogre.md) | 408 | 154.390 | 4.470 | 3.527 | 54.653 | 60.611 |
-| 64 | [Gravios](064-gravios.md) | 408 | 155.287 | 4.497 | 3.530 | 54.755 | 60.788 |
-| 65 | [Chameleos](065-chameleos.md) | 408 | 156.187 | 4.522 | 3.534 | 54.858 | 60.965 |
-| 66 | [Khezu rosso](066-khezu-rosso.md) | 409 | 157.091 | 4.548 | 3.538 | 54.961 | 61.142 |
-| 67 | [Najarala](067-najarala.md) | 409 | 157.996 | 4.574 | 3.541 | 55.063 | 61.319 |
-| 68 | [Rathian rosa](068-rathian-rosa.md) | 409 | 158.904 | 4.601 | 3.545 | 55.165 | 61.497 |
-| 69 | [Rathalos azzurro](069-rathalos-azzurro.md) | 410 | 159.816 | 4.627 | 3.549 | 55.267 | 61.674 |
-| 70 | [Shogun Ceanataur terra](070-shogun-ceanataur-terra.md) | 410 | 160.729 | 4.653 | 3.552 | 55.368 | 61.852 |
-| 71 | [Congalala smeraldo](071-congalala-smeraldo.md) | 410 | 161.646 | 4.680 | 3.556 | 55.469 | 62.030 |
-| 72 | [Plesioth verde](072-plesioth-verde.md) | 411 | 162.566 | 4.707 | 3.560 | 55.570 | 62.208 |
-| 73 | [Blangonga rame](073-blangonga-rame.md) | 411 | 163.488 | 4.734 | 3.563 | 55.671 | 62.386 |
-| 74 | [Gore Magala](074-gore-magala.md) | 412 | 164.412 | 4.760 | 3.575 | 55.771 | 62.564 |
-| 75 | [Seregios](075-seregios.md) | 412 | 165.340 | 4.787 | 3.576 | 55.872 | 62.743 |
-| 76 | [Diablos nera](076-diablos-nera.md) | 412 | 166.271 | 4.814 | 3.577 | 55.972 | 62.921 |
-| 77 | [Rajang](077-rajang.md) | 413 | 167.204 | 4.841 | 3.577 | 56.072 | 63.100 |
-| 78 | [Valstrax](078-valstrax.md) | 413 | 168.139 | 4.868 | 3.578 | 56.172 | 63.279 |
-| 79 | [Monoblos bianco](079-monoblos-bianco.md) | 413 | 169.078 | 4.896 | 3.579 | 56.271 | 63.458 |
-| 80 | [Uragaan](080-uragaan.md) | 414 | 170.020 | 4.922 | 3.580 | 56.371 | 63.637 |
-| 81 | [Gravios nero](081-gravios-nero.md) | 414 | 170.965 | 4.950 | 3.580 | 56.470 | 63.816 |
-| 82 | [Brachydios](082-brachydios.md) | 414 | 171.911 | 4.977 | 3.581 | 56.569 | 63.995 |
-| 83 | [Yama Tsukami](083-yama-tsukami.md) | 415 | 172.861 | 5.005 | 3.582 | 56.667 | 64.175 |
-| 84 | [Rathian dorata](084-rathian-dorata.md) | 415 | 173.813 | 5.032 | 3.583 | 56.766 | 64.354 |
-| 85 | [Deviljho](085-deviljho.md) | 415 | 174.768 | 5.061 | 3.584 | 56.864 | 64.534 |
-| 86 | [Amatsu](086-amatsu.md) | 416 | 175.726 | 5.088 | 3.584 | 56.962 | 64.714 |
-| 87 | [Rathalos argentato](087-rathalos-argentato.md) | 416 | 176.687 | 5.115 | 3.587 | 57.060 | 64.894 |
-| 88 | [Kushala Daora ruggine](088-kushala-daora-ruggine.md) | 416 | 177.650 | 5.144 | 3.590 | 57.157 | 65.074 |
-| 89 | [Akantor](089-akantor.md) | 417 | 178.615 | 5.171 | 3.594 | 57.255 | 65.254 |
-| 90 | [Lunastra](090-lunastra.md) | 417 | 179.585 | 5.200 | 3.597 | 57.352 | 65.435 |
-| 91 | [Ukanlos](091-ukanlos.md) | 417 | 180.555 | 5.227 | 3.601 | 57.449 | 65.615 |
-| 92 | [Shagaru Magala](092-shagaru-magala.md) | 418 | 181.529 | 5.256 | 3.604 | 57.546 | 65.796 |
-| 93 | [Rajang furioso](093-rajang-furioso.md) | 418 | 182.507 | 5.284 | 3.608 | 57.642 | 65.976 |
-| 94 | [Alatreon](094-alatreon.md) | 418 | 183.486 | 5.313 | 3.611 | 57.738 | 66.157 |
-| 95 | [Lao-Shan Lung](095-lao-shan-lung.md) | 419 | 184.468 | 5.341 | 3.614 | 57.834 | 66.338 |
-| 96 | [Nakarkos](096-nakarkos.md) | 419 | 185.453 | 5.370 | 3.618 | 57.930 | 66.519 |
-| 97 | [Shen Gaoren](097-shen-gaoren.md) | 419 | 186.440 | 5.398 | 3.621 | 58.025 | 66.701 |
-| 98 | [Fatalis](098-fatalis.md) | 420 | 187.430 | 5.427 | 3.624 | 58.121 | 66.882 |
-| 99 | [Fatalis cremisi](099-fatalis-cremisi.md) | 420 | 188.424 | 5.456 | 3.628 | 58.216 | 67.064 |
-| 100 | [Fatalis bianco](100-fatalis-bianco.md) | 420 | 189.418 | 5.484 | 3.630 | 58.310 | 67.245 |
+| 1 | [Giaprey](001-giaprey.md) | 382 | 276.441 | 4.765 | 3.305 | 52.683 | 49.910 |
+| 2 | [Bullfango](002-bullfango.md) | 383 | 277.562 | 4.785 | 3.319 | 52.811 | 50.078 |
+| 3 | [Conga](003-conga.md) | 383 | 278.686 | 4.804 | 3.320 | 52.936 | 50.246 |
+| 4 | [Genprey](004-genprey.md) | 383 | 279.809 | 4.824 | 3.321 | 53.062 | 50.415 |
+| 5 | [Blango](005-blango.md) | 384 | 280.934 | 4.844 | 3.322 | 53.187 | 50.584 |
+| 6 | [Velociprey](006-velociprey.md) | 384 | 282.063 | 4.863 | 3.322 | 53.313 | 50.753 |
+| 7 | [Vespoid](007-vespoid.md) | 385 | 283.193 | 4.883 | 3.323 | 53.438 | 50.922 |
+| 8 | [Hermitaur](008-hermitaur.md) | 385 | 284.322 | 4.902 | 3.324 | 53.563 | 51.091 |
+| 9 | [Giadrome](009-giadrome.md) | 386 | 285.453 | 4.922 | 3.325 | 53.689 | 51.260 |
+| 10 | [Remobra](010-remobra.md) | 386 | 286.586 | 4.941 | 3.326 | 53.812 | 51.429 |
+| 11 | [Ioprey](011-ioprey.md) | 387 | 287.721 | 4.961 | 3.326 | 53.937 | 51.599 |
+| 12 | [Hornetaur](012-hornetaur.md) | 387 | 288.856 | 4.980 | 3.327 | 54.062 | 51.769 |
+| 13 | [Ceanataur](013-ceanataur.md) | 387 | 289.993 | 5.000 | 3.331 | 54.185 | 51.939 |
+| 14 | [Cephalos](014-cephalos.md) | 388 | 291.131 | 5.019 | 3.335 | 54.309 | 52.109 |
+| 15 | [Gendrome](015-gendrome.md) | 388 | 292.271 | 5.038 | 3.339 | 54.432 | 52.279 |
+| 16 | [Grande Insetto Tuono](016-grande-insetto-tuono.md) | 389 | 293.412 | 5.058 | 3.343 | 54.556 | 52.449 |
+| 17 | [Velocidrome](017-velocidrome.md) | 389 | 294.554 | 5.077 | 3.348 | 54.679 | 52.619 |
+| 18 | [Bulldrome](018-bulldrome.md) | 390 | 295.697 | 5.098 | 3.352 | 54.802 | 52.790 |
+| 19 | [Re Shakalaka](019-re-shakalaka.md) | 390 | 296.844 | 5.117 | 3.356 | 54.925 | 52.961 |
+| 20 | [Iodrome](020-iodrome.md) | 390 | 297.991 | 5.137 | 3.360 | 55.047 | 53.132 |
+| 21 | [Cephadrome](021-cephadrome.md) | 391 | 299.137 | 5.156 | 3.364 | 55.171 | 53.303 |
+| 22 | [Yian Kut-Ku](022-yian-kut-ku.md) | 391 | 300.287 | 5.177 | 3.368 | 55.292 | 53.474 |
+| 23 | [Barroth](023-barroth.md) | 392 | 301.438 | 5.196 | 3.372 | 55.415 | 53.645 |
+| 24 | [Regina Vespoid](024-regina-vespoid.md) | 392 | 302.590 | 5.216 | 3.376 | 55.536 | 53.816 |
+| 25 | [Gypceros](025-gypceros.md) | 393 | 303.743 | 5.236 | 3.380 | 55.658 | 53.988 |
+| 26 | [Congalala](026-congalala.md) | 393 | 304.897 | 5.256 | 3.384 | 55.779 | 54.160 |
+| 27 | [Seltas](027-seltas.md) | 393 | 306.052 | 5.276 | 3.389 | 55.900 | 54.332 |
+| 28 | [Daimyo Hermitaur](028-daimyo-hermitaur.md) | 394 | 307.210 | 5.296 | 3.393 | 56.021 | 54.504 |
+| 29 | [Khezu](029-khezu.md) | 394 | 308.367 | 5.316 | 3.397 | 56.142 | 54.676 |
+| 30 | [Hypnocatrice](030-hypnocatrice.md) | 395 | 309.527 | 5.336 | 3.401 | 56.263 | 54.848 |
+| 31 | [Shogun Ceanataur](031-shogun-ceanataur.md) | 395 | 310.689 | 5.356 | 3.405 | 56.383 | 55.020 |
+| 32 | [Tetsucabra](032-tetsucabra.md) | 395 | 311.850 | 5.376 | 3.409 | 56.503 | 55.193 |
+| 33 | [Kushala Daora](033-kushala-daora.md) | 396 | 313.016 | 5.396 | 3.413 | 56.623 | 55.366 |
+| 34 | [Qurupeco](034-qurupeco.md) | 396 | 314.179 | 5.416 | 3.417 | 56.742 | 55.539 |
+| 35 | [Blangonga](035-blangonga.md) | 397 | 315.347 | 5.436 | 3.421 | 56.862 | 55.712 |
+| 36 | [Ludroth Reale](036-ludroth-reale.md) | 397 | 316.514 | 5.457 | 3.424 | 56.981 | 55.885 |
+| 37 | [Nerscylla](037-nerscylla.md) | 398 | 317.683 | 5.476 | 3.428 | 57.100 | 56.058 |
+| 38 | [Yian Garuga](038-yian-garuga.md) | 398 | 318.853 | 5.497 | 3.432 | 57.219 | 56.231 |
+| 39 | [Rathian](039-rathian.md) | 398 | 320.024 | 5.517 | 3.436 | 57.338 | 56.405 |
+| 40 | [Plesioth](040-plesioth.md) | 399 | 321.199 | 5.537 | 3.440 | 57.456 | 56.578 |
+| 41 | [Monoblos](041-monoblos.md) | 399 | 322.372 | 5.557 | 3.444 | 57.574 | 56.752 |
+| 42 | [Gobul](042-gobul.md) | 400 | 323.548 | 5.578 | 3.448 | 57.693 | 56.926 |
+| 43 | [Tigrex](043-tigrex.md) | 400 | 324.725 | 5.598 | 3.452 | 57.811 | 57.100 |
+| 44 | [Yian Kut-Ku blu](044-yian-kut-ku-blu.md) | 400 | 325.904 | 5.618 | 3.456 | 57.927 | 57.275 |
+| 45 | [Basarios](045-basarios.md) | 401 | 327.084 | 5.638 | 3.460 | 58.045 | 57.449 |
+| 46 | [Seltas Regina](046-seltas-regina.md) | 401 | 328.263 | 5.659 | 3.463 | 58.161 | 57.623 |
+| 47 | [Malfestio](047-malfestio.md) | 401 | 329.447 | 5.679 | 3.467 | 58.279 | 57.798 |
+| 48 | [Lavasioth](048-lavasioth.md) | 402 | 330.629 | 5.700 | 3.471 | 58.396 | 57.973 |
+| 49 | [Rathalos](049-rathalos.md) | 402 | 331.814 | 5.720 | 3.475 | 58.511 | 58.148 |
+| 50 | [Kirin](050-kirin.md) | 403 | 333.000 | 5.740 | 3.479 | 58.628 | 58.323 |
+| 51 | [Gypceros porpora](051-gypceros-porpora.md) | 403 | 334.188 | 5.761 | 3.483 | 58.743 | 58.498 |
+| 52 | [Daimyo Hermitaur prugna](052-daimyo-hermitaur-prugna.md) | 403 | 335.376 | 5.781 | 3.486 | 58.860 | 58.673 |
+| 53 | [Nargacuga](053-nargacuga.md) | 404 | 336.565 | 5.803 | 3.489 | 58.975 | 58.849 |
+| 54 | [Agnaktor](054-agnaktor.md) | 404 | 337.758 | 5.823 | 3.493 | 59.091 | 59.024 |
+| 55 | [Teostra](055-teostra.md) | 405 | 338.950 | 5.844 | 3.497 | 59.205 | 59.200 |
+| 56 | [Gammoth](056-gammoth.md) | 405 | 340.143 | 5.864 | 3.501 | 59.321 | 59.376 |
+| 57 | [Astalos](057-astalos.md) | 405 | 341.339 | 5.884 | 3.504 | 59.435 | 59.552 |
+| 58 | [Mizutsune](058-mizutsune.md) | 406 | 342.535 | 5.905 | 3.508 | 59.550 | 59.728 |
+| 59 | [Glavenus](059-glavenus.md) | 406 | 343.734 | 5.926 | 3.512 | 59.664 | 59.904 |
+| 60 | [Barioth](060-barioth.md) | 406 | 344.932 | 5.947 | 3.516 | 59.778 | 60.081 |
+| 61 | [Diablos](061-diablos.md) | 407 | 346.133 | 5.967 | 3.519 | 59.892 | 60.257 |
+| 62 | [Lagiacrus](062-lagiacrus.md) | 407 | 347.333 | 5.988 | 3.523 | 60.005 | 60.434 |
+| 63 | [Zinogre](063-zinogre.md) | 408 | 348.536 | 6.009 | 3.527 | 60.118 | 60.611 |
+| 64 | [Gravios](064-gravios.md) | 408 | 349.741 | 6.029 | 3.530 | 60.231 | 60.788 |
+| 65 | [Chameleos](065-chameleos.md) | 408 | 350.946 | 6.050 | 3.534 | 60.344 | 60.965 |
+| 66 | [Khezu rosso](066-khezu-rosso.md) | 409 | 352.153 | 6.070 | 3.538 | 60.457 | 61.142 |
+| 67 | [Najarala](067-najarala.md) | 409 | 353.361 | 6.092 | 3.541 | 60.569 | 61.319 |
+| 68 | [Rathian rosa](068-rathian-rosa.md) | 409 | 354.569 | 6.112 | 3.545 | 60.682 | 61.497 |
+| 69 | [Rathalos azzurro](069-rathalos-azzurro.md) | 410 | 355.780 | 6.134 | 3.549 | 60.794 | 61.674 |
+| 70 | [Shogun Ceanataur terra](070-shogun-ceanataur-terra.md) | 410 | 356.992 | 6.155 | 3.552 | 60.905 | 61.852 |
+| 71 | [Congalala smeraldo](071-congalala-smeraldo.md) | 410 | 358.205 | 6.175 | 3.556 | 61.016 | 62.030 |
+| 72 | [Plesioth verde](072-plesioth-verde.md) | 411 | 359.419 | 6.196 | 3.560 | 61.127 | 62.208 |
+| 73 | [Blangonga rame](073-blangonga-rame.md) | 411 | 360.636 | 6.217 | 3.563 | 61.238 | 62.386 |
+| 74 | [Gore Magala](074-gore-magala.md) | 412 | 361.853 | 6.238 | 3.575 | 61.348 | 62.564 |
+| 75 | [Seregios](075-seregios.md) | 412 | 363.071 | 6.259 | 3.576 | 61.459 | 62.743 |
+| 76 | [Diablos nera](076-diablos-nera.md) | 412 | 364.289 | 6.280 | 3.577 | 61.569 | 62.921 |
+| 77 | [Rajang](077-rajang.md) | 413 | 365.510 | 6.301 | 3.577 | 61.679 | 63.100 |
+| 78 | [Valstrax](078-valstrax.md) | 413 | 366.734 | 6.322 | 3.578 | 61.789 | 63.279 |
+| 79 | [Monoblos bianco](079-monoblos-bianco.md) | 413 | 367.957 | 6.344 | 3.579 | 61.898 | 63.458 |
+| 80 | [Uragaan](080-uragaan.md) | 414 | 369.181 | 6.364 | 3.580 | 62.008 | 63.637 |
+| 81 | [Gravios nero](081-gravios-nero.md) | 414 | 370.407 | 6.386 | 3.580 | 62.117 | 63.816 |
+| 82 | [Brachydios](082-brachydios.md) | 414 | 371.634 | 6.407 | 3.581 | 62.226 | 63.995 |
+| 83 | [Yama Tsukami](083-yama-tsukami.md) | 415 | 372.862 | 6.428 | 3.582 | 62.334 | 64.175 |
+| 84 | [Rathian dorata](084-rathian-dorata.md) | 415 | 374.091 | 6.449 | 3.583 | 62.443 | 64.354 |
+| 85 | [Deviljho](085-deviljho.md) | 415 | 375.323 | 6.470 | 3.584 | 62.550 | 64.534 |
+| 86 | [Amatsu](086-amatsu.md) | 416 | 376.554 | 6.492 | 3.584 | 62.658 | 64.714 |
+| 87 | [Rathalos argentato](087-rathalos-argentato.md) | 416 | 377.789 | 6.513 | 3.587 | 62.766 | 64.894 |
+| 88 | [Kushala Daora ruggine](088-kushala-daora-ruggine.md) | 416 | 379.022 | 6.533 | 3.590 | 62.873 | 65.074 |
+| 89 | [Akantor](089-akantor.md) | 417 | 380.258 | 6.556 | 3.594 | 62.981 | 65.254 |
+| 90 | [Lunastra](090-lunastra.md) | 417 | 381.496 | 6.577 | 3.597 | 63.087 | 65.435 |
+| 91 | [Ukanlos](091-ukanlos.md) | 417 | 382.735 | 6.598 | 3.601 | 63.194 | 65.615 |
+| 92 | [Shagaru Magala](092-shagaru-magala.md) | 418 | 383.974 | 6.620 | 3.604 | 63.301 | 65.796 |
+| 93 | [Rajang furioso](093-rajang-furioso.md) | 418 | 385.214 | 6.641 | 3.608 | 63.406 | 65.976 |
+| 94 | [Alatreon](094-alatreon.md) | 418 | 386.458 | 6.662 | 3.611 | 63.512 | 66.157 |
+| 95 | [Lao-Shan Lung](095-lao-shan-lung.md) | 419 | 387.700 | 6.684 | 3.614 | 63.617 | 66.338 |
+| 96 | [Nakarkos](096-nakarkos.md) | 419 | 388.945 | 6.706 | 3.618 | 63.723 | 66.519 |
+| 97 | [Shen Gaoren](097-shen-gaoren.md) | 419 | 390.192 | 6.727 | 3.621 | 63.828 | 66.701 |
+| 98 | [Fatalis](098-fatalis.md) | 420 | 391.440 | 6.748 | 3.624 | 63.933 | 66.882 |
+| 99 | [Fatalis cremisi](099-fatalis-cremisi.md) | 420 | 392.688 | 6.770 | 3.628 | 64.038 | 67.064 |
+| 100 | [Fatalis bianco](100-fatalis-bianco.md) | 420 | 393.937 | 6.791 | 3.630 | 64.141 | 67.245 |
 
 </div>
 
@@ -562,106 +562,106 @@ I **100 mostri** della caccia arrivano in ordine di grado, dal più facile al pi
 
 | Grado | Mostro | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|---|
-| 1 | [Giaprey](001-giaprey.md) | 421 | 190.917 | 5.528 | 3.636 | 58.484 | 67.518 |
-| 2 | [Bullfango](002-bullfango.md) | 421 | 191.919 | 5.556 | 3.639 | 58.579 | 67.700 |
-| 3 | [Conga](003-conga.md) | 422 | 192.925 | 5.586 | 3.641 | 58.672 | 67.882 |
-| 4 | [Genprey](004-genprey.md) | 422 | 193.932 | 5.615 | 3.645 | 58.766 | 68.064 |
-| 5 | [Blango](005-blango.md) | 422 | 194.942 | 5.644 | 3.648 | 58.860 | 68.247 |
-| 6 | [Velociprey](006-velociprey.md) | 423 | 195.956 | 5.674 | 3.651 | 58.954 | 68.429 |
-| 7 | [Vespoid](007-vespoid.md) | 423 | 196.971 | 5.704 | 3.655 | 59.047 | 68.612 |
-| 8 | [Hermitaur](008-hermitaur.md) | 423 | 197.989 | 5.732 | 3.658 | 59.140 | 68.794 |
-| 9 | [Giadrome](009-giadrome.md) | 423 | 199.010 | 5.762 | 3.661 | 59.233 | 68.977 |
-| 10 | [Remobra](010-remobra.md) | 424 | 200.034 | 5.791 | 3.665 | 59.325 | 69.160 |
-| 11 | [Ioprey](011-ioprey.md) | 424 | 201.060 | 5.821 | 3.668 | 59.417 | 69.343 |
-| 12 | [Hornetaur](012-hornetaur.md) | 424 | 202.088 | 5.852 | 3.671 | 59.509 | 69.526 |
-| 13 | [Ceanataur](013-ceanataur.md) | 425 | 203.120 | 5.881 | 3.674 | 59.601 | 69.710 |
-| 14 | [Cephalos](014-cephalos.md) | 425 | 204.154 | 5.911 | 3.678 | 59.693 | 69.893 |
-| 15 | [Gendrome](015-gendrome.md) | 425 | 205.191 | 5.941 | 3.681 | 59.784 | 70.077 |
-| 16 | [Grande Insetto Tuono](016-grande-insetto-tuono.md) | 426 | 206.230 | 5.971 | 3.684 | 59.875 | 70.261 |
-| 17 | [Velocidrome](017-velocidrome.md) | 426 | 207.272 | 6.001 | 3.687 | 59.966 | 70.444 |
-| 18 | [Bulldrome](018-bulldrome.md) | 426 | 208.317 | 6.032 | 3.691 | 60.056 | 70.628 |
-| 19 | [Re Shakalaka](019-re-shakalaka.md) | 427 | 209.364 | 6.062 | 3.693 | 60.147 | 70.812 |
-| 20 | [Iodrome](020-iodrome.md) | 427 | 210.414 | 6.092 | 3.696 | 60.237 | 70.997 |
-| 21 | [Cephadrome](021-cephadrome.md) | 427 | 211.467 | 6.123 | 3.699 | 60.327 | 71.181 |
-| 22 | [Yian Kut-Ku](022-yian-kut-ku.md) | 428 | 212.522 | 6.153 | 3.702 | 60.417 | 71.365 |
-| 23 | [Barroth](023-barroth.md) | 428 | 213.580 | 6.184 | 3.705 | 60.506 | 71.550 |
-| 24 | [Regina Vespoid](024-regina-vespoid.md) | 428 | 214.639 | 6.215 | 3.709 | 60.595 | 71.735 |
-| 25 | [Gypceros](025-gypceros.md) | 428 | 215.702 | 6.246 | 3.712 | 60.684 | 71.920 |
-| 26 | [Congalala](026-congalala.md) | 429 | 216.768 | 6.276 | 3.715 | 60.773 | 72.105 |
-| 27 | [Seltas](027-seltas.md) | 429 | 217.836 | 6.307 | 3.718 | 60.861 | 72.290 |
-| 28 | [Daimyo Hermitaur](028-daimyo-hermitaur.md) | 429 | 218.907 | 6.338 | 3.721 | 60.949 | 72.475 |
-| 29 | [Khezu](029-khezu.md) | 430 | 219.980 | 6.370 | 3.724 | 61.037 | 72.660 |
-| 30 | [Hypnocatrice](030-hypnocatrice.md) | 430 | 221.056 | 6.400 | 3.728 | 61.125 | 72.846 |
-| 31 | [Shogun Ceanataur](031-shogun-ceanataur.md) | 430 | 222.134 | 6.431 | 3.730 | 61.213 | 73.031 |
-| 32 | [Tetsucabra](032-tetsucabra.md) | 430 | 223.215 | 6.463 | 3.733 | 61.300 | 73.217 |
-| 33 | [Kushala Daora](033-kushala-daora.md) | 431 | 224.299 | 6.495 | 3.736 | 61.387 | 73.403 |
-| 34 | [Qurupeco](034-qurupeco.md) | 431 | 225.384 | 6.525 | 3.739 | 61.474 | 73.589 |
-| 35 | [Blangonga](035-blangonga.md) | 431 | 226.473 | 6.557 | 3.742 | 61.560 | 73.775 |
-| 36 | [Ludroth Reale](036-ludroth-reale.md) | 432 | 227.565 | 6.589 | 3.745 | 61.647 | 73.961 |
-| 37 | [Nerscylla](037-nerscylla.md) | 432 | 228.659 | 6.621 | 3.748 | 61.732 | 74.147 |
-| 38 | [Yian Garuga](038-yian-garuga.md) | 432 | 229.755 | 6.653 | 3.751 | 61.819 | 74.334 |
-| 39 | [Rathian](039-rathian.md) | 433 | 230.855 | 6.684 | 3.754 | 61.904 | 74.520 |
-| 40 | [Plesioth](040-plesioth.md) | 433 | 231.956 | 6.716 | 3.758 | 61.989 | 74.707 |
-| 41 | [Monoblos](041-monoblos.md) | 433 | 233.059 | 6.748 | 3.761 | 62.074 | 74.894 |
-| 42 | [Gobul](042-gobul.md) | 433 | 234.166 | 6.780 | 3.764 | 62.159 | 75.081 |
-| 43 | [Tigrex](043-tigrex.md) | 434 | 235.276 | 6.812 | 3.766 | 62.243 | 75.268 |
-| 44 | [Yian Kut-Ku blu](044-yian-kut-ku-blu.md) | 434 | 236.388 | 6.845 | 3.769 | 62.327 | 75.455 |
-| 45 | [Basarios](045-basarios.md) | 434 | 237.501 | 6.876 | 3.772 | 62.412 | 75.642 |
-| 46 | [Seltas Regina](046-seltas-regina.md) | 435 | 238.618 | 6.908 | 3.775 | 62.495 | 75.829 |
-| 47 | [Malfestio](047-malfestio.md) | 435 | 239.737 | 6.941 | 3.778 | 62.579 | 76.017 |
-| 48 | [Lavasioth](048-lavasioth.md) | 435 | 240.859 | 6.974 | 3.781 | 62.662 | 76.205 |
-| 49 | [Rathalos](049-rathalos.md) | 435 | 241.984 | 7.006 | 3.784 | 62.745 | 76.392 |
-| 50 | [Kirin](050-kirin.md) | 436 | 243.111 | 7.039 | 3.787 | 62.828 | 76.580 |
-| 51 | [Gypceros porpora](051-gypceros-porpora.md) | 436 | 244.240 | 7.072 | 3.790 | 62.911 | 76.768 |
-| 52 | [Daimyo Hermitaur prugna](052-daimyo-hermitaur-prugna.md) | 436 | 245.371 | 7.105 | 3.793 | 62.992 | 76.956 |
-| 53 | [Nargacuga](053-nargacuga.md) | 436 | 246.506 | 7.138 | 3.796 | 63.074 | 77.145 |
-| 54 | [Agnaktor](054-agnaktor.md) | 437 | 247.643 | 7.171 | 3.798 | 63.157 | 77.333 |
-| 55 | [Teostra](055-teostra.md) | 437 | 248.782 | 7.203 | 3.801 | 63.238 | 77.521 |
-| 56 | [Gammoth](056-gammoth.md) | 437 | 249.924 | 7.236 | 3.804 | 63.319 | 77.710 |
-| 57 | [Astalos](057-astalos.md) | 438 | 251.069 | 7.269 | 3.807 | 63.400 | 77.899 |
-| 58 | [Mizutsune](058-mizutsune.md) | 438 | 252.216 | 7.302 | 3.810 | 63.481 | 78.087 |
-| 59 | [Glavenus](059-glavenus.md) | 438 | 253.364 | 7.336 | 3.812 | 63.562 | 78.276 |
-| 60 | [Barioth](060-barioth.md) | 438 | 254.517 | 7.369 | 3.815 | 63.642 | 78.465 |
-| 61 | [Diablos](061-diablos.md) | 439 | 255.672 | 7.402 | 3.818 | 63.722 | 78.655 |
-| 62 | [Lagiacrus](062-lagiacrus.md) | 439 | 256.827 | 7.436 | 3.821 | 63.801 | 78.844 |
-| 63 | [Zinogre](063-zinogre.md) | 439 | 257.988 | 7.470 | 3.824 | 63.881 | 79.033 |
-| 64 | [Gravios](064-gravios.md) | 439 | 259.149 | 7.503 | 3.826 | 63.960 | 79.223 |
-| 65 | [Chameleos](065-chameleos.md) | 440 | 260.313 | 7.537 | 3.829 | 64.039 | 79.413 |
-| 66 | [Khezu rosso](066-khezu-rosso.md) | 440 | 261.480 | 7.571 | 3.832 | 64.117 | 79.602 |
-| 67 | [Najarala](067-najarala.md) | 440 | 262.650 | 7.605 | 3.835 | 64.196 | 79.792 |
-| 68 | [Rathian rosa](068-rathian-rosa.md) | 440 | 263.821 | 7.638 | 3.838 | 64.274 | 79.982 |
-| 69 | [Rathalos azzurro](069-rathalos-azzurro.md) | 441 | 264.995 | 7.672 | 3.840 | 64.352 | 80.172 |
-| 70 | [Shogun Ceanataur terra](070-shogun-ceanataur-terra.md) | 441 | 266.171 | 7.707 | 3.843 | 64.429 | 80.363 |
-| 71 | [Congalala smeraldo](071-congalala-smeraldo.md) | 441 | 267.351 | 7.741 | 3.846 | 64.507 | 80.553 |
-| 72 | [Plesioth verde](072-plesioth-verde.md) | 441 | 268.532 | 7.775 | 3.849 | 64.584 | 80.743 |
-| 73 | [Blangonga rame](073-blangonga-rame.md) | 442 | 269.716 | 7.809 | 3.859 | 64.661 | 80.934 |
-| 74 | [Gore Magala](074-gore-magala.md) | 442 | 270.902 | 7.843 | 3.860 | 64.737 | 81.125 |
-| 75 | [Seregios](075-seregios.md) | 442 | 272.090 | 7.878 | 3.861 | 64.814 | 81.316 |
-| 76 | [Diablos nera](076-diablos-nera.md) | 442 | 273.282 | 7.912 | 3.862 | 64.890 | 81.506 |
-| 77 | [Rajang](077-rajang.md) | 443 | 274.475 | 7.947 | 3.862 | 64.965 | 81.698 |
-| 78 | [Valstrax](078-valstrax.md) | 443 | 275.672 | 7.981 | 3.863 | 65.041 | 81.889 |
-| 79 | [Monoblos bianco](079-monoblos-bianco.md) | 443 | 276.870 | 8.017 | 3.864 | 65.116 | 82.080 |
-| 80 | [Uragaan](080-uragaan.md) | 444 | 278.071 | 8.052 | 3.865 | 65.191 | 82.271 |
-| 81 | [Gravios nero](081-gravios-nero.md) | 444 | 279.274 | 8.086 | 3.865 | 65.266 | 82.463 |
-| 82 | [Brachydios](082-brachydios.md) | 444 | 280.480 | 8.121 | 3.866 | 65.340 | 82.655 |
-| 83 | [Yama Tsukami](083-yama-tsukami.md) | 444 | 281.688 | 8.156 | 3.867 | 65.415 | 82.846 |
-| 84 | [Rathian dorata](084-rathian-dorata.md) | 444 | 282.898 | 8.191 | 3.868 | 65.489 | 83.038 |
-| 85 | [Deviljho](085-deviljho.md) | 445 | 284.112 | 8.226 | 3.868 | 65.562 | 83.230 |
-| 86 | [Amatsu](086-amatsu.md) | 445 | 285.326 | 8.261 | 3.869 | 65.636 | 83.422 |
-| 87 | [Rathalos argentato](087-rathalos-argentato.md) | 445 | 286.545 | 8.296 | 3.870 | 65.709 | 83.614 |
-| 88 | [Kushala Daora ruggine](088-kushala-daora-ruggine.md) | 445 | 287.765 | 8.331 | 3.870 | 65.781 | 83.807 |
-| 89 | [Akantor](089-akantor.md) | 446 | 288.987 | 8.368 | 3.871 | 65.854 | 83.999 |
-| 90 | [Lunastra](090-lunastra.md) | 446 | 290.211 | 8.403 | 3.873 | 65.927 | 84.192 |
-| 91 | [Ukanlos](091-ukanlos.md) | 446 | 291.439 | 8.438 | 3.876 | 65.999 | 84.384 |
-| 92 | [Shagaru Magala](092-shagaru-magala.md) | 446 | 292.669 | 8.474 | 3.879 | 66.070 | 84.577 |
-| 93 | [Rajang furioso](093-rajang-furioso.md) | 447 | 293.901 | 8.509 | 3.881 | 66.142 | 84.770 |
-| 94 | [Alatreon](094-alatreon.md) | 447 | 295.135 | 8.545 | 3.884 | 66.213 | 84.963 |
-| 95 | [Lao-Shan Lung](095-lao-shan-lung.md) | 447 | 296.371 | 8.580 | 3.886 | 66.284 | 85.156 |
-| 96 | [Nakarkos](096-nakarkos.md) | 447 | 297.610 | 8.617 | 3.888 | 66.354 | 85.349 |
-| 97 | [Shen Gaoren](097-shen-gaoren.md) | 448 | 298.852 | 8.653 | 3.891 | 66.425 | 85.543 |
-| 98 | [Fatalis](098-fatalis.md) | 448 | 300.097 | 8.689 | 3.894 | 66.495 | 85.736 |
-| 99 | [Fatalis cremisi](099-fatalis-cremisi.md) | 448 | 301.342 | 8.725 | 3.896 | 66.565 | 85.930 |
-| 100 | [Fatalis bianco](100-fatalis-bianco.md) | 448 | 302.591 | 8.762 | 3.899 | 66.634 | 86.123 |
+| 1 | [Giaprey](001-giaprey.md) | 421 | 453.028 | 6.610 | 3.636 | 64.332 | 67.518 |
+| 2 | [Bullfango](002-bullfango.md) | 421 | 454.461 | 6.631 | 3.639 | 64.437 | 67.700 |
+| 3 | [Conga](003-conga.md) | 422 | 455.898 | 6.653 | 3.641 | 64.539 | 67.882 |
+| 4 | [Genprey](004-genprey.md) | 422 | 457.335 | 6.674 | 3.645 | 64.643 | 68.064 |
+| 5 | [Blango](005-blango.md) | 422 | 458.774 | 6.694 | 3.648 | 64.746 | 68.247 |
+| 6 | [Velociprey](006-velociprey.md) | 423 | 460.213 | 6.715 | 3.651 | 64.849 | 68.429 |
+| 7 | [Vespoid](007-vespoid.md) | 423 | 461.655 | 6.736 | 3.655 | 64.952 | 68.612 |
+| 8 | [Hermitaur](008-hermitaur.md) | 423 | 463.097 | 6.758 | 3.658 | 65.054 | 68.794 |
+| 9 | [Giadrome](009-giadrome.md) | 423 | 464.543 | 6.779 | 3.661 | 65.156 | 68.977 |
+| 10 | [Remobra](010-remobra.md) | 424 | 465.985 | 6.799 | 3.665 | 65.258 | 69.160 |
+| 11 | [Ioprey](011-ioprey.md) | 424 | 467.432 | 6.821 | 3.668 | 65.359 | 69.343 |
+| 12 | [Hornetaur](012-hornetaur.md) | 424 | 468.883 | 6.842 | 3.671 | 65.460 | 69.526 |
+| 13 | [Ceanataur](013-ceanataur.md) | 425 | 470.332 | 6.862 | 3.674 | 65.561 | 69.710 |
+| 14 | [Cephalos](014-cephalos.md) | 425 | 471.782 | 6.885 | 3.678 | 65.662 | 69.893 |
+| 15 | [Gendrome](015-gendrome.md) | 425 | 473.236 | 6.905 | 3.681 | 65.762 | 70.077 |
+| 16 | [Grande Insetto Tuono](016-grande-insetto-tuono.md) | 426 | 474.690 | 6.927 | 3.684 | 65.862 | 70.261 |
+| 17 | [Velocidrome](017-velocidrome.md) | 426 | 476.144 | 6.947 | 3.687 | 65.963 | 70.444 |
+| 18 | [Bulldrome](018-bulldrome.md) | 426 | 477.602 | 6.969 | 3.691 | 66.062 | 70.628 |
+| 19 | [Re Shakalaka](019-re-shakalaka.md) | 427 | 479.063 | 6.990 | 3.693 | 66.162 | 70.812 |
+| 20 | [Iodrome](020-iodrome.md) | 427 | 480.522 | 7.012 | 3.696 | 66.261 | 70.997 |
+| 21 | [Cephadrome](021-cephadrome.md) | 427 | 481.983 | 7.033 | 3.699 | 66.360 | 71.181 |
+| 22 | [Yian Kut-Ku](022-yian-kut-ku.md) | 428 | 483.446 | 7.054 | 3.702 | 66.459 | 71.365 |
+| 23 | [Barroth](023-barroth.md) | 428 | 484.912 | 7.076 | 3.705 | 66.557 | 71.550 |
+| 24 | [Regina Vespoid](024-regina-vespoid.md) | 428 | 486.376 | 7.096 | 3.709 | 66.654 | 71.735 |
+| 25 | [Gypceros](025-gypceros.md) | 428 | 487.844 | 7.119 | 3.712 | 66.752 | 71.920 |
+| 26 | [Congalala](026-congalala.md) | 429 | 489.311 | 7.140 | 3.715 | 66.850 | 72.105 |
+| 27 | [Seltas](027-seltas.md) | 429 | 490.781 | 7.161 | 3.718 | 66.947 | 72.290 |
+| 28 | [Daimyo Hermitaur](028-daimyo-hermitaur.md) | 429 | 492.254 | 7.183 | 3.721 | 67.044 | 72.475 |
+| 29 | [Khezu](029-khezu.md) | 430 | 493.727 | 7.205 | 3.724 | 67.141 | 72.660 |
+| 30 | [Hypnocatrice](030-hypnocatrice.md) | 430 | 495.201 | 7.226 | 3.728 | 67.238 | 72.846 |
+| 31 | [Shogun Ceanataur](031-shogun-ceanataur.md) | 430 | 496.676 | 7.247 | 3.730 | 67.334 | 73.031 |
+| 32 | [Tetsucabra](032-tetsucabra.md) | 430 | 498.154 | 7.269 | 3.733 | 67.430 | 73.217 |
+| 33 | [Kushala Daora](033-kushala-daora.md) | 431 | 499.632 | 7.290 | 3.736 | 67.526 | 73.403 |
+| 34 | [Qurupeco](034-qurupeco.md) | 431 | 501.111 | 7.313 | 3.739 | 67.621 | 73.589 |
+| 35 | [Blangonga](035-blangonga.md) | 431 | 502.595 | 7.334 | 3.742 | 67.716 | 73.775 |
+| 36 | [Ludroth Reale](036-ludroth-reale.md) | 432 | 504.078 | 7.356 | 3.745 | 67.812 | 73.961 |
+| 37 | [Nerscylla](037-nerscylla.md) | 432 | 505.561 | 7.376 | 3.748 | 67.905 | 74.147 |
+| 38 | [Yian Garuga](038-yian-garuga.md) | 432 | 507.047 | 7.398 | 3.751 | 68.001 | 74.334 |
+| 39 | [Rathian](039-rathian.md) | 433 | 508.534 | 7.420 | 3.754 | 68.094 | 74.520 |
+| 40 | [Plesioth](040-plesioth.md) | 433 | 510.022 | 7.442 | 3.758 | 68.188 | 74.707 |
+| 41 | [Monoblos](041-monoblos.md) | 433 | 511.514 | 7.463 | 3.761 | 68.281 | 74.894 |
+| 42 | [Gobul](042-gobul.md) | 433 | 513.004 | 7.485 | 3.764 | 68.375 | 75.081 |
+| 43 | [Tigrex](043-tigrex.md) | 434 | 514.499 | 7.507 | 3.766 | 68.467 | 75.268 |
+| 44 | [Yian Kut-Ku blu](044-yian-kut-ku-blu.md) | 434 | 515.992 | 7.530 | 3.769 | 68.560 | 75.455 |
+| 45 | [Basarios](045-basarios.md) | 434 | 517.489 | 7.551 | 3.772 | 68.653 | 75.642 |
+| 46 | [Seltas Regina](046-seltas-regina.md) | 435 | 518.986 | 7.573 | 3.775 | 68.744 | 75.829 |
+| 47 | [Malfestio](047-malfestio.md) | 435 | 520.484 | 7.595 | 3.778 | 68.837 | 76.017 |
+| 48 | [Lavasioth](048-lavasioth.md) | 435 | 521.986 | 7.617 | 3.781 | 68.928 | 76.205 |
+| 49 | [Rathalos](049-rathalos.md) | 435 | 523.486 | 7.638 | 3.784 | 69.020 | 76.392 |
+| 50 | [Kirin](050-kirin.md) | 436 | 524.992 | 7.661 | 3.787 | 69.111 | 76.580 |
+| 51 | [Gypceros porpora](051-gypceros-porpora.md) | 436 | 526.495 | 7.683 | 3.790 | 69.202 | 76.768 |
+| 52 | [Daimyo Hermitaur prugna](052-daimyo-hermitaur-prugna.md) | 436 | 528.002 | 7.704 | 3.793 | 69.291 | 76.956 |
+| 53 | [Nargacuga](053-nargacuga.md) | 436 | 529.509 | 7.726 | 3.796 | 69.381 | 77.145 |
+| 54 | [Agnaktor](054-agnaktor.md) | 437 | 531.018 | 7.749 | 3.798 | 69.473 | 77.333 |
+| 55 | [Teostra](055-teostra.md) | 437 | 532.527 | 7.771 | 3.801 | 69.562 | 77.521 |
+| 56 | [Gammoth](056-gammoth.md) | 437 | 534.039 | 7.792 | 3.804 | 69.651 | 77.710 |
+| 57 | [Astalos](057-astalos.md) | 438 | 535.553 | 7.815 | 3.807 | 69.740 | 77.899 |
+| 58 | [Mizutsune](058-mizutsune.md) | 438 | 537.067 | 7.837 | 3.810 | 69.829 | 78.087 |
+| 59 | [Glavenus](059-glavenus.md) | 438 | 538.586 | 7.858 | 3.812 | 69.918 | 78.276 |
+| 60 | [Barioth](060-barioth.md) | 438 | 540.103 | 7.881 | 3.815 | 70.006 | 78.465 |
+| 61 | [Diablos](061-diablos.md) | 439 | 541.620 | 7.902 | 3.818 | 70.094 | 78.655 |
+| 62 | [Lagiacrus](062-lagiacrus.md) | 439 | 543.141 | 7.926 | 3.821 | 70.181 | 78.844 |
+| 63 | [Zinogre](063-zinogre.md) | 439 | 544.663 | 7.947 | 3.824 | 70.269 | 79.033 |
+| 64 | [Gravios](064-gravios.md) | 439 | 546.188 | 7.970 | 3.826 | 70.356 | 79.223 |
+| 65 | [Chameleos](065-chameleos.md) | 440 | 547.713 | 7.992 | 3.829 | 70.443 | 79.413 |
+| 66 | [Khezu rosso](066-khezu-rosso.md) | 440 | 549.239 | 8.014 | 3.832 | 70.529 | 79.602 |
+| 67 | [Najarala](067-najarala.md) | 440 | 550.767 | 8.037 | 3.835 | 70.616 | 79.792 |
+| 68 | [Rathian rosa](068-rathian-rosa.md) | 440 | 552.296 | 8.058 | 3.838 | 70.701 | 79.982 |
+| 69 | [Rathalos azzurro](069-rathalos-azzurro.md) | 441 | 553.827 | 8.082 | 3.840 | 70.787 | 80.172 |
+| 70 | [Shogun Ceanataur terra](070-shogun-ceanataur-terra.md) | 441 | 555.358 | 8.104 | 3.843 | 70.872 | 80.363 |
+| 71 | [Congalala smeraldo](071-congalala-smeraldo.md) | 441 | 556.892 | 8.125 | 3.846 | 70.958 | 80.553 |
+| 72 | [Plesioth verde](072-plesioth-verde.md) | 441 | 558.428 | 8.149 | 3.849 | 71.042 | 80.743 |
+| 73 | [Blangonga rame](073-blangonga-rame.md) | 442 | 559.965 | 8.171 | 3.859 | 71.127 | 80.934 |
+| 74 | [Gore Magala](074-gore-magala.md) | 442 | 561.502 | 8.193 | 3.860 | 71.211 | 81.125 |
+| 75 | [Seregios](075-seregios.md) | 442 | 563.044 | 8.216 | 3.861 | 71.295 | 81.316 |
+| 76 | [Diablos nera](076-diablos-nera.md) | 442 | 564.583 | 8.238 | 3.862 | 71.379 | 81.506 |
+| 77 | [Rajang](077-rajang.md) | 443 | 566.126 | 8.261 | 3.862 | 71.462 | 81.698 |
+| 78 | [Valstrax](078-valstrax.md) | 443 | 567.671 | 8.284 | 3.863 | 71.545 | 81.889 |
+| 79 | [Monoblos bianco](079-monoblos-bianco.md) | 443 | 569.217 | 8.306 | 3.864 | 71.628 | 82.080 |
+| 80 | [Uragaan](080-uragaan.md) | 444 | 570.763 | 8.328 | 3.865 | 71.710 | 82.271 |
+| 81 | [Gravios nero](081-gravios-nero.md) | 444 | 572.311 | 8.350 | 3.865 | 71.793 | 82.463 |
+| 82 | [Brachydios](082-brachydios.md) | 444 | 573.863 | 8.373 | 3.866 | 71.874 | 82.655 |
+| 83 | [Yama Tsukami](083-yama-tsukami.md) | 444 | 575.413 | 8.396 | 3.867 | 71.956 | 82.846 |
+| 84 | [Rathian dorata](084-rathian-dorata.md) | 444 | 576.966 | 8.418 | 3.868 | 72.038 | 83.038 |
+| 85 | [Deviljho](085-deviljho.md) | 445 | 578.521 | 8.441 | 3.868 | 72.118 | 83.230 |
+| 86 | [Amatsu](086-amatsu.md) | 445 | 580.076 | 8.464 | 3.869 | 72.200 | 83.422 |
+| 87 | [Rathalos argentato](087-rathalos-argentato.md) | 445 | 581.632 | 8.486 | 3.870 | 72.280 | 83.614 |
+| 88 | [Kushala Daora ruggine](088-kushala-daora-ruggine.md) | 445 | 583.190 | 8.510 | 3.870 | 72.359 | 83.807 |
+| 89 | [Akantor](089-akantor.md) | 446 | 584.752 | 8.532 | 3.871 | 72.439 | 83.999 |
+| 90 | [Lunastra](090-lunastra.md) | 446 | 586.316 | 8.556 | 3.873 | 72.520 | 84.192 |
+| 91 | [Ukanlos](091-ukanlos.md) | 446 | 587.877 | 8.578 | 3.876 | 72.599 | 84.384 |
+| 92 | [Shagaru Magala](092-shagaru-magala.md) | 446 | 589.441 | 8.601 | 3.879 | 72.677 | 84.577 |
+| 93 | [Rajang furioso](093-rajang-furioso.md) | 447 | 591.008 | 8.624 | 3.881 | 72.756 | 84.770 |
+| 94 | [Alatreon](094-alatreon.md) | 447 | 592.576 | 8.646 | 3.884 | 72.834 | 84.963 |
+| 95 | [Lao-Shan Lung](095-lao-shan-lung.md) | 447 | 594.145 | 8.669 | 3.886 | 72.912 | 85.156 |
+| 96 | [Nakarkos](096-nakarkos.md) | 447 | 595.717 | 8.693 | 3.888 | 72.989 | 85.349 |
+| 97 | [Shen Gaoren](097-shen-gaoren.md) | 448 | 597.287 | 8.715 | 3.891 | 73.068 | 85.543 |
+| 98 | [Fatalis](098-fatalis.md) | 448 | 598.862 | 8.738 | 3.894 | 73.144 | 85.736 |
+| 99 | [Fatalis cremisi](099-fatalis-cremisi.md) | 448 | 600.438 | 8.762 | 3.896 | 73.222 | 85.930 |
+| 100 | [Fatalis bianco](100-fatalis-bianco.md) | 448 | 602.013 | 8.784 | 3.899 | 73.297 | 86.123 |
 
 </div>
 
@@ -671,106 +671,106 @@ I **100 mostri** della caccia arrivano in ordine di grado, dal più facile al pi
 
 | Grado | Mostro | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|---|
-| 1 | [Giaprey](001-giaprey.md) | 449 | 303.842 | 8.798 | 3.902 | 66.704 | 86.317 |
-| 2 | [Bullfango](002-bullfango.md) | 449 | 305.095 | 8.834 | 3.904 | 66.773 | 86.511 |
-| 3 | [Conga](003-conga.md) | 449 | 306.350 | 8.870 | 3.906 | 66.841 | 86.705 |
-| 4 | [Genprey](004-genprey.md) | 449 | 307.609 | 8.906 | 3.909 | 66.910 | 86.899 |
-| 5 | [Blango](005-blango.md) | 449 | 308.869 | 8.943 | 3.911 | 66.978 | 87.094 |
-| 6 | [Velociprey](006-velociprey.md) | 450 | 310.131 | 8.979 | 3.914 | 67.046 | 87.288 |
-| 7 | [Vespoid](007-vespoid.md) | 450 | 311.397 | 9.016 | 3.917 | 67.114 | 87.482 |
-| 8 | [Hermitaur](008-hermitaur.md) | 450 | 312.664 | 9.052 | 3.919 | 67.181 | 87.677 |
-| 9 | [Giadrome](009-giadrome.md) | 450 | 313.933 | 9.090 | 3.922 | 67.248 | 87.872 |
-| 10 | [Remobra](010-remobra.md) | 451 | 315.205 | 9.126 | 3.925 | 67.315 | 88.067 |
-| 11 | [Ioprey](011-ioprey.md) | 451 | 316.479 | 9.163 | 3.926 | 67.381 | 88.261 |
-| 12 | [Hornetaur](012-hornetaur.md) | 451 | 317.756 | 9.200 | 3.929 | 67.448 | 88.457 |
-| 13 | [Ceanataur](013-ceanataur.md) | 451 | 319.035 | 9.237 | 3.931 | 67.514 | 88.652 |
-| 14 | [Cephalos](014-cephalos.md) | 452 | 320.316 | 9.274 | 3.934 | 67.580 | 88.847 |
-| 15 | [Gendrome](015-gendrome.md) | 452 | 321.600 | 9.311 | 3.937 | 67.645 | 89.042 |
-| 16 | [Grande Insetto Tuono](016-grande-insetto-tuono.md) | 452 | 322.885 | 9.349 | 3.939 | 67.710 | 89.238 |
-| 17 | [Velocidrome](017-velocidrome.md) | 452 | 324.174 | 9.386 | 3.942 | 67.775 | 89.433 |
-| 18 | [Bulldrome](018-bulldrome.md) | 452 | 325.463 | 9.423 | 3.944 | 67.839 | 89.629 |
-| 19 | [Re Shakalaka](019-re-shakalaka.md) | 453 | 326.756 | 9.460 | 3.946 | 67.904 | 89.825 |
-| 20 | [Iodrome](020-iodrome.md) | 453 | 328.052 | 9.498 | 3.948 | 67.968 | 90.021 |
-| 21 | [Cephadrome](021-cephadrome.md) | 453 | 329.349 | 9.536 | 3.951 | 68.031 | 90.217 |
-| 22 | [Yian Kut-Ku](022-yian-kut-ku.md) | 453 | 330.648 | 9.574 | 3.954 | 68.095 | 90.413 |
-| 23 | [Barroth](023-barroth.md) | 454 | 331.950 | 9.611 | 3.956 | 68.158 | 90.609 |
-| 24 | [Regina Vespoid](024-regina-vespoid.md) | 454 | 333.253 | 9.649 | 3.959 | 68.221 | 90.806 |
-| 25 | [Gypceros](025-gypceros.md) | 454 | 334.560 | 9.687 | 3.961 | 68.283 | 91.002 |
-| 26 | [Congalala](026-congalala.md) | 454 | 335.869 | 9.725 | 3.964 | 68.346 | 91.199 |
-| 27 | [Seltas](027-seltas.md) | 454 | 337.180 | 9.762 | 3.965 | 68.407 | 91.395 |
-| 28 | [Daimyo Hermitaur](028-daimyo-hermitaur.md) | 455 | 338.493 | 9.801 | 3.968 | 68.470 | 91.592 |
-| 29 | [Khezu](029-khezu.md) | 455 | 339.808 | 9.839 | 3.970 | 68.531 | 91.789 |
-| 30 | [Hypnocatrice](030-hypnocatrice.md) | 455 | 341.126 | 9.876 | 3.973 | 68.592 | 91.986 |
-| 31 | [Shogun Ceanataur](031-shogun-ceanataur.md) | 455 | 342.446 | 9.915 | 3.975 | 68.653 | 92.183 |
-| 32 | [Tetsucabra](032-tetsucabra.md) | 455 | 343.768 | 9.953 | 3.978 | 68.714 | 92.381 |
-| 33 | [Kushala Daora](033-kushala-daora.md) | 456 | 345.092 | 9.992 | 3.979 | 68.774 | 92.578 |
-| 34 | [Qurupeco](034-qurupeco.md) | 456 | 346.419 | 10.030 | 3.982 | 68.834 | 92.775 |
-| 35 | [Blangonga](035-blangonga.md) | 456 | 347.748 | 10.068 | 3.984 | 68.894 | 92.973 |
-| 36 | [Ludroth Reale](036-ludroth-reale.md) | 456 | 349.079 | 10.107 | 3.987 | 68.953 | 93.171 |
-| 37 | [Nerscylla](037-nerscylla.md) | 456 | 350.414 | 10.145 | 3.989 | 69.012 | 93.368 |
-| 38 | [Yian Garuga](038-yian-garuga.md) | 457 | 351.748 | 10.185 | 3.992 | 69.071 | 93.566 |
-| 39 | [Rathian](039-rathian.md) | 457 | 353.086 | 10.223 | 3.994 | 69.130 | 93.764 |
-| 40 | [Plesioth](040-plesioth.md) | 457 | 354.427 | 10.261 | 3.997 | 69.188 | 93.962 |
-| 41 | [Monoblos](041-monoblos.md) | 457 | 355.769 | 10.301 | 3.998 | 69.246 | 94.161 |
-| 42 | [Gobul](042-gobul.md) | 458 | 357.113 | 10.339 | 4.001 | 69.304 | 94.359 |
-| 43 | [Tigrex](043-tigrex.md) | 458 | 358.460 | 10.379 | 4.003 | 69.361 | 94.557 |
-| 44 | [Yian Kut-Ku blu](044-yian-kut-ku-blu.md) | 458 | 359.809 | 10.417 | 4.006 | 69.418 | 94.756 |
-| 45 | [Basarios](045-basarios.md) | 458 | 361.161 | 10.457 | 4.008 | 69.475 | 94.955 |
-| 46 | [Seltas Regina](046-seltas-regina.md) | 458 | 362.514 | 10.496 | 4.010 | 69.531 | 95.153 |
-| 47 | [Malfestio](047-malfestio.md) | 459 | 363.870 | 10.535 | 4.013 | 69.588 | 95.352 |
-| 48 | [Lavasioth](048-lavasioth.md) | 459 | 365.228 | 10.574 | 4.014 | 69.644 | 95.551 |
-| 49 | [Rathalos](049-rathalos.md) | 459 | 366.588 | 10.614 | 4.017 | 69.699 | 95.750 |
-| 50 | [Kirin](050-kirin.md) | 459 | 367.950 | 10.653 | 4.019 | 69.755 | 95.949 |
-| 51 | [Gypceros porpora](051-gypceros-porpora.md) | 459 | 369.315 | 10.693 | 4.021 | 69.810 | 96.149 |
-| 52 | [Daimyo Hermitaur prugna](052-daimyo-hermitaur-prugna.md) | 460 | 370.681 | 10.732 | 4.024 | 69.864 | 96.348 |
-| 53 | [Nargacuga](053-nargacuga.md) | 460 | 372.051 | 10.772 | 4.026 | 69.919 | 96.548 |
-| 54 | [Agnaktor](054-agnaktor.md) | 460 | 373.422 | 10.812 | 4.028 | 69.973 | 96.747 |
-| 55 | [Teostra](055-teostra.md) | 460 | 374.795 | 10.852 | 4.030 | 70.027 | 96.947 |
-| 56 | [Gammoth](056-gammoth.md) | 460 | 376.170 | 10.891 | 4.032 | 70.081 | 97.147 |
-| 57 | [Astalos](057-astalos.md) | 460 | 377.548 | 10.931 | 4.035 | 70.134 | 97.347 |
-| 58 | [Mizutsune](058-mizutsune.md) | 461 | 378.927 | 10.971 | 4.037 | 70.187 | 97.547 |
-| 59 | [Glavenus](059-glavenus.md) | 461 | 380.309 | 11.011 | 4.040 | 70.239 | 97.747 |
-| 60 | [Barioth](060-barioth.md) | 461 | 381.693 | 11.052 | 4.042 | 70.292 | 97.947 |
-| 61 | [Diablos](061-diablos.md) | 461 | 383.080 | 11.091 | 4.043 | 70.344 | 98.148 |
-| 62 | [Lagiacrus](062-lagiacrus.md) | 461 | 384.469 | 11.132 | 4.046 | 70.396 | 98.348 |
-| 63 | [Zinogre](063-zinogre.md) | 462 | 385.859 | 11.172 | 4.048 | 70.447 | 98.549 |
-| 64 | [Gravios](064-gravios.md) | 462 | 387.252 | 11.212 | 4.050 | 70.499 | 98.749 |
-| 65 | [Chameleos](065-chameleos.md) | 462 | 388.647 | 11.252 | 4.053 | 70.550 | 98.950 |
-| 66 | [Khezu rosso](066-khezu-rosso.md) | 462 | 390.045 | 11.293 | 4.055 | 70.600 | 99.151 |
-| 67 | [Najarala](067-najarala.md) | 462 | 391.443 | 11.333 | 4.056 | 70.651 | 99.352 |
-| 68 | [Rathian rosa](068-rathian-rosa.md) | 463 | 392.846 | 11.374 | 4.059 | 70.701 | 99.553 |
-| 69 | [Rathalos azzurro](069-rathalos-azzurro.md) | 463 | 394.249 | 11.415 | 4.061 | 70.750 | 99.754 |
-| 70 | [Shogun Ceanataur terra](070-shogun-ceanataur-terra.md) | 463 | 395.655 | 11.455 | 4.063 | 70.799 | 99.956 |
-| 71 | [Congalala smeraldo](071-congalala-smeraldo.md) | 463 | 397.063 | 11.496 | 4.066 | 70.849 | 100.157 |
-| 72 | [Plesioth verde](072-plesioth-verde.md) | 463 | 398.474 | 11.538 | 4.068 | 70.898 | 100.359 |
-| 73 | [Blangonga rame](073-blangonga-rame.md) | 463 | 399.886 | 11.578 | 4.069 | 70.946 | 100.560 |
-| 74 | [Gore Magala](074-gore-magala.md) | 464 | 401.300 | 11.619 | 4.072 | 70.994 | 100.762 |
-| 75 | [Seregios](075-seregios.md) | 464 | 402.716 | 11.660 | 4.074 | 71.042 | 100.964 |
-| 76 | [Diablos nera](076-diablos-nera.md) | 464 | 404.135 | 11.701 | 4.076 | 71.090 | 101.166 |
-| 77 | [Rajang](077-rajang.md) | 464 | 405.556 | 11.742 | 4.079 | 71.137 | 101.368 |
-| 78 | [Valstrax](078-valstrax.md) | 464 | 406.979 | 11.783 | 4.081 | 71.184 | 101.570 |
-| 79 | [Monoblos bianco](079-monoblos-bianco.md) | 465 | 408.404 | 11.825 | 4.082 | 71.231 | 101.772 |
-| 80 | [Uragaan](080-uragaan.md) | 465 | 409.831 | 11.866 | 4.084 | 71.277 | 101.975 |
-| 81 | [Gravios nero](081-gravios-nero.md) | 465 | 411.261 | 11.907 | 4.087 | 71.323 | 102.177 |
-| 82 | [Brachydios](082-brachydios.md) | 465 | 412.692 | 11.949 | 4.089 | 71.368 | 102.380 |
-| 83 | [Yama Tsukami](083-yama-tsukami.md) | 465 | 414.125 | 11.991 | 4.091 | 71.414 | 102.582 |
-| 84 | [Rathian dorata](084-rathian-dorata.md) | 465 | 415.561 | 12.031 | 4.094 | 71.459 | 102.785 |
-| 85 | [Deviljho](085-deviljho.md) | 466 | 416.999 | 12.073 | 4.096 | 71.504 | 102.988 |
-| 86 | [Amatsu](086-amatsu.md) | 466 | 418.439 | 12.115 | 4.097 | 71.549 | 103.191 |
-| 87 | [Rathalos argentato](087-rathalos-argentato.md) | 466 | 419.881 | 12.156 | 4.099 | 71.593 | 103.394 |
-| 88 | [Kushala Daora ruggine](088-kushala-daora-ruggine.md) | 466 | 421.324 | 12.199 | 4.102 | 71.637 | 103.597 |
-| 89 | [Akantor](089-akantor.md) | 466 | 422.772 | 12.241 | 4.104 | 71.680 | 103.801 |
-| 90 | [Lunastra](090-lunastra.md) | 467 | 424.220 | 12.283 | 4.106 | 71.724 | 104.004 |
-| 91 | [Ukanlos](091-ukanlos.md) | 467 | 425.671 | 12.324 | 4.107 | 71.767 | 104.208 |
-| 92 | [Shagaru Magala](092-shagaru-magala.md) | 467 | 427.123 | 12.367 | 4.109 | 71.809 | 104.411 |
-| 93 | [Rajang furioso](093-rajang-furioso.md) | 467 | 428.577 | 12.409 | 4.112 | 71.852 | 104.615 |
-| 94 | [Alatreon](094-alatreon.md) | 467 | 430.034 | 12.450 | 4.114 | 71.894 | 104.819 |
-| 95 | [Lao-Shan Lung](095-lao-shan-lung.md) | 467 | 431.493 | 12.493 | 4.116 | 71.935 | 105.023 |
-| 96 | [Nakarkos](096-nakarkos.md) | 468 | 432.954 | 12.535 | 4.118 | 71.977 | 105.227 |
-| 97 | [Shen Gaoren](097-shen-gaoren.md) | 468 | 434.417 | 12.578 | 4.120 | 72.018 | 105.431 |
-| 98 | [Fatalis](098-fatalis.md) | 468 | 435.882 | 12.621 | 4.122 | 72.059 | 105.635 |
-| 99 | [Fatalis cremisi](099-fatalis-cremisi.md) | 468 | 437.350 | 12.662 | 4.124 | 72.099 | 105.839 |
-| 100 | [Fatalis bianco](100-fatalis-bianco.md) | 468 | 438.819 | 12.705 | 4.126 | 72.140 | 106.044 |
+| 1 | [Giaprey](001-giaprey.md) | 449 | 692.315 | 8.522 | 3.902 | 73.374 | 86.317 |
+| 2 | [Bullfango](002-bullfango.md) | 449 | 694.128 | 8.546 | 3.904 | 73.450 | 86.511 |
+| 3 | [Conga](003-conga.md) | 449 | 695.943 | 8.568 | 3.906 | 73.525 | 86.705 |
+| 4 | [Genprey](004-genprey.md) | 449 | 697.757 | 8.591 | 3.909 | 73.601 | 86.899 |
+| 5 | [Blango](005-blango.md) | 449 | 699.574 | 8.612 | 3.911 | 73.676 | 87.094 |
+| 6 | [Velociprey](006-velociprey.md) | 450 | 701.393 | 8.635 | 3.914 | 73.751 | 87.288 |
+| 7 | [Vespoid](007-vespoid.md) | 450 | 703.216 | 8.658 | 3.917 | 73.825 | 87.482 |
+| 8 | [Hermitaur](008-hermitaur.md) | 450 | 705.036 | 8.680 | 3.919 | 73.899 | 87.677 |
+| 9 | [Giadrome](009-giadrome.md) | 450 | 706.859 | 8.702 | 3.922 | 73.973 | 87.872 |
+| 10 | [Remobra](010-remobra.md) | 451 | 708.685 | 8.725 | 3.925 | 74.046 | 88.067 |
+| 11 | [Ioprey](011-ioprey.md) | 451 | 710.512 | 8.747 | 3.926 | 74.119 | 88.261 |
+| 12 | [Hornetaur](012-hornetaur.md) | 451 | 712.342 | 8.770 | 3.929 | 74.193 | 88.457 |
+| 13 | [Ceanataur](013-ceanataur.md) | 451 | 714.173 | 8.792 | 3.931 | 74.265 | 88.652 |
+| 14 | [Cephalos](014-cephalos.md) | 452 | 716.005 | 8.814 | 3.934 | 74.338 | 88.847 |
+| 15 | [Gendrome](015-gendrome.md) | 452 | 717.840 | 8.838 | 3.937 | 74.410 | 89.042 |
+| 16 | [Grande Insetto Tuono](016-grande-insetto-tuono.md) | 452 | 719.676 | 8.860 | 3.939 | 74.481 | 89.238 |
+| 17 | [Velocidrome](017-velocidrome.md) | 452 | 721.514 | 8.882 | 3.942 | 74.552 | 89.433 |
+| 18 | [Bulldrome](018-bulldrome.md) | 452 | 723.353 | 8.905 | 3.944 | 74.623 | 89.629 |
+| 19 | [Re Shakalaka](019-re-shakalaka.md) | 453 | 725.195 | 8.928 | 3.946 | 74.694 | 89.825 |
+| 20 | [Iodrome](020-iodrome.md) | 453 | 727.037 | 8.951 | 3.948 | 74.765 | 90.021 |
+| 21 | [Cephadrome](021-cephadrome.md) | 453 | 728.883 | 8.973 | 3.951 | 74.834 | 90.217 |
+| 22 | [Yian Kut-Ku](022-yian-kut-ku.md) | 453 | 730.730 | 8.997 | 3.954 | 74.904 | 90.413 |
+| 23 | [Barroth](023-barroth.md) | 454 | 732.578 | 9.018 | 3.956 | 74.974 | 90.609 |
+| 24 | [Regina Vespoid](024-regina-vespoid.md) | 454 | 734.428 | 9.042 | 3.959 | 75.043 | 90.806 |
+| 25 | [Gypceros](025-gypceros.md) | 454 | 736.280 | 9.064 | 3.961 | 75.111 | 91.002 |
+| 26 | [Congalala](026-congalala.md) | 454 | 738.134 | 9.087 | 3.964 | 75.181 | 91.199 |
+| 27 | [Seltas](027-seltas.md) | 454 | 739.988 | 9.110 | 3.965 | 75.248 | 91.395 |
+| 28 | [Daimyo Hermitaur](028-daimyo-hermitaur.md) | 455 | 741.846 | 9.132 | 3.968 | 75.317 | 91.592 |
+| 29 | [Khezu](029-khezu.md) | 455 | 743.704 | 9.156 | 3.970 | 75.384 | 91.789 |
+| 30 | [Hypnocatrice](030-hypnocatrice.md) | 455 | 745.565 | 9.178 | 3.973 | 75.451 | 91.986 |
+| 31 | [Shogun Ceanataur](031-shogun-ceanataur.md) | 455 | 747.427 | 9.202 | 3.975 | 75.518 | 92.183 |
+| 32 | [Tetsucabra](032-tetsucabra.md) | 455 | 749.293 | 9.224 | 3.978 | 75.585 | 92.381 |
+| 33 | [Kushala Daora](033-kushala-daora.md) | 456 | 751.157 | 9.248 | 3.979 | 75.651 | 92.578 |
+| 34 | [Qurupeco](034-qurupeco.md) | 456 | 753.027 | 9.271 | 3.982 | 75.717 | 92.775 |
+| 35 | [Blangonga](035-blangonga.md) | 456 | 754.894 | 9.293 | 3.984 | 75.783 | 92.973 |
+| 36 | [Ludroth Reale](036-ludroth-reale.md) | 456 | 756.768 | 9.317 | 3.987 | 75.848 | 93.171 |
+| 37 | [Nerscylla](037-nerscylla.md) | 456 | 758.639 | 9.339 | 3.989 | 75.913 | 93.368 |
+| 38 | [Yian Garuga](038-yian-garuga.md) | 457 | 760.515 | 9.363 | 3.992 | 75.978 | 93.566 |
+| 39 | [Rathian](039-rathian.md) | 457 | 762.393 | 9.386 | 3.994 | 76.043 | 93.764 |
+| 40 | [Plesioth](040-plesioth.md) | 457 | 764.270 | 9.409 | 3.997 | 76.107 | 93.962 |
+| 41 | [Monoblos](041-monoblos.md) | 457 | 766.152 | 9.432 | 3.998 | 76.171 | 94.161 |
+| 42 | [Gobul](042-gobul.md) | 458 | 768.033 | 9.456 | 4.001 | 76.234 | 94.359 |
+| 43 | [Tigrex](043-tigrex.md) | 458 | 769.916 | 9.478 | 4.003 | 76.297 | 94.557 |
+| 44 | [Yian Kut-Ku blu](044-yian-kut-ku-blu.md) | 458 | 771.802 | 9.502 | 4.006 | 76.360 | 94.756 |
+| 45 | [Basarios](045-basarios.md) | 458 | 773.691 | 9.525 | 4.008 | 76.422 | 94.955 |
+| 46 | [Seltas Regina](046-seltas-regina.md) | 458 | 775.578 | 9.548 | 4.010 | 76.484 | 95.153 |
+| 47 | [Malfestio](047-malfestio.md) | 459 | 777.470 | 9.572 | 4.013 | 76.547 | 95.352 |
+| 48 | [Lavasioth](048-lavasioth.md) | 459 | 779.363 | 9.594 | 4.014 | 76.608 | 95.551 |
+| 49 | [Rathalos](049-rathalos.md) | 459 | 781.258 | 9.618 | 4.017 | 76.669 | 95.750 |
+| 50 | [Kirin](050-kirin.md) | 459 | 783.155 | 9.641 | 4.019 | 76.730 | 95.949 |
+| 51 | [Gypceros porpora](051-gypceros-porpora.md) | 459 | 785.052 | 9.665 | 4.021 | 76.791 | 96.149 |
+| 52 | [Daimyo Hermitaur prugna](052-daimyo-hermitaur-prugna.md) | 460 | 786.953 | 9.688 | 4.024 | 76.850 | 96.348 |
+| 53 | [Nargacuga](053-nargacuga.md) | 460 | 788.856 | 9.712 | 4.026 | 76.911 | 96.548 |
+| 54 | [Agnaktor](054-agnaktor.md) | 460 | 790.759 | 9.735 | 4.028 | 76.970 | 96.747 |
+| 55 | [Teostra](055-teostra.md) | 460 | 792.664 | 9.758 | 4.030 | 77.030 | 96.947 |
+| 56 | [Gammoth](056-gammoth.md) | 460 | 794.573 | 9.782 | 4.032 | 77.089 | 97.147 |
+| 57 | [Astalos](057-astalos.md) | 460 | 796.482 | 9.806 | 4.035 | 77.147 | 97.347 |
+| 58 | [Mizutsune](058-mizutsune.md) | 461 | 798.393 | 9.829 | 4.037 | 77.206 | 97.547 |
+| 59 | [Glavenus](059-glavenus.md) | 461 | 800.303 | 9.852 | 4.040 | 77.263 | 97.747 |
+| 60 | [Barioth](060-barioth.md) | 461 | 802.220 | 9.876 | 4.042 | 77.321 | 97.947 |
+| 61 | [Diablos](061-diablos.md) | 461 | 804.137 | 9.900 | 4.043 | 77.378 | 98.148 |
+| 62 | [Lagiacrus](062-lagiacrus.md) | 461 | 806.056 | 9.923 | 4.046 | 77.436 | 98.348 |
+| 63 | [Zinogre](063-zinogre.md) | 462 | 807.976 | 9.948 | 4.048 | 77.492 | 98.549 |
+| 64 | [Gravios](064-gravios.md) | 462 | 809.897 | 9.970 | 4.050 | 77.549 | 98.749 |
+| 65 | [Chameleos](065-chameleos.md) | 462 | 811.821 | 9.994 | 4.053 | 77.605 | 98.950 |
+| 66 | [Khezu rosso](066-khezu-rosso.md) | 462 | 813.748 | 10.018 | 4.055 | 77.660 | 99.151 |
+| 67 | [Najarala](067-najarala.md) | 462 | 815.676 | 10.042 | 4.056 | 77.716 | 99.352 |
+| 68 | [Rathian rosa](068-rathian-rosa.md) | 463 | 817.603 | 10.066 | 4.059 | 77.771 | 99.553 |
+| 69 | [Rathalos azzurro](069-rathalos-azzurro.md) | 463 | 819.537 | 10.089 | 4.061 | 77.825 | 99.754 |
+| 70 | [Shogun Ceanataur terra](070-shogun-ceanataur-terra.md) | 463 | 821.470 | 10.113 | 4.063 | 77.879 | 99.956 |
+| 71 | [Congalala smeraldo](071-congalala-smeraldo.md) | 463 | 823.404 | 10.137 | 4.066 | 77.934 | 100.157 |
+| 72 | [Plesioth verde](072-plesioth-verde.md) | 463 | 825.342 | 10.161 | 4.068 | 77.988 | 100.359 |
+| 73 | [Blangonga rame](073-blangonga-rame.md) | 463 | 827.280 | 10.185 | 4.069 | 78.041 | 100.560 |
+| 74 | [Gore Magala](074-gore-magala.md) | 464 | 829.221 | 10.209 | 4.072 | 78.093 | 100.762 |
+| 75 | [Seregios](075-seregios.md) | 464 | 831.163 | 10.232 | 4.074 | 78.146 | 100.964 |
+| 76 | [Diablos nera](076-diablos-nera.md) | 464 | 833.107 | 10.257 | 4.076 | 78.199 | 101.166 |
+| 77 | [Rajang](077-rajang.md) | 464 | 835.055 | 10.280 | 4.079 | 78.251 | 101.368 |
+| 78 | [Valstrax](078-valstrax.md) | 464 | 837.003 | 10.304 | 4.081 | 78.302 | 101.570 |
+| 79 | [Monoblos bianco](079-monoblos-bianco.md) | 465 | 838.953 | 10.329 | 4.082 | 78.354 | 101.772 |
+| 80 | [Uragaan](080-uragaan.md) | 465 | 840.905 | 10.352 | 4.084 | 78.405 | 101.975 |
+| 81 | [Gravios nero](081-gravios-nero.md) | 465 | 842.859 | 10.377 | 4.087 | 78.455 | 102.177 |
+| 82 | [Brachydios](082-brachydios.md) | 465 | 844.815 | 10.401 | 4.089 | 78.505 | 102.380 |
+| 83 | [Yama Tsukami](083-yama-tsukami.md) | 465 | 846.771 | 10.425 | 4.091 | 78.555 | 102.582 |
+| 84 | [Rathian dorata](084-rathian-dorata.md) | 465 | 848.733 | 10.448 | 4.094 | 78.605 | 102.785 |
+| 85 | [Deviljho](085-deviljho.md) | 466 | 850.695 | 10.473 | 4.096 | 78.654 | 102.988 |
+| 86 | [Amatsu](086-amatsu.md) | 466 | 852.658 | 10.497 | 4.097 | 78.704 | 103.191 |
+| 87 | [Rathalos argentato](087-rathalos-argentato.md) | 466 | 854.624 | 10.522 | 4.099 | 78.752 | 103.394 |
+| 88 | [Kushala Daora ruggine](088-kushala-daora-ruggine.md) | 466 | 856.590 | 10.546 | 4.102 | 78.801 | 103.597 |
+| 89 | [Akantor](089-akantor.md) | 466 | 858.559 | 10.570 | 4.104 | 78.848 | 103.801 |
+| 90 | [Lunastra](090-lunastra.md) | 467 | 860.531 | 10.594 | 4.106 | 78.896 | 104.004 |
+| 91 | [Ukanlos](091-ukanlos.md) | 467 | 862.504 | 10.618 | 4.107 | 78.944 | 104.208 |
+| 92 | [Shagaru Magala](092-shagaru-magala.md) | 467 | 864.478 | 10.642 | 4.109 | 78.990 | 104.411 |
+| 93 | [Rajang furioso](093-rajang-furioso.md) | 467 | 866.454 | 10.668 | 4.112 | 79.037 | 104.615 |
+| 94 | [Alatreon](094-alatreon.md) | 467 | 868.435 | 10.692 | 4.114 | 79.083 | 104.819 |
+| 95 | [Lao-Shan Lung](095-lao-shan-lung.md) | 467 | 870.414 | 10.716 | 4.116 | 79.128 | 105.023 |
+| 96 | [Nakarkos](096-nakarkos.md) | 468 | 872.398 | 10.740 | 4.118 | 79.175 | 105.227 |
+| 97 | [Shen Gaoren](097-shen-gaoren.md) | 468 | 874.381 | 10.765 | 4.120 | 79.220 | 105.431 |
+| 98 | [Fatalis](098-fatalis.md) | 468 | 876.366 | 10.788 | 4.122 | 79.265 | 105.635 |
+| 99 | [Fatalis cremisi](099-fatalis-cremisi.md) | 468 | 878.356 | 10.813 | 4.124 | 79.309 | 105.839 |
+| 100 | [Fatalis bianco](100-fatalis-bianco.md) | 468 | 880.347 | 10.838 | 4.126 | 79.354 | 106.044 |
 
 </div>
 
@@ -780,106 +780,106 @@ I **100 mostri** della caccia arrivano in ordine di grado, dal più facile al pi
 
 | Grado | Mostro | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|---|
-| 1 | [Giaprey](001-giaprey.md) | 468 | 440.290 | 12.748 | 4.128 | 72.180 | 106.248 |
-| 2 | [Bullfango](002-bullfango.md) | 469 | 441.764 | 12.791 | 4.131 | 72.219 | 106.453 |
-| 3 | [Conga](003-conga.md) | 469 | 443.240 | 12.833 | 4.132 | 72.258 | 106.658 |
-| 4 | [Genprey](004-genprey.md) | 469 | 444.717 | 12.876 | 4.134 | 72.297 | 106.863 |
-| 5 | [Blango](005-blango.md) | 469 | 446.197 | 12.919 | 4.136 | 72.336 | 107.068 |
-| 6 | [Velociprey](006-velociprey.md) | 469 | 447.678 | 12.962 | 4.138 | 72.374 | 107.273 |
-| 7 | [Vespoid](007-vespoid.md) | 469 | 449.163 | 13.005 | 4.140 | 72.412 | 107.478 |
-| 8 | [Hermitaur](008-hermitaur.md) | 470 | 450.649 | 13.047 | 4.143 | 72.450 | 107.683 |
-| 9 | [Giadrome](009-giadrome.md) | 470 | 452.137 | 13.091 | 4.144 | 72.487 | 107.888 |
-| 10 | [Remobra](010-remobra.md) | 470 | 453.627 | 13.134 | 4.146 | 72.524 | 108.094 |
-| 11 | [Ioprey](011-ioprey.md) | 470 | 455.119 | 13.177 | 4.148 | 72.561 | 108.299 |
-| 12 | [Hornetaur](012-hornetaur.md) | 470 | 456.613 | 13.221 | 4.150 | 72.597 | 108.505 |
-| 13 | [Ceanataur](013-ceanataur.md) | 470 | 458.110 | 13.264 | 4.152 | 72.634 | 108.711 |
-| 14 | [Cephalos](014-cephalos.md) | 471 | 459.608 | 13.307 | 4.163 | 72.669 | 108.917 |
-| 15 | [Gendrome](015-gendrome.md) | 471 | 461.108 | 13.350 | 4.164 | 72.705 | 109.123 |
-| 16 | [Grande Insetto Tuono](016-grande-insetto-tuono.md) | 471 | 462.611 | 13.394 | 4.165 | 72.740 | 109.329 |
-| 17 | [Velocidrome](017-velocidrome.md) | 471 | 464.115 | 13.438 | 4.165 | 72.774 | 109.535 |
-| 18 | [Bulldrome](018-bulldrome.md) | 471 | 465.621 | 13.481 | 4.166 | 72.809 | 109.741 |
-| 19 | [Re Shakalaka](019-re-shakalaka.md) | 471 | 467.130 | 13.525 | 4.167 | 72.844 | 109.947 |
-| 20 | [Iodrome](020-iodrome.md) | 471 | 468.640 | 13.569 | 4.167 | 72.877 | 110.154 |
-| 21 | [Cephadrome](021-cephadrome.md) | 472 | 470.153 | 13.612 | 4.168 | 72.911 | 110.360 |
-| 22 | [Yian Kut-Ku](022-yian-kut-ku.md) | 472 | 471.668 | 13.656 | 4.169 | 72.944 | 110.567 |
-| 23 | [Barroth](023-barroth.md) | 472 | 473.185 | 13.700 | 4.169 | 72.977 | 110.774 |
-| 24 | [Regina Vespoid](024-regina-vespoid.md) | 472 | 474.704 | 13.744 | 4.170 | 73.009 | 110.981 |
-| 25 | [Gypceros](025-gypceros.md) | 472 | 476.225 | 13.788 | 4.171 | 73.042 | 111.188 |
-| 26 | [Congalala](026-congalala.md) | 472 | 477.748 | 13.832 | 4.171 | 73.074 | 111.395 |
-| 27 | [Seltas](027-seltas.md) | 473 | 479.273 | 13.877 | 4.172 | 73.106 | 111.602 |
-| 28 | [Daimyo Hermitaur](028-daimyo-hermitaur.md) | 473 | 480.800 | 13.921 | 4.173 | 73.137 | 111.809 |
-| 29 | [Khezu](029-khezu.md) | 473 | 482.328 | 13.965 | 4.174 | 73.168 | 112.017 |
-| 30 | [Hypnocatrice](030-hypnocatrice.md) | 473 | 483.860 | 14.010 | 4.174 | 73.198 | 112.224 |
-| 31 | [Shogun Ceanataur](031-shogun-ceanataur.md) | 473 | 485.393 | 14.054 | 4.175 | 73.229 | 112.432 |
-| 32 | [Tetsucabra](032-tetsucabra.md) | 473 | 486.928 | 14.099 | 4.176 | 73.259 | 112.639 |
-| 33 | [Kushala Daora](033-kushala-daora.md) | 473 | 488.465 | 14.142 | 4.176 | 73.289 | 112.847 |
-| 34 | [Qurupeco](034-qurupeco.md) | 474 | 490.004 | 14.187 | 4.177 | 73.318 | 113.055 |
-| 35 | [Blangonga](035-blangonga.md) | 474 | 491.546 | 14.231 | 4.178 | 73.347 | 113.263 |
-| 36 | [Ludroth Reale](036-ludroth-reale.md) | 474 | 493.088 | 14.276 | 4.178 | 73.375 | 113.471 |
-| 37 | [Nerscylla](037-nerscylla.md) | 474 | 494.633 | 14.321 | 4.179 | 73.404 | 113.679 |
-| 38 | [Yian Garuga](038-yian-garuga.md) | 474 | 496.181 | 14.366 | 4.180 | 73.432 | 113.887 |
-| 39 | [Rathian](039-rathian.md) | 474 | 497.730 | 14.411 | 4.180 | 73.460 | 114.096 |
-| 40 | [Plesioth](040-plesioth.md) | 475 | 499.281 | 14.456 | 4.181 | 73.487 | 114.304 |
-| 41 | [Monoblos](041-monoblos.md) | 475 | 500.835 | 14.501 | 4.182 | 73.514 | 114.513 |
-| 42 | [Gobul](042-gobul.md) | 475 | 502.390 | 14.546 | 4.184 | 73.541 | 114.721 |
-| 43 | [Tigrex](043-tigrex.md) | 475 | 503.947 | 14.591 | 4.185 | 73.567 | 114.930 |
-| 44 | [Yian Kut-Ku blu](044-yian-kut-ku-blu.md) | 475 | 505.507 | 14.636 | 4.188 | 73.593 | 115.139 |
-| 45 | [Basarios](045-basarios.md) | 475 | 507.067 | 14.681 | 4.190 | 73.619 | 115.348 |
-| 46 | [Seltas Regina](046-seltas-regina.md) | 475 | 508.631 | 14.726 | 4.192 | 73.645 | 115.557 |
-| 47 | [Malfestio](047-malfestio.md) | 476 | 510.197 | 14.772 | 4.194 | 73.670 | 115.766 |
-| 48 | [Lavasioth](048-lavasioth.md) | 476 | 511.763 | 14.817 | 4.196 | 73.695 | 115.975 |
-| 49 | [Rathalos](049-rathalos.md) | 476 | 513.333 | 14.862 | 4.197 | 73.719 | 116.185 |
-| 50 | [Kirin](050-kirin.md) | 476 | 514.905 | 14.908 | 4.199 | 73.743 | 116.394 |
-| 51 | [Gypceros porpora](051-gypceros-porpora.md) | 476 | 516.508 | 14.954 | 4.201 | 73.767 | 116.603 |
-| 52 | [Daimyo Hermitaur prugna](052-daimyo-hermitaur-prugna.md) | 476 | 518.172 | 15.003 | 4.203 | 73.791 | 116.813 |
-| 53 | [Nargacuga](053-nargacuga.md) | 476 | 519.896 | 15.053 | 4.205 | 73.814 | 117.023 |
-| 54 | [Agnaktor](054-agnaktor.md) | 477 | 521.681 | 15.105 | 4.206 | 73.837 | 117.233 |
-| 55 | [Teostra](055-teostra.md) | 477 | 523.525 | 15.157 | 4.208 | 73.859 | 117.443 |
-| 56 | [Gammoth](056-gammoth.md) | 477 | 525.428 | 15.213 | 4.210 | 73.881 | 117.653 |
-| 57 | [Astalos](057-astalos.md) | 477 | 527.389 | 15.269 | 4.212 | 73.903 | 117.863 |
-| 58 | [Mizutsune](058-mizutsune.md) | 477 | 529.410 | 15.329 | 4.214 | 73.925 | 118.073 |
-| 59 | [Glavenus](059-glavenus.md) | 477 | 531.488 | 15.388 | 4.214 | 73.946 | 118.283 |
-| 60 | [Barioth](060-barioth.md) | 477 | 533.623 | 15.450 | 4.216 | 73.967 | 118.494 |
-| 61 | [Diablos](061-diablos.md) | 477 | 535.815 | 15.514 | 4.218 | 73.987 | 118.704 |
-| 62 | [Lagiacrus](062-lagiacrus.md) | 478 | 538.063 | 15.579 | 4.220 | 74.007 | 118.915 |
-| 63 | [Zinogre](063-zinogre.md) | 478 | 540.367 | 15.646 | 4.221 | 74.027 | 119.125 |
-| 64 | [Gravios](064-gravios.md) | 478 | 542.725 | 15.714 | 4.223 | 74.047 | 119.336 |
-| 65 | [Chameleos](065-chameleos.md) | 478 | 545.139 | 15.784 | 4.225 | 74.066 | 119.547 |
-| 66 | [Khezu rosso](066-khezu-rosso.md) | 478 | 547.606 | 15.855 | 4.227 | 74.084 | 119.758 |
-| 67 | [Najarala](067-najarala.md) | 478 | 550.128 | 15.928 | 4.229 | 74.103 | 119.969 |
-| 68 | [Rathian rosa](068-rathian-rosa.md) | 478 | 552.701 | 16.002 | 4.230 | 74.121 | 120.180 |
-| 69 | [Rathalos azzurro](069-rathalos-azzurro.md) | 479 | 555.328 | 16.079 | 4.232 | 74.139 | 120.392 |
-| 70 | [Shogun Ceanataur terra](070-shogun-ceanataur-terra.md) | 479 | 558.006 | 16.156 | 4.234 | 74.157 | 120.603 |
-| 71 | [Congalala smeraldo](071-congalala-smeraldo.md) | 479 | 560.735 | 16.235 | 4.236 | 74.174 | 120.815 |
-| 72 | [Plesioth verde](072-plesioth-verde.md) | 479 | 563.515 | 16.316 | 4.238 | 74.191 | 121.026 |
-| 73 | [Blangonga rame](073-blangonga-rame.md) | 479 | 566.344 | 16.397 | 4.239 | 74.207 | 121.238 |
-| 74 | [Gore Magala](074-gore-magala.md) | 479 | 569.223 | 16.481 | 4.241 | 74.223 | 121.449 |
-| 75 | [Seregios](075-seregios.md) | 479 | 572.150 | 16.565 | 4.243 | 74.239 | 121.661 |
-| 76 | [Diablos nera](076-diablos-nera.md) | 479 | 575.125 | 16.652 | 4.245 | 74.255 | 121.873 |
-| 77 | [Rajang](077-rajang.md) | 480 | 578.146 | 16.740 | 4.247 | 74.269 | 122.085 |
-| 78 | [Valstrax](078-valstrax.md) | 480 | 581.215 | 16.829 | 4.247 | 74.284 | 122.297 |
-| 79 | [Monoblos bianco](079-monoblos-bianco.md) | 480 | 584.330 | 16.918 | 4.249 | 74.299 | 122.510 |
-| 80 | [Uragaan](080-uragaan.md) | 480 | 587.489 | 17.010 | 4.251 | 74.313 | 122.722 |
-| 81 | [Gravios nero](081-gravios-nero.md) | 480 | 590.693 | 17.103 | 4.253 | 74.327 | 122.934 |
-| 82 | [Brachydios](082-brachydios.md) | 480 | 593.941 | 17.196 | 4.255 | 74.340 | 123.147 |
-| 83 | [Yama Tsukami](083-yama-tsukami.md) | 480 | 597.232 | 17.292 | 4.256 | 74.353 | 123.360 |
-| 84 | [Rathian dorata](084-rathian-dorata.md) | 481 | 600.564 | 17.388 | 4.258 | 74.366 | 123.572 |
-| 85 | [Deviljho](085-deviljho.md) | 481 | 603.938 | 17.486 | 4.260 | 74.379 | 123.785 |
-| 86 | [Amatsu](086-amatsu.md) | 481 | 607.352 | 17.585 | 4.262 | 74.391 | 123.998 |
-| 87 | [Rathalos argentato](087-rathalos-argentato.md) | 481 | 610.807 | 17.684 | 4.264 | 74.402 | 124.211 |
-| 88 | [Kushala Daora ruggine](088-kushala-daora-ruggine.md) | 481 | 614.300 | 17.786 | 4.264 | 74.414 | 124.424 |
-| 89 | [Akantor](089-akantor.md) | 481 | 617.831 | 17.888 | 4.266 | 74.425 | 124.637 |
-| 90 | [Lunastra](090-lunastra.md) | 481 | 621.399 | 17.992 | 4.268 | 74.435 | 124.851 |
-| 91 | [Ukanlos](091-ukanlos.md) | 481 | 625.005 | 18.096 | 4.270 | 74.446 | 125.064 |
-| 92 | [Shagaru Magala](092-shagaru-magala.md) | 482 | 628.646 | 18.201 | 4.271 | 74.456 | 125.277 |
-| 93 | [Rajang furioso](093-rajang-furioso.md) | 482 | 632.322 | 18.308 | 4.273 | 74.465 | 125.491 |
-| 94 | [Alatreon](094-alatreon.md) | 482 | 636.030 | 18.415 | 4.275 | 74.475 | 125.705 |
-| 95 | [Lao-Shan Lung](095-lao-shan-lung.md) | 482 | 639.773 | 18.524 | 4.277 | 74.484 | 125.918 |
-| 96 | [Nakarkos](096-nakarkos.md) | 482 | 643.548 | 18.632 | 4.277 | 74.492 | 126.132 |
-| 97 | [Shen Gaoren](097-shen-gaoren.md) | 482 | 647.354 | 18.743 | 4.279 | 74.501 | 126.346 |
-| 98 | [Fatalis](098-fatalis.md) | 482 | 651.191 | 18.854 | 4.281 | 74.509 | 126.560 |
-| 99 | [Fatalis cremisi](099-fatalis-cremisi.md) | 482 | 655.055 | 18.966 | 4.283 | 74.516 | 126.774 |
-| 100 | [Fatalis bianco](100-fatalis-bianco.md) | 482 | 658.950 | 19.079 | 4.285 | 74.524 | 126.989 |
+| 1 | [Giaprey](001-giaprey.md) | 468 | 1.012.399 | 10.500 | 4.128 | 79.398 | 106.248 |
+| 2 | [Bullfango](002-bullfango.md) | 469 | 1.014.688 | 10.525 | 4.131 | 79.441 | 106.453 |
+| 3 | [Conga](003-conga.md) | 469 | 1.016.977 | 10.549 | 4.132 | 79.484 | 106.658 |
+| 4 | [Genprey](004-genprey.md) | 469 | 1.019.271 | 10.571 | 4.134 | 79.527 | 106.863 |
+| 5 | [Blango](005-blango.md) | 469 | 1.021.565 | 10.595 | 4.136 | 79.570 | 107.068 |
+| 6 | [Velociprey](006-velociprey.md) | 469 | 1.023.865 | 10.619 | 4.138 | 79.611 | 107.273 |
+| 7 | [Vespoid](007-vespoid.md) | 469 | 1.026.163 | 10.643 | 4.140 | 79.653 | 107.478 |
+| 8 | [Hermitaur](008-hermitaur.md) | 470 | 1.028.466 | 10.667 | 4.143 | 79.695 | 107.683 |
+| 9 | [Giadrome](009-giadrome.md) | 470 | 1.030.769 | 10.691 | 4.144 | 79.736 | 107.888 |
+| 10 | [Remobra](010-remobra.md) | 470 | 1.033.076 | 10.715 | 4.146 | 79.776 | 108.094 |
+| 11 | [Ioprey](011-ioprey.md) | 470 | 1.035.383 | 10.740 | 4.148 | 79.817 | 108.299 |
+| 12 | [Hornetaur](012-hornetaur.md) | 470 | 1.037.695 | 10.763 | 4.150 | 79.857 | 108.505 |
+| 13 | [Ceanataur](013-ceanataur.md) | 470 | 1.040.008 | 10.787 | 4.152 | 79.897 | 108.711 |
+| 14 | [Cephalos](014-cephalos.md) | 471 | 1.042.325 | 10.811 | 4.163 | 79.936 | 108.917 |
+| 15 | [Gendrome](015-gendrome.md) | 471 | 1.044.641 | 10.835 | 4.164 | 79.976 | 109.123 |
+| 16 | [Grande Insetto Tuono](016-grande-insetto-tuono.md) | 471 | 1.046.959 | 10.859 | 4.165 | 80.014 | 109.329 |
+| 17 | [Velocidrome](017-velocidrome.md) | 471 | 1.049.284 | 10.883 | 4.165 | 80.051 | 109.535 |
+| 18 | [Bulldrome](018-bulldrome.md) | 471 | 1.051.607 | 10.907 | 4.166 | 80.090 | 109.741 |
+| 19 | [Re Shakalaka](019-re-shakalaka.md) | 471 | 1.053.935 | 10.931 | 4.167 | 80.128 | 109.947 |
+| 20 | [Iodrome](020-iodrome.md) | 471 | 1.056.262 | 10.956 | 4.167 | 80.165 | 110.154 |
+| 21 | [Cephadrome](021-cephadrome.md) | 472 | 1.058.594 | 10.980 | 4.168 | 80.202 | 110.360 |
+| 22 | [Yian Kut-Ku](022-yian-kut-ku.md) | 472 | 1.060.931 | 11.004 | 4.169 | 80.238 | 110.567 |
+| 23 | [Barroth](023-barroth.md) | 472 | 1.063.265 | 11.028 | 4.169 | 80.275 | 110.774 |
+| 24 | [Regina Vespoid](024-regina-vespoid.md) | 472 | 1.065.603 | 11.052 | 4.170 | 80.310 | 110.981 |
+| 25 | [Gypceros](025-gypceros.md) | 472 | 1.067.944 | 11.077 | 4.171 | 80.346 | 111.188 |
+| 26 | [Congalala](026-congalala.md) | 472 | 1.070.287 | 11.101 | 4.171 | 80.381 | 111.395 |
+| 27 | [Seltas](027-seltas.md) | 473 | 1.072.633 | 11.126 | 4.172 | 80.417 | 111.602 |
+| 28 | [Daimyo Hermitaur](028-daimyo-hermitaur.md) | 473 | 1.074.981 | 11.150 | 4.173 | 80.451 | 111.809 |
+| 29 | [Khezu](029-khezu.md) | 473 | 1.077.328 | 11.174 | 4.174 | 80.485 | 112.017 |
+| 30 | [Hypnocatrice](030-hypnocatrice.md) | 473 | 1.079.683 | 11.198 | 4.174 | 80.518 | 112.224 |
+| 31 | [Shogun Ceanataur](031-shogun-ceanataur.md) | 473 | 1.082.035 | 11.223 | 4.175 | 80.552 | 112.432 |
+| 32 | [Tetsucabra](032-tetsucabra.md) | 473 | 1.084.391 | 11.248 | 4.176 | 80.585 | 112.639 |
+| 33 | [Kushala Daora](033-kushala-daora.md) | 473 | 1.086.750 | 11.271 | 4.176 | 80.618 | 112.847 |
+| 34 | [Qurupeco](034-qurupeco.md) | 474 | 1.089.116 | 11.296 | 4.177 | 80.650 | 113.055 |
+| 35 | [Blangonga](035-blangonga.md) | 474 | 1.091.477 | 11.321 | 4.178 | 80.682 | 113.263 |
+| 36 | [Ludroth Reale](036-ludroth-reale.md) | 474 | 1.093.845 | 11.345 | 4.178 | 80.712 | 113.471 |
+| 37 | [Nerscylla](037-nerscylla.md) | 474 | 1.096.215 | 11.370 | 4.179 | 80.744 | 113.679 |
+| 38 | [Yian Garuga](038-yian-garuga.md) | 474 | 1.098.585 | 11.395 | 4.180 | 80.775 | 113.887 |
+| 39 | [Rathian](039-rathian.md) | 474 | 1.100.960 | 11.419 | 4.180 | 80.806 | 114.096 |
+| 40 | [Plesioth](040-plesioth.md) | 475 | 1.103.335 | 11.444 | 4.181 | 80.836 | 114.304 |
+| 41 | [Monoblos](041-monoblos.md) | 475 | 1.105.714 | 11.469 | 4.182 | 80.865 | 114.513 |
+| 42 | [Gobul](042-gobul.md) | 475 | 1.108.091 | 11.494 | 4.184 | 80.895 | 114.721 |
+| 43 | [Tigrex](043-tigrex.md) | 475 | 1.110.474 | 11.518 | 4.185 | 80.924 | 114.930 |
+| 44 | [Yian Kut-Ku blu](044-yian-kut-ku-blu.md) | 475 | 1.112.862 | 11.543 | 4.188 | 80.952 | 115.139 |
+| 45 | [Basarios](045-basarios.md) | 475 | 1.115.251 | 11.568 | 4.190 | 80.981 | 115.348 |
+| 46 | [Seltas Regina](046-seltas-regina.md) | 475 | 1.117.639 | 11.592 | 4.192 | 81.010 | 115.557 |
+| 47 | [Malfestio](047-malfestio.md) | 476 | 1.120.034 | 11.617 | 4.194 | 81.037 | 115.766 |
+| 48 | [Lavasioth](048-lavasioth.md) | 476 | 1.122.428 | 11.642 | 4.196 | 81.064 | 115.975 |
+| 49 | [Rathalos](049-rathalos.md) | 476 | 1.124.826 | 11.667 | 4.197 | 81.091 | 116.185 |
+| 50 | [Kirin](050-kirin.md) | 476 | 1.127.225 | 11.691 | 4.199 | 81.117 | 116.394 |
+| 51 | [Gypceros porpora](051-gypceros-porpora.md) | 476 | 1.129.690 | 11.717 | 4.201 | 81.144 | 116.603 |
+| 52 | [Daimyo Hermitaur prugna](052-daimyo-hermitaur-prugna.md) | 476 | 1.132.289 | 11.744 | 4.203 | 81.170 | 116.813 |
+| 53 | [Nargacuga](053-nargacuga.md) | 476 | 1.135.019 | 11.772 | 4.205 | 81.195 | 117.023 |
+| 54 | [Agnaktor](054-agnaktor.md) | 477 | 1.137.875 | 11.801 | 4.206 | 81.221 | 117.233 |
+| 55 | [Teostra](055-teostra.md) | 477 | 1.140.857 | 11.833 | 4.208 | 81.245 | 117.443 |
+| 56 | [Gammoth](056-gammoth.md) | 477 | 1.143.967 | 11.865 | 4.210 | 81.269 | 117.653 |
+| 57 | [Astalos](057-astalos.md) | 477 | 1.147.200 | 11.899 | 4.212 | 81.293 | 117.863 |
+| 58 | [Mizutsune](058-mizutsune.md) | 477 | 1.150.558 | 11.934 | 4.214 | 81.318 | 118.073 |
+| 59 | [Glavenus](059-glavenus.md) | 477 | 1.154.034 | 11.970 | 4.214 | 81.341 | 118.283 |
+| 60 | [Barioth](060-barioth.md) | 477 | 1.157.634 | 12.007 | 4.216 | 81.364 | 118.494 |
+| 61 | [Diablos](061-diablos.md) | 477 | 1.161.354 | 12.045 | 4.218 | 81.386 | 118.704 |
+| 62 | [Lagiacrus](062-lagiacrus.md) | 478 | 1.165.190 | 12.086 | 4.220 | 81.408 | 118.915 |
+| 63 | [Zinogre](063-zinogre.md) | 478 | 1.169.141 | 12.126 | 4.221 | 81.430 | 119.125 |
+| 64 | [Gravios](064-gravios.md) | 478 | 1.173.209 | 12.169 | 4.223 | 81.452 | 119.336 |
+| 65 | [Chameleos](065-chameleos.md) | 478 | 1.177.389 | 12.212 | 4.225 | 81.473 | 119.547 |
+| 66 | [Khezu rosso](066-khezu-rosso.md) | 478 | 1.181.680 | 12.256 | 4.227 | 81.492 | 119.758 |
+| 67 | [Najarala](067-najarala.md) | 478 | 1.186.083 | 12.302 | 4.229 | 81.513 | 119.969 |
+| 68 | [Rathian rosa](068-rathian-rosa.md) | 478 | 1.190.594 | 12.349 | 4.230 | 81.533 | 120.180 |
+| 69 | [Rathalos azzurro](069-rathalos-azzurro.md) | 479 | 1.195.210 | 12.397 | 4.232 | 81.553 | 120.392 |
+| 70 | [Shogun Ceanataur terra](070-shogun-ceanataur-terra.md) | 479 | 1.199.935 | 12.445 | 4.234 | 81.573 | 120.603 |
+| 71 | [Congalala smeraldo](071-congalala-smeraldo.md) | 479 | 1.204.765 | 12.496 | 4.236 | 81.591 | 120.815 |
+| 72 | [Plesioth verde](072-plesioth-verde.md) | 479 | 1.209.694 | 12.547 | 4.238 | 81.610 | 121.026 |
+| 73 | [Blangonga rame](073-blangonga-rame.md) | 479 | 1.214.725 | 12.599 | 4.239 | 81.628 | 121.238 |
+| 74 | [Gore Magala](074-gore-magala.md) | 479 | 1.219.856 | 12.652 | 4.241 | 81.645 | 121.449 |
+| 75 | [Seregios](075-seregios.md) | 479 | 1.225.085 | 12.707 | 4.243 | 81.663 | 121.661 |
+| 76 | [Diablos nera](076-diablos-nera.md) | 479 | 1.230.409 | 12.762 | 4.245 | 81.680 | 121.873 |
+| 77 | [Rajang](077-rajang.md) | 480 | 1.235.829 | 12.818 | 4.247 | 81.696 | 122.085 |
+| 78 | [Valstrax](078-valstrax.md) | 480 | 1.241.338 | 12.875 | 4.247 | 81.712 | 122.297 |
+| 79 | [Monoblos bianco](079-monoblos-bianco.md) | 480 | 1.246.944 | 12.933 | 4.249 | 81.729 | 122.510 |
+| 80 | [Uragaan](080-uragaan.md) | 480 | 1.252.636 | 12.992 | 4.251 | 81.744 | 122.722 |
+| 81 | [Gravios nero](081-gravios-nero.md) | 480 | 1.258.415 | 13.052 | 4.253 | 81.760 | 122.934 |
+| 82 | [Brachydios](082-brachydios.md) | 480 | 1.264.282 | 13.113 | 4.255 | 81.774 | 123.147 |
+| 83 | [Yama Tsukami](083-yama-tsukami.md) | 480 | 1.270.230 | 13.175 | 4.256 | 81.788 | 123.360 |
+| 84 | [Rathian dorata](084-rathian-dorata.md) | 481 | 1.276.263 | 13.237 | 4.258 | 81.803 | 123.572 |
+| 85 | [Deviljho](085-deviljho.md) | 481 | 1.282.373 | 13.301 | 4.260 | 81.817 | 123.785 |
+| 86 | [Amatsu](086-amatsu.md) | 481 | 1.288.564 | 13.364 | 4.262 | 81.830 | 123.998 |
+| 87 | [Rathalos argentato](087-rathalos-argentato.md) | 481 | 1.294.833 | 13.430 | 4.264 | 81.842 | 124.211 |
+| 88 | [Kushala Daora ruggine](088-kushala-daora-ruggine.md) | 481 | 1.301.174 | 13.495 | 4.264 | 81.855 | 124.424 |
+| 89 | [Akantor](089-akantor.md) | 481 | 1.307.592 | 13.562 | 4.266 | 81.868 | 124.637 |
+| 90 | [Lunastra](090-lunastra.md) | 481 | 1.314.077 | 13.630 | 4.268 | 81.878 | 124.851 |
+| 91 | [Ukanlos](091-ukanlos.md) | 481 | 1.320.632 | 13.698 | 4.270 | 81.891 | 125.064 |
+| 92 | [Shagaru Magala](092-shagaru-magala.md) | 482 | 1.327.259 | 13.766 | 4.271 | 81.902 | 125.277 |
+| 93 | [Rajang furioso](093-rajang-furioso.md) | 482 | 1.333.947 | 13.835 | 4.273 | 81.912 | 125.491 |
+| 94 | [Alatreon](094-alatreon.md) | 482 | 1.340.698 | 13.906 | 4.275 | 81.922 | 125.705 |
+| 95 | [Lao-Shan Lung](095-lao-shan-lung.md) | 482 | 1.347.514 | 13.976 | 4.277 | 81.932 | 125.918 |
+| 96 | [Nakarkos](096-nakarkos.md) | 482 | 1.354.386 | 14.048 | 4.277 | 81.941 | 126.132 |
+| 97 | [Shen Gaoren](097-shen-gaoren.md) | 482 | 1.361.316 | 14.119 | 4.279 | 81.951 | 126.346 |
+| 98 | [Fatalis](098-fatalis.md) | 482 | 1.368.301 | 14.191 | 4.281 | 81.960 | 126.560 |
+| 99 | [Fatalis cremisi](099-fatalis-cremisi.md) | 482 | 1.375.339 | 14.266 | 4.283 | 81.968 | 126.774 |
+| 100 | [Fatalis bianco](100-fatalis-bianco.md) | 482 | 1.382.432 | 14.339 | 4.285 | 81.976 | 126.989 |
 
 </div>
 
@@ -889,106 +889,106 @@ I **100 mostri** della caccia arrivano in ordine di grado, dal più facile al pi
 
 | Grado | Mostro | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|---|
-| 1 | [Giaprey](001-giaprey.md) | 483 | 662.872 | 19.192 | 4.286 | 74.531 | 127.203 |
-| 2 | [Bullfango](002-bullfango.md) | 483 | 666.819 | 19.306 | 4.288 | 74.537 | 127.417 |
-| 3 | [Conga](003-conga.md) | 483 | 670.793 | 19.421 | 4.289 | 74.544 | 127.632 |
-| 4 | [Genprey](004-genprey.md) | 483 | 674.790 | 19.538 | 4.291 | 74.549 | 127.846 |
-| 5 | [Blango](005-blango.md) | 483 | 678.812 | 19.654 | 4.293 | 74.555 | 128.061 |
-| 6 | [Velociprey](006-velociprey.md) | 483 | 682.856 | 19.771 | 4.294 | 74.560 | 128.276 |
-| 7 | [Vespoid](007-vespoid.md) | 483 | 686.922 | 19.889 | 4.296 | 74.565 | 128.491 |
-| 8 | [Hermitaur](008-hermitaur.md) | 483 | 691.007 | 20.007 | 4.298 | 74.570 | 128.706 |
-| 9 | [Giadrome](009-giadrome.md) | 484 | 695.112 | 20.126 | 4.299 | 74.573 | 128.921 |
-| 10 | [Remobra](010-remobra.md) | 484 | 699.236 | 20.245 | 4.300 | 74.577 | 129.136 |
-| 11 | [Ioprey](011-ioprey.md) | 484 | 703.377 | 20.365 | 4.302 | 74.581 | 129.351 |
-| 12 | [Hornetaur](012-hornetaur.md) | 484 | 707.534 | 20.486 | 4.304 | 74.584 | 129.566 |
-| 13 | [Ceanataur](013-ceanataur.md) | 484 | 711.705 | 20.606 | 4.306 | 74.587 | 129.782 |
-| 14 | [Cephalos](014-cephalos.md) | 484 | 715.892 | 20.727 | 4.306 | 74.589 | 129.997 |
-| 15 | [Gendrome](015-gendrome.md) | 484 | 720.090 | 20.849 | 4.308 | 74.591 | 130.213 |
-| 16 | [Grande Insetto Tuono](016-grande-insetto-tuono.md) | 484 | 724.300 | 20.971 | 4.310 | 74.593 | 130.429 |
-| 17 | [Velocidrome](017-velocidrome.md) | 484 | 728.520 | 21.094 | 4.312 | 74.594 | 130.645 |
-| 18 | [Bulldrome](018-bulldrome.md) | 485 | 732.751 | 21.215 | 4.314 | 74.595 | 130.860 |
-| 19 | [Re Shakalaka](019-re-shakalaka.md) | 485 | 736.989 | 21.338 | 4.314 | 74.596 | 131.076 |
-| 20 | [Iodrome](020-iodrome.md) | 485 | 741.235 | 21.461 | 4.316 | 74.596 | 131.293 |
-| 21 | [Cephadrome](021-cephadrome.md) | 485 | 745.486 | 21.584 | 4.318 | 74.596 | 131.509 |
-| 22 | [Yian Kut-Ku](022-yian-kut-ku.md) | 485 | 749.740 | 21.708 | 4.320 | 74.596 | 131.725 |
-| 23 | [Barroth](023-barroth.md) | 485 | 753.999 | 21.831 | 4.322 | 74.596 | 131.941 |
-| 24 | [Regina Vespoid](024-regina-vespoid.md) | 485 | 758.260 | 21.954 | 4.322 | 74.596 | 132.158 |
-| 25 | [Gypceros](025-gypceros.md) | 485 | 762.521 | 22.078 | 4.324 | 74.596 | 132.374 |
-| 26 | [Congalala](026-congalala.md) | 485 | 766.783 | 22.201 | 4.326 | 74.596 | 132.591 |
-| 27 | [Seltas](027-seltas.md) | 486 | 771.042 | 22.325 | 4.328 | 74.596 | 132.808 |
-| 28 | [Daimyo Hermitaur](028-daimyo-hermitaur.md) | 486 | 775.299 | 22.448 | 4.329 | 74.596 | 133.025 |
-| 29 | [Khezu](029-khezu.md) | 486 | 779.551 | 22.570 | 4.330 | 74.596 | 133.241 |
-| 30 | [Hypnocatrice](030-hypnocatrice.md) | 486 | 783.797 | 22.693 | 4.332 | 74.596 | 133.458 |
-| 31 | [Shogun Ceanataur](031-shogun-ceanataur.md) | 486 | 788.037 | 22.816 | 4.334 | 74.596 | 133.676 |
-| 32 | [Tetsucabra](032-tetsucabra.md) | 486 | 792.267 | 22.939 | 4.335 | 74.596 | 133.893 |
-| 33 | [Kushala Daora](033-kushala-daora.md) | 486 | 796.489 | 23.061 | 4.336 | 74.596 | 134.110 |
-| 34 | [Qurupeco](034-qurupeco.md) | 486 | 800.698 | 23.183 | 4.338 | 74.596 | 134.327 |
-| 35 | [Blangonga](035-blangonga.md) | 486 | 804.896 | 23.304 | 4.340 | 74.596 | 134.545 |
-| 36 | [Ludroth Reale](036-ludroth-reale.md) | 487 | 809.080 | 23.425 | 4.341 | 74.596 | 134.762 |
-| 37 | [Nerscylla](037-nerscylla.md) | 487 | 813.248 | 23.546 | 4.342 | 74.596 | 134.980 |
-| 38 | [Yian Garuga](038-yian-garuga.md) | 487 | 817.400 | 23.667 | 4.344 | 74.596 | 135.198 |
-| 39 | [Rathian](039-rathian.md) | 487 | 821.534 | 23.786 | 4.346 | 74.596 | 135.416 |
-| 40 | [Plesioth](040-plesioth.md) | 487 | 825.648 | 23.906 | 4.348 | 74.596 | 135.633 |
-| 41 | [Monoblos](041-monoblos.md) | 487 | 829.741 | 24.024 | 4.348 | 74.596 | 135.851 |
-| 42 | [Gobul](042-gobul.md) | 487 | 833.811 | 24.142 | 4.350 | 74.596 | 136.070 |
-| 43 | [Tigrex](043-tigrex.md) | 487 | 837.857 | 24.259 | 4.352 | 74.596 | 136.288 |
-| 44 | [Yian Kut-Ku blu](044-yian-kut-ku-blu.md) | 487 | 841.879 | 24.375 | 4.354 | 74.596 | 136.506 |
-| 45 | [Basarios](045-basarios.md) | 487 | 845.872 | 24.491 | 4.354 | 74.596 | 136.724 |
-| 46 | [Seltas Regina](046-seltas-regina.md) | 488 | 849.837 | 24.606 | 4.356 | 74.596 | 136.943 |
-| 47 | [Malfestio](047-malfestio.md) | 488 | 853.772 | 24.720 | 4.358 | 74.596 | 137.161 |
-| 48 | [Lavasioth](048-lavasioth.md) | 488 | 857.676 | 24.833 | 4.360 | 74.596 | 137.380 |
-| 49 | [Rathalos](049-rathalos.md) | 488 | 861.545 | 24.945 | 4.360 | 74.596 | 137.599 |
-| 50 | [Kirin](050-kirin.md) | 488 | 865.381 | 25.056 | 4.362 | 74.596 | 137.818 |
-| 51 | [Gypceros porpora](051-gypceros-porpora.md) | 488 | 869.697 | 25.165 | 4.364 | 74.596 | 138.036 |
-| 52 | [Daimyo Hermitaur prugna](052-daimyo-hermitaur-prugna.md) | 488 | 875.007 | 25.274 | 4.365 | 74.596 | 138.255 |
-| 53 | [Nargacuga](053-nargacuga.md) | 488 | 881.300 | 25.383 | 4.366 | 74.596 | 138.475 |
-| 54 | [Agnaktor](054-agnaktor.md) | 488 | 888.566 | 25.489 | 4.368 | 74.596 | 138.694 |
-| 55 | [Teostra](055-teostra.md) | 489 | 896.794 | 25.594 | 4.370 | 74.596 | 138.913 |
-| 56 | [Gammoth](056-gammoth.md) | 489 | 905.973 | 25.698 | 4.371 | 74.596 | 139.132 |
-| 57 | [Astalos](057-astalos.md) | 489 | 916.090 | 25.801 | 4.372 | 74.596 | 139.352 |
-| 58 | [Mizutsune](058-mizutsune.md) | 489 | 927.132 | 25.902 | 4.374 | 74.596 | 139.571 |
-| 59 | [Glavenus](059-glavenus.md) | 489 | 939.086 | 26.002 | 4.375 | 74.596 | 139.791 |
-| 60 | [Barioth](060-barioth.md) | 489 | 951.936 | 26.100 | 4.377 | 74.596 | 140.011 |
-| 61 | [Diablos](061-diablos.md) | 489 | 965.668 | 26.197 | 4.379 | 74.596 | 140.230 |
-| 62 | [Lagiacrus](062-lagiacrus.md) | 489 | 980.266 | 26.292 | 4.379 | 74.596 | 140.450 |
-| 63 | [Zinogre](063-zinogre.md) | 489 | 995.714 | 26.386 | 4.381 | 74.596 | 140.670 |
-| 64 | [Gravios](064-gravios.md) | 489 | 1.011.993 | 26.478 | 4.383 | 74.596 | 140.890 |
-| 65 | [Chameleos](065-chameleos.md) | 489 | 1.029.087 | 26.568 | 4.385 | 74.596 | 141.111 |
-| 66 | [Khezu rosso](066-khezu-rosso.md) | 490 | 1.046.975 | 26.655 | 4.385 | 74.596 | 141.331 |
-| 67 | [Najarala](067-najarala.md) | 490 | 1.065.641 | 26.742 | 4.387 | 74.596 | 141.551 |
-| 68 | [Rathian rosa](068-rathian-rosa.md) | 490 | 1.085.061 | 26.827 | 4.389 | 74.596 | 141.772 |
-| 69 | [Rathalos azzurro](069-rathalos-azzurro.md) | 490 | 1.105.215 | 26.909 | 4.389 | 74.596 | 141.992 |
-| 70 | [Shogun Ceanataur terra](070-shogun-ceanataur-terra.md) | 490 | 1.126.083 | 26.990 | 4.391 | 74.596 | 142.213 |
-| 71 | [Congalala smeraldo](071-congalala-smeraldo.md) | 490 | 1.147.640 | 27.068 | 4.393 | 74.596 | 142.433 |
-| 72 | [Plesioth verde](072-plesioth-verde.md) | 490 | 1.169.864 | 27.145 | 4.394 | 74.596 | 142.654 |
-| 73 | [Blangonga rame](073-blangonga-rame.md) | 490 | 1.192.732 | 27.219 | 4.396 | 74.596 | 142.875 |
-| 74 | [Gore Magala](074-gore-magala.md) | 490 | 1.216.218 | 27.291 | 4.397 | 74.596 | 143.096 |
-| 75 | [Seregios](075-seregios.md) | 490 | 1.240.297 | 27.361 | 4.398 | 74.596 | 143.317 |
-| 76 | [Diablos nera](076-diablos-nera.md) | 491 | 1.264.999 | 27.429 | 4.400 | 74.596 | 143.538 |
-| 77 | [Rajang](077-rajang.md) | 491 | 1.290.360 | 27.498 | 4.402 | 74.596 | 143.759 |
-| 78 | [Valstrax](078-valstrax.md) | 491 | 1.316.360 | 27.566 | 4.402 | 74.596 | 143.981 |
-| 79 | [Monoblos bianco](079-monoblos-bianco.md) | 491 | 1.342.983 | 27.635 | 4.404 | 74.596 | 144.202 |
-| 80 | [Uragaan](080-uragaan.md) | 491 | 1.370.206 | 27.704 | 4.406 | 74.596 | 144.424 |
-| 81 | [Gravios nero](081-gravios-nero.md) | 491 | 1.398.012 | 27.772 | 4.407 | 74.596 | 144.645 |
-| 82 | [Brachydios](082-brachydios.md) | 491 | 1.426.383 | 27.842 | 4.408 | 74.596 | 144.867 |
-| 83 | [Yama Tsukami](083-yama-tsukami.md) | 491 | 1.455.296 | 27.911 | 4.409 | 74.596 | 145.089 |
-| 84 | [Rathian dorata](084-rathian-dorata.md) | 491 | 1.484.734 | 27.980 | 4.411 | 74.596 | 145.311 |
-| 85 | [Deviljho](085-deviljho.md) | 491 | 1.514.676 | 28.049 | 4.413 | 74.596 | 145.532 |
-| 86 | [Amatsu](086-amatsu.md) | 491 | 1.545.100 | 28.118 | 4.413 | 74.596 | 145.754 |
-| 87 | [Rathalos argentato](087-rathalos-argentato.md) | 492 | 1.575.987 | 28.188 | 4.415 | 74.596 | 145.977 |
-| 88 | [Kushala Daora ruggine](088-kushala-daora-ruggine.md) | 492 | 1.607.317 | 28.257 | 4.417 | 74.596 | 146.199 |
-| 89 | [Akantor](089-akantor.md) | 492 | 1.639.067 | 28.327 | 4.417 | 74.596 | 146.421 |
-| 90 | [Lunastra](090-lunastra.md) | 492 | 1.671.218 | 28.397 | 4.419 | 74.596 | 146.643 |
-| 91 | [Ukanlos](091-ukanlos.md) | 492 | 1.703.747 | 28.466 | 4.421 | 74.596 | 146.866 |
-| 92 | [Shagaru Magala](092-shagaru-magala.md) | 492 | 1.736.632 | 28.536 | 4.422 | 74.596 | 147.088 |
-| 93 | [Rajang furioso](093-rajang-furioso.md) | 492 | 1.769.851 | 28.605 | 4.424 | 74.596 | 147.311 |
-| 94 | [Alatreon](094-alatreon.md) | 492 | 1.803.384 | 28.676 | 4.424 | 74.596 | 147.534 |
-| 95 | [Lao-Shan Lung](095-lao-shan-lung.md) | 492 | 1.837.207 | 28.746 | 4.426 | 74.596 | 147.757 |
-| 96 | [Nakarkos](096-nakarkos.md) | 492 | 1.871.296 | 28.815 | 4.428 | 74.596 | 147.980 |
-| 97 | [Shen Gaoren](097-shen-gaoren.md) | 492 | 1.905.633 | 28.885 | 4.428 | 74.596 | 148.202 |
-| 98 | [Fatalis](098-fatalis.md) | 493 | 1.940.189 | 28.955 | 4.430 | 74.596 | 148.426 |
-| 99 | [Fatalis cremisi](099-fatalis-cremisi.md) | 493 | 1.974.944 | 29.026 | 4.432 | 74.596 | 148.649 |
-| 100 | [Fatalis bianco](100-fatalis-bianco.md) | 493 | 2.009.874 | 29.096 | 4.433 | 74.596 | 148.872 |
+| 1 | [Giaprey](001-giaprey.md) | 483 | 1.589.796 | 13.916 | 4.286 | 81.984 | 127.203 |
+| 2 | [Bullfango](002-bullfango.md) | 483 | 1.598.021 | 13.988 | 4.288 | 81.991 | 127.417 |
+| 3 | [Conga](003-conga.md) | 483 | 1.606.295 | 14.060 | 4.289 | 81.998 | 127.632 |
+| 4 | [Genprey](004-genprey.md) | 483 | 1.614.616 | 14.132 | 4.291 | 82.004 | 127.846 |
+| 5 | [Blango](005-blango.md) | 483 | 1.622.987 | 14.206 | 4.293 | 82.010 | 128.061 |
+| 6 | [Velociprey](006-velociprey.md) | 483 | 1.631.398 | 14.279 | 4.294 | 82.016 | 128.276 |
+| 7 | [Vespoid](007-vespoid.md) | 483 | 1.639.854 | 14.354 | 4.296 | 82.022 | 128.491 |
+| 8 | [Hermitaur](008-hermitaur.md) | 483 | 1.648.349 | 14.428 | 4.298 | 82.027 | 128.706 |
+| 9 | [Giadrome](009-giadrome.md) | 484 | 1.656.878 | 14.503 | 4.299 | 82.030 | 128.921 |
+| 10 | [Remobra](010-remobra.md) | 484 | 1.665.443 | 14.578 | 4.300 | 82.035 | 129.136 |
+| 11 | [Ioprey](011-ioprey.md) | 484 | 1.674.038 | 14.653 | 4.302 | 82.039 | 129.351 |
+| 12 | [Hornetaur](012-hornetaur.md) | 484 | 1.682.659 | 14.728 | 4.304 | 82.042 | 129.566 |
+| 13 | [Ceanataur](013-ceanataur.md) | 484 | 1.691.311 | 14.804 | 4.306 | 82.046 | 129.782 |
+| 14 | [Cephalos](014-cephalos.md) | 484 | 1.699.984 | 14.880 | 4.306 | 82.048 | 129.997 |
+| 15 | [Gendrome](015-gendrome.md) | 484 | 1.708.677 | 14.956 | 4.308 | 82.050 | 130.213 |
+| 16 | [Grande Insetto Tuono](016-grande-insetto-tuono.md) | 484 | 1.717.389 | 15.032 | 4.310 | 82.052 | 130.429 |
+| 17 | [Velocidrome](017-velocidrome.md) | 484 | 1.726.118 | 15.109 | 4.312 | 82.053 | 130.645 |
+| 18 | [Bulldrome](018-bulldrome.md) | 485 | 1.734.855 | 15.185 | 4.314 | 82.054 | 130.860 |
+| 19 | [Re Shakalaka](019-re-shakalaka.md) | 485 | 1.743.607 | 15.262 | 4.314 | 82.056 | 131.076 |
+| 20 | [Iodrome](020-iodrome.md) | 485 | 1.752.360 | 15.339 | 4.316 | 82.056 | 131.293 |
+| 21 | [Cephadrome](021-cephadrome.md) | 485 | 1.761.120 | 15.416 | 4.318 | 82.056 | 131.509 |
+| 22 | [Yian Kut-Ku](022-yian-kut-ku.md) | 485 | 1.769.883 | 15.492 | 4.320 | 82.056 | 131.725 |
+| 23 | [Barroth](023-barroth.md) | 485 | 1.778.643 | 15.569 | 4.322 | 82.056 | 131.941 |
+| 24 | [Regina Vespoid](024-regina-vespoid.md) | 485 | 1.787.398 | 15.645 | 4.322 | 82.056 | 132.158 |
+| 25 | [Gypceros](025-gypceros.md) | 485 | 1.796.145 | 15.722 | 4.324 | 82.056 | 132.374 |
+| 26 | [Congalala](026-congalala.md) | 485 | 1.804.882 | 15.798 | 4.326 | 82.056 | 132.591 |
+| 27 | [Seltas](027-seltas.md) | 486 | 1.813.606 | 15.874 | 4.328 | 82.056 | 132.808 |
+| 28 | [Daimyo Hermitaur](028-daimyo-hermitaur.md) | 486 | 1.822.313 | 15.951 | 4.329 | 82.056 | 133.025 |
+| 29 | [Khezu](029-khezu.md) | 486 | 1.831.001 | 16.027 | 4.330 | 82.056 | 133.241 |
+| 30 | [Hypnocatrice](030-hypnocatrice.md) | 486 | 1.839.668 | 16.102 | 4.332 | 82.056 | 133.458 |
+| 31 | [Shogun Ceanataur](031-shogun-ceanataur.md) | 486 | 1.848.307 | 16.179 | 4.334 | 82.056 | 133.676 |
+| 32 | [Tetsucabra](032-tetsucabra.md) | 486 | 1.856.921 | 16.253 | 4.335 | 82.056 | 133.893 |
+| 33 | [Kushala Daora](033-kushala-daora.md) | 486 | 1.865.498 | 16.329 | 4.336 | 82.056 | 134.110 |
+| 34 | [Qurupeco](034-qurupeco.md) | 486 | 1.874.048 | 16.403 | 4.338 | 82.056 | 134.327 |
+| 35 | [Blangonga](035-blangonga.md) | 486 | 1.882.556 | 16.478 | 4.340 | 82.056 | 134.545 |
+| 36 | [Ludroth Reale](036-ludroth-reale.md) | 487 | 1.891.023 | 16.552 | 4.341 | 82.056 | 134.762 |
+| 37 | [Nerscylla](037-nerscylla.md) | 487 | 1.899.446 | 16.627 | 4.342 | 82.056 | 134.980 |
+| 38 | [Yian Garuga](038-yian-garuga.md) | 487 | 1.907.820 | 16.700 | 4.344 | 82.056 | 135.198 |
+| 39 | [Rathian](039-rathian.md) | 487 | 1.916.148 | 16.772 | 4.346 | 82.056 | 135.416 |
+| 40 | [Plesioth](040-plesioth.md) | 487 | 1.924.419 | 16.845 | 4.348 | 82.056 | 135.633 |
+| 41 | [Monoblos](041-monoblos.md) | 487 | 1.932.634 | 16.917 | 4.348 | 82.056 | 135.851 |
+| 42 | [Gobul](042-gobul.md) | 487 | 1.940.790 | 16.988 | 4.350 | 82.056 | 136.070 |
+| 43 | [Tigrex](043-tigrex.md) | 487 | 1.948.881 | 17.059 | 4.352 | 82.056 | 136.288 |
+| 44 | [Yian Kut-Ku blu](044-yian-kut-ku-blu.md) | 487 | 1.956.908 | 17.129 | 4.354 | 82.056 | 136.506 |
+| 45 | [Basarios](045-basarios.md) | 487 | 1.964.860 | 17.199 | 4.354 | 82.056 | 136.724 |
+| 46 | [Seltas Regina](046-seltas-regina.md) | 488 | 1.972.740 | 17.267 | 4.356 | 82.056 | 136.943 |
+| 47 | [Malfestio](047-malfestio.md) | 488 | 1.980.544 | 17.335 | 4.358 | 82.056 | 137.161 |
+| 48 | [Lavasioth](048-lavasioth.md) | 488 | 1.988.267 | 17.404 | 4.360 | 82.056 | 137.380 |
+| 49 | [Rathalos](049-rathalos.md) | 488 | 1.995.908 | 17.470 | 4.360 | 82.056 | 137.599 |
+| 50 | [Kirin](050-kirin.md) | 488 | 2.003.456 | 17.536 | 4.362 | 82.056 | 137.818 |
+| 51 | [Gypceros porpora](051-gypceros-porpora.md) | 488 | 2.012.116 | 17.602 | 4.364 | 82.056 | 138.036 |
+| 52 | [Daimyo Hermitaur prugna](052-daimyo-hermitaur-prugna.md) | 488 | 2.023.066 | 17.666 | 4.365 | 82.056 | 138.255 |
+| 53 | [Nargacuga](053-nargacuga.md) | 488 | 2.036.274 | 17.729 | 4.366 | 82.056 | 138.475 |
+| 54 | [Agnaktor](054-agnaktor.md) | 488 | 2.051.713 | 17.793 | 4.368 | 82.056 | 138.694 |
+| 55 | [Teostra](055-teostra.md) | 489 | 2.069.357 | 17.855 | 4.370 | 82.056 | 138.913 |
+| 56 | [Gammoth](056-gammoth.md) | 489 | 2.089.175 | 17.915 | 4.371 | 82.056 | 139.132 |
+| 57 | [Astalos](057-astalos.md) | 489 | 2.111.130 | 17.974 | 4.372 | 82.056 | 139.352 |
+| 58 | [Mizutsune](058-mizutsune.md) | 489 | 2.135.196 | 18.034 | 4.374 | 82.056 | 139.571 |
+| 59 | [Glavenus](059-glavenus.md) | 489 | 2.161.325 | 18.092 | 4.375 | 82.056 | 139.791 |
+| 60 | [Barioth](060-barioth.md) | 489 | 2.189.493 | 18.149 | 4.377 | 82.056 | 140.011 |
+| 61 | [Diablos](061-diablos.md) | 489 | 2.219.654 | 18.204 | 4.379 | 82.056 | 140.230 |
+| 62 | [Lagiacrus](062-lagiacrus.md) | 489 | 2.251.769 | 18.259 | 4.379 | 82.056 | 140.450 |
+| 63 | [Zinogre](063-zinogre.md) | 489 | 2.285.796 | 18.312 | 4.381 | 82.056 | 140.670 |
+| 64 | [Gravios](064-gravios.md) | 489 | 2.321.696 | 18.364 | 4.383 | 82.056 | 140.890 |
+| 65 | [Chameleos](065-chameleos.md) | 489 | 2.359.415 | 18.415 | 4.385 | 82.056 | 141.111 |
+| 66 | [Khezu rosso](066-khezu-rosso.md) | 490 | 2.398.917 | 18.464 | 4.385 | 82.056 | 141.331 |
+| 67 | [Najarala](067-najarala.md) | 490 | 2.440.150 | 18.513 | 4.387 | 82.056 | 141.551 |
+| 68 | [Rathian rosa](068-rathian-rosa.md) | 490 | 2.483.061 | 18.559 | 4.389 | 82.056 | 141.772 |
+| 69 | [Rathalos azzurro](069-rathalos-azzurro.md) | 490 | 2.527.602 | 18.604 | 4.389 | 82.056 | 141.992 |
+| 70 | [Shogun Ceanataur terra](070-shogun-ceanataur-terra.md) | 490 | 2.573.721 | 18.649 | 4.391 | 82.056 | 142.213 |
+| 71 | [Congalala smeraldo](071-congalala-smeraldo.md) | 490 | 2.621.366 | 18.692 | 4.393 | 82.056 | 142.433 |
+| 72 | [Plesioth verde](072-plesioth-verde.md) | 490 | 2.670.477 | 18.733 | 4.394 | 82.056 | 142.654 |
+| 73 | [Blangonga rame](073-blangonga-rame.md) | 490 | 2.721.003 | 18.772 | 4.396 | 82.056 | 142.875 |
+| 74 | [Gore Magala](074-gore-magala.md) | 490 | 2.772.877 | 18.810 | 4.397 | 82.056 | 143.096 |
+| 75 | [Seregios](075-seregios.md) | 490 | 2.826.045 | 18.847 | 4.398 | 82.056 | 143.317 |
+| 76 | [Diablos nera](076-diablos-nera.md) | 491 | 2.880.569 | 18.883 | 4.400 | 82.056 | 143.538 |
+| 77 | [Rajang](077-rajang.md) | 491 | 2.936.531 | 18.919 | 4.402 | 82.056 | 143.759 |
+| 78 | [Valstrax](078-valstrax.md) | 491 | 2.993.885 | 18.954 | 4.402 | 82.056 | 143.981 |
+| 79 | [Monoblos bianco](079-monoblos-bianco.md) | 491 | 3.052.587 | 18.989 | 4.404 | 82.056 | 144.202 |
+| 80 | [Uragaan](080-uragaan.md) | 491 | 3.112.594 | 19.025 | 4.406 | 82.056 | 144.424 |
+| 81 | [Gravios nero](081-gravios-nero.md) | 491 | 3.173.850 | 19.061 | 4.407 | 82.056 | 144.645 |
+| 82 | [Brachydios](082-brachydios.md) | 491 | 3.236.324 | 19.098 | 4.408 | 82.056 | 144.867 |
+| 83 | [Yama Tsukami](083-yama-tsukami.md) | 491 | 3.299.956 | 19.133 | 4.409 | 82.056 | 145.089 |
+| 84 | [Rathian dorata](084-rathian-dorata.md) | 491 | 3.364.706 | 19.169 | 4.411 | 82.056 | 145.311 |
+| 85 | [Deviljho](085-deviljho.md) | 491 | 3.430.527 | 19.206 | 4.413 | 82.056 | 145.532 |
+| 86 | [Amatsu](086-amatsu.md) | 491 | 3.497.369 | 19.241 | 4.413 | 82.056 | 145.754 |
+| 87 | [Rathalos argentato](087-rathalos-argentato.md) | 492 | 3.565.184 | 19.278 | 4.415 | 82.056 | 145.977 |
+| 88 | [Kushala Daora ruggine](088-kushala-daora-ruggine.md) | 492 | 3.633.925 | 19.314 | 4.417 | 82.056 | 146.199 |
+| 89 | [Akantor](089-akantor.md) | 492 | 3.703.543 | 19.350 | 4.417 | 82.056 | 146.421 |
+| 90 | [Lunastra](090-lunastra.md) | 492 | 3.773.990 | 19.386 | 4.419 | 82.056 | 146.643 |
+| 91 | [Ukanlos](091-ukanlos.md) | 492 | 3.845.211 | 19.422 | 4.421 | 82.056 | 146.866 |
+| 92 | [Shagaru Magala](092-shagaru-magala.md) | 492 | 3.917.163 | 19.458 | 4.422 | 82.056 | 147.088 |
+| 93 | [Rajang furioso](093-rajang-furioso.md) | 492 | 3.989.794 | 19.494 | 4.424 | 82.056 | 147.311 |
+| 94 | [Alatreon](094-alatreon.md) | 492 | 4.063.047 | 19.532 | 4.424 | 82.056 | 147.534 |
+| 95 | [Lao-Shan Lung](095-lao-shan-lung.md) | 492 | 4.136.877 | 19.568 | 4.426 | 82.056 | 147.757 |
+| 96 | [Nakarkos](096-nakarkos.md) | 492 | 4.211.234 | 19.605 | 4.428 | 82.056 | 147.980 |
+| 97 | [Shen Gaoren](097-shen-gaoren.md) | 492 | 4.286.062 | 19.640 | 4.428 | 82.056 | 148.202 |
+| 98 | [Fatalis](098-fatalis.md) | 493 | 4.361.310 | 19.677 | 4.430 | 82.056 | 148.426 |
+| 99 | [Fatalis cremisi](099-fatalis-cremisi.md) | 493 | 4.436.925 | 19.714 | 4.432 | 82.056 | 148.649 |
+| 100 | [Fatalis bianco](100-fatalis-bianco.md) | 493 | 4.512.854 | 19.751 | 4.433 | 82.056 | 148.872 |
 
 </div>
 
@@ -998,106 +998,106 @@ I **100 mostri** della caccia arrivano in ordine di grado, dal più facile al pi
 
 | Grado | Mostro | Livello consigliato | Vita | Difesa | Attacco | Esperienza | Zenny |
 |---|---|---|---|---|---|---|---|
-| 1 | [Giaprey](001-giaprey.md) | 493 | 2.044.954 | 29.167 | 4.434 | 74.596 | 149.095 |
-| 2 | [Bullfango](002-bullfango.md) | 493 | 2.080.162 | 29.237 | 4.435 | 74.596 | 149.319 |
-| 3 | [Conga](003-conga.md) | 493 | 2.115.473 | 29.308 | 4.437 | 74.596 | 149.542 |
-| 4 | [Genprey](004-genprey.md) | 493 | 2.150.862 | 29.379 | 4.439 | 74.596 | 149.766 |
-| 5 | [Blango](005-blango.md) | 493 | 2.186.305 | 29.449 | 4.439 | 74.596 | 149.989 |
-| 6 | [Velociprey](006-velociprey.md) | 493 | 2.221.777 | 29.520 | 4.441 | 74.596 | 150.213 |
-| 7 | [Vespoid](007-vespoid.md) | 493 | 2.257.253 | 29.591 | 4.442 | 74.596 | 150.437 |
-| 8 | [Hermitaur](008-hermitaur.md) | 493 | 2.292.706 | 29.662 | 4.444 | 74.596 | 150.661 |
-| 9 | [Giadrome](009-giadrome.md) | 493 | 2.328.111 | 29.732 | 4.445 | 74.596 | 150.885 |
-| 10 | [Remobra](010-remobra.md) | 494 | 2.363.445 | 29.804 | 4.446 | 74.596 | 151.109 |
-| 11 | [Ioprey](011-ioprey.md) | 494 | 2.398.677 | 29.875 | 4.448 | 74.596 | 151.333 |
-| 12 | [Hornetaur](012-hornetaur.md) | 494 | 2.433.784 | 29.946 | 4.449 | 74.596 | 151.558 |
-| 13 | [Ceanataur](013-ceanataur.md) | 494 | 2.468.740 | 30.017 | 4.450 | 74.596 | 151.782 |
-| 14 | [Cephalos](014-cephalos.md) | 494 | 2.503.515 | 30.089 | 4.451 | 74.596 | 152.006 |
-| 15 | [Gendrome](015-gendrome.md) | 494 | 2.538.085 | 30.160 | 4.453 | 74.596 | 152.231 |
-| 16 | [Grande Insetto Tuono](016-grande-insetto-tuono.md) | 494 | 2.572.420 | 30.233 | 4.455 | 74.596 | 152.456 |
-| 17 | [Velocidrome](017-velocidrome.md) | 494 | 2.606.495 | 30.304 | 4.455 | 74.596 | 152.680 |
-| 18 | [Bulldrome](018-bulldrome.md) | 494 | 2.640.281 | 30.375 | 4.457 | 74.596 | 152.905 |
-| 19 | [Re Shakalaka](019-re-shakalaka.md) | 494 | 2.673.748 | 30.448 | 4.458 | 74.596 | 153.130 |
-| 20 | [Iodrome](020-iodrome.md) | 494 | 2.706.872 | 30.519 | 4.460 | 74.596 | 153.355 |
-| 21 | [Cephadrome](021-cephadrome.md) | 494 | 2.739.620 | 30.591 | 4.460 | 74.596 | 153.580 |
-| 22 | [Yian Kut-Ku](022-yian-kut-ku.md) | 495 | 2.771.966 | 30.663 | 4.462 | 74.596 | 153.805 |
-| 23 | [Barroth](023-barroth.md) | 495 | 2.803.881 | 30.735 | 4.464 | 74.596 | 154.030 |
-| 24 | [Regina Vespoid](024-regina-vespoid.md) | 495 | 2.835.334 | 30.807 | 4.464 | 74.596 | 154.256 |
-| 25 | [Gypceros](025-gypceros.md) | 495 | 2.866.296 | 30.880 | 4.466 | 74.596 | 154.481 |
-| 26 | [Congalala](026-congalala.md) | 495 | 2.896.739 | 30.952 | 4.467 | 74.596 | 154.707 |
-| 27 | [Seltas](027-seltas.md) | 495 | 2.926.631 | 31.025 | 4.469 | 74.596 | 154.932 |
-| 28 | [Daimyo Hermitaur](028-daimyo-hermitaur.md) | 495 | 2.955.942 | 31.097 | 4.469 | 74.596 | 155.158 |
-| 29 | [Khezu](029-khezu.md) | 495 | 2.984.642 | 31.170 | 4.471 | 74.596 | 155.383 |
-| 30 | [Hypnocatrice](030-hypnocatrice.md) | 495 | 3.012.700 | 31.242 | 4.473 | 74.596 | 155.609 |
-| 31 | [Shogun Ceanataur](031-shogun-ceanataur.md) | 495 | 3.040.085 | 31.314 | 4.474 | 74.596 | 155.835 |
-| 32 | [Tetsucabra](032-tetsucabra.md) | 495 | 3.066.766 | 31.388 | 4.475 | 74.596 | 156.061 |
-| 33 | [Kushala Daora](033-kushala-daora.md) | 495 | 3.092.710 | 31.460 | 4.476 | 74.596 | 156.287 |
-| 34 | [Qurupeco](034-qurupeco.md) | 495 | 3.117.888 | 31.534 | 4.478 | 74.596 | 156.513 |
-| 35 | [Blangonga](035-blangonga.md) | 496 | 3.142.266 | 31.606 | 4.479 | 74.596 | 156.740 |
-| 36 | [Ludroth Reale](036-ludroth-reale.md) | 496 | 3.165.811 | 31.680 | 4.480 | 74.596 | 156.966 |
-| 37 | [Nerscylla](037-nerscylla.md) | 496 | 3.188.492 | 31.752 | 4.481 | 74.596 | 157.192 |
-| 38 | [Yian Garuga](038-yian-garuga.md) | 496 | 3.210.275 | 31.826 | 4.483 | 74.596 | 157.419 |
-| 39 | [Rathian](039-rathian.md) | 496 | 3.231.130 | 31.899 | 4.483 | 74.596 | 157.646 |
-| 40 | [Plesioth](040-plesioth.md) | 496 | 3.251.018 | 31.973 | 4.485 | 74.596 | 157.872 |
-| 41 | [Monoblos](041-monoblos.md) | 496 | 3.269.910 | 32.046 | 4.486 | 74.596 | 158.099 |
-| 42 | [Gobul](042-gobul.md) | 496 | 3.287.772 | 32.120 | 4.488 | 74.596 | 158.326 |
-| 43 | [Tigrex](043-tigrex.md) | 496 | 3.304.567 | 32.193 | 4.489 | 74.596 | 158.553 |
-| 44 | [Yian Kut-Ku blu](044-yian-kut-ku-blu.md) | 496 | 3.320.263 | 32.267 | 4.490 | 74.596 | 158.780 |
-| 45 | [Basarios](045-basarios.md) | 496 | 3.334.825 | 32.341 | 4.492 | 74.596 | 159.007 |
-| 46 | [Seltas Regina](046-seltas-regina.md) | 496 | 3.348.218 | 32.415 | 4.493 | 74.596 | 159.234 |
-| 47 | [Malfestio](047-malfestio.md) | 496 | 3.360.406 | 32.488 | 4.494 | 74.596 | 159.461 |
-| 48 | [Lavasioth](048-lavasioth.md) | 497 | 3.371.355 | 32.563 | 4.495 | 74.596 | 159.689 |
-| 49 | [Rathalos](049-rathalos.md) | 497 | 3.381.028 | 32.637 | 4.497 | 74.596 | 159.916 |
-| 50 | [Kirin](050-kirin.md) | 497 | 3.389.389 | 32.711 | 4.497 | 74.596 | 160.143 |
-| 51 | [Gypceros porpora](051-gypceros-porpora.md) | 497 | 3.397.088 | 32.786 | 4.499 | 74.596 | 160.371 |
-| 52 | [Daimyo Hermitaur prugna](052-daimyo-hermitaur-prugna.md) | 497 | 3.404.795 | 32.860 | 4.500 | 74.596 | 160.599 |
-| 53 | [Nargacuga](053-nargacuga.md) | 497 | 3.412.509 | 32.934 | 4.502 | 74.596 | 160.827 |
-| 54 | [Agnaktor](054-agnaktor.md) | 497 | 3.420.232 | 33.009 | 4.502 | 74.596 | 161.054 |
-| 55 | [Teostra](055-teostra.md) | 497 | 3.427.963 | 33.083 | 4.504 | 74.596 | 161.282 |
-| 56 | [Gammoth](056-gammoth.md) | 497 | 3.435.703 | 33.158 | 4.505 | 74.596 | 161.510 |
-| 57 | [Astalos](057-astalos.md) | 497 | 3.443.451 | 33.234 | 4.507 | 74.596 | 161.738 |
-| 58 | [Mizutsune](058-mizutsune.md) | 497 | 3.451.207 | 33.308 | 4.507 | 74.596 | 161.967 |
-| 59 | [Glavenus](059-glavenus.md) | 497 | 3.458.971 | 33.383 | 4.509 | 74.596 | 162.195 |
-| 60 | [Barioth](060-barioth.md) | 497 | 3.466.743 | 33.458 | 4.510 | 74.596 | 162.423 |
-| 61 | [Diablos](061-diablos.md) | 497 | 3.474.525 | 33.533 | 4.512 | 74.596 | 162.652 |
-| 62 | [Lagiacrus](062-lagiacrus.md) | 498 | 3.482.313 | 33.608 | 4.512 | 74.596 | 162.880 |
-| 63 | [Zinogre](063-zinogre.md) | 498 | 3.490.111 | 33.683 | 4.514 | 74.596 | 163.109 |
-| 64 | [Gravios](064-gravios.md) | 498 | 3.497.918 | 33.759 | 4.515 | 74.596 | 163.337 |
-| 65 | [Chameleos](065-chameleos.md) | 498 | 3.505.731 | 33.834 | 4.516 | 74.596 | 163.566 |
-| 66 | [Khezu rosso](066-khezu-rosso.md) | 498 | 3.513.554 | 33.909 | 4.517 | 74.596 | 163.795 |
-| 67 | [Najarala](067-najarala.md) | 498 | 3.521.384 | 33.985 | 4.519 | 74.596 | 164.024 |
-| 68 | [Rathian rosa](068-rathian-rosa.md) | 498 | 3.529.224 | 34.061 | 4.520 | 74.596 | 164.253 |
-| 69 | [Rathalos azzurro](069-rathalos-azzurro.md) | 498 | 3.537.072 | 34.137 | 4.521 | 74.596 | 164.482 |
-| 70 | [Shogun Ceanataur terra](070-shogun-ceanataur-terra.md) | 498 | 3.544.929 | 34.212 | 4.522 | 74.596 | 164.711 |
-| 71 | [Congalala smeraldo](071-congalala-smeraldo.md) | 498 | 3.552.792 | 34.288 | 4.524 | 74.596 | 164.940 |
-| 72 | [Plesioth verde](072-plesioth-verde.md) | 498 | 3.560.666 | 34.365 | 4.524 | 74.596 | 165.170 |
-| 73 | [Blangonga rame](073-blangonga-rame.md) | 498 | 3.568.547 | 34.440 | 4.526 | 74.596 | 165.399 |
-| 74 | [Gore Magala](074-gore-magala.md) | 498 | 3.576.437 | 34.516 | 4.527 | 74.596 | 165.629 |
-| 75 | [Seregios](075-seregios.md) | 498 | 3.584.335 | 34.593 | 4.529 | 74.596 | 165.858 |
-| 76 | [Diablos nera](076-diablos-nera.md) | 498 | 3.592.242 | 34.669 | 4.529 | 74.596 | 166.088 |
-| 77 | [Rajang](077-rajang.md) | 499 | 3.600.157 | 34.746 | 4.531 | 74.596 | 166.318 |
-| 78 | [Valstrax](078-valstrax.md) | 499 | 3.608.080 | 34.822 | 4.532 | 74.596 | 166.548 |
-| 79 | [Monoblos bianco](079-monoblos-bianco.md) | 499 | 3.616.012 | 34.898 | 4.532 | 74.596 | 166.777 |
-| 80 | [Uragaan](080-uragaan.md) | 499 | 3.623.952 | 34.975 | 4.534 | 74.596 | 167.007 |
-| 81 | [Gravios nero](081-gravios-nero.md) | 499 | 3.631.901 | 35.052 | 4.535 | 74.596 | 167.238 |
-| 82 | [Brachydios](082-brachydios.md) | 499 | 3.639.859 | 35.128 | 4.537 | 74.596 | 167.468 |
-| 83 | [Yama Tsukami](083-yama-tsukami.md) | 499 | 3.647.826 | 35.205 | 4.537 | 74.596 | 167.698 |
-| 84 | [Rathian dorata](084-rathian-dorata.md) | 499 | 3.655.800 | 35.282 | 4.539 | 74.596 | 167.928 |
-| 85 | [Deviljho](085-deviljho.md) | 499 | 3.663.783 | 35.360 | 4.540 | 74.596 | 168.159 |
-| 86 | [Amatsu](086-amatsu.md) | 499 | 3.671.774 | 35.437 | 4.542 | 74.596 | 168.389 |
-| 87 | [Rathalos argentato](087-rathalos-argentato.md) | 499 | 3.679.775 | 35.514 | 4.542 | 74.596 | 168.620 |
-| 88 | [Kushala Daora ruggine](088-kushala-daora-ruggine.md) | 499 | 3.687.784 | 35.591 | 4.544 | 74.596 | 168.850 |
-| 89 | [Akantor](089-akantor.md) | 499 | 3.695.801 | 35.668 | 4.545 | 74.596 | 169.081 |
-| 90 | [Lunastra](090-lunastra.md) | 499 | 3.703.827 | 35.746 | 4.546 | 74.596 | 169.312 |
-| 91 | [Ukanlos](091-ukanlos.md) | 499 | 3.711.861 | 35.824 | 4.547 | 74.596 | 169.543 |
-| 92 | [Shagaru Magala](092-shagaru-magala.md) | 500 | 3.719.904 | 35.901 | 4.557 | 74.596 | 169.774 |
-| 93 | [Rajang furioso](093-rajang-furioso.md) | 500 | 3.727.956 | 35.979 | 4.558 | 74.596 | 170.005 |
-| 94 | [Alatreon](094-alatreon.md) | 500 | 3.736.017 | 36.057 | 4.559 | 74.596 | 170.236 |
-| 95 | [Lao-Shan Lung](095-lao-shan-lung.md) | 500 | 3.744.085 | 36.135 | 4.559 | 74.596 | 170.467 |
-| 96 | [Nakarkos](096-nakarkos.md) | 500 | 3.752.163 | 36.213 | 4.560 | 74.596 | 170.699 |
-| 97 | [Shen Gaoren](097-shen-gaoren.md) | 500 | 3.760.249 | 36.290 | 4.561 | 74.596 | 170.930 |
-| 98 | [Fatalis](098-fatalis.md) | 500 | 3.768.344 | 36.368 | 4.561 | 74.596 | 171.161 |
-| 99 | [Fatalis cremisi](099-fatalis-cremisi.md) | 500 | 3.776.448 | 36.447 | 4.562 | 74.596 | 171.393 |
-| 100 | [Fatalis bianco](100-fatalis-bianco.md) | 500 | 3.784.561 | 36.525 | 4.563 | 74.596 | 171.625 |
+| 1 | [Giaprey](001-giaprey.md) | 493 | 5.189.782 | 19.081 | 4.434 | 82.056 | 149.095 |
+| 2 | [Bullfango](002-bullfango.md) | 493 | 5.276.180 | 19.116 | 4.435 | 82.056 | 149.319 |
+| 3 | [Conga](003-conga.md) | 493 | 5.362.751 | 19.151 | 4.437 | 82.056 | 149.542 |
+| 4 | [Genprey](004-genprey.md) | 493 | 5.449.428 | 19.186 | 4.439 | 82.056 | 149.766 |
+| 5 | [Blango](005-blango.md) | 493 | 5.536.158 | 19.222 | 4.439 | 82.056 | 149.989 |
+| 6 | [Velociprey](006-velociprey.md) | 493 | 5.622.871 | 19.258 | 4.441 | 82.056 | 150.213 |
+| 7 | [Vespoid](007-vespoid.md) | 493 | 5.709.505 | 19.294 | 4.442 | 82.056 | 150.437 |
+| 8 | [Hermitaur](008-hermitaur.md) | 493 | 5.796.000 | 19.329 | 4.444 | 82.056 | 150.661 |
+| 9 | [Giadrome](009-giadrome.md) | 493 | 5.882.284 | 19.364 | 4.445 | 82.056 | 150.885 |
+| 10 | [Remobra](010-remobra.md) | 494 | 5.968.302 | 19.401 | 4.446 | 82.056 | 151.109 |
+| 11 | [Ioprey](011-ioprey.md) | 494 | 6.053.984 | 19.436 | 4.448 | 82.056 | 151.333 |
+| 12 | [Hornetaur](012-hornetaur.md) | 494 | 6.139.266 | 19.472 | 4.449 | 82.056 | 151.558 |
+| 13 | [Ceanataur](013-ceanataur.md) | 494 | 6.224.078 | 19.508 | 4.450 | 82.056 | 151.782 |
+| 14 | [Cephalos](014-cephalos.md) | 494 | 6.308.356 | 19.544 | 4.451 | 82.056 | 152.006 |
+| 15 | [Gendrome](015-gendrome.md) | 494 | 6.392.034 | 19.580 | 4.453 | 82.056 | 152.231 |
+| 16 | [Grande Insetto Tuono](016-grande-insetto-tuono.md) | 494 | 6.475.042 | 19.616 | 4.455 | 82.056 | 152.456 |
+| 17 | [Velocidrome](017-velocidrome.md) | 494 | 6.557.318 | 19.652 | 4.455 | 82.056 | 152.680 |
+| 18 | [Bulldrome](018-bulldrome.md) | 494 | 6.638.788 | 19.688 | 4.457 | 82.056 | 152.905 |
+| 19 | [Re Shakalaka](019-re-shakalaka.md) | 494 | 6.719.382 | 19.724 | 4.458 | 82.056 | 153.130 |
+| 20 | [Iodrome](020-iodrome.md) | 494 | 6.799.033 | 19.760 | 4.460 | 82.056 | 153.355 |
+| 21 | [Cephadrome](021-cephadrome.md) | 494 | 6.877.675 | 19.796 | 4.460 | 82.056 | 153.580 |
+| 22 | [Yian Kut-Ku](022-yian-kut-ku.md) | 495 | 6.955.234 | 19.833 | 4.462 | 82.056 | 153.805 |
+| 23 | [Barroth](023-barroth.md) | 495 | 7.031.635 | 19.869 | 4.464 | 82.056 | 154.030 |
+| 24 | [Regina Vespoid](024-regina-vespoid.md) | 495 | 7.106.811 | 19.905 | 4.464 | 82.056 | 154.256 |
+| 25 | [Gypceros](025-gypceros.md) | 495 | 7.180.693 | 19.942 | 4.466 | 82.056 | 154.481 |
+| 26 | [Congalala](026-congalala.md) | 495 | 7.253.207 | 19.978 | 4.467 | 82.056 | 154.707 |
+| 27 | [Seltas](027-seltas.md) | 495 | 7.324.275 | 20.014 | 4.469 | 82.056 | 154.932 |
+| 28 | [Daimyo Hermitaur](028-daimyo-hermitaur.md) | 495 | 7.393.830 | 20.050 | 4.469 | 82.056 | 155.158 |
+| 29 | [Khezu](029-khezu.md) | 495 | 7.461.797 | 20.087 | 4.471 | 82.056 | 155.383 |
+| 30 | [Hypnocatrice](030-hypnocatrice.md) | 495 | 7.528.099 | 20.123 | 4.473 | 82.056 | 155.609 |
+| 31 | [Shogun Ceanataur](031-shogun-ceanataur.md) | 495 | 7.592.668 | 20.160 | 4.474 | 82.056 | 155.835 |
+| 32 | [Tetsucabra](032-tetsucabra.md) | 495 | 7.655.420 | 20.197 | 4.475 | 82.056 | 156.061 |
+| 33 | [Kushala Daora](033-kushala-daora.md) | 495 | 7.716.282 | 20.234 | 4.476 | 82.056 | 156.287 |
+| 34 | [Qurupeco](034-qurupeco.md) | 495 | 7.775.185 | 20.270 | 4.478 | 82.056 | 156.513 |
+| 35 | [Blangonga](035-blangonga.md) | 496 | 7.832.040 | 20.307 | 4.479 | 82.056 | 156.740 |
+| 36 | [Ludroth Reale](036-ludroth-reale.md) | 496 | 7.886.783 | 20.344 | 4.480 | 82.056 | 156.966 |
+| 37 | [Nerscylla](037-nerscylla.md) | 496 | 7.939.326 | 20.380 | 4.481 | 82.056 | 157.192 |
+| 38 | [Yian Garuga](038-yian-garuga.md) | 496 | 7.989.597 | 20.418 | 4.483 | 82.056 | 157.419 |
+| 39 | [Rathian](039-rathian.md) | 496 | 8.037.511 | 20.454 | 4.483 | 82.056 | 157.646 |
+| 40 | [Plesioth](040-plesioth.md) | 496 | 8.082.996 | 20.492 | 4.485 | 82.056 | 157.872 |
+| 41 | [Monoblos](041-monoblos.md) | 496 | 8.125.966 | 20.528 | 4.486 | 82.056 | 158.099 |
+| 42 | [Gobul](042-gobul.md) | 496 | 8.166.345 | 20.565 | 4.488 | 82.056 | 158.326 |
+| 43 | [Tigrex](043-tigrex.md) | 496 | 8.204.052 | 20.602 | 4.489 | 82.056 | 158.553 |
+| 44 | [Yian Kut-Ku blu](044-yian-kut-ku-blu.md) | 496 | 8.239.005 | 20.639 | 4.490 | 82.056 | 158.780 |
+| 45 | [Basarios](045-basarios.md) | 496 | 8.271.117 | 20.678 | 4.492 | 82.056 | 159.007 |
+| 46 | [Seltas Regina](046-seltas-regina.md) | 496 | 8.300.317 | 20.714 | 4.493 | 82.056 | 159.234 |
+| 47 | [Malfestio](047-malfestio.md) | 496 | 8.326.514 | 20.751 | 4.494 | 82.056 | 159.461 |
+| 48 | [Lavasioth](048-lavasioth.md) | 497 | 8.349.625 | 20.789 | 4.495 | 82.056 | 159.689 |
+| 49 | [Rathalos](049-rathalos.md) | 497 | 8.369.572 | 20.826 | 4.497 | 82.056 | 159.916 |
+| 50 | [Kirin](050-kirin.md) | 497 | 8.386.707 | 20.863 | 4.497 | 82.056 | 160.143 |
+| 51 | [Gypceros porpora](051-gypceros-porpora.md) | 497 | 8.403.489 | 20.901 | 4.499 | 82.056 | 160.371 |
+| 52 | [Daimyo Hermitaur prugna](052-daimyo-hermitaur-prugna.md) | 497 | 8.420.309 | 20.938 | 4.500 | 82.056 | 160.599 |
+| 53 | [Nargacuga](053-nargacuga.md) | 497 | 8.437.158 | 20.976 | 4.502 | 82.056 | 160.827 |
+| 54 | [Agnaktor](054-agnaktor.md) | 497 | 8.454.039 | 21.014 | 4.502 | 82.056 | 161.054 |
+| 55 | [Teostra](055-teostra.md) | 497 | 8.470.955 | 21.051 | 4.504 | 82.056 | 161.282 |
+| 56 | [Gammoth](056-gammoth.md) | 497 | 8.487.906 | 21.088 | 4.505 | 82.056 | 161.510 |
+| 57 | [Astalos](057-astalos.md) | 497 | 8.504.889 | 21.127 | 4.507 | 82.056 | 161.738 |
+| 58 | [Mizutsune](058-mizutsune.md) | 497 | 8.521.907 | 21.164 | 4.507 | 82.056 | 161.967 |
+| 59 | [Glavenus](059-glavenus.md) | 497 | 8.538.959 | 21.202 | 4.509 | 82.056 | 162.195 |
+| 60 | [Barioth](060-barioth.md) | 497 | 8.556.044 | 21.240 | 4.510 | 82.056 | 162.423 |
+| 61 | [Diablos](061-diablos.md) | 497 | 8.573.167 | 21.278 | 4.512 | 82.056 | 162.652 |
+| 62 | [Lagiacrus](062-lagiacrus.md) | 498 | 8.590.318 | 21.316 | 4.512 | 82.056 | 162.880 |
+| 63 | [Zinogre](063-zinogre.md) | 498 | 8.607.508 | 21.353 | 4.514 | 82.056 | 163.109 |
+| 64 | [Gravios](064-gravios.md) | 498 | 8.624.735 | 21.392 | 4.515 | 82.056 | 163.337 |
+| 65 | [Chameleos](065-chameleos.md) | 498 | 8.641.992 | 21.429 | 4.516 | 82.056 | 163.566 |
+| 66 | [Khezu rosso](066-khezu-rosso.md) | 498 | 8.659.286 | 21.467 | 4.517 | 82.056 | 163.795 |
+| 67 | [Najarala](067-najarala.md) | 498 | 8.676.609 | 21.506 | 4.519 | 82.056 | 164.024 |
+| 68 | [Rathian rosa](068-rathian-rosa.md) | 498 | 8.693.973 | 21.544 | 4.520 | 82.056 | 164.253 |
+| 69 | [Rathalos azzurro](069-rathalos-azzurro.md) | 498 | 8.711.366 | 21.582 | 4.521 | 82.056 | 164.482 |
+| 70 | [Shogun Ceanataur terra](070-shogun-ceanataur-terra.md) | 498 | 8.728.800 | 21.620 | 4.522 | 82.056 | 164.711 |
+| 71 | [Congalala smeraldo](071-congalala-smeraldo.md) | 498 | 8.746.266 | 21.659 | 4.524 | 82.056 | 164.940 |
+| 72 | [Plesioth verde](072-plesioth-verde.md) | 498 | 8.763.767 | 21.697 | 4.524 | 82.056 | 165.170 |
+| 73 | [Blangonga rame](073-blangonga-rame.md) | 498 | 8.781.303 | 21.736 | 4.526 | 82.056 | 165.399 |
+| 74 | [Gore Magala](074-gore-magala.md) | 498 | 8.798.876 | 21.774 | 4.527 | 82.056 | 165.629 |
+| 75 | [Seregios](075-seregios.md) | 498 | 8.816.482 | 21.812 | 4.529 | 82.056 | 165.858 |
+| 76 | [Diablos nera](076-diablos-nera.md) | 498 | 8.834.125 | 21.850 | 4.529 | 82.056 | 166.088 |
+| 77 | [Rajang](077-rajang.md) | 499 | 8.851.800 | 21.890 | 4.531 | 82.056 | 166.318 |
+| 78 | [Valstrax](078-valstrax.md) | 499 | 8.869.514 | 21.928 | 4.532 | 82.056 | 166.548 |
+| 79 | [Monoblos bianco](079-monoblos-bianco.md) | 499 | 8.887.259 | 21.967 | 4.532 | 82.056 | 166.777 |
+| 80 | [Uragaan](080-uragaan.md) | 499 | 8.905.045 | 22.005 | 4.534 | 82.056 | 167.007 |
+| 81 | [Gravios nero](081-gravios-nero.md) | 499 | 8.922.863 | 22.044 | 4.535 | 82.056 | 167.238 |
+| 82 | [Brachydios](082-brachydios.md) | 499 | 8.940.719 | 22.083 | 4.537 | 82.056 | 167.468 |
+| 83 | [Yama Tsukami](083-yama-tsukami.md) | 499 | 8.958.606 | 22.122 | 4.537 | 82.056 | 167.698 |
+| 84 | [Rathian dorata](084-rathian-dorata.md) | 499 | 8.976.532 | 22.161 | 4.539 | 82.056 | 167.928 |
+| 85 | [Deviljho](085-deviljho.md) | 499 | 8.994.498 | 22.199 | 4.540 | 82.056 | 168.159 |
+| 86 | [Amatsu](086-amatsu.md) | 499 | 9.012.497 | 22.239 | 4.542 | 82.056 | 168.389 |
+| 87 | [Rathalos argentato](087-rathalos-argentato.md) | 499 | 9.030.527 | 22.278 | 4.542 | 82.056 | 168.620 |
+| 88 | [Kushala Daora ruggine](088-kushala-daora-ruggine.md) | 499 | 9.048.598 | 22.317 | 4.544 | 82.056 | 168.850 |
+| 89 | [Akantor](089-akantor.md) | 499 | 9.066.704 | 22.356 | 4.545 | 82.056 | 169.081 |
+| 90 | [Lunastra](090-lunastra.md) | 499 | 9.084.851 | 22.396 | 4.546 | 82.056 | 169.312 |
+| 91 | [Ukanlos](091-ukanlos.md) | 499 | 9.103.026 | 22.434 | 4.547 | 82.056 | 169.543 |
+| 92 | [Shagaru Magala](092-shagaru-magala.md) | 500 | 9.033.559 | 22.474 | 4.557 | 82.056 | 169.774 |
+| 93 | [Rajang furioso](093-rajang-furioso.md) | 500 | 9.051.633 | 22.513 | 4.558 | 82.056 | 170.005 |
+| 94 | [Alatreon](094-alatreon.md) | 500 | 9.069.747 | 22.552 | 4.559 | 82.056 | 170.236 |
+| 95 | [Lao-Shan Lung](095-lao-shan-lung.md) | 500 | 9.087.894 | 22.592 | 4.559 | 82.056 | 170.467 |
+| 96 | [Nakarkos](096-nakarkos.md) | 500 | 9.106.079 | 22.631 | 4.560 | 82.056 | 170.699 |
+| 97 | [Shen Gaoren](097-shen-gaoren.md) | 500 | 9.124.301 | 22.671 | 4.561 | 82.056 | 170.930 |
+| 98 | [Fatalis](098-fatalis.md) | 500 | 9.142.558 | 22.711 | 4.561 | 82.056 | 171.161 |
+| 99 | [Fatalis cremisi](099-fatalis-cremisi.md) | 500 | 9.160.853 | 22.750 | 4.562 | 82.056 | 171.393 |
+| 100 | [Fatalis bianco](100-fatalis-bianco.md) | 500 | 9.179.186 | 22.790 | 4.563 | 82.056 | 171.625 |
 
 </div>
 

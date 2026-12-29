@@ -32,4 +32,4 @@ Con i materiali si crea il [Set Raviente](../armature/set-raviente.md), dal Fabb
 - esiste solo al **T5** e i pezzi **non si sciolgono**;
 - ogni pezzo costa **1222 Scaglie**, **1222 Spine** e **666 Gemme** e ha **3 slot di livello 3**;
 - ogni pezzo ha **una** delle 5 abilità del set, a +1: Elmo [Evasione assoluta](../abilita/evasione-assoluta.md), Cotta [Pacifico](../abilita/pacifico.md), Bracciali [Instancabile](../abilita/instancabile.md), Spira [Maledizione](../abilita/maledizione.md), Schinieri [Maestria](../abilita/maestria.md);
-- con **tutti e 5 i pezzi** si attiva l'[Essenza del Raviente](../abilita/essenza-del-raviente.md): danno base **+500**, difesa **−1000** (mai sotto 0), critico +0,2, **3 essenze attive in più** e **3 abilità attive in meno**. Non ha gemme.
+- con **tutti e 5 i pezzi** si attiva l'[Essenza del Raviente](../abilita/essenza-del-raviente.md): danno base **+250 ogni 100 livelli**, critico +0,2, **3 essenze attive in più** e **3 abilità attive in meno**. Spegne le schivate (anche quelle dell'Arco) e il recupero di stamina; [Instancabile](../abilita/instancabile.md) resta attivo. Non ha gemme.

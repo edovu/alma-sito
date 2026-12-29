@@ -102,6 +102,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.4 | Spegne le **schivate** (Evasione, Evasione assoluta, Evasione potente, Schivata critica, Arco, Iai) e il **recupero di stamina** (Ripresa, Rifornimento, nota gialla del Corno). **Instancabile** resta attivo |
 | 0.14.1 (parte 3) | **Abilità ridistribuite** su circa 130 pezzi: prima Furia era su 48 pezzi T5 e altre su 4, ora sono **molto più equilibrate**. Meno Furia, Fortezza, Lampo e Anormalità, più **Evasione assoluta, Oscurità, Allenato** e abilità poco usate. Ogni set ha di nuovo al massimo **3 abilità comuni**. Essenze invariate |
 | 0.14.1 (parte 2) | Ogni pezzo ha **una sola** abilità del set (prima le aveva tutte): **Elmo** Evasione assoluta, **Cotta** Pacifico (al posto di Amicizia), **Bracciali** Instancabile, **Spira** Maledizione, **Schinieri** Maestria. Col set completo hai **1 punto** di ognuna |
 | 0.14 (parte 6) | Ogni pezzo ha **Evasione assoluta, Amicizia, Instancabile, Maledizione e Maestria**; non si scioglie |

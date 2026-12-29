@@ -92,6 +92,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.4 | Un attacco gratis di **Instancabile** non dà punti, un attacco con il cambio d'arma ne dà 2 |
+| 0.14.4 | Spegne le **schivate** (Evasione, Evasione assoluta, Evasione potente, Schivata critica, Arco, Iai) e il **recupero di stamina** (Ripresa, Rifornimento, nota gialla del Corno). **Instancabile** resta attivo |
 | 0.14.1 (parte 4) | Gli attacchi gratis di **Instancabile** non contano nel limite |
 | 0.11.2 | **Instancabile**: 3 / 5 / 8 / 10 / 15% che l'attacco non costi stamina (prima fino al 30%) |
 

@@ -82,6 +82,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.4 | I punti ora contano la **stamina consumata**, non gli attacchi: **1 punto per ogni stamina**. Chi usa **Tutto per tutto** sale come tutti gli altri |
 | 0.14 (parte 5) | **Tutto per tutto**: x0,4 / 0,5 / 0,7 per stamina usata (era 0,3 / 0,4 / 0,6) |
 | 0.13 (parte 3) | **Attacco furtivo** sopra l'80% della vita · **Pazienza** negli ultimi 10 minuti · **Tutto per tutto** 0,3/0,4/0,6 |
 | 0.12.7 | **Essenza del Teostra** e **Tutto per tutto** sullo stesso colpo ora si **sommano** invece di moltiplicarsi: x (1 + bonus del Teostra + bonus di Tutto per tutto). Es. Teostra x2 e Tutto per tutto x3,6: **x4,6** (prima x7,2) |

@@ -3,7 +3,7 @@
 Armatura di **rango S**, 5 pezzi. Essenza: [Essenza del Raviente](../abilita/essenza-del-raviente.md).
 
 !!! abstract "Essenza del Raviente"
-    Danno base +20 per livello, difesa -1000 (mai sotto 0), critico +0,2; 3 essenze attive in più e 3 abilità attive in meno. Solo con tutti e 5 i pezzi del set Raviente, nessuna gemma.
+    Danno base +250 ogni 100 livelli, critico +0,2; 3 essenze attive in più e 3 abilità attive in meno. Niente schivate e niente recupero di stamina (Instancabile resta attivo). Solo con tutti e 5 i pezzi del set Raviente, nessuna gemma.
 
 Il set esiste solo al **T5**: si crea dal Fabbro (gruppo *Raviente*) con i materiali del [Raviente](../guida/09-raviente.md), che arriva nel canale del villaggio alle 14, alle 18 e alle 22. I pezzi **non si sciolgono**.
 

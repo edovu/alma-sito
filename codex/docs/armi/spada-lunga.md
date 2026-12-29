@@ -10,7 +10,7 @@ Arma da taglio. Giri da tre colpi che diventano più forti dal secondo giro in p
 4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,2** più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
 5. **− difesa del mostro** (le armi Tuono e Antico ne ignorano una parte: la *Perforazione*), poi i bonus finali (stati, veleno, essenze di squadra…).
 
-**Esempio:** al livello 100 (attacco 115) con **Spada Lunga Osso VI** (attacco ×1,772), il primo colpo della combo (×1,32) vale 115 × 1,772 × 1,32 ≈ **269**, prima di critico e difesa del mostro.
+**Esempio:** al livello 100 (attacco 233) con **Spada Lunga Osso VI** (attacco ×1,772), il primo colpo della combo (×1,32) vale 233 × 1,772 × 1,32 ≈ **545**, prima di critico e difesa del mostro.
 
 Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
