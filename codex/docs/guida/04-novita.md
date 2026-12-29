@@ -2,6 +2,16 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.14.3
+
+### Penalità
+
+- Chi abusa di un bug può ricevere una **penalità a tempo**. Finché dura:
+- **Ricompense −99%**: esperienza, zenny e materiali di caccia, Ricerca, missioni, dungeon, Road, Raviente, sacchi, spedizioni, Festival e villaggio
+- Niente **Guild War** e niente **classifiche**
+- Il **danno** resta normale, così i compagni non ci rimettono
+- Chi la riceve viene avvisato in privato, con il motivo e la scadenza, e la vede nel **Profilo**
+
 ## Versione 0.14.2
 
 ### Livello delle armi
