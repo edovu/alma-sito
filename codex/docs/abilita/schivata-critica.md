@@ -30,18 +30,29 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Bulldrome](../armature/set-bulldrome.md) | D | Torso (2) |
+| [Set Barroth](../armature/set-barroth.md) | C | Stivali (1) |
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Cinta (1 → 2) |
+| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Cinta (1 → 2) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Torso (1 → 3) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Guanti (1 → 2) |
-| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Elmo (1 → 2) |
-| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Stivali (1 → 2) |
+| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Elmo (1 → 3) |
+| [Set Rajang](../armature/set-rajang.md) | A | Guanti (1) |
+| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Stivali (1) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Stivali (1 → 3) |
+| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Stivali (1 → 2) |
+| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Guanti (1 → 3) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma fusa Schivata critica 2 · Attacco fatica 1 | 2 | 1 |  | 0 |
-| Gemma fusa Schivata critica 2 · Recupero 1 | 2 | 1 |  | 0 |
-| Gemma fusa Schivata critica 2 · Pazienza 1 | 2 | 1 |  | 0 |
+| Gemma Cotta Bulldrome | 2 | 1 |  | 0 |
+| Gemma Spira Hypnocatrice | 2 | 1 |  | 0 |
+| Gemma Bracciali Tigrex | 2 | 1 |  | 0 |
+| Gemma Cotta Plesioth | 3 | 1 |  | 0 |
+| Gemma Elmo Khezu rosso | 3 | 1 |  | 0 |
+| Gemma Schinieri Ukanlos | 3 | 1 |  | 0 |
+| Gemma Bracciali Lao-Shan Lung | 3 | 1 |  | 0 |
 | Gemma Schivata critica I | 1 | 60 | Gioiello suiko ×3<br>Yian Kut-Ku: Scaglia ×17 | 20.200 |
 | Gemma Schivata critica II | 2 | 200 | Gioiello scorrisangue ×8<br>Nargacuga: Pelle ×60<br>Agnaktor: Corazza ×17 | 833.600 |
 | Gemma Schivata critica III | 3 | 300 | Gioiello lapislazuli ×10<br>Nargacuga: Gemma ×242<br>Agnaktor: Gemma ×95 | 2.500.000 |

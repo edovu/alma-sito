@@ -38,8 +38,9 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma fusa Specialista delle parti 3 | 3 | 1 |  | 0 |
-| Gemma fusa Specialista delle parti 3 · Cartucciera 2 | 3 | 1 |  | 0 |
+| Gemma Spira Glavenus | 2 | 1 |  | 0 |
+| Gemma Schinieri Ceanataur | 3 | 1 |  | 0 |
+| Gemma Cotta Shen Gaoren | 3 | 1 |  | 0 |
 | Gemma Specialista delle parti I | 1 | 120 | Gioiello akito ×3<br>Glavenus: Scaglia ×34 | 55.900 |
 | Gemma Specialista delle parti II | 2 | 250 | Gioiello scorrisangue ×8<br>Glavenus: Coda ×72<br>Glavenus: Gemma ×20 | 833.600 |
 | Gemma Specialista delle parti III | 3 | 350 | Gioiello lapislazuli ×10<br>Glavenus: Gemma ×242<br>Shen Gaoren: Gemma ×95 | 3.500.000 |

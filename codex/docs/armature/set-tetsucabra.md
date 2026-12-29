@@ -16,7 +16,7 @@ Armatura di **rango C**, con i materiali del [Tetsucabra](../mostri/032-tetsucab
 | Cotta Tetsucabra | 38 | 1 | [Opportunista](../abilita/opportunista.md) 1 | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×10 | 1.320 |
 | Bracciali Tetsucabra | 38 | — | [Ripresa](../abilita/ripresa.md) 1 | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×10 | 1.320 |
 | Spira Tetsucabra | 38 | — | [Concentrazione](../abilita/concentrazione.md) 1 | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×10 | 1.320 |
-| Schinieri Tetsucabra | 38 | — | [Difesa su](../abilita/difesa-su.md) 1<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×10 | 1.320 |
+| Schinieri Tetsucabra | 38 | — | [Attacco perforante](../abilita/attacco-perforante.md) 1<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×10 | 1.320 |
 | **Totale** | **190** | **1** |  |  |  |
 
 </div>
@@ -31,7 +31,7 @@ Armatura di **rango C**, con i materiali del [Tetsucabra](../mostri/032-tetsucab
 | Cotta Tetsucabra | 247 | 2 | [Opportunista](../abilita/opportunista.md) 2 | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×18<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×4 | 18.760 |
 | Bracciali Tetsucabra | 247 | 2 | [Ripresa](../abilita/ripresa.md) 2 | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×18<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×4 | 18.760 |
 | Spira Tetsucabra | 247 | — | [Concentrazione](../abilita/concentrazione.md) 2 | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×18<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×4 | 18.760 |
-| Schinieri Tetsucabra | 247 | — | [Difesa su](../abilita/difesa-su.md) 2<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×18<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×4 | 18.760 |
+| Schinieri Tetsucabra | 247 | — | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×18<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×4 | 18.760 |
 | **Totale** | **1.235** | **3** |  |  |  |
 
 </div>
@@ -46,7 +46,7 @@ Armatura di **rango C**, con i materiali del [Tetsucabra](../mostri/032-tetsucab
 | Cotta Tetsucabra | 390 | 2 | [Opportunista](../abilita/opportunista.md) 2 | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×49<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.580 |
 | Bracciali Tetsucabra | 390 | 2 | [Ripresa](../abilita/ripresa.md) 2<br>[Guardia](../abilita/guardia.md) 1 | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×49<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.580 |
 | Spira Tetsucabra | 390 | 2 | [Concentrazione](../abilita/concentrazione.md) 2 | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×49<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.580 |
-| Schinieri Tetsucabra | 390 | 2 | [Difesa su](../abilita/difesa-su.md) 2<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×49<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.580 |
+| Schinieri Tetsucabra | 390 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×49<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 58.580 |
 | **Totale** | **1.950** | **5** |  |  |  |
 
 </div>
@@ -61,7 +61,7 @@ Armatura di **rango C**, con i materiali del [Tetsucabra](../mostri/032-tetsucab
 | Cotta Tetsucabra | 518 | 3-1 | [Furia](../abilita/furia.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×93<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×48<br>[Tetsucabra: Gemma](../oggetti/tetsucabra-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.870 |
 | Bracciali Tetsucabra | 518 | 3 | [Ripresa](../abilita/ripresa.md) 2<br>[Guardia](../abilita/guardia.md) 1 | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×93<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×48<br>[Tetsucabra: Gemma](../oggetti/tetsucabra-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.870 |
 | Spira Tetsucabra | 518 | 3 | [Allenato](../abilita/allenato.md) 2 | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×93<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×48<br>[Tetsucabra: Gemma](../oggetti/tetsucabra-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.870 |
-| Schinieri Tetsucabra | 518 | 3 | [Difesa su](../abilita/difesa-su.md) 2<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×93<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×48<br>[Tetsucabra: Gemma](../oggetti/tetsucabra-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.870 |
+| Schinieri Tetsucabra | 518 | 3 | [Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×93<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×48<br>[Tetsucabra: Gemma](../oggetti/tetsucabra-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 97.870 |
 | **Totale** | **2.590** | **7** |  |  |  |
 
 </div>
@@ -74,9 +74,9 @@ Armatura di **rango C**, con i materiali del [Tetsucabra](../mostri/032-tetsucab
 |---|---|---|---|---|---|
 | Elmo Tetsucabra | 673 | 3-2 | [Furia](../abilita/furia.md) 3<br>[Bonus critico](../abilita/bonus-critico.md) 1 | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×450<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×270<br>[Tetsucabra: Gemma](../oggetti/tetsucabra-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.930 |
 | Cotta Tetsucabra | 673 | 3-2 | [Furia](../abilita/furia.md) 3<br>[Vita su](../abilita/vita-su.md) 2 | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×450<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×270<br>[Tetsucabra: Gemma](../oggetti/tetsucabra-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.930 |
-| Bracciali Tetsucabra | 673 | 3-2 | [Ripresa](../abilita/ripresa.md) 3<br>[Guardia](../abilita/guardia.md) 2 | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×450<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×270<br>[Tetsucabra: Gemma](../oggetti/tetsucabra-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.930 |
+| Bracciali Tetsucabra | 673 | 3-1 | [Ripresa](../abilita/ripresa.md) 2<br>[Guardia](../abilita/guardia.md) 3 | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×450<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×270<br>[Tetsucabra: Gemma](../oggetti/tetsucabra-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.930 |
 | Spira Tetsucabra | 673 | 3 | [Allenato](../abilita/allenato.md) 2<br>[Opportunista](../abilita/opportunista.md) 2 | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×450<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×270<br>[Tetsucabra: Gemma](../oggetti/tetsucabra-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.930 |
-| Schinieri Tetsucabra | 673 | 3-2 | [Medicina](../abilita/medicina.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×450<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×270<br>[Tetsucabra: Gemma](../oggetti/tetsucabra-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.930 |
+| Schinieri Tetsucabra | 673 | 3-2 | [Concentrazione](../abilita/concentrazione.md) 2<br>[Attacco perforante](../abilita/attacco-perforante.md) 2<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Tetsucabra: Pelle](../oggetti/tetsucabra-pelle.md) ×450<br>[Tetsucabra: Zanna](../oggetti/tetsucabra-zanna.md) ×270<br>[Tetsucabra: Gemma](../oggetti/tetsucabra-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.930 |
 | **Totale** | **3.365** | **9** |  |  |  |
 
 </div>
@@ -93,6 +93,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
+| 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
 | 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |

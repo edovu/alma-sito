@@ -36,49 +36,41 @@
 | [Set Seltas](../armature/set-seltas.md) | C | Elmo (1 → 2) |
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Cinta (1) |
 | [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Elmo (1 → 3) |
-| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Stivali (1 → 2) |
-| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Elmo (1 → 2) |
-| [Set Gammoth](../armature/set-gammoth.md) | B | Torso (1 → 2) |
-| [Set Astalos](../armature/set-astalos.md) | B | Stivali (1 → 2) |
+| [Set Tigrex](../armature/set-tigrex.md) | C | Stivali (1 → 3) |
+| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Stivali (1) |
+| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Elmo (1) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Torso (1) |
+| [Set Astalos](../armature/set-astalos.md) | B | Stivali (1) |
 | [Set Mizutsune](../armature/set-mizutsune.md) | B | Elmo (1 → 3) |
-| [Set Diablos](../armature/set-diablos.md) | B | Elmo (2) |
 | [Set Zinogre](../armature/set-zinogre.md) | B | Stivali (2 → 3) |
-| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Elmo (1 → 3) |
-| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Guanti (1 → 2) |
+| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Stivali (2 → 3) |
 | [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Stivali (2) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Cinta (1 → 2) |
 | [Set Diablos nera](../armature/set-diablos-nera.md) | A | Stivali (1 → 3) |
-| [Set Rajang](../armature/set-rajang.md) | A | Cinta (2) |
-| [Set Valstrax](../armature/set-valstrax.md) | A | Elmo (2) |
-| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Elmo (1 → 2) |
-| [Set Uragaan](../armature/set-uragaan.md) | A | Stivali (1 → 3) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Elmo (1 → 3) |
 | [Set Amatsu](../armature/set-amatsu.md) | A | Guanti (3) |
 | [Set Akantor](../armature/set-akantor.md) | A | Stivali (2 → 3) |
-| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Elmo (2) |
-| [Set Alatreon](../armature/set-alatreon.md) | S | Cinta (2) |
-| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Guanti (1 → 3) |
 | [Set Nakarkos](../armature/set-nakarkos.md) | S | Torso (1 → 3) |
-| [Set Fatalis](../armature/set-fatalis.md) | S | Guanti (2) |
-| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Stivali (2) |
-| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Guanti (1 → 3) |
+| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Stivali (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma fusa Scherma 2 | 2 | 1 |  | 0 |
-| Gemma fusa Scherma 2 · Stamina su 1 | 2 | 1 |  | 0 |
-| Gemma fusa Scherma 2 · Evasione assoluta 2 | 2 | 1 |  | 0 |
-| Gemma fusa Scherma 3 · Evasione 2 | 3 | 1 |  | 0 |
-| Gemma fusa Scherma 3 · Instancabile 2 | 3 | 1 |  | 0 |
-| Gemma fusa Scherma 3 · Colpo doppio 2 | 3 | 1 |  | 0 |
-| Gemma fusa Scherma 3 · Oscurità 2 | 3 | 1 |  | 0 |
-| Gemma fusa Scherma 3 · Tenacia 1 | 3 | 1 |  | 0 |
-| Gemma fusa Scherma 3 · Conversione critica 1 | 3 | 1 |  | 0 |
-| Gemma fusa Scherma 3 · Colpo fortunato 1 | 3 | 1 |  | 0 |
-| Gemma fusa Scherma 3 · Lampo 1 | 3 | 1 |  | 0 |
-| Gemma fusa Scherma 3 · Punto debole 1 | 3 | 1 |  | 0 |
-| Gemma fusa Scherma 3 · Attacco paralisi 1 | 3 | 1 |  | 0 |
+| Gemma Schinieri Giadrome | 2 | 1 |  | 0 |
+| Gemma Bracciali Bulldrome | 2 | 1 |  | 0 |
+| Gemma Elmo Seltas | 2 | 1 |  | 0 |
+| Gemma Spira Giaprey | 3 | 1 |  | 0 |
+| Gemma Spira Ceanataur | 3 | 1 |  | 0 |
+| Gemma Elmo Shogun Ceanataur | 3 | 1 |  | 0 |
+| Gemma Schinieri Tigrex | 3 | 1 |  | 0 |
+| Gemma Elmo Mizutsune | 3 | 1 |  | 0 |
+| Gemma Schinieri Zinogre | 3 | 1 |  | 0 |
+| Gemma Schinieri Rathalos azzurro | 3 | 1 |  | 0 |
+| Gemma Schinieri Diablos nera | 3 | 1 |  | 0 |
+| Gemma Bracciali Amatsu | 3 | 1 |  | 0 |
+| Gemma Schinieri Akantor | 3 | 1 |  | 0 |
+| Gemma Cotta Nakarkos | 3 | 1 |  | 0 |
 | Gemma Scherma I | 1 | 120 | Gioiello akito ×3<br>Yian Kut-Ku blu: Scaglia ×28 | 55.900 |
 | Gemma Scherma II | 2 | 250 | Gioiello scorrisangue ×8<br>Seregios: Scaglia ×60<br>Diablos nera: Corno ×17 | 833.600 |
 | Gemma Scherma III | 3 | 350 | Gioiello lapislazuli ×10<br>Seregios: Gemma ×242<br>Diablos nera: Gemma ×95 | 3.500.000 |

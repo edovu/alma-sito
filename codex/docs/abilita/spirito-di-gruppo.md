@@ -37,6 +37,8 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma Bracciali Giadrome | 2 | 1 |  | 0 |
+| Gemma Cotta Seltas Regina | 2 | 1 |  | 0 |
 | Gemma Spirito di gruppo I | 1 | 120 | Gioiello akito ×3<br>Rajang: Artiglio ×34 | 55.900 |
 | Gemma Spirito di gruppo II | 2 | 250 | Gioiello scorrisangue ×8<br>Rajang: Pelliccia ×72<br>Rajang: Gemma ×20 | 833.600 |
 | Gemma Spirito di gruppo III | 3 | 350 | Gioiello lapislazuli ×10<br>Rajang: Gemma ×242<br>Seregios: Gemma ×95 | 3.500.000 |

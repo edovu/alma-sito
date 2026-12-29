@@ -37,8 +37,8 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma fusa Economo 3 | 3 | 1 |  | 0 |
-| Gemma fusa Economo 3 · Ricerca dello status 1 | 3 | 1 |  | 0 |
+| Gemma Elmo Gypceros | 3 | 1 |  | 0 |
+| Gemma Cotta Congalala smeraldo | 3 | 1 |  | 0 |
 | Gemma Economo I | 1 | 120 | Gioiello akito ×3<br>Yama Tsukami: Tentacolo ×34 | 55.900 |
 | Gemma Economo II | 2 | 250 | Gioiello scorrisangue ×8<br>Yama Tsukami: Radice ×72<br>Yama Tsukami: Gemma ×20 | 833.600 |
 | Gemma Economo III | 3 | 350 | Gioiello lapislazuli ×10<br>Yama Tsukami: Gemma ×242<br>Lao-Shan Lung: Gemma ×95 | 3.500.000 |

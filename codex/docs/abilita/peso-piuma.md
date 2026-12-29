@@ -29,7 +29,7 @@
 |---|---|---|
 | [Set Velociprey](../armature/set-velociprey.md) | D | Guanti (1) |
 | [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Elmo (1) |
-| [Set Plesioth](../armature/set-plesioth.md) | C | Torso (1) |
+| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Elmo (1) |
 
 ### Gemme
 

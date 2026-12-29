@@ -27,14 +27,21 @@ La scelta del materiale dei mostri è Lucky (tende verso il raro).
 |---|---|---|
 | [Set Fortuna](../armature/set-fortuna.md) | D | Elmo (1) |
 | [Set Seltas](../armature/set-seltas.md) | C | Guanti (1) |
-| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Guanti (1), Cinta (1) |
-| [Set Qurupeco](../armature/set-qurupeco.md) | C | Stivali (1) |
+| [Set Avidità](../armature/set-avidita.md) | C | Guanti (1) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Guanti (1) |
+| [Set Tigrex](../armature/set-tigrex.md) | C | Stivali (1) |
+| [Set Malfestio](../armature/set-malfestio.md) | C | Elmo (1) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Torso (1) |
+| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Stivali (1) |
+| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Guanti (1) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Guanti (1) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma fusa Benedizione 1 | 1 | 1 |  | 0 |
+| Gemma Elmo Fortuna | 1 | 1 |  | 0 |
+| Gemma Bracciali Avidità | 1 | 1 |  | 0 |
 | Gemma Benedizione I | 1 | 120 | Gioiello akito ×3<br>Kirin: Criniera ×28 | 55.900 |
 
 ### Abilità combinate

@@ -36,6 +36,7 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma Elmo Gammoth | 2 | 1 |  | 0 |
 | Gemma Sopravvivenza I | 1 | 120 | Gioiello akito ×3<br>Ukanlos: Scaglia ×28 | 42.600 |
 | Gemma Sopravvivenza II | 2 | 250 | Gioiello lucedisol ×8<br>Ukanlos: Zanna ×60<br>Kushala Daora ruggine: Piastra ×17 | 385.500 |
 

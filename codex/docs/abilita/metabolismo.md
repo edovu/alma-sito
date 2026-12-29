@@ -37,8 +37,8 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma fusa Metabolismo 2 · Ripresa 1 | 2 | 1 |  | 0 |
-| Gemma fusa Metabolismo 3 · Stamina su 2 | 3 | 1 |  | 0 |
+| Gemma Bracciali Khezu | 2 | 1 |  | 0 |
+| Gemma Spira Deviljho | 3 | 1 |  | 0 |
 | Gemma Metabolismo I | 1 | 120 | Gioiello akito ×3<br>Deviljho: Scaglia ×34 | 55.900 |
 | Gemma Metabolismo II | 2 | 250 | Gioiello scorrisangue ×8<br>Deviljho: Zanna ×72<br>Deviljho: Gemma ×20 | 833.600 |
 | Gemma Metabolismo III | 3 | 350 | Gioiello lapislazuli ×10<br>Deviljho: Gemma ×242<br>Akantor: Gemma ×95 | 3.500.000 |

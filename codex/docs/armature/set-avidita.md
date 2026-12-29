@@ -18,7 +18,7 @@ Armatura di **rango C**, 5 pezzi. Essenza: [Avidità](../abilita/avidita.md).
 |---|---|---|---|---|---|
 | Elmo Avidità | 37 | — | [Recupero](../abilita/recupero.md) 1 | [Dosbiscus](../oggetti/dosbiscus.md) ×12<br>[Granzucca](../oggetti/granzucca.md) ×12 | 1.210 |
 | Cotta Avidità | 37 | — | [Instancabile](../abilita/instancabile.md) 1 | [Dosbiscus](../oggetti/dosbiscus.md) ×12<br>[Granzucca](../oggetti/granzucca.md) ×12 | 1.210 |
-| Bracciali Avidità | 37 | — | [Difesa su](../abilita/difesa-su.md) 1 | [Dosbiscus](../oggetti/dosbiscus.md) ×12<br>[Granzucca](../oggetti/granzucca.md) ×12 | 1.210 |
+| Bracciali Avidità | 37 | — | [Benedizione](../abilita/benedizione.md) 1 | [Dosbiscus](../oggetti/dosbiscus.md) ×12<br>[Granzucca](../oggetti/granzucca.md) ×12 | 1.210 |
 | Spira Avidità | 37 | — | [Vita su](../abilita/vita-su.md) 1 | [Dosbiscus](../oggetti/dosbiscus.md) ×12<br>[Granzucca](../oggetti/granzucca.md) ×12 | 1.210 |
 | Schinieri Avidità | 37 | — | [Guardia](../abilita/guardia.md) 1 | [Dosbiscus](../oggetti/dosbiscus.md) ×12<br>[Granzucca](../oggetti/granzucca.md) ×12 | 1.210 |
 | **Totale** | **185** | **0** |  |  |  |
@@ -33,7 +33,7 @@ Armatura di **rango C**, 5 pezzi. Essenza: [Avidità](../abilita/avidita.md).
 |---|---|---|---|---|---|
 | Elmo Avidità | 245 | 2 | [Recupero](../abilita/recupero.md) 1 | [Grancorno](../oggetti/grancorno.md) ×18<br>[Mosca corno](../oggetti/mosca-corno.md) ×18 | 18.540 |
 | Cotta Avidità | 245 | 2 | [Instancabile](../abilita/instancabile.md) 1 | [Grancorno](../oggetti/grancorno.md) ×18<br>[Mosca corno](../oggetti/mosca-corno.md) ×18 | 18.540 |
-| Bracciali Avidità | 245 | — | [Difesa su](../abilita/difesa-su.md) 1 | [Grancorno](../oggetti/grancorno.md) ×18<br>[Mosca corno](../oggetti/mosca-corno.md) ×18 | 18.540 |
+| Bracciali Avidità | 245 | — | [Benedizione](../abilita/benedizione.md) 1 | [Grancorno](../oggetti/grancorno.md) ×18<br>[Mosca corno](../oggetti/mosca-corno.md) ×18 | 18.540 |
 | Spira Avidità | 245 | — | [Vita su](../abilita/vita-su.md) 1 | [Grancorno](../oggetti/grancorno.md) ×18<br>[Mosca corno](../oggetti/mosca-corno.md) ×18 | 18.540 |
 | Schinieri Avidità | 245 | — | [Guardia](../abilita/guardia.md) 1 | [Grancorno](../oggetti/grancorno.md) ×18<br>[Mosca corno](../oggetti/mosca-corno.md) ×18 | 18.540 |
 | **Totale** | **1.225** | **2** |  |  |  |
@@ -48,7 +48,7 @@ Armatura di **rango C**, 5 pezzi. Essenza: [Avidità](../abilita/avidita.md).
 |---|---|---|---|---|---|
 | Elmo Avidità | 389 | 2 | [Recupero](../abilita/recupero.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×49<br>[Insetto drago](../oggetti/insetto-drago.md) ×49 | 58.210 |
 | Cotta Avidità | 389 | 2 | [Instancabile](../abilita/instancabile.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×49<br>[Insetto drago](../oggetti/insetto-drago.md) ×49 | 58.210 |
-| Bracciali Avidità | 389 | 2 | [Fortezza](../abilita/fortezza.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×49<br>[Insetto drago](../oggetti/insetto-drago.md) ×49 | 58.210 |
+| Bracciali Avidità | 389 | 2 | [Benedizione](../abilita/benedizione.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×49<br>[Insetto drago](../oggetti/insetto-drago.md) ×49 | 58.210 |
 | Spira Avidità | 389 | — | [Vita su](../abilita/vita-su.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×49<br>[Insetto drago](../oggetti/insetto-drago.md) ×49 | 58.210 |
 | Schinieri Avidità | 389 | 2 | [Guardia](../abilita/guardia.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×49<br>[Insetto drago](../oggetti/insetto-drago.md) ×49 | 58.210 |
 | **Totale** | **1.945** | **4** |  |  |  |
@@ -63,7 +63,7 @@ Armatura di **rango C**, 5 pezzi. Essenza: [Avidità](../abilita/avidita.md).
 |---|---|---|---|---|---|
 | Elmo Avidità | 518 | 3 | [Recupero](../abilita/recupero.md) 2 | [Erba lunare](../oggetti/erba-lunare.md) ×93<br>[Fungo dorato](../oggetti/fungo-dorato.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 97.460 |
 | Cotta Avidità | 518 | 3-2 | [Instancabile](../abilita/instancabile.md) 2 | [Erba lunare](../oggetti/erba-lunare.md) ×93<br>[Fungo dorato](../oggetti/fungo-dorato.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 97.460 |
-| Bracciali Avidità | 518 | 3 | [Difesa su](../abilita/difesa-su.md) 1 | [Erba lunare](../oggetti/erba-lunare.md) ×93<br>[Fungo dorato](../oggetti/fungo-dorato.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 97.460 |
+| Bracciali Avidità | 518 | 3 | [Benedizione](../abilita/benedizione.md) 1 | [Erba lunare](../oggetti/erba-lunare.md) ×93<br>[Fungo dorato](../oggetti/fungo-dorato.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 97.460 |
 | Spira Avidità | 518 | 3 | [Vita su](../abilita/vita-su.md) 1 | [Erba lunare](../oggetti/erba-lunare.md) ×93<br>[Fungo dorato](../oggetti/fungo-dorato.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 97.460 |
 | Schinieri Avidità | 518 | 3 | [Guardia](../abilita/guardia.md) 1 | [Erba lunare](../oggetti/erba-lunare.md) ×93<br>[Fungo dorato](../oggetti/fungo-dorato.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 97.460 |
 | **Totale** | **2.590** | **6** |  |  |  |
@@ -78,7 +78,7 @@ Armatura di **rango C**, 5 pezzi. Essenza: [Avidità](../abilita/avidita.md).
 |---|---|---|---|---|---|
 | Elmo Avidità | 673 | 3-3 | [Recupero](../abilita/recupero.md) 2 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
 | Cotta Avidità | 673 | 3-3 | [Instancabile](../abilita/instancabile.md) 2 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
-| Bracciali Avidità | 673 | 3-3 | [Difesa su](../abilita/difesa-su.md) 1 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
+| Bracciali Avidità | 673 | 3-3 | [Benedizione](../abilita/benedizione.md) 1 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
 | Spira Avidità | 673 | 3 | [Vita su](../abilita/vita-su.md) 1 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
 | Schinieri Avidità | 673 | 3 | [Guardia](../abilita/guardia.md) 1 | [Foglia di cristallo](../oggetti/foglia-di-cristallo.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 214.410 |
 | **Totale** | **3.365** | **8** |  |  |  |
@@ -97,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
+| 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
 | 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |

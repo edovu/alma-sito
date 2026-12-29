@@ -38,17 +38,15 @@
 | [Set Cephalos](../armature/set-cephalos.md) | D | Elmo (1 → 3) |
 | [Set Bulldrome](../armature/set-bulldrome.md) | D | Cinta (1 → 2) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Torso (1 → 2) |
-| [Set Congalala](../armature/set-congalala.md) | C | Guanti (1) |
-| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Stivali (1 → 2) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Stivali (1) |
 | [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Stivali (1 → 3) |
 | [Set Gobul](../armature/set-gobul.md) | C | Guanti (1 → 3) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Torso (1 → 3) |
 | [Set Malfestio](../armature/set-malfestio.md) | C | Guanti (1 → 3) |
-| [Set Lavasioth](../armature/set-lavasioth.md) | C | Elmo (1 → 2) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Elmo (1) |
 | [Set Rathalos](../armature/set-rathalos.md) | C | Elmo (1 → 3) |
-| [Set Agnaktor](../armature/set-agnaktor.md) | B | Cinta (1 → 2) |
+| [Set Agnaktor](../armature/set-agnaktor.md) | B | Cinta (1 → 3) |
 | [Set Teostra](../armature/set-teostra.md) | B | Stivali (1 → 2) |
-| [Set Glavenus](../armature/set-glavenus.md) | B | Guanti (1 → 2) |
 | [Set Diablos](../armature/set-diablos.md) | B | Torso (1 → 3) |
 | [Set Najarala](../armature/set-najarala.md) | B | Cinta (1 → 3) |
 | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Guanti (1 → 3) |
@@ -63,28 +61,28 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma fusa Lupo solitario 2 · Evasione assoluta 2 | 2 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 2 · Guardia 1 | 2 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 2 | 2 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 2 · Evasione 2 | 2 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 2 · Opportunista 2 | 2 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 2 · Anormalità 2 | 2 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 2 · Lampo 2 | 2 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 3 | 3 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 3 · Pacifico 1 · Tenacia 1 | 3 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 3 · Colpo fortunato 1 | 3 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 3 · Scherma 2 | 3 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 3 · Incessante 2 | 3 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 3 · Spartito d'attacco 1 | 3 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 3 · Stamina su 2 | 3 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 3 · Recupero 2 | 3 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 3 · Lampo 2 | 3 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 3 · Evasione assoluta 1 | 3 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 3 · Furia 1 | 3 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 3 · Pazienza 1 | 3 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 3 · Tenacia 1 | 3 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 3 · Indebolito 2 | 3 | 1 |  | 0 |
-| Gemma fusa Lupo solitario 3 · Scherma 2 · Versatile 1 | 3 | 1 |  | 0 |
+| Gemma Spira Bulldrome | 2 | 1 |  | 0 |
+| Gemma Cotta Cephadrome | 2 | 1 |  | 0 |
+| Gemma Bracciali Hornetaur | 2 | 1 |  | 0 |
+| Gemma Bracciali Giaprey | 3 | 1 |  | 0 |
+| Gemma Spira Velociprey | 3 | 1 |  | 0 |
+| Gemma Elmo Cephalos | 3 | 1 |  | 0 |
+| Gemma Schinieri Kushala Daora | 3 | 1 |  | 0 |
+| Gemma Bracciali Gobul | 3 | 1 |  | 0 |
+| Gemma Cotta Tigrex | 3 | 1 |  | 0 |
+| Gemma Bracciali Malfestio | 3 | 1 |  | 0 |
+| Gemma Elmo Rathalos | 3 | 1 |  | 0 |
+| Gemma Spira Agnaktor | 3 | 1 |  | 0 |
+| Gemma Cotta Diablos | 3 | 1 |  | 0 |
+| Gemma Spira Najarala | 3 | 1 |  | 0 |
+| Gemma Bracciali Rathalos azzurro | 3 | 1 |  | 0 |
+| Gemma Schinieri Shogun Ceanataur terra | 3 | 1 |  | 0 |
+| Gemma Elmo Valstrax | 3 | 1 |  | 0 |
+| Gemma Cotta Amatsu | 3 | 1 |  | 0 |
+| Gemma Spira Rajang furioso | 3 | 1 |  | 0 |
+| Gemma Bracciali Alatreon | 3 | 1 |  | 0 |
+| Gemma Elmo Fatalis | 3 | 1 |  | 0 |
+| Gemma Elmo Remobra | 3 | 1 |  | 0 |
 | Gemma Lupo solitario I | 1 | 60 | Gioiello suiko ×3<br>Iodrome: Pelle ×17 | 20.200 |
 | Gemma Lupo solitario II | 2 | 200 | Gioiello scorrisangue ×8<br>Valstrax: Scaglia ×60<br>Monoblos bianco: Corno ×17 | 833.600 |
 | Gemma Lupo solitario III | 3 | 300 | Gioiello lapislazuli ×10<br>Valstrax: Gemma ×242<br>Monoblos bianco: Gemma ×95 | 2.500.000 |

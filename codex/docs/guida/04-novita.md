@@ -2,20 +2,7 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
-## Versione 0.14.3
-
-### Set Raviente
-
-- Ogni pezzo ha **una sola** abilità del set (prima le aveva tutte): **Elmo** Evasione assoluta, **Cotta** Pacifico (al posto di Amicizia), **Bracciali** Instancabile, **Spira** Maledizione, **Schinieri** Maestria. Col set completo hai **1 punto** di ognuna
-- Ogni pezzo ha **3 slot di livello 3** (prima 2 slot, di livello 3 e 2)
-
-### Essenza del Raviente
-
-- Solo con tutti e 5 i pezzi del set, nessuna gemma
-- Danno base **+500** (era +100)
-- Difesa **−1000** (era +200); la difesa non scende mai sotto 0
-- Critico **+0,2**, come prima; **niente più affinità** (era +50%)
-- **3 essenze attive in più** (erano 2) e **3 abilità attive in meno** (erano 4)
+## Versione 0.14.1 (parte 4)
 
 ### Armi
 
@@ -25,7 +12,40 @@ Le note delle ultime versioni del bot, dalla più recente.
 - **Gelo III**: chiede i materiali del **Barioth** (Zanna e Pelliccia, stesse quantità) invece di quelli dell'Akantor
 - **Gelo IV**: chiede i materiali del **Gammoth** (Zanna e Pelliccia, stesse quantità) invece di quelli della Lunastra
 
-## Versione 0.14.2
+### Dietro le quinte
+
+- Le pulizie dei canali (caccia, alma-village, dungeon) usano un elenco solo dei messaggi da tenere
+- Liste d'attesa di **Dungeon** e **Road** e conferme (`/aggiorna`, lista di creazione della Forgia) rifatte su una base comune: per i giocatori non cambia niente
+
+## Versione 0.14.1 (parte 3)
+
+### Armature
+
+- Nessun pezzo ha più un'abilità **combinata** insieme a un'abilità che la combinata dà già (es. **Schinieri Seregios**: Anormalità + Medicina). Al posto della base c'è un'altra abilità (Schinieri Seregios: **Incessante**)
+- Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto)
+- Salendo di grado un pezzo **non perde più** un'abilità che aveva al grado prima (o la tiene dentro una combinata). **Attacco su** non passa più per **Attacco forte** prima di Furia
+- **Abilità ridistribuite** su circa 130 pezzi: prima Furia era su 48 pezzi T5 e altre su 4, ora sono **molto più equilibrate**. Meno Furia, Fortezza, Lampo e Anormalità, più **Evasione assoluta, Oscurità, Allenato** e abilità poco usate. Ogni set ha di nuovo al massimo **3 abilità comuni**. Essenze invariate
+- **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno**
+
+### Gemme fuse
+
+- Sciogliendo un pezzo T5 ottieni la gemma **col nome del pezzo**: **Elmo Fatalis cremisi V** → **Gemma Elmo Fatalis cremisi**, con le abilità del pezzo
+- Le gemme fuse che hai già restano tue e funzionano come prima, ma non si ottengono più
+
+## Versione 0.14.1 (parte 2)
+
+### Set Raviente
+
+- Ogni pezzo ha **una sola** abilità del set (prima le aveva tutte): **Elmo** Evasione assoluta, **Cotta** Pacifico (al posto di Amicizia), **Bracciali** Instancabile, **Spira** Maledizione, **Schinieri** Maestria. Col set completo hai **1 punto** di ognuna
+- Ogni pezzo ha **3 slot di livello 3** (prima 2 slot, di livello 3 e 2)
+
+### Essenza del Raviente
+
+- Solo con tutti e 5 i pezzi del set, nessuna gemma
+- Danno base **+20 per ogni tuo livello** (livello 100: **+2.000**, livello 500: **+10.000**), prima +100 fisso
+- Difesa **−1000** (era +200); la difesa non scende mai sotto 0
+- Critico **+0,2**, come prima; **niente più affinità** (era +50%)
+- **3 essenze attive in più** (erano 2) e **3 abilità attive in meno** (erano 4)
 
 ### Comandi
 
@@ -34,11 +54,6 @@ Le note delle ultime versioni del bot, dalla più recente.
 - **Talismano**: `/equip` → **Armatura**
 - **Gemme**: `/equip` ha la scelta nuova **Gemme**, per incastonare o togliere le gemme da arma, armatura e talismano (c'è anche **Togli tutte le gemme**)
 - **/gemme** resta: l'elenco delle gemme che hai nell'inventario
-
-### Dietro le quinte
-
-- Le pulizie dei canali (caccia, alma-village, dungeon) usano un elenco solo dei messaggi da tenere
-- Liste d'attesa di **Dungeon** e **Road** e conferme (`/aggiorna`, lista di creazione della Forgia) rifatte su una base comune: per i giocatori non cambia niente
 
 ## Versione 0.14.1
 

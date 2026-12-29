@@ -26,17 +26,22 @@ Negli ultimi 10 minuti della caccia l'attacco sale da ×1 a ×2.
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Remobra](../armature/set-remobra.md) | D | Guanti (1) |
+| [Set Velocidrome](../armature/set-velocidrome.md) | D | Elmo (1) |
+| [Set Congalala](../armature/set-congalala.md) | C | Guanti (1) |
+| [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Stivali (1) |
 | [Set Gobul](../armature/set-gobul.md) | C | Guanti (1) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Guanti (1) |
+| [Set Zinogre](../armature/set-zinogre.md) | B | Torso (1) |
 | [Set Najarala](../armature/set-najarala.md) | B | Guanti (1) |
 | [Set Valstrax](../armature/set-valstrax.md) | A | Cinta (1) |
 | [Set Amatsu](../armature/set-amatsu.md) | A | Elmo (1) |
+| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Elmo (1) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma fusa Pazienza 1 · Guardia 1 | 1 | 1 |  | 0 |
+| Gemma Bracciali Remobra | 1 | 1 |  | 0 |
 | Gemma Pazienza I | 1 | 60 | Gioiello suiko ×3<br>Tetsucabra: Pelle ×17 | 20.200 |
 
 ### Gemme Maestro e Dio

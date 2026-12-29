@@ -72,7 +72,7 @@ Armatura di **rango D**, con i materiali del [Velocidrome](../mostri/017-velocid
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Velocidrome | 671 | 3-2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Indebolito](../abilita/indebolito.md) 1<br>[Versatile](../abilita/versatile.md) 1 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×450<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×270<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×60<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×360<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 211.090 |
+| Elmo Velocidrome | 671 | 3-2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Pazienza](../abilita/pazienza.md) 1<br>[Versatile](../abilita/versatile.md) 1 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×450<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×270<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×60<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×360<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 211.090 |
 | Cotta Velocidrome | 671 | 3-3 | [Amicizia](../abilita/amicizia.md) 2 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×450<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×270<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×60<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×360<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 211.090 |
 | Bracciali Velocidrome | 671 | 3-3 | [Lampo](../abilita/lampo.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×450<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×270<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×60<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×360<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 211.090 |
 | Spira Velocidrome | 671 | 3 | [Attacco su](../abilita/attacco-su.md) 3 | [Velocidrome: Pelle](../oggetti/velocidrome-pelle.md) ×450<br>[Velocidrome: Scaglia](../oggetti/velocidrome-scaglia.md) ×270<br>[Velocidrome: Gemma](../oggetti/velocidrome-gemma.md) ×60<br>[Velociprey: Scaglia](../oggetti/velociprey-scaglia.md) ×360<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 211.090 |
@@ -93,6 +93,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
+| 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
 | 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |

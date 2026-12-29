@@ -20,7 +20,7 @@ Armatura di **rango B**, con i materiali del [Barioth](../mostri/060-barioth.md)
 | Cotta Barioth | 65 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×10 | 3.050 |
 | Bracciali Barioth | 65 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×10 | 3.050 |
 | Spira Barioth | 65 | — | [Stamina su](../abilita/stamina-su.md) 1 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×10 | 3.050 |
-| Schinieri Barioth | 65 | — | [Occhio critico](../abilita/occhio-critico.md) 1 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×10 | 3.050 |
+| Schinieri Barioth | 65 | — | [Incessante](../abilita/incessante.md) 1 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×10 | 3.050 |
 | **Totale** | **325** | **3** |  |  |  |
 
 </div>
@@ -35,7 +35,7 @@ Armatura di **rango B**, con i materiali del [Barioth](../mostri/060-barioth.md)
 | Cotta Barioth | 270 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×18<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×4 | 21.880 |
 | Bracciali Barioth | 270 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×18<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×4 | 21.880 |
 | Spira Barioth | 270 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×18<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×4 | 21.880 |
-| Schinieri Barioth | 270 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×18<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×4 | 21.880 |
+| Schinieri Barioth | 270 | 2 | [Incessante](../abilita/incessante.md) 2 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×18<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×4 | 21.880 |
 | **Totale** | **1.350** | **5** |  |  |  |
 
 </div>
@@ -50,7 +50,7 @@ Armatura di **rango B**, con i materiali del [Barioth](../mostri/060-barioth.md)
 | Cotta Barioth | 407 | 2-1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×49<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.750 |
 | Bracciali Barioth | 407 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×49<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.750 |
 | Spira Barioth | 407 | 2 | [Stamina su](../abilita/stamina-su.md) 2 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×49<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.750 |
-| Schinieri Barioth | 407 | 2 | [Lampo](../abilita/lampo.md) 1 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×49<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.750 |
+| Schinieri Barioth | 407 | 2 | [Kickboxer](../abilita/kickboxer.md) 1 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×49<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 63.750 |
 | **Totale** | **2.035** | **7** |  |  |  |
 
 </div>
@@ -65,7 +65,7 @@ Armatura di **rango B**, con i materiali del [Barioth](../mostri/060-barioth.md)
 | Cotta Barioth | 530 | 3-1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×93<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×48<br>[Barioth: Gemma](../oggetti/barioth-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 103.770 |
 | Bracciali Barioth | 530 | 3-1 | [Lampo](../abilita/lampo.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×93<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×48<br>[Barioth: Gemma](../oggetti/barioth-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 103.770 |
 | Spira Barioth | 530 | 3 | [Stamina su](../abilita/stamina-su.md) 2 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×93<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×48<br>[Barioth: Gemma](../oggetti/barioth-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 103.770 |
-| Schinieri Barioth | 530 | 3-2 | [Lampo](../abilita/lampo.md) 1 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×93<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×48<br>[Barioth: Gemma](../oggetti/barioth-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 103.770 |
+| Schinieri Barioth | 530 | 3-2 | [Kickboxer](../abilita/kickboxer.md) 1 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×93<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×48<br>[Barioth: Gemma](../oggetti/barioth-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 103.770 |
 | **Totale** | **2.650** | **9** |  |  |  |
 
 </div>
@@ -78,9 +78,9 @@ Armatura di **rango B**, con i materiali del [Barioth](../mostri/060-barioth.md)
 |---|---|---|---|---|---|
 | Elmo Barioth | 678 | 3-3 | [Giocoliere](../abilita/giocoliere.md) 1<br>[Oscurità](../abilita/oscurita.md) 2 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×450<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×270<br>[Barioth: Gemma](../oggetti/barioth-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.130 |
 | Cotta Barioth | 678 | 3-3-1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×450<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×270<br>[Barioth: Gemma](../oggetti/barioth-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.130 |
-| Bracciali Barioth | 678 | 3-2 | [Lampo](../abilita/lampo.md) 2<br>[Instancabile](../abilita/instancabile.md) 2 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×450<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×270<br>[Barioth: Gemma](../oggetti/barioth-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.130 |
-| Spira Barioth | 678 | 3-2 | [Furia](../abilita/furia.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×450<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×270<br>[Barioth: Gemma](../oggetti/barioth-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.130 |
-| Schinieri Barioth | 678 | 3-2 | [Lampo](../abilita/lampo.md) 2<br>[Punto debole](../abilita/punto-debole.md) 2 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×450<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×270<br>[Barioth: Gemma](../oggetti/barioth-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.130 |
+| Bracciali Barioth | 678 | 3-2 | [Lampo](../abilita/lampo.md) 2<br>[Instancabile](../abilita/instancabile.md) 1 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×450<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×270<br>[Barioth: Gemma](../oggetti/barioth-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.130 |
+| Spira Barioth | 678 | 3-2 | [Allenato](../abilita/allenato.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×450<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×270<br>[Barioth: Gemma](../oggetti/barioth-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.130 |
+| Schinieri Barioth | 678 | 3-2 | [Kickboxer](../abilita/kickboxer.md) 2<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | [Barioth: Pelliccia](../oggetti/barioth-pelliccia.md) ×450<br>[Barioth: Zanna](../oggetti/barioth-zanna.md) ×270<br>[Barioth: Gemma](../oggetti/barioth-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.130 |
 | **Totale** | **3.390** | **11** |  |  |  |
 
 </div>
@@ -97,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
+| 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
 | 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |

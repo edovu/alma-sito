@@ -29,22 +29,29 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Torso (1) |
-| [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Torso (2) |
+| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Guanti (2) |
 | [Set Basarios](../armature/set-basarios.md) | C | Torso (2) |
 | [Set Lavasioth](../armature/set-lavasioth.md) | C | Cinta (1 → 2) |
 | [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Guanti (1 → 2) |
-| [Set Mizutsune](../armature/set-mizutsune.md) | B | Guanti (1 → 2) |
+| [Set Nargacuga](../armature/set-nargacuga.md) | B | Stivali (1 → 2) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Elmo (1 → 2) |
+| [Set Mizutsune](../armature/set-mizutsune.md) | B | Guanti (1) |
 | [Set Chameleos](../armature/set-chameleos.md) | B | Cinta (2) |
-| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Guanti (1 → 2) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Guanti (1) |
+| [Set Rajang](../armature/set-rajang.md) | A | Torso (1 → 2) |
+| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Torso (1 → 2) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Cinta (1) |
+| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Guanti (1 → 2) |
+| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Cinta (1) |
+| [Set Nakarkos](../armature/set-nakarkos.md) | S | Guanti (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma fusa Evasione potente 2 · Evasione assoluta 2 | 2 | 1 |  | 0 |
-| Gemma fusa Evasione potente 2 · Attacco furtivo 2 | 2 | 1 |  | 0 |
-| Gemma fusa Evasione potente 2 · Sopravvivenza 2 | 2 | 1 |  | 0 |
-| Gemma fusa Evasione potente 2 · Dinamitardo 2 | 2 | 1 |  | 0 |
+| Gemma Spira Lavasioth | 2 | 1 |  | 0 |
+| Gemma Schinieri Nargacuga | 2 | 1 |  | 0 |
+| Gemma Spira Chameleos | 2 | 1 |  | 0 |
 | Gemma Evasione potente I | 1 | 60 | Gioiello suiko ×3<br>Yian Kut-Ku: Scaglia ×17 | 20.200 |
 | Gemma Evasione potente II | 2 | 200 | Gioiello scorrisangue ×8<br>Nargacuga: Pelle ×60<br>Agnaktor: Corazza ×17 | 833.600 |
 

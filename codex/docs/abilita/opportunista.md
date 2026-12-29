@@ -38,7 +38,7 @@
 | [Set Cephalos](../armature/set-cephalos.md) | D | Stivali (1 → 3) |
 | [Set Velocidrome](../armature/set-velocidrome.md) | D | Stivali (1 → 2) |
 | [Set Iodrome](../armature/set-iodrome.md) | D | Torso (1 → 2) |
-| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Elmo (2) |
+| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Elmo (3) |
 | [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Torso (1 → 2) |
 | [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Torso (1 → 2), Cinta (2) |
 | [Set Blangonga](../armature/set-blangonga.md) | C | Elmo (1 → 2) |
@@ -46,45 +46,37 @@
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Stivali (1 → 2) |
 | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Stivali (1 → 2) |
 | [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Guanti (1 → 2) |
-| [Set Rathalos](../armature/set-rathalos.md) | C | Torso (1 → 2) |
 | [Set Glavenus](../armature/set-glavenus.md) | B | Guanti (1 → 2) |
-| [Set Zinogre](../armature/set-zinogre.md) | B | Torso (1 → 2) |
-| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Guanti (2) |
+| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Guanti (3) |
 | [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Cinta (1 → 2) |
 | [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Torso (1 → 3) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Torso (1 → 2) |
 | [Set Diablos nera](../armature/set-diablos-nera.md) | A | Torso (1 → 3), Guanti (1 → 2) |
-| [Set Rajang](../armature/set-rajang.md) | A | Torso (1 → 2) |
+| [Set Rajang](../armature/set-rajang.md) | A | Torso (1) |
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Elmo (1 → 3) |
-| [Set Deviljho](../armature/set-deviljho.md) | A | Guanti (1 → 2) |
+| [Set Deviljho](../armature/set-deviljho.md) | A | Stivali (1 → 3) |
 | [Set Akantor](../armature/set-akantor.md) | A | Elmo (1 → 3) |
-| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Guanti (1 → 2) |
-| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Torso (1 → 2) |
+| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Stivali (1 → 2) |
+| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Guanti (1) |
+| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Elmo (1) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma fusa Opportunista 2 | 2 | 1 |  | 0 |
-| Gemma fusa Opportunista 2 · Difesa su 1 | 2 | 1 |  | 0 |
-| Gemma fusa Opportunista 2 · Anormalità 2 | 2 | 1 |  | 0 |
-| Gemma fusa Opportunista 2 · Tenacia 1 | 2 | 1 |  | 0 |
-| Gemma fusa Opportunista 2 · Incessante 2 | 2 | 1 |  | 0 |
-| Gemma fusa Opportunista 2 · Vita su 2 | 2 | 1 |  | 0 |
-| Gemma fusa Opportunista 2 · Furia 2 | 2 | 1 |  | 0 |
-| Gemma fusa Opportunista 2 · Compensazione 1 | 2 | 1 |  | 0 |
-| Gemma fusa Opportunista 2 · Punto debole 2 | 2 | 1 |  | 0 |
-| Gemma fusa Opportunista 2 · Indebolito 2 | 2 | 1 |  | 0 |
-| Gemma fusa Opportunista 2 · Stamina su 2 | 2 | 1 |  | 0 |
-| Gemma fusa Opportunista 2 · Kickboxer 2 | 2 | 1 |  | 0 |
-| Gemma fusa Opportunista 2 · Scherma 2 | 2 | 1 |  | 0 |
-| Gemma fusa Opportunista 2 · Allenato 2 | 2 | 1 |  | 0 |
-| Gemma fusa Opportunista 3 | 3 | 1 |  | 0 |
-| Gemma fusa Opportunista 3 · Ricerca dello status 1 | 3 | 1 |  | 0 |
-| Gemma fusa Opportunista 3 · Instancabile 2 | 3 | 1 |  | 0 |
-| Gemma fusa Opportunista 3 · Evasione 2 · Pacifico 1 | 3 | 1 |  | 0 |
-| Gemma fusa Opportunista 3 · Scherma 2 | 3 | 1 |  | 0 |
-| Gemma fusa Opportunista 3 · Stamina su 2 | 3 | 1 |  | 0 |
+| Gemma Elmo Giadrome | 2 | 1 |  | 0 |
+| Gemma Cotta Iodrome | 2 | 1 |  | 0 |
+| Gemma Schinieri Yian Garuga | 2 | 1 |  | 0 |
+| Gemma Schinieri Yian Kut-Ku blu | 2 | 1 |  | 0 |
+| Gemma Bracciali Glavenus | 2 | 1 |  | 0 |
+| Gemma Bracciali Bullfango | 3 | 1 |  | 0 |
+| Gemma Elmo Ceanataur | 3 | 1 |  | 0 |
+| Gemma Schinieri Cephalos | 3 | 1 |  | 0 |
+| Gemma Elmo Regina Vespoid | 3 | 1 |  | 0 |
+| Gemma Cotta Blangonga rame | 3 | 1 |  | 0 |
+| Gemma Cotta Diablos nera | 3 | 1 |  | 0 |
+| Gemma Elmo Monoblos bianco | 3 | 1 |  | 0 |
+| Gemma Elmo Akantor | 3 | 1 |  | 0 |
 | Gemma Opportunista I | 1 | 120 | Gioiello akito ×3<br>Rathalos: Scaglia ×28 | 55.900 |
 | Gemma Opportunista II | 2 | 250 | Gioiello scorrisangue ×8<br>Rathalos argentato: Corazza ×60<br>Kushala Daora ruggine: Piastra ×17 | 833.600 |
 | Gemma Opportunista III | 3 | 350 | Gioiello lapislazuli ×10<br>Rathalos argentato: Gemma ×242<br>Kushala Daora ruggine: Gemma ×95 | 3.500.000 |

@@ -76,12 +76,12 @@ Armatura di **rango B**, con i materiali del [Mizutsune](../mostri/058-mizutsune
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Mizutsune | 678 | 3-2 | [Scherma](../abilita/scherma.md) 3<br>[Punto debole](../abilita/punto-debole.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×450<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×270<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 221.620 |
+| Elmo Mizutsune | 678 | 3-2 | [Scherma](../abilita/scherma.md) 3<br>[Incoraggiare](../abilita/incoraggiare.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×450<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×270<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 221.620 |
 | Cotta Mizutsune | 678 | 3-3-1 | [Recupero](../abilita/recupero.md) 3<br>[Difesa su](../abilita/difesa-su.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×450<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×270<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 221.620 |
-| Bracciali Mizutsune | 678 | 3-2 | [Fomentare](../abilita/fomentare.md) 2<br>[Evasione potente](../abilita/evasione-potente.md) 2 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×450<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×270<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 221.620 |
-| Spira Mizutsune | 678 | 3-2 | [Instancabile](../abilita/instancabile.md) 2<br>[Evasione](../abilita/evasione.md) 2<br>[Rifornimento](../abilita/rifornimento.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×450<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×270<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 221.620 |
+| Bracciali Mizutsune | 678 | 3-2 | [Fomentare](../abilita/fomentare.md) 2<br>[Evasione potente](../abilita/evasione-potente.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×450<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×270<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 221.620 |
+| Spira Mizutsune | 678 | 3-2-2 | [Evasione](../abilita/evasione.md) 2<br>[Rifornimento](../abilita/rifornimento.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×450<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×270<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 221.620 |
 | Schinieri Mizutsune | 678 | 3-2 | [Colpo doppio](../abilita/colpo-doppio.md) 3<br>[Spartito d'affinità](../abilita/spartito-d-affinita.md) 1 | [Mizutsune: Pinna](../oggetti/mizutsune-pinna.md) ×450<br>[Mizutsune: Scaglia](../oggetti/mizutsune-scaglia.md) ×270<br>[Mizutsune: Gemma](../oggetti/mizutsune-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 221.620 |
-| **Totale** | **3.390** | **11** |  |  |  |
+| **Totale** | **3.390** | **12** |  |  |  |
 
 </div>
 
@@ -97,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
+| 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
 | 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |

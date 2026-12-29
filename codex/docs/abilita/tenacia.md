@@ -25,20 +25,17 @@ Una volta per caccia, un colpo letale lascia a 1 di vita.
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Bullfango](../armature/set-bullfango.md) | D | Torso (1) |
+| [Set Hermitaur](../armature/set-hermitaur.md) | D | Cinta (1) |
+| [Set Ioprey](../armature/set-ioprey.md) | D | Stivali (1) |
 | [Set Congalala](../armature/set-congalala.md) | C | Stivali (1) |
-| [Set Monoblos](../armature/set-monoblos.md) | C | Cinta (1) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Torso (1) |
 | [Set Basarios](../armature/set-basarios.md) | C | Cinta (1) |
-| [Set Diablos](../armature/set-diablos.md) | B | Torso (1) |
 | [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Torso (1) |
 | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Torso (1) |
-| [Set Rajang](../armature/set-rajang.md) | A | Guanti (1) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Stivali (1) |
 | [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Guanti (1) |
-| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Guanti (1) |
 | [Set Amatsu](../armature/set-amatsu.md) | A | Stivali (1) |
-| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Stivali (1) |
-| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Guanti (1) |
+| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Cinta (1) |
 | [Set Fatalis](../armature/set-fatalis.md) | S | Stivali (1) |
 
 ### Gemme

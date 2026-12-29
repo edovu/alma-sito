@@ -28,54 +28,45 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Giadrome](../armature/set-giadrome.md) | D | Guanti (1 → 2) |
+| [Set Giadrome](../armature/set-giadrome.md) | D | Guanti (1) |
 | [Set Insetto Tuono](../armature/set-insetto-tuono.md) | D | Cinta (1 → 2) |
-| [Set Velocidrome](../armature/set-velocidrome.md) | D | Elmo (1), Stivali (1) |
-| [Set Cephadrome](../armature/set-cephadrome.md) | C | Guanti (2) |
+| [Set Velocidrome](../armature/set-velocidrome.md) | D | Stivali (1) |
 | [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Stivali (1 → 2) |
 | [Set Seltas](../armature/set-seltas.md) | C | Cinta (1 → 2) |
+| [Set Blangonga](../armature/set-blangonga.md) | C | Elmo (2) |
 | [Set Nerscylla](../armature/set-nerscylla.md) | C | Stivali (1 → 2) |
-| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Torso (1 → 2) |
+| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Torso (1) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Stivali (1 → 2) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Torso (2) |
 | [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Elmo (1 → 2) |
-| [Set Rathalos](../armature/set-rathalos.md) | C | Elmo (1 → 2) |
+| [Set Rathalos](../armature/set-rathalos.md) | C | Torso (1 → 2) |
 | [Set Kirin](../armature/set-kirin.md) | C | Elmo (1 → 2) |
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Guanti (1 → 2) |
-| [Set Nargacuga](../armature/set-nargacuga.md) | B | Guanti (2) |
-| [Set Astalos](../armature/set-astalos.md) | B | Elmo (1 → 2) |
+| [Set Nargacuga](../armature/set-nargacuga.md) | B | Guanti (1) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Cinta (1 → 2) |
+| [Set Astalos](../armature/set-astalos.md) | B | Cinta (1 → 2) |
 | [Set Glavenus](../armature/set-glavenus.md) | B | Torso (1 → 2) |
 | [Set Barioth](../armature/set-barioth.md) | B | Elmo (1) |
-| [Set Zinogre](../armature/set-zinogre.md) | B | Elmo (1 → 2) |
-| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Elmo (2) |
-| [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Cinta (1 → 2) |
+| [Set Zinogre](../armature/set-zinogre.md) | B | Elmo (1) |
+| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Elmo (1) |
+| [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Cinta (1) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Elmo (2) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Elmo (1 → 2) |
-| [Set Seregios](../armature/set-seregios.md) | A | Cinta (1 → 2) |
-| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Guanti (2) |
-| [Set Valstrax](../armature/set-valstrax.md) | A | Stivali (1 → 2) |
+| [Set Valstrax](../armature/set-valstrax.md) | A | Stivali (1) |
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Cinta (1 → 2) |
 | [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Stivali (1 → 2) |
 | [Set Akantor](../armature/set-akantor.md) | A | Torso (1 → 2) |
-| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Stivali (1 → 2) |
-| [Set Nakarkos](../armature/set-nakarkos.md) | S | Guanti (1 → 2) |
-| [Set Fatalis](../armature/set-fatalis.md) | S | Cinta (1 → 2) |
-| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Elmo (2), Guanti (1) |
+| [Set Nakarkos](../armature/set-nakarkos.md) | S | Elmo (1 → 2) |
+| [Set Fatalis](../armature/set-fatalis.md) | S | Cinta (1) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma fusa Indebolito 2 · Oscurità 2 | 2 | 1 |  | 0 |
-| Gemma fusa Indebolito 2 · Ricerca dello status 1 | 2 | 1 |  | 0 |
-| Gemma fusa Indebolito 2 · Occhio critico 1 | 2 | 1 |  | 0 |
-| Gemma fusa Indebolito 2 · Difesa su 2 | 2 | 1 |  | 0 |
-| Gemma fusa Indebolito 2 · Evasione assoluta 2 | 2 | 1 |  | 0 |
-| Gemma fusa Indebolito 2 · Stamina su 2 | 2 | 1 |  | 0 |
-| Gemma fusa Indebolito 2 · Giocoliere 1 | 2 | 1 |  | 0 |
-| Gemma fusa Indebolito 2 | 2 | 1 |  | 0 |
-| Gemma fusa Indebolito 2 · Oscurità 1 | 2 | 1 |  | 0 |
-| Gemma fusa Indebolito 2 · Spirito di gruppo 2 | 2 | 1 |  | 0 |
-| Gemma fusa Indebolito 2 · Anormalità 2 | 2 | 1 |  | 0 |
-| Gemma fusa Indebolito 2 · Stamina su 2 · Versatile 1 | 2 | 1 |  | 0 |
+| Gemma Schinieri Regina Vespoid | 2 | 1 |  | 0 |
+| Gemma Spira Seltas | 2 | 1 |  | 0 |
+| Gemma Schinieri Rathalos argentato | 2 | 1 |  | 0 |
+| Gemma Spira Grande Insetto Tuono | 2 | 1 |  | 0 |
 | Gemma Indebolito I | 1 | 120 | Gioiello akito ×3<br>Seltas Regina: Carapace ×28 | 55.900 |
 | Gemma Indebolito II | 2 | 250 | Gioiello scorrisangue ×8<br>Gore Magala: Corno ×60<br>Seregios: Scaglia ×17 | 833.600 |
 

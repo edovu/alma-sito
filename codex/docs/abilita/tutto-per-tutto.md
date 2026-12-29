@@ -62,10 +62,9 @@ Con l'[Essenza del Teostra](essenza-del-teostra.md) sullo stesso colpo i due bon
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma fusa Tutto per tutto 2 · Spaccamostri 1 | 2 | 1 |  | 0 |
-| Gemma fusa Tutto per tutto 2 · Sopravvivenza 2 | 2 | 1 |  | 0 |
-| Gemma fusa Tutto per tutto 3 · Lampo 2 | 3 | 1 |  | 0 |
-| Gemma fusa Tutto per tutto 3 · Occhio critico 2 | 3 | 1 |  | 0 |
+| Gemma Elmo Barroth | 2 | 1 |  | 0 |
+| Gemma Spira Teostra | 2 | 1 |  | 0 |
+| Gemma Elmo Lunastra | 3 | 1 |  | 0 |
 | Gemma Tutto per tutto I | 1 | 120 | Gioiello akito ×3<br>Teostra: Scaglia ×33<br>Teostra: Criniera ×11 | 128.500 |
 | Gemma Tutto per tutto II | 2 | 250 | Gioiello lapislazuli ×8<br>Amatsu: Pleura ×76<br>Rathalos argentato: Corazza ×26 | 1.188.500 |
 | Gemma Tutto per tutto III | 3 | 350 | Gioiello lapislazuli ×10<br>Amatsu: Gemma ×242<br>Rathalos argentato: Gemma ×95 | 3.500.000 |

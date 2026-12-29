@@ -57,12 +57,12 @@ Armatura di **rango A**, con i materiali del [Plesioth verde](../mostri/072-ples
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Plesioth verde | 535 | 3-1 | [Anormalità](../abilita/anormalita.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) ×93<br>[Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) ×48<br>[Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.320 |
-| Cotta Plesioth verde | 535 | 2-2-1 | [Guardia](../abilita/guardia.md) 2<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) ×93<br>[Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) ×48<br>[Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.320 |
-| Bracciali Plesioth verde | 535 | 3-1 | [Anormalità](../abilita/anormalita.md) 1<br>[Evasione potente](../abilita/evasione-potente.md) 2 | [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) ×93<br>[Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) ×48<br>[Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.320 |
+| Elmo Plesioth verde | 535 | 3-1 | [Anormalità](../abilita/anormalita.md) 1<br>[Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1 | [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) ×93<br>[Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) ×48<br>[Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.320 |
+| Cotta Plesioth verde | 535 | 2-2 | [Guardia](../abilita/guardia.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) ×93<br>[Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) ×48<br>[Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.320 |
+| Bracciali Plesioth verde | 535 | 3-1 | [Anormalità](../abilita/anormalita.md) 1<br>[Evasione potente](../abilita/evasione-potente.md) 1 | [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) ×93<br>[Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) ×48<br>[Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.320 |
 | Spira Plesioth verde | 535 | 3-1 | [Recupero](../abilita/recupero.md) 2<br>[Medicina](../abilita/medicina.md) 1 | [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) ×93<br>[Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) ×48<br>[Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.320 |
 | Schinieri Plesioth verde | 535 | 3-2 | [Evasione assoluta](../abilita/evasione-assoluta.md) 2 | [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) ×93<br>[Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) ×48<br>[Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.320 |
-| **Totale** | **2.675** | **11** |  |  |  |
+| **Totale** | **2.675** | **10** |  |  |  |
 
 </div>
 
@@ -72,12 +72,12 @@ Armatura di **rango A**, con i materiali del [Plesioth verde](../mostri/072-ples
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Plesioth verde | 680 | 3-2-1 | [Anormalità](../abilita/anormalita.md) 3<br>[Ripresa](../abilita/ripresa.md) 2 | [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) ×450<br>[Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) ×270<br>[Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 225.240 |
-| Cotta Plesioth verde | 680 | 3-2-1 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Guardia](../abilita/guardia.md) 2 | [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) ×450<br>[Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) ×270<br>[Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 225.240 |
-| Bracciali Plesioth verde | 680 | 3-2-1 | [Anormalità](../abilita/anormalita.md) 3<br>[Evasione potente](../abilita/evasione-potente.md) 2 | [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) ×450<br>[Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) ×270<br>[Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 225.240 |
+| Elmo Plesioth verde | 680 | 3-2-1 | [Anormalità](../abilita/anormalita.md) 3<br>[Maestro d'orchestra](../abilita/maestro-d-orchestra.md) 1 | [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) ×450<br>[Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) ×270<br>[Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 225.240 |
+| Cotta Plesioth verde | 680 | 3-2 | [Occhio critico](../abilita/occhio-critico.md) 3<br>[Guardia](../abilita/guardia.md) 3 | [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) ×450<br>[Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) ×270<br>[Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 225.240 |
+| Bracciali Plesioth verde | 680 | 3-2-1 | [Anormalità](../abilita/anormalita.md) 3<br>[Evasione potente](../abilita/evasione-potente.md) 1 | [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) ×450<br>[Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) ×270<br>[Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 225.240 |
 | Spira Plesioth verde | 680 | 3-2 | [Medicina](../abilita/medicina.md) 3<br>[Recupero](../abilita/recupero.md) 2 | [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) ×450<br>[Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) ×270<br>[Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 225.240 |
-| Schinieri Plesioth verde | 680 | 3-2 | [Evasione assoluta](../abilita/evasione-assoluta.md) 3<br>[Difesa su](../abilita/difesa-su.md) 2 | [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) ×450<br>[Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) ×270<br>[Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 225.240 |
-| **Totale** | **3.400** | **13** |  |  |  |
+| Schinieri Plesioth verde | 680 | 3 | [Evasione assoluta](../abilita/evasione-assoluta.md) 3<br>[Difesa su](../abilita/difesa-su.md) 3 | [Plesioth verde: Scaglia](../oggetti/plesioth-verde-scaglia.md) ×450<br>[Plesioth verde: Squama](../oggetti/plesioth-verde-squama.md) ×270<br>[Plesioth verde: Gemma](../oggetti/plesioth-verde-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 225.240 |
+| **Totale** | **3.400** | **11** |  |  |  |
 
 </div>
 
@@ -93,6 +93,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
+| 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
 | 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |

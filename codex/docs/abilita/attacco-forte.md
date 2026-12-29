@@ -30,18 +30,15 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Cinta (1) |
-| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Elmo (2 → 3) |
-| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Cinta (2) |
-| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Stivali (2 → 3) |
-| [Set Ukanlos](../armature/set-ukanlos.md) | S | Torso (2) |
+| [Set Nakarkos](../armature/set-nakarkos.md) | S | Guanti (1 → 3) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Stivali (2 → 3) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma fusa Attacco Forte 3 · Scherma 2 | 3 | 1 |  | 0 |
-| Gemma fusa Attacco Forte 3 · Furia 2 | 3 | 1 |  | 0 |
+| Gemma Bracciali Nakarkos | 3 | 1 |  | 0 |
+| Gemma Schinieri Fatalis cremisi | 3 | 1 |  | 0 |
 | Gemma Attacco forte I | 1 | 120 | Gioiello akito ×3<br>Diablos nera: Guscio ×33<br>Diablos nera: Corno ×11 | 128.500 |
 | Gemma Attacco forte II | 2 | 250 | Gioiello lapislazuli ×8<br>Lao-Shan Lung: Roccia ×76<br>Nakarkos: Nucleo ×26 | 1.188.500 |
 | Gemma Attacco forte III | 3 | 350 | Gioiello lapislazuli ×10<br>Lao-Shan Lung: Gemma ×242<br>Nakarkos: Gemma ×95 | 3.500.000 |
@@ -102,6 +99,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Salendo di grado un pezzo **non perde più** un'abilità che aveva al grado prima (o la tiene dentro una combinata). **Attacco su** non passa più per **Attacco forte** prima di Furia |
 | 0.11.4 | Maestro I, II e III uguali per tutte le armi: **Attacco Forte + Adrenalina**, **Lampo + Lupo solitario**, **Furia + Pazienza**; la IV e la V cambiano con l'arma (Allenato, Oscurità, Anormalità, Guardia, Fomentare o Sovraccarico, con Recupero o Scherma) |
 | 0.11.3 | **Attacco forte**: ×1,25 / 1,30 / 1,35 (prima 1,45 al livello 3), +0,01 per ogni livello di Attacco su; +25 all'attacco base ogni 100 livelli (prima +35) |
 | 0.11.2 | **Attacco forte**: +35 all'attacco base ogni 100 livelli (prima +50) |

@@ -19,7 +19,7 @@ Armatura di **rango A**, con i materiali del [Akantor](../mostri/089-akantor.md)
 | Elmo Akantor | 92 | 1 | [Opportunista](../abilita/opportunista.md) 1 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×10 | 5.170 |
 | Cotta Akantor | 92 | 1 | [Indebolito](../abilita/indebolito.md) 1 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×10 | 5.170 |
 | Bracciali Akantor | 92 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×10 | 5.170 |
-| Spira Akantor | 92 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×10 | 5.170 |
+| Spira Akantor | 92 | 1 | [Status up](../abilita/status-up.md) 1 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×10 | 5.170 |
 | Schinieri Akantor | 92 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 1 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×10 | 5.170 |
 | **Totale** | **460** | **5** |  |  |  |
 
@@ -34,7 +34,7 @@ Armatura di **rango A**, con i materiali del [Akantor](../mostri/089-akantor.md)
 | Elmo Akantor | 293 | 1-1 | [Opportunista](../abilita/opportunista.md) 2 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×18<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×4 | 25.230 |
 | Cotta Akantor | 293 | 1-1 | [Indebolito](../abilita/indebolito.md) 2 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×18<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×4 | 25.230 |
 | Bracciali Akantor | 293 | 2 | [Furia](../abilita/furia.md) 1 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×18<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×4 | 25.230 |
-| Spira Akantor | 293 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×18<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×4 | 25.230 |
+| Spira Akantor | 293 | 2 | [Status up](../abilita/status-up.md) 2 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×18<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×4 | 25.230 |
 | Schinieri Akantor | 293 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×18<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×4 | 25.230 |
 | **Totale** | **1.465** | **7** |  |  |  |
 
@@ -49,7 +49,7 @@ Armatura di **rango A**, con i materiali del [Akantor](../mostri/089-akantor.md)
 | Elmo Akantor | 424 | 2-1 | [Opportunista](../abilita/opportunista.md) 2 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×49<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 69.240 |
 | Cotta Akantor | 424 | 2-1 | [Indebolito](../abilita/indebolito.md) 2 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×49<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 69.240 |
 | Bracciali Akantor | 424 | 2-2 | [Furia](../abilita/furia.md) 1 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×49<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 69.240 |
-| Spira Akantor | 424 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×49<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 69.240 |
+| Spira Akantor | 424 | 2 | [Status up](../abilita/status-up.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×49<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 69.240 |
 | Schinieri Akantor | 424 | 2-1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×49<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 69.240 |
 | **Totale** | **2.120** | **9** |  |  |  |
 
@@ -63,8 +63,8 @@ Armatura di **rango A**, con i materiali del [Akantor](../mostri/089-akantor.md)
 |---|---|---|---|---|---|
 | Elmo Akantor | 544 | 3-2 | [Opportunista](../abilita/opportunista.md) 2 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×93<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×48<br>[Akantor: Gemma](../oggetti/akantor-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.970 |
 | Cotta Akantor | 544 | 2-2-1 | [Indebolito](../abilita/indebolito.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×93<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×48<br>[Akantor: Gemma](../oggetti/akantor-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.970 |
-| Bracciali Akantor | 544 | 3-1 | [Furia](../abilita/furia.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×93<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×48<br>[Akantor: Gemma](../oggetti/akantor-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.970 |
-| Spira Akantor | 544 | 3-1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Punto debole](../abilita/punto-debole.md) 1 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×93<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×48<br>[Akantor: Gemma](../oggetti/akantor-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.970 |
+| Bracciali Akantor | 544 | 3-1 | [Furia](../abilita/furia.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×93<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×48<br>[Akantor: Gemma](../oggetti/akantor-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.970 |
+| Spira Akantor | 544 | 3-1 | [Status up](../abilita/status-up.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×93<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×48<br>[Akantor: Gemma](../oggetti/akantor-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.970 |
 | Schinieri Akantor | 544 | 3-1 | [Oscurità](../abilita/oscurita.md) 1<br>[Scherma](../abilita/scherma.md) 2 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×93<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×48<br>[Akantor: Gemma](../oggetti/akantor-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.970 |
 | **Totale** | **2.720** | **11** |  |  |  |
 
@@ -76,12 +76,12 @@ Armatura di **rango A**, con i materiali del [Akantor](../mostri/089-akantor.md)
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Akantor | 683 | 3-2-1 | [Opportunista](../abilita/opportunista.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×450<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×270<br>[Akantor: Gemma](../oggetti/akantor-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.660 |
+| Elmo Akantor | 683 | 3-2-1 | [Opportunista](../abilita/opportunista.md) 3<br>[Attacco perforante](../abilita/attacco-perforante.md) 2 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×450<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×270<br>[Akantor: Gemma](../oggetti/akantor-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.660 |
 | Cotta Akantor | 683 | 3-3-1 | [Oscurità](../abilita/oscurita.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×450<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×270<br>[Akantor: Gemma](../oggetti/akantor-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.660 |
-| Bracciali Akantor | 683 | 3-2-1 | [Furia](../abilita/furia.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 2 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×450<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×270<br>[Akantor: Gemma](../oggetti/akantor-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.660 |
-| Spira Akantor | 683 | 3-2 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Punto debole](../abilita/punto-debole.md) 2 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×450<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×270<br>[Akantor: Gemma](../oggetti/akantor-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.660 |
+| Bracciali Akantor | 683 | 3-2-1 | [Furia](../abilita/furia.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 1 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×450<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×270<br>[Akantor: Gemma](../oggetti/akantor-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.660 |
+| Spira Akantor | 683 | 3 | [Status up](../abilita/status-up.md) 3<br>[Stamina su](../abilita/stamina-su.md) 3 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×450<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×270<br>[Akantor: Gemma](../oggetti/akantor-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.660 |
 | Schinieri Akantor | 683 | 3-2 | [Scherma](../abilita/scherma.md) 3<br>[Oscurità](../abilita/oscurita.md) 2 | [Akantor: Scaglia](../oggetti/akantor-scaglia.md) ×450<br>[Akantor: Mascella](../oggetti/akantor-mascella.md) ×270<br>[Akantor: Gemma](../oggetti/akantor-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.660 |
-| **Totale** | **3.415** | **13** |  |  |  |
+| **Totale** | **3.415** | **12** |  |  |  |
 
 </div>
 
@@ -97,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
+| 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
 | 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |

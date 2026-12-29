@@ -28,31 +28,43 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Giaprey](../armature/set-giaprey.md) | D | Torso (1) |
+| [Set Bullfango](../armature/set-bullfango.md) | D | Cinta (1) |
 | [Set Conga](../armature/set-conga.md) | D | Stivali (2) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Guanti (1 → 2) |
 | [Set Seltas](../armature/set-seltas.md) | C | Stivali (1 → 2) |
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Elmo (2) |
 | [Set Blangonga](../armature/set-blangonga.md) | C | Stivali (1 → 2) |
-| [Set Gobul](../armature/set-gobul.md) | C | Torso (2) |
-| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Elmo (2), Cinta (1 → 2), Stivali (2) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Stivali (1 → 2) |
+| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Elmo (2), Cinta (1 → 2) |
+| [Set Rathalos](../armature/set-rathalos.md) | C | Torso (2) |
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Guanti (2) |
 | [Set Agnaktor](../armature/set-agnaktor.md) | B | Elmo (2), Guanti (1 → 2) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Cinta (2) |
+| [Set Astalos](../armature/set-astalos.md) | B | Cinta (2) |
 | [Set Barioth](../armature/set-barioth.md) | B | Elmo (2) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Stivali (2) |
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Torso (1 → 2) |
 | [Set Akantor](../armature/set-akantor.md) | A | Torso (2), Stivali (1 → 2) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Guanti (1 → 2) |
-| [Set Nakarkos](../armature/set-nakarkos.md) | S | Cinta (1 → 2) |
+| [Set Nakarkos](../armature/set-nakarkos.md) | S | Elmo (1 → 2), Cinta (1 → 2) |
+| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Torso (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma fusa Oscurità 2 | 2 | 1 |  | 0 |
-| Gemma fusa Oscurità 2 · Colpo doppio 2 | 2 | 1 |  | 0 |
-| Gemma fusa Oscurità 2 · Vita su 2 | 2 | 1 |  | 0 |
-| Gemma fusa Oscurità 2 · Carica su 1 | 2 | 1 |  | 0 |
-| Gemma fusa Oscurità 2 · Giocoliere 1 | 2 | 1 |  | 0 |
+| Gemma Schinieri Conga | 2 | 1 |  | 0 |
+| Gemma Schinieri Seltas | 2 | 1 |  | 0 |
+| Gemma Elmo Daimyo Hermitaur | 2 | 1 |  | 0 |
+| Gemma Schinieri Plesioth | 2 | 1 |  | 0 |
+| Gemma Spira Seltas Regina | 2 | 1 |  | 0 |
+| Gemma Cotta Rathalos | 2 | 1 |  | 0 |
+| Gemma Elmo Agnaktor | 2 | 1 |  | 0 |
+| Gemma Bracciali Agnaktor | 2 | 1 |  | 0 |
+| Gemma Spira Gammoth | 2 | 1 |  | 0 |
+| Gemma Elmo Barioth | 2 | 1 |  | 0 |
+| Gemma Cotta Akantor | 2 | 1 |  | 0 |
 | Gemma Oscurità I | 1 | 120 | Gioiello akito ×3<br>Gore Magala: Scaglia ×28 | 42.600 |
 | Gemma Oscurità II | 2 | 250 | Gioiello lucedisol ×8<br>Shagaru Magala: Mantello ×60<br>Rajang furioso: Pelle ×17 | 385.500 |
 

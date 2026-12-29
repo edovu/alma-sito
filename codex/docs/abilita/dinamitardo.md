@@ -37,6 +37,7 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma Cotta Basarios | 2 | 1 |  | 0 |
 | Gemma Dinamitardo I | 1 | 120 | Gioiello akito ×3<br>Brachydios: Scaglia ×28 | 42.600 |
 | Gemma Dinamitardo II | 2 | 250 | Gioiello lucedisol ×8<br>Brachydios: Melma ×60<br>Gravios nero: Midollo ×17 | 385.500 |
 | Gemma Dinamitardo III | 3 | 350 | Gioiello lapislazuli ×10<br>Brachydios: Gemma ×242<br>Gravios nero: Gemma ×95 | 3.500.000 |

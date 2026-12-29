@@ -19,7 +19,7 @@ Armatura di **rango C**, 5 pezzi. Essenza: [Saggezza](../abilita/saggezza.md).
 | Elmo Saggezza | 56 | — | [Recupero](../abilita/recupero.md) 1 | [Grancorno](../oggetti/grancorno.md) ×12<br>[Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×12 | 2.390 |
 | Cotta Saggezza | 56 | — | [Vita su](../abilita/vita-su.md) 1 | [Grancorno](../oggetti/grancorno.md) ×12<br>[Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×12 | 2.390 |
 | Bracciali Saggezza | 56 | — | [Difesa su](../abilita/difesa-su.md) 1 | [Grancorno](../oggetti/grancorno.md) ×12<br>[Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×12 | 2.390 |
-| Spira Saggezza | 56 | — | [Instancabile](../abilita/instancabile.md) 1 | [Grancorno](../oggetti/grancorno.md) ×12<br>[Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×12 | 2.390 |
+| Spira Saggezza | 56 | — | [Stamina su](../abilita/stamina-su.md) 1 | [Grancorno](../oggetti/grancorno.md) ×12<br>[Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×12 | 2.390 |
 | Schinieri Saggezza | 56 | — | [Evasione](../abilita/evasione.md) 1 | [Grancorno](../oggetti/grancorno.md) ×12<br>[Fiore mirastelle](../oggetti/fiore-mirastelle.md) ×12 | 2.390 |
 | **Totale** | **280** | **0** |  |  |  |
 
@@ -34,7 +34,7 @@ Armatura di **rango C**, 5 pezzi. Essenza: [Saggezza](../abilita/saggezza.md).
 | Elmo Saggezza | 262 | 2 | [Recupero](../abilita/recupero.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×18<br>[Insetto drago](../oggetti/insetto-drago.md) ×18 | 20.750 |
 | Cotta Saggezza | 262 | 2 | [Vita su](../abilita/vita-su.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×18<br>[Insetto drago](../oggetti/insetto-drago.md) ×18 | 20.750 |
 | Bracciali Saggezza | 262 | — | [Difesa su](../abilita/difesa-su.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×18<br>[Insetto drago](../oggetti/insetto-drago.md) ×18 | 20.750 |
-| Spira Saggezza | 262 | — | [Instancabile](../abilita/instancabile.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×18<br>[Insetto drago](../oggetti/insetto-drago.md) ×18 | 20.750 |
+| Spira Saggezza | 262 | — | [Stamina su](../abilita/stamina-su.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×18<br>[Insetto drago](../oggetti/insetto-drago.md) ×18 | 20.750 |
 | Schinieri Saggezza | 262 | — | [Evasione](../abilita/evasione.md) 1 | [Tarassaco prismatico](../oggetti/tarassaco-prismatico.md) ×18<br>[Insetto drago](../oggetti/insetto-drago.md) ×18 | 20.750 |
 | **Totale** | **1.310** | **2** |  |  |  |
 
@@ -47,9 +47,9 @@ Armatura di **rango C**, 5 pezzi. Essenza: [Saggezza](../abilita/saggezza.md).
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Saggezza | 401 | 2 | [Recupero](../abilita/recupero.md) 1 | [Fungo dorato](../oggetti/fungo-dorato.md) ×49<br>[Erba lunare](../oggetti/erba-lunare.md) ×49 | 61.890 |
-| Cotta Saggezza | 401 | 2 | [Fortezza](../abilita/fortezza.md) 1 | [Fungo dorato](../oggetti/fungo-dorato.md) ×49<br>[Erba lunare](../oggetti/erba-lunare.md) ×49 | 61.890 |
+| Cotta Saggezza | 401 | 2 | [Vita su](../abilita/vita-su.md) 1 | [Fungo dorato](../oggetti/fungo-dorato.md) ×49<br>[Erba lunare](../oggetti/erba-lunare.md) ×49 | 61.890 |
 | Bracciali Saggezza | 401 | 2 | [Difesa su](../abilita/difesa-su.md) 1 | [Fungo dorato](../oggetti/fungo-dorato.md) ×49<br>[Erba lunare](../oggetti/erba-lunare.md) ×49 | 61.890 |
-| Spira Saggezza | 401 | — | [Instancabile](../abilita/instancabile.md) 1 | [Fungo dorato](../oggetti/fungo-dorato.md) ×49<br>[Erba lunare](../oggetti/erba-lunare.md) ×49 | 61.890 |
+| Spira Saggezza | 401 | — | [Stamina su](../abilita/stamina-su.md) 1 | [Fungo dorato](../oggetti/fungo-dorato.md) ×49<br>[Erba lunare](../oggetti/erba-lunare.md) ×49 | 61.890 |
 | Schinieri Saggezza | 401 | 2 | [Evasione](../abilita/evasione.md) 1 | [Fungo dorato](../oggetti/fungo-dorato.md) ×49<br>[Erba lunare](../oggetti/erba-lunare.md) ×49 | 61.890 |
 | **Totale** | **2.005** | **4** |  |  |  |
 
@@ -64,7 +64,7 @@ Armatura di **rango C**, 5 pezzi. Essenza: [Saggezza](../abilita/saggezza.md).
 | Elmo Saggezza | 527 | 3 | [Recupero](../abilita/recupero.md) 2 | [Radice antica](../oggetti/radice-antica.md) ×93<br>[Loto celeste](../oggetti/loto-celeste.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 101.650 |
 | Cotta Saggezza | 527 | 3-2 | [Vita su](../abilita/vita-su.md) 2 | [Radice antica](../oggetti/radice-antica.md) ×93<br>[Loto celeste](../oggetti/loto-celeste.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 101.650 |
 | Bracciali Saggezza | 527 | 3 | [Difesa su](../abilita/difesa-su.md) 1 | [Radice antica](../oggetti/radice-antica.md) ×93<br>[Loto celeste](../oggetti/loto-celeste.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 101.650 |
-| Spira Saggezza | 527 | 3 | [Instancabile](../abilita/instancabile.md) 1 | [Radice antica](../oggetti/radice-antica.md) ×93<br>[Loto celeste](../oggetti/loto-celeste.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 101.650 |
+| Spira Saggezza | 527 | 3 | [Stamina su](../abilita/stamina-su.md) 1 | [Radice antica](../oggetti/radice-antica.md) ×93<br>[Loto celeste](../oggetti/loto-celeste.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 101.650 |
 | Schinieri Saggezza | 527 | 3 | [Evasione](../abilita/evasione.md) 1 | [Radice antica](../oggetti/radice-antica.md) ×93<br>[Loto celeste](../oggetti/loto-celeste.md) ×93<br>[Seme armatura](../oggetti/seme-armatura.md) ×28 | 101.650 |
 | **Totale** | **2.635** | **6** |  |  |  |
 
@@ -79,7 +79,7 @@ Armatura di **rango C**, 5 pezzi. Essenza: [Saggezza](../abilita/saggezza.md).
 | Elmo Saggezza | 677 | 3-3 | [Recupero](../abilita/recupero.md) 2 | [Fiore eterno](../oggetti/fiore-eterno.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 219.550 |
 | Cotta Saggezza | 677 | 3-3 | [Vita su](../abilita/vita-su.md) 2 | [Fiore eterno](../oggetti/fiore-eterno.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 219.550 |
 | Bracciali Saggezza | 677 | 3-3 | [Difesa su](../abilita/difesa-su.md) 1 | [Fiore eterno](../oggetti/fiore-eterno.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 219.550 |
-| Spira Saggezza | 677 | 3 | [Instancabile](../abilita/instancabile.md) 1 | [Fiore eterno](../oggetti/fiore-eterno.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 219.550 |
+| Spira Saggezza | 677 | 3 | [Stamina su](../abilita/stamina-su.md) 1 | [Fiore eterno](../oggetti/fiore-eterno.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 219.550 |
 | Schinieri Saggezza | 677 | 3 | [Evasione](../abilita/evasione.md) 1 | [Fiore eterno](../oggetti/fiore-eterno.md) ×450<br>[Fiore del drago](../oggetti/fiore-del-drago.md) ×450<br>[Seme armatura](../oggetti/seme-armatura.md) ×135 | 219.550 |
 | **Totale** | **3.385** | **8** |  |  |  |
 
@@ -97,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
+| 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
 | 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |

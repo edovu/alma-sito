@@ -29,7 +29,7 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Gypceros](../armature/set-gypceros.md) | C | Stivali (1 → 2) |
-| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Stivali (1 → 2) |
+| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Stivali (1) |
 
 ### Gemme
 

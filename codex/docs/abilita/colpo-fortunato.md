@@ -25,10 +25,14 @@ Il tiro del critico è Lucky.
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Cephalos](../armature/set-cephalos.md) | D | Cinta (1) |
+| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Torso (1) |
 | [Set Kirin](../armature/set-kirin.md) | C | Stivali (1) |
 | [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Guanti (1) |
+| [Set Agnaktor](../armature/set-agnaktor.md) | B | Elmo (1) |
+| [Set Barioth](../armature/set-barioth.md) | B | Stivali (1) |
 | [Set Najarala](../armature/set-najarala.md) | B | Cinta (1) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Guanti (1) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Elmo (1) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Cinta (1) |
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Elmo (1) |
 | [Set Fatalis](../armature/set-fatalis.md) | S | Guanti (1) |

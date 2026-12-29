@@ -26,8 +26,9 @@ Corno: +10 a ogni melodia del recital: attacco +10% → +20%, due rosse +15% →
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Guanti (1) |
-| [Set Qurupeco](../armature/set-qurupeco.md) | C | Elmo (1) |
+| [Set Qurupeco](../armature/set-qurupeco.md) | C | Elmo (1), Stivali (1) |
 | [Set Gobul](../armature/set-gobul.md) | C | Cinta (1) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Elmo (1) |
 
 ### Gemme
 

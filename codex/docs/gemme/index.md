@@ -1,6 +1,6 @@
 # Gemme
 
-Ci sono **917 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli **slot** dei pezzi di armatura e dei talismani. Le armi hanno invece gli **slot arma**, per le [gemme arma](#gemme-arma).
+Ci sono **908 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli **slot** dei pezzi di armatura e dei talismani. Le armi hanno invece gli **slot arma**, per le [gemme arma](#gemme-arma).
 
 ## Come funzionano
 
@@ -120,7 +120,7 @@ Ognuna cambia il modo di combattere della sua classe: un vantaggio e uno svantag
 | [Gemme essenza III](#gemme-essenza-iii) | 39 | dal livello 450, con 10 gemme essenza II; danno il livello massimo dell'essenza anche senza pezzi del set |
 | [Gemme Maestro](#gemme-maestro) | 75 | dal livello 400; per ogni classe d'arma 5 gemme con 2 abilità ciascuna; valgono solo con un'arma della loro classe; si creano con 10 gemme per ciascuna delle loro abilità e non si vendono |
 | [Gemme Dio](#gemme-dio) | 15 | dal livello 400; una per classe d'arma, con tutte e 10 le abilità delle sue Maestro; vale solo con un'arma della sua classe; si crea con le 5 Maestro della classe e non si vende |
-| [Gemme fuse](#gemme-fuse) | 524 | Si ottengono dal Fabbro **sciogliendo** un pezzo d'armatura **T5** (non indossato): la gemma ha le stesse abilità del pezzo, tranne quella del set. Pezzi con le stesse abilità danno la stessa gemma. Non si creano e non si vendono |
+| [Gemme fuse](#gemme-fuse) | 515 | si ottengono dal Fabbro **sciogliendo** un pezzo d'armatura **T5** (non indossato): una gemma per pezzo, col nome del pezzo, con le stesse abilità del pezzo tranne l'essenza e le anime. Non si creano e non si vendono |
 
 ## Fascia base
 
@@ -580,534 +580,525 @@ Ognuna cambia il modo di combattere della sua classe: un vantaggio e uno svantag
 
 ## Gemme fuse
 
-*Si ottengono dal Fabbro **sciogliendo** un pezzo d'armatura **T5** (non indossato): la gemma ha le stesse abilità del pezzo, tranne quella del set. Pezzi con le stesse abilità danno la stessa gemma. Non si creano e non si vendono.*
+*Si ottengono dal Fabbro **sciogliendo** un pezzo d'armatura **T5** (non indossato): una gemma per pezzo, col nome del pezzo, con le stesse abilità del pezzo tranne l'essenza e le anime. Non si creano e non si vendono.*
 
-| Abilità della gemma | Si ottiene sciogliendo |
+| Gemma (dal pezzo T5 con lo stesso nome) | Abilità |
 |---|---|
-| Adrenalina 2 · Occhio critico 1 | Schinieri Khezu |
-| Adrenalina 2 · Peso piuma 1 | Bracciali Velociprey |
-| Adrenalina 2 · Tutto per tutto 2 | — |
-| Adrenalina 3 | Elmo Conga, Schinieri Hermitaur |
-| Adrenalina 3 · Lampo 2 | Schinieri Shen Gaoren |
-| Adrenalina 3 · Scherma 2 | Spira Gore Magala |
-| Adrenalina 3 · Stamina su 2 | Schinieri Yama Tsukami |
-| Adrenalina 3 · Tenacia 1 | Bracciali Rajang, Cotta Khezu rosso, Schinieri Rajang furioso |
-| Allenato 2 · Benedizione 1 | — |
-| Allenato 2 · Concentrazione 1 | — |
-| Amicizia 2 | Cotta Velocidrome |
-| Amicizia 2 · Benedizione 1 | Spira Shogun Ceanataur |
-| Amicizia 2 · Cartucciera 2 | — |
-| Amicizia 2 · Lampo 2 | Elmo Monoblos |
-| Amicizia 2 · Punto debole 2 | Bracciali Teostra |
-| Amicizia 3 · Anormalità 1 | Bracciali Genprey |
-| Amicizia 3 · Difesa su 2 | Bracciali Rathalos argentato |
-| Amicizia 3 · Oscurità 2 | Schinieri Gore Magala |
-| Amicizia 3 · Ripresa 1 | Cotta Lavasioth |
-| Amicizia 3 · Vita su 2 | Spira Brachydios |
-| Anormalità 2 | Bracciali Gendrome, Elmo Vespoid, Schinieri Iodrome, Spira Genprey |
-| Anormalità 2 · Attacco Status 2 | — |
-| Anormalità 2 · Colpo doppio 2 | — |
-| Anormalità 2 · Compensazione 1 | Spira Regina Vespoid |
-| Anormalità 2 · Difesa su 2 | Bracciali Gypceros |
-| Anormalità 2 · Fortezza 1 | Spira Rathian |
-| Anormalità 2 · Ricerca dello status 1 | Schinieri Hypnocatrice |
-| Anormalità 2 · Ripresa 2 | Cotta Nerscylla, Elmo Rathian |
-| Anormalità 2 · Spartito d'affinità 1 | — |
-| Anormalità 2 · Vita su 1 | Schinieri Gendrome |
-| Anormalità 2 · Vita su 2 | Bracciali Plesioth |
-| Anormalità 3 | Cotta Vespoid, Elmo Genprey |
-| Anormalità 3 · Amicizia 2 | Schinieri Najarala |
-| Anormalità 3 · Evasione potente 2 | Bracciali Plesioth verde |
-| Anormalità 3 · Guardia 2 | Cotta Chameleos |
-| Anormalità 3 · Instancabile 2 | Cotta Najarala, Elmo Rathian dorata, Spira Lunastra |
-| Anormalità 3 · Medicina 2 | Schinieri Seregios |
-| Anormalità 3 · Opportunista 2 | Bracciali Rathian rosa |
-| Anormalità 3 · Recupero 2 | — |
-| Anormalità 3 · Ricerca dello status 1 | Cotta Rathian dorata, Elmo Chameleos |
-| Anormalità 3 · Ripresa 1 | Cotta Gypceros porpora |
-| Anormalità 3 · Ripresa 2 | Cotta Lunastra, Elmo Plesioth verde |
-| Anormalità 3 · Scherma 2 | Schinieri Congalala smeraldo, Spira Alatreon |
-| Artiglieria 3 · Vita su 2 | Spira Shen Gaoren |
-| Attacco Forte 3 · Furia 2 | Elmo Blangonga rame, Schinieri Monoblos bianco |
-| Attacco Forte 3 · Scherma 2 | Schinieri Fatalis cremisi |
-| Attacco perforante 2 · Difesa su 1 | Spira Congalala |
-| Attacco perforante 2 · Evasione 2 | Bracciali Lavasioth |
-| Attacco perforante 2 · Indebolito 2 | Cotta Monoblos |
-| Attacco perforante 2 · Punto debole 2 | — |
-| Attacco perforante 2 · Ripresa 2 | Spira Daimyo Hermitaur prugna |
-| Attacco perforante 2 · Vita su 2 | Spira Blangonga |
-| Attacco perforante 3 | Cotta Cephalos |
-| Attacco perforante 3 · Difesa su 2 | Spira Rathian rosa |
-| Attacco perforante 3 · Guardia 2 | Bracciali Uragaan |
-| Attacco perforante 3 · Kickboxer 2 | Spira Blangonga rame |
-| Attacco perforante 3 · Scherma 2 | Schinieri Astalos |
-| Attacco perforante 3 · Stamina su 2 | Spira Rathian dorata |
-| Attacco su 2 · Allenato 2 | Bracciali Monoblos |
-| Attacco su 2 · Anormalità 2 | — |
-| Attacco su 2 · Colpo doppio 2 | Cotta Barioth |
-| Attacco su 2 · Difesa su 1 | Bracciali Regina Vespoid |
-| Attacco su 2 · Difesa su 2 | — |
-| Attacco su 2 · Fortezza 2 | Schinieri Nargacuga |
-| Attacco su 2 · Instancabile 2 | — |
-| Attacco su 2 · Lampo 2 | Spira Yian Garuga |
-| Attacco su 2 · Punto debole 2 | — |
-| Attacco su 2 · Ricercatore 2 | Bracciali Kirin |
-| Attacco su 2 · Stamina su 2 | Bracciali Yian Kut-Ku |
-| Attacco su 2 · Tenacia 1 | Spira Basarios |
-| Attacco su 2 · Vita su 2 | — |
-| Attacco su 3 | Cotta Giadrome, Cotta Hornetaur, Spira Velocidrome |
-| Attacco su 3 · Amicizia 2 | Bracciali Shogun Ceanataur terra |
-| Attacco su 3 · Attacco Status 2 | Schinieri Gypceros porpora |
-| Attacco su 3 · Colpo doppio 2 | Elmo Lagiacrus |
-| Attacco su 3 · Conversione critica 1 | Spira Amatsu |
-| Attacco su 3 · Indebolito 2 | Elmo Rathalos azzurro |
-| Attacco su 3 · Kickboxer 2 | Elmo Congalala smeraldo |
-| Attacco su 3 · Oscurità 2 | Bracciali Shagaru Magala |
-| Attacco su 3 · Pazienza 1 | Bracciali Najarala |
-| Attacco su 3 · Ricerca dello status 1 | Cotta Seregios, Schinieri Lunastra |
-| Balistica 2 · Stamina su 2 | Bracciali Gravios |
-| Benedizione 1 | Elmo Fortuna |
-| Bonus critico 2 · Amicizia 2 | Cotta Agnaktor |
-| Bonus critico 2 · Attacco su 2 | — |
-| Bonus critico 2 · Difesa su 2 | Elmo Tigrex |
-| Bonus critico 2 · Evasione potente 2 | Spira Lavasioth |
-| Bonus critico 2 · Furia 2 | Elmo Congalala |
-| Bonus critico 2 · Indebolito 2 | Cotta Glavenus |
-| Bonus critico 2 · Instancabile 2 | Elmo Teostra |
-| Bonus critico 2 · Lampo 2 | — |
-| Bonus critico 2 · Occhio critico 2 | — |
-| Bonus critico 2 · Oscurità 2 | Bracciali Agnaktor, Schinieri Blangonga |
-| Bonus critico 2 · Punto debole 2 | Schinieri Rathalos |
-| Bonus critico 2 · Ripresa 1 | Cotta Seltas |
-| Bonus critico 2 · Spartito d'affinità 1 | Spira Yian Kut-Ku |
-| Bonus critico 3 · Allenato 2 | Elmo Uragaan |
-| Bonus critico 3 · Attacco paralisi 1 | — |
-| Bonus critico 3 · Difesa su 2 | Schinieri Blangonga rame |
-| Bonus critico 3 · Evasione 2 | Bracciali Diablos |
-| Bonus critico 3 · Incessante 2 | Elmo Seregios |
-| Bonus critico 3 · Indebolito 2 | Spira Monoblos bianco |
-| Bonus critico 3 · Medicina 2 | Schinieri Alatreon |
-| Bonus critico 3 · Punto debole 2 | Cotta Shagaru Magala, Spira Akantor |
-| Bonus critico 3 · Scherma 2 | — |
-| Bonus critico 3 · Spirito di gruppo 2 | Cotta Shogun Ceanataur terra |
-| Bonus critico 3 · Tenacia 1 | Bracciali Rathian dorata |
-| Cartucciera 2 · Sovraccarico 2 | Cotta Yian Kut-Ku |
-| Cartucciera 2 · Vita su 2 | Bracciali Yian Kut-Ku blu |
-| Colpo disarmato 2 · Anormalità 2 | — |
-| Colpo disarmato 2 · Re del Kickboxing 1 | Bracciali Blangonga |
-| Colpo disarmato 2 · Ripresa 2 | — |
-| Colpo disarmato 3 · Re del Kickboxing 1 | Cotta Congalala |
-| Colpo doppio 2 · Attacco furtivo 2 | — |
-| Colpo doppio 3 | Bracciali Vespoid, Spira Blango |
-| Colpo doppio 3 · Allenato 2 | Schinieri Diablos |
-| Colpo doppio 3 · Cartucciera 2 | — |
-| Colpo doppio 3 · Dinamitardo 2 | Spira Uragaan |
-| Colpo doppio 3 · Evasione assoluta 1 | Cotta Re Shakalaka |
-| Colpo doppio 3 · Fomentare 2 | — |
-| Colpo doppio 3 · Indebolito 2 | Bracciali Nakarkos |
-| Colpo doppio 3 · Spartito d'affinità 1 | Schinieri Mizutsune |
-| Concentrazione 2 · Attacco su 2 | — |
-| Concentrazione 2 · Benedizione 1 | Schinieri Qurupeco |
-| Concentrazione 2 · Bonus critico 2 | — |
-| Concentrazione 2 · Carica su 1 | Cotta Barroth |
-| Concentrazione 2 · Medicina 2 | Bracciali Nerscylla |
-| Concentrazione 2 · Opportunista 2 | — |
-| Concentrazione 2 · Schivata critica 2 | — |
-| Concentrazione 2 · Specialista delle parti 2 | Spira Glavenus |
-| Concentrazione 2 · Spirito di gruppo 2 | Cotta Seltas Regina |
-| Difesa su 1 | Bracciali Avidità, Bracciali Fortuna, Bracciali Saggezza |
-| Difesa su 2 | Elmo Bulldrome, Elmo Hornetaur |
-| Difesa su 2 · Cacciatore notturno 2 | Spira Malfestio |
-| Difesa su 2 · Fortezza 2 | Bracciali Ludroth Reale, Elmo Khezu, Schinieri Daimyo Hermitaur prugna, Schinieri Gammoth |
-| Difesa su 2 · Guardia 2 | — |
-| Difesa su 2 · Ripresa 2 | — |
-| Difesa su 3 | Cotta Blango |
-| Difesa su 3 · Evasione 2 | — |
-| Difesa su 3 · Recupero 2 | Spira Yama Tsukami |
-| Difesa su 3 · Stamina su 2 | Schinieri Lao-Shan Lung |
-| Economo 3 | Elmo Gypceros |
-| Economo 3 · Ricerca dello status 1 | Cotta Congalala smeraldo |
-| Esperto di micce 2 · Tenacia 1 | Schinieri Congalala |
-| Esperto di micce 3 · Stamina su 2 | Bracciali Brachydios |
-| Evasione 1 | Schinieri Fortuna, Schinieri Saggezza |
-| Evasione 2 | Spira Hornetaur |
-| Evasione 2 · Attacco veleno 1 | Cotta Rathian |
-| Evasione 2 · Colpo doppio 2 | Spira Plesioth |
-| Evasione 2 · Evasione assoluta 2 | — |
-| Evasione 2 · Evasione assoluta 2 · Dea bendata 1 | Bracciali Gypceros porpora |
-| Evasione 2 · Maestro d'orchestra 1 | Bracciali Kushala Daora |
-| Evasione 2 · Ricerca dello status 1 | Cotta Malfestio |
-| Evasione 2 · Ripresa 1 | Bracciali Barroth |
-| Evasione 3 | Schinieri Giaprey |
-| Evasione 3 · Adrenalina 2 | Spira Kushala Daora ruggine |
-| Evasione 3 · Attacco Forte 1 | Spira Cephadrome |
-| Evasione 3 · Cacciatore notturno 2 | Bracciali Lunastra |
-| Evasione 3 · Evasione assoluta 2 | — |
-| Evasione 3 · Evasione assoluta 2 · Cacciatore notturno 1 | Cotta Hypnocatrice |
-| Evasione 3 · Guardia 2 | Cotta Lao-Shan Lung |
-| Evasione 3 · Lampo 2 | Elmo Nakarkos |
-| Evasione 3 · Stamina su 2 | — |
-| Evasione assoluta 2 | Schinieri Re Shakalaka, Schinieri Velociprey |
-| Evasione assoluta 3 | Schinieri Genprey |
-| Evasione assoluta 3 · Attacco perforante 1 | Spira Cephalos |
-| Evasione assoluta 3 · Difesa su 2 | Schinieri Plesioth verde |
-| Evasione assoluta 3 · Occhio critico 2 | Schinieri Chameleos |
-| Evasione assoluta 3 · Vita su 1 | Schinieri Ioprey |
-| Evasione potente 2 · Attacco furtivo 2 | Spira Chameleos |
-| Evasione potente 2 · Dinamitardo 2 | Cotta Basarios |
-| Evasione potente 2 · Evasione assoluta 2 | — |
-| Evasione potente 2 · Sopravvivenza 2 | Cotta Kushala Daora |
-| Fomentare 2 · Attacco su 1 | Elmo Gobul |
-| Fomentare 2 · Evasione 2 | — |
-| Fomentare 2 · Evasione potente 2 | Bracciali Mizutsune |
-| Fomentare 2 · Instancabile 2 | Elmo Qurupeco |
-| Fomentare 2 · Stamina su 2 | Bracciali Qurupeco |
-| Fortezza 2 | Cotta Hermitaur, Schinieri Blango, Schinieri Bullfango, Spira Giadrome |
-| Fortezza 2 · Colpo doppio 2 | — |
-| Fortezza 2 · Esperto di micce 2 | Schinieri Lavasioth |
-| Fortezza 2 · Evasione 2 | Bracciali Daimyo Hermitaur |
-| Fortezza 2 · Evasione potente 2 | — |
-| Fortezza 2 · Guardia 1 | Bracciali Rathian |
-| Fortezza 2 · Punto debole 1 | Schinieri Daimyo Hermitaur |
-| Fortezza 2 · Ripresa 2 | — |
-| Fortezza 2 · Spaccamostri 2 | — |
-| Fortezza 2 · Spartito della stamina 1 | — |
-| Fortezza 2 · Stamina su 2 | Spira Ludroth Reale |
-| Fortezza 2 · Tenacia 1 | — |
-| Fortezza 2 · Tutto per tutto 2 | — |
-| Fortezza 3 | Cotta Ceanataur |
-| Fortezza 3 · Attacco perforante 2 | — |
-| Fortezza 3 · Attacco su 2 | Bracciali Khezu rosso, Bracciali Kushala Daora ruggine, Elmo Shen Gaoren, Spira Lao-Shan Lung |
-| Fortezza 3 · Bonus critico 2 | Elmo Ukanlos |
-| Fortezza 3 · Bonus critico 2 · Maledizione 1 | — |
-| Fortezza 3 · Cartucciera 2 | Elmo Gravios |
-| Fortezza 3 · Colpo doppio 2 | Elmo Yama Tsukami |
-| Fortezza 3 · Difesa su 2 | Spira Gravios nero |
-| Fortezza 3 · Evasione 2 | Cotta Gravios |
-| Fortezza 3 · Evasione 2 · Sopravvivenza 1 | Bracciali Ukanlos |
-| Fortezza 3 · Furia 1 | Spira Bullfango |
-| Fortezza 3 · Guardia 1 | Spira Hermitaur |
-| Fortezza 3 · Guardia 2 | Spira Khezu rosso |
-| Fortezza 3 · Indebolito 2 | Schinieri Shagaru Magala |
-| Fortezza 3 · Instancabile 1 | Bracciali Blango |
-| Fortezza 3 · Instancabile 2 | Elmo Kushala Daora ruggine |
-| Fortezza 3 · Medicina 2 | Schinieri Khezu rosso |
-| Fortezza 3 · Occhio critico 2 | Schinieri Rathian dorata |
-| Fortezza 3 · Opportunista 2 | Bracciali Rajang furioso, Cotta Rajang |
-| Fortezza 3 · Ricerca dello status 1 | Elmo Rathian rosa |
-| Furia 2 | Schinieri Bulldrome |
-| Furia 2 · Colpo doppio 2 | Cotta Rathalos |
-| Furia 2 · Difesa su 2 | Bracciali Seltas Regina |
-| Furia 2 · Evasione 2 | Spira Tigrex |
-| Furia 2 · Instancabile 2 | Bracciali Astalos |
-| Furia 2 · Lupo solitario 1 | — |
-| Furia 2 · Ripresa 2 | Cotta Teostra, Spira Gammoth |
-| Furia 2 · Scherma 2 | Schinieri Giadrome |
-| Furia 2 · Stamina su 2 | Spira Barioth |
-| Furia 2 · Tenacia 1 | — |
-| Furia 2 · Vita su 2 | Spira Nerscylla, Spira Rathalos |
-| Furia 3 | Cotta Velociprey, Spira Vespoid |
-| Furia 3 · Bonus critico 1 | Elmo Tetsucabra |
-| Furia 3 · Bonus critico 2 | Schinieri Brachydios |
-| Furia 3 · Carica su 1 | Spira Diablos nera |
-| Furia 3 · Colpo doppio 2 | Bracciali Zinogre |
-| Furia 3 · Difesa su 1 | Cotta Bullfango |
-| Furia 3 · Evasione 2 | Elmo Deviljho |
-| Furia 3 · Guardia 2 | Cotta Gore Magala, Cotta Yama Tsukami |
-| Furia 3 · Incessante 2 | Cotta Valstrax |
-| Furia 3 · Indebolito 1 | Schinieri Velocidrome |
-| Furia 3 · Indebolito 2 | Spira Shogun Ceanataur terra |
-| Furia 3 · Indebolito 2 · Ferite aperte 1 | Bracciali Diablos nera |
-| Furia 3 · Occhio critico 2 | Bracciali Akantor, Bracciali Deviljho, Cotta Zinogre |
-| Furia 3 · Opportunista 2 | Cotta Fatalis cremisi |
-| Furia 3 · Punto debole 1 | Bracciali Rathalos |
-| Furia 3 · Recupero 2 | Cotta Ukanlos |
-| Furia 3 · Scherma 2 | Elmo Rajang furioso, Spira Rajang |
-| Furia 3 · Scherma 2 · Dea bendata 1 | Bracciali Fatalis |
-| Furia 3 · Scherma 2 · Pacifico 1 | — |
-| Furia 3 · Stamina su 2 | Cotta Alatreon, Spira Zinogre |
-| Furia 3 · Status up 2 | — |
-| Furia 3 · Vita su 2 | Cotta Tetsucabra, Schinieri Nakarkos, Spira Fatalis bianco, Spira Rathalos argentato |
-| Guardia 1 | Schinieri Avidità |
-| Guardia 2 | Schinieri Hornetaur |
-| Guardia 2 · Attacco Status 1 | Schinieri Gypceros |
-| Guardia 2 · Attacco sonno 1 | Elmo Hypnocatrice |
-| Guardia 2 · Ripresa 1 | — |
-| Guardia 2 · Status up 1 | Cotta Daimyo Hermitaur |
-| Guardia 3 | Bracciali Hermitaur, Elmo Blango, Elmo Bullfango |
-| Guardia 3 · Carica su 1 | Bracciali Blangonga rame, Spira Ukanlos |
-| Guardia 3 · Fortezza 1 | Bracciali Basarios |
-| Guardia 3 · Lampo 2 | — |
-| Guardia 3 · Lampo 2 · Dea bendata 1 | Spira Shagaru Magala |
-| Guardia 3 · Occhio critico 2 | Spira Kushala Daora |
-| Guardia 3 · Ricerca dello status 1 | Elmo Plesioth |
-| Guardia 3 · Schivata critica 2 | Schinieri Kushala Daora ruggine |
-| Guardia 3 · Vita su 1 | Schinieri Tigrex |
-| Incessante 2 · Furia 2 | — |
-| Incessante 2 · Lampo 2 | Cotta Kirin |
-| Incessante 3 | Bracciali Cephalos, Elmo Re Shakalaka |
-| Incessante 3 · Adrenalina 2 | Elmo Shagaru Magala |
-| Incessante 3 · Attacco furtivo 2 | Cotta Nargacuga |
-| Incessante 3 · Benedizione 1 | Bracciali Seltas |
-| Incessante 3 · Difesa su 2 | Schinieri Fatalis bianco |
-| Incessante 3 · Lampo 2 | Cotta Fatalis, Elmo Rathalos argentato, Spira Rathalos azzurro |
-| Incessante 3 · Lupo solitario 2 | Schinieri Shogun Ceanataur |
-| Incessante 3 · Stamina su 2 | — |
-| Incoraggiare 2 · Maestro del Ko 1 | — |
-| Indebolito 2 | Spira Grande Insetto Tuono |
-| Indebolito 2 · Anormalità 2 | Cotta Yian Garuga |
-| Indebolito 2 · Difesa su 2 | Schinieri Nerscylla |
-| Indebolito 2 · Evasione assoluta 2 | Bracciali Nargacuga |
-| Indebolito 2 · Giocoliere 1 | — |
-| Indebolito 2 · Occhio critico 1 | Spira Seltas |
-| Indebolito 2 · Oscurità 1 | — |
-| Indebolito 2 · Oscurità 2 | Bracciali Cephadrome |
-| Indebolito 2 · Ricerca dello status 1 | Schinieri Regina Vespoid |
-| Indebolito 2 · Spirito di gruppo 2 | Bracciali Giadrome |
-| Indebolito 2 · Stamina su 2 | — |
-| Indebolito 2 · Stamina su 2 · Versatile 1 | Elmo Astalos |
-| Instancabile 1 | Spira Saggezza |
-| Instancabile 2 | Cotta Avidità, Cotta Fortuna, Elmo Grande Insetto Tuono |
-| Instancabile 2 · Evasione 2 | — |
-| Instancabile 2 · Evasione 2 · Rifornimento 1 | Spira Mizutsune |
-| Instancabile 2 · Tutto per tutto 2 | Elmo Ludroth Reale |
-| Instancabile 3 | Cotta Genprey, Schinieri Vespoid |
-| Instancabile 3 · Colpo fortunato 1 | Elmo Lao-Shan Lung |
-| Instancabile 3 · Giocoliere 1 | Elmo Alatreon |
-| Instancabile 3 · Guardia 2 | Spira Gravios |
-| Instancabile 3 · Indebolito 2 | Schinieri Rathalos argentato, Spira Fatalis |
-| Instancabile 3 · Lampo 2 | Bracciali Seregios, Schinieri Rathalos azzurro |
-| Instancabile 3 · Oscurità 2 | Spira Nakarkos |
-| Instancabile 3 · Recupero 2 | Bracciali Chameleos |
-| Instancabile 3 · Tenacia 1 | Schinieri Amatsu, Schinieri Gravios nero |
-| Kickboxer 2 | Bracciali Conga |
-| Lampo 2 | Bracciali Ceanataur, Elmo Giaprey |
-| Lampo 2 · Benedizione 1 | Bracciali Shogun Ceanataur |
-| Lampo 2 · Carica su 1 | Bracciali Fatalis cremisi |
-| Lampo 2 · Colpo doppio 2 | Spira Astalos |
-| Lampo 2 · Difesa su 2 | Spira Nargacuga |
-| Lampo 2 · Evasione 2 | — |
-| Lampo 2 · Evasione potente 2 | — |
-| Lampo 2 · Indebolito 2 | Elmo Fatalis bianco, Elmo Kirin, Schinieri Valstrax |
-| Lampo 2 · Instancabile 2 | Bracciali Barioth |
-| Lampo 2 · Pazienza 1 | Spira Valstrax |
-| Lampo 2 · Peso piuma 1 | Elmo Yian Kut-Ku |
-| Lampo 2 · Ripresa 2 | — |
-| Lampo 2 · Stamina su 2 | Spira Kirin |
-| Lampo 2 · Tutto per tutto 2 | Spira Teostra |
-| Lampo 2 · Vita su 1 | Bracciali Velocidrome |
-| Lupo solitario 2 | Bracciali Hornetaur |
-| Lupo solitario 2 · Anormalità 2 | Spira Agnaktor |
-| Lupo solitario 2 · Evasione 2 | Spira Bulldrome |
-| Lupo solitario 2 · Evasione assoluta 2 | — |
-| Lupo solitario 2 · Guardia 1 | Cotta Cephadrome |
-| Lupo solitario 2 · Lampo 2 | Elmo Lavasioth |
-| Lupo solitario 2 · Opportunista 2 | Bracciali Glavenus |
-| Lupo solitario 3 | Bracciali Giaprey, Elmo Cephalos, Elmo Remobra |
-| Lupo solitario 3 · Colpo fortunato 1 | Spira Najarala |
-| Lupo solitario 3 · Evasione assoluta 1 | Spira Velociprey |
-| Lupo solitario 3 · Furia 1 | Bracciali Malfestio, Schinieri Kushala Daora |
-| Lupo solitario 3 · Incessante 2 | Cotta Amatsu, Schinieri Shogun Ceanataur terra |
-| Lupo solitario 3 · Indebolito 2 | Elmo Rathalos |
-| Lupo solitario 3 · Lampo 2 | Bracciali Alatreon, Elmo Fatalis |
-| Lupo solitario 3 · Pacifico 1 · Tenacia 1 | — |
-| Lupo solitario 3 · Pazienza 1 | Bracciali Gobul |
-| Lupo solitario 3 · Recupero 2 | Spira Rajang furioso |
-| Lupo solitario 3 · Scherma 2 | Bracciali Rathalos azzurro |
-| Lupo solitario 3 · Scherma 2 · Versatile 1 | Elmo Valstrax |
-| Lupo solitario 3 · Spartito d'attacco 1 | — |
-| Lupo solitario 3 · Stamina su 2 | — |
-| Lupo solitario 3 · Tenacia 1 | Cotta Tigrex |
-| Medicina 2 | Bracciali Grande Insetto Tuono, Elmo Iodrome, Spira Remobra |
-| Medicina 2 · Anormalità 2 | Elmo Malfestio, Spira Gypceros |
-| Medicina 2 · Difesa su 1 | Bracciali Hypnocatrice |
-| Medicina 2 · Difesa su 2 · Maledizione 1 | — |
-| Medicina 2 · Economo 2 | Cotta Qurupeco |
-| Medicina 2 · Ferite aperte 2 | Elmo Yian Garuga |
-| Medicina 2 · Furia 2 | — |
-| Medicina 2 · Incoraggiare 2 | — |
-| Medicina 3 | Cotta Ioprey |
-| Medicina 3 · Evasione 2 | Bracciali Congalala smeraldo |
-| Medicina 3 · Guardia 2 | Schinieri Deviljho |
-| Medicina 3 · Incessante 2 | Cotta Ludroth Reale |
-| Medicina 3 · Instancabile 2 | Cotta Rathian rosa |
-| Medicina 3 · Recupero 2 | Spira Plesioth verde |
-| Metabolismo 2 · Ripresa 1 | Bracciali Khezu |
-| Metabolismo 3 · Stamina su 2 | Spira Deviljho |
-| Occhio critico 2 · Anormalità 2 | Schinieri Plesioth |
-| Occhio critico 2 · Attacco su 1 | Spira Gendrome |
-| Occhio critico 2 · Attacco su 2 | Cotta Blangonga |
-| Occhio critico 2 · Colpo doppio 2 | — |
-| Occhio critico 2 · Difesa su 2 | — |
-| Occhio critico 2 · Evasione 2 | Schinieri Basarios |
-| Occhio critico 2 · Fomentare 2 | Spira Gobul |
-| Occhio critico 2 · Indebolito 2 | — |
-| Occhio critico 2 · Instancabile 2 | Schinieri Agnaktor |
-| Occhio critico 2 · Lampo 2 | — |
-| Occhio critico 2 · Lupo solitario 2 | — |
-| Occhio critico 2 · Medicina 2 | Spira Gypceros porpora |
-| Occhio critico 2 · Opportunista 2 | — |
-| Occhio critico 2 · Punto debole 2 | — |
-| Occhio critico 2 · Spartito della stamina 1 | Bracciali Re Shakalaka |
-| Occhio critico 2 · Status up 2 | — |
-| Occhio critico 3 | Cotta Grande Insetto Tuono, Elmo Velociprey |
-| Occhio critico 3 · Adrenalina 2 | Schinieri Rathian |
-| Occhio critico 3 · Amicizia 2 | Schinieri Rathian rosa |
-| Occhio critico 3 · Attacco fatica 1 | Cotta Uragaan |
-| Occhio critico 3 · Carica su 1 | Bracciali Monoblos bianco |
-| Occhio critico 3 · Concentrazione 2 | Spira Diablos |
-| Occhio critico 3 · Guardia 2 | Cotta Plesioth verde |
-| Occhio critico 3 · Indebolito 2 | Elmo Gore Magala |
-| Occhio critico 3 · Kickboxer 2 | Schinieri Rajang |
-| Occhio critico 3 · Kickboxer 2 · Maledizione 1 | — |
-| Occhio critico 3 · Stamina su 2 | Schinieri Ukanlos |
-| Opportunista 2 | Elmo Giadrome |
-| Opportunista 2 · Allenato 2 | Spira Tetsucabra |
-| Opportunista 2 · Anormalità 2 | Elmo Regina Vespoid |
-| Opportunista 2 · Compensazione 1 | Schinieri Yian Garuga |
-| Opportunista 2 · Difesa su 1 | Cotta Iodrome |
-| Opportunista 2 · Furia 2 | Elmo Blangonga |
-| Opportunista 2 · Incessante 2 | — |
-| Opportunista 2 · Indebolito 2 | — |
-| Opportunista 2 · Kickboxer 2 | — |
-| Opportunista 2 · Punto debole 2 | — |
-| Opportunista 2 · Scherma 2 | Schinieri Yian Kut-Ku blu |
-| Opportunista 2 · Stamina su 2 | — |
-| Opportunista 2 · Tenacia 1 | — |
-| Opportunista 2 · Vita su 2 | — |
-| Opportunista 3 | Bracciali Bullfango, Elmo Ceanataur, Schinieri Cephalos |
-| Opportunista 3 · Evasione 2 · Pacifico 1 | — |
-| Opportunista 3 · Instancabile 2 | Cotta Blangonga rame |
-| Opportunista 3 · Ricerca dello status 1 | — |
-| Opportunista 3 · Scherma 2 | Elmo Monoblos bianco |
-| Opportunista 3 · Stamina su 2 | Elmo Akantor |
-| Oscurità 2 | Elmo Daimyo Hermitaur, Schinieri Conga |
-| Oscurità 2 · Carica su 1 | Cotta Akantor |
-| Oscurità 2 · Colpo doppio 2 | Cotta Gobul |
-| Oscurità 2 · Giocoliere 1 | Elmo Barioth |
-| Oscurità 2 · Vita su 2 | Schinieri Seltas Regina |
-| Pazienza 1 · Guardia 1 | Bracciali Remobra |
-| Punto debole 2 | Schinieri Grande Insetto Tuono |
-| Punto debole 2 · Carica su 1 | Spira Monoblos |
-| Punto debole 2 · Colpo fortunato 1 | Schinieri Kirin |
-| Punto debole 2 · Difesa su 2 | Schinieri Cephadrome |
-| Punto debole 2 · Evasione assoluta 2 | — |
-| Punto debole 2 · Fomentare 2 | — |
-| Punto debole 2 · Fortezza 2 | — |
-| Punto debole 2 · Furia 2 | — |
-| Punto debole 2 · Indebolito 1 | — |
-| Punto debole 2 · Indebolito 1 · Versatile 1 | Elmo Velocidrome |
-| Punto debole 2 · Indebolito 2 | — |
-| Punto debole 2 · Lampo 2 | Cotta Astalos, Elmo Nargacuga, Schinieri Barioth |
-| Punto debole 2 · Oscurità 2 | Bracciali Daimyo Hermitaur prugna, Elmo Agnaktor, Schinieri Seltas, Spira Seltas Regina |
-| Punto debole 2 · Scherma 2 | — |
-| Punto debole 3 | — |
-| Punto debole 3 · Difesa su 2 | Elmo Fatalis cremisi |
-| Punto debole 3 · Indebolito 2 | — |
-| Punto debole 3 · Indebolito 2 · Rifornimento 1 | Spira Seregios |
-| Punto debole 3 · Lampo 1 | Cotta Giaprey |
-| Punto debole 3 · Lampo 2 | Cotta Fatalis bianco, Cotta Rathalos argentato, Elmo Shogun Ceanataur terra |
-| Punto debole 3 · Opportunista 2 | Cotta Shogun Ceanataur |
-| Punto debole 3 · Oscurità 2 | Cotta Monoblos bianco |
-| Punto debole 3 · Spaccamostri 2 | Schinieri Glavenus |
-| Punto debole 3 · Tenacia 1 | Cotta Rathalos azzurro, Schinieri Fatalis |
-| Punto debole 3 · Vita su 2 | Bracciali Gore Magala |
-| Punto debole 3 · Vita su 2 · Compensazione 1 | Bracciali Valstrax |
-| Recupero 2 | Elmo Avidità, Elmo Saggezza |
-| Recupero 2 · Amicizia 1 | Bracciali Iodrome |
-| Recupero 2 · Attacco su 1 | Schinieri Barroth |
-| Recupero 2 · Evasione assoluta 2 | Cotta Gypceros |
-| Recupero 2 · Lupo solitario 1 | Bracciali Congalala |
-| Recupero 2 · Ricerca dello status 1 | Spira Khezu |
-| Recupero 2 · Scherma 1 | Spira Daimyo Hermitaur |
-| Recupero 3 | Bracciali Ioprey, Spira Conga |
-| Recupero 3 · Attacco sonno 1 | Elmo Nerscylla |
-| Recupero 3 · Attacco veleno 1 | Elmo Najarala |
-| Recupero 3 · Colpo doppio 2 | Elmo Basarios |
-| Recupero 3 · Colpo fortunato 1 | Bracciali Gravios nero |
-| Recupero 3 · Difesa su 1 | Cotta Mizutsune |
-| Recupero 3 · Giocoliere 1 | Schinieri Ludroth Reale |
-| Recupero 3 · Peso piuma 1 | Cotta Plesioth |
-| Recupero 3 · Ripresa 1 | Bracciali Gammoth, Elmo Gypceros porpora |
-| Recupero 3 · Spartito d'attacco 1 | Elmo Rajang |
-| Recupero 3 · Spartito della stamina 1 | Elmo Kushala Daora |
-| Recupero 3 · Stamina su 2 | Cotta Kushala Daora ruggine |
-| Ricerca dello status 1 | Schinieri Remobra |
-| Ricercatore 3 · Tenacia 1 | Bracciali Yama Tsukami |
-| Ripresa 2 | Elmo Gendrome |
-| Ripresa 2 · Attacco sonno 1 | — |
-| Ripresa 2 · Colpo fortunato 1 | — |
-| Ripresa 2 · Evasione assoluta 2 | Spira Re Shakalaka |
-| Ripresa 2 · Giocoliere 1 | — |
-| Ripresa 2 · Peso piuma 1 | — |
-| Ripresa 2 · Recupero 1 | — |
-| Ripresa 2 · Tenacia 1 | — |
-| Ripresa 2 · Vita su 1 | Cotta Regina Vespoid |
-| Ripresa 3 · Anormalità 2 | Schinieri Malfestio |
-| Ripresa 3 · Dinamitardo 1 | Elmo Brachydios |
-| Ripresa 3 · Fortezza 2 | Spira Yian Kut-Ku blu |
-| Ripresa 3 · Guardia 2 | Bracciali Tetsucabra |
-| Ripresa 3 · Indebolito 2 | Elmo Zinogre |
-| Ripresa 3 · Re del Kickboxing 1 | — |
-| Scherma 2 | Bracciali Bulldrome |
-| Scherma 2 · Evasione assoluta 2 | Cotta Gammoth, Elmo Daimyo Hermitaur prugna |
-| Scherma 2 · Stamina su 1 | Elmo Seltas |
-| Scherma 3 · Attacco paralisi 1 | Schinieri Zinogre |
-| Scherma 3 · Colpo doppio 2 | Bracciali Amatsu |
-| Scherma 3 · Colpo fortunato 1 | Bracciali Fatalis bianco |
-| Scherma 3 · Conversione critica 1 | Cotta Nakarkos |
-| Scherma 3 · Evasione 2 | Elmo Khezu rosso, Schinieri Uragaan |
-| Scherma 3 · Instancabile 2 | Schinieri Diablos nera |
-| Scherma 3 · Lampo 1 | Spira Ceanataur, Spira Giaprey |
-| Scherma 3 · Oscurità 2 | Schinieri Akantor |
-| Scherma 3 · Punto debole 1 | Elmo Mizutsune, Elmo Shogun Ceanataur |
-| Scherma 3 · Tenacia 1 | Bracciali Lao-Shan Lung |
-| Schivata critica 2 · Attacco fatica 1 | Cotta Bulldrome |
-| Schivata critica 2 · Pazienza 1 | Bracciali Tigrex |
-| Schivata critica 2 · Recupero 1 | Spira Hypnocatrice |
-| Sovraccarico 2 · Ricercatore 2 | Schinieri Yian Kut-Ku |
-| Sovraccarico 2 · Ripresa 2 | — |
-| Sovraccarico 2 · Stamina su 2 | Cotta Yian Kut-Ku blu |
-| Sovraccarico 3 · Amicizia 1 | Elmo Yian Kut-Ku blu |
-| Sovraccarico 3 · Balistica 2 | Elmo Gravios nero |
-| Sovraccarico 3 · Difesa su 2 | Bracciali Shen Gaoren |
-| Sovraccarico 3 · Incessante 2 | Spira Lagiacrus |
-| Sovraccarico 3 · Instancabile 2 | Bracciali Lagiacrus |
-| Sovraccarico 3 · Recupero 2 | Schinieri Gravios |
-| Sovraccarico 3 · Stamina su 2 | Cotta Gravios nero, Cotta Lagiacrus |
-| Spaccamostri 3 · Lampo 2 | Cotta Brachydios |
-| Specialista delle parti 3 | Schinieri Ceanataur |
-| Specialista delle parti 3 · Cartucciera 2 | Cotta Shen Gaoren |
-| Stamina su 2 | Cotta Gendrome |
-| Stamina su 2 · Pazienza 1 | Elmo Amatsu |
-| Stamina su 3 · Lupo solitario 2 | Schinieri Teostra |
-| Status up 2 · Ferite aperte 2 | Elmo Glavenus |
-| Status up 2 · Fortezza 2 | Cotta Daimyo Hermitaur prugna |
-| Status up 2 · Incessante 2 | Bracciali Yian Garuga |
-| Status up 2 · Instancabile 1 | Elmo Cephadrome |
-| Status up 2 · Oscurità 2 | Elmo Seltas Regina |
-| Status up 2 · Ricerca dello status 1 | — |
-| Status up 2 · Ripresa 2 | — |
-| Status up 2 · Spartito d'attacco 1 | Spira Qurupeco |
-| Status up 3 | Cotta Remobra, Elmo Ioprey |
-| Status up 3 · Attacco paralisi 1 | Cotta Khezu |
-| Status up 3 · Lampo 2 | Schinieri Monoblos |
-| Tutto per tutto 2 · Sopravvivenza 2 | Elmo Gammoth |
-| Tutto per tutto 2 · Spaccamostri 1 | Elmo Barroth |
-| Tutto per tutto 3 · Lampo 2 | — |
-| Tutto per tutto 3 · Occhio critico 2 | Elmo Lunastra |
-| Vita su 1 | Spira Avidità, Spira Fortuna |
-| Vita su 2 | Cotta Saggezza |
-| Vita su 2 · Difesa su 2 | — |
-| Vita su 2 · Fortezza 2 | Spira Barroth |
-| Vita su 2 · Metabolismo 2 | Schinieri Gobul |
-| Vita su 2 · Ricerca dello status 1 | Spira Iodrome |
-| Vita su 3 | Cotta Conga, Elmo Hermitaur |
-| Vita su 3 · Colpo doppio 2 | Spira Congalala smeraldo |
-| Vita su 3 · Lampo 2 | Spira Fatalis cremisi |
-| Vita su 3 · Rifornimento 1 | Spira Ioprey |
-| Vita su 3 · Ripresa 2 | Schinieri Lagiacrus |
-| Vita su 3 · Schivata critica 2 · Pacifico 1 | — |
+| [Gemma Bracciali Agnaktor](../oggetti/gemma-bracciali-agnaktor.md) | Oscurità +2, Bonus critico +2 |
+| [Gemma Bracciali Akantor](../oggetti/gemma-bracciali-akantor.md) | Furia +3, Occhio critico +1 |
+| [Gemma Bracciali Alatreon](../oggetti/gemma-bracciali-alatreon.md) | Lupo solitario +3, Lampo +2 |
+| [Gemma Bracciali Amatsu](../oggetti/gemma-bracciali-amatsu.md) | Scherma +3, Colpo doppio +2 |
+| [Gemma Bracciali Astalos](../oggetti/gemma-bracciali-astalos.md) | Lampo +2, Instancabile +1 |
+| [Gemma Bracciali Avidità](../oggetti/gemma-bracciali-avidita.md) | Benedizione +1 |
+| [Gemma Bracciali Barioth](../oggetti/gemma-bracciali-barioth.md) | Lampo +2, Instancabile +1 |
+| [Gemma Bracciali Barroth](../oggetti/gemma-bracciali-barroth.md) | Evasione +2, Ripresa +1 |
+| [Gemma Bracciali Basarios](../oggetti/gemma-bracciali-basarios.md) | Guardia +3, Fortezza +1 |
+| [Gemma Bracciali Blango](../oggetti/gemma-bracciali-blango.md) | Fortezza +3, Instancabile +2 |
+| [Gemma Bracciali Blangonga](../oggetti/gemma-bracciali-blangonga.md) | Adrenalina +3, Re del Kickboxing +1 |
+| [Gemma Bracciali Blangonga rame](../oggetti/gemma-bracciali-blangonga-rame.md) | Colpo disarmato +3, Carica su +1 |
+| [Gemma Bracciali Brachydios](../oggetti/gemma-bracciali-brachydios.md) | Esperto di micce +3, Stamina su +2 |
+| [Gemma Bracciali Bulldrome](../oggetti/gemma-bracciali-bulldrome.md) | Scherma +2 |
+| [Gemma Bracciali Bullfango](../oggetti/gemma-bracciali-bullfango.md) | Opportunista +3 |
+| [Gemma Bracciali Ceanataur](../oggetti/gemma-bracciali-ceanataur.md) | Allenato +2 |
+| [Gemma Bracciali Cephadrome](../oggetti/gemma-bracciali-cephadrome.md) | Instancabile +3, Oscurità +2 |
+| [Gemma Bracciali Cephalos](../oggetti/gemma-bracciali-cephalos.md) | Incessante +3 |
+| [Gemma Bracciali Chameleos](../oggetti/gemma-bracciali-chameleos.md) | Amicizia +3, Ricerca dello status +1 |
+| [Gemma Bracciali Conga](../oggetti/gemma-bracciali-conga.md) | Kickboxer +2 |
+| [Gemma Bracciali Congalala](../oggetti/gemma-bracciali-congalala.md) | Colpo disarmato +2, Pazienza +1 |
+| [Gemma Bracciali Congalala smeraldo](../oggetti/gemma-bracciali-congalala-smeraldo.md) | Medicina +3, Evasione +2 |
+| [Gemma Bracciali Daimyo Hermitaur](../oggetti/gemma-bracciali-daimyo-hermitaur.md) | Fortezza +2, Concentrazione +1 |
+| [Gemma Bracciali Daimyo Hermitaur prugna](../oggetti/gemma-bracciali-daimyo-hermitaur-prugna.md) | Punto debole +2, Oscurità +2 |
+| [Gemma Bracciali Deviljho](../oggetti/gemma-bracciali-deviljho.md) | Evasione assoluta +3, Recupero +3 |
+| [Gemma Bracciali Diablos](../oggetti/gemma-bracciali-diablos.md) | Bonus critico +3, Concentrazione +1 |
+| [Gemma Bracciali Diablos nera](../oggetti/gemma-bracciali-diablos-nera.md) | Furia +3, Ferite aperte +1 |
+| [Gemma Bracciali Fatalis](../oggetti/gemma-bracciali-fatalis.md) | Sovraccarico +3, Dea bendata +1 |
+| [Gemma Bracciali Fatalis bianco](../oggetti/gemma-bracciali-fatalis-bianco.md) | Colpo doppio +3, Colpo fortunato +1 |
+| [Gemma Bracciali Fatalis cremisi](../oggetti/gemma-bracciali-fatalis-cremisi.md) | Lampo +2, Carica su +1 |
+| [Gemma Bracciali Fortuna](../oggetti/gemma-bracciali-fortuna.md) | Difesa su +1 |
+| [Gemma Bracciali Gammoth](../oggetti/gemma-bracciali-gammoth.md) | Recupero +3, Ripresa +1 |
+| [Gemma Bracciali Gendrome](../oggetti/gemma-bracciali-gendrome.md) | Anormalità +2 |
+| [Gemma Bracciali Genprey](../oggetti/gemma-bracciali-genprey.md) | Amicizia +3, Fomentare +1 |
+| [Gemma Bracciali Giadrome](../oggetti/gemma-bracciali-giadrome.md) | Spirito di gruppo +2, Indebolito +1 |
+| [Gemma Bracciali Giaprey](../oggetti/gemma-bracciali-giaprey.md) | Lupo solitario +3 |
+| [Gemma Bracciali Glavenus](../oggetti/gemma-bracciali-glavenus.md) | Opportunista +2, Attacco perforante +1 |
+| [Gemma Bracciali Gobul](../oggetti/gemma-bracciali-gobul.md) | Lupo solitario +3, Pazienza +1 |
+| [Gemma Bracciali Gore Magala](../oggetti/gemma-bracciali-gore-magala.md) | Punto debole +3, Vita su +2 |
+| [Gemma Bracciali Grande Insetto Tuono](../oggetti/gemma-bracciali-grande-insetto-tuono.md) | Medicina +2 |
+| [Gemma Bracciali Gravios](../oggetti/gemma-bracciali-gravios.md) | Balistica +2, Stamina su +2 |
+| [Gemma Bracciali Gravios nero](../oggetti/gemma-bracciali-gravios-nero.md) | Artiglieria +3, Balistica +1 |
+| [Gemma Bracciali Gypceros](../oggetti/gemma-bracciali-gypceros.md) | Anormalità +2, Difesa su +2 |
+| [Gemma Bracciali Gypceros porpora](../oggetti/gemma-bracciali-gypceros-porpora.md) | Vita su +3, Evasione assoluta +2, Dea bendata +1 |
+| [Gemma Bracciali Hermitaur](../oggetti/gemma-bracciali-hermitaur.md) | Guardia +3 |
+| [Gemma Bracciali Hornetaur](../oggetti/gemma-bracciali-hornetaur.md) | Lupo solitario +2 |
+| [Gemma Bracciali Hypnocatrice](../oggetti/gemma-bracciali-hypnocatrice.md) | Medicina +2, Difesa su +1 |
+| [Gemma Bracciali Iodrome](../oggetti/gemma-bracciali-iodrome.md) | Recupero +2, Amicizia +1 |
+| [Gemma Bracciali Ioprey](../oggetti/gemma-bracciali-ioprey.md) | Recupero +3 |
+| [Gemma Bracciali Khezu](../oggetti/gemma-bracciali-khezu.md) | Metabolismo +2, Ripresa +1 |
+| [Gemma Bracciali Khezu rosso](../oggetti/gemma-bracciali-khezu-rosso.md) | Fortezza +3, Attacco su +1 |
+| [Gemma Bracciali Kirin](../oggetti/gemma-bracciali-kirin.md) | Attacco su +2, Ricercatore +2 |
+| [Gemma Bracciali Kushala Daora](../oggetti/gemma-bracciali-kushala-daora.md) | Evasione +2, Maestro d'orchestra +1 |
+| [Gemma Bracciali Kushala Daora ruggine](../oggetti/gemma-bracciali-kushala-daora-ruggine.md) | Fortezza +3, Attacco su +3 |
+| [Gemma Bracciali Lagiacrus](../oggetti/gemma-bracciali-lagiacrus.md) | Sovraccarico +3, Vita su +1 |
+| [Gemma Bracciali Lao-Shan Lung](../oggetti/gemma-bracciali-lao-shan-lung.md) | Schivata critica +3, Benedizione +1 |
+| [Gemma Bracciali Lavasioth](../oggetti/gemma-bracciali-lavasioth.md) | Attacco perforante +2, Evasione +1 |
+| [Gemma Bracciali Ludroth Reale](../oggetti/gemma-bracciali-ludroth-reale.md) | Fortezza +2, Evasione potente +2 |
+| [Gemma Bracciali Lunastra](../oggetti/gemma-bracciali-lunastra.md) | Evasione +3, Cacciatore notturno +2 |
+| [Gemma Bracciali Malfestio](../oggetti/gemma-bracciali-malfestio.md) | Lupo solitario +3, Furia +1 |
+| [Gemma Bracciali Mizutsune](../oggetti/gemma-bracciali-mizutsune.md) | Fomentare +2, Evasione potente +1 |
+| [Gemma Bracciali Monoblos](../oggetti/gemma-bracciali-monoblos.md) | Allenato +2, Attacco su +2 |
+| [Gemma Bracciali Monoblos bianco](../oggetti/gemma-bracciali-monoblos-bianco.md) | Status up +3, Carica su +1 |
+| [Gemma Bracciali Najarala](../oggetti/gemma-bracciali-najarala.md) | Attacco su +3, Pazienza +1 |
+| [Gemma Bracciali Nakarkos](../oggetti/gemma-bracciali-nakarkos.md) | Attacco forte +3, Evasione potente +2 |
+| [Gemma Bracciali Nargacuga](../oggetti/gemma-bracciali-nargacuga.md) | Evasione assoluta +2, Indebolito +1 |
+| [Gemma Bracciali Nerscylla](../oggetti/gemma-bracciali-nerscylla.md) | Medicina +2, Concentrazione +2 |
+| [Gemma Bracciali Plesioth](../oggetti/gemma-bracciali-plesioth.md) | Vita su +3, Anormalità +2 |
+| [Gemma Bracciali Plesioth verde](../oggetti/gemma-bracciali-plesioth-verde.md) | Anormalità +3, Evasione potente +1 |
+| [Gemma Bracciali Qurupeco](../oggetti/gemma-bracciali-qurupeco.md) | Fomentare +2, Stamina su +2 |
+| [Gemma Bracciali Rajang](../oggetti/gemma-bracciali-rajang.md) | Adrenalina +3, Schivata critica +1 |
+| [Gemma Bracciali Rajang furioso](../oggetti/gemma-bracciali-rajang-furioso.md) | Evasione assoluta +3, Opportunista +1 |
+| [Gemma Bracciali Rathalos](../oggetti/gemma-bracciali-rathalos.md) | Furia +3 |
+| [Gemma Bracciali Rathalos argentato](../oggetti/gemma-bracciali-rathalos-argentato.md) | Amicizia +3 |
+| [Gemma Bracciali Rathalos azzurro](../oggetti/gemma-bracciali-rathalos-azzurro.md) | Lupo solitario +3, Attacco perforante +3 |
+| [Gemma Bracciali Rathian](../oggetti/gemma-bracciali-rathian.md) | Fortezza +2, Guardia +1 |
+| [Gemma Bracciali Rathian dorata](../oggetti/gemma-bracciali-rathian-dorata.md) | Bonus critico +3 |
+| [Gemma Bracciali Rathian rosa](../oggetti/gemma-bracciali-rathian-rosa.md) | Evasione assoluta +3, Opportunista +3 |
+| [Gemma Bracciali Re Shakalaka](../oggetti/gemma-bracciali-re-shakalaka.md) | Occhio critico +2, Spartito della stamina +1 |
+| [Gemma Bracciali Regina Vespoid](../oggetti/gemma-bracciali-regina-vespoid.md) | Attacco su +2, Difesa su +1 |
+| [Gemma Bracciali Remobra](../oggetti/gemma-bracciali-remobra.md) | Pazienza +1, Guardia +1 |
+| [Gemma Bracciali Saggezza](../oggetti/gemma-bracciali-saggezza.md) | Difesa su +1 |
+| [Gemma Bracciali Seltas](../oggetti/gemma-bracciali-seltas.md) | Incessante +3, Benedizione +1 |
+| [Gemma Bracciali Seltas Regina](../oggetti/gemma-bracciali-seltas-regina.md) | Allenato +2, Opportunista +2 |
+| [Gemma Bracciali Seregios](../oggetti/gemma-bracciali-seregios.md) | Instancabile +3, Lampo +2 |
+| [Gemma Bracciali Shagaru Magala](../oggetti/gemma-bracciali-shagaru-magala.md) | Attacco su +3, Oscurità +2 |
+| [Gemma Bracciali Shen Gaoren](../oggetti/gemma-bracciali-shen-gaoren.md) | Sovraccarico +3, Benedizione +1 |
+| [Gemma Bracciali Shogun Ceanataur](../oggetti/gemma-bracciali-shogun-ceanataur.md) | Lampo +2, Benedizione +1 |
+| [Gemma Bracciali Shogun Ceanataur terra](../oggetti/gemma-bracciali-shogun-ceanataur-terra.md) | Attacco su +3, Amicizia +2 |
+| [Gemma Bracciali Teostra](../oggetti/gemma-bracciali-teostra.md) | Punto debole +3, Amicizia +2 |
+| [Gemma Bracciali Tetsucabra](../oggetti/gemma-bracciali-tetsucabra.md) | Guardia +3, Ripresa +2 |
+| [Gemma Bracciali Tigrex](../oggetti/gemma-bracciali-tigrex.md) | Schivata critica +2, Pazienza +1 |
+| [Gemma Bracciali Ukanlos](../oggetti/gemma-bracciali-ukanlos.md) | Fortezza +3, Ripresa +2, Sopravvivenza +1 |
+| [Gemma Bracciali Uragaan](../oggetti/gemma-bracciali-uragaan.md) | Attacco perforante +3, Guardia +3 |
+| [Gemma Bracciali Valstrax](../oggetti/gemma-bracciali-valstrax.md) | Punto debole +3, Compensazione +1 |
+| [Gemma Bracciali Velocidrome](../oggetti/gemma-bracciali-velocidrome.md) | Lampo +2, Vita su +1 |
+| [Gemma Bracciali Velociprey](../oggetti/gemma-bracciali-velociprey.md) | Adrenalina +2, Peso piuma +1 |
+| [Gemma Bracciali Vespoid](../oggetti/gemma-bracciali-vespoid.md) | Colpo doppio +3 |
+| [Gemma Bracciali Yama Tsukami](../oggetti/gemma-bracciali-yama-tsukami.md) | Ricercatore +3, Tenacia +1 |
+| [Gemma Bracciali Yian Garuga](../oggetti/gemma-bracciali-yian-garuga.md) | Status up +2, Incessante +1 |
+| [Gemma Bracciali Yian Kut-Ku](../oggetti/gemma-bracciali-yian-kut-ku.md) | Attacco su +3, Stamina su +2 |
+| [Gemma Bracciali Yian Kut-Ku blu](../oggetti/gemma-bracciali-yian-kut-ku-blu.md) | Artiglieria +2, Cartucciera +2 |
+| [Gemma Bracciali Zinogre](../oggetti/gemma-bracciali-zinogre.md) | Furia +3, Colpo doppio +2 |
+| [Gemma Cotta Agnaktor](../oggetti/gemma-cotta-agnaktor.md) | Amicizia +3, Bonus critico +2 |
+| [Gemma Cotta Akantor](../oggetti/gemma-cotta-akantor.md) | Oscurità +2, Carica su +1 |
+| [Gemma Cotta Alatreon](../oggetti/gemma-cotta-alatreon.md) | Furia +3, Stamina su +3 |
+| [Gemma Cotta Amatsu](../oggetti/gemma-cotta-amatsu.md) | Lupo solitario +3, Incessante +3 |
+| [Gemma Cotta Astalos](../oggetti/gemma-cotta-astalos.md) | Allenato +2, Incessante +1 |
+| [Gemma Cotta Avidità](../oggetti/gemma-cotta-avidita.md) | Instancabile +2 |
+| [Gemma Cotta Barioth](../oggetti/gemma-cotta-barioth.md) | Attacco su +2, Colpo doppio +2 |
+| [Gemma Cotta Barroth](../oggetti/gemma-cotta-barroth.md) | Concentrazione +2, Carica su +1 |
+| [Gemma Cotta Basarios](../oggetti/gemma-cotta-basarios.md) | Dinamitardo +2, Evasione potente +2, Difesa su +2 |
+| [Gemma Cotta Blango](../oggetti/gemma-cotta-blango.md) | Difesa su +3 |
+| [Gemma Cotta Blangonga](../oggetti/gemma-cotta-blangonga.md) | Attacco su +3, Occhio critico +2 |
+| [Gemma Cotta Blangonga rame](../oggetti/gemma-cotta-blangonga-rame.md) | Opportunista +3, Incoraggiare +2 |
+| [Gemma Cotta Brachydios](../oggetti/gemma-cotta-brachydios.md) | Spaccamostri +3, Allenato +2 |
+| [Gemma Cotta Bulldrome](../oggetti/gemma-cotta-bulldrome.md) | Schivata critica +2, Attacco fatica +1 |
+| [Gemma Cotta Bullfango](../oggetti/gemma-cotta-bullfango.md) | Furia +3, Tenacia +1 |
+| [Gemma Cotta Ceanataur](../oggetti/gemma-cotta-ceanataur.md) | Fortezza +3 |
+| [Gemma Cotta Cephadrome](../oggetti/gemma-cotta-cephadrome.md) | Lupo solitario +2, Guardia +1 |
+| [Gemma Cotta Cephalos](../oggetti/gemma-cotta-cephalos.md) | Attacco perforante +3 |
+| [Gemma Cotta Chameleos](../oggetti/gemma-cotta-chameleos.md) | Anormalità +3, Benedizione +1 |
+| [Gemma Cotta Conga](../oggetti/gemma-cotta-conga.md) | Vita su +3 |
+| [Gemma Cotta Congalala](../oggetti/gemma-cotta-congalala.md) | Recupero +3, Re del Kickboxing +1 |
+| [Gemma Cotta Congalala smeraldo](../oggetti/gemma-cotta-congalala-smeraldo.md) | Economo +3, Ricerca dello status +1 |
+| [Gemma Cotta Daimyo Hermitaur](../oggetti/gemma-cotta-daimyo-hermitaur.md) | Guardia +2, Status up +1 |
+| [Gemma Cotta Daimyo Hermitaur prugna](../oggetti/gemma-cotta-daimyo-hermitaur-prugna.md) | Fortezza +2, Status up +2 |
+| [Gemma Cotta Deviljho](../oggetti/gemma-cotta-deviljho.md) | Fortezza +3, Maledizione +1 |
+| [Gemma Cotta Diablos](../oggetti/gemma-cotta-diablos.md) | Lupo solitario +3, Pacifico +1 |
+| [Gemma Cotta Diablos nera](../oggetti/gemma-cotta-diablos-nera.md) | Opportunista +3, Pacifico +1 |
+| [Gemma Cotta Fatalis](../oggetti/gemma-cotta-fatalis.md) | Incessante +3, Lampo +2 |
+| [Gemma Cotta Fatalis bianco](../oggetti/gemma-cotta-fatalis-bianco.md) | Punto debole +3, Oscurità +2 |
+| [Gemma Cotta Fatalis cremisi](../oggetti/gemma-cotta-fatalis-cremisi.md) | Anormalità +3, Vita su +3 |
+| [Gemma Cotta Fortuna](../oggetti/gemma-cotta-fortuna.md) | Instancabile +2 |
+| [Gemma Cotta Gammoth](../oggetti/gemma-cotta-gammoth.md) | Evasione assoluta +2, Scherma +1 |
+| [Gemma Cotta Gendrome](../oggetti/gemma-cotta-gendrome.md) | Stamina su +2 |
+| [Gemma Cotta Genprey](../oggetti/gemma-cotta-genprey.md) | Instancabile +3 |
+| [Gemma Cotta Giadrome](../oggetti/gemma-cotta-giadrome.md) | Attacco su +3 |
+| [Gemma Cotta Giaprey](../oggetti/gemma-cotta-giaprey.md) | Punto debole +3, Oscurità +1 |
+| [Gemma Cotta Glavenus](../oggetti/gemma-cotta-glavenus.md) | Bonus critico +2, Indebolito +2 |
+| [Gemma Cotta Gobul](../oggetti/gemma-cotta-gobul.md) | Colpo doppio +2, Fomentare +2 |
+| [Gemma Cotta Gore Magala](../oggetti/gemma-cotta-gore-magala.md) | Furia +3, Guardia +1 |
+| [Gemma Cotta Grande Insetto Tuono](../oggetti/gemma-cotta-grande-insetto-tuono.md) | Occhio critico +3 |
+| [Gemma Cotta Gravios](../oggetti/gemma-cotta-gravios.md) | Sovraccarico +3, Evasione +2 |
+| [Gemma Cotta Gravios nero](../oggetti/gemma-cotta-gravios-nero.md) | Sovraccarico +3, Status up +1 |
+| [Gemma Cotta Gypceros](../oggetti/gemma-cotta-gypceros.md) | Recupero +2, Evasione assoluta +2 |
+| [Gemma Cotta Gypceros porpora](../oggetti/gemma-cotta-gypceros-porpora.md) | Anormalità +3, Ripresa +1 |
+| [Gemma Cotta Hermitaur](../oggetti/gemma-cotta-hermitaur.md) | Fortezza +2 |
+| [Gemma Cotta Hornetaur](../oggetti/gemma-cotta-hornetaur.md) | Attacco su +3 |
+| [Gemma Cotta Hypnocatrice](../oggetti/gemma-cotta-hypnocatrice.md) | Guardia +3, Evasione assoluta +2, Cacciatore notturno +1 |
+| [Gemma Cotta Iodrome](../oggetti/gemma-cotta-iodrome.md) | Opportunista +2, Difesa su +1 |
+| [Gemma Cotta Ioprey](../oggetti/gemma-cotta-ioprey.md) | Medicina +3 |
+| [Gemma Cotta Khezu](../oggetti/gemma-cotta-khezu.md) | Status up +3, Attacco paralisi +1 |
+| [Gemma Cotta Khezu rosso](../oggetti/gemma-cotta-khezu-rosso.md) | Adrenalina +3, Tenacia +1 |
+| [Gemma Cotta Kirin](../oggetti/gemma-cotta-kirin.md) | Incessante +2, Allenato +2 |
+| [Gemma Cotta Kushala Daora](../oggetti/gemma-cotta-kushala-daora.md) | Difesa su +3, Sopravvivenza +2 |
+| [Gemma Cotta Kushala Daora ruggine](../oggetti/gemma-cotta-kushala-daora-ruggine.md) | Adrenalina +3, Status up +2 |
+| [Gemma Cotta Lagiacrus](../oggetti/gemma-cotta-lagiacrus.md) | Sovraccarico +3, Stamina su +3 |
+| [Gemma Cotta Lao-Shan Lung](../oggetti/gemma-cotta-lao-shan-lung.md) | Evasione +3, Guardia +3 |
+| [Gemma Cotta Lavasioth](../oggetti/gemma-cotta-lavasioth.md) | Amicizia +3, Carica su +1 |
+| [Gemma Cotta Ludroth Reale](../oggetti/gemma-cotta-ludroth-reale.md) | Medicina +3, Incessante +1 |
+| [Gemma Cotta Lunastra](../oggetti/gemma-cotta-lunastra.md) | Anormalità +3, Ripresa +2 |
+| [Gemma Cotta Malfestio](../oggetti/gemma-cotta-malfestio.md) | Evasione +2, Ricerca dello status +1 |
+| [Gemma Cotta Mizutsune](../oggetti/gemma-cotta-mizutsune.md) | Recupero +3, Difesa su +1 |
+| [Gemma Cotta Monoblos](../oggetti/gemma-cotta-monoblos.md) | Attacco perforante +2, Indebolito +2 |
+| [Gemma Cotta Monoblos bianco](../oggetti/gemma-cotta-monoblos-bianco.md) | Punto debole +3, Oscurità +2 |
+| [Gemma Cotta Najarala](../oggetti/gemma-cotta-najarala.md) | Anormalità +3, Instancabile +1 |
+| [Gemma Cotta Nakarkos](../oggetti/gemma-cotta-nakarkos.md) | Scherma +3, Conversione critica +1 |
+| [Gemma Cotta Nargacuga](../oggetti/gemma-cotta-nargacuga.md) | Incessante +3, Attacco furtivo +2 |
+| [Gemma Cotta Nerscylla](../oggetti/gemma-cotta-nerscylla.md) | Anormalità +2, Ripresa +2 |
+| [Gemma Cotta Plesioth](../oggetti/gemma-cotta-plesioth.md) | Schivata critica +3, Medicina +1 |
+| [Gemma Cotta Plesioth verde](../oggetti/gemma-cotta-plesioth-verde.md) | Occhio critico +3, Guardia +3 |
+| [Gemma Cotta Qurupeco](../oggetti/gemma-cotta-qurupeco.md) | Incoraggiare +2, Economo +2 |
+| [Gemma Cotta Rajang](../oggetti/gemma-cotta-rajang.md) | Evasione assoluta +3, Opportunista +1 |
+| [Gemma Cotta Rajang furioso](../oggetti/gemma-cotta-rajang-furioso.md) | Kickboxer +2, Maledizione +1 |
+| [Gemma Cotta Rathalos](../oggetti/gemma-cotta-rathalos.md) | Oscurità +2 |
+| [Gemma Cotta Rathalos argentato](../oggetti/gemma-cotta-rathalos-argentato.md) | Lampo +2 |
+| [Gemma Cotta Rathalos azzurro](../oggetti/gemma-cotta-rathalos-azzurro.md) | Punto debole +3, Tenacia +1 |
+| [Gemma Cotta Rathian](../oggetti/gemma-cotta-rathian.md) | Evasione +2, Attacco veleno +1 |
+| [Gemma Cotta Rathian dorata](../oggetti/gemma-cotta-rathian-dorata.md) | Anormalità +3 |
+| [Gemma Cotta Rathian rosa](../oggetti/gemma-cotta-rathian-rosa.md) | Medicina +3, Instancabile +3 |
+| [Gemma Cotta Re Shakalaka](../oggetti/gemma-cotta-re-shakalaka.md) | Colpo doppio +3, Evasione assoluta +1 |
+| [Gemma Cotta Regina Vespoid](../oggetti/gemma-cotta-regina-vespoid.md) | Ripresa +2, Vita su +1 |
+| [Gemma Cotta Remobra](../oggetti/gemma-cotta-remobra.md) | Status up +3 |
+| [Gemma Cotta Saggezza](../oggetti/gemma-cotta-saggezza.md) | Vita su +2 |
+| [Gemma Cotta Seltas](../oggetti/gemma-cotta-seltas.md) | Bonus critico +2, Ripresa +1 |
+| [Gemma Cotta Seltas Regina](../oggetti/gemma-cotta-seltas-regina.md) | Spirito di gruppo +2, Colpo fortunato +1 |
+| [Gemma Cotta Seregios](../oggetti/gemma-cotta-seregios.md) | Attacco su +3, Ricerca dello status +1 |
+| [Gemma Cotta Shagaru Magala](../oggetti/gemma-cotta-shagaru-magala.md) | Bonus critico +3, Punto debole +2 |
+| [Gemma Cotta Shen Gaoren](../oggetti/gemma-cotta-shen-gaoren.md) | Specialista delle parti +3, Cartucciera +1 |
+| [Gemma Cotta Shogun Ceanataur](../oggetti/gemma-cotta-shogun-ceanataur.md) | Punto debole +3, Opportunista +2 |
+| [Gemma Cotta Shogun Ceanataur terra](../oggetti/gemma-cotta-shogun-ceanataur-terra.md) | Bonus critico +3, Spirito di gruppo +3 |
+| [Gemma Cotta Teostra](../oggetti/gemma-cotta-teostra.md) | Furia +2, Ripresa +2 |
+| [Gemma Cotta Tetsucabra](../oggetti/gemma-cotta-tetsucabra.md) | Furia +3, Vita su +2 |
+| [Gemma Cotta Tigrex](../oggetti/gemma-cotta-tigrex.md) | Lupo solitario +3, Tenacia +1 |
+| [Gemma Cotta Ukanlos](../oggetti/gemma-cotta-ukanlos.md) | Evasione assoluta +3, Recupero +2 |
+| [Gemma Cotta Uragaan](../oggetti/gemma-cotta-uragaan.md) | Occhio critico +3, Attacco fatica +1 |
+| [Gemma Cotta Valstrax](../oggetti/gemma-cotta-valstrax.md) | Furia +3, Occhio critico +3 |
+| [Gemma Cotta Velocidrome](../oggetti/gemma-cotta-velocidrome.md) | Amicizia +2 |
+| [Gemma Cotta Velociprey](../oggetti/gemma-cotta-velociprey.md) | Furia +3 |
+| [Gemma Cotta Vespoid](../oggetti/gemma-cotta-vespoid.md) | Anormalità +3 |
+| [Gemma Cotta Yama Tsukami](../oggetti/gemma-cotta-yama-tsukami.md) | Evasione assoluta +3, Guardia +2 |
+| [Gemma Cotta Yian Garuga](../oggetti/gemma-cotta-yian-garuga.md) | Anormalità +2, Indebolito +1 |
+| [Gemma Cotta Yian Kut-Ku](../oggetti/gemma-cotta-yian-kut-ku.md) | Sovraccarico +2, Incessante +1 |
+| [Gemma Cotta Yian Kut-Ku blu](../oggetti/gemma-cotta-yian-kut-ku-blu.md) | Stamina su +3, Sovraccarico +2 |
+| [Gemma Cotta Zinogre](../oggetti/gemma-cotta-zinogre.md) | Anormalità +3, Pazienza +1 |
+| [Gemma Elmo Agnaktor](../oggetti/gemma-elmo-agnaktor.md) | Oscurità +2, Colpo fortunato +1 |
+| [Gemma Elmo Akantor](../oggetti/gemma-elmo-akantor.md) | Opportunista +3, Attacco perforante +2 |
+| [Gemma Elmo Alatreon](../oggetti/gemma-elmo-alatreon.md) | Attacco perforante +3, Giocoliere +1 |
+| [Gemma Elmo Amatsu](../oggetti/gemma-elmo-amatsu.md) | Stamina su +2, Pazienza +1 |
+| [Gemma Elmo Astalos](../oggetti/gemma-elmo-astalos.md) | Stamina su +2, Versatile +1 |
+| [Gemma Elmo Avidità](../oggetti/gemma-elmo-avidita.md) | Recupero +2 |
+| [Gemma Elmo Barioth](../oggetti/gemma-elmo-barioth.md) | Oscurità +2, Giocoliere +1 |
+| [Gemma Elmo Barroth](../oggetti/gemma-elmo-barroth.md) | Tutto per tutto +2, Spaccamostri +1 |
+| [Gemma Elmo Basarios](../oggetti/gemma-elmo-basarios.md) | Recupero +3, Colpo doppio +2 |
+| [Gemma Elmo Blango](../oggetti/gemma-elmo-blango.md) | Guardia +3 |
+| [Gemma Elmo Blangonga](../oggetti/gemma-elmo-blangonga.md) | Furia +2, Indebolito +2 |
+| [Gemma Elmo Blangonga rame](../oggetti/gemma-elmo-blangonga-rame.md) | Furia +3, Indebolito +2 |
+| [Gemma Elmo Brachydios](../oggetti/gemma-elmo-brachydios.md) | Ripresa +2, Dinamitardo +1 |
+| [Gemma Elmo Bulldrome](../oggetti/gemma-elmo-bulldrome.md) | Difesa su +2 |
+| [Gemma Elmo Bullfango](../oggetti/gemma-elmo-bullfango.md) | Guardia +3 |
+| [Gemma Elmo Ceanataur](../oggetti/gemma-elmo-ceanataur.md) | Opportunista +3 |
+| [Gemma Elmo Cephadrome](../oggetti/gemma-elmo-cephadrome.md) | Status up +2, Attacco perforante +1 |
+| [Gemma Elmo Cephalos](../oggetti/gemma-elmo-cephalos.md) | Lupo solitario +3 |
+| [Gemma Elmo Chameleos](../oggetti/gemma-elmo-chameleos.md) | Anormalità +3, Instancabile +1 |
+| [Gemma Elmo Conga](../oggetti/gemma-elmo-conga.md) | Adrenalina +3 |
+| [Gemma Elmo Congalala](../oggetti/gemma-elmo-congalala.md) | Allenato +2, Bonus critico +1 |
+| [Gemma Elmo Congalala smeraldo](../oggetti/gemma-elmo-congalala-smeraldo.md) | Occhio critico +3, Kickboxer +2 |
+| [Gemma Elmo Daimyo Hermitaur](../oggetti/gemma-elmo-daimyo-hermitaur.md) | Oscurità +2 |
+| [Gemma Elmo Daimyo Hermitaur prugna](../oggetti/gemma-elmo-daimyo-hermitaur-prugna.md) | Evasione assoluta +2, Scherma +1 |
+| [Gemma Elmo Deviljho](../oggetti/gemma-elmo-deviljho.md) | Furia +3, Evasione +1 |
+| [Gemma Elmo Diablos](../oggetti/gemma-elmo-diablos.md) | Furia +3, Pacifico +1 |
+| [Gemma Elmo Diablos nera](../oggetti/gemma-elmo-diablos-nera.md) | Concentrazione +2, Pacifico +1 |
+| [Gemma Elmo Fatalis](../oggetti/gemma-elmo-fatalis.md) | Lupo solitario +3, Lampo +2 |
+| [Gemma Elmo Fatalis bianco](../oggetti/gemma-elmo-fatalis-bianco.md) | Allenato +2, Peso piuma +1 |
+| [Gemma Elmo Fatalis cremisi](../oggetti/gemma-elmo-fatalis-cremisi.md) | Punto debole +3, Opportunista +1 |
+| [Gemma Elmo Fortuna](../oggetti/gemma-elmo-fortuna.md) | Benedizione +1 |
+| [Gemma Elmo Gammoth](../oggetti/gemma-elmo-gammoth.md) | Sopravvivenza +2, Tutto per tutto +2, Evasione potente +2 |
+| [Gemma Elmo Gendrome](../oggetti/gemma-elmo-gendrome.md) | Ripresa +2 |
+| [Gemma Elmo Genprey](../oggetti/gemma-elmo-genprey.md) | Anormalità +3 |
+| [Gemma Elmo Giadrome](../oggetti/gemma-elmo-giadrome.md) | Opportunista +2 |
+| [Gemma Elmo Giaprey](../oggetti/gemma-elmo-giaprey.md) | Lampo +2 |
+| [Gemma Elmo Glavenus](../oggetti/gemma-elmo-glavenus.md) | Status up +2, Ferite aperte +2 |
+| [Gemma Elmo Gobul](../oggetti/gemma-elmo-gobul.md) | Fomentare +2, Attacco su +1 |
+| [Gemma Elmo Gore Magala](../oggetti/gemma-elmo-gore-magala.md) | Occhio critico +3, Indebolito +2 |
+| [Gemma Elmo Grande Insetto Tuono](../oggetti/gemma-elmo-grande-insetto-tuono.md) | Instancabile +2 |
+| [Gemma Elmo Gravios](../oggetti/gemma-elmo-gravios.md) | Fortezza +3, Cartucciera +1 |
+| [Gemma Elmo Gravios nero](../oggetti/gemma-elmo-gravios-nero.md) | Sovraccarico +3, Colpo fortunato +1 |
+| [Gemma Elmo Gypceros](../oggetti/gemma-elmo-gypceros.md) | Economo +3 |
+| [Gemma Elmo Gypceros porpora](../oggetti/gemma-elmo-gypceros-porpora.md) | Evasione +3, Ricerca dello status +1 |
+| [Gemma Elmo Hermitaur](../oggetti/gemma-elmo-hermitaur.md) | Vita su +3 |
+| [Gemma Elmo Hornetaur](../oggetti/gemma-elmo-hornetaur.md) | Difesa su +2 |
+| [Gemma Elmo Hypnocatrice](../oggetti/gemma-elmo-hypnocatrice.md) | Concentrazione +2, Attacco sonno +1 |
+| [Gemma Elmo Iodrome](../oggetti/gemma-elmo-iodrome.md) | Medicina +2 |
+| [Gemma Elmo Ioprey](../oggetti/gemma-elmo-ioprey.md) | Status up +3 |
+| [Gemma Elmo Khezu](../oggetti/gemma-elmo-khezu.md) | Fortezza +2, Status up +1 |
+| [Gemma Elmo Khezu rosso](../oggetti/gemma-elmo-khezu-rosso.md) | Schivata critica +3, Evasione +3 |
+| [Gemma Elmo Kirin](../oggetti/gemma-elmo-kirin.md) | Lampo +2, Indebolito +2 |
+| [Gemma Elmo Kushala Daora](../oggetti/gemma-elmo-kushala-daora.md) | Recupero +3, Spartito della stamina +1 |
+| [Gemma Elmo Kushala Daora ruggine](../oggetti/gemma-elmo-kushala-daora-ruggine.md) | Evasione assoluta +3, Difesa su +3 |
+| [Gemma Elmo Lagiacrus](../oggetti/gemma-elmo-lagiacrus.md) | Attacco su +3, Colpo doppio +2 |
+| [Gemma Elmo Lao-Shan Lung](../oggetti/gemma-elmo-lao-shan-lung.md) | Instancabile +3, Colpo fortunato +1 |
+| [Gemma Elmo Lavasioth](../oggetti/gemma-elmo-lavasioth.md) | Lampo +2, Lupo solitario +1 |
+| [Gemma Elmo Ludroth Reale](../oggetti/gemma-elmo-ludroth-reale.md) | Instancabile +2, Tutto per tutto +2 |
+| [Gemma Elmo Lunastra](../oggetti/gemma-elmo-lunastra.md) | Tutto per tutto +3, Occhio critico +2 |
+| [Gemma Elmo Malfestio](../oggetti/gemma-elmo-malfestio.md) | Allenato +2, Benedizione +1 |
+| [Gemma Elmo Mizutsune](../oggetti/gemma-elmo-mizutsune.md) | Scherma +3, Incoraggiare +1 |
+| [Gemma Elmo Monoblos](../oggetti/gemma-elmo-monoblos.md) | Amicizia +2, Lampo +2 |
+| [Gemma Elmo Monoblos bianco](../oggetti/gemma-elmo-monoblos-bianco.md) | Opportunista +3, Scherma +3 |
+| [Gemma Elmo Najarala](../oggetti/gemma-elmo-najarala.md) | Recupero +3, Attacco veleno +1 |
+| [Gemma Elmo Nakarkos](../oggetti/gemma-elmo-nakarkos.md) | Evasione +3, Oscurità +2 |
+| [Gemma Elmo Nargacuga](../oggetti/gemma-elmo-nargacuga.md) | Punto debole +2, Lampo +2 |
+| [Gemma Elmo Nerscylla](../oggetti/gemma-elmo-nerscylla.md) | Recupero +3, Attacco sonno +1 |
+| [Gemma Elmo Plesioth](../oggetti/gemma-elmo-plesioth.md) | Guardia +3, Ricerca dello status +1 |
+| [Gemma Elmo Plesioth verde](../oggetti/gemma-elmo-plesioth-verde.md) | Anormalità +3, Maestro d'orchestra +1 |
+| [Gemma Elmo Qurupeco](../oggetti/gemma-elmo-qurupeco.md) | Instancabile +2, Fomentare +2 |
+| [Gemma Elmo Rajang](../oggetti/gemma-elmo-rajang.md) | Recupero +3, Spartito d'attacco +1 |
+| [Gemma Elmo Rajang furioso](../oggetti/gemma-elmo-rajang-furioso.md) | Fortezza +3, Pazienza +1 |
+| [Gemma Elmo Rathalos](../oggetti/gemma-elmo-rathalos.md) | Lupo solitario +3 |
+| [Gemma Elmo Rathalos argentato](../oggetti/gemma-elmo-rathalos-argentato.md) | Kickboxer +2 |
+| [Gemma Elmo Rathalos azzurro](../oggetti/gemma-elmo-rathalos-azzurro.md) | Attacco su +3, Indebolito +1 |
+| [Gemma Elmo Rathian](../oggetti/gemma-elmo-rathian.md) | Allenato +2, Ricerca dello status +1 |
+| [Gemma Elmo Rathian dorata](../oggetti/gemma-elmo-rathian-dorata.md) | Anormalità +3 |
+| [Gemma Elmo Rathian rosa](../oggetti/gemma-elmo-rathian-rosa.md) | Fortezza +3, Ricerca dello status +1 |
+| [Gemma Elmo Re Shakalaka](../oggetti/gemma-elmo-re-shakalaka.md) | Incessante +3 |
+| [Gemma Elmo Regina Vespoid](../oggetti/gemma-elmo-regina-vespoid.md) | Opportunista +3, Anormalità +2 |
+| [Gemma Elmo Remobra](../oggetti/gemma-elmo-remobra.md) | Lupo solitario +3 |
+| [Gemma Elmo Saggezza](../oggetti/gemma-elmo-saggezza.md) | Recupero +2 |
+| [Gemma Elmo Seltas](../oggetti/gemma-elmo-seltas.md) | Scherma +2, Stamina su +1 |
+| [Gemma Elmo Seltas Regina](../oggetti/gemma-elmo-seltas-regina.md) | Status up +2, Oscurità +2 |
+| [Gemma Elmo Seregios](../oggetti/gemma-elmo-seregios.md) | Medicina +3, Incessante +2 |
+| [Gemma Elmo Shagaru Magala](../oggetti/gemma-elmo-shagaru-magala.md) | Incessante +3, Adrenalina +2 |
+| [Gemma Elmo Shen Gaoren](../oggetti/gemma-elmo-shen-gaoren.md) | Sovraccarico +3, Concentrazione +2 |
+| [Gemma Elmo Shogun Ceanataur](../oggetti/gemma-elmo-shogun-ceanataur.md) | Scherma +3, Carica su +1 |
+| [Gemma Elmo Shogun Ceanataur terra](../oggetti/gemma-elmo-shogun-ceanataur-terra.md) | Punto debole +3, Lampo +2 |
+| [Gemma Elmo Teostra](../oggetti/gemma-elmo-teostra.md) | Bonus critico +2, Instancabile +2 |
+| [Gemma Elmo Tetsucabra](../oggetti/gemma-elmo-tetsucabra.md) | Furia +3, Bonus critico +1 |
+| [Gemma Elmo Tigrex](../oggetti/gemma-elmo-tigrex.md) | Difesa su +3, Bonus critico +2 |
+| [Gemma Elmo Ukanlos](../oggetti/gemma-elmo-ukanlos.md) | Fortezza +3, Bonus critico +3 |
+| [Gemma Elmo Uragaan](../oggetti/gemma-elmo-uragaan.md) | Bonus critico +3, Fomentare +2 |
+| [Gemma Elmo Valstrax](../oggetti/gemma-elmo-valstrax.md) | Lupo solitario +3, Versatile +1 |
+| [Gemma Elmo Velocidrome](../oggetti/gemma-elmo-velocidrome.md) | Punto debole +2, Pazienza +1, Versatile +1 |
+| [Gemma Elmo Velociprey](../oggetti/gemma-elmo-velociprey.md) | Occhio critico +3 |
+| [Gemma Elmo Vespoid](../oggetti/gemma-elmo-vespoid.md) | Anormalità +2 |
+| [Gemma Elmo Yama Tsukami](../oggetti/gemma-elmo-yama-tsukami.md) | Fortezza +3, Colpo doppio +3 |
+| [Gemma Elmo Yian Garuga](../oggetti/gemma-elmo-yian-garuga.md) | Ferite aperte +2, Medicina +1 |
+| [Gemma Elmo Yian Kut-Ku](../oggetti/gemma-elmo-yian-kut-ku.md) | Lampo +2, Peso piuma +1 |
+| [Gemma Elmo Yian Kut-Ku blu](../oggetti/gemma-elmo-yian-kut-ku-blu.md) | Sovraccarico +3, Amicizia +1 |
+| [Gemma Elmo Zinogre](../oggetti/gemma-elmo-zinogre.md) | Ripresa +2, Indebolito +1 |
+| [Gemma Schinieri Agnaktor](../oggetti/gemma-schinieri-agnaktor.md) | Occhio critico +2, Instancabile +1 |
+| [Gemma Schinieri Akantor](../oggetti/gemma-schinieri-akantor.md) | Scherma +3, Oscurità +2 |
+| [Gemma Schinieri Alatreon](../oggetti/gemma-schinieri-alatreon.md) | Bonus critico +3, Medicina +2 |
+| [Gemma Schinieri Amatsu](../oggetti/gemma-schinieri-amatsu.md) | Instancabile +3, Tenacia +1 |
+| [Gemma Schinieri Astalos](../oggetti/gemma-schinieri-astalos.md) | Attacco perforante +3, Scherma +1 |
+| [Gemma Schinieri Avidità](../oggetti/gemma-schinieri-avidita.md) | Guardia +1 |
+| [Gemma Schinieri Barioth](../oggetti/gemma-schinieri-barioth.md) | Kickboxer +2, Colpo fortunato +1 |
+| [Gemma Schinieri Barroth](../oggetti/gemma-schinieri-barroth.md) | Attacco su +2, Schivata critica +1 |
+| [Gemma Schinieri Basarios](../oggetti/gemma-schinieri-basarios.md) | Evasione +2, Occhio critico +2 |
+| [Gemma Schinieri Blango](../oggetti/gemma-schinieri-blango.md) | Fortezza +2 |
+| [Gemma Schinieri Blangonga](../oggetti/gemma-schinieri-blangonga.md) | Colpo disarmato +2, Oscurità +2 |
+| [Gemma Schinieri Blangonga rame](../oggetti/gemma-schinieri-blangonga-rame.md) | Bonus critico +3, Difesa su +3 |
+| [Gemma Schinieri Brachydios](../oggetti/gemma-schinieri-brachydios.md) | Furia +3, Bonus critico +3 |
+| [Gemma Schinieri Bulldrome](../oggetti/gemma-schinieri-bulldrome.md) | Furia +2 |
+| [Gemma Schinieri Bullfango](../oggetti/gemma-schinieri-bullfango.md) | Fortezza +2 |
+| [Gemma Schinieri Ceanataur](../oggetti/gemma-schinieri-ceanataur.md) | Specialista delle parti +3 |
+| [Gemma Schinieri Cephadrome](../oggetti/gemma-schinieri-cephadrome.md) | Difesa su +3, Punto debole +2 |
+| [Gemma Schinieri Cephalos](../oggetti/gemma-schinieri-cephalos.md) | Opportunista +3 |
+| [Gemma Schinieri Chameleos](../oggetti/gemma-schinieri-chameleos.md) | Evasione assoluta +3, Occhio critico +2 |
+| [Gemma Schinieri Conga](../oggetti/gemma-schinieri-conga.md) | Oscurità +2 |
+| [Gemma Schinieri Congalala](../oggetti/gemma-schinieri-congalala.md) | Esperto di micce +2, Tenacia +1 |
+| [Gemma Schinieri Congalala smeraldo](../oggetti/gemma-schinieri-congalala-smeraldo.md) | Anormalità +3, Scherma +2 |
+| [Gemma Schinieri Daimyo Hermitaur](../oggetti/gemma-schinieri-daimyo-hermitaur.md) | Evasione assoluta +2, Pazienza +1 |
+| [Gemma Schinieri Daimyo Hermitaur prugna](../oggetti/gemma-schinieri-daimyo-hermitaur-prugna.md) | Fortezza +2, Concentrazione +2 |
+| [Gemma Schinieri Deviljho](../oggetti/gemma-schinieri-deviljho.md) | Medicina +3, Opportunista +2 |
+| [Gemma Schinieri Diablos](../oggetti/gemma-schinieri-diablos.md) | Colpo doppio +3, Allenato +2 |
+| [Gemma Schinieri Diablos nera](../oggetti/gemma-schinieri-diablos-nera.md) | Scherma +3, Instancabile +3 |
+| [Gemma Schinieri Fatalis](../oggetti/gemma-schinieri-fatalis.md) | Punto debole +3, Tenacia +1 |
+| [Gemma Schinieri Fatalis bianco](../oggetti/gemma-schinieri-fatalis-bianco.md) | Incessante +3, Difesa su +2 |
+| [Gemma Schinieri Fatalis cremisi](../oggetti/gemma-schinieri-fatalis-cremisi.md) | Attacco forte +3, Scherma +2 |
+| [Gemma Schinieri Fortuna](../oggetti/gemma-schinieri-fortuna.md) | Evasione +1 |
+| [Gemma Schinieri Gammoth](../oggetti/gemma-schinieri-gammoth.md) | Fortezza +2, Evasione +1 |
+| [Gemma Schinieri Gendrome](../oggetti/gemma-schinieri-gendrome.md) | Allenato +2, Medicina +1 |
+| [Gemma Schinieri Genprey](../oggetti/gemma-schinieri-genprey.md) | Evasione assoluta +3 |
+| [Gemma Schinieri Giadrome](../oggetti/gemma-schinieri-giadrome.md) | Scherma +2, Allenato +2 |
+| [Gemma Schinieri Giaprey](../oggetti/gemma-schinieri-giaprey.md) | Evasione +3 |
+| [Gemma Schinieri Glavenus](../oggetti/gemma-schinieri-glavenus.md) | Punto debole +3, Spaccamostri +3 |
+| [Gemma Schinieri Gobul](../oggetti/gemma-schinieri-gobul.md) | Vita su +3, Metabolismo +2 |
+| [Gemma Schinieri Gore Magala](../oggetti/gemma-schinieri-gore-magala.md) | Amicizia +3, Oscurità +2 |
+| [Gemma Schinieri Grande Insetto Tuono](../oggetti/gemma-schinieri-grande-insetto-tuono.md) | Punto debole +2 |
+| [Gemma Schinieri Gravios](../oggetti/gemma-schinieri-gravios.md) | Sovraccarico +3, Recupero +2 |
+| [Gemma Schinieri Gravios nero](../oggetti/gemma-schinieri-gravios-nero.md) | Adrenalina +3, Balistica +1 |
+| [Gemma Schinieri Gypceros](../oggetti/gemma-schinieri-gypceros.md) | Guardia +2, Attacco Status +1 |
+| [Gemma Schinieri Gypceros porpora](../oggetti/gemma-schinieri-gypceros-porpora.md) | Attacco su +3, Attacco Status +1 |
+| [Gemma Schinieri Hermitaur](../oggetti/gemma-schinieri-hermitaur.md) | Adrenalina +3 |
+| [Gemma Schinieri Hornetaur](../oggetti/gemma-schinieri-hornetaur.md) | Guardia +2 |
+| [Gemma Schinieri Hypnocatrice](../oggetti/gemma-schinieri-hypnocatrice.md) | Anormalità +2, Attacco su +1 |
+| [Gemma Schinieri Iodrome](../oggetti/gemma-schinieri-iodrome.md) | Anormalità +2 |
+| [Gemma Schinieri Ioprey](../oggetti/gemma-schinieri-ioprey.md) | Evasione assoluta +3, Tenacia +1 |
+| [Gemma Schinieri Khezu](../oggetti/gemma-schinieri-khezu.md) | Adrenalina +2, Occhio critico +1 |
+| [Gemma Schinieri Khezu rosso](../oggetti/gemma-schinieri-khezu-rosso.md) | Evasione assoluta +3, Ripresa +2, Medicina +1 |
+| [Gemma Schinieri Kirin](../oggetti/gemma-schinieri-kirin.md) | Punto debole +2, Colpo fortunato +1 |
+| [Gemma Schinieri Kushala Daora](../oggetti/gemma-schinieri-kushala-daora.md) | Lupo solitario +3, Allenato +1 |
+| [Gemma Schinieri Kushala Daora ruggine](../oggetti/gemma-schinieri-kushala-daora-ruggine.md) | Guardia +3, Schivata critica +1 |
+| [Gemma Schinieri Lagiacrus](../oggetti/gemma-schinieri-lagiacrus.md) | Artiglieria +3, Ripresa +2 |
+| [Gemma Schinieri Lao-Shan Lung](../oggetti/gemma-schinieri-lao-shan-lung.md) | Difesa su +3, Stamina su +1 |
+| [Gemma Schinieri Lavasioth](../oggetti/gemma-schinieri-lavasioth.md) | Fortezza +2, Esperto di micce +2 |
+| [Gemma Schinieri Ludroth Reale](../oggetti/gemma-schinieri-ludroth-reale.md) | Recupero +3, Giocoliere +1 |
+| [Gemma Schinieri Lunastra](../oggetti/gemma-schinieri-lunastra.md) | Attacco su +3, Ricerca dello status +1 |
+| [Gemma Schinieri Malfestio](../oggetti/gemma-schinieri-malfestio.md) | Status up +2, Fomentare +2, Occhio critico +1 |
+| [Gemma Schinieri Mizutsune](../oggetti/gemma-schinieri-mizutsune.md) | Colpo doppio +3, Spartito d'affinità +1 |
+| [Gemma Schinieri Monoblos](../oggetti/gemma-schinieri-monoblos.md) | Status up +3, Lampo +2 |
+| [Gemma Schinieri Monoblos bianco](../oggetti/gemma-schinieri-monoblos-bianco.md) | Furia +3, Status up +2 |
+| [Gemma Schinieri Najarala](../oggetti/gemma-schinieri-najarala.md) | Anormalità +3, Amicizia +3 |
+| [Gemma Schinieri Nakarkos](../oggetti/gemma-schinieri-nakarkos.md) | Furia +3, Vita su +2 |
+| [Gemma Schinieri Nargacuga](../oggetti/gemma-schinieri-nargacuga.md) | Evasione potente +2, Fortezza +2 |
+| [Gemma Schinieri Nerscylla](../oggetti/gemma-schinieri-nerscylla.md) | Difesa su +2, Indebolito +2 |
+| [Gemma Schinieri Plesioth](../oggetti/gemma-schinieri-plesioth.md) | Oscurità +2, Adrenalina +2 |
+| [Gemma Schinieri Plesioth verde](../oggetti/gemma-schinieri-plesioth-verde.md) | Evasione assoluta +3, Difesa su +3 |
+| [Gemma Schinieri Qurupeco](../oggetti/gemma-schinieri-qurupeco.md) | Incoraggiare +2, Maestro d'orchestra +1 |
+| [Gemma Schinieri Rajang](../oggetti/gemma-schinieri-rajang.md) | Occhio critico +3, Kickboxer +2 |
+| [Gemma Schinieri Rajang furioso](../oggetti/gemma-schinieri-rajang-furioso.md) | Colpo disarmato +3, Benedizione +1 |
+| [Gemma Schinieri Rathalos](../oggetti/gemma-schinieri-rathalos.md) | Bonus critico +2 |
+| [Gemma Schinieri Rathalos argentato](../oggetti/gemma-schinieri-rathalos-argentato.md) | Indebolito +2 |
+| [Gemma Schinieri Rathalos azzurro](../oggetti/gemma-schinieri-rathalos-azzurro.md) | Scherma +3, Allenato +2 |
+| [Gemma Schinieri Rathian](../oggetti/gemma-schinieri-rathian.md) | Occhio critico +3, Adrenalina +1 |
+| [Gemma Schinieri Rathian dorata](../oggetti/gemma-schinieri-rathian-dorata.md) | Fortezza +3 |
+| [Gemma Schinieri Rathian rosa](../oggetti/gemma-schinieri-rathian-rosa.md) | Status up +3, Amicizia +3 |
+| [Gemma Schinieri Re Shakalaka](../oggetti/gemma-schinieri-re-shakalaka.md) | Evasione assoluta +2 |
+| [Gemma Schinieri Regina Vespoid](../oggetti/gemma-schinieri-regina-vespoid.md) | Indebolito +2, Ricerca dello status +1 |
+| [Gemma Schinieri Remobra](../oggetti/gemma-schinieri-remobra.md) | Ricerca dello status +1 |
+| [Gemma Schinieri Saggezza](../oggetti/gemma-schinieri-saggezza.md) | Evasione +1 |
+| [Gemma Schinieri Seltas](../oggetti/gemma-schinieri-seltas.md) | Oscurità +2, Punto debole +2 |
+| [Gemma Schinieri Seltas Regina](../oggetti/gemma-schinieri-seltas-regina.md) | Bonus critico +2, Kickboxer +2 |
+| [Gemma Schinieri Seregios](../oggetti/gemma-schinieri-seregios.md) | Anormalità +3, Incessante +1 |
+| [Gemma Schinieri Shagaru Magala](../oggetti/gemma-schinieri-shagaru-magala.md) | Evasione assoluta +3, Opportunista +2 |
+| [Gemma Schinieri Shen Gaoren](../oggetti/gemma-schinieri-shen-gaoren.md) | Adrenalina +3, Lampo +2 |
+| [Gemma Schinieri Shogun Ceanataur](../oggetti/gemma-schinieri-shogun-ceanataur.md) | Incessante +3, Lupo solitario +1 |
+| [Gemma Schinieri Shogun Ceanataur terra](../oggetti/gemma-schinieri-shogun-ceanataur-terra.md) | Lupo solitario +3, Incessante +1 |
+| [Gemma Schinieri Teostra](../oggetti/gemma-schinieri-teostra.md) | Stamina su +3, Lupo solitario +2 |
+| [Gemma Schinieri Tetsucabra](../oggetti/gemma-schinieri-tetsucabra.md) | Concentrazione +2, Attacco perforante +2, Maledizione +1 |
+| [Gemma Schinieri Tigrex](../oggetti/gemma-schinieri-tigrex.md) | Scherma +3, Benedizione +1 |
+| [Gemma Schinieri Ukanlos](../oggetti/gemma-schinieri-ukanlos.md) | Schivata critica +3, Carica su +1 |
+| [Gemma Schinieri Uragaan](../oggetti/gemma-schinieri-uragaan.md) | Difesa su +3, Concentrazione +2 |
+| [Gemma Schinieri Valstrax](../oggetti/gemma-schinieri-valstrax.md) | Lampo +2, Indebolito +1 |
+| [Gemma Schinieri Velocidrome](../oggetti/gemma-schinieri-velocidrome.md) | Furia +3, Indebolito +1 |
+| [Gemma Schinieri Velociprey](../oggetti/gemma-schinieri-velociprey.md) | Evasione assoluta +2 |
+| [Gemma Schinieri Vespoid](../oggetti/gemma-schinieri-vespoid.md) | Instancabile +3 |
+| [Gemma Schinieri Yama Tsukami](../oggetti/gemma-schinieri-yama-tsukami.md) | Adrenalina +3, Stamina su +2 |
+| [Gemma Schinieri Yian Garuga](../oggetti/gemma-schinieri-yian-garuga.md) | Opportunista +2, Compensazione +1 |
+| [Gemma Schinieri Yian Kut-Ku](../oggetti/gemma-schinieri-yian-kut-ku.md) | Ricercatore +2, Sovraccarico +2 |
+| [Gemma Schinieri Yian Kut-Ku blu](../oggetti/gemma-schinieri-yian-kut-ku-blu.md) | Opportunista +2, Scherma +1 |
+| [Gemma Schinieri Zinogre](../oggetti/gemma-schinieri-zinogre.md) | Scherma +3, Attacco paralisi +1 |
+| [Gemma Spira Agnaktor](../oggetti/gemma-spira-agnaktor.md) | Lupo solitario +3, Anormalità +2 |
+| [Gemma Spira Akantor](../oggetti/gemma-spira-akantor.md) | Status up +3, Stamina su +3 |
+| [Gemma Spira Alatreon](../oggetti/gemma-spira-alatreon.md) | Anormalità +3, Giocoliere +1 |
+| [Gemma Spira Amatsu](../oggetti/gemma-spira-amatsu.md) | Attacco su +3, Conversione critica +1 |
+| [Gemma Spira Astalos](../oggetti/gemma-spira-astalos.md) | Colpo doppio +3, Oscurità +2 |
+| [Gemma Spira Avidità](../oggetti/gemma-spira-avidita.md) | Vita su +1 |
+| [Gemma Spira Barioth](../oggetti/gemma-spira-barioth.md) | Allenato +2, Stamina su +2 |
+| [Gemma Spira Barroth](../oggetti/gemma-spira-barroth.md) | Fortezza +2, Maestro del Ko +1 |
+| [Gemma Spira Basarios](../oggetti/gemma-spira-basarios.md) | Adrenalina +2, Tenacia +1 |
+| [Gemma Spira Blango](../oggetti/gemma-spira-blango.md) | Colpo doppio +3 |
+| [Gemma Spira Blangonga](../oggetti/gemma-spira-blangonga.md) | Attacco perforante +2, Vita su +1 |
+| [Gemma Spira Blangonga rame](../oggetti/gemma-spira-blangonga-rame.md) | Attacco perforante +3, Kickboxer +2 |
+| [Gemma Spira Brachydios](../oggetti/gemma-spira-brachydios.md) | Amicizia +3, Vita su +3 |
+| [Gemma Spira Bulldrome](../oggetti/gemma-spira-bulldrome.md) | Lupo solitario +2, Evasione +2 |
+| [Gemma Spira Bullfango](../oggetti/gemma-spira-bullfango.md) | Fortezza +3, Oscurità +1 |
+| [Gemma Spira Ceanataur](../oggetti/gemma-spira-ceanataur.md) | Scherma +3, Lampo +1 |
+| [Gemma Spira Cephadrome](../oggetti/gemma-spira-cephadrome.md) | Evasione +3, Attacco forte +1 |
+| [Gemma Spira Cephalos](../oggetti/gemma-spira-cephalos.md) | Evasione assoluta +3, Colpo fortunato +1 |
+| [Gemma Spira Chameleos](../oggetti/gemma-spira-chameleos.md) | Evasione potente +2, Attacco furtivo +2 |
+| [Gemma Spira Conga](../oggetti/gemma-spira-conga.md) | Recupero +3 |
+| [Gemma Spira Congalala](../oggetti/gemma-spira-congalala.md) | Attacco perforante +2, Difesa su +1 |
+| [Gemma Spira Congalala smeraldo](../oggetti/gemma-spira-congalala-smeraldo.md) | Vita su +3, Colpo doppio +3 |
+| [Gemma Spira Daimyo Hermitaur](../oggetti/gemma-spira-daimyo-hermitaur.md) | Recupero +2, Scherma +1 |
+| [Gemma Spira Daimyo Hermitaur prugna](../oggetti/gemma-spira-daimyo-hermitaur-prugna.md) | Attacco perforante +2, Ripresa +1 |
+| [Gemma Spira Deviljho](../oggetti/gemma-spira-deviljho.md) | Metabolismo +3, Stamina su +2 |
+| [Gemma Spira Diablos](../oggetti/gemma-spira-diablos.md) | Occhio critico +3, Concentrazione +1 |
+| [Gemma Spira Diablos nera](../oggetti/gemma-spira-diablos-nera.md) | Furia +3, Carica su +1 |
+| [Gemma Spira Fatalis](../oggetti/gemma-spira-fatalis.md) | Instancabile +3, Indebolito +1 |
+| [Gemma Spira Fatalis bianco](../oggetti/gemma-spira-fatalis-bianco.md) | Furia +3, Vita su +1 |
+| [Gemma Spira Fatalis cremisi](../oggetti/gemma-spira-fatalis-cremisi.md) | Vita su +3, Allenato +2 |
+| [Gemma Spira Fortuna](../oggetti/gemma-spira-fortuna.md) | Vita su +1 |
+| [Gemma Spira Gammoth](../oggetti/gemma-spira-gammoth.md) | Oscurità +2, Adrenalina +2 |
+| [Gemma Spira Gendrome](../oggetti/gemma-spira-gendrome.md) | Occhio critico +2, Attacco su +1 |
+| [Gemma Spira Genprey](../oggetti/gemma-spira-genprey.md) | Allenato +2 |
+| [Gemma Spira Giadrome](../oggetti/gemma-spira-giadrome.md) | Fortezza +2 |
+| [Gemma Spira Giaprey](../oggetti/gemma-spira-giaprey.md) | Scherma +3, Allenato +1 |
+| [Gemma Spira Glavenus](../oggetti/gemma-spira-glavenus.md) | Specialista delle parti +2, Concentrazione +1 |
+| [Gemma Spira Gobul](../oggetti/gemma-spira-gobul.md) | Occhio critico +2, Fomentare +2 |
+| [Gemma Spira Gore Magala](../oggetti/gemma-spira-gore-magala.md) | Adrenalina +3, Scherma +2 |
+| [Gemma Spira Grande Insetto Tuono](../oggetti/gemma-spira-grande-insetto-tuono.md) | Indebolito +2 |
+| [Gemma Spira Gravios](../oggetti/gemma-spira-gravios.md) | Instancabile +3, Guardia +2 |
+| [Gemma Spira Gravios nero](../oggetti/gemma-spira-gravios-nero.md) | Fortezza +3, Recupero +3 |
+| [Gemma Spira Gypceros](../oggetti/gemma-spira-gypceros.md) | Lampo +2, Medicina +1 |
+| [Gemma Spira Gypceros porpora](../oggetti/gemma-spira-gypceros-porpora.md) | Occhio critico +2, Medicina +2 |
+| [Gemma Spira Hermitaur](../oggetti/gemma-spira-hermitaur.md) | Evasione assoluta +3, Recupero +2, Tenacia +1 |
+| [Gemma Spira Hornetaur](../oggetti/gemma-spira-hornetaur.md) | Evasione +2 |
+| [Gemma Spira Hypnocatrice](../oggetti/gemma-spira-hypnocatrice.md) | Schivata critica +2, Recupero +1 |
+| [Gemma Spira Iodrome](../oggetti/gemma-spira-iodrome.md) | Vita su +2, Ricerca dello status +1 |
+| [Gemma Spira Ioprey](../oggetti/gemma-spira-ioprey.md) | Vita su +3, Rifornimento +1 |
+| [Gemma Spira Khezu](../oggetti/gemma-spira-khezu.md) | Recupero +2, Ricerca dello status +1 |
+| [Gemma Spira Khezu rosso](../oggetti/gemma-spira-khezu-rosso.md) | Fortezza +3, Guardia +2 |
+| [Gemma Spira Kirin](../oggetti/gemma-spira-kirin.md) | Lampo +2, Colpo doppio +2 |
+| [Gemma Spira Kushala Daora](../oggetti/gemma-spira-kushala-daora.md) | Guardia +3, Occhio critico +1 |
+| [Gemma Spira Kushala Daora ruggine](../oggetti/gemma-spira-kushala-daora-ruggine.md) | Evasione +3, Attacco perforante +3 |
+| [Gemma Spira Lagiacrus](../oggetti/gemma-spira-lagiacrus.md) | Sovraccarico +3, Incessante +1 |
+| [Gemma Spira Lao-Shan Lung](../oggetti/gemma-spira-lao-shan-lung.md) | Evasione assoluta +3, Tenacia +1 |
+| [Gemma Spira Lavasioth](../oggetti/gemma-spira-lavasioth.md) | Evasione potente +2, Bonus critico +1 |
+| [Gemma Spira Ludroth Reale](../oggetti/gemma-spira-ludroth-reale.md) | Evasione assoluta +2, Stamina su +2 |
+| [Gemma Spira Lunastra](../oggetti/gemma-spira-lunastra.md) | Anormalità +3, Instancabile +3 |
+| [Gemma Spira Malfestio](../oggetti/gemma-spira-malfestio.md) | Cacciatore notturno +2, Difesa su +1 |
+| [Gemma Spira Mizutsune](../oggetti/gemma-spira-mizutsune.md) | Evasione +2, Rifornimento +1 |
+| [Gemma Spira Monoblos](../oggetti/gemma-spira-monoblos.md) | Punto debole +2, Carica su +1 |
+| [Gemma Spira Monoblos bianco](../oggetti/gemma-spira-monoblos-bianco.md) | Bonus critico +3, Indebolito +2 |
+| [Gemma Spira Najarala](../oggetti/gemma-spira-najarala.md) | Lupo solitario +3, Colpo fortunato +1 |
+| [Gemma Spira Nakarkos](../oggetti/gemma-spira-nakarkos.md) | Instancabile +3, Oscurità +2 |
+| [Gemma Spira Nargacuga](../oggetti/gemma-spira-nargacuga.md) | Difesa su +3, Lampo +2 |
+| [Gemma Spira Nerscylla](../oggetti/gemma-spira-nerscylla.md) | Furia +2, Vita su +1 |
+| [Gemma Spira Plesioth](../oggetti/gemma-spira-plesioth.md) | Evasione +2, Colpo doppio +1 |
+| [Gemma Spira Plesioth verde](../oggetti/gemma-spira-plesioth-verde.md) | Medicina +3, Recupero +2 |
+| [Gemma Spira Qurupeco](../oggetti/gemma-spira-qurupeco.md) | Status up +2, Spartito d'attacco +1 |
+| [Gemma Spira Rajang](../oggetti/gemma-spira-rajang.md) | Fortezza +3, Colpo disarmato +2 |
+| [Gemma Spira Rajang furioso](../oggetti/gemma-spira-rajang-furioso.md) | Lupo solitario +3, Recupero +2 |
+| [Gemma Spira Rathalos](../oggetti/gemma-spira-rathalos.md) | Kickboxer +2 |
+| [Gemma Spira Rathalos argentato](../oggetti/gemma-spira-rathalos-argentato.md) | Furia +3 |
+| [Gemma Spira Rathalos azzurro](../oggetti/gemma-spira-rathalos-azzurro.md) | Incessante +3, Lampo +2 |
+| [Gemma Spira Rathian](../oggetti/gemma-spira-rathian.md) | Anormalità +2, Evasione assoluta +1 |
+| [Gemma Spira Rathian dorata](../oggetti/gemma-spira-rathian-dorata.md) | Attacco perforante +3 |
+| [Gemma Spira Rathian rosa](../oggetti/gemma-spira-rathian-rosa.md) | Attacco perforante +3, Difesa su +1 |
+| [Gemma Spira Re Shakalaka](../oggetti/gemma-spira-re-shakalaka.md) | Ripresa +2, Fortezza +2 |
+| [Gemma Spira Regina Vespoid](../oggetti/gemma-spira-regina-vespoid.md) | Allenato +2, Compensazione +1 |
+| [Gemma Spira Remobra](../oggetti/gemma-spira-remobra.md) | Medicina +2 |
+| [Gemma Spira Saggezza](../oggetti/gemma-spira-saggezza.md) | Stamina su +1 |
+| [Gemma Spira Seltas](../oggetti/gemma-spira-seltas.md) | Indebolito +2, Occhio critico +1 |
+| [Gemma Spira Seltas Regina](../oggetti/gemma-spira-seltas-regina.md) | Oscurità +2, Punto debole +2 |
+| [Gemma Spira Seregios](../oggetti/gemma-spira-seregios.md) | Punto debole +3, Rifornimento +1 |
+| [Gemma Spira Shagaru Magala](../oggetti/gemma-spira-shagaru-magala.md) | Guardia +3, Dea bendata +1 |
+| [Gemma Spira Shen Gaoren](../oggetti/gemma-spira-shen-gaoren.md) | Artiglieria +3, Vita su +2 |
+| [Gemma Spira Shogun Ceanataur](../oggetti/gemma-spira-shogun-ceanataur.md) | Amicizia +2, Bonus critico +1 |
+| [Gemma Spira Shogun Ceanataur terra](../oggetti/gemma-spira-shogun-ceanataur-terra.md) | Furia +3, Indebolito +1 |
+| [Gemma Spira Teostra](../oggetti/gemma-spira-teostra.md) | Tutto per tutto +2, Lampo +2 |
+| [Gemma Spira Tetsucabra](../oggetti/gemma-spira-tetsucabra.md) | Allenato +2, Opportunista +2 |
+| [Gemma Spira Tigrex](../oggetti/gemma-spira-tigrex.md) | Allenato +2, Evasione +2 |
+| [Gemma Spira Ukanlos](../oggetti/gemma-spira-ukanlos.md) | Guardia +3, Evasione potente +1 |
+| [Gemma Spira Uragaan](../oggetti/gemma-spira-uragaan.md) | Colpo doppio +3, Dinamitardo +2, Maestro del Ko +1 |
+| [Gemma Spira Valstrax](../oggetti/gemma-spira-valstrax.md) | Allenato +2, Pazienza +1 |
+| [Gemma Spira Velocidrome](../oggetti/gemma-spira-velocidrome.md) | Attacco su +3 |
+| [Gemma Spira Velociprey](../oggetti/gemma-spira-velociprey.md) | Lupo solitario +3, Evasione assoluta +1 |
+| [Gemma Spira Vespoid](../oggetti/gemma-spira-vespoid.md) | Furia +3 |
+| [Gemma Spira Yama Tsukami](../oggetti/gemma-spira-yama-tsukami.md) | Difesa su +3, Recupero +3 |
+| [Gemma Spira Yian Garuga](../oggetti/gemma-spira-yian-garuga.md) | Lampo +2, Punto debole +2 |
+| [Gemma Spira Yian Kut-Ku](../oggetti/gemma-spira-yian-kut-ku.md) | Bonus critico +2, Spartito d'affinità +1 |
+| [Gemma Spira Yian Kut-Ku blu](../oggetti/gemma-spira-yian-kut-ku-blu.md) | Ripresa +2, Sovraccarico +2 |
+| [Gemma Spira Zinogre](../oggetti/gemma-spira-zinogre.md) | Furia +3, Stamina su +1 |
 
 ## Modifiche
 
@@ -1115,6 +1106,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Le gemme fuse che hai già restano tue e funzionano come prima, ma non si ottengono più |
 | 0.14 (parte 2) | Gli slot delle armi diventano **slot arma**: accettano solo le nuove **gemme arma** |
 | 0.14 (parte 2) | Tutte le armi dal **grado VI** hanno almeno 1 slot arma; Drago, Antico e armi Road tengono i loro |
 | 0.14 (parte 2) | **Slot 1**: una gemma di **stile** della classe dell'arma, **Abilità +1** o **Essenza +1**. **Slot dopo il primo**: gemme **status** |

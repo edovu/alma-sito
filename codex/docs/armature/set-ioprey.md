@@ -76,7 +76,7 @@ Armatura di **rango D**, con i materiali del [Ioprey](../mostri/011-ioprey.md) (
 | Cotta Ioprey | 670 | 3 | [Medicina](../abilita/medicina.md) 3 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×450<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×270<br>[Ioprey: Sacca velenosa](../oggetti/ioprey-sacca-velenosa.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 209.560 |
 | Bracciali Ioprey | 670 | 3 | [Recupero](../abilita/recupero.md) 3 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×450<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×270<br>[Ioprey: Sacca velenosa](../oggetti/ioprey-sacca-velenosa.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 209.560 |
 | Spira Ioprey | 670 | 3 | [Vita su](../abilita/vita-su.md) 3<br>[Rifornimento](../abilita/rifornimento.md) 1 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×450<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×270<br>[Ioprey: Sacca velenosa](../oggetti/ioprey-sacca-velenosa.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 209.560 |
-| Schinieri Ioprey | 670 | 3 | [Evasione assoluta](../abilita/evasione-assoluta.md) 3<br>[Vita su](../abilita/vita-su.md) 1 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×450<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×270<br>[Ioprey: Sacca velenosa](../oggetti/ioprey-sacca-velenosa.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 209.560 |
+| Schinieri Ioprey | 670 | 3 | [Evasione assoluta](../abilita/evasione-assoluta.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×450<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×270<br>[Ioprey: Sacca velenosa](../oggetti/ioprey-sacca-velenosa.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 209.560 |
 | **Totale** | **3.350** | **5** |  |  |  |
 
 </div>
@@ -93,6 +93,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
+| 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
 | 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |

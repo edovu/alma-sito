@@ -29,72 +29,56 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Ceanataur](../armature/set-ceanataur.md) | D | Guanti (1 → 2) |
 | [Set Velocidrome](../armature/set-velocidrome.md) | D | Guanti (1 → 2) |
 | [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Cinta (2) |
-| [Set Congalala](../armature/set-congalala.md) | C | Elmo (2) |
+| [Set Congalala](../armature/set-congalala.md) | C | Elmo (1) |
 | [Set Seltas](../armature/set-seltas.md) | C | Torso (1 → 2) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Cinta (1) |
 | [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Elmo (1) |
-| [Set Blangonga](../armature/set-blangonga.md) | C | Stivali (1 → 2) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Elmo (1 → 2) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Elmo (2) |
-| [Set Lavasioth](../armature/set-lavasioth.md) | C | Cinta (1 → 2) |
+| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Stivali (1 → 2) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Cinta (1) |
 | [Set Rathalos](../armature/set-rathalos.md) | C | Stivali (1 → 2) |
 | [Set Kirin](../armature/set-kirin.md) | C | Elmo (1 → 2) |
 | [Set Nargacuga](../armature/set-nargacuga.md) | B | Cinta (1 → 2) |
 | [Set Agnaktor](../armature/set-agnaktor.md) | B | Torso (2), Guanti (2) |
 | [Set Teostra](../armature/set-teostra.md) | B | Elmo (1 → 3) |
-| [Set Astalos](../armature/set-astalos.md) | B | Torso (1 → 2) |
 | [Set Glavenus](../armature/set-glavenus.md) | B | Torso (2) |
 | [Set Barioth](../armature/set-barioth.md) | B | Guanti (1 → 2) |
 | [Set Diablos](../armature/set-diablos.md) | B | Guanti (1 → 3) |
 | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Cinta (1 → 2) |
 | [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Torso (3) |
 | [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Stivali (1 → 3) |
-| [Set Seregios](../armature/set-seregios.md) | A | Elmo (1 → 3) |
 | [Set Valstrax](../armature/set-valstrax.md) | A | Stivali (1 → 2) |
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Cinta (1 → 3) |
 | [Set Uragaan](../armature/set-uragaan.md) | A | Elmo (3) |
-| [Set Brachydios](../armature/set-brachydios.md) | A | Stivali (2) |
+| [Set Brachydios](../armature/set-brachydios.md) | A | Stivali (3) |
 | [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Guanti (1 → 3) |
-| [Set Deviljho](../armature/set-deviljho.md) | A | Torso (1 → 2) |
-| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Elmo (1 → 2) |
-| [Set Akantor](../armature/set-akantor.md) | A | Cinta (1 → 3) |
-| [Set Ukanlos](../armature/set-ukanlos.md) | S | Elmo (1 → 2) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Elmo (1 → 3) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Torso (1 → 3) |
 | [Set Alatreon](../armature/set-alatreon.md) | S | Stivali (1 → 3) |
 | [Set Fatalis](../armature/set-fatalis.md) | S | Torso (1 → 2) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Guanti (1) |
-| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Elmo (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma fusa Bonus critico 2 · Spartito d'affinità 1 | 2 | 1 |  | 0 |
-| Gemma fusa Bonus critico 2 · Furia 2 | 2 | 1 |  | 0 |
-| Gemma fusa Bonus critico 2 · Ripresa 1 | 2 | 1 |  | 0 |
-| Gemma fusa Bonus critico 2 · Occhio critico 2 | 2 | 1 |  | 0 |
-| Gemma fusa Bonus critico 2 · Attacco su 2 | 2 | 1 |  | 0 |
-| Gemma fusa Bonus critico 2 · Indebolito 2 | 2 | 1 |  | 0 |
-| Gemma fusa Bonus critico 2 · Difesa su 2 | 2 | 1 |  | 0 |
-| Gemma fusa Bonus critico 2 · Punto debole 2 | 2 | 1 |  | 0 |
-| Gemma fusa Bonus critico 2 · Amicizia 2 | 2 | 1 |  | 0 |
-| Gemma fusa Bonus critico 2 · Instancabile 2 | 2 | 1 |  | 0 |
-| Gemma fusa Bonus critico 2 · Oscurità 2 | 2 | 1 |  | 0 |
-| Gemma fusa Bonus critico 2 · Lampo 2 | 2 | 1 |  | 0 |
-| Gemma fusa Bonus critico 2 · Evasione potente 2 | 2 | 1 |  | 0 |
-| Gemma fusa Bonus critico 3 · Evasione 2 | 3 | 1 |  | 0 |
-| Gemma fusa Bonus critico 3 · Attacco paralisi 1 | 3 | 1 |  | 0 |
-| Gemma fusa Bonus critico 3 · Scherma 2 | 3 | 1 |  | 0 |
-| Gemma fusa Bonus critico 3 · Difesa su 2 | 3 | 1 |  | 0 |
-| Gemma fusa Bonus critico 3 · Incessante 2 | 3 | 1 |  | 0 |
-| Gemma fusa Bonus critico 3 · Indebolito 2 | 3 | 1 |  | 0 |
-| Gemma fusa Bonus critico 3 · Allenato 2 | 3 | 1 |  | 0 |
-| Gemma fusa Bonus critico 3 · Tenacia 1 | 3 | 1 |  | 0 |
-| Gemma fusa Bonus critico 3 · Punto debole 2 | 3 | 1 |  | 0 |
-| Gemma fusa Bonus critico 3 · Medicina 2 | 3 | 1 |  | 0 |
-| Gemma fusa Bonus critico 3 · Spirito di gruppo 2 | 3 | 1 |  | 0 |
+| Gemma Spira Yian Kut-Ku | 2 | 1 |  | 0 |
+| Gemma Cotta Seltas | 2 | 1 |  | 0 |
+| Gemma Schinieri Seltas Regina | 2 | 1 |  | 0 |
+| Gemma Schinieri Rathalos | 2 | 1 |  | 0 |
+| Gemma Elmo Teostra | 2 | 1 |  | 0 |
+| Gemma Cotta Glavenus | 2 | 1 |  | 0 |
+| Gemma Bracciali Diablos | 3 | 1 |  | 0 |
+| Gemma Cotta Shogun Ceanataur terra | 3 | 1 |  | 0 |
+| Gemma Schinieri Blangonga rame | 3 | 1 |  | 0 |
+| Gemma Spira Monoblos bianco | 3 | 1 |  | 0 |
+| Gemma Elmo Uragaan | 3 | 1 |  | 0 |
+| Gemma Bracciali Rathian dorata | 3 | 1 |  | 0 |
+| Gemma Cotta Shagaru Magala | 3 | 1 |  | 0 |
+| Gemma Schinieri Alatreon | 3 | 1 |  | 0 |
 | Gemma Bonus critico I | 1 | 120 | Gioiello akito ×3<br>Teostra: Scaglia ×33<br>Teostra: Criniera ×11 | 128.500 |
 | Gemma Bonus critico II | 2 | 250 | Gioiello lapislazuli ×8<br>Akantor: Mascella ×76<br>Lunastra: Criniera ×26 | 1.188.500 |
 | Gemma Bonus critico III | 3 | 350 | Gioiello lapislazuli ×10<br>Akantor: Gemma ×242<br>Lunastra: Gemma ×95 | 3.500.000 |

@@ -28,14 +28,18 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Qurupeco](../armature/set-qurupeco.md) | C | Torso (2), Stivali (1 → 2) |
 | [Set Gobul](../armature/set-gobul.md) | C | Elmo (1 → 2) |
-| [Set Mizutsune](../armature/set-mizutsune.md) | B | Guanti (1 → 2) |
+| [Set Mizutsune](../armature/set-mizutsune.md) | B | Elmo (1), Guanti (1 → 2) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Torso (1 → 2) |
+| [Set Uragaan](../armature/set-uragaan.md) | A | Elmo (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma fusa Incoraggiare 2 · Maestro del Ko 1 | 2 | 1 |  | 0 |
+| Gemma Cotta Qurupeco | 2 | 1 |  | 0 |
+| Gemma Schinieri Qurupeco | 2 | 1 |  | 0 |
 | Gemma Incoraggiare I | 1 | 60 | Gioiello suiko ×3<br>Seltas: Carapace ×17 | 20.200 |
 | Gemma Incoraggiare II | 2 | 200 | Gioiello scorrisangue ×8<br>Najarala: Scaglia ×60<br>Rathian rosa: Punta ×17 | 833.600 |
 

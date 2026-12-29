@@ -178,6 +178,6 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
-| 0.14.3 | **Gelo III**: chiede i materiali del **Barioth** (Zanna e Pelliccia, stesse quantità) invece di quelli dell'Akantor |
+| 0.14.1 (parte 4) | **Gelo III**: chiede i materiali del **Barioth** (Zanna e Pelliccia, stesse quantità) invece di quelli dell'Akantor |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

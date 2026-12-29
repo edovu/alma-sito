@@ -17,9 +17,9 @@ Armatura di **rango A**, con i materiali del [Deviljho](../mostri/085-deviljho.m
 |---|---|---|---|---|---|
 | Elmo Deviljho | 88 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×10 | 4.860 |
 | Cotta Deviljho | 88 | 1 | [Vita su](../abilita/vita-su.md) 1<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×10 | 4.860 |
-| Bracciali Deviljho | 88 | 1 | [Opportunista](../abilita/opportunista.md) 1 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×10 | 4.860 |
+| Bracciali Deviljho | 88 | 1 | [Evasione](../abilita/evasione.md) 1 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×10 | 4.860 |
 | Spira Deviljho | 88 | 1 | [Metabolismo](../abilita/metabolismo.md) 1 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×10 | 4.860 |
-| Schinieri Deviljho | 88 | 1 | [Guardia](../abilita/guardia.md) 1 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×10 | 4.860 |
+| Schinieri Deviljho | 88 | 1 | [Opportunista](../abilita/opportunista.md) 1 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×10 | 4.860 |
 | **Totale** | **440** | **5** |  |  |  |
 
 </div>
@@ -32,9 +32,9 @@ Armatura di **rango A**, con i materiali del [Deviljho](../mostri/085-deviljho.m
 |---|---|---|---|---|---|
 | Elmo Deviljho | 289 | 1-1 | [Furia](../abilita/furia.md) 1 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×18<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×4 | 24.760 |
 | Cotta Deviljho | 289 | 1-1 | [Vita su](../abilita/vita-su.md) 2<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×18<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×4 | 24.760 |
-| Bracciali Deviljho | 289 | 2 | [Opportunista](../abilita/opportunista.md) 2 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×18<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×4 | 24.760 |
+| Bracciali Deviljho | 289 | 2 | [Evasione](../abilita/evasione.md) 2 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×18<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×4 | 24.760 |
 | Spira Deviljho | 289 | 2 | [Metabolismo](../abilita/metabolismo.md) 2 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×18<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×4 | 24.760 |
-| Schinieri Deviljho | 289 | 2 | [Guardia](../abilita/guardia.md) 2 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×18<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×4 | 24.760 |
+| Schinieri Deviljho | 289 | 2 | [Opportunista](../abilita/opportunista.md) 2 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×18<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×4 | 24.760 |
 | **Totale** | **1.445** | **7** |  |  |  |
 
 </div>
@@ -46,11 +46,11 @@ Armatura di **rango A**, con i materiali del [Deviljho](../mostri/085-deviljho.m
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Deviljho | 421 | 2-2 | [Furia](../abilita/furia.md) 1 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×49<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.470 |
-| Cotta Deviljho | 421 | 2-1 | [Vita su](../abilita/vita-su.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×49<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.470 |
-| Bracciali Deviljho | 421 | 2-1 | [Opportunista](../abilita/opportunista.md) 2 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×49<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.470 |
+| Cotta Deviljho | 421 | 2-1-1 | [Vita su](../abilita/vita-su.md) 2<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×49<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.470 |
+| Bracciali Deviljho | 421 | 2-1 | [Evasione](../abilita/evasione.md) 2 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×49<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.470 |
 | Spira Deviljho | 421 | 2 | [Metabolismo](../abilita/metabolismo.md) 2 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×49<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.470 |
-| Schinieri Deviljho | 421 | 2-1 | [Guardia](../abilita/guardia.md) 2 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×49<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.470 |
-| **Totale** | **2.105** | **9** |  |  |  |
+| Schinieri Deviljho | 421 | 2-1 | [Opportunista](../abilita/opportunista.md) 2 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×49<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 68.470 |
+| **Totale** | **2.105** | **10** |  |  |  |
 
 </div>
 
@@ -60,12 +60,12 @@ Armatura di **rango A**, con i materiali del [Deviljho](../mostri/085-deviljho.m
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Deviljho | 542 | 3-1 | [Furia](../abilita/furia.md) 1<br>[Evasione](../abilita/evasione.md) 2 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×93<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×48<br>[Deviljho: Gemma](../oggetti/deviljho-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.110 |
-| Cotta Deviljho | 542 | 2-1-1 | [Vita su](../abilita/vita-su.md) 2<br>[Bonus critico](../abilita/bonus-critico.md) 1<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×93<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×48<br>[Deviljho: Gemma](../oggetti/deviljho-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.110 |
-| Bracciali Deviljho | 542 | 3-1 | [Furia](../abilita/furia.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×93<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×48<br>[Deviljho: Gemma](../oggetti/deviljho-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.110 |
+| Elmo Deviljho | 542 | 3-1 | [Furia](../abilita/furia.md) 1<br>[Evasione](../abilita/evasione.md) 1 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×93<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×48<br>[Deviljho: Gemma](../oggetti/deviljho-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.110 |
+| Cotta Deviljho | 542 | 2-2-1 | [Vita su](../abilita/vita-su.md) 2<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×93<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×48<br>[Deviljho: Gemma](../oggetti/deviljho-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.110 |
+| Bracciali Deviljho | 542 | 3 | [Evasione assoluta](../abilita/evasione-assoluta.md) 1<br>[Recupero](../abilita/recupero.md) 3 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×93<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×48<br>[Deviljho: Gemma](../oggetti/deviljho-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.110 |
 | Spira Deviljho | 542 | 3-2 | [Metabolismo](../abilita/metabolismo.md) 2 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×93<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×48<br>[Deviljho: Gemma](../oggetti/deviljho-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.110 |
-| Schinieri Deviljho | 542 | 3-1 | [Guardia](../abilita/guardia.md) 3 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×93<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×48<br>[Deviljho: Gemma](../oggetti/deviljho-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.110 |
-| **Totale** | **2.710** | **11** |  |  |  |
+| Schinieri Deviljho | 542 | 3-1 | [Opportunista](../abilita/opportunista.md) 3 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×93<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×48<br>[Deviljho: Gemma](../oggetti/deviljho-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 109.110 |
+| **Totale** | **2.710** | **10** |  |  |  |
 
 </div>
 
@@ -75,12 +75,12 @@ Armatura di **rango A**, con i materiali del [Deviljho](../mostri/085-deviljho.m
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Deviljho | 683 | 3-2-1 | [Furia](../abilita/furia.md) 3<br>[Evasione](../abilita/evasione.md) 2 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×450<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×270<br>[Deviljho: Gemma](../oggetti/deviljho-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.620 |
-| Cotta Deviljho | 683 | 3-1-1 | [Fortezza](../abilita/fortezza.md) 3<br>[Bonus critico](../abilita/bonus-critico.md) 2<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×450<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×270<br>[Deviljho: Gemma](../oggetti/deviljho-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.620 |
-| Bracciali Deviljho | 683 | 3-2-1 | [Furia](../abilita/furia.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 2 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×450<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×270<br>[Deviljho: Gemma](../oggetti/deviljho-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.620 |
+| Elmo Deviljho | 683 | 3-2-1 | [Furia](../abilita/furia.md) 3<br>[Evasione](../abilita/evasione.md) 1 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×450<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×270<br>[Deviljho: Gemma](../oggetti/deviljho-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.620 |
+| Cotta Deviljho | 683 | 3-3-1 | [Fortezza](../abilita/fortezza.md) 3<br>[Maledizione](../abilita/maledizione.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×450<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×270<br>[Deviljho: Gemma](../oggetti/deviljho-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.620 |
+| Bracciali Deviljho | 683 | 3-2 | [Evasione assoluta](../abilita/evasione-assoluta.md) 3<br>[Recupero](../abilita/recupero.md) 3 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×450<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×270<br>[Deviljho: Gemma](../oggetti/deviljho-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.620 |
 | Spira Deviljho | 683 | 3-2 | [Metabolismo](../abilita/metabolismo.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×450<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×270<br>[Deviljho: Gemma](../oggetti/deviljho-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.620 |
-| Schinieri Deviljho | 683 | 3-2 | [Medicina](../abilita/medicina.md) 3<br>[Guardia](../abilita/guardia.md) 2 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×450<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×270<br>[Deviljho: Gemma](../oggetti/deviljho-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.620 |
-| **Totale** | **3.415** | **13** |  |  |  |
+| Schinieri Deviljho | 683 | 3-2 | [Medicina](../abilita/medicina.md) 3<br>[Opportunista](../abilita/opportunista.md) 2 | [Deviljho: Scaglia](../oggetti/deviljho-scaglia.md) ×450<br>[Deviljho: Zanna](../oggetti/deviljho-zanna.md) ×270<br>[Deviljho: Gemma](../oggetti/deviljho-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 228.620 |
+| **Totale** | **3.415** | **12** |  |  |  |
 
 </div>
 
@@ -96,6 +96,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
+| 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
 | 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |

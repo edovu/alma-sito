@@ -37,7 +37,8 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma fusa Ricercatore 3 · Tenacia 1 | 3 | 1 |  | 0 |
+| Gemma Schinieri Yian Kut-Ku | 2 | 1 |  | 0 |
+| Gemma Bracciali Yama Tsukami | 3 | 1 |  | 0 |
 | Gemma Ricercatore I | 1 | 120 | Gioiello akito ×3<br>Amatsu: Scaglia ×34 | 55.900 |
 | Gemma Ricercatore II | 2 | 250 | Gioiello scorrisangue ×8<br>Amatsu: Pleura ×72<br>Amatsu: Gemma ×20 | 833.600 |
 | Gemma Ricercatore III | 3 | 350 | Gioiello lapislazuli ×10<br>Amatsu: Gemma ×242<br>Lunastra: Gemma ×95 | 3.500.000 |

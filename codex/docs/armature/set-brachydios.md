@@ -31,7 +31,7 @@ Armatura di **rango A**, con i materiali del [Brachydios](../mostri/082-brachydi
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Brachydios | 287 | 1-1 | [Dinamitardo](../abilita/dinamitardo.md) 1<br>[Instancabile](../abilita/instancabile.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×18<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×4 | 24.410 |
+| Elmo Brachydios | 287 | 1-1 | [Dinamitardo](../abilita/dinamitardo.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×18<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×4 | 24.410 |
 | Cotta Brachydios | 287 | 1-1 | [Spaccamostri](../abilita/spaccamostri.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×18<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×4 | 24.410 |
 | Bracciali Brachydios | 287 | 2 | [Esperto di micce](../abilita/esperto-di-micce.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×18<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×4 | 24.410 |
 | Spira Brachydios | 287 | 2 | [Amicizia](../abilita/amicizia.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×18<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×4 | 24.410 |
@@ -47,7 +47,7 @@ Armatura di **rango A**, con i materiali del [Brachydios](../mostri/082-brachydi
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Brachydios | 420 | 2-2 | [Dinamitardo](../abilita/dinamitardo.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×49<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.900 |
-| Cotta Brachydios | 420 | 2-1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Spaccamostri](../abilita/spaccamostri.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×49<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.900 |
+| Cotta Brachydios | 420 | 2-1 | [Concentrazione](../abilita/concentrazione.md) 2<br>[Spaccamostri](../abilita/spaccamostri.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×49<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.900 |
 | Bracciali Brachydios | 420 | 2-1 | [Esperto di micce](../abilita/esperto-di-micce.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×49<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.900 |
 | Spira Brachydios | 420 | 2 | [Amicizia](../abilita/amicizia.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×49<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.900 |
 | Schinieri Brachydios | 420 | 2-1 | [Attacco su](../abilita/attacco-su.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×49<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.900 |
@@ -62,11 +62,11 @@ Armatura di **rango A**, con i materiali del [Brachydios](../mostri/082-brachydi
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Brachydios | 540 | 3-1 | [Dinamitardo](../abilita/dinamitardo.md) 1<br>[Ripresa](../abilita/ripresa.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×93<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×48<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.460 |
-| Cotta Brachydios | 540 | 2-2-1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Spaccamostri](../abilita/spaccamostri.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×93<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×48<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.460 |
+| Cotta Brachydios | 540 | 2-2-1 | [Concentrazione](../abilita/concentrazione.md) 2<br>[Spaccamostri](../abilita/spaccamostri.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×93<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×48<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.460 |
 | Bracciali Brachydios | 540 | 3-2 | [Esperto di micce](../abilita/esperto-di-micce.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×93<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×48<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.460 |
 | Spira Brachydios | 540 | 3-1 | [Amicizia](../abilita/amicizia.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×93<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×48<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.460 |
-| Schinieri Brachydios | 540 | 3-1 | [Furia](../abilita/furia.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×93<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×48<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.460 |
-| **Totale** | **2.700** | **11** |  |  |  |
+| Schinieri Brachydios | 540 | 3 | [Furia](../abilita/furia.md) 1<br>[Bonus critico](../abilita/bonus-critico.md) 3 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×93<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×48<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.460 |
+| **Totale** | **2.700** | **10** |  |  |  |
 
 </div>
 
@@ -76,12 +76,12 @@ Armatura di **rango A**, con i materiali del [Brachydios](../mostri/082-brachydi
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Brachydios | 682 | 3-3-1 | [Ripresa](../abilita/ripresa.md) 3<br>[Dinamitardo](../abilita/dinamitardo.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×450<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×270<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.840 |
-| Cotta Brachydios | 682 | 3-2-1 | [Spaccamostri](../abilita/spaccamostri.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×450<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×270<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.840 |
+| Elmo Brachydios | 682 | 3-3-2 | [Ripresa](../abilita/ripresa.md) 2<br>[Dinamitardo](../abilita/dinamitardo.md) 1 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×450<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×270<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.840 |
+| Cotta Brachydios | 682 | 3-2-1 | [Spaccamostri](../abilita/spaccamostri.md) 3<br>[Allenato](../abilita/allenato.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×450<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×270<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.840 |
 | Bracciali Brachydios | 682 | 3-2-1 | [Esperto di micce](../abilita/esperto-di-micce.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×450<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×270<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.840 |
-| Spira Brachydios | 682 | 3-2 | [Amicizia](../abilita/amicizia.md) 3<br>[Vita su](../abilita/vita-su.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×450<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×270<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.840 |
-| Schinieri Brachydios | 682 | 3-2 | [Furia](../abilita/furia.md) 3<br>[Bonus critico](../abilita/bonus-critico.md) 2 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×450<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×270<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.840 |
-| **Totale** | **3.410** | **13** |  |  |  |
+| Spira Brachydios | 682 | 3 | [Amicizia](../abilita/amicizia.md) 3<br>[Vita su](../abilita/vita-su.md) 3 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×450<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×270<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.840 |
+| Schinieri Brachydios | 682 | 3 | [Furia](../abilita/furia.md) 3<br>[Bonus critico](../abilita/bonus-critico.md) 3 | [Brachydios: Scaglia](../oggetti/brachydios-scaglia.md) ×450<br>[Brachydios: Melma](../oggetti/brachydios-melma.md) ×270<br>[Brachydios: Gemma](../oggetti/brachydios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.840 |
+| **Totale** | **3.410** | **11** |  |  |  |
 
 </div>
 
@@ -97,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
+| 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
 | 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |

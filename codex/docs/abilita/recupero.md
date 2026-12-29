@@ -35,9 +35,8 @@
 | [Set Hermitaur](../armature/set-hermitaur.md) | D | Cinta (1 → 2) |
 | [Set Ioprey](../armature/set-ioprey.md) | D | Guanti (1 → 3) |
 | [Set Iodrome](../armature/set-iodrome.md) | D | Guanti (1 → 2) |
-| [Set Barroth](../armature/set-barroth.md) | C | Stivali (1 → 2) |
 | [Set Gypceros](../armature/set-gypceros.md) | C | Torso (1 → 2) |
-| [Set Congalala](../armature/set-congalala.md) | C | Guanti (1 → 2) |
+| [Set Congalala](../armature/set-congalala.md) | C | Torso (2 → 3) |
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Cinta (1 → 2) |
 | [Set Khezu](../armature/set-khezu.md) | C | Cinta (1 → 2) |
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Cinta (1) |
@@ -45,22 +44,17 @@
 | [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Elmo (2 → 3) |
 | [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Stivali (1 → 3) |
 | [Set Nerscylla](../armature/set-nerscylla.md) | C | Elmo (1 → 3) |
-| [Set Plesioth](../armature/set-plesioth.md) | C | Torso (1 → 3) |
 | [Set Basarios](../armature/set-basarios.md) | C | Elmo (1 → 3) |
-| [Set Malfestio](../armature/set-malfestio.md) | C | Stivali (1) |
 | [Set Saggezza](../armature/set-saggezza.md) | C | Elmo (1 → 2) |
-| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Elmo (1 → 3) |
 | [Set Gammoth](../armature/set-gammoth.md) | B | Guanti (1 → 3) |
 | [Set Mizutsune](../armature/set-mizutsune.md) | B | Torso (1 → 3) |
 | [Set Gravios](../armature/set-gravios.md) | B | Stivali (2) |
-| [Set Chameleos](../armature/set-chameleos.md) | B | Guanti (1 → 2) |
-| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Stivali (1 → 2) |
 | [Set Najarala](../armature/set-najarala.md) | B | Elmo (1 → 3) |
 | [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Cinta (1 → 2) |
 | [Set Rajang](../armature/set-rajang.md) | A | Elmo (2 → 3) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Guanti (1 → 3) |
-| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Cinta (1 → 2) |
-| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Torso (1 → 3) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Cinta (3) |
+| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Cinta (1 → 3) |
+| [Set Deviljho](../armature/set-deviljho.md) | A | Guanti (3) |
 | [Set Ukanlos](../armature/set-ukanlos.md) | S | Torso (2) |
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Cinta (1 → 2) |
 
@@ -68,25 +62,23 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma fusa Recupero 2 · Amicizia 1 | 2 | 1 |  | 0 |
-| Gemma fusa Recupero 2 · Attacco su 1 | 2 | 1 |  | 0 |
-| Gemma fusa Recupero 2 · Evasione assoluta 2 | 2 | 1 |  | 0 |
-| Gemma fusa Recupero 2 · Lupo solitario 1 | 2 | 1 |  | 0 |
-| Gemma fusa Recupero 2 · Scherma 1 | 2 | 1 |  | 0 |
-| Gemma fusa Recupero 2 · Ricerca dello status 1 | 2 | 1 |  | 0 |
-| Gemma fusa Recupero 2 | 2 | 1 |  | 0 |
-| Gemma fusa Recupero 3 | 3 | 1 |  | 0 |
-| Gemma fusa Recupero 3 · Attacco veleno 1 | 3 | 1 |  | 0 |
-| Gemma fusa Recupero 3 · Colpo fortunato 1 | 3 | 1 |  | 0 |
-| Gemma fusa Recupero 3 · Stamina su 2 | 3 | 1 |  | 0 |
-| Gemma fusa Recupero 3 · Spartito della stamina 1 | 3 | 1 |  | 0 |
-| Gemma fusa Recupero 3 · Giocoliere 1 | 3 | 1 |  | 0 |
-| Gemma fusa Recupero 3 · Attacco sonno 1 | 3 | 1 |  | 0 |
-| Gemma fusa Recupero 3 · Peso piuma 1 | 3 | 1 |  | 0 |
-| Gemma fusa Recupero 3 · Colpo doppio 2 | 3 | 1 |  | 0 |
-| Gemma fusa Recupero 3 · Ripresa 1 | 3 | 1 |  | 0 |
-| Gemma fusa Recupero 3 · Difesa su 1 | 3 | 1 |  | 0 |
-| Gemma fusa Recupero 3 · Spartito d'attacco 1 | 3 | 1 |  | 0 |
+| Gemma Bracciali Iodrome | 2 | 1 |  | 0 |
+| Gemma Cotta Gypceros | 2 | 1 |  | 0 |
+| Gemma Spira Daimyo Hermitaur | 2 | 1 |  | 0 |
+| Gemma Spira Khezu | 2 | 1 |  | 0 |
+| Gemma Elmo Avidità | 2 | 1 |  | 0 |
+| Gemma Elmo Saggezza | 2 | 1 |  | 0 |
+| Gemma Spira Conga | 3 | 1 |  | 0 |
+| Gemma Bracciali Ioprey | 3 | 1 |  | 0 |
+| Gemma Cotta Congalala | 3 | 1 |  | 0 |
+| Gemma Elmo Kushala Daora | 3 | 1 |  | 0 |
+| Gemma Schinieri Ludroth Reale | 3 | 1 |  | 0 |
+| Gemma Elmo Nerscylla | 3 | 1 |  | 0 |
+| Gemma Elmo Basarios | 3 | 1 |  | 0 |
+| Gemma Bracciali Gammoth | 3 | 1 |  | 0 |
+| Gemma Cotta Mizutsune | 3 | 1 |  | 0 |
+| Gemma Elmo Najarala | 3 | 1 |  | 0 |
+| Gemma Elmo Rajang | 3 | 1 |  | 0 |
 | Gemma Recupero I | 1 | 60 | Gioiello suiko ×3<br>Ludroth Reale: Scaglia ×17 | 20.200 |
 | Gemma Recupero II | 2 | 200 | Gioiello scorrisangue ×8<br>Mizutsune: Scaglia ×60<br>Glavenus: Coda ×17 | 833.600 |
 | Gemma Recupero III | 3 | 300 | Gioiello lapislazuli ×10<br>Mizutsune: Gemma ×242<br>Glavenus: Gemma ×95 | 2.500.000 |

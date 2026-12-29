@@ -28,52 +28,48 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Giaprey](../armature/set-giaprey.md) | D | Elmo (1 → 2), Torso (1), Cinta (1) |
-| [Set Ceanataur](../armature/set-ceanataur.md) | D | Guanti (1 → 2), Cinta (1) |
+| [Set Giaprey](../armature/set-giaprey.md) | D | Elmo (1 → 2) |
+| [Set Ceanataur](../armature/set-ceanataur.md) | D | Cinta (1) |
 | [Set Velocidrome](../armature/set-velocidrome.md) | D | Guanti (1 → 2) |
 | [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Elmo (2) |
+| [Set Gypceros](../armature/set-gypceros.md) | C | Cinta (2) |
 | [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Guanti (1 → 2) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Cinta (2) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Elmo (2), Stivali (1 → 2) |
 | [Set Lavasioth](../armature/set-lavasioth.md) | C | Elmo (2) |
-| [Set Kirin](../armature/set-kirin.md) | C | Elmo (1 → 2), Torso (2), Cinta (2) |
+| [Set Kirin](../armature/set-kirin.md) | C | Elmo (1 → 2), Cinta (2) |
 | [Set Nargacuga](../armature/set-nargacuga.md) | B | Elmo (2), Cinta (1 → 2) |
 | [Set Teostra](../armature/set-teostra.md) | B | Cinta (2) |
-| [Set Astalos](../armature/set-astalos.md) | B | Torso (1 → 2), Cinta (2) |
-| [Set Barioth](../armature/set-barioth.md) | B | Guanti (2), Stivali (1 → 2) |
-| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Cinta (1 → 2), Stivali (1 → 2) |
+| [Set Astalos](../armature/set-astalos.md) | B | Guanti (2) |
+| [Set Barioth](../armature/set-barioth.md) | B | Guanti (2) |
+| [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Cinta (1 → 2) |
 | [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Elmo (1 → 2) |
 | [Set Seregios](../armature/set-seregios.md) | A | Guanti (2) |
-| [Set Valstrax](../armature/set-valstrax.md) | A | Cinta (1 → 2), Stivali (2) |
-| [Set Brachydios](../armature/set-brachydios.md) | A | Torso (2) |
-| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Elmo (1 → 2), Torso (1 → 2) |
-| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Cinta (2) |
+| [Set Valstrax](../armature/set-valstrax.md) | A | Stivali (2) |
+| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Torso (1 → 2) |
 | [Set Alatreon](../armature/set-alatreon.md) | S | Guanti (2) |
-| [Set Nakarkos](../armature/set-nakarkos.md) | S | Elmo (1 → 2) |
 | [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Stivali (1 → 2) |
 | [Set Fatalis](../armature/set-fatalis.md) | S | Elmo (1 → 2), Torso (2) |
-| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Guanti (1 → 2), Cinta (1 → 2) |
-| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Elmo (1 → 2), Torso (1 → 2) |
+| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Guanti (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma fusa Lampo 2 | 2 | 1 |  | 0 |
-| Gemma fusa Lampo 2 · Vita su 1 | 2 | 1 |  | 0 |
-| Gemma fusa Lampo 2 · Peso piuma 1 | 2 | 1 |  | 0 |
-| Gemma fusa Lampo 2 · Tutto per tutto 2 | 2 | 1 |  | 0 |
-| Gemma fusa Lampo 2 · Evasione 2 | 2 | 1 |  | 0 |
-| Gemma fusa Lampo 2 · Ripresa 2 | 2 | 1 |  | 0 |
-| Gemma fusa Lampo 2 · Evasione potente 2 | 2 | 1 |  | 0 |
-| Gemma fusa Lampo 2 · Stamina su 2 | 2 | 1 |  | 0 |
-| Gemma fusa Lampo 2 · Pazienza 1 | 2 | 1 |  | 0 |
-| Gemma fusa Lampo 2 · Carica su 1 | 2 | 1 |  | 0 |
-| Gemma fusa Lampo 2 · Indebolito 2 | 2 | 1 |  | 0 |
-| Gemma fusa Lampo 2 · Benedizione 1 | 2 | 1 |  | 0 |
-| Gemma fusa Lampo 2 · Difesa su 2 | 2 | 1 |  | 0 |
-| Gemma fusa Lampo 2 · Colpo doppio 2 | 2 | 1 |  | 0 |
-| Gemma fusa Lampo 2 · Instancabile 2 | 2 | 1 |  | 0 |
+| Gemma Elmo Giaprey | 2 | 1 |  | 0 |
+| Gemma Bracciali Velocidrome | 2 | 1 |  | 0 |
+| Gemma Elmo Yian Kut-Ku | 2 | 1 |  | 0 |
+| Gemma Spira Gypceros | 2 | 1 |  | 0 |
+| Gemma Bracciali Shogun Ceanataur | 2 | 1 |  | 0 |
+| Gemma Spira Yian Garuga | 2 | 1 |  | 0 |
+| Gemma Elmo Lavasioth | 2 | 1 |  | 0 |
+| Gemma Elmo Kirin | 2 | 1 |  | 0 |
+| Gemma Spira Kirin | 2 | 1 |  | 0 |
+| Gemma Bracciali Astalos | 2 | 1 |  | 0 |
+| Gemma Bracciali Barioth | 2 | 1 |  | 0 |
+| Gemma Schinieri Valstrax | 2 | 1 |  | 0 |
+| Gemma Cotta Rathalos argentato | 2 | 1 |  | 0 |
+| Gemma Bracciali Fatalis cremisi | 2 | 1 |  | 0 |
 | Gemma Lampo I | 1 | 120 | Gioiello akito ×3<br>Astalos: Scaglia ×28 | 42.600 |
 | Gemma Lampo II | 2 | 250 | Gioiello lucedisol ×8<br>Rathalos argentato: Corazza ×60<br>Kushala Daora ruggine: Piastra ×17 | 385.500 |
 

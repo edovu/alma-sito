@@ -16,7 +16,7 @@ Armatura di **rango B**, con i materiali del [Zinogre](../mostri/063-zinogre.md)
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Zinogre | 68 | 1 | [Ripresa](../abilita/ripresa.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×10 | 3.250 |
-| Cotta Zinogre | 68 | 1 | [Opportunista](../abilita/opportunista.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×10 | 3.250 |
+| Cotta Zinogre | 68 | 1 | [Status up](../abilita/status-up.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×10 | 3.250 |
 | Bracciali Zinogre | 68 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×10 | 3.250 |
 | Spira Zinogre | 68 | — | [Incessante](../abilita/incessante.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×10 | 3.250 |
 | Schinieri Zinogre | 68 | — | [Attacco paralisi](../abilita/attacco-paralisi.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×10 | 3.250 |
@@ -31,7 +31,7 @@ Armatura di **rango B**, con i materiali del [Zinogre](../mostri/063-zinogre.md)
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Zinogre | 272 | 2 | [Ripresa](../abilita/ripresa.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×18<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×4 | 22.220 |
-| Cotta Zinogre | 272 | 2 | [Opportunista](../abilita/opportunista.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×18<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×4 | 22.220 |
+| Cotta Zinogre | 272 | 2 | [Status up](../abilita/status-up.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×18<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×4 | 22.220 |
 | Bracciali Zinogre | 272 | 2 | [Attacco su](../abilita/attacco-su.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×18<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×4 | 22.220 |
 | Spira Zinogre | 272 | 2 | [Incessante](../abilita/incessante.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×18<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×4 | 22.220 |
 | Schinieri Zinogre | 272 | 1 | [Scherma](../abilita/scherma.md) 2<br>[Attacco paralisi](../abilita/attacco-paralisi.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×18<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×4 | 22.220 |
@@ -46,7 +46,7 @@ Armatura di **rango B**, con i materiali del [Zinogre](../mostri/063-zinogre.md)
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Zinogre | 409 | 2-1 | [Ripresa](../abilita/ripresa.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×49<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.320 |
-| Cotta Zinogre | 409 | 2-1 | [Opportunista](../abilita/opportunista.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×49<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.320 |
+| Cotta Zinogre | 409 | 2-1 | [Status up](../abilita/status-up.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×49<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.320 |
 | Bracciali Zinogre | 409 | 2 | [Furia](../abilita/furia.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×49<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.320 |
 | Spira Zinogre | 409 | 2 | [Incessante](../abilita/incessante.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×49<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.320 |
 | Schinieri Zinogre | 409 | 2 | [Scherma](../abilita/scherma.md) 2<br>[Attacco paralisi](../abilita/attacco-paralisi.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×49<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 64.320 |
@@ -61,7 +61,7 @@ Armatura di **rango B**, con i materiali del [Zinogre](../mostri/063-zinogre.md)
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Zinogre | 532 | 3-1 | [Ripresa](../abilita/ripresa.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×93<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×48<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.410 |
-| Cotta Zinogre | 532 | 3-1 | [Furia](../abilita/furia.md) 1<br>[Occhio critico](../abilita/occhio-critico.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×93<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×48<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.410 |
+| Cotta Zinogre | 532 | 3-1 | [Anormalità](../abilita/anormalita.md) 1<br>[Pazienza](../abilita/pazienza.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×93<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×48<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.410 |
 | Bracciali Zinogre | 532 | 3-2 | [Furia](../abilita/furia.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×93<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×48<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.410 |
 | Spira Zinogre | 532 | 3 | [Furia](../abilita/furia.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×93<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×48<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.410 |
 | Schinieri Zinogre | 532 | 3-1 | [Scherma](../abilita/scherma.md) 2<br>[Attacco paralisi](../abilita/attacco-paralisi.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×93<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×48<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 104.410 |
@@ -75,12 +75,12 @@ Armatura di **rango B**, con i materiali del [Zinogre](../mostri/063-zinogre.md)
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Zinogre | 679 | 3-2 | [Ripresa](../abilita/ripresa.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
-| Cotta Zinogre | 679 | 3-2-1 | [Furia](../abilita/furia.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
+| Elmo Zinogre | 679 | 3-2-1 | [Ripresa](../abilita/ripresa.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
+| Cotta Zinogre | 679 | 3-2-1 | [Anormalità](../abilita/anormalita.md) 3<br>[Pazienza](../abilita/pazienza.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
 | Bracciali Zinogre | 679 | 3-2 | [Furia](../abilita/furia.md) 3<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
-| Spira Zinogre | 679 | 3-2 | [Furia](../abilita/furia.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
+| Spira Zinogre | 679 | 3-2 | [Furia](../abilita/furia.md) 3<br>[Stamina su](../abilita/stamina-su.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
 | Schinieri Zinogre | 679 | 3-2 | [Scherma](../abilita/scherma.md) 3<br>[Attacco paralisi](../abilita/attacco-paralisi.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
-| **Totale** | **3.395** | **11** |  |  |  |
+| **Totale** | **3.395** | **12** |  |  |  |
 
 </div>
 
@@ -96,6 +96,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
+| 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
 | 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |

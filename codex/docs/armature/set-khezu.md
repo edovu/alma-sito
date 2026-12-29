@@ -72,7 +72,7 @@ Armatura di **rango C**, con i materiali del [Khezu](../mostri/029-khezu.md) (gr
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Khezu | 672 | 3-2 | [Fortezza](../abilita/fortezza.md) 2<br>[Difesa su](../abilita/difesa-su.md) 2 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×450<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×270<br>[Khezu: Gemma](../oggetti/khezu-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.160 |
+| Elmo Khezu | 672 | 3-2 | [Fortezza](../abilita/fortezza.md) 2<br>[Status up](../abilita/status-up.md) 1 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×450<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×270<br>[Khezu: Gemma](../oggetti/khezu-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.160 |
 | Cotta Khezu | 672 | 3-2 | [Status up](../abilita/status-up.md) 3<br>[Attacco paralisi](../abilita/attacco-paralisi.md) 1 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×450<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×270<br>[Khezu: Gemma](../oggetti/khezu-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.160 |
 | Bracciali Khezu | 672 | 3-3 | [Metabolismo](../abilita/metabolismo.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×450<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×270<br>[Khezu: Gemma](../oggetti/khezu-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.160 |
 | Spira Khezu | 672 | 3 | [Recupero](../abilita/recupero.md) 2<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Khezu: Fluido](../oggetti/khezu-fluido.md) ×450<br>[Khezu: Pelle](../oggetti/khezu-pelle.md) ×270<br>[Khezu: Gemma](../oggetti/khezu-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 214.160 |
@@ -93,6 +93,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
+| 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
 | 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |

@@ -18,7 +18,7 @@ Armatura di **rango A**, con i materiali del [Valstrax](../mostri/078-valstrax.m
 | Elmo Valstrax | 82 | 1 | [Versatile](../abilita/versatile.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×10 | 4.330 |
 | Cotta Valstrax | 82 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×10 | 4.330 |
 | Bracciali Valstrax | 82 | 1 | [Punto debole](../abilita/punto-debole.md) 1<br>[Compensazione](../abilita/compensazione.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×10 | 4.330 |
-| Spira Valstrax | 82 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×10 | 4.330 |
+| Spira Valstrax | 82 | 1 | [Concentrazione](../abilita/concentrazione.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×10 | 4.330 |
 | Schinieri Valstrax | 82 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×10 | 4.330 |
 | **Totale** | **410** | **5** |  |  |  |
 
@@ -33,7 +33,7 @@ Armatura di **rango A**, con i materiali del [Valstrax](../mostri/078-valstrax.m
 | Elmo Valstrax | 284 | 1-1 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Versatile](../abilita/versatile.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×18<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×4 | 23.940 |
 | Cotta Valstrax | 284 | 1-1 | [Attacco su](../abilita/attacco-su.md) 2 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×18<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×4 | 23.940 |
 | Bracciali Valstrax | 284 | 1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Compensazione](../abilita/compensazione.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×18<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×4 | 23.940 |
-| Spira Valstrax | 284 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×18<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×4 | 23.940 |
+| Spira Valstrax | 284 | 2 | [Concentrazione](../abilita/concentrazione.md) 2 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×18<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×4 | 23.940 |
 | Schinieri Valstrax | 284 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×18<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×4 | 23.940 |
 | **Totale** | **1.420** | **7** |  |  |  |
 
@@ -47,10 +47,10 @@ Armatura di **rango A**, con i materiali del [Valstrax](../mostri/078-valstrax.m
 |---|---|---|---|---|---|
 | Elmo Valstrax | 418 | 2-1 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Versatile](../abilita/versatile.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×49<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.140 |
 | Cotta Valstrax | 418 | 2-1 | [Attacco su](../abilita/attacco-su.md) 2 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×49<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.140 |
-| Bracciali Valstrax | 418 | 2-1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Vita su](../abilita/vita-su.md) 1<br>[Compensazione](../abilita/compensazione.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×49<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.140 |
-| Spira Valstrax | 418 | 2 | [Lampo](../abilita/lampo.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×49<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.140 |
+| Bracciali Valstrax | 418 | 2-1-1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Compensazione](../abilita/compensazione.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×49<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.140 |
+| Spira Valstrax | 418 | 2 | [Allenato](../abilita/allenato.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×49<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.140 |
 | Schinieri Valstrax | 418 | 2-1 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×49<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.140 |
-| **Totale** | **2.090** | **9** |  |  |  |
+| **Totale** | **2.090** | **10** |  |  |  |
 
 </div>
 
@@ -62,10 +62,10 @@ Armatura di **rango A**, con i materiali del [Valstrax](../mostri/078-valstrax.m
 |---|---|---|---|---|---|
 | Elmo Valstrax | 538 | 3-1 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Versatile](../abilita/versatile.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×93<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×48<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.610 |
 | Cotta Valstrax | 538 | 2-2-1 | [Attacco su](../abilita/attacco-su.md) 2<br>[Incessante](../abilita/incessante.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×93<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×48<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.610 |
-| Bracciali Valstrax | 538 | 3-1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Vita su](../abilita/vita-su.md) 1<br>[Compensazione](../abilita/compensazione.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×93<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×48<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.610 |
-| Spira Valstrax | 538 | 3-2 | [Lampo](../abilita/lampo.md) 1<br>[Pazienza](../abilita/pazienza.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×93<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×48<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.610 |
+| Bracciali Valstrax | 538 | 3-1-1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Compensazione](../abilita/compensazione.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×93<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×48<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.610 |
+| Spira Valstrax | 538 | 3-2 | [Allenato](../abilita/allenato.md) 1<br>[Pazienza](../abilita/pazienza.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×93<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×48<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.610 |
 | Schinieri Valstrax | 538 | 3-1 | [Lampo](../abilita/lampo.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×93<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×48<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 107.610 |
-| **Totale** | **2.690** | **11** |  |  |  |
+| **Totale** | **2.690** | **12** |  |  |  |
 
 </div>
 
@@ -75,12 +75,12 @@ Armatura di **rango A**, con i materiali del [Valstrax](../mostri/078-valstrax.m
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Valstrax | 682 | 3-1-1 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Scherma](../abilita/scherma.md) 2<br>[Versatile](../abilita/versatile.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×450<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×270<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.800 |
-| Cotta Valstrax | 682 | 3-2-1 | [Furia](../abilita/furia.md) 3<br>[Incessante](../abilita/incessante.md) 2 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×450<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×270<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.800 |
-| Bracciali Valstrax | 682 | 3-1-1 | [Punto debole](../abilita/punto-debole.md) 3<br>[Vita su](../abilita/vita-su.md) 2<br>[Compensazione](../abilita/compensazione.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×450<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×270<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.800 |
-| Spira Valstrax | 682 | 3-3 | [Lampo](../abilita/lampo.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×450<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×270<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.800 |
-| Schinieri Valstrax | 682 | 3-2 | [Lampo](../abilita/lampo.md) 2<br>[Indebolito](../abilita/indebolito.md) 2 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×450<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×270<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.800 |
-| **Totale** | **3.410** | **13** |  |  |  |
+| Elmo Valstrax | 682 | 3-3-1 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Versatile](../abilita/versatile.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×450<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×270<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.800 |
+| Cotta Valstrax | 682 | 3-2 | [Furia](../abilita/furia.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 3 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×450<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×270<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.800 |
+| Bracciali Valstrax | 682 | 3-3-1 | [Punto debole](../abilita/punto-debole.md) 3<br>[Compensazione](../abilita/compensazione.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×450<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×270<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.800 |
+| Spira Valstrax | 682 | 3-3 | [Allenato](../abilita/allenato.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×450<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×270<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.800 |
+| Schinieri Valstrax | 682 | 3-2 | [Lampo](../abilita/lampo.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×450<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×270<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.800 |
+| **Totale** | **3.410** | **12** |  |  |  |
 
 </div>
 
@@ -96,6 +96,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
+| 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
 | 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |

@@ -14,7 +14,7 @@ Armatura di **rango D**, con i materiali del [Ceanataur](../mostri/013-ceanataur
 |---|---|---|---|---|---|
 | Elmo Ceanataur | 19 | — | [Opportunista](../abilita/opportunista.md) 1 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×10 | 410 |
 | Cotta Ceanataur | 19 | — | [Difesa su](../abilita/difesa-su.md) 1 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×10 | 410 |
-| Bracciali Ceanataur | 19 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×10 | 410 |
+| Bracciali Ceanataur | 19 | — | [Concentrazione](../abilita/concentrazione.md) 1 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×10 | 410 |
 | Spira Ceanataur | 19 | — | [Scherma](../abilita/scherma.md) 1 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×10 | 410 |
 | Schinieri Ceanataur | 19 | — | [Specialista delle parti](../abilita/specialista-delle-parti.md) 1 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×10 | 410 |
 | **Totale** | **95** | **0** |  |  |  |
@@ -29,7 +29,7 @@ Armatura di **rango D**, con i materiali del [Ceanataur](../mostri/013-ceanataur
 |---|---|---|---|---|---|
 | Elmo Ceanataur | 230 | — | [Opportunista](../abilita/opportunista.md) 2 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×18<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×4 | 16.720 |
 | Cotta Ceanataur | 230 | — | [Difesa su](../abilita/difesa-su.md) 2 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×18<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×4 | 16.720 |
-| Bracciali Ceanataur | 230 | — | [Bonus critico](../abilita/bonus-critico.md) 2 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×18<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×4 | 16.720 |
+| Bracciali Ceanataur | 230 | — | [Concentrazione](../abilita/concentrazione.md) 2 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×18<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×4 | 16.720 |
 | Spira Ceanataur | 230 | — | [Scherma](../abilita/scherma.md) 2 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×18<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×4 | 16.720 |
 | Schinieri Ceanataur | 230 | — | [Specialista delle parti](../abilita/specialista-delle-parti.md) 2 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×18<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×4 | 16.720 |
 | **Totale** | **1.150** | **0** |  |  |  |
@@ -44,7 +44,7 @@ Armatura di **rango D**, con i materiali del [Ceanataur](../mostri/013-ceanataur
 |---|---|---|---|---|---|
 | Elmo Ceanataur | 379 | 2 | [Opportunista](../abilita/opportunista.md) 2 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×49<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.130 |
 | Cotta Ceanataur | 379 | 2 | [Difesa su](../abilita/difesa-su.md) 2 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×49<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.130 |
-| Bracciali Ceanataur | 379 | 2 | [Occhio critico](../abilita/occhio-critico.md) 1 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×49<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.130 |
+| Bracciali Ceanataur | 379 | 2 | [Carica su](../abilita/carica-su.md) 1<br>[Concentrazione](../abilita/concentrazione.md) 2 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×49<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.130 |
 | Spira Ceanataur | 379 | 2 | [Scherma](../abilita/scherma.md) 2 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×49<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.130 |
 | Schinieri Ceanataur | 379 | 2 | [Specialista delle parti](../abilita/specialista-delle-parti.md) 2 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×49<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.130 |
 | **Totale** | **1.895** | **5** |  |  |  |
@@ -59,7 +59,7 @@ Armatura di **rango D**, con i materiali del [Ceanataur](../mostri/013-ceanataur
 |---|---|---|---|---|---|
 | Elmo Ceanataur | 509 | 3 | [Opportunista](../abilita/opportunista.md) 3 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×93<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×48<br>[Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 93.920 |
 | Cotta Ceanataur | 509 | 3 | [Difesa su](../abilita/difesa-su.md) 3 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×93<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×48<br>[Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 93.920 |
-| Bracciali Ceanataur | 509 | 3 | [Lampo](../abilita/lampo.md) 1 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×93<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×48<br>[Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 93.920 |
+| Bracciali Ceanataur | 509 | 3 | [Allenato](../abilita/allenato.md) 1 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×93<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×48<br>[Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 93.920 |
 | Spira Ceanataur | 509 | 3 | [Scherma](../abilita/scherma.md) 3 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×93<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×48<br>[Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 93.920 |
 | Schinieri Ceanataur | 509 | 3 | [Specialista delle parti](../abilita/specialista-delle-parti.md) 3 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×93<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×48<br>[Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 93.920 |
 | **Totale** | **2.545** | **5** |  |  |  |
@@ -74,7 +74,7 @@ Armatura di **rango D**, con i materiali del [Ceanataur](../mostri/013-ceanataur
 |---|---|---|---|---|---|
 | Elmo Ceanataur | 670 | 3 | [Opportunista](../abilita/opportunista.md) 3 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×450<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×270<br>[Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 210.070 |
 | Cotta Ceanataur | 670 | 3 | [Fortezza](../abilita/fortezza.md) 3 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×450<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×270<br>[Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 210.070 |
-| Bracciali Ceanataur | 670 | 3 | [Lampo](../abilita/lampo.md) 2 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×450<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×270<br>[Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 210.070 |
+| Bracciali Ceanataur | 670 | 3 | [Allenato](../abilita/allenato.md) 2 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×450<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×270<br>[Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 210.070 |
 | Spira Ceanataur | 670 | 3 | [Scherma](../abilita/scherma.md) 3<br>[Lampo](../abilita/lampo.md) 1 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×450<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×270<br>[Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 210.070 |
 | Schinieri Ceanataur | 670 | 3 | [Specialista delle parti](../abilita/specialista-delle-parti.md) 3 | [Ceanataur: Corazza](../oggetti/ceanataur-corazza.md) ×450<br>[Ceanataur: Zampa](../oggetti/ceanataur-zampa.md) ×270<br>[Ceanataur: Artiglio](../oggetti/ceanataur-artiglio.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 210.070 |
 | **Totale** | **3.350** | **5** |  |  |  |
@@ -93,6 +93,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
+| 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
 | 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |

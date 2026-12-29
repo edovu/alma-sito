@@ -25,14 +25,17 @@ Spadone e Martello: cariche e colpi ×1,2; Lama caricata e Spadascia: trasformaz
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Ceanataur](../armature/set-ceanataur.md) | D | Guanti (1) |
 | [Set Barroth](../armature/set-barroth.md) | C | Torso (1) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Elmo (1) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Cinta (1) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Torso (1) |
 | [Set Diablos](../armature/set-diablos.md) | B | Stivali (1) |
 | [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Guanti (1) |
 | [Set Diablos nera](../armature/set-diablos-nera.md) | A | Cinta (1) |
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Guanti (1) |
 | [Set Akantor](../armature/set-akantor.md) | A | Torso (1) |
-| [Set Ukanlos](../armature/set-ukanlos.md) | S | Cinta (1) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Stivali (1) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Guanti (1) |
 
 ### Gemme

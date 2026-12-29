@@ -73,9 +73,9 @@ Armatura di **rango D**, con i materiali del [Giaprey](../mostri/001-giaprey.md)
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Giaprey | 666 | 3 | [Lampo](../abilita/lampo.md) 2 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×450<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×270<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 207.020 |
-| Cotta Giaprey | 666 | 3 | [Punto debole](../abilita/punto-debole.md) 3<br>[Lampo](../abilita/lampo.md) 1 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×450<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×270<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 207.020 |
+| Cotta Giaprey | 666 | 3 | [Punto debole](../abilita/punto-debole.md) 3<br>[Oscurità](../abilita/oscurita.md) 1 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×450<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×270<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 207.020 |
 | Bracciali Giaprey | 666 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 3 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×450<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×270<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 207.020 |
-| Spira Giaprey | 666 | 3 | [Scherma](../abilita/scherma.md) 3<br>[Lampo](../abilita/lampo.md) 1 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×450<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×270<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 207.020 |
+| Spira Giaprey | 666 | 3 | [Scherma](../abilita/scherma.md) 3<br>[Allenato](../abilita/allenato.md) 1 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×450<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×270<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 207.020 |
 | Schinieri Giaprey | 666 | 3 | [Evasione](../abilita/evasione.md) 3 | [Giaprey: Scaglia](../oggetti/giaprey-scaglia.md) ×450<br>[Giaprey: Pelle](../oggetti/giaprey-pelle.md) ×270<br>[Giaprey: Artiglio affilato](../oggetti/giaprey-artiglio-affilato.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 207.020 |
 | **Totale** | **3.330** | **5** |  |  |  |
 
@@ -93,6 +93,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
+| 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
 | 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |

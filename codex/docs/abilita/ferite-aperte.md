@@ -36,6 +36,7 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma Elmo Yian Garuga | 2 | 1 |  | 0 |
 | Gemma Ferite aperte I | 1 | 120 | Gioiello akito ×3<br>Shen Gaoren: Guscio ×28 | 42.600 |
 | Gemma Ferite aperte II | 2 | 250 | Gioiello lucedisol ×8<br>Shen Gaoren: Corazza ×60<br>Nakarkos: Nucleo ×17 | 385.500 |
 

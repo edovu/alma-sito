@@ -29,14 +29,14 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Elmo (1 → 2) |
-| [Set Gravios](../armature/set-gravios.md) | B | Guanti (1 → 2) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Elmo (2) |
+| [Set Gravios](../armature/set-gravios.md) | B | Torso (1 → 2), Guanti (1 → 2) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Guanti (1), Stivali (1) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma fusa Balistica 2 · Stamina su 2 | 2 | 1 |  | 0 |
+| Gemma Bracciali Gravios | 2 | 1 |  | 0 |
 | Gemma Balistica I | 1 | 60 | Gioiello suiko ×3<br>Shogun Ceanataur: Guscio ×17 | 20.200 |
 | Gemma Balistica II | 2 | 200 | Gioiello scorrisangue ×8<br>Plesioth verde: Squama ×60<br>Blangonga rame: Pelle ×17 | 833.600 |
 

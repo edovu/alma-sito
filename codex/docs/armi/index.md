@@ -66,11 +66,11 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
-| 0.14.3 | **Tuono, Marea, Gelo e Drago**: attacco **+0,13** a ogni grado (dal grado I ×2,09 al VIII ×5,08; prima ×1,96 → ×4,95) |
-| 0.14.3 | **Status**: lo stesso attacco di Tuono, Marea, Gelo e Drago (prima il 10% in meno) |
-| 0.14.3 | **Fiamma**: affinità **−20%** a tutti i gradi |
-| 0.14.3 | **Gelo III**: chiede i materiali del **Barioth** (Zanna e Pelliccia, stesse quantità) invece di quelli dell'Akantor |
-| 0.14.3 | **Gelo IV**: chiede i materiali del **Gammoth** (Zanna e Pelliccia, stesse quantità) invece di quelli della Lunastra |
+| 0.14.1 (parte 4) | **Tuono, Marea, Gelo e Drago**: attacco **+0,13** a ogni grado (dal grado I ×2,09 al VIII ×5,08; prima ×1,96 → ×4,95) |
+| 0.14.1 (parte 4) | **Status**: lo stesso attacco di Tuono, Marea, Gelo e Drago (prima il 10% in meno) |
+| 0.14.1 (parte 4) | **Fiamma**: affinità **−20%** a tutti i gradi |
+| 0.14.1 (parte 4) | **Gelo III**: chiede i materiali del **Barioth** (Zanna e Pelliccia, stesse quantità) invece di quelli dell'Akantor |
+| 0.14.1 (parte 4) | **Gelo IV**: chiede i materiali del **Gammoth** (Zanna e Pelliccia, stesse quantità) invece di quelli della Lunastra |
 | 0.13 | Armi dal grado 1 al grado 8: dal **10%** all'**80%** di materiali in più (non Osso, Ferro e Brutale) |
 | 0.13 | Armature T5: **+25%** di materiali; nel passaggio T4 → T5 non cambia più l'abilità secondaria |
 | 0.13 | Gemme II **+20%** e gemme III **+50%** di materiali |

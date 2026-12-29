@@ -20,7 +20,7 @@ Armatura di **rango S**, con i materiali del [Shagaru Magala](../mostri/092-shag
 | Cotta Shagaru Magala | 95 | 1-1 | [Punto debole](../abilita/punto-debole.md) 1 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×10 | 5.400 |
 | Bracciali Shagaru Magala | 95 | 1 | [Attacco perforante](../abilita/attacco-perforante.md) 1 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×10 | 5.400 |
 | Spira Shagaru Magala | 95 | 1 | [Colpo fortunato](../abilita/colpo-fortunato.md) 1 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×10 | 5.400 |
-| Schinieri Shagaru Magala | 95 | 1 | [Vita su](../abilita/vita-su.md) 1 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×10 | 5.400 |
+| Schinieri Shagaru Magala | 95 | 1 | [Schivata critica](../abilita/schivata-critica.md) 1 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×10 | 5.400 |
 | **Totale** | **475** | **7** |  |  |  |
 
 </div>
@@ -34,8 +34,8 @@ Armatura di **rango S**, con i materiali del [Shagaru Magala](../mostri/092-shag
 | Elmo Shagaru Magala | 295 | 1-1 | [Adrenalina](../abilita/adrenalina.md) 2 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×18<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×4 | 25.580 |
 | Cotta Shagaru Magala | 295 | 1-1 | [Punto debole](../abilita/punto-debole.md) 2 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×18<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×4 | 25.580 |
 | Bracciali Shagaru Magala | 295 | 1-1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×18<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×4 | 25.580 |
-| Spira Shagaru Magala | 295 | 2 | [Dea bendata](../abilita/dea-bendata.md) 1<br>[Stamina su](../abilita/stamina-su.md) 1 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×18<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×4 | 25.580 |
-| Schinieri Shagaru Magala | 295 | 1-1 | [Vita su](../abilita/vita-su.md) 2 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×18<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×4 | 25.580 |
+| Spira Shagaru Magala | 295 | 2 | [Dea bendata](../abilita/dea-bendata.md) 1 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×18<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×4 | 25.580 |
+| Schinieri Shagaru Magala | 295 | 1-1 | [Schivata critica](../abilita/schivata-critica.md) 2 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×18<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×4 | 25.580 |
 | **Totale** | **1.475** | **9** |  |  |  |
 
 </div>
@@ -50,7 +50,7 @@ Armatura di **rango S**, con i materiali del [Shagaru Magala](../mostri/092-shag
 | Cotta Shagaru Magala | 425 | 2-1-1 | [Punto debole](../abilita/punto-debole.md) 2 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×49<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 69.810 |
 | Bracciali Shagaru Magala | 425 | 2-1 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×49<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 69.810 |
 | Spira Shagaru Magala | 425 | 2-2 | [Dea bendata](../abilita/dea-bendata.md) 1 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×49<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 69.810 |
-| Schinieri Shagaru Magala | 425 | 2-1 | [Vita su](../abilita/vita-su.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×49<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 69.810 |
+| Schinieri Shagaru Magala | 425 | 2-1 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×49<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 69.810 |
 | **Totale** | **2.125** | **11** |  |  |  |
 
 </div>
@@ -65,7 +65,7 @@ Armatura di **rango S**, con i materiali del [Shagaru Magala](../mostri/092-shag
 | Cotta Shagaru Magala | 545 | 2-1-1 | [Punto debole](../abilita/punto-debole.md) 3<br>[Bonus critico](../abilita/bonus-critico.md) 1 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×93<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×48<br>[Shagaru Magala: Gemma](../oggetti/shagaru-magala-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 110.620 |
 | Bracciali Shagaru Magala | 545 | 2-2-1 | [Oscurità](../abilita/oscurita.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×93<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×48<br>[Shagaru Magala: Gemma](../oggetti/shagaru-magala-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 110.620 |
 | Spira Shagaru Magala | 545 | 3-1 | [Dea bendata](../abilita/dea-bendata.md) 1<br>[Guardia](../abilita/guardia.md) 2 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×93<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×48<br>[Shagaru Magala: Gemma](../oggetti/shagaru-magala-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 110.620 |
-| Schinieri Shagaru Magala | 545 | 3-1 | [Vita su](../abilita/vita-su.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×93<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×48<br>[Shagaru Magala: Gemma](../oggetti/shagaru-magala-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 110.620 |
+| Schinieri Shagaru Magala | 545 | 3-1 | [Schivata critica](../abilita/schivata-critica.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×93<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×48<br>[Shagaru Magala: Gemma](../oggetti/shagaru-magala-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 110.620 |
 | **Totale** | **2.725** | **13** |  |  |  |
 
 </div>
@@ -79,8 +79,8 @@ Armatura di **rango S**, con i materiali del [Shagaru Magala](../mostri/092-shag
 | Elmo Shagaru Magala | 684 | 3-2-1 | [Incessante](../abilita/incessante.md) 3<br>[Adrenalina](../abilita/adrenalina.md) 2 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×450<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×270<br>[Shagaru Magala: Gemma](../oggetti/shagaru-magala-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 230.440 |
 | Cotta Shagaru Magala | 684 | 3-2-1 | [Bonus critico](../abilita/bonus-critico.md) 3<br>[Punto debole](../abilita/punto-debole.md) 2 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×450<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×270<br>[Shagaru Magala: Gemma](../oggetti/shagaru-magala-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 230.440 |
 | Bracciali Shagaru Magala | 684 | 3-2-1 | [Attacco su](../abilita/attacco-su.md) 3<br>[Oscurità](../abilita/oscurita.md) 2 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×450<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×270<br>[Shagaru Magala: Gemma](../oggetti/shagaru-magala-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 230.440 |
-| Spira Shagaru Magala | 684 | 3-1-1 | [Guardia](../abilita/guardia.md) 3<br>[Lampo](../abilita/lampo.md) 2<br>[Dea bendata](../abilita/dea-bendata.md) 1 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×450<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×270<br>[Shagaru Magala: Gemma](../oggetti/shagaru-magala-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 230.440 |
-| Schinieri Shagaru Magala | 684 | 3-2-1 | [Fortezza](../abilita/fortezza.md) 3<br>[Indebolito](../abilita/indebolito.md) 2 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×450<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×270<br>[Shagaru Magala: Gemma](../oggetti/shagaru-magala-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 230.440 |
+| Spira Shagaru Magala | 684 | 3-3-1 | [Guardia](../abilita/guardia.md) 3<br>[Dea bendata](../abilita/dea-bendata.md) 1 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×450<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×270<br>[Shagaru Magala: Gemma](../oggetti/shagaru-magala-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 230.440 |
+| Schinieri Shagaru Magala | 684 | 3-2-1 | [Evasione assoluta](../abilita/evasione-assoluta.md) 3<br>[Opportunista](../abilita/opportunista.md) 2 | [Shagaru Magala: Scaglia](../oggetti/shagaru-magala-scaglia.md) ×450<br>[Shagaru Magala: Mantello](../oggetti/shagaru-magala-mantello.md) ×270<br>[Shagaru Magala: Gemma](../oggetti/shagaru-magala-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 230.440 |
 | **Totale** | **3.420** | **15** |  |  |  |
 
 </div>
@@ -97,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
+| 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
 | 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |

@@ -14,9 +14,9 @@ Armatura di **rango A**, con i materiali del [Gravios nero](../mostri/081-gravio
 |---|---|---|---|---|---|
 | Elmo Gravios nero | 85 | 1 | [Artiglieria](../abilita/artiglieria.md) 1 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×10 | 4.560 |
 | Cotta Gravios nero | 85 | 1 | [Cartucciera](../abilita/cartucciera.md) 1 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×10 | 4.560 |
-| Bracciali Gravios nero | 85 | 1 | [Recupero](../abilita/recupero.md) 1 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×10 | 4.560 |
+| Bracciali Gravios nero | 85 | 1 | [Artiglieria](../abilita/artiglieria.md) 1 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×10 | 4.560 |
 | Spira Gravios nero | 85 | 1 | [Vita su](../abilita/vita-su.md) 1 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×10 | 4.560 |
-| Schinieri Gravios nero | 85 | 1 | [Instancabile](../abilita/instancabile.md) 1 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×10 | 4.560 |
+| Schinieri Gravios nero | 85 | 1 | [Adrenalina](../abilita/adrenalina.md) 1 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×10 | 4.560 |
 | **Totale** | **425** | **5** |  |  |  |
 
 </div>
@@ -29,9 +29,9 @@ Armatura di **rango A**, con i materiali del [Gravios nero](../mostri/081-gravio
 |---|---|---|---|---|---|
 | Elmo Gravios nero | 287 | 1-1 | [Sovraccarico](../abilita/sovraccarico.md) 1 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×18<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×4 | 24.290 |
 | Cotta Gravios nero | 287 | 1-1 | [Cartucciera](../abilita/cartucciera.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×18<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×4 | 24.290 |
-| Bracciali Gravios nero | 287 | 2 | [Recupero](../abilita/recupero.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×18<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×4 | 24.290 |
+| Bracciali Gravios nero | 287 | 2 | [Artiglieria](../abilita/artiglieria.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×18<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×4 | 24.290 |
 | Spira Gravios nero | 287 | 2 | [Vita su](../abilita/vita-su.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×18<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×4 | 24.290 |
-| Schinieri Gravios nero | 287 | 2 | [Instancabile](../abilita/instancabile.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×18<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×4 | 24.290 |
+| Schinieri Gravios nero | 287 | 2 | [Adrenalina](../abilita/adrenalina.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×18<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×4 | 24.290 |
 | **Totale** | **1.435** | **7** |  |  |  |
 
 </div>
@@ -44,9 +44,9 @@ Armatura di **rango A**, con i materiali del [Gravios nero](../mostri/081-gravio
 |---|---|---|---|---|---|
 | Elmo Gravios nero | 419 | 2-2 | [Sovraccarico](../abilita/sovraccarico.md) 1 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×49<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.710 |
 | Cotta Gravios nero | 419 | 2-1 | [Cartucciera](../abilita/cartucciera.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×49<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.710 |
-| Bracciali Gravios nero | 419 | 2-1 | [Recupero](../abilita/recupero.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×49<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.710 |
+| Bracciali Gravios nero | 419 | 2-1 | [Artiglieria](../abilita/artiglieria.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×49<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.710 |
 | Spira Gravios nero | 419 | 2 | [Vita su](../abilita/vita-su.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×49<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.710 |
-| Schinieri Gravios nero | 419 | 2-1 | [Instancabile](../abilita/instancabile.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×49<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.710 |
+| Schinieri Gravios nero | 419 | 2-1 | [Adrenalina](../abilita/adrenalina.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×49<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 67.710 |
 | **Totale** | **2.095** | **9** |  |  |  |
 
 </div>
@@ -57,11 +57,11 @@ Armatura di **rango A**, con i materiali del [Gravios nero](../mostri/081-gravio
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gravios nero | 539 | 3-1 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Balistica](../abilita/balistica.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×93<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×48<br>[Gravios nero: Gemma](../oggetti/gravios-nero-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.250 |
-| Cotta Gravios nero | 539 | 2-2-1 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Stamina su](../abilita/stamina-su.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×93<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×48<br>[Gravios nero: Gemma](../oggetti/gravios-nero-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.250 |
-| Bracciali Gravios nero | 539 | 3-2 | [Recupero](../abilita/recupero.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×93<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×48<br>[Gravios nero: Gemma](../oggetti/gravios-nero-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.250 |
+| Elmo Gravios nero | 539 | 3-1 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×93<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×48<br>[Gravios nero: Gemma](../oggetti/gravios-nero-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.250 |
+| Cotta Gravios nero | 539 | 2-2-1 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Status up](../abilita/status-up.md) 1 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×93<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×48<br>[Gravios nero: Gemma](../oggetti/gravios-nero-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.250 |
+| Bracciali Gravios nero | 539 | 3-2 | [Artiglieria](../abilita/artiglieria.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×93<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×48<br>[Gravios nero: Gemma](../oggetti/gravios-nero-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.250 |
 | Spira Gravios nero | 539 | 3-1 | [Vita su](../abilita/vita-su.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×93<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×48<br>[Gravios nero: Gemma](../oggetti/gravios-nero-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.250 |
-| Schinieri Gravios nero | 539 | 3-2 | [Instancabile](../abilita/instancabile.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×93<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×48<br>[Gravios nero: Gemma](../oggetti/gravios-nero-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.250 |
+| Schinieri Gravios nero | 539 | 3-2 | [Adrenalina](../abilita/adrenalina.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×93<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×48<br>[Gravios nero: Gemma](../oggetti/gravios-nero-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 108.250 |
 | **Totale** | **2.695** | **11** |  |  |  |
 
 </div>
@@ -72,12 +72,12 @@ Armatura di **rango A**, con i materiali del [Gravios nero](../mostri/081-gravio
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gravios nero | 682 | 3-2-1 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Balistica](../abilita/balistica.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×450<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×270<br>[Gravios nero: Gemma](../oggetti/gravios-nero-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.580 |
-| Cotta Gravios nero | 682 | 3-2-1 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Stamina su](../abilita/stamina-su.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×450<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×270<br>[Gravios nero: Gemma](../oggetti/gravios-nero-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.580 |
-| Bracciali Gravios nero | 682 | 3-3-1 | [Recupero](../abilita/recupero.md) 3<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×450<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×270<br>[Gravios nero: Gemma](../oggetti/gravios-nero-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.580 |
-| Spira Gravios nero | 682 | 3-2 | [Fortezza](../abilita/fortezza.md) 3<br>[Difesa su](../abilita/difesa-su.md) 2 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×450<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×270<br>[Gravios nero: Gemma](../oggetti/gravios-nero-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.580 |
-| Schinieri Gravios nero | 682 | 3-2 | [Instancabile](../abilita/instancabile.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×450<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×270<br>[Gravios nero: Gemma](../oggetti/gravios-nero-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.580 |
-| **Totale** | **3.410** | **13** |  |  |  |
+| Elmo Gravios nero | 682 | 3-2-1 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×450<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×270<br>[Gravios nero: Gemma](../oggetti/gravios-nero-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.580 |
+| Cotta Gravios nero | 682 | 3-2-1 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Status up](../abilita/status-up.md) 1 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×450<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×270<br>[Gravios nero: Gemma](../oggetti/gravios-nero-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.580 |
+| Bracciali Gravios nero | 682 | 3-3-1 | [Artiglieria](../abilita/artiglieria.md) 3<br>[Balistica](../abilita/balistica.md) 1 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×450<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×270<br>[Gravios nero: Gemma](../oggetti/gravios-nero-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.580 |
+| Spira Gravios nero | 682 | 3 | [Fortezza](../abilita/fortezza.md) 3<br>[Recupero](../abilita/recupero.md) 3 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×450<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×270<br>[Gravios nero: Gemma](../oggetti/gravios-nero-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.580 |
+| Schinieri Gravios nero | 682 | 3-2 | [Adrenalina](../abilita/adrenalina.md) 3<br>[Balistica](../abilita/balistica.md) 1 | [Gravios nero: Guscio](../oggetti/gravios-nero-guscio.md) ×450<br>[Gravios nero: Midollo](../oggetti/gravios-nero-midollo.md) ×270<br>[Gravios nero: Gemma](../oggetti/gravios-nero-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 227.580 |
+| **Totale** | **3.410** | **12** |  |  |  |
 
 </div>
 
@@ -93,6 +93,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
+| 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
 | 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |

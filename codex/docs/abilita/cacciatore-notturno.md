@@ -36,6 +36,7 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma Spira Malfestio | 2 | 1 |  | 0 |
 | Gemma Cacciatore notturno I | 1 | 120 | Gioiello akito ×3<br>Nargacuga: Zanna ×34 | 55.900 |
 | Gemma Cacciatore notturno II | 2 | 250 | Gioiello scorrisangue ×8<br>Nargacuga: Pelle ×72<br>Nargacuga: Gemma ×20 | 833.600 |
 

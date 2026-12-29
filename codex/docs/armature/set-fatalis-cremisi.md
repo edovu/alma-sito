@@ -17,10 +17,10 @@ Armatura di **rango S**, con i materiali del [Fatalis cremisi](../mostri/099-fat
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Fatalis cremisi | 101 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×10 | 5.960 |
-| Cotta Fatalis cremisi | 101 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×10 | 5.960 |
+| Cotta Fatalis cremisi | 101 | 1 | [Medicina](../abilita/medicina.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×10 | 5.960 |
 | Bracciali Fatalis cremisi | 101 | 1 | [Bonus critico](../abilita/bonus-critico.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×10 | 5.960 |
-| Spira Fatalis cremisi | 101 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×10 | 5.960 |
-| Schinieri Fatalis cremisi | 101 | 1 | [Attacco su](../abilita/attacco-su.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×10 | 5.960 |
+| Spira Fatalis cremisi | 101 | 1 | [Concentrazione](../abilita/concentrazione.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×10 | 5.960 |
+| Schinieri Fatalis cremisi | 101 | 1 | [Scherma](../abilita/scherma.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×10 | 5.960 |
 | **Totale** | **505** | **5** |  |  |  |
 
 </div>
@@ -32,10 +32,10 @@ Armatura di **rango S**, con i materiali del [Fatalis cremisi](../mostri/099-fat
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Fatalis cremisi | 300 | 2 | [Punto debole](../abilita/punto-debole.md) 2 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×18<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×4 | 26.410 |
-| Cotta Fatalis cremisi | 300 | 2 | [Furia](../abilita/furia.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×18<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×4 | 26.410 |
+| Cotta Fatalis cremisi | 300 | 2 | [Anormalità](../abilita/anormalita.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×18<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×4 | 26.410 |
 | Bracciali Fatalis cremisi | 300 | 2 | [Bonus critico](../abilita/bonus-critico.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×18<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×4 | 26.410 |
-| Spira Fatalis cremisi | 300 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×18<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×4 | 26.410 |
-| Schinieri Fatalis cremisi | 300 | 1-1 | [Attacco su](../abilita/attacco-su.md) 2 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×18<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×4 | 26.410 |
+| Spira Fatalis cremisi | 300 | 2 | [Concentrazione](../abilita/concentrazione.md) 2 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×18<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×4 | 26.410 |
+| Schinieri Fatalis cremisi | 300 | 1-1 | [Scherma](../abilita/scherma.md) 2 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×18<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×4 | 26.410 |
 | **Totale** | **1.500** | **6** |  |  |  |
 
 </div>
@@ -46,11 +46,11 @@ Armatura di **rango S**, con i materiali del [Fatalis cremisi](../mostri/099-fat
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Fatalis cremisi | 428 | 2-1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×49<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 71.150 |
-| Cotta Fatalis cremisi | 428 | 2-1-1 | [Furia](../abilita/furia.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×49<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 71.150 |
+| Elmo Fatalis cremisi | 428 | 2-1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×49<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 71.150 |
+| Cotta Fatalis cremisi | 428 | 2-1-1 | [Anormalità](../abilita/anormalita.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×49<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 71.150 |
 | Bracciali Fatalis cremisi | 428 | 2-2 | [Lampo](../abilita/lampo.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×49<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 71.150 |
-| Spira Fatalis cremisi | 428 | 2-1 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×49<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 71.150 |
-| Schinieri Fatalis cremisi | 428 | 2-1 | [Attacco forte](../abilita/attacco-forte.md) 2 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×49<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 71.150 |
+| Spira Fatalis cremisi | 428 | 2-1 | [Concentrazione](../abilita/concentrazione.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×49<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 71.150 |
+| Schinieri Fatalis cremisi | 428 | 2-1 | [Scherma](../abilita/scherma.md) 2 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×49<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×20<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×16 | 71.150 |
 | **Totale** | **2.140** | **11** |  |  |  |
 
 </div>
@@ -61,11 +61,11 @@ Armatura di **rango S**, con i materiali del [Fatalis cremisi](../mostri/099-fat
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Fatalis cremisi | 547 | 2-2-1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Difesa su](../abilita/difesa-su.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×93<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×48<br>[Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 112.130 |
-| Cotta Fatalis cremisi | 547 | 2-2-1 | [Furia](../abilita/furia.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×93<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×48<br>[Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 112.130 |
+| Elmo Fatalis cremisi | 547 | 2-2-1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×93<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×48<br>[Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 112.130 |
+| Cotta Fatalis cremisi | 547 | 2-2-1 | [Anormalità](../abilita/anormalita.md) 2<br>[Vita su](../abilita/vita-su.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×93<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×48<br>[Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 112.130 |
 | Bracciali Fatalis cremisi | 547 | 3-1-1 | [Lampo](../abilita/lampo.md) 1<br>[Carica su](../abilita/carica-su.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×93<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×48<br>[Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 112.130 |
-| Spira Fatalis cremisi | 547 | 3-1 | [Lampo](../abilita/lampo.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×93<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×48<br>[Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 112.130 |
-| Schinieri Fatalis cremisi | 547 | 3-1 | [Attacco forte](../abilita/attacco-forte.md) 3 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×93<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×48<br>[Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 112.130 |
+| Spira Fatalis cremisi | 547 | 3-1 | [Allenato](../abilita/allenato.md) 1<br>[Vita su](../abilita/vita-su.md) 2 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×93<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×48<br>[Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 112.130 |
+| Schinieri Fatalis cremisi | 547 | 3-1 | [Scherma](../abilita/scherma.md) 2<br>[Attacco forte](../abilita/attacco-forte.md) 2 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×93<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×48<br>[Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) ×9<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×33 | 112.130 |
 | **Totale** | **2.735** | **13** |  |  |  |
 
 </div>
@@ -76,12 +76,12 @@ Armatura di **rango S**, con i materiali del [Fatalis cremisi](../mostri/099-fat
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Fatalis cremisi | 685 | 3-2-1 | [Punto debole](../abilita/punto-debole.md) 3<br>[Difesa su](../abilita/difesa-su.md) 2 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×450<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×270<br>[Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.270 |
-| Cotta Fatalis cremisi | 685 | 3-2-1 | [Furia](../abilita/furia.md) 3<br>[Opportunista](../abilita/opportunista.md) 2 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×450<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×270<br>[Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.270 |
+| Elmo Fatalis cremisi | 685 | 3-2-1 | [Punto debole](../abilita/punto-debole.md) 3<br>[Opportunista](../abilita/opportunista.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×450<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×270<br>[Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.270 |
+| Cotta Fatalis cremisi | 685 | 3-2 | [Anormalità](../abilita/anormalita.md) 3<br>[Vita su](../abilita/vita-su.md) 3 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×450<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×270<br>[Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.270 |
 | Bracciali Fatalis cremisi | 685 | 3-3-1 | [Lampo](../abilita/lampo.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×450<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×270<br>[Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.270 |
-| Spira Fatalis cremisi | 685 | 3-2-1 | [Vita su](../abilita/vita-su.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×450<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×270<br>[Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.270 |
+| Spira Fatalis cremisi | 685 | 3-2-1 | [Vita su](../abilita/vita-su.md) 3<br>[Allenato](../abilita/allenato.md) 2 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×450<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×270<br>[Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.270 |
 | Schinieri Fatalis cremisi | 685 | 3-2-1 | [Attacco forte](../abilita/attacco-forte.md) 3<br>[Scherma](../abilita/scherma.md) 2 | [Fatalis cremisi: Scaglia](../oggetti/fatalis-cremisi-scaglia.md) ×450<br>[Fatalis cremisi: Corno](../oggetti/fatalis-cremisi-corno.md) ×270<br>[Fatalis cremisi: Gemma](../oggetti/fatalis-cremisi-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.270 |
-| **Totale** | **3.425** | **15** |  |  |  |
+| **Totale** | **3.425** | **14** |  |  |  |
 
 </div>
 
@@ -97,6 +97,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
+| 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |
 | 0.14 | Le abilità nuove sono in 3 set a tema ciascuna, in un pezzo di ogni tier |
 | 0.12.6 | Difesa delle armature **T2 – T5** +**20%** |
