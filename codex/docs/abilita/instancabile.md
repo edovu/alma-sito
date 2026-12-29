@@ -92,6 +92,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 4) | Gli attacchi gratis di **Instancabile** non contano nel limite |
 | 0.11.2 | **Instancabile**: 3 / 5 / 8 / 10 / 15% che l'attacco non costi stamina (prima fino al 30%) |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

@@ -79,7 +79,7 @@ Ci sono **126 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tal
 | [Recupero](recupero.md) | Statistica | dopo ogni attacco, prima del contrattacco, cura 1/2/3/4/5% del danno inflitto (non oltre la vita massima); con l'Essenza del Kirin anche la squadra | max 3 (5 con [Essenza del Deviljho](essenza-del-deviljho.md)) | [Gemma Recupero](../oggetti/gemma-recupero-i.md) |
 | [Ricerca dello status](ricerca-dello-status.md) | Status | danni ×1,15 se il mostro ha già uno status che anche la tua arma equipaggiata può applicare | max 1 | [Gemma Ricerca dello status](../oggetti/gemma-ricerca-dello-status-i.md) |
 | [Ricercatore](ricercatore.md) | Raccolta | la Ricerca dà +5/10/20% di esperienza e materiali, se il mostro è almeno 100 livelli sopra di te | max 3 | [Gemma Ricercatore](../oggetti/gemma-ricercatore-i.md) |
-| [Rifornimento](rifornimento.md) | Statistica | dopo una schivata (Evasione o Arco) recuperi 1 stamina | max 1 | [Gemma Rifornimento](../oggetti/gemma-rifornimento-i.md) |
+| [Rifornimento](rifornimento.md) | Statistica | dopo una schivata (Evasione o Arco) recuperi 1 stamina (al massimo 3 recuperi per mostro, insieme a Ripresa e nota gialla) | max 1 | [Gemma Rifornimento](../oggetti/gemma-rifornimento-i.md) |
 | [Ripresa](ripresa.md) | Statistica | 5/10% di probabilità di recuperare 1 punto di stamina a ogni colpo (massimo 6) | max 2 | [Gemma Ripresa](../oggetti/gemma-ripresa-i.md) |
 | [Roccaforte](roccaforte.md) | Combinata | dà livelli di Guardia, Baluardo | max 2 | [Gemma Roccaforte](../oggetti/gemma-roccaforte-i.md) |
 | [Scherma](scherma.md) | Offensiva | danno finale +5/7/12% (dopo la difesa) | max 3 | [Gemma Scherma](../oggetti/gemma-scherma-i.md) |

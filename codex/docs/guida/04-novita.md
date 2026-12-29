@@ -4,6 +4,11 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 ## Versione 0.14.1 (parte 4)
 
+### Stamina
+
+- Su ogni mostro puoi recuperare al massimo **3 stamina** in tutto, sommando **Ripresa**, la **nota gialla** del Corno e **Rifornimento**. A ogni nuovo mostro si riparte da zero
+- Gli attacchi gratis di **Instancabile** non contano nel limite
+
 ### Armi
 
 - **Tuono, Marea, Gelo e Drago**: attacco **+0,13** a ogni grado (dal grado I ×2,09 al VIII ×5,08; prima ×1,96 → ×4,95)

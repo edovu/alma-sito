@@ -36,7 +36,7 @@ Le risposte del bot sono visibili **solo a te** e si cancellano da sole: dopo **
 - Ogni attacco costa **1 stamina**, più 1 al primo attacco dopo aver cambiato arma. La stamina massima è **3 al livello 1**, **+1 ai livelli 31, 61 e 91** (quindi 6 dal livello 91), più l'abilità [Stamina su](../abilita/stamina-su.md). La vita dei mostri è stata ricalcolata per la nuova stamina.
 - La vita è **100 + 20 per livello** (più [Vita su](../abilita/vita-su.md)).
 - Dopo ogni tuo attacco il mostro **contrattacca**: il danno è il suo attacco meno la tua difesa (la somma dei pezzi d'armatura). Se all'inizio del tuo attacco il mostro è in KO, paralizzato o addormentato, non contrattacca. A 0 vita sei fuori fino al prossimo mostro.
-- Vita e stamina tornano piene a ogni nuovo mostro.
+- Vita e stamina tornano piene a ogni nuovo mostro. Durante la caccia puoi **recuperare al massimo 3 stamina** in tutto (Ripresa, nota gialla del Corno, Rifornimento).
 
 ### Tempo e fuga
 

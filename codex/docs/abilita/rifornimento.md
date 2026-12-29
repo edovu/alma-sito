@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Dopo una schivata (Evasione o Arco) recuperi 1 stamina.
+Dopo una schivata (Evasione o Arco) recuperi 1 stamina (al massimo 3 recuperi per mostro, insieme a Ripresa e nota gialla).
 
 ## Dove si trova
 
@@ -48,6 +48,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.1 (parte 4) | Su ogni mostro puoi recuperare al massimo **3 stamina** in tutto, sommando **Ripresa**, la **nota gialla** del Corno e **Rifornimento**. A ogni nuovo mostro si riparte da zero |
 | 0.14 (parte 3) | **Rifornimento** (1): +1 stamina dopo una schivata (Evasione, Arco) |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->
