@@ -2,6 +2,34 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.14.5
+
+### Raviente
+
+- Vita: **20.000.000** (prima 10.000.000)
+- Ogni giocatore può lanciare **una sola bomba**, di qualunque tipo
+- Le ricompense restano in proporzione alla vita persa
+
+### Stamina su
+
+- Il danno di ogni attacco ora scende di **0,05 per livello**: ×0,95 / 0,9 / 0,85, e con l'**Essenza del Lagiacrus** ×0,8 al 4 e ×0,75 al 5 (prima ×0,9 a ogni livello)
+- La stamina in più non cambia
+
+### Abilità del critico
+
+- **Essenza del Nargacuga**: affinità +10 / 20 (prima +20 / 30), critico +0,10 / 0,15 (prima +0,15 / 0,30)
+- **Conversione critica**: +0,25% di danno per ogni punto di affinità oltre il 100% (prima +0,5%)
+- **Bonus critico**: al livello 3 critico +0,20 (prima +0,30)
+
+### Arco
+
+- Il **primo colpo** torna a **×1,2** (era ×1,1): ora ×1,2 / 1,4 / 1,8
+- In **Guild War** il danno medio dell'Arco resta quello di prima
+
+### Gemme
+
+- **Codice build** e **Fabbro**: se mancano le gemme per crearne una di grado più alto, Alma crea prima anche quelle (per una II le I, per una III le II e le I), se hai materiali e zenny per tutte
+
 ## Versione 0.14.4
 
 ### Livello delle armi

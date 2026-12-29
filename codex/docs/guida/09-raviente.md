@@ -5,9 +5,10 @@ Il **Raviente** è un mostro enorme che si combatte tutti insieme nel canale del
 ## Quando arriva
 
 - Ogni giorno alle **14**, alle **18** e alle **22**.
-- Ha **10.000.000** di vita e resta **un'ora**: se non viene sconfitto in tempo, se ne va.
+- Ha **20.000.000** di vita e resta **un'ora**: se non viene sconfitto in tempo, se ne va.
 - Si combatte come una caccia normale, con la stamina e l'equipaggiamento di sempre. Il messaggio del Raviente mostra la vita che gli resta e quanta ne ha persa.
-- Veleno, bombe, esplosione e danno minimo si calcolano come su un mostro normale di ciclo 10, non sui 10 milioni di vita.
+- Veleno, bombe, esplosione e danno minimo si calcolano come su un mostro normale di ciclo 10, non sui 20 milioni di vita.
+- Ogni giocatore può lanciare **una sola bomba**, di qualunque tipo.
 - **Veleno** e **sanguinamento** gli fanno solo **1/10** del danno normale.
 - Se Alma si riavvia mentre il Raviente è in campo, torna con la vita e i cacciatori che aveva.
 

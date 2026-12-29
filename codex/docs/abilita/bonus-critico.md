@@ -21,7 +21,7 @@
 |---|---|
 | 1 | moltiplicatore critico +0,1 |
 | 2 | moltiplicatore critico +0,15 |
-| 3 | moltiplicatore critico +0,3 |
+| 3 | moltiplicatore critico +0,2 |
 
 ## Dove si trova
 
@@ -102,6 +102,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.5 | **Bonus critico**: al livello 3 critico +0,20 (prima +0,30) |
 | 0.13 (parte 3) | **Occhio critico** 10/15/25/30/40 · **Bonus critico** +0,1/0,15/0,3 · **Punto debole** 25/30/40 (35/40/50 con parte recisa o testa rotta) |
 | 0.10.9 | Nei tier alti alcune abilità si evolvono in un'abilità composta: **Occhio critico** e **Bonus critico** diventano **Lampo**, **Attacco su** diventa **Furia**, **Vita su** e **Difesa su** diventano **Fortezza**, **Attacco perforante** e **Indebolito** diventano **Oscurità** |
 

@@ -19,11 +19,11 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | stamina massima +1, ma il danno di ogni attacco è ×0,9 (a qualunque livello) |
-| 2 | stamina massima +2, ma il danno di ogni attacco è ×0,9 (a qualunque livello) |
-| 3 | stamina massima +3, ma il danno di ogni attacco è ×0,9 (a qualunque livello) |
-| 4 *(con essenza)* | stamina massima +4, ma il danno di ogni attacco è ×0,9 (a qualunque livello) |
-| 5 *(con essenza)* | stamina massima +6, ma il danno di ogni attacco è ×0,9 (a qualunque livello) |
+| 1 | stamina massima +1, ma il danno di ogni attacco scende di 0,05 per livello (×0,95 al livello 1, ×0,85 al 3, ×0,75 al 5) |
+| 2 | stamina massima +2, ma il danno di ogni attacco scende di 0,05 per livello (×0,95 al livello 1, ×0,85 al 3, ×0,75 al 5) |
+| 3 | stamina massima +3, ma il danno di ogni attacco scende di 0,05 per livello (×0,95 al livello 1, ×0,85 al 3, ×0,75 al 5) |
+| 4 *(con essenza)* | stamina massima +4, ma il danno di ogni attacco scende di 0,05 per livello (×0,95 al livello 1, ×0,85 al 3, ×0,75 al 5) |
+| 5 *(con essenza)* | stamina massima +6, ma il danno di ogni attacco scende di 0,05 per livello (×0,95 al livello 1, ×0,85 al 3, ×0,75 al 5) |
 
 ## Dove si trova
 
@@ -79,6 +79,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.5 | Il danno di ogni attacco ora scende di **0,05 per livello**: ×0,95 / 0,9 / 0,85, e con l'**Essenza del Lagiacrus** ×0,8 al 4 e ×0,75 al 5 (prima ×0,9 a ogni livello) |
+| 0.14.5 | La stamina in più non cambia |
 | 0.14.1 | La **stamina** ora è quella del bot: 3, +1 ai livelli 31, 61 e 91, più Stamina su |
 | 0.13 (parte 4) | **Deviljho** Recupero +1/+2 · **Lagiacrus** Stamina su +1/+2 · **Tigrex** Guardia +1/+2 · **Zinogre** Incessante +1/+2 · **Seregios** Status su +1/+2 · **Valstrax** Lupo solitario +1/+2 · **Glavenus** Attacco perforante +1/+2 · **Rajang** Furia 2/3 · **Alatreon** limite abilità +1/+2 |
 | 0.12.1 | **Stamina su**: +1 / +2 / +3 / +4 / +6 stamina; nuova **Gemma Stamina su III** |

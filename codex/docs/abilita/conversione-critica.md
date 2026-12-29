@@ -17,7 +17,7 @@
 
 ## Effetto
 
-I critici restano normali (con gli effetti del critico delle armi); ogni punto di affinità oltre il 100% dà +0,5% di danno base: ×(1 + (affinità − 100) × 0,5 / 100), es. 110% → ×1,05; sotto il 100% non fa nulla.
+I critici restano normali (con gli effetti del critico delle armi); ogni punto di affinità oltre il 100% dà +0,25% di danno base: ×(1 + (affinità − 100) × 0,25 / 100), es. 120% → ×1,05; sotto il 100% non fa nulla.
 
 ## Dove si trova
 
@@ -47,6 +47,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.5 | **Conversione critica**: +0,25% di danno per ogni punto di affinità oltre il 100% (prima +0,5%) |
 | 0.14 (parte 5) | **Conversione critica**: +0,5% di danno per punto di affinità oltre il 100% (era +1%) |
 | 0.12.7 | **Conversione critica**: i critici ora restano normali; ogni punto di affinità **oltre il 100%** diventa danno base (101% → x1,01, 105% → x1,05) |
 | 0.12.1 | **Conversione critica**: niente più effetti del critico delle armi |

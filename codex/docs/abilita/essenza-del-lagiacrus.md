@@ -46,6 +46,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.5 | Il danno di ogni attacco ora scende di **0,05 per livello**: ×0,95 / 0,9 / 0,85, e con l'**Essenza del Lagiacrus** ×0,8 al 4 e ×0,75 al 5 (prima ×0,9 a ogni livello) |
 | 0.12.1 | **Essenza del Lagiacrus**: Stamina su **+2 / +3 / +5** e Ripresa **1 / 2 / 2** |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

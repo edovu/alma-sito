@@ -10,6 +10,7 @@ Ci sono **908 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli 
 - I **talismani** accettano qualsiasi gemma in qualsiasi slot.
 - I punti delle gemme si **sommano** a quelli dell'armatura e del talismano, fino al livello massimo dell'abilità.
 - Il **livello richiesto** serve solo per **creare** la gemma al Fabbro: una volta creata, la puoi usare a qualunque livello.
+- Se ti mancano le gemme da cui se ne crea una (le I per una II, le II per una III), il Fabbro può **creare anche quelle** in un colpo solo, con **Crea con le gemme mancanti**: la scheda mostra il conto totale di materiali e zenny.
 - La gemma **II** si crea potenziando la gemma **I** della stessa abilità, e la **III** potenziando la II (non tutte le abilità hanno la III).
 - Le gemme si possono **vendere** al mercato, ma non mentre sono incastonate (le Maestro e le Dio non si vendono mai).
 - Le gemme **Maestro** e **Dio** valgono solo se hai equipaggiata un'arma della **loro classe**: con un'altra arma restano incastonate ma non danno niente.

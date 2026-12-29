@@ -3,8 +3,8 @@
 Armatura di **rango B**, con i materiali del [Nargacuga](../mostri/053-nargacuga.md) (grado 53), 5 pezzi. Essenza: [Essenza del Nargacuga](../abilita/essenza-del-nargacuga.md).
 
 !!! abstract "Essenza del Nargacuga"
-    - **Livello 1** (2 pezzi): affinità +20 e moltiplicatore critico +0,15 / +0,3
-    - **Livello 2** (3 o più pezzi): affinità +30 e moltiplicatore critico +0,15 / +0,3
+    - **Livello 1** (2 pezzi): affinità +10 e moltiplicatore critico +0,10 / +0,15
+    - **Livello 2** (3 o più pezzi): affinità +20 e moltiplicatore critico +0,10 / +0,15
 
 ## Pezzi
 

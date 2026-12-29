@@ -10,7 +10,7 @@ Arma a distanza. Tre colpi sempre più forti; schiva i contrattacchi.
 4. **Critico**: la probabilità è l'affinità dell'arma più quella delle abilità; se esce, il danno si moltiplica per **×1,2** più il *Critico* dell'arma e le abilità. Con affinità negativa niente critici, ma colpi deboli (×0,8).
 5. **− difesa del mostro** (le armi Tuono e Antico ne ignorano una parte: la *Perforazione*), poi i bonus finali (stati, veleno, essenze di squadra…).
 
-**Esempio:** al livello 100 (attacco 233) con **Arco Osso VI** (attacco ×1,772), il primo colpo della combo (×1,1) vale 233 × 1,772 × 1,1 ≈ **454**, prima di critico e difesa del mostro.
+**Esempio:** al livello 100 (attacco 233) con **Arco Osso VI** (attacco ×1,772), il primo colpo della combo (×1,2) vale 233 × 1,772 × 1,2 ≈ **495**, prima di critico e difesa del mostro.
 
 Tutti i passaggi, con le abilità, sono in [Stati e danni](../guida/03-stati-e-danni.md#come-si-calcola-un-colpo). Per i numeri esatti con il tuo equipaggiamento usa la [Forgia di Gemma](/forgia/).
 
@@ -246,6 +246,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.5 | Il **primo colpo** torna a **×1,2** (era ×1,1): ora ×1,2 / 1,4 / 1,8 |
+| 0.14.5 | In **Guild War** il danno medio dell'Arco resta quello di prima |
 | 0.14.4 | **Arco**: colpi ×1,1 / 1,4 / 1,8 (prima 1,2 / 1,5 / 1,9), dopo una schivata **+0,3** (prima +0,4) |
 | 0.14 (parte 2) | **Arco**: Schivata lunga, Arco pesante, Contrattacco |
 | 0.13 (parte 2) | **Arco** 1,2 / 1,5 / 1,9: **25%** di schivare (**+15%** dopo un critico), il colpo dopo una schivata **+0,4** |

@@ -156,6 +156,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.5 | **Codice build** e **Fabbro**: se mancano le gemme per crearne una di grado più alto, Alma crea prima anche quelle (per una II le I, per una III le II e le I), se hai materiali e zenny per tutte |
 | 0.14.1 (parte 2) | **Gemme**: `/equip` ha la scelta nuova **Gemme**, per incastonare o togliere le gemme da arma, armatura e talismano (c'è anche **Togli tutte le gemme**) |
 | 0.14 | ⚠️ Con l'aggiornamento **tutte le gemme incastonate tornano nell'inventario** (armature, armi e talismani) e i set salvati perdono le gemme di armi e armature: rimettetele dal menu **Gemme** |
 | 0.11.8 | **Gemme**: al massimo **10 gioielli** (4 → 3, 6 → 5, 14 → 8, 35 → 10) |
