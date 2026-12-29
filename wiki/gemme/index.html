@@ -45,7 +45,7 @@
       
     
     
-      <link rel="stylesheet" href="../stile.css?v=bd615c67">
+      <link rel="stylesheet" href="../stile.css?v=6ac492fd">
     
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -1592,7 +1592,7 @@
 
 
 <h1 id="gemme">Gemme<a class="headerlink" href="#gemme" title="Permanent link">&para;</a></h1>
-<p>Ci sono <strong>908 gemme</strong>. Ogni gemma dà punti in un'abilità e si incastona negli <strong>slot</strong> dei pezzi di armatura e dei talismani. Le armi hanno invece gli <strong>slot arma</strong>, per le <a href="#gemme-arma">gemme arma</a>.</p>
+<p>Ci sono <strong>907 gemme</strong>. Ogni gemma dà punti in un'abilità e si incastona negli <strong>slot</strong> dei pezzi di armatura e dei talismani. Le armi hanno invece gli <strong>slot arma</strong>, per le <a href="#gemme-arma">gemme arma</a>.</p>
 <h2 id="come-funzionano">Come funzionano<a class="headerlink" href="#come-funzionano" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Ogni pezzo di armatura ha da <strong>0 a 3 slot</strong>, e ogni slot ha un <strong>livello</strong> (1, 2 o 3): una gemma entra solo in uno slot del suo livello o più alto.</li>
@@ -1611,6 +1611,7 @@
 <ul>
 <li><strong>Slot 1</strong>: una gemma di <strong>stile</strong> della classe dell'arma, <strong>Abilità +1</strong> o <strong><abbr title="abilità di set: si attiva indossando 2, 3 o 5 pezzi dello stesso set">Essenza</abbr> +1</strong>.</li>
 <li><strong>Slot dal secondo</strong>: solo gemme <strong>status</strong>.</li>
+<li>Per incastonarle serve un <a href="../armi/#livello-delle-armi">livello della classe dell'arma</a>: <strong>2</strong> per le gemme status, <strong>5</strong> per Abilità +1 ed <abbr title="abilità di set: si attiva indossando 2, 3 o 5 pezzi dello stesso set">Essenza</abbr> +1, <strong>3</strong>, <strong>6</strong> e <strong>9</strong> per le tre gemme di stile di ogni classe. Comprarle si può a qualsiasi livello.</li>
 <li>Cambiando arma le gemme tornano nell'inventario.</li>
 </ul>
 <h3 id="abilita-1-ed-essenza-1">Abilità +1 ed <abbr title="abilità di set: si attiva indossando 2, 3 o 5 pezzi dello stesso set">Essenza</abbr> +1<a class="headerlink" href="#abilita-1-ed-essenza-1" title="Permanent link">&para;</a></h3>
@@ -1618,6 +1619,7 @@
 <thead>
 <tr>
 <th>Gemma</th>
+<th>Livello dell'arma</th>
 <th>Effetto</th>
 <th>Punti Road</th>
 </tr>
@@ -1625,11 +1627,13 @@
 <tbody>
 <tr>
 <td>Gemma Abilità +1</td>
+<td>5</td>
 <td>+1 al tetto delle abilità attive</td>
 <td>7.500</td>
 </tr>
 <tr>
 <td>Gemma <abbr title="abilità di set: si attiva indossando 2, 3 o 5 pezzi dello stesso set">Essenza</abbr> +1</td>
+<td>5</td>
 <td>+1 al tetto delle essenze attive</td>
 <td>7.500</td>
 </tr>
@@ -1640,6 +1644,7 @@
 <thead>
 <tr>
 <th>Gemma</th>
+<th>Livello dell'arma</th>
 <th>Effetto</th>
 <th>Punti Road</th>
 </tr>
@@ -1647,91 +1652,109 @@
 <tbody>
 <tr>
 <td>Gemma Veleno I</td>
+<td>2</td>
 <td>+5% a ogni attacco di veleno</td>
 <td>1.000</td>
 </tr>
 <tr>
 <td>Gemma Veleno II</td>
+<td>2</td>
 <td>+10% a ogni attacco di veleno</td>
 <td>2.500</td>
 </tr>
 <tr>
 <td>Gemma Veleno III</td>
+<td>2</td>
 <td>+15% a ogni attacco di veleno</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Gemma Paralisi I</td>
+<td>2</td>
 <td>+5% a ogni attacco di paralisi</td>
 <td>1.000</td>
 </tr>
 <tr>
 <td>Gemma Paralisi II</td>
+<td>2</td>
 <td>+10% a ogni attacco di paralisi</td>
 <td>2.500</td>
 </tr>
 <tr>
 <td>Gemma Paralisi III</td>
+<td>2</td>
 <td>+15% a ogni attacco di paralisi</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Gemma Sonno I</td>
+<td>2</td>
 <td>+5% a ogni attacco di sonno</td>
 <td>1.000</td>
 </tr>
 <tr>
 <td>Gemma Sonno II</td>
+<td>2</td>
 <td>+10% a ogni attacco di sonno</td>
 <td>2.500</td>
 </tr>
 <tr>
 <td>Gemma Sonno III</td>
+<td>2</td>
 <td>+15% a ogni attacco di sonno</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Gemma Fatica I</td>
+<td>2</td>
 <td>+5% a ogni attacco di fatica</td>
 <td>1.000</td>
 </tr>
 <tr>
 <td>Gemma Fatica II</td>
+<td>2</td>
 <td>+10% a ogni attacco di fatica</td>
 <td>2.500</td>
 </tr>
 <tr>
 <td>Gemma Fatica III</td>
+<td>2</td>
 <td>+15% a ogni attacco di fatica</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Gemma Esplosione I</td>
+<td>2</td>
 <td>+5% a ogni attacco di esplosione</td>
 <td>1.000</td>
 </tr>
 <tr>
 <td>Gemma Esplosione II</td>
+<td>2</td>
 <td>+10% a ogni attacco di esplosione</td>
 <td>2.500</td>
 </tr>
 <tr>
 <td>Gemma Esplosione III</td>
+<td>2</td>
 <td>+15% a ogni attacco di esplosione</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Gemma Sanguinamento I</td>
+<td>2</td>
 <td>+5% a ogni attacco di sanguinamento</td>
 <td>1.000</td>
 </tr>
 <tr>
 <td>Gemma Sanguinamento II</td>
+<td>2</td>
 <td>+10% a ogni attacco di sanguinamento</td>
 <td>2.500</td>
 </tr>
 <tr>
 <td>Gemma Sanguinamento III</td>
+<td>2</td>
 <td>+15% a ogni attacco di sanguinamento</td>
 <td>5.000</td>
 </tr>
@@ -1744,6 +1767,7 @@
 <tr>
 <th>Classe</th>
 <th>Gemma</th>
+<th>Livello dell'arma</th>
 <th>Effetto</th>
 <th>Punti Road</th>
 </tr>
@@ -1752,270 +1776,315 @@
 <tr>
 <td>Spadone</td>
 <td>Gemma Carica piena</td>
+<td>3</td>
 <td>supercarica ×4; carica 1 ×0,9</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Spadone</td>
 <td>Gemma Spallata</td>
+<td>6</td>
 <td>15% di KO a ogni colpo; cariche -10%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Spadone</td>
 <td>Gemma Lama larga</td>
+<td>9</td>
 <td>+10% al mostro con una parte recisa; carica 3 ×2,3</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Spada e scudo</td>
 <td>Gemma Scudo pesante</td>
+<td>3</td>
 <td>+1% della difesa come danno base; critico -0,1</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Spada e scudo</td>
 <td>Gemma Colpo di scudo</td>
+<td>6</td>
 <td>15% di KO a ogni colpo; affinità -10%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Spada e scudo</td>
 <td>Gemma Oli doppi</td>
+<td>9</td>
 <td>ogni colpo applica 2 oli; danno -10%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Doppie lame</td>
 <td>Gemma Demone</td>
+<td>3</td>
 <td>secondo colpo al 30% del primo; difesa -15%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Doppie lame</td>
 <td>Gemma Danza</td>
+<td>6</td>
 <td>secondo colpo +15% di probabilità; combo -10%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Doppie lame</td>
 <td>Gemma Lame insanguinate</td>
+<td>9</td>
 <td>sanguinamento ed esplosione 40%; danno -10%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Martello</td>
 <td>Gemma Big bang</td>
+<td>3</td>
 <td>3° colpo ×2,6; il 3° colpo non dà più il KO sicuro</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Martello</td>
 <td>Gemma Rotazione</td>
+<td>6</td>
 <td>KO 25%; 3° colpo ×1,7</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Martello</td>
 <td>Gemma Schiacciamento</td>
+<td>9</td>
 <td>+30% al mostro in KO; KO 10%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Corno da caccia</td>
 <td>Gemma Virtuoso</td>
+<td>3</td>
 <td>effetto delle melodie ×1,5; note ×1,08 / ×1,26</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Corno da caccia</td>
 <td>Gemma Eco</td>
+<td>6</td>
 <td>recital ×2,5; prima nota ×1</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Corno da caccia</td>
 <td>Gemma Percussione</td>
+<td>9</td>
 <td>15% di KO a ogni nota; recital ×1,8</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Lancia</td>
 <td>Gemma Carica</td>
+<td>3</td>
 <td>il primo colpo ignora tutta la difesa ed è ×1,5; poi ignora il 30%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Lancia</td>
 <td>Gemma Contrattacco</td>
+<td>6</td>
 <td>dopo un colpo subito il colpo dopo +30%; colpi del mostro non più -7%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Lancia</td>
 <td>Gemma Muro</td>
+<td>9</td>
 <td>colpi del mostro -20%; danno -10%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Spada lunga</td>
 <td>Gemma Spirito rosso</td>
+<td>3</td>
 <td>dal secondo ciclo +30%; primo ciclo senza bonus</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Spada lunga</td>
 <td>Gemma Iai</td>
+<td>6</td>
 <td>15% di schivare il contrattacco; dal secondo ciclo +15%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Spada lunga</td>
 <td>Gemma Spaccaelmi</td>
+<td>9</td>
 <td>il 3° colpo della combo fa da 2 a 4 colpi extra al 2% del colpo base; danno -10%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Falcione</td>
 <td>Gemma Caccia estratti</td>
+<td>3</td>
 <td>il 1° colpo raccoglie tutti e 3 gli estratti; con tutti e 3 restano +5% ciascuno</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Falcione</td>
 <td>Gemma Insetto curativo</td>
+<td>6</td>
 <td>estratto verde 60%; con tutti e 3 gli estratti +5% ciascuno</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Falcione</td>
 <td>Gemma Volo</td>
+<td>9</td>
 <td>con tutti e 3 gli estratti +15% ciascuno; danno -10%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Lama caricata</td>
 <td>Gemma Scarica</td>
+<td>3</td>
 <td>scarica ×3,4; ascia ×1,2 / ×1,4 / ×2,7</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Lama caricata</td>
 <td>Gemma Guardia</td>
+<td>6</td>
 <td>in modalità spada colpi del mostro -15%; scarica ×2,5</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Lama caricata</td>
 <td>Gemma Ascia</td>
+<td>9</td>
 <td>ascia ×1,4 / ×1,6 / ×3,3; scarica ×2,4</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Spadascia</td>
 <td>Gemma Spada</td>
+<td>3</td>
 <td>spada ×1,5 / ×1,5 / ×2,2; ascia -10%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Spadascia</td>
 <td>Gemma Fiale</td>
+<td>6</td>
 <td>ogni colpo applica la fiala; trasformazione +10%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Spadascia</td>
 <td>Gemma Ascia</td>
+<td>9</td>
 <td>ascia ×1,3 / ×1,6 / ×2; il critico dà 1 fiala</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Lancia-fucile</td>
 <td>Gemma Lunga</td>
+<td>3</td>
 <td>al massimo uno sparo a colpo, che fa il doppio; niente triplo sparo</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Lancia-fucile</td>
 <td>Gemma Diffusione</td>
+<td>6</td>
 <td>spari +10% che applicano esplosione; probabilità di sparo 25%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Lancia-fucile</td>
 <td>Gemma Normale</td>
+<td>9</td>
 <td>probabilità di sparo 75%; spari -15%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Balestra leggera</td>
 <td>Gemma Specialista</td>
+<td>3</td>
 <td>+0,08 per ogni status sul mostro; base ×1,1</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Balestra leggera</td>
 <td>Gemma Fuoco rapido</td>
+<td>6</td>
 <td>2 status a caso a ogni colpo; danno -10%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Balestra leggera</td>
 <td>Gemma Cecchino</td>
+<td>9</td>
 <td>base ×1,3, affinità +15%; niente status a caso</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Balestra pesante</td>
 <td>Gemma Wyvernheart</td>
+<td>3</td>
 <td>colpo potenziato +15% di probabilità; potenziato ×1,1-1,3</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Balestra pesante</td>
 <td>Gemma Perforante</td>
+<td>6</td>
 <td>il critico ignora il 75% della difesa; niente sanguinamento</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Balestra pesante</td>
 <td>Gemma Bombe</td>
+<td>9</td>
 <td>il colpo potenziato dà esplosione invece del sanguinamento ed è +10%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Arco</td>
 <td>Gemma Schivata lunga</td>
+<td>3</td>
 <td>schivata 30%; ciclo ×1 / ×1,3 / ×1,7</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Arco</td>
 <td>Gemma Arco pesante</td>
+<td>6</td>
 <td>ciclo ×1,2 / ×1,5 / ×2; schivata 10%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Arco</td>
 <td>Gemma Contrattacco</td>
+<td>9</td>
 <td>dopo una schivata +0,6; niente schivata in più dopo il critico</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Tonfa</td>
 <td>Gemma Ryuki</td>
+<td>3</td>
 <td>esplosione del ryuki +45%; KO 10%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Tonfa</td>
 <td>Gemma Picchiatore</td>
+<td>6</td>
 <td>KO 35%; esplosione del ryuki +15%</td>
 <td>5.000</td>
 </tr>
 <tr>
 <td>Tonfa</td>
 <td>Gemma Danza</td>
+<td>9</td>
 <td>il critico dà 2 stack di sanguinamento e l'esplosione; colpi 2 e 3 ×1,4</td>
 <td>5.000</td>
 </tr>
@@ -2042,7 +2111,7 @@
 </tr>
 <tr>
 <td><a href="#fascia-media">Fascia media</a></td>
-<td>62</td>
+<td>61</td>
 <td>la I dal livello 120, la II dal 250, la III dal 350</td>
 </tr>
 <tr>
@@ -3197,15 +3266,6 @@
 <td>250</td>
 <td>Gemma Specialista delle parti I ×1<br>Gioiello scorrisangue ×8<br>Glavenus: Coda ×72<br>Glavenus: Gemma ×20</td>
 <td>833.600</td>
-<td>—</td>
-</tr>
-<tr>
-<td>Gemma Specialista delle parti III</td>
-<td><a href="../abilita/specialista-delle-parti/">Specialista delle parti</a></td>
-<td>3</td>
-<td>350</td>
-<td>Gemma Specialista delle parti II ×1<br>Gioiello lapislazuli ×10<br>Glavenus: Gemma ×242<br>Shen Gaoren: Gemma ×95</td>
-<td>3.500.000</td>
 <td>—</td>
 </tr>
 <tr>
@@ -6361,7 +6421,7 @@
 </tr>
 <tr>
 <td><a href="../oggetti/gemma-cotta-shen-gaoren/">Gemma Cotta Shen Gaoren</a></td>
-<td>Specialista delle parti +3, Cartucciera +1</td>
+<td>Specialista delle parti +2, Cartucciera +1</td>
 </tr>
 <tr>
 <td><a href="../oggetti/gemma-cotta-shogun-ceanataur/">Gemma Cotta Shogun Ceanataur</a></td>
@@ -6901,7 +6961,7 @@
 </tr>
 <tr>
 <td><a href="../oggetti/gemma-schinieri-ceanataur/">Gemma Schinieri Ceanataur</a></td>
-<td>Specialista delle parti +3</td>
+<td>Specialista delle parti +2</td>
 </tr>
 <tr>
 <td><a href="../oggetti/gemma-schinieri-cephadrome/">Gemma Schinieri Cephadrome</a></td>
@@ -7676,6 +7736,26 @@
 </thead>
 <tbody>
 <tr>
+<td>0.14.7</td>
+<td>Per incastonarle serve un <strong>livello della classe dell'arma</strong> (si vede in Equip › Arma)</td>
+</tr>
+<tr>
+<td>0.14.7</td>
+<td>Gemme <strong>status</strong>: livello <strong>2</strong></td>
+</tr>
+<tr>
+<td>0.14.7</td>
+<td><strong>Abilità +1</strong> ed <strong><abbr title="abilità di set: si attiva indossando 2, 3 o 5 pezzi dello stesso set">Essenza</abbr> +1</strong>: livello <strong>5</strong></td>
+</tr>
+<tr>
+<td>0.14.7</td>
+<td>Gemme di <strong>stile</strong>: livello <strong>3</strong>, <strong>6</strong> e <strong>9</strong>, una per ognuna delle tre varianti della classe</td>
+</tr>
+<tr>
+<td>0.14.7</td>
+<td>Quelle già incastonate senza il livello richiesto tornano nell'inventario</td>
+</tr>
+<tr>
 <td>0.14.1 (parte 3)</td>
 <td>Le gemme fuse che hai già restano tue e funzionano come prima, ma non si ottengono più</td>
 </tr>
@@ -7900,7 +7980,7 @@
     
       <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
-        <script src="../js/selettore.js?v=bd615c67"></script>
+        <script src="../js/selettore.js?v=6ac492fd"></script>
       
     
   </body>
