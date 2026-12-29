@@ -2,6 +2,28 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.14.2
+
+### Livello delle armi
+
+- Ogni **classe d'arma** ora ha un livello che sale usandola: **1 punto per ogni attacco**, qualunque sia il danno
+- **10 livelli**: ognuno dà **+1,5% all'attacco dell'arma**, fino a **+15%**
+- Punti in tutto per i livelli da 1 a 10: 50, 150, 300, 500, 800, 1.200, 1.800, 2.600, 3.600, 5.000
+- Il livello vale per **tutte le armi della classe**: migliorare l'arma o cambiare ramo non fa perdere niente
+- Contro un mostro più di **100 livelli** sotto il tuo ogni attacco vale **mezzo punto**
+- Vale in caccia, missioni, dungeon, Road e Raviente. In **Guild War** no: lì l'equipaggiamento è uguale per tutti
+- Si parte tutti dal livello **0**
+
+### Dove si vede
+
+- **Equip** › Arma: livello e punti di ogni classe
+- **Profilo** › Equipaggiamento: i livelli di tutte le classi che hai usato
+- **Forgia**: il livello dell'arma si sceglie accanto all'arma e arriva da solo con l'esportazione dal bot
+
+### Gruppi di Caccia
+
+- **Taverna**, bonus Missioni: **5 minuti** di attesa in meno (erano 15, e con le missioni ogni 10 minuti si potevano postare senza aspettare)
+
 ## Versione 0.14.1 (parte 4)
 
 ### Stamina

@@ -22,6 +22,29 @@ Ci sono **15 classi d'arma**, ognuna con la sua combo. Ogni classe ha **10 rami*
 | [Arco](arco.md) | a distanza | Tre colpi sempre più forti; schiva i contrattacchi. |
 | [Tonfa](tonfa.md) | da taglio e contundente | Ryuki che abbassa la difesa e lo fa esplodere al terzo colpo; ogni colpo può mandare il mostro KO. |
 
+## Livello delle armi
+
+Ogni classe ha un **livello**, da 0 a 10, che sale usandola. Vale per **tutte le armi della classe**: migliorare l'arma o cambiare ramo non fa perdere niente.
+
+- Ogni attacco dà **1 punto**, qualunque sia il danno. Contro un mostro più di 100 livelli sotto il tuo vale mezzo punto; il manichino non ne dà.
+- Ogni livello dà **+1,5% all'attacco dell'arma**.
+- Vale in caccia, missioni, dungeon, Road e Raviente. In [Guild War](../guida/06-gruppi-di-caccia.md#guild-war) non vale e non sale.
+
+| Livello | Punti in tutto | Attacco dell'arma |
+|---|---|---|
+| 1 | 50 | +1,5% |
+| 2 | 150 | +3% |
+| 3 | 300 | +4,5% |
+| 4 | 500 | +6% |
+| 5 | 800 | +7,5% |
+| 6 | 1.200 | +9% |
+| 7 | 1.800 | +10,5% |
+| 8 | 2.600 | +12% |
+| 9 | 3.600 | +13,5% |
+| 10 | 5.000 | +15% |
+
+Il livello e i punti si vedono in **Equip** › Arma e nel **Profilo**, pagina Equipaggiamento.
+
 ## I rami
 
 Tutte le classi hanno gli stessi rami e ogni ramo è **indipendente**: il **grado I si crea da zero** con i materiali del ramo, senza consumare un'arma di un altro ramo, e poi si migliora un grado alla volta fino all'**VIII**. I gradi **VII e VIII** chiedono i materiali del VI (×1,4 e ×1,96) e, tranne Osso, Ferro e Brutale, un [Ticket sfida VI](../oggetti/ticket-sfida-vi.md), che cade dal **ciclo 8**.

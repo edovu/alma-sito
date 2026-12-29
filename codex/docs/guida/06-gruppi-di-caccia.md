@@ -19,7 +19,7 @@ Capo o vice attivano **un bonus alla volta** per **24 ore**, per tutto il gruppo
 |---|---|
 | Zenny +3% | 60 |
 | Mercato −10% | 60 |
-| Missioni: 15 minuti di attesa in meno | 60 |
+| Missioni: 5 minuti di attesa in meno | 60 |
 | Fabbro: zenny −10% | 60 |
 | Spedizioni: durata −10% | 60 |
 | Danno +3% | 90 |

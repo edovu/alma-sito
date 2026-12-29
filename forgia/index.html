@@ -682,19 +682,20 @@ D.CONFIG={
   ALATREON:{ess:'s74',cap:[1,2]},  // 0.13: Alatreon, abilità attive in più
   RAVIENTE:{ess:'s114',pezzi:5,ab:-3,essPiu:3,dif:-1000,dannoLiv:20,aff:0,crit:0.2},  // Essenza del Raviente (tutti e 5 i pezzi), danno per livello (0.14.4)
   RAMI:{s121:'Tuono',s122:'Fiamma',s123:'Gelo',s124:'Marea',s125:'Drago',s126:'Status',s127:'Antico'},  // 0.14: essenze dei rami
+  LV_ARMA:{max:10,bonus:0.015},  // 0.14.2: livello delle armi, per classe (alma/weapon_levels.py)
   SENZA_ARMA:['s40','s41'],  // 0.13: Kickboxer e Re del Kickboxing solo senza arma
   SCUDO:[2,6,9,11],  // Baluardo: armi con lo scudo
   baseAtk:L=>Math.round(atkLv(L)),
   slotRules:{maxGems:3,with3:[3,3,3],without3:[3,3,3]},
   // simulazione del colpo (stesso ordine di alma/combat.perform_attack), contro difesa 0, abilità condizionali escluse
-  sim:(L,w,e,vuoti,difesa)=>{
+  sim:(L,w,e,vuoti,difesa,lvArma)=>{
     const v=(k)=>e[k]?val(k,e[k]):null; let atk=atkLv(L); const passi=[['Base',Math.round(atk)]];
     if(e.s38){const V=Math.round((v('s38')+(e.s4?0.01*Math.min(e.s4,5):0))*100)/100;atk=(atk+25*Math.floor(L/100))*V;passi.push(['Attacco forte (+25 ogni 100 livelli) ×'+V,Math.round(atk)])}  // 0.11 (4a73e15): +0,01 per livello di Attacco su
     else if(e.s4){atk*=v('s4');passi.push(['Attacco su ×'+v('s4'),Math.round(atk)])}
     if(e.s20&&vuoti){atk*=1+0.20*vuoti;passi.push(['Peso piuma',Math.round(atk)])}
     if(e.s22){atk*=1+v('s22')/100;passi.push(['Ess. Rathalos',Math.round(atk)])}  // 0.13: ×1,10 / ×1,15
     for(const [k,ramo] of Object.entries(D.CONFIG.RAMI)){if(e[k]&&w&&w.name.split(' ').includes(ramo)){atk*=v(k);passi.push(['Ess. ramo '+ramo+' ×'+String(v(k)).replace('.',','),Math.round(atk)])}}  // 0.14: armi del ramo
-    const cl=w?CLASSE[w.type]:[1,1,'']; let wa=w?w.atk:1;
+    const cl=w?CLASSE[w.type]:[1,1,'']; let wa=w?w.atk*(1+D.CONFIG.LV_ARMA.bonus*(lvArma||0)):1;  // 0.14.2: livello della classe d'arma
     if(!w&&e.s5)wa=v('s5')+0.5*Math.floor(L/100);  // 0.13: Colpo disarmato +0,5 ogni 100 livelli
     if(e.s9&&w&&(w.type===4||w.type===5))wa*=1.1;  // 0.13: Maestro del KO, Martello e Corno +10%
     const ms=e.s98?v('s98'):0;  // 0.13: Maestria, + a ogni colpo della combo
@@ -765,7 +766,7 @@ const RECIPES={
   t1:{osso:1},t2:{cristallo:2},t3:{cristallo:2,zanna:1}
 };
 /* ===== versione della pagina: se sul server ce n'è una più nuova, chiede di aggiornare ===== */
-const FORGIA_VER='2026.12.29-0908-ed0f3c';
+const FORGIA_VER='2026.12.29-0936-396474';
 (function(){
   const ok=!FORGIA_VER.startsWith('__')&&location.protocol.startsWith('http');
   document.addEventListener('DOMContentLoaded',()=>{const el=document.getElementById('verLbl');if(el)el.textContent=ok||!FORGIA_VER.startsWith('__')?'versione '+FORGIA_VER:''});
@@ -959,6 +960,10 @@ const WGGRP=g=>g.kind==='style'?'Gemme di stile':g.kind==='cap'?'Abilità +1 ed 
 function normWG(){const w=find('weapon',state.weapon),n=(w&&w.slots)||0,ok=i=>new Set(WGOK(w,i).map(g=>g.id));
   if(!Array.isArray(state.wgems))state.wgems=[];
   state.wgems=Array.from({length:n},(_,i)=>state.wgems[i]&&ok(i).has(state.wgems[i])?state.wgems[i]:null)}
+/* 0.14.2: livello dell'arma, uno per classe: state.wlv = {classe: livello} */
+const LVA=()=>{const w=FD&&CONFIG.LV_ARMA&&find('weapon',state.weapon);return w&&state.wlv?Math.max(0,Math.min(CONFIG.LV_ARMA.max,Math.floor(+state.wlv[w.type])||0)):0};
+const setLVA=v=>{const w=find('weapon',state.weapon);if(!w)return;if(!state.wlv||typeof state.wlv!=='object')state.wlv={};state.wlv[w.type]=Math.max(0,Math.min(CONFIG.LV_ARMA.max,Math.floor(+v)||0))};
+const pctLVA=l=>'+'+(CONFIG.LV_ARMA.bonus*100*l).toLocaleString('it-IT',{maximumFractionDigits:1})+'%';
 const capWG=()=>{const c={ab:0,ess:0};if(FD)(state.wgems||[]).forEach(id=>{const g=WG(id);if(g&&g.eff==='skill_cap')c.ab++;if(g&&g.eff==='essence_cap')c.ess++});return c};
 
 /* ===== picker con ricerca ===== */
@@ -1081,7 +1086,7 @@ function totals(){
   const w=find('weapon',state.weapon);
   const base=CONFIG.baseAtk(state.lv),watk=w?w.atk:0,satk=FD?0:eff.atk*5;
   const vuoti=['head','chest','arms','waist','legs'].filter(k=>!state[k]).length;
-  const sim=FD?CONFIG.sim(state.lv,w,eff,vuoti,SLOTS.reduce((a,s)=>a+((find(s.k,state[s.k])||{}).def||0),0)):null;
+  const sim=FD?CONFIG.sim(state.lv,w,eff,vuoti,SLOTS.reduce((a,s)=>a+((find(s.k,state[s.k])||{}).def||0),0),LVA()):null;
   const atk=FD?sim.atk:base+watk+satk,mod=FD?sim.mod:(w?w.mod:1);
   const crit=FD?sim.prob:Math.max(0,Math.min(100,(w?w.aff:0)+eff.crit*10));
   const def=SLOTS.reduce((a,s)=>a+((find(s.k,state[s.k])||{}).def||0),0);
@@ -1169,6 +1174,7 @@ function render(note){
       if(it.def!=null)meta+=`<span class="chip"><svg class="ic"><use href="#i-def"/></svg>Dif ${it.def}</span>`;
       meta+=skillChips(it.skills);
     }
+    if(FD&&s.k==='weapon'&&it&&CONFIG.LV_ARMA)meta+=`<label class="chip" title="Ogni classe d'arma sale di livello usandola: ogni livello +1,5% di attacco dell'arma">Livello dell'arma <select id="lvArma" aria-label="Livello dell'arma">${Array.from({length:CONFIG.LV_ARMA.max+1},(_,l)=>`<option value="${l}"${l===LVA()?' selected':''}>${l}${l?' ('+pctLVA(l)+')':''}</option>`).join('')}</select></label>`;
     const socks=it?(n?Array.from({length:n},(_,i)=>{
       const locked=i>0&&!state.gems[s.k][i-1];
       return locked?`<div class="lock" title="Riempi prima lo slot ${i}">${lockSock}<span>Bloccato</span></div>`:`<div id="sk-${s.k}-${i}"></div>`;
@@ -1194,6 +1200,7 @@ function render(note){
       });
     }
   });
+  if($('lvArma'))$('lvArma').onchange=e=>{setLVA(e.target.value);render()};
   if(FD){const w=find('weapon',state.weapon);
     for(let i=0;i<((w&&w.slots)||0);i++){const host=$('wg-'+i);if(!host)continue;
       const ok=WGOK(w,i);
@@ -1259,7 +1266,7 @@ function codiceBuild(){
   const r={},ch=find('charm',state.charm);
   if(ch&&ch.random&&state.rc[ch.random])r[ch.random]=state.rc[ch.random];
   if(ch&&ch.mine&&ch.rc)r[ch.rar]=ch.rc;   /* il mio talismano: per il bot è un amuleto casuale della sua rarità */
-  return 'FG1.'+b64e(JSON.stringify({v:1,n:$('setName').value.slice(0,60),l:state.lv,p:PK.map(k=>k==='charm'&&ch&&ch.mine?(ch.rc?'rc_'+ch.rar:null):state[k]||null),g:PK.map(k=>(state.gems[k]||[]).filter(Boolean)),r:r,w:FD?(state.wgems||[]).filter(Boolean):undefined}));  /* w: gemme arma (il bot non le legge) */
+  return 'FG1.'+b64e(JSON.stringify({v:1,n:$('setName').value.slice(0,60),l:state.lv,p:PK.map(k=>k==='charm'&&ch&&ch.mine?(ch.rc?'rc_'+ch.rar:null):state[k]||null),g:PK.map(k=>(state.gems[k]||[]).filter(Boolean)),r:r,w:FD?(state.wgems||[]).filter(Boolean):undefined,a:LVA()||undefined}));  /* w: gemme arma, a: livello dell'arma (il bot non li legge) */
 }
 /* legge un codice: restituisce {d} oppure {err} (controlla che ogni pezzo e gemma esista) */
 function leggiCodice(c){
@@ -1279,6 +1286,7 @@ function applicaCodice(d){
   PK.forEach((k,i)=>{state[k]=d.p[i]||null;state.gems[k]=(d.g[i]||[]).slice(0,3)});
   if(FD){const w=Array.isArray(d.w)?d.w.filter(id=>WG(id)):[];state.wgems=w.some(id=>WG(id).kind!=='status')?w:[null].concat(w)}  /* 0.13.1: gemme arma */
   state.lv=Math.max(1,Math.min(CONFIG.maxLv||99,Math.round(+d.l)||1));
+  if(FD)setLVA(d.a);
   if(d.r&&typeof d.r==='object')for(const k in d.r)if(RC[k])state.rc[k]=d.r[k];
   {const ch=find('charm',state.charm);   /* se è uno dei miei talismani, scelgo quello */
    if(ch&&ch.random){const c=state.rc[ch.random],u=JSON.stringify([c.slots,c.a1,c.p1,c.a2||null,c.a2?c.p2:null]);
@@ -1412,7 +1420,7 @@ function leggiGiocatore(t){
   const g=d.giocatore||{},eq=d.equip||{},gi=d.gemme_incastonate||{};
   const out={nome:String(g.nome||'Cacciatore').slice(0,40),livello:Math.max(1,Math.min(CONFIG.maxLv||500,Math.floor(+g.livello)||1)),
     zenny:Math.max(0,Math.floor(+g.zenny)||0),bot:String(d.bot||'').slice(0,12),esportato:String(d.esportato||'').slice(0,19),
-    equip:{},gemme_incastonate:{},armi:intMap(d.armi),armature:intMap(d.armature),gemme:intMap(d.gemme),materiali:intMap(d.materiali),amuleti:[]};
+    equip:{},gemme_incastonate:{},armi:intMap(d.armi),livelli_armi:intMap(d.livelli_armi),armature:intMap(d.armature),gemme:intMap(d.gemme),materiali:intMap(d.materiali),amuleti:[]};
   PK.forEach(k=>{const v=Math.floor(+eq[k]);out.equip[k]=v>0?v:null;out.gemme_incastonate[k]=(Array.isArray(gi[k])?gi[k]:[]).map(x=>Math.floor(+x)).filter(x=>x>0).slice(0,3)});
   for(const a of (Array.isArray(d.amuleti)?d.amuleti:[]).slice(0,200)){
     out.amuleti.push({id:Math.floor(+a.id)||0,base:a.base==null?null:Math.floor(+a.base),rarita:Math.floor(+a.rarita)||0,
@@ -1503,6 +1511,7 @@ function applicaGiocatore(){
     state.charm='rc_'+r;state.rc[r]={slots:am.slot_gemme,a1:ab[0]?'s'+ab[0][0]:null,p1:ab[0]?ab[0][1]:1,a2:ab[1]?'s'+ab[1][0]:null,p2:ab[1]?ab[1][1]:1};
   }
   state.gems.charm=(GIOC.gemme_incastonate.charm||[]).map(g=>'g'+g).filter(g=>find('gem',g));
+  state.wlv=Object.assign({},GIOC.livelli_armi);
   state.lv=GIOC.livello;$('setName').value=GIOC.nome;
   location.hash='';render();toast(salt.length?'Equipaggiamento caricato (alcuni pezzi non esistono più)':'Equipaggiamento caricato');
 }
