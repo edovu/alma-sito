@@ -1,6 +1,6 @@
 # Gemme
 
-Ci sono **908 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli **slot** dei pezzi di armatura e dei talismani. Le armi hanno invece gli **slot arma**, per le [gemme arma](#gemme-arma).
+Ci sono **907 gemme**. Ogni gemma dà punti in un'abilità e si incastona negli **slot** dei pezzi di armatura e dei talismani. Le armi hanno invece gli **slot arma**, per le [gemme arma](#gemme-arma).
 
 ## Come funzionano
 
@@ -21,89 +21,90 @@ Si comprano al **Mercato Road** con i punti Road e si incastonano solo negli **s
 
 - **Slot 1**: una gemma di **stile** della classe dell'arma, **Abilità +1** o **Essenza +1**.
 - **Slot dal secondo**: solo gemme **status**.
+- Per incastonarle serve un [livello della classe dell'arma](../armi/index.md#livello-delle-armi): **2** per le gemme status, **5** per Abilità +1 ed Essenza +1, **3**, **6** e **9** per le tre gemme di stile di ogni classe. Comprarle si può a qualsiasi livello.
 - Cambiando arma le gemme tornano nell'inventario.
 
 ### Abilità +1 ed Essenza +1
 
-| Gemma | Effetto | Punti Road |
-|---|---|---|
-| Gemma Abilità +1 | +1 al tetto delle abilità attive | 7.500 |
-| Gemma Essenza +1 | +1 al tetto delle essenze attive | 7.500 |
+| Gemma | Livello dell'arma | Effetto | Punti Road |
+|---|---|---|---|
+| Gemma Abilità +1 | 5 | +1 al tetto delle abilità attive | 7.500 |
+| Gemma Essenza +1 | 5 | +1 al tetto delle essenze attive | 7.500 |
 
 ### Gemme status
 
-| Gemma | Effetto | Punti Road |
-|---|---|---|
-| Gemma Veleno I | +5% a ogni attacco di veleno | 1.000 |
-| Gemma Veleno II | +10% a ogni attacco di veleno | 2.500 |
-| Gemma Veleno III | +15% a ogni attacco di veleno | 5.000 |
-| Gemma Paralisi I | +5% a ogni attacco di paralisi | 1.000 |
-| Gemma Paralisi II | +10% a ogni attacco di paralisi | 2.500 |
-| Gemma Paralisi III | +15% a ogni attacco di paralisi | 5.000 |
-| Gemma Sonno I | +5% a ogni attacco di sonno | 1.000 |
-| Gemma Sonno II | +10% a ogni attacco di sonno | 2.500 |
-| Gemma Sonno III | +15% a ogni attacco di sonno | 5.000 |
-| Gemma Fatica I | +5% a ogni attacco di fatica | 1.000 |
-| Gemma Fatica II | +10% a ogni attacco di fatica | 2.500 |
-| Gemma Fatica III | +15% a ogni attacco di fatica | 5.000 |
-| Gemma Esplosione I | +5% a ogni attacco di esplosione | 1.000 |
-| Gemma Esplosione II | +10% a ogni attacco di esplosione | 2.500 |
-| Gemma Esplosione III | +15% a ogni attacco di esplosione | 5.000 |
-| Gemma Sanguinamento I | +5% a ogni attacco di sanguinamento | 1.000 |
-| Gemma Sanguinamento II | +10% a ogni attacco di sanguinamento | 2.500 |
-| Gemma Sanguinamento III | +15% a ogni attacco di sanguinamento | 5.000 |
+| Gemma | Livello dell'arma | Effetto | Punti Road |
+|---|---|---|---|
+| Gemma Veleno I | 2 | +5% a ogni attacco di veleno | 1.000 |
+| Gemma Veleno II | 2 | +10% a ogni attacco di veleno | 2.500 |
+| Gemma Veleno III | 2 | +15% a ogni attacco di veleno | 5.000 |
+| Gemma Paralisi I | 2 | +5% a ogni attacco di paralisi | 1.000 |
+| Gemma Paralisi II | 2 | +10% a ogni attacco di paralisi | 2.500 |
+| Gemma Paralisi III | 2 | +15% a ogni attacco di paralisi | 5.000 |
+| Gemma Sonno I | 2 | +5% a ogni attacco di sonno | 1.000 |
+| Gemma Sonno II | 2 | +10% a ogni attacco di sonno | 2.500 |
+| Gemma Sonno III | 2 | +15% a ogni attacco di sonno | 5.000 |
+| Gemma Fatica I | 2 | +5% a ogni attacco di fatica | 1.000 |
+| Gemma Fatica II | 2 | +10% a ogni attacco di fatica | 2.500 |
+| Gemma Fatica III | 2 | +15% a ogni attacco di fatica | 5.000 |
+| Gemma Esplosione I | 2 | +5% a ogni attacco di esplosione | 1.000 |
+| Gemma Esplosione II | 2 | +10% a ogni attacco di esplosione | 2.500 |
+| Gemma Esplosione III | 2 | +15% a ogni attacco di esplosione | 5.000 |
+| Gemma Sanguinamento I | 2 | +5% a ogni attacco di sanguinamento | 1.000 |
+| Gemma Sanguinamento II | 2 | +10% a ogni attacco di sanguinamento | 2.500 |
+| Gemma Sanguinamento III | 2 | +15% a ogni attacco di sanguinamento | 5.000 |
 
 ### Gemme di stile
 
 Ognuna cambia il modo di combattere della sua classe: un vantaggio e uno svantaggio.
 
-| Classe | Gemma | Effetto | Punti Road |
-|---|---|---|---|
-| Spadone | Gemma Carica piena | supercarica ×4; carica 1 ×0,9 | 5.000 |
-| Spadone | Gemma Spallata | 15% di KO a ogni colpo; cariche -10% | 5.000 |
-| Spadone | Gemma Lama larga | +10% al mostro con una parte recisa; carica 3 ×2,3 | 5.000 |
-| Spada e scudo | Gemma Scudo pesante | +1% della difesa come danno base; critico -0,1 | 5.000 |
-| Spada e scudo | Gemma Colpo di scudo | 15% di KO a ogni colpo; affinità -10% | 5.000 |
-| Spada e scudo | Gemma Oli doppi | ogni colpo applica 2 oli; danno -10% | 5.000 |
-| Doppie lame | Gemma Demone | secondo colpo al 30% del primo; difesa -15% | 5.000 |
-| Doppie lame | Gemma Danza | secondo colpo +15% di probabilità; combo -10% | 5.000 |
-| Doppie lame | Gemma Lame insanguinate | sanguinamento ed esplosione 40%; danno -10% | 5.000 |
-| Martello | Gemma Big bang | 3° colpo ×2,6; il 3° colpo non dà più il KO sicuro | 5.000 |
-| Martello | Gemma Rotazione | KO 25%; 3° colpo ×1,7 | 5.000 |
-| Martello | Gemma Schiacciamento | +30% al mostro in KO; KO 10% | 5.000 |
-| Corno da caccia | Gemma Virtuoso | effetto delle melodie ×1,5; note ×1,08 / ×1,26 | 5.000 |
-| Corno da caccia | Gemma Eco | recital ×2,5; prima nota ×1 | 5.000 |
-| Corno da caccia | Gemma Percussione | 15% di KO a ogni nota; recital ×1,8 | 5.000 |
-| Lancia | Gemma Carica | il primo colpo ignora tutta la difesa ed è ×1,5; poi ignora il 30% | 5.000 |
-| Lancia | Gemma Contrattacco | dopo un colpo subito il colpo dopo +30%; colpi del mostro non più -7% | 5.000 |
-| Lancia | Gemma Muro | colpi del mostro -20%; danno -10% | 5.000 |
-| Spada lunga | Gemma Spirito rosso | dal secondo ciclo +30%; primo ciclo senza bonus | 5.000 |
-| Spada lunga | Gemma Iai | 15% di schivare il contrattacco; dal secondo ciclo +15% | 5.000 |
-| Spada lunga | Gemma Spaccaelmi | il 3° colpo della combo fa da 2 a 4 colpi extra al 2% del colpo base; danno -10% | 5.000 |
-| Falcione | Gemma Caccia estratti | il 1° colpo raccoglie tutti e 3 gli estratti; con tutti e 3 restano +5% ciascuno | 5.000 |
-| Falcione | Gemma Insetto curativo | estratto verde 60%; con tutti e 3 gli estratti +5% ciascuno | 5.000 |
-| Falcione | Gemma Volo | con tutti e 3 gli estratti +15% ciascuno; danno -10% | 5.000 |
-| Lama caricata | Gemma Scarica | scarica ×3,4; ascia ×1,2 / ×1,4 / ×2,7 | 5.000 |
-| Lama caricata | Gemma Guardia | in modalità spada colpi del mostro -15%; scarica ×2,5 | 5.000 |
-| Lama caricata | Gemma Ascia | ascia ×1,4 / ×1,6 / ×3,3; scarica ×2,4 | 5.000 |
-| Spadascia | Gemma Spada | spada ×1,5 / ×1,5 / ×2,2; ascia -10% | 5.000 |
-| Spadascia | Gemma Fiale | ogni colpo applica la fiala; trasformazione +10% | 5.000 |
-| Spadascia | Gemma Ascia | ascia ×1,3 / ×1,6 / ×2; il critico dà 1 fiala | 5.000 |
-| Lancia-fucile | Gemma Lunga | al massimo uno sparo a colpo, che fa il doppio; niente triplo sparo | 5.000 |
-| Lancia-fucile | Gemma Diffusione | spari +10% che applicano esplosione; probabilità di sparo 25% | 5.000 |
-| Lancia-fucile | Gemma Normale | probabilità di sparo 75%; spari -15% | 5.000 |
-| Balestra leggera | Gemma Specialista | +0,08 per ogni status sul mostro; base ×1,1 | 5.000 |
-| Balestra leggera | Gemma Fuoco rapido | 2 status a caso a ogni colpo; danno -10% | 5.000 |
-| Balestra leggera | Gemma Cecchino | base ×1,3, affinità +15%; niente status a caso | 5.000 |
-| Balestra pesante | Gemma Wyvernheart | colpo potenziato +15% di probabilità; potenziato ×1,1-1,3 | 5.000 |
-| Balestra pesante | Gemma Perforante | il critico ignora il 75% della difesa; niente sanguinamento | 5.000 |
-| Balestra pesante | Gemma Bombe | il colpo potenziato dà esplosione invece del sanguinamento ed è +10% | 5.000 |
-| Arco | Gemma Schivata lunga | schivata 30%; ciclo ×1 / ×1,3 / ×1,7 | 5.000 |
-| Arco | Gemma Arco pesante | ciclo ×1,2 / ×1,5 / ×2; schivata 10% | 5.000 |
-| Arco | Gemma Contrattacco | dopo una schivata +0,6; niente schivata in più dopo il critico | 5.000 |
-| Tonfa | Gemma Ryuki | esplosione del ryuki +45%; KO 10% | 5.000 |
-| Tonfa | Gemma Picchiatore | KO 35%; esplosione del ryuki +15% | 5.000 |
-| Tonfa | Gemma Danza | il critico dà 2 stack di sanguinamento e l'esplosione; colpi 2 e 3 ×1,4 | 5.000 |
+| Classe | Gemma | Livello dell'arma | Effetto | Punti Road |
+|---|---|---|---|---|
+| Spadone | Gemma Carica piena | 3 | supercarica ×4; carica 1 ×0,9 | 5.000 |
+| Spadone | Gemma Spallata | 6 | 15% di KO a ogni colpo; cariche -10% | 5.000 |
+| Spadone | Gemma Lama larga | 9 | +10% al mostro con una parte recisa; carica 3 ×2,3 | 5.000 |
+| Spada e scudo | Gemma Scudo pesante | 3 | +1% della difesa come danno base; critico -0,1 | 5.000 |
+| Spada e scudo | Gemma Colpo di scudo | 6 | 15% di KO a ogni colpo; affinità -10% | 5.000 |
+| Spada e scudo | Gemma Oli doppi | 9 | ogni colpo applica 2 oli; danno -10% | 5.000 |
+| Doppie lame | Gemma Demone | 3 | secondo colpo al 30% del primo; difesa -15% | 5.000 |
+| Doppie lame | Gemma Danza | 6 | secondo colpo +15% di probabilità; combo -10% | 5.000 |
+| Doppie lame | Gemma Lame insanguinate | 9 | sanguinamento ed esplosione 40%; danno -10% | 5.000 |
+| Martello | Gemma Big bang | 3 | 3° colpo ×2,6; il 3° colpo non dà più il KO sicuro | 5.000 |
+| Martello | Gemma Rotazione | 6 | KO 25%; 3° colpo ×1,7 | 5.000 |
+| Martello | Gemma Schiacciamento | 9 | +30% al mostro in KO; KO 10% | 5.000 |
+| Corno da caccia | Gemma Virtuoso | 3 | effetto delle melodie ×1,5; note ×1,08 / ×1,26 | 5.000 |
+| Corno da caccia | Gemma Eco | 6 | recital ×2,5; prima nota ×1 | 5.000 |
+| Corno da caccia | Gemma Percussione | 9 | 15% di KO a ogni nota; recital ×1,8 | 5.000 |
+| Lancia | Gemma Carica | 3 | il primo colpo ignora tutta la difesa ed è ×1,5; poi ignora il 30% | 5.000 |
+| Lancia | Gemma Contrattacco | 6 | dopo un colpo subito il colpo dopo +30%; colpi del mostro non più -7% | 5.000 |
+| Lancia | Gemma Muro | 9 | colpi del mostro -20%; danno -10% | 5.000 |
+| Spada lunga | Gemma Spirito rosso | 3 | dal secondo ciclo +30%; primo ciclo senza bonus | 5.000 |
+| Spada lunga | Gemma Iai | 6 | 15% di schivare il contrattacco; dal secondo ciclo +15% | 5.000 |
+| Spada lunga | Gemma Spaccaelmi | 9 | il 3° colpo della combo fa da 2 a 4 colpi extra al 2% del colpo base; danno -10% | 5.000 |
+| Falcione | Gemma Caccia estratti | 3 | il 1° colpo raccoglie tutti e 3 gli estratti; con tutti e 3 restano +5% ciascuno | 5.000 |
+| Falcione | Gemma Insetto curativo | 6 | estratto verde 60%; con tutti e 3 gli estratti +5% ciascuno | 5.000 |
+| Falcione | Gemma Volo | 9 | con tutti e 3 gli estratti +15% ciascuno; danno -10% | 5.000 |
+| Lama caricata | Gemma Scarica | 3 | scarica ×3,4; ascia ×1,2 / ×1,4 / ×2,7 | 5.000 |
+| Lama caricata | Gemma Guardia | 6 | in modalità spada colpi del mostro -15%; scarica ×2,5 | 5.000 |
+| Lama caricata | Gemma Ascia | 9 | ascia ×1,4 / ×1,6 / ×3,3; scarica ×2,4 | 5.000 |
+| Spadascia | Gemma Spada | 3 | spada ×1,5 / ×1,5 / ×2,2; ascia -10% | 5.000 |
+| Spadascia | Gemma Fiale | 6 | ogni colpo applica la fiala; trasformazione +10% | 5.000 |
+| Spadascia | Gemma Ascia | 9 | ascia ×1,3 / ×1,6 / ×2; il critico dà 1 fiala | 5.000 |
+| Lancia-fucile | Gemma Lunga | 3 | al massimo uno sparo a colpo, che fa il doppio; niente triplo sparo | 5.000 |
+| Lancia-fucile | Gemma Diffusione | 6 | spari +10% che applicano esplosione; probabilità di sparo 25% | 5.000 |
+| Lancia-fucile | Gemma Normale | 9 | probabilità di sparo 75%; spari -15% | 5.000 |
+| Balestra leggera | Gemma Specialista | 3 | +0,08 per ogni status sul mostro; base ×1,1 | 5.000 |
+| Balestra leggera | Gemma Fuoco rapido | 6 | 2 status a caso a ogni colpo; danno -10% | 5.000 |
+| Balestra leggera | Gemma Cecchino | 9 | base ×1,3, affinità +15%; niente status a caso | 5.000 |
+| Balestra pesante | Gemma Wyvernheart | 3 | colpo potenziato +15% di probabilità; potenziato ×1,1-1,3 | 5.000 |
+| Balestra pesante | Gemma Perforante | 6 | il critico ignora il 75% della difesa; niente sanguinamento | 5.000 |
+| Balestra pesante | Gemma Bombe | 9 | il colpo potenziato dà esplosione invece del sanguinamento ed è +10% | 5.000 |
+| Arco | Gemma Schivata lunga | 3 | schivata 30%; ciclo ×1 / ×1,3 / ×1,7 | 5.000 |
+| Arco | Gemma Arco pesante | 6 | ciclo ×1,2 / ×1,5 / ×2; schivata 10% | 5.000 |
+| Arco | Gemma Contrattacco | 9 | dopo una schivata +0,6; niente schivata in più dopo il critico | 5.000 |
+| Tonfa | Gemma Ryuki | 3 | esplosione del ryuki +45%; KO 10% | 5.000 |
+| Tonfa | Gemma Picchiatore | 6 | KO 35%; esplosione del ryuki +15% | 5.000 |
+| Tonfa | Gemma Danza | 9 | il critico dà 2 stack di sanguinamento e l'esplosione; colpi 2 e 3 ×1,4 | 5.000 |
 
 !!! tip "Prova le gemme"
     Nella [Forgia di Gemma](/forgia/) puoi incastonare le gemme e vedere subito quali abilità si attivano.
@@ -113,7 +114,7 @@ Ognuna cambia il modo di combattere della sua classe: un vantaggio e uno svantag
 | Fascia | Gemme | Quando |
 |---|---|---|
 | [Fascia base](#fascia-base) | 64 | le gemme più semplici: la I dal livello 60, la II dal 200, la III dal 300 |
-| [Fascia media](#fascia-media) | 62 | la I dal livello 120, la II dal 250, la III dal 350 |
+| [Fascia media](#fascia-media) | 61 | la I dal livello 120, la II dal 250, la III dal 350 |
 | [Fascia alta](#fascia-alta) | 26 | le abilità più forti: la I dal livello 120, la II dal 250, la III dal 350 |
 | [Gemme delle abilità combinate](#gemme-delle-abilita-combinate) | 34 | la I dal livello 120, la II dal 250, la III dal 350; danno livelli di più abilità insieme |
 | [Gemme essenza I](#gemme-essenza-i) | 39 | dal livello 300; danno +1 livello dell'essenza, solo se l'essenza è già attiva con i pezzi indossati (almeno 2) |
@@ -256,7 +257,6 @@ Ognuna cambia il modo di combattere della sua classe: un vantaggio e uno svantag
 | Gemma Spaccamostri III | [Spaccamostri](../abilita/spaccamostri.md) | 3 | 350 | Gemma Spaccamostri II ×1<br>Gioiello lapislazuli ×10<br>Monoblos bianco: Gemma ×242<br>Uragaan: Gemma ×95 | 3.500.000 | — |
 | Gemma Specialista delle parti I | [Specialista delle parti](../abilita/specialista-delle-parti.md) | 1 | 120 | Gioiello akito ×3<br>Glavenus: Scaglia ×34 | 55.900 | — |
 | Gemma Specialista delle parti II | [Specialista delle parti](../abilita/specialista-delle-parti.md) | 2 | 250 | Gemma Specialista delle parti I ×1<br>Gioiello scorrisangue ×8<br>Glavenus: Coda ×72<br>Glavenus: Gemma ×20 | 833.600 | — |
-| Gemma Specialista delle parti III | [Specialista delle parti](../abilita/specialista-delle-parti.md) | 3 | 350 | Gemma Specialista delle parti II ×1<br>Gioiello lapislazuli ×10<br>Glavenus: Gemma ×242<br>Shen Gaoren: Gemma ×95 | 3.500.000 | — |
 | Gemma Spirito di gruppo I | [Spirito di gruppo](../abilita/spirito-di-gruppo.md) | 1 | 120 | Gioiello akito ×3<br>Rajang: Artiglio ×34 | 55.900 | — |
 | Gemma Spirito di gruppo II | [Spirito di gruppo](../abilita/spirito-di-gruppo.md) | 2 | 250 | Gemma Spirito di gruppo I ×1<br>Gioiello scorrisangue ×8<br>Rajang: Pelliccia ×72<br>Rajang: Gemma ×20 | 833.600 | — |
 | Gemma Spirito di gruppo III | [Spirito di gruppo](../abilita/spirito-di-gruppo.md) | 3 | 350 | Gemma Spirito di gruppo II ×1<br>Gioiello lapislazuli ×10<br>Rajang: Gemma ×242<br>Seregios: Gemma ×95 | 3.500.000 | — |
@@ -774,7 +774,7 @@ Ognuna cambia il modo di combattere della sua classe: un vantaggio e uno svantag
 | [Gemma Cotta Seltas Regina](../oggetti/gemma-cotta-seltas-regina.md) | Spirito di gruppo +2, Colpo fortunato +1 |
 | [Gemma Cotta Seregios](../oggetti/gemma-cotta-seregios.md) | Attacco su +3, Ricerca dello status +1 |
 | [Gemma Cotta Shagaru Magala](../oggetti/gemma-cotta-shagaru-magala.md) | Bonus critico +3, Punto debole +2 |
-| [Gemma Cotta Shen Gaoren](../oggetti/gemma-cotta-shen-gaoren.md) | Specialista delle parti +3, Cartucciera +1 |
+| [Gemma Cotta Shen Gaoren](../oggetti/gemma-cotta-shen-gaoren.md) | Specialista delle parti +2, Cartucciera +1 |
 | [Gemma Cotta Shogun Ceanataur](../oggetti/gemma-cotta-shogun-ceanataur.md) | Punto debole +3, Opportunista +2 |
 | [Gemma Cotta Shogun Ceanataur terra](../oggetti/gemma-cotta-shogun-ceanataur-terra.md) | Bonus critico +3, Spirito di gruppo +3 |
 | [Gemma Cotta Teostra](../oggetti/gemma-cotta-teostra.md) | Furia +2, Ripresa +2 |
@@ -909,7 +909,7 @@ Ognuna cambia il modo di combattere della sua classe: un vantaggio e uno svantag
 | [Gemma Schinieri Brachydios](../oggetti/gemma-schinieri-brachydios.md) | Furia +3, Bonus critico +3 |
 | [Gemma Schinieri Bulldrome](../oggetti/gemma-schinieri-bulldrome.md) | Furia +2 |
 | [Gemma Schinieri Bullfango](../oggetti/gemma-schinieri-bullfango.md) | Fortezza +2 |
-| [Gemma Schinieri Ceanataur](../oggetti/gemma-schinieri-ceanataur.md) | Specialista delle parti +3 |
+| [Gemma Schinieri Ceanataur](../oggetti/gemma-schinieri-ceanataur.md) | Specialista delle parti +2 |
 | [Gemma Schinieri Cephadrome](../oggetti/gemma-schinieri-cephadrome.md) | Difesa su +3, Punto debole +2 |
 | [Gemma Schinieri Cephalos](../oggetti/gemma-schinieri-cephalos.md) | Opportunista +3 |
 | [Gemma Schinieri Chameleos](../oggetti/gemma-schinieri-chameleos.md) | Evasione assoluta +3, Occhio critico +2 |
@@ -1107,6 +1107,11 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.7 | Per incastonarle serve un **livello della classe dell'arma** (si vede in Equip › Arma) |
+| 0.14.7 | Gemme **status**: livello **2** |
+| 0.14.7 | **Abilità +1** ed **Essenza +1**: livello **5** |
+| 0.14.7 | Gemme di **stile**: livello **3**, **6** e **9**, una per ognuna delle tre varianti della classe |
+| 0.14.7 | Quelle già incastonate senza il livello richiesto tornano nell'inventario |
 | 0.14.1 (parte 3) | Le gemme fuse che hai già restano tue e funzionano come prima, ma non si ottengono più |
 | 0.14 (parte 2) | Gli slot delle armi diventano **slot arma**: accettano solo le nuove **gemme arma** |
 | 0.14 (parte 2) | Tutte le armi dal **grado VI** hanno almeno 1 slot arma; Drago, Antico e armi Road tengono i loro |

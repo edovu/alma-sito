@@ -53,6 +53,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.7 | Il livello massimo ora è **2** (danno +5 / 10%), lo stesso che dà **Ferite aperte** al livello 2 |
 | 0.14 (parte 3) | **Ferite aperte**: Spaccamostri 2 + Specialista delle parti 1 · Spaccamostri 3 + Specialista delle parti 2 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

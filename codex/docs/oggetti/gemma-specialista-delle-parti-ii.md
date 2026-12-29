@@ -10,7 +10,6 @@ Gemma di **[Specialista delle parti](../abilita/specialista-delle-parti.md)** +2
 ## A cosa serve
 
 - Si incastona in uno **slot** di arma, pezzo di armatura o talismano: dà **2 punti** di [Specialista delle parti](../abilita/specialista-delle-parti.md).
-- Si potenzia in [Gemma Specialista delle parti III](gemma-specialista-delle-parti-iii.md).
 
 ## Mercato
 

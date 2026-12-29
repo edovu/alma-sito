@@ -12,7 +12,8 @@ Per entrare serve un [Ticket dungeon](../oggetti/ticket-dungeon.md). Si trova:
 ## Come si parte
 
 - Con **/dungeon apri** o il bottone **Dungeon** scegli il **ciclo**: al massimo quello in cui la Gilda ha già raggiunto il **mostro 100**.
-- **Livello massimo**: il dungeon del ciclo *c* si apre (e ci si entra) solo sotto il livello **50 + 50 × c**: ciclo 1 sotto il 100, ciclo 2 sotto il 150, e così via. Il ciclo 10 non ha limite. Il menu mostra solo i cicli adatti a te.
+- **Livello massimo**: il dungeon del ciclo *c* dà esperienza solo sotto il livello **50 + 50 × c**: ciclo 1 sotto il 100, ciclo 2 sotto il 150, e così via. Il ciclo 10 non ha limite.
+- **Sopra quel livello** puoi partecipare lo stesso, ma con **0 esperienza** e con il danno **proporzionato al dungeon**: togli la stessa parte di vita che toglieresti in un dungeon del tuo livello. Materiali, frammenti e talismani restano quelli del ciclo.
 - Nel canale dei **dungeon e della Guild War** (anche dal bottone **Dungeon** della sua bacheca) si apre una **lista d'attesa**. Chi propone il dungeon paga un ticket; **Partecipa** costa un ticket a ognuno, fino a **8** giocatori.
 - Solo chi l'ha proposto avvia con **Esplora dungeon**. All'avvio la lista sparisce e non entra più nessuno.
 - Se dopo **30 minuti** il dungeon non è partito, la lista si chiude e i ticket tornano a tutti.

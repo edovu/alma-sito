@@ -28,6 +28,7 @@ Ogni classe ha un **livello**, da 0 a 10, che sale usandola. Vale per **tutte le
 
 - Ogni **stamina consumata** dà **1 punto**, qualunque sia il danno: con [Tutto per tutto](../abilita/tutto-per-tutto.md) un attacco solo ne dà tanti quanta stamina usa, un attacco gratis di [Instancabile](../abilita/instancabile.md) nessuno. Contro un mostro più di 100 livelli sotto il tuo ogni stamina vale mezzo punto; il manichino non ne dà.
 - Ogni livello dà **+2% all'attacco dell'arma**.
+- Il livello serve anche per incastonare le [gemme arma](../gemme/index.md#gemme-arma).
 - Vale in caccia, missioni, dungeon, Road e Raviente. In [Guild War](../guida/06-gruppi-di-caccia.md#guild-war) non vale e non sale.
 
 | Livello | Punti in tutto | Attacco dell'arma |

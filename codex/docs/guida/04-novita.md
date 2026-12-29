@@ -2,6 +2,35 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.14.7
+
+### Specialista delle parti
+
+- Il livello massimo ora è **2** (danno +5 / 10%), lo stesso che dà **Ferite aperte** al livello 2
+- La **gemma III** non c'è più: chi l'aveva riceve la **II** e i **materiali** e gli **zenny** spesi per la III
+- I pezzi e le gemme fuse che davano 3 punti ora ne danno 2
+
+### Forgia
+
+- Un'essenza attivata solo da una **gemma II o III**, senza pezzi del set, ora si vede tra le abilità attive (nel danno contava già)
+- I numeri hanno al massimo **2 decimali**
+- **Conversione critica**: il moltiplicatore scritto accanto all'affinità ora è quello giusto (il danno lo era già)
+- Ogni **gemma** va da sola nello slot libero più basso che la accetta: togliere una gemma 3 non blocca più il suo slot
+
+### Dungeon
+
+- Si può partecipare a **qualsiasi ciclo**, anche sotto il proprio livello (prima un livello 470 poteva scegliere solo i cicli 9 e 10)
+- Sopra il livello del ciclo si ricevono **0 punti esperienza**; materiali, frammenti e talismani restano
+- Il danno è **proporzionato al dungeon**: si toglie la stessa parte di vita che si toglierebbe in un dungeon del proprio livello
+
+### Gemme arma
+
+- Per incastonarle serve un **livello della classe dell'arma** (si vede in Equip › Arma)
+- Gemme **status**: livello **2**
+- **Abilità +1** ed **Essenza +1**: livello **5**
+- Gemme di **stile**: livello **3**, **6** e **9**, una per ognuna delle tre varianti della classe
+- Quelle già incastonate senza il livello richiesto tornano nell'inventario
+
 ## Versione 0.14.6
 
 ### Schivate

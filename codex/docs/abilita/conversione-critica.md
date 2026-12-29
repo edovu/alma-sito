@@ -47,6 +47,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.7 | **Conversione critica**: il moltiplicatore scritto accanto all'affinità ora è quello giusto (il danno lo era già) |
 | 0.14.5 | **Conversione critica**: +0,25% di danno per ogni punto di affinità oltre il 100% (prima +0,5%) |
 | 0.14 (parte 5) | **Conversione critica**: +0,5% di danno per punto di affinità oltre il 100% (era +1%) |
 | 0.12.7 | **Conversione critica**: i critici ora restano normali; ogni punto di affinità **oltre il 100%** diventa danno base (101% → x1,01, 105% → x1,05) |
