@@ -24,8 +24,8 @@ Giro di **3 colpi** sempre più forti, e schiva i contrattacchi.
 | 2 | ×1,4 |
 | 3 – tiro potente | ×1,8 |
 
-- Finché usi l'Arco, 25% di probabilità di **schivare** il contrattacco (si somma a [Evasione](../abilita/evasione.md)). Dopo una schivata il colpo successivo fa **+0,3**.
-- **Critico**: +15% di probabilità di schivare il contrattacco successivo.
+- Finché usi l'Arco, 20% di probabilità di **schivare** il contrattacco (si somma a [Evasione](../abilita/evasione.md)). Dopo una schivata il colpo successivo fa **+0,3**.
+- **Critico**: +10% di probabilità di schivare il contrattacco successivo.
 - [Balistica](../abilita/balistica.md) ×1,1 / ×1,15; [Cartucciera](../abilita/cartucciera.md) +10%/+20% di danno.
 
 ## Armi
@@ -246,6 +246,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.6 | **Arco**: 20% (prima 25%), dopo un critico **+10%** (prima +15%) |
 | 0.14.5 | Il **primo colpo** torna a **×1,2** (era ×1,1): ora ×1,2 / 1,4 / 1,8 |
 | 0.14.5 | In **Guild War** il danno medio dell'Arco resta quello di prima |
 | 0.14.4 | **Arco**: colpi ×1,1 / 1,4 / 1,8 (prima 1,2 / 1,5 / 1,9), dopo una schivata **+0,3** (prima +0,4) |

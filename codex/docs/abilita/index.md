@@ -45,7 +45,7 @@ Ci sono **126 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tal
 | [Dinamitardo](dinamitardo.md) | Combinata | dà livelli di Bombarolo, Esperto di micce | max 3 | [Gemma Dinamitardo](../oggetti/gemma-dinamitardo-i.md) |
 | [Economo](economo.md) | Raccolta | 10/20/30% di non consumare il consumabile usato | max 3 | [Gemma Economo](../oggetti/gemma-economo-i.md) |
 | [Esperto di micce](esperto-di-micce.md) | Status | danno dell'esplosione +3/5/10% | max 3 | [Gemma Esperto di micce](../oggetti/gemma-esperto-di-micce-i.md) |
-| [Evasione](evasione.md) | Statistica | 5/10/20% di probabilità di non perdere vita durante un attacco | max 3 | [Gemma Evasione](../oggetti/gemma-evasione-i.md) |
+| [Evasione](evasione.md) | Statistica | 3/8/15% di probabilità di non perdere vita durante un attacco | max 3 | [Gemma Evasione](../oggetti/gemma-evasione-i.md) |
 | [Evasione assoluta](evasione-assoluta.md) | Combinata | dà livelli di Evasione, Evasione potente, Schivata critica | max 3 | [Gemma Evasione assoluta](../oggetti/gemma-evasione-assoluta-i.md) |
 | [Evasione potente](evasione-potente.md) | Condizionale | dopo una schivata (Evasione o Arco), l'attacco successivo fa +0,05/0,1 di danno | max 2 | [Gemma Evasione potente](../oggetti/gemma-evasione-potente-i.md) |
 | [Ferite aperte](ferite-aperte.md) | Combinata | dà livelli di Spaccamostri, Specialista delle parti | max 2 | [Gemma Ferite aperte](../oggetti/gemma-ferite-aperte-i.md) |

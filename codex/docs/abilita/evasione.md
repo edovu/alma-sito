@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | 5% di probabilità di non perdere vita durante un attacco |
-| 2 | 10% di probabilità di non perdere vita durante un attacco |
-| 3 | 20% di probabilità di non perdere vita durante un attacco |
+| 1 | 3% di probabilità di non perdere vita durante un attacco |
+| 2 | 8% di probabilità di non perdere vita durante un attacco |
+| 3 | 15% di probabilità di non perdere vita durante un attacco |
 
 ## Dove si trova
 
@@ -104,5 +104,13 @@
 - [Tutte le abilità](index.md)
 - [Come funzionano i punti abilità](../armature/index.md)
 - [Forgia di Gemma](/forgia/): combina pezzi, gemme e talismani per raggiungere il livello che vuoi
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.14.6 | **Evasione**: 3 / 8 / 15% (prima 5 / 10 / 20%) |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

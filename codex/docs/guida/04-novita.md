@@ -2,6 +2,17 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.14.6
+
+### Schivate
+
+- Tutte le probabilità di schivare sono più basse
+- **Evasione**: 3 / 8 / 15% (prima 5 / 10 / 20%)
+- **Arco**: 20% (prima 25%), dopo un critico **+10%** (prima +15%)
+- Gemme dell'Arco: **Schivata lunga** 30% (prima 35%), **Arco pesante** 10% (prima 15%)
+- Gemma della Spada lunga **Iai**: 15% (prima 20%)
+- In **Guild War** il danno medio dell'Arco resta quello di prima
+
 ## Versione 0.14.5
 
 ### Raviente

@@ -245,6 +245,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.6 | Gemma della Spada lunga **Iai**: 15% (prima 20%) |
 | 0.14 (parte 2) | **Spada lunga**: Spirito rosso, Iai, Spaccaelmi |
 | 0.13 (parte 2) | **Spada lunga** 1,2 / 1,4 / 1,8: **+10%** per i primi 3 colpi, poi **+20%** per sempre |
 | 0.12 | Nuovi cicli d'attacco per **Corno**, **Lancia**, **Spada Lunga**, **Falcione**, **Lama caricata**, **Lancia-fucile**, **Balestra pesante**, **Arco** e **Tonfa** |

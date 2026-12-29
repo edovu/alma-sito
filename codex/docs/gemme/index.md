@@ -78,7 +78,7 @@ Ognuna cambia il modo di combattere della sua classe: un vantaggio e uno svantag
 | Lancia | Gemma Contrattacco | dopo un colpo subito il colpo dopo +30%; colpi del mostro non più -7% | 5.000 |
 | Lancia | Gemma Muro | colpi del mostro -20%; danno -10% | 5.000 |
 | Spada lunga | Gemma Spirito rosso | dal secondo ciclo +30%; primo ciclo senza bonus | 5.000 |
-| Spada lunga | Gemma Iai | 20% di schivare il contrattacco; dal secondo ciclo +15% | 5.000 |
+| Spada lunga | Gemma Iai | 15% di schivare il contrattacco; dal secondo ciclo +15% | 5.000 |
 | Spada lunga | Gemma Spaccaelmi | il 3° colpo della combo fa da 2 a 4 colpi extra al 2% del colpo base; danno -10% | 5.000 |
 | Falcione | Gemma Caccia estratti | il 1° colpo raccoglie tutti e 3 gli estratti; con tutti e 3 restano +5% ciascuno | 5.000 |
 | Falcione | Gemma Insetto curativo | estratto verde 60%; con tutti e 3 gli estratti +5% ciascuno | 5.000 |
@@ -98,8 +98,8 @@ Ognuna cambia il modo di combattere della sua classe: un vantaggio e uno svantag
 | Balestra pesante | Gemma Wyvernheart | colpo potenziato +15% di probabilità; potenziato ×1,1-1,3 | 5.000 |
 | Balestra pesante | Gemma Perforante | il critico ignora il 75% della difesa; niente sanguinamento | 5.000 |
 | Balestra pesante | Gemma Bombe | il colpo potenziato dà esplosione invece del sanguinamento ed è +10% | 5.000 |
-| Arco | Gemma Schivata lunga | schivata 35%; ciclo ×1 / ×1,3 / ×1,7 | 5.000 |
-| Arco | Gemma Arco pesante | ciclo ×1,2 / ×1,5 / ×2; schivata 15% | 5.000 |
+| Arco | Gemma Schivata lunga | schivata 30%; ciclo ×1 / ×1,3 / ×1,7 | 5.000 |
+| Arco | Gemma Arco pesante | ciclo ×1,2 / ×1,5 / ×2; schivata 10% | 5.000 |
 | Arco | Gemma Contrattacco | dopo una schivata +0,6; niente schivata in più dopo il critico | 5.000 |
 | Tonfa | Gemma Ryuki | esplosione del ryuki +45%; KO 10% | 5.000 |
 | Tonfa | Gemma Picchiatore | KO 35%; esplosione del ryuki +15% | 5.000 |

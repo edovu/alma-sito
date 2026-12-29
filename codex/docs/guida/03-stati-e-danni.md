@@ -90,7 +90,7 @@ Dopo ogni tuo attacco il mostro contrattacca (se non è morto). **Non contrattac
 - danno = **attacco del mostro − la tua difesa** (minimo 0);
 - l'[Essenza del Kushala Daora](../abilita/essenza-del-kushala-daora.md) abbassa l'attacco del mostro per tutta la squadra;
 - [Guardia](../abilita/guardia.md) e l'[Essenza del Fatalis](../abilita/essenza-del-fatalis.md) riducono il danno;
-- la Lancia lo riduce del 7%, l'Arco ha il 30% di schivarlo, il bonus difesa del Corno, l'estratto giallo del Falcione e lo scudo della Lama caricata alzano la difesa;
+- la Lancia lo riduce del 7%, l'Arco ha il 20% di schivarlo, il bonus difesa del Corno, l'estratto giallo del Falcione e lo scudo della Lama caricata alzano la difesa;
 - [Evasione](../abilita/evasione.md): probabilità di non subire danni;
 - [Tenacia](../abilita/tenacia.md): una volta per mostro, un colpo letale ti lascia a 1 di vita;
 - [Recupero](../abilita/recupero.md): dopo ogni tuo attacco, prima del contrattacco (anche se il mostro non contrattacca), recuperi una parte della vita.
