@@ -12,6 +12,10 @@ Le note delle ultime versioni del bot, dalla più recente.
 - Il **danno** resta normale, così i compagni non ci rimettono
 - Chi la riceve viene avvisato in privato, con il motivo e la scadenza, e la vede nel **Profilo**
 
+### Correzioni
+
+- **Incessante**: gli attacchi di chi ha l'abilità finivano in errore e consumavano la stamina
+
 ## Versione 0.14.2
 
 ### Livello delle armi

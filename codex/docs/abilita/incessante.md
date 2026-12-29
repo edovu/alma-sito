@@ -93,6 +93,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.3 | **Incessante**: gli attacchi di chi ha l'abilità finivano in errore e consumavano la stamina |
 | 0.14.1 (parte 3) | Nessun pezzo ha più un'abilità **combinata** insieme a un'abilità che la combinata dà già (es. **Schinieri Seregios**: Anormalità + Medicina). Al posto della base c'è un'altra abilità (Schinieri Seregios: **Incessante**) |
 | 0.13 (parte 3) | **Incessante** affinità 10/15/20 · **Evasione potente** 10/15% · **Attacco perforante** +0,1 a livello |
 | 0.11.2 | **Incessante**: ciclo di 5 colpi che riparte sempre, +3 / 5 / 10 / 12 / 15% di danno a ogni livello; il livello dà affinità fissa +5 / 10 / 15 (20 / 25 con lo Zinogre) |
