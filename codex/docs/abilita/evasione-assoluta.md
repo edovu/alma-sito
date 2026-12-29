@@ -42,7 +42,7 @@
 | [Set Gammoth](../armature/set-gammoth.md) | B | Torso (2) |
 | [Set Chameleos](../armature/set-chameleos.md) | B | Stivali (3) |
 | [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Stivali (2 → 3) |
-| [Set Raviente](../armature/set-raviente.md) | S | Elmo (1), Torso (1), Guanti (1), Cinta (1), Stivali (1) |
+| [Set Raviente](../armature/set-raviente.md) | S | Elmo (1) |
 
 ### Gemme
 
@@ -71,6 +71,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.3 | Ogni pezzo ha **una sola** abilità del set (prima le aveva tutte): **Elmo** Evasione assoluta, **Cotta** Pacifico (al posto di Amicizia), **Bracciali** Instancabile, **Spira** Maledizione, **Schinieri** Maestria. Col set completo hai **1 punto** di ognuna |
 | 0.14 (parte 6) | Ogni pezzo ha **Evasione assoluta, Amicizia, Instancabile, Maledizione e Maestria**; non si scioglie |
 | 0.11.4 | Nuove gemme: **Compensazione**, **Tenacia**, **Benedizione**, **Evasione assoluta** (I / II / III), essenze di **Avidità**, **Saggezza** e **Fortuna** |
 | 0.11 | Nuove **Schivata critica**, **Evasione potente**, **Evasione assoluta** |

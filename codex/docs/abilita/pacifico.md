@@ -31,6 +31,7 @@
 |---|---|---|
 | [Set Diablos](../armature/set-diablos.md) | B | Elmo (1), Torso (1) |
 | [Set Diablos nera](../armature/set-diablos-nera.md) | A | Elmo (1), Torso (1) |
+| [Set Raviente](../armature/set-raviente.md) | S | Torso (1) |
 
 ### Pezzi di armatura (come abilità negativa)
 

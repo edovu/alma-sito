@@ -37,12 +37,12 @@ L'attacco e gli effetti di un ramo sono **uguali in tutte le classi**: cambia la
 | Iniziale | Osso | ×1,10 → ×2,14 | base, materiali facili (mostri piccoli) | mostri piccoli |
 | Fattoria | Ferro | ×1,21 → ×2,46 | materiali di fattoria: l'Osso +10% al grado I, fino a +15% all'VIII | fattoria |
 | Brutale | Brutale | ×1,33 → ×2,71 | mostri senza elemento: il Ferro +10% di attacco, affinità -20% | Barroth, Tetsucabra, Monoblos, Tigrex, Nargacuga, Diablos, Diablos nera, Monoblos bianco |
-| Tuono | Tuono | ×1,96 → ×4,95 | elementale: ignora il 15% della difesa del mostro | Grande Insetto Tuono, Khezu, Kirin, Astalos, Zinogre, Khezu rosso, Rajang furioso |
-| Status | Status | ×1,85 → ×4,68 | il Tuono ×0,9 di attacco; avvelena sempre il mostro al primo colpo del giocatore, poi la % (dal 10 al 50) vale per paralisi e sonno | Iodrome, Gypceros, Nerscylla, Malfestio, Chameleos, Najarala |
-| Acqua | Marea | ×1,96 → ×4,95 | elementale: critico +0,2 | Ceanataur, Daimyo Hermitaur, Ludroth Reale, Gobul, Mizutsune, Plesioth verde, Amatsu |
-| Fuoco | Fiamma | ×2,24 → ×5,66 | elementale: l'attacco più alto (fino a ×10,70 all'VIII) | Rathalos azzurro, Uragaan, Gravios nero, Brachydios, Rathian dorata, Rathalos argentato, Akantor, Lunastra |
-| Ghiaccio | Gelo | ×1,96 → ×4,95 | elementale: affinità 25% | Gammoth, Blangonga rame, Kushala Daora ruggine, Akantor, Lunastra, Ukanlos, Shagaru Magala |
-| Drago | Drago | ×1,96 → ×4,95 | elementale: slot gemma 1 / 2 / 3 (I-III, IV-VI, VII-VIII) | Chameleos, Gore Magala, Valstrax, Deviljho, Alatreon, Lao-Shan Lung, Shen Gaoren |
+| Tuono | Tuono | ×2,09 → ×5,08 | elementale: ignora il 15% della difesa del mostro | Grande Insetto Tuono, Khezu, Kirin, Astalos, Zinogre, Khezu rosso, Rajang furioso |
+| Status | Status | ×2,09 → ×5,08 | lo stesso attacco del Tuono; avvelena sempre il mostro al primo colpo del giocatore, poi la % (dal 10 al 50) vale per paralisi e sonno | Iodrome, Gypceros, Nerscylla, Malfestio, Chameleos, Najarala |
+| Acqua | Marea | ×2,09 → ×5,08 | elementale: critico +0,2 | Ceanataur, Daimyo Hermitaur, Ludroth Reale, Gobul, Mizutsune, Plesioth verde, Amatsu |
+| Fuoco | Fiamma | ×2,24 → ×5,66 | elementale: l'attacco più alto (fino a ×5,66 all'VIII), affinità -20% | Rathalos azzurro, Uragaan, Gravios nero, Brachydios, Rathian dorata, Rathalos argentato, Akantor, Lunastra |
+| Ghiaccio | Gelo | ×2,09 → ×5,08 | elementale: affinità 25% | Gammoth, Blangonga rame, Kushala Daora ruggine, Barioth, Ukanlos, Shagaru Magala |
+| Drago | Drago | ×2,09 → ×5,08 | elementale: slot gemma 1 / 2 / 3 (I-III, IV-VI, VII-VIII) | Chameleos, Gore Magala, Valstrax, Deviljho, Alatreon, Lao-Shan Lung, Shen Gaoren |
 | Finale | Antico | ×2,15 → ×5,61 | il ramo dei Fatalis: affinità 10%, critico +0,1, ignora il 10% della difesa, 1 slot gemma (2 dal VI) | Fatalis, Fatalis cremisi, Fatalis bianco |
 
 ## Le voci di un'arma
@@ -66,6 +66,11 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.3 | **Tuono, Marea, Gelo e Drago**: attacco **+0,13** a ogni grado (dal grado I ×2,09 al VIII ×5,08; prima ×1,96 → ×4,95) |
+| 0.14.3 | **Status**: lo stesso attacco di Tuono, Marea, Gelo e Drago (prima il 10% in meno) |
+| 0.14.3 | **Fiamma**: affinità **−20%** a tutti i gradi |
+| 0.14.3 | **Gelo III**: chiede i materiali del **Barioth** (Zanna e Pelliccia, stesse quantità) invece di quelli dell'Akantor |
+| 0.14.3 | **Gelo IV**: chiede i materiali del **Gammoth** (Zanna e Pelliccia, stesse quantità) invece di quelli della Lunastra |
 | 0.13 | Armi dal grado 1 al grado 8: dal **10%** all'**80%** di materiali in più (non Osso, Ferro e Brutale) |
 | 0.13 | Armature T5: **+25%** di materiali; nel passaggio T4 → T5 non cambia più l'abilità secondaria |
 | 0.13 | Gemme II **+20%** e gemme III **+50%** di materiali |

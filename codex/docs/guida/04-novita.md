@@ -2,6 +2,29 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.14.3
+
+### Set Raviente
+
+- Ogni pezzo ha **una sola** abilità del set (prima le aveva tutte): **Elmo** Evasione assoluta, **Cotta** Pacifico (al posto di Amicizia), **Bracciali** Instancabile, **Spira** Maledizione, **Schinieri** Maestria. Col set completo hai **1 punto** di ognuna
+- Ogni pezzo ha **3 slot di livello 3** (prima 2 slot, di livello 3 e 2)
+
+### Essenza del Raviente
+
+- Solo con tutti e 5 i pezzi del set, nessuna gemma
+- Danno base **+500** (era +100)
+- Difesa **−1000** (era +200); la difesa non scende mai sotto 0
+- Critico **+0,2**, come prima; **niente più affinità** (era +50%)
+- **3 essenze attive in più** (erano 2) e **3 abilità attive in meno** (erano 4)
+
+### Armi
+
+- **Tuono, Marea, Gelo e Drago**: attacco **+0,13** a ogni grado (dal grado I ×2,09 al VIII ×5,08; prima ×1,96 → ×4,95)
+- **Status**: lo stesso attacco di Tuono, Marea, Gelo e Drago (prima il 10% in meno)
+- **Fiamma**: affinità **−20%** a tutti i gradi
+- **Gelo III**: chiede i materiali del **Barioth** (Zanna e Pelliccia, stesse quantità) invece di quelli dell'Akantor
+- **Gelo IV**: chiede i materiali del **Gammoth** (Zanna e Pelliccia, stesse quantità) invece di quelli della Lunastra
+
 ## Versione 0.14.2
 
 ### Comandi

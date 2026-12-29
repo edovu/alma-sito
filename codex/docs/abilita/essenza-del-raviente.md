@@ -17,7 +17,7 @@
 
 ## Effetto
 
-Danno base +100, difesa +200, affinità +50%, critico +0,2; 2 essenze attive in più e 4 abilità attive in meno. Solo con tutti e 5 i pezzi del set Raviente, nessuna gemma.
+Danno base +500, difesa -1000 (mai sotto 0), critico +0,2; 3 essenze attive in più e 3 abilità attive in meno. Solo con tutti e 5 i pezzi del set Raviente, nessuna gemma.
 
 ## Dove si trova
 
@@ -36,6 +36,11 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.3 | Solo con tutti e 5 i pezzi del set, nessuna gemma |
+| 0.14.3 | Danno base **+500** (era +100) |
+| 0.14.3 | Difesa **−1000** (era +200); la difesa non scende mai sotto 0 |
+| 0.14.3 | Critico **+0,2**, come prima; **niente più affinità** (era +50%) |
+| 0.14.3 | **3 essenze attive in più** (erano 2) e **3 abilità attive in meno** (erano 4) |
 | 0.14 (parte 6) | **Essenza del Raviente** (tutti e 5 i pezzi, nessuna gemma): danno base +100, difesa +200, affinità +50%, critico +0,2, **+2 essenze attive e -4 abilità attive** |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

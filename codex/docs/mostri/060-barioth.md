@@ -166,9 +166,18 @@ Ogni oggetto si tira a parte, solo per chi ha colpito il mostro. Quantità e reg
 ## I suoi materiali servono per
 
 - **Armatura:** [Set Barioth](../armature/set-barioth.md)
+- **Armi, ramo Ghiaccio:** [Spadone](../armi/spadone.md), [Spada e scudo](../armi/spada-e-scudo.md), [Duals (Doppie lame)](../armi/duals.md), [Martello](../armi/martello.md), [Corno da caccia](../armi/corno-da-caccia.md), [Lancia](../armi/lancia.md), [Spada lunga](../armi/spada-lunga.md), [Falcione](../armi/falcione.md), [Lama caricata](../armi/lama-caricata.md), [Spadascia](../armi/spadascia.md), [Lancia-fucile](../armi/lancia-fucile.md), [Balestra leggera](../armi/balestra-leggera.md), [Balestra pesante](../armi/balestra-pesante.md), [Arco](../armi/arco.md), [Tonfa](../armi/tonfa.md)
 
 ---
 
 [← Glavenus](059-glavenus.md) · [Diablos →](061-diablos.md)
+
+## Modifiche
+
+Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [Novità](../guida/04-novita.md).
+
+| Versione | Modifica |
+|---|---|
+| 0.14.3 | **Gelo III**: chiede i materiali del **Barioth** (Zanna e Pelliccia, stesse quantità) invece di quelli dell'Akantor |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

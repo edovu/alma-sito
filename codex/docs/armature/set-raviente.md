@@ -3,7 +3,7 @@
 Armatura di **rango S**, 5 pezzi. Essenza: [Essenza del Raviente](../abilita/essenza-del-raviente.md).
 
 !!! abstract "Essenza del Raviente"
-    Danno base +100, difesa +200, affinità +50%, critico +0,2; 2 essenze attive in più e 4 abilità attive in meno. Solo con tutti e 5 i pezzi del set Raviente, nessuna gemma.
+    Danno base +500, difesa -1000 (mai sotto 0), critico +0,2; 3 essenze attive in più e 3 abilità attive in meno. Solo con tutti e 5 i pezzi del set Raviente, nessuna gemma.
 
 Il set esiste solo al **T5**: si crea dal Fabbro (gruppo *Raviente*) con i materiali del [Raviente](../guida/09-raviente.md), che arriva nel canale del villaggio alle 14, alle 18 e alle 22. I pezzi **non si sciolgono**.
 
@@ -17,12 +17,12 @@ Il set esiste solo al **T5**: si crea dal Fabbro (gruppo *Raviente*) con i mater
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Raviente | 685 | 3-2 | [Evasione assoluta](../abilita/evasione-assoluta.md) 1<br>[Amicizia](../abilita/amicizia.md) 1<br>[Instancabile](../abilita/instancabile.md) 1<br>[Maestria](../abilita/maestria.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Raviente: Scaglia](../oggetti/raviente-scaglia.md) ×1.222<br>[Raviente: Spina](../oggetti/raviente-spina.md) ×1.222<br>[Raviente: Gemma](../oggetti/raviente-gemma.md) ×666 | 0 |
-| Cotta Raviente | 685 | 3-2 | [Evasione assoluta](../abilita/evasione-assoluta.md) 1<br>[Amicizia](../abilita/amicizia.md) 1<br>[Instancabile](../abilita/instancabile.md) 1<br>[Maestria](../abilita/maestria.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Raviente: Scaglia](../oggetti/raviente-scaglia.md) ×1.222<br>[Raviente: Spina](../oggetti/raviente-spina.md) ×1.222<br>[Raviente: Gemma](../oggetti/raviente-gemma.md) ×666 | 0 |
-| Bracciali Raviente | 685 | 3-2 | [Evasione assoluta](../abilita/evasione-assoluta.md) 1<br>[Amicizia](../abilita/amicizia.md) 1<br>[Instancabile](../abilita/instancabile.md) 1<br>[Maestria](../abilita/maestria.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Raviente: Scaglia](../oggetti/raviente-scaglia.md) ×1.222<br>[Raviente: Spina](../oggetti/raviente-spina.md) ×1.222<br>[Raviente: Gemma](../oggetti/raviente-gemma.md) ×666 | 0 |
-| Spira Raviente | 685 | 3-2 | [Evasione assoluta](../abilita/evasione-assoluta.md) 1<br>[Amicizia](../abilita/amicizia.md) 1<br>[Instancabile](../abilita/instancabile.md) 1<br>[Maestria](../abilita/maestria.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Raviente: Scaglia](../oggetti/raviente-scaglia.md) ×1.222<br>[Raviente: Spina](../oggetti/raviente-spina.md) ×1.222<br>[Raviente: Gemma](../oggetti/raviente-gemma.md) ×666 | 0 |
-| Schinieri Raviente | 685 | 3-2 | [Evasione assoluta](../abilita/evasione-assoluta.md) 1<br>[Amicizia](../abilita/amicizia.md) 1<br>[Instancabile](../abilita/instancabile.md) 1<br>[Maestria](../abilita/maestria.md) 1<br>[Maledizione](../abilita/maledizione.md) 1 *(negativa)* | [Raviente: Scaglia](../oggetti/raviente-scaglia.md) ×1.222<br>[Raviente: Spina](../oggetti/raviente-spina.md) ×1.222<br>[Raviente: Gemma](../oggetti/raviente-gemma.md) ×666 | 0 |
-| **Totale** | **3.425** | **10** |  |  |  |
+| Elmo Raviente | 685 | 3-3-3 | [Evasione assoluta](../abilita/evasione-assoluta.md) 1 | [Raviente: Scaglia](../oggetti/raviente-scaglia.md) ×1.222<br>[Raviente: Spina](../oggetti/raviente-spina.md) ×1.222<br>[Raviente: Gemma](../oggetti/raviente-gemma.md) ×666 | 0 |
+| Cotta Raviente | 685 | 3-3-3 | [Pacifico](../abilita/pacifico.md) 1 | [Raviente: Scaglia](../oggetti/raviente-scaglia.md) ×1.222<br>[Raviente: Spina](../oggetti/raviente-spina.md) ×1.222<br>[Raviente: Gemma](../oggetti/raviente-gemma.md) ×666 | 0 |
+| Bracciali Raviente | 685 | 3-3-3 | [Instancabile](../abilita/instancabile.md) 1 | [Raviente: Scaglia](../oggetti/raviente-scaglia.md) ×1.222<br>[Raviente: Spina](../oggetti/raviente-spina.md) ×1.222<br>[Raviente: Gemma](../oggetti/raviente-gemma.md) ×666 | 0 |
+| Spira Raviente | 685 | 3-3-3 | [Maledizione](../abilita/maledizione.md) 1 | [Raviente: Scaglia](../oggetti/raviente-scaglia.md) ×1.222<br>[Raviente: Spina](../oggetti/raviente-spina.md) ×1.222<br>[Raviente: Gemma](../oggetti/raviente-gemma.md) ×666 | 0 |
+| Schinieri Raviente | 685 | 3-3-3 | [Maestria](../abilita/maestria.md) 1 | [Raviente: Scaglia](../oggetti/raviente-scaglia.md) ×1.222<br>[Raviente: Spina](../oggetti/raviente-spina.md) ×1.222<br>[Raviente: Gemma](../oggetti/raviente-gemma.md) ×666 | 0 |
+| **Totale** | **3.425** | **15** |  |  |  |
 
 </div>
 
@@ -38,6 +38,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.3 | Ogni pezzo ha **una sola** abilità del set (prima le aveva tutte): **Elmo** Evasione assoluta, **Cotta** Pacifico (al posto di Amicizia), **Bracciali** Instancabile, **Spira** Maledizione, **Schinieri** Maestria. Col set completo hai **1 punto** di ognuna |
+| 0.14.3 | Ogni pezzo ha **3 slot di livello 3** (prima 2 slot, di livello 3 e 2) |
 | 0.14 (parte 6) | Solo **T5**, si crea dal Fabbro (gruppo Raviente): ogni pezzo costa 1222 Scaglie, 1222 Spine e 666 Gemme |
 | 0.14 (parte 6) | Ogni pezzo ha **Evasione assoluta, Amicizia, Instancabile, Maledizione e Maestria**; non si scioglie |
 | 0.14 (parte 6) | **Essenza del Raviente** (tutti e 5 i pezzi, nessuna gemma): danno base +100, difesa +200, affinità +50%, critico +0,2, **+2 essenze attive e -4 abilità attive** |

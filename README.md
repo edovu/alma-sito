@@ -10,10 +10,10 @@
 | `/forgia/#inventario` | Il mio cacciatore: i dati del giocatore, chiesti al bot con il codice personale (`/forgia/api/giocatore`) |
 | `/wiki/` | Codex di Alma: **pagine pubblicate**, costruite in automatico da `codex/` |
 | `codex/` | sorgenti del Codex (Markdown): **qui si modifica** |
-| `strumenti/` | lo script che genera le pagine del Codex dal database |
 | `_pi/` | configurazione nginx e servizio della bacheca per il Raspberry Pi |
 
-`codex/`, `strumenti/`, `_pi/` e `.github/` non sono pubblicati dal sito.
+`codex/`, `_pi/` e `.github/` non sono pubblicati dal sito. Le pagine generate del Codex, le Novità e la Forgia
+si rifanno con `dati/script/aggiorna.py` del branch `dati` di alma-bot.
 
 ## Modificare il Codex
 

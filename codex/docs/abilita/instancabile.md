@@ -66,7 +66,7 @@
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Elmo (1 → 3) |
 | [Set Nakarkos](../armature/set-nakarkos.md) | S | Cinta (1 → 3) |
 | [Set Fatalis](../armature/set-fatalis.md) | S | Cinta (1 → 3) |
-| [Set Raviente](../armature/set-raviente.md) | S | Elmo (1), Torso (1), Guanti (1), Cinta (1), Stivali (1) |
+| [Set Raviente](../armature/set-raviente.md) | S | Guanti (1) |
 
 ### Gemme
 

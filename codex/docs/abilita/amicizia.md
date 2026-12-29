@@ -44,7 +44,6 @@
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Stivali (3) |
 | [Set Brachydios](../armature/set-brachydios.md) | A | Cinta (1 → 3) |
 | [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Guanti (1 → 3) |
-| [Set Raviente](../armature/set-raviente.md) | S | Elmo (1), Torso (1), Guanti (1), Cinta (1), Stivali (1) |
 
 ### Gemme
 

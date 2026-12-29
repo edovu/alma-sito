@@ -28,6 +28,7 @@ Il tiro del critico è Unlucky.
 | [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Stivali (1) |
 | [Set Deviljho](../armature/set-deviljho.md) | A | Torso (1) |
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Torso (1) |
+| [Set Raviente](../armature/set-raviente.md) | S | Cinta (1) |
 
 ### Pezzi di armatura (come abilità negativa)
 
@@ -36,7 +37,6 @@ Il tiro del critico è Unlucky.
 | [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Stivali (1) |
 | [Set Deviljho](../armature/set-deviljho.md) | A | Torso (1) |
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Torso (1) |
-| [Set Raviente](../armature/set-raviente.md) | S | Elmo (1), Torso (1), Guanti (1), Cinta (1), Stivali (1) |
 
 
 ## Vedi anche
