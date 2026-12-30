@@ -2,6 +2,13 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.14.9
+
+### Correzioni
+
+- **Sacchi** e **missioni** che compaiono insieme a un mostro nuovo non vengono più cancellati dalla pulizia della chat
+- Lo stesso vale per inviti e mostri di **Dungeon** e **Road** nel loro canale
+
 ## Versione 0.14.8
 
 ### 43 abilità nuove (solo da gemme)
