@@ -45,7 +45,7 @@
       
     
     
-      <link rel="stylesheet" href="../stile.css?v=6ac492fd">
+      <link rel="stylesheet" href="../stile.css?v=0bdcb090">
     
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -915,6 +915,14 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -1032,6 +1040,16 @@
   
     
     
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
       
         
       
@@ -1305,6 +1323,66 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -1323,7 +1401,7 @@
   
   
   
-    <a href="artiglieria/" class="md-nav__link">
+    <a href="armonia/" class="md-nav__link">
       
   
   
@@ -1358,6 +1436,14 @@
   
     
     
+      
+        
+      
+        
+      
+        
+      
+        
       
         
       
@@ -2021,7 +2107,7 @@
 
 
 <h1 id="abilita">Abilità<a class="headerlink" href="#abilita" title="Permanent link">&para;</a></h1>
-<p>Ci sono <strong>126 abilità</strong>. Si ottengono con i pezzi di armatura, le gemme e i talismani: i punti si sommano fino al livello massimo. I valori separati da / sono quelli dei livelli 1, 2, 3…; apri un'abilità per i dettagli e per sapere dove trovarla.</p>
+<p>Ci sono <strong>169 abilità</strong>. Si ottengono con i pezzi di armatura, le gemme e i talismani: i punti si sommano fino al livello massimo. I valori separati da / sono quelli dei livelli 1, 2, 3…; apri un'abilità per i dettagli e per sapere dove trovarla.</p>
 <table>
 <thead>
 <tr>
@@ -2073,7 +2159,7 @@
 <tr>
 <td><a href="amicizia/">Amicizia</a></td>
 <td>Condizionale</td>
-<td>tutte le armi: danno ×(1,05 + 0,02/0,03/0,05 per ogni altro giocatore che ha già colpito il mostro)</td>
+<td>tutte le armi: danno ×(1,05 + 0,02/0,03/0,05 per ogni altro giocatore che ha già colpito il mostro, al massimo 5)</td>
 <td>max 3</td>
 <td><a href="../oggetti/gemma-amicizia-i/">Gemma Amicizia</a></td>
 </tr>
@@ -2085,11 +2171,53 @@
 <td><a href="../oggetti/gemma-anormalita-i/">Gemma Anormalità</a></td>
 </tr>
 <tr>
+<td><a href="apertura/">Apertura</a></td>
+<td>Condizionale</td>
+<td>danni +3/5/10% nei primi 3 attacchi sul mostro; se cade insieme a Ultima danza vale solo la più alta</td>
+<td>max 3</td>
+<td><a href="../oggetti/gemma-apertura-i/">Gemma Apertura</a></td>
+</tr>
+<tr>
+<td><a href="armonia/">Armonia</a></td>
+<td>Arma</td>
+<td>Corno da caccia: il secondo recital fa +12/15/20% per ogni nota diversa (normale 10%)</td>
+<td>max 3; solo Corno da caccia</td>
+<td><a href="../oggetti/gemma-armonia-i/">Gemma Armonia</a></td>
+</tr>
+<tr>
 <td><a href="artiglieria/">Artiglieria</a></td>
 <td>Arma</td>
 <td>Balestra pesante: danni ×1,05/1,1/1,2; Lancia-fucile: danno base degli spari ×1,1 / ×1,2 / ×1,4 (livelli 1 / 2 / 3)</td>
 <td>max 3; solo Lancia-fucile, Balestra pesante</td>
 <td><a href="../oggetti/gemma-artiglieria-i/">Gemma Artiglieria</a></td>
+</tr>
+<tr>
+<td><a href="ascia-stabile/">Ascia stabile</a></td>
+<td>Arma</td>
+<td>Lama caricata: la scarica ha il 15/25/40% di trasformare l'arma in ascia anche senza critico</td>
+<td>max 3; solo Lama caricata</td>
+<td><a href="../oggetti/gemma-ascia-stabile-i/">Gemma Ascia stabile</a></td>
+</tr>
+<tr>
+<td><a href="assalto/">Assalto</a></td>
+<td>Arma</td>
+<td>Tonfa: danni +5/10/15% al mostro con una parte recisa e la testa rotta insieme</td>
+<td>max 3; solo Tonfa</td>
+<td><a href="../oggetti/gemma-assalto-i/">Gemma Assalto</a></td>
+</tr>
+<tr>
+<td><a href="assetto-stabile/">Assetto stabile</a></td>
+<td>Arma</td>
+<td>Balestra pesante: moltiplicatore critico +0,05/0,1/0,2</td>
+<td>max 3; solo Balestra pesante</td>
+<td><a href="../oggetti/gemma-assetto-stabile-i/">Gemma Assetto stabile</a></td>
+</tr>
+<tr>
+<td><a href="assolo/">Assolo</a></td>
+<td>Arma</td>
+<td>Corno da caccia: +0,2/0,4/0,6 al moltiplicatore dei recital</td>
+<td>max 3; solo Corno da caccia</td>
+<td><a href="../oggetti/gemma-assolo-i/">Gemma Assolo</a></td>
 </tr>
 <tr>
 <td><a href="attacco-fatica/">Attacco fatica</a></td>
@@ -2197,6 +2325,20 @@
 <td><a href="../oggetti/gemma-cacciatore-notturno-i/">Gemma Cacciatore notturno</a></td>
 </tr>
 <tr>
+<td><a href="cambio-fluido/">Cambio fluido</a></td>
+<td>Arma</td>
+<td>Spadascia: la trasformazione fa +25/30/35% (normale 20%)</td>
+<td>max 3; solo Spadascia</td>
+<td><a href="../oggetti/gemma-cambio-fluido-i/">Gemma Cambio fluido</a></td>
+</tr>
+<tr>
+<td><a href="carica-rapida/">Carica rapida</a></td>
+<td>Arma</td>
+<td>Spadone: 10/20/30% di partire dalla carica 2</td>
+<td>max 3; solo Spadone</td>
+<td><a href="../oggetti/gemma-carica-rapida-i/">Gemma Carica rapida</a></td>
+</tr>
+<tr>
 <td><a href="carica-su/">Carica su</a></td>
 <td>Arma</td>
 <td>Spadone e Martello: cariche e colpi ×1,2; Lama caricata e Spadascia: trasformazione ×1,2</td>
@@ -2232,6 +2374,13 @@
 <td><a href="../oggetti/gemma-colpo-fortunato-i/">Gemma Colpo fortunato</a></td>
 </tr>
 <tr>
+<td><a href="colpo-grezzo/">Colpo grezzo</a></td>
+<td>Offensiva</td>
+<td>i colpi non critici fanno +6/10/15% di danno</td>
+<td>max 3</td>
+<td><a href="../oggetti/gemma-colpo-grezzo-i/">Gemma Colpo grezzo</a></td>
+</tr>
+<tr>
 <td><a href="compensazione/">Compensazione</a></td>
 <td>Condizionale</td>
 <td>danno base (attacco × arma, prima della difesa del mostro) ×1,8; i critici non fanno danni in più</td>
@@ -2253,6 +2402,13 @@
 <td><a href="../oggetti/gemma-conversione-critica-i/">Gemma Conversione critica</a></td>
 </tr>
 <tr>
+<td><a href="danza-continua/">Danza continua</a></td>
+<td>Arma</td>
+<td>Doppie lame: dopo un secondo colpo, 5/10/15% di farne un altro</td>
+<td>max 3; solo Doppie lame</td>
+<td><a href="../oggetti/gemma-danza-continua-i/">Gemma Danza continua</a></td>
+</tr>
+<tr>
 <td><a href="dea-bendata/">Dea bendata</a></td>
 <td>Combinata</td>
 <td>dà livelli di Colpo fortunato, Benedizione</td>
@@ -2272,6 +2428,20 @@
 <td>dà livelli di Bombarolo, Esperto di micce</td>
 <td>max 3</td>
 <td><a href="../oggetti/gemma-dinamitardo-i/">Gemma Dinamitardo</a></td>
+</tr>
+<tr>
+<td><a href="dominio/">Dominio</a></td>
+<td>Combinata</td>
+<td>dà livelli di Maestro del Ko, Senza pietà</td>
+<td>max 2; solo Martello, Corno da caccia</td>
+<td><a href="../oggetti/gemma-bracciali-qurupeco/">Gemma Bracciali Qurupeco</a></td>
+</tr>
+<tr>
+<td><a href="doppio-caricatore/">Doppio caricatore</a></td>
+<td>Arma</td>
+<td>Balestra leggera: quando un colpo applica uno stato, 15/25/35% di applicarne un altro diverso</td>
+<td>max 3; solo Balestra leggera</td>
+<td><a href="../oggetti/gemma-doppio-caricatore-i/">Gemma Doppio caricatore</a></td>
 </tr>
 <tr>
 <td><a href="economo/">Economo</a></td>
@@ -2316,10 +2486,31 @@
 <td><a href="../oggetti/gemma-ferite-aperte-i/">Gemma Ferite aperte</a></td>
 </tr>
 <tr>
+<td><a href="ferro-e-piuma/">Ferro e Piuma</a></td>
+<td>Combinata</td>
+<td>dà livelli di Adrenalina, Sangue freddo</td>
+<td>max 3</td>
+<td><a href="../oggetti/gemma-ferro-e-piuma-i/">Gemma Ferro e Piuma</a></td>
+</tr>
+<tr>
+<td><a href="fiala-concentrata/">Fiala concentrata</a></td>
+<td>Arma</td>
+<td>Spadascia: i colpi in modalità spada fanno +3/5/8% se lo stato della fiala è sul mostro</td>
+<td>max 3; solo Spadascia</td>
+<td><a href="../oggetti/gemma-fiala-concentrata-i/">Gemma Fiala concentrata</a></td>
+</tr>
+<tr>
+<td><a href="fiale-sature/">Fiale sature</a></td>
+<td>Arma</td>
+<td>Lama caricata: +0,15/0,3/0,45 al moltiplicatore della scarica</td>
+<td>max 3; solo Lama caricata</td>
+<td><a href="../oggetti/gemma-fiale-sature-i/">Gemma Fiale sature</a></td>
+</tr>
+<tr>
 <td><a href="fomentare/">Fomentare</a></td>
 <td>Combinata</td>
-<td>dà livelli di Maestro d'orchestra, Incoraggiare, Maestro del Ko</td>
-<td>max 2; solo Corno da caccia, Martello</td>
+<td>dà livelli di Maestro d'orchestra, Incoraggiare</td>
+<td>max 2; solo Corno da caccia</td>
 <td><a href="../oggetti/gemma-fomentare-i/">Gemma Fomentare</a></td>
 </tr>
 <tr>
@@ -2328,6 +2519,34 @@
 <td>dà livelli di Vita su, Difesa su</td>
 <td>max 3</td>
 <td><a href="../oggetti/gemma-fortezza-i/">Gemma Fortezza</a></td>
+</tr>
+<tr>
+<td><a href="forza-bruta/">Forza bruta</a></td>
+<td>Arma</td>
+<td>Martello: +0,1/0,15/0,2% di danno per ogni punto di affinità, fino a 100 punti; spegne Conversione critica</td>
+<td>max 3; solo Martello</td>
+<td><a href="../oggetti/gemma-forza-bruta-i/">Gemma Forza bruta</a></td>
+</tr>
+<tr>
+<td><a href="fratellanza/">Fratellanza</a></td>
+<td>Combinata</td>
+<td>dà livelli di Amicizia, Vendetta</td>
+<td>max 3</td>
+<td><a href="../oggetti/gemma-fratellanza-i/">Gemma Fratellanza</a></td>
+</tr>
+<tr>
+<td><a href="freccia-pesante/">Freccia pesante</a></td>
+<td>Arma</td>
+<td>Arco: +0,1/0,2/0,3 al moltiplicatore del 3° colpo</td>
+<td>max 3; solo Arco</td>
+<td><a href="../oggetti/gemma-freccia-pesante-i/">Gemma Freccia pesante</a></td>
+</tr>
+<tr>
+<td><a href="frenesia/">Frenesia</a></td>
+<td>Arma</td>
+<td>Doppie lame: il secondo colpo fa il 25/30/35% del primo (normale 20%)</td>
+<td>max 3; solo Doppie lame</td>
+<td><a href="../oggetti/gemma-frenesia-i/">Gemma Frenesia</a></td>
 </tr>
 <tr>
 <td><a href="furia/">Furia</a></td>
@@ -2342,6 +2561,13 @@
 <td>danni ×1,4/1,6 se cambi tipo di arma rispetto all'attacco precedente (il cambio d'arma costa sempre 1 stamina in più)</td>
 <td>max 2 (3 con <a href="essenza-dell-alatreon/"><abbr title="abilità di set: si attiva indossando 2, 3 o 5 pezzi dello stesso set">Essenza</abbr> dell'Alatreon</a>)</td>
 <td><a href="../oggetti/gemma-giocoliere-i/">Gemma Giocoliere</a></td>
+</tr>
+<tr>
+<td><a href="gran-finale/">Gran finale</a></td>
+<td>Offensiva</td>
+<td>ogni terzo colpo della combo: +0,1/0,2/0,3 al moltiplicatore</td>
+<td>max 3</td>
+<td><a href="../oggetti/gemma-gran-finale-i/">Gemma Gran finale</a></td>
 </tr>
 <tr>
 <td><a href="guardia/">Guardia</a></td>
@@ -2384,6 +2610,13 @@
 <td>dà livelli di Attacco su, Colpo disarmato, Incessante</td>
 <td>max 2; solo disarmato</td>
 <td><a href="../oggetti/gemma-kickboxer-i/">Gemma Kickboxer</a></td>
+</tr>
+<tr>
+<td><a href="lama-assetata/">Lama assetata</a></td>
+<td>Arma</td>
+<td>Spada lunga: danni +1/2/3% per ogni sanguinamento sul mostro, al massimo 5</td>
+<td>max 3; solo Spada lunga</td>
+<td><a href="../oggetti/gemma-lama-assetata-i/">Gemma Lama assetata</a></td>
 </tr>
 <tr>
 <td><a href="lampo/">Lampo</a></td>
@@ -2442,6 +2675,20 @@
 <td><a href="../oggetti/gemma-metabolismo-i/">Gemma Metabolismo</a></td>
 </tr>
 <tr>
+<td><a href="mirino/">Mirino</a></td>
+<td>Arma</td>
+<td>Balestra pesante: il colpo potenziato va da ×1,12/1,18/1,25 a ×1,5 (normale da ×1,1); esce anche più spesso: +5 / 10 / 15%</td>
+<td>max 3; solo Balestra pesante</td>
+<td><a href="../oggetti/gemma-mirino-i/">Gemma Mirino</a></td>
+</tr>
+<tr>
+<td><a href="munizioni-miste/">Munizioni miste</a></td>
+<td>Arma</td>
+<td>Balestra leggera: +0,06/0,08/0,1 al moltiplicatore per ogni stato sul mostro (normale 0,05)</td>
+<td>max 3; solo Balestra leggera</td>
+<td><a href="../oggetti/gemma-munizioni-miste-i/">Gemma Munizioni miste</a></td>
+</tr>
+<tr>
 <td><a href="mutazione/">Mutazione</a></td>
 <td>Arma</td>
 <td>+0,1/0,2 ai colpi dell'arma trasformata (ascia della Lama caricata, spada della Spadascia) e +0,1 / +0,15 al colpo che la trasforma</td>
@@ -2454,6 +2701,20 @@
 <td>chance di critico +10/15/25/30/40</td>
 <td>max 5</td>
 <td><a href="../oggetti/gemma-occhio-critico-i/">Gemma Occhio critico</a></td>
+</tr>
+<tr>
+<td><a href="olio-concentrato/">Olio concentrato</a></td>
+<td>Arma</td>
+<td>Spada e scudo: danni +3/5/8% se lo stato dell'olio è già sul mostro</td>
+<td>max 3; solo Spada e scudo</td>
+<td><a href="../oggetti/gemma-olio-concentrato-i/">Gemma Olio concentrato</a></td>
+</tr>
+<tr>
+<td><a href="opera/">Opera</a></td>
+<td>Combinata</td>
+<td>dà livelli di Ultima danza, Apertura</td>
+<td>max 3</td>
+<td><a href="../oggetti/gemma-opera-i/">Gemma Opera</a></td>
 </tr>
 <tr>
 <td><a href="opportunista/">Opportunista</a></td>
@@ -2491,11 +2752,39 @@
 <td><a href="../oggetti/gemma-peso-piuma-i/">Gemma Peso piuma</a></td>
 </tr>
 <tr>
+<td><a href="polvere-secca/">Polvere secca</a></td>
+<td>Arma</td>
+<td>Lancia-fucile: gli spari fanno il 33/36/40% del colpo (normale 30%)</td>
+<td>max 3; solo Lancia-fucile</td>
+<td><a href="../oggetti/gemma-polvere-secca-i/">Gemma Polvere secca</a></td>
+</tr>
+<tr>
+<td><a href="punta-d-acciaio/">Punta d'acciaio</a></td>
+<td>Arma</td>
+<td>Lancia: il 3° colpo ignora il 45/55/70% della difesa (normale 40%)</td>
+<td>max 3; solo Lancia</td>
+<td><a href="../oggetti/gemma-punta-d-acciaio-i/">Gemma Punta d'acciaio</a></td>
+</tr>
+<tr>
 <td><a href="punto-debole/">Punto debole</a></td>
 <td>Critico</td>
 <td>chance di critico +25/30/40; se il mostro ha una parte recisa o la testa rotta +35/40/50</td>
 <td>max 3</td>
 <td><a href="../oggetti/gemma-punto-debole-i/">Gemma Punto debole</a></td>
+</tr>
+<tr>
+<td><a href="raccolta-rapida/">Raccolta rapida</a></td>
+<td>Arma</td>
+<td>Falcione insetto: i 3 colpi che raccolgono gli estratti fanno +5/10/20%</td>
+<td>max 3; solo Falcione insetto</td>
+<td><a href="../oggetti/gemma-raccolta-rapida-i/">Gemma Raccolta rapida</a></td>
+</tr>
+<tr>
+<td><a href="raffica-lunga/">Raffica lunga</a></td>
+<td>Arma</td>
+<td>Lancia-fucile: 20/35/50% di un 4° sparo nella raffica</td>
+<td>max 3; solo Lancia-fucile</td>
+<td><a href="../oggetti/gemma-raffica-lunga-i/">Gemma Raffica lunga</a></td>
 </tr>
 <tr>
 <td><a href="re-del-kickboxing/">Re del Kickboxing</a></td>
@@ -2540,11 +2829,39 @@
 <td><a href="../oggetti/gemma-ripresa-i/">Gemma Ripresa</a></td>
 </tr>
 <tr>
+<td><a href="ritmo/">Ritmo</a></td>
+<td>Arma</td>
+<td>Arco: dopo un critico, il colpo successivo fa +3/5/8%</td>
+<td>max 3; solo Arco</td>
+<td><a href="../oggetti/gemma-ritmo-i/">Gemma Ritmo</a></td>
+</tr>
+<tr>
+<td><a href="rivalsa/">Rivalsa</a></td>
+<td>Arma</td>
+<td>Lancia: dopo un colpo subito, l'attacco successivo fa +5/8/12%</td>
+<td>max 3; solo Lancia</td>
+<td><a href="../oggetti/gemma-rivalsa-i/">Gemma Rivalsa</a></td>
+</tr>
+<tr>
 <td><a href="roccaforte/">Roccaforte</a></td>
 <td>Combinata</td>
 <td>dà livelli di Guardia, Baluardo</td>
 <td>max 2</td>
 <td><a href="../oggetti/gemma-roccaforte-i/">Gemma Roccaforte</a></td>
+</tr>
+<tr>
+<td><a href="ryuki-instabile/">Ryuki instabile</a></td>
+<td>Arma</td>
+<td>Tonfa: l'esplosione del ryuki fa +30/35/45% (normale 25%)</td>
+<td>max 3; solo Tonfa</td>
+<td><a href="../oggetti/gemma-ryuki-instabile-i/">Gemma Ryuki instabile</a></td>
+</tr>
+<tr>
+<td><a href="sangue-freddo/">Sangue freddo</a></td>
+<td>Condizionale</td>
+<td>danni +4/7/10% sopra l'80% della propria vita</td>
+<td>max 3</td>
+<td><a href="../oggetti/gemma-sangue-freddo-i/">Gemma Sangue freddo</a></td>
 </tr>
 <tr>
 <td><a href="scherma/">Scherma</a></td>
@@ -2561,6 +2878,27 @@
 <td><a href="../oggetti/gemma-schivata-critica-i/">Gemma Schivata critica</a></td>
 </tr>
 <tr>
+<td><a href="senza-pieta/">Senza pietà</a></td>
+<td>Condizionale</td>
+<td>danni +5/8/12% al mostro in KO, paralizzato o addormentato</td>
+<td>max 3</td>
+<td><a href="../oggetti/gemma-senza-pieta-i/">Gemma Senza pietà</a></td>
+</tr>
+<tr>
+<td><a href="sfondamento/">Sfondamento</a></td>
+<td>Offensiva</td>
+<td>il 5/10/15% della difesa del mostro si aggiunge al danno finale; critico, combo e altre abilità non lo moltiplicano</td>
+<td>max 3</td>
+<td><a href="../oggetti/gemma-sfondamento-i/">Gemma Sfondamento</a></td>
+</tr>
+<tr>
+<td><a href="sincronia/">Sincronia</a></td>
+<td>Arma</td>
+<td>Falcione insetto: i tre estratti danno +13/16/20% (normale 10%)</td>
+<td>max 3; solo Falcione insetto</td>
+<td><a href="../oggetti/gemma-sincronia-i/">Gemma Sincronia</a></td>
+</tr>
+<tr>
 <td><a href="sopravvivenza/">Sopravvivenza</a></td>
 <td>Combinata</td>
 <td>dà livelli di Recupero, Tenacia</td>
@@ -2573,6 +2911,13 @@
 <td>dà livelli di Artiglieria, Balistica, Cartucciera</td>
 <td>max 3; solo Lancia-fucile, Balestra pesante, Arco</td>
 <td><a href="../oggetti/gemma-sovraccarico-i/">Gemma Sovraccarico</a></td>
+</tr>
+<tr>
+<td><a href="spaccacrani/">Spaccacrani</a></td>
+<td>Arma</td>
+<td>Martello: danni +5/8/12% al mostro con la testa rotta</td>
+<td>max 3; solo Martello</td>
+<td><a href="../oggetti/gemma-spaccacrani-i/">Gemma Spaccacrani</a></td>
 </tr>
 <tr>
 <td><a href="spaccamostri/">Spaccamostri</a></td>
@@ -2610,6 +2955,13 @@
 <td><a href="../oggetti/gemma-specialista-delle-parti-i/">Gemma Specialista delle parti</a></td>
 </tr>
 <tr>
+<td><a href="spirito-ardente/">Spirito ardente</a></td>
+<td>Arma</td>
+<td>Spada lunga: dal 4° colpo sul mostro in poi +23/26/30% di danno (normale 20%)</td>
+<td>max 3; solo Spada lunga</td>
+<td><a href="../oggetti/gemma-spirito-ardente-i/">Gemma Spirito ardente</a></td>
+</tr>
+<tr>
 <td><a href="spirito-di-gruppo/">Spirito di gruppo</a></td>
 <td>Condizionale</td>
 <td>danni ×1,03/1,05/1,1 se attacca il mostro anche un compagno del tuo Gruppo di Caccia</td>
@@ -2631,6 +2983,20 @@
 <td><a href="../oggetti/gemma-status-up-i/">Gemma Status up</a></td>
 </tr>
 <tr>
+<td><a href="supercarica-furiosa/">Supercarica furiosa</a></td>
+<td>Arma</td>
+<td>Spadone: +0,2/0,4/0,6 al moltiplicatore della supercarica</td>
+<td>max 3; solo Spadone</td>
+<td><a href="../oggetti/gemma-supercarica-furiosa-i/">Gemma Supercarica furiosa</a></td>
+</tr>
+<tr>
+<td><a href="taglio-doppio/">Taglio doppio</a></td>
+<td>Arma</td>
+<td>Spada e scudo: il 3° colpo ha il 15/25/35% di farne un secondo, che fa metà del danno</td>
+<td>max 3; solo Spada e scudo</td>
+<td><a href="../oggetti/gemma-taglio-doppio-i/">Gemma Taglio doppio</a></td>
+</tr>
+<tr>
 <td><a href="tenacia/">Tenacia</a></td>
 <td>Statistica</td>
 <td>una volta per caccia, un colpo letale lascia a 1 di vita</td>
@@ -2645,11 +3011,32 @@
 <td><a href="../oggetti/gemma-tutto-per-tutto-i/">Gemma Tutto per tutto</a></td>
 </tr>
 <tr>
+<td><a href="ultima-danza/">Ultima danza</a></td>
+<td>Condizionale</td>
+<td>danni +3/5/10% negli ultimi 3 punti di stamina</td>
+<td>max 3</td>
+<td><a href="../oggetti/gemma-ultima-danza-i/">Gemma Ultima danza</a></td>
+</tr>
+<tr>
+<td><a href="vendetta/">Vendetta</a></td>
+<td>Condizionale</td>
+<td>danni +2/4/6% per ogni compagno fuori combattimento, al massimo 5</td>
+<td>max 3</td>
+<td><a href="../oggetti/gemma-vendetta-i/">Gemma Vendetta</a></td>
+</tr>
+<tr>
 <td><a href="versatile/">Versatile</a></td>
 <td>Statistica</td>
 <td>cambiare tipo di arma non costa stamina in più</td>
 <td>max 1</td>
 <td><a href="../oggetti/gemma-versatile-i/">Gemma Versatile</a></td>
+</tr>
+<tr>
+<td><a href="veterano/">Veterano</a></td>
+<td>Offensiva</td>
+<td>danni +0,5/1% per ogni livello dell'arma (al livello 10 il massimo)</td>
+<td>max 2</td>
+<td><a href="../oggetti/gemma-veterano-i/">Gemma Veterano</a></td>
 </tr>
 <tr>
 <td><a href="vita-su/">Vita su</a></td>
@@ -3077,7 +3464,7 @@
     
       <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
-        <script src="../js/selettore.js?v=6ac492fd"></script>
+        <script src="../js/selettore.js?v=0bdcb090"></script>
       
     
   </body>
