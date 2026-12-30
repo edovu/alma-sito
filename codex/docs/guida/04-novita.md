@@ -32,6 +32,7 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 - **Vita dei mostri**: cicli 4-5 +5%, 6-7 +10%, 8-10 +15% (Raviente escluso)
 - **Missioni**: materiali **x1,5** (prima x2)
+- La **difficoltà** (Hardcore, Musou…) sta solo sotto il nome del mostro, non più davanti
 - **Fomentare** non dà più Maestro del KO
 - **Amicizia** conta al massimo **5 compagni**
 - Bracciali Qurupeco V: **Dominio 1** al posto di Fomentare 2

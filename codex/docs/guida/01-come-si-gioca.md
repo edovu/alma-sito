@@ -57,7 +57,7 @@ Esperienza, zenny e materiali arrivano a ognuno in un **messaggio privato**, con
 
 A volte esce anche il **ticket mostri** del suo grado (5%: per esempio il Ticket mostri 41-60 dai mostri 41-60) o un **ticket sfida** (**25%** da ogni mostro della caccia). Se qualcuno ha rotto una [parte del mostro](03-stati-e-danni.md#parti-del-mostro), ci sono materiali o esperienza e zenny in più. Dopo circa 45 secondi compare il mostro successivo.
 
-Ogni ciclo ha un **nome**: 1 Missioni del villaggio, 2 Gilda basso grado, 3 Missioni del Capovillaggio, 4 Gilda alto grado, 5 Gilda grado maestro, 6 Hardcore, 7 Apex, 8 Extreme, 9 Zenith, 10 Musou. Dal ciclo 6 il nome compare anche davanti al mostro (per esempio *Hardcore Rathian*).
+Ogni ciclo ha un **nome**: 1 Missioni del villaggio, 2 Gilda basso grado, 3 Missioni del Capovillaggio, 4 Gilda alto grado, 5 Gilda grado maestro, 6 Hardcore, 7 Apex, 8 Extreme, 9 Zenith, 10 Musou. Lo trovi scritto sotto il nome del mostro.
 
 Un colpo che farebbe meno dell'1% della vita del mostro fa comunque almeno lo **0,7%**.
 
