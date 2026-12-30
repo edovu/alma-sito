@@ -11,6 +11,7 @@ Materiale **raro** del [Rathian rosa](../mostri/068-rathian-rosa.md), il mostro 
 ## A cosa serve
 
 - **Armature:** [Set Rathian rosa](../armature/set-rathian-rosa.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Danza continua II](gemma-danza-continua-ii.md) ×20
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

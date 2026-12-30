@@ -1,6 +1,6 @@
 # Abilità
 
-Ci sono **126 abilità**. Si ottengono con i pezzi di armatura, le gemme e i talismani: i punti si sommano fino al livello massimo. I valori separati da / sono quelli dei livelli 1, 2, 3…; apri un'abilità per i dettagli e per sapere dove trovarla.
+Ci sono **169 abilità**. Si ottengono con i pezzi di armatura, le gemme e i talismani: i punti si sommano fino al livello massimo. I valori separati da / sono quelli dei livelli 1, 2, 3…; apri un'abilità per i dettagli e per sapere dove trovarla.
 
 | Termine | Significato |
 |---|---|
@@ -14,9 +14,15 @@ Ci sono **126 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tal
 |---|---|---|---|---|
 | [Adrenalina](adrenalina.md) | Condizionale | sotto il 50% della propria vita: danni +15/20/35% | max 3 | [Gemma Adrenalina](../oggetti/gemma-adrenalina-i.md) |
 | [Allenato](allenato.md) | Combinata | dà livelli di Concentrazione, Carica su | max 2; solo Spadone, Martello, Doppie lame | [Gemma Allenato](../oggetti/gemma-allenato-i.md) |
-| [Amicizia](amicizia.md) | Condizionale | tutte le armi: danno ×(1,05 + 0,02/0,03/0,05 per ogni altro giocatore che ha già colpito il mostro) | max 3 | [Gemma Amicizia](../oggetti/gemma-amicizia-i.md) |
+| [Amicizia](amicizia.md) | Condizionale | tutte le armi: danno ×(1,05 + 0,02/0,03/0,05 per ogni altro giocatore che ha già colpito il mostro, al massimo 5) | max 3 | [Gemma Amicizia](../oggetti/gemma-amicizia-i.md) |
 | [Anormalità](anormalita.md) | Combinata | dà livelli di Status up, Medicina, Ricerca dello status | max 3 | [Gemma Anormalità](../oggetti/gemma-anormalita-i.md) |
+| [Apertura](apertura.md) | Condizionale | danni +3/5/10% nei primi 3 attacchi sul mostro; se cade insieme a Ultima danza vale solo la più alta | max 3 | [Gemma Apertura](../oggetti/gemma-apertura-i.md) |
+| [Armonia](armonia.md) | Arma | Corno da caccia: il secondo recital fa +12/15/20% per ogni nota diversa (normale 10%) | max 3; solo Corno da caccia | [Gemma Armonia](../oggetti/gemma-armonia-i.md) |
 | [Artiglieria](artiglieria.md) | Arma | Balestra pesante: danni ×1,05/1,1/1,2; Lancia-fucile: danno base degli spari ×1,1 / ×1,2 / ×1,4 (livelli 1 / 2 / 3) | max 3; solo Lancia-fucile, Balestra pesante | [Gemma Artiglieria](../oggetti/gemma-artiglieria-i.md) |
+| [Ascia stabile](ascia-stabile.md) | Arma | Lama caricata: la scarica ha il 15/25/40% di trasformare l'arma in ascia anche senza critico | max 3; solo Lama caricata | [Gemma Ascia stabile](../oggetti/gemma-ascia-stabile-i.md) |
+| [Assalto](assalto.md) | Arma | Tonfa: danni +5/10/15% al mostro con una parte recisa e la testa rotta insieme | max 3; solo Tonfa | [Gemma Assalto](../oggetti/gemma-assalto-i.md) |
+| [Assetto stabile](assetto-stabile.md) | Arma | Balestra pesante: moltiplicatore critico +0,05/0,1/0,2 | max 3; solo Balestra pesante | [Gemma Assetto stabile](../oggetti/gemma-assetto-stabile-i.md) |
+| [Assolo](assolo.md) | Arma | Corno da caccia: +0,2/0,4/0,6 al moltiplicatore dei recital | max 3; solo Corno da caccia | [Gemma Assolo](../oggetti/gemma-assolo-i.md) |
 | [Attacco fatica](attacco-fatica.md) | Statistica | quando un attacco sceglie a caso lo status (armi Status, olio della Spada e scudo, fiala della Spadascia), la fatica ha peso 1,5 invece di 1, se l'arma può darlo | max 1; solo armi Status, Spada e scudo, Spadascia | [Gemma Attacco fatica](../oggetti/gemma-attacco-fatica.md) |
 | [Attacco forte](attacco-forte.md) | Offensiva | attacco = (attacco base + 25 per ogni 100 livelli completi) × 1,25/1,3/1,35 (+0,01 per ogni livello di Attacco su); sostituisce Attacco su | max 3 | [Gemma Attacco forte](../oggetti/gemma-attacco-forte-i.md) |
 | [Attacco furtivo](attacco-furtivo.md) | Condizionale | danni ×1,15/1,3 sul primo colpo di ogni giocatore sul mostro, se il mostro ha più dell'80% della vita | max 2 | [Gemma Attacco furtivo](../oggetti/gemma-attacco-furtivo-i.md) |
@@ -32,33 +38,48 @@ Ci sono **126 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tal
 | [Bombarolo](bombarolo.md) | Condizionale | le Bombe botte fanno il 50/100% di danno in più | max 2 | [Gemma Bombarolo](../oggetti/gemma-bombarolo-i.md) |
 | [Bonus critico](bonus-critico.md) | Critico | moltiplicatore critico +0,1/0,15/0,2 | max 3 | [Gemma Bonus critico](../oggetti/gemma-bonus-critico-i.md) |
 | [Cacciatore notturno](cacciatore-notturno.md) | Condizionale | danni ×1,05/1,1 dalle 23 alle 7 | max 2 | [Gemma Cacciatore notturno](../oggetti/gemma-cacciatore-notturno-i.md) |
+| [Cambio fluido](cambio-fluido.md) | Arma | Spadascia: la trasformazione fa +25/30/35% (normale 20%) | max 3; solo Spadascia | [Gemma Cambio fluido](../oggetti/gemma-cambio-fluido-i.md) |
+| [Carica rapida](carica-rapida.md) | Arma | Spadone: 10/20/30% di partire dalla carica 2 | max 3; solo Spadone | [Gemma Carica rapida](../oggetti/gemma-carica-rapida-i.md) |
 | [Carica su](carica-su.md) | Arma | Spadone e Martello: cariche e colpi ×1,2; Lama caricata e Spadascia: trasformazione ×1,2 | max 1; solo Spadone, Martello, Lama caricata, Spadascia | [Gemma Carica su](../oggetti/gemma-carica-su-i.md) |
 | [Cartucciera](cartucciera.md) | Arma | Lama caricata: scarica +0,25·1/2; Lancia-fucile: probabilità di sparo +10·1/2%; Balestra leggera: probabilità del proiettile +10·1/2%; Balestra pesante e Arco: danni +10%·1/2 | max 2; solo Lama caricata, Lancia-fucile, Balestra pesante, Balestra leggera, Arco | [Gemma Cartucciera](../oggetti/gemma-cartucciera-i.md) |
 | [Colpo disarmato](colpo-disarmato.md) | Offensiva | senza arma: danno ×1,5/2/2,5, +0,5 ogni 100 livelli | max 3; solo disarmato | [Gemma Colpo disarmato](../oggetti/gemma-colpo-disarmato-i.md) |
 | [Colpo doppio](colpo-doppio.md) | Statistica | 3/5/10% di probabilità di un secondo colpo che fa il 15% del danno inflitto al mostro, senza consumare altra stamina | max 3 | [Gemma Colpo doppio](../oggetti/gemma-colpo-doppio-i.md) |
 | [Colpo fortunato](colpo-fortunato.md) | Critico | il tiro del critico è Lucky | max 1 | [Gemma Colpo fortunato](../oggetti/gemma-colpo-fortunato-i.md) |
+| [Colpo grezzo](colpo-grezzo.md) | Offensiva | i colpi non critici fanno +6/10/15% di danno | max 3 | [Gemma Colpo grezzo](../oggetti/gemma-colpo-grezzo-i.md) |
 | [Compensazione](compensazione.md) | Condizionale | danno base (attacco × arma, prima della difesa del mostro) ×1,8; i critici non fanno danni in più | max 1 | [Gemma Compensazione](../oggetti/gemma-compensazione-i.md) |
 | [Concentrazione](concentrazione.md) | Arma | Spadone e Martello: danni +5/15%; Duals: probabilità di concatenare un colpo +10/+20% | max 2; solo Spadone, Martello, Doppie lame | [Gemma Concentrazione](../oggetti/gemma-concentrazione-i.md) |
 | [Conversione critica](conversione-critica.md) | Critico | i critici restano normali (con gli effetti del critico delle armi); ogni punto di affinità oltre il 100% dà +0,25% di danno base: ×(1 + (affinità − 100) × 0,25 / 100), es. 120% → ×1,05; sotto il 100% non fa nulla | max 1 | [Gemma Conversione critica](../oggetti/gemma-conversione-critica-i.md) |
+| [Danza continua](danza-continua.md) | Arma | Doppie lame: dopo un secondo colpo, 5/10/15% di farne un altro | max 3; solo Doppie lame | [Gemma Danza continua](../oggetti/gemma-danza-continua-i.md) |
 | [Dea bendata](dea-bendata.md) | Combinata | dà livelli di Colpo fortunato, Benedizione | max 1 | [Gemma Dea bendata](../oggetti/gemma-dea-bendata.md) |
 | [Difesa su](difesa-su.md) | Statistica | difesa +3/5/8/12/15% | max 5 | [Gemma Difesa su](../oggetti/gemma-difesa-su-i.md) |
 | [Dinamitardo](dinamitardo.md) | Combinata | dà livelli di Bombarolo, Esperto di micce | max 3 | [Gemma Dinamitardo](../oggetti/gemma-dinamitardo-i.md) |
+| [Dominio](dominio.md) | Combinata | dà livelli di Maestro del Ko, Senza pietà | max 2; solo Martello, Corno da caccia | [Gemma Bracciali Qurupeco](../oggetti/gemma-bracciali-qurupeco.md) |
+| [Doppio caricatore](doppio-caricatore.md) | Arma | Balestra leggera: quando un colpo applica uno stato, 15/25/35% di applicarne un altro diverso | max 3; solo Balestra leggera | [Gemma Doppio caricatore](../oggetti/gemma-doppio-caricatore-i.md) |
 | [Economo](economo.md) | Raccolta | 10/20/30% di non consumare il consumabile usato | max 3 | [Gemma Economo](../oggetti/gemma-economo-i.md) |
 | [Esperto di micce](esperto-di-micce.md) | Status | danno dell'esplosione +3/5/10% | max 3 | [Gemma Esperto di micce](../oggetti/gemma-esperto-di-micce-i.md) |
 | [Evasione](evasione.md) | Statistica | 3/8/15% di probabilità di non perdere vita durante un attacco | max 3 | [Gemma Evasione](../oggetti/gemma-evasione-i.md) |
 | [Evasione assoluta](evasione-assoluta.md) | Combinata | dà livelli di Evasione, Evasione potente, Schivata critica | max 3 | [Gemma Evasione assoluta](../oggetti/gemma-evasione-assoluta-i.md) |
 | [Evasione potente](evasione-potente.md) | Condizionale | dopo una schivata (Evasione o Arco), l'attacco successivo fa +0,05/0,1 di danno | max 2 | [Gemma Evasione potente](../oggetti/gemma-evasione-potente-i.md) |
 | [Ferite aperte](ferite-aperte.md) | Combinata | dà livelli di Spaccamostri, Specialista delle parti | max 2 | [Gemma Ferite aperte](../oggetti/gemma-ferite-aperte-i.md) |
-| [Fomentare](fomentare.md) | Combinata | dà livelli di Maestro d'orchestra, Incoraggiare, Maestro del Ko | max 2; solo Corno da caccia, Martello | [Gemma Fomentare](../oggetti/gemma-fomentare-i.md) |
+| [Ferro e Piuma](ferro-e-piuma.md) | Combinata | dà livelli di Adrenalina, Sangue freddo | max 3 | [Gemma Ferro e Piuma](../oggetti/gemma-ferro-e-piuma-i.md) |
+| [Fiala concentrata](fiala-concentrata.md) | Arma | Spadascia: i colpi in modalità spada fanno +3/5/8% se lo stato della fiala è sul mostro | max 3; solo Spadascia | [Gemma Fiala concentrata](../oggetti/gemma-fiala-concentrata-i.md) |
+| [Fiale sature](fiale-sature.md) | Arma | Lama caricata: +0,15/0,3/0,45 al moltiplicatore della scarica | max 3; solo Lama caricata | [Gemma Fiale sature](../oggetti/gemma-fiale-sature-i.md) |
+| [Fomentare](fomentare.md) | Combinata | dà livelli di Maestro d'orchestra, Incoraggiare | max 2; solo Corno da caccia | [Gemma Fomentare](../oggetti/gemma-fomentare-i.md) |
 | [Fortezza](fortezza.md) | Combinata | dà livelli di Vita su, Difesa su | max 3 | [Gemma Fortezza](../oggetti/gemma-fortezza-i.md) |
+| [Forza bruta](forza-bruta.md) | Arma | Martello: +0,1/0,15/0,2% di danno per ogni punto di affinità, fino a 100 punti; spegne Conversione critica | max 3; solo Martello | [Gemma Forza bruta](../oggetti/gemma-forza-bruta-i.md) |
+| [Fratellanza](fratellanza.md) | Combinata | dà livelli di Amicizia, Vendetta | max 3 | [Gemma Fratellanza](../oggetti/gemma-fratellanza-i.md) |
+| [Freccia pesante](freccia-pesante.md) | Arma | Arco: +0,1/0,2/0,3 al moltiplicatore del 3° colpo | max 3; solo Arco | [Gemma Freccia pesante](../oggetti/gemma-freccia-pesante-i.md) |
+| [Frenesia](frenesia.md) | Arma | Doppie lame: il secondo colpo fa il 25/30/35% del primo (normale 20%) | max 3; solo Doppie lame | [Gemma Frenesia](../oggetti/gemma-frenesia-i.md) |
 | [Furia](furia.md) | Combinata | dà livelli di Attacco su, Opportunista, Incessante | max 3 | [Gemma Furia](../oggetti/gemma-furia-i.md) |
 | [Giocoliere](giocoliere.md) | Condizionale | danni ×1,4/1,6 se cambi tipo di arma rispetto all'attacco precedente (il cambio d'arma costa sempre 1 stamina in più) | max 2 (3 con [Essenza dell'Alatreon](essenza-dell-alatreon.md)) | [Gemma Giocoliere](../oggetti/gemma-giocoliere-i.md) |
+| [Gran finale](gran-finale.md) | Offensiva | ogni terzo colpo della combo: +0,1/0,2/0,3 al moltiplicatore | max 3 | [Gemma Gran finale](../oggetti/gemma-gran-finale-i.md) |
 | [Guardia](guardia.md) | Statistica | contrattacco del mostro subito −3/5/10/12/15% | max 3 (5 con [Essenza del Tigrex](essenza-del-tigrex.md)) | [Gemma Guardia](../oggetti/gemma-guardia-i.md) |
 | [Incessante](incessante.md) | Condizionale | ciclo di 3 colpi che riparte sempre: danni +5/10/15% dal 1° al 3° colpo, uguale a ogni livello; affinità fissa +10/15/20 su ogni attacco | max 3 (5 con [Essenza dello Zinogre](essenza-dello-zinogre.md)) | [Gemma Incessante](../oggetti/gemma-incessante-i.md) |
 | [Incoraggiare](incoraggiare.md) | Arma | danni ×1,25/1,5 sul colpo del Corno che attiva una melodia | max 2; solo Corno da caccia | [Gemma Incoraggiare](../oggetti/gemma-incoraggiare-i.md) |
 | [Indebolito](indebolito.md) | Condizionale | danni ×1,1/1,15 se il mostro ha un debuff della difesa (Fatica o Ryuki), anche quando il colpo passa la difesa (Lancia, armi Tuono / Antico) | max 2 | [Gemma Indebolito](../oggetti/gemma-indebolito-i.md) |
 | [Instancabile](instancabile.md) | Statistica | 3/5/8/10/15% di probabilità di non consumare stamina durante un attacco | max 5 | [Gemma Instancabile](../oggetti/gemma-instancabile-i.md) |
 | [Kickboxer](kickboxer.md) | Combinata | dà livelli di Attacco su, Colpo disarmato, Incessante | max 2; solo disarmato | [Gemma Kickboxer](../oggetti/gemma-kickboxer-i.md) |
+| [Lama assetata](lama-assetata.md) | Arma | Spada lunga: danni +1/2/3% per ogni sanguinamento sul mostro, al massimo 5 | max 3; solo Spada lunga | [Gemma Lama assetata](../oggetti/gemma-lama-assetata-i.md) |
 | [Lampo](lampo.md) | Combinata | dà livelli di Bonus critico, Occhio critico | max 2 | [Gemma Lampo](../oggetti/gemma-lampo-i.md) |
 | [Lupo solitario](lupo-solitario.md) | Condizionale | attacco ×1,1/1,15/1,2/1,4/1,5 se si attacca per primi | max 3 (5 con [Essenza del Valstrax](essenza-del-valstrax.md)) | [Gemma Lupo solitario](../oggetti/gemma-lupo-solitario-i.md) |
 | [Maestria](maestria.md) | Arma | +0,05/0,1/0,2 al moltiplicatore di ogni colpo della combo | max 3 | [Gemma Maestria](../oggetti/gemma-maestria-i.md) |
@@ -67,36 +88,58 @@ Ci sono **126 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tal
 | [Maledizione](maledizione.md) | Negativa | il tiro del critico è Unlucky | max 1 | — |
 | [Medicina](medicina.md) | Status | danni ×1,04/1,08/1,15 nel colpo in cui infliggi uno status | max 3 | [Gemma Medicina](../oggetti/gemma-medicina-i.md) |
 | [Metabolismo](metabolismo.md) | Statistica | semi, pillole e coti durano 1/2/3 attacchi in più | max 3 | [Gemma Metabolismo](../oggetti/gemma-metabolismo-i.md) |
+| [Mirino](mirino.md) | Arma | Balestra pesante: il colpo potenziato va da ×1,12/1,18/1,25 a ×1,5 (normale da ×1,1); esce anche più spesso: +5 / 10 / 15% | max 3; solo Balestra pesante | [Gemma Mirino](../oggetti/gemma-mirino-i.md) |
+| [Munizioni miste](munizioni-miste.md) | Arma | Balestra leggera: +0,06/0,08/0,1 al moltiplicatore per ogni stato sul mostro (normale 0,05) | max 3; solo Balestra leggera | [Gemma Munizioni miste](../oggetti/gemma-munizioni-miste-i.md) |
 | [Mutazione](mutazione.md) | Arma | +0,1/0,2 ai colpi dell'arma trasformata (ascia della Lama caricata, spada della Spadascia) e +0,1 / +0,15 al colpo che la trasforma | max 2; solo Lama caricata, Spadascia | [Gemma Mutazione](../oggetti/gemma-mutazione-i.md) |
 | [Occhio critico](occhio-critico.md) | Critico | chance di critico +10/15/25/30/40 | max 5 | [Gemma Occhio critico](../oggetti/gemma-occhio-critico-i.md) |
+| [Olio concentrato](olio-concentrato.md) | Arma | Spada e scudo: danni +3/5/8% se lo stato dell'olio è già sul mostro | max 3; solo Spada e scudo | [Gemma Olio concentrato](../oggetti/gemma-olio-concentrato-i.md) |
+| [Opera](opera.md) | Combinata | dà livelli di Ultima danza, Apertura | max 3 | [Gemma Opera](../oggetti/gemma-opera-i.md) |
 | [Opportunista](opportunista.md) | Condizionale | con il mostro al 25% della vita o meno: affinità +5/10/15/20/25 | max 5 | [Gemma Opportunista](../oggetti/gemma-opportunista-i.md) |
 | [Oscurità](oscurita.md) | Combinata | dà livelli di Attacco perforante, Indebolito, Attacco furtivo | max 2 | [Gemma Oscurità](../oggetti/gemma-oscurita-i.md) |
 | [Pacifico](pacifico.md) | Negativa | affinità −20/35/50 (se diventa negativa: colpo debole ×0,8, con probabilità pari all'affinità senza segno) | max 3 | — |
 | [Pazienza](pazienza.md) | Condizionale | negli ultimi 10 minuti della caccia l'attacco sale da ×1 a ×2 | max 1 | [Gemma Pazienza](../oggetti/gemma-pazienza-i.md) |
 | [Peso piuma](peso-piuma.md) | Condizionale | attacco ×(1 + 0,2 per ogni pezzo di armatura mancante) | max 1 | [Gemma Peso piuma](../oggetti/gemma-peso-piuma-i.md) |
+| [Polvere secca](polvere-secca.md) | Arma | Lancia-fucile: gli spari fanno il 33/36/40% del colpo (normale 30%) | max 3; solo Lancia-fucile | [Gemma Polvere secca](../oggetti/gemma-polvere-secca-i.md) |
+| [Punta d'acciaio](punta-d-acciaio.md) | Arma | Lancia: il 3° colpo ignora il 45/55/70% della difesa (normale 40%) | max 3; solo Lancia | [Gemma Punta d'acciaio](../oggetti/gemma-punta-d-acciaio-i.md) |
 | [Punto debole](punto-debole.md) | Critico | chance di critico +25/30/40; se il mostro ha una parte recisa o la testa rotta +35/40/50 | max 3 | [Gemma Punto debole](../oggetti/gemma-punto-debole-i.md) |
+| [Raccolta rapida](raccolta-rapida.md) | Arma | Falcione insetto: i 3 colpi che raccolgono gli estratti fanno +5/10/20% | max 3; solo Falcione insetto | [Gemma Raccolta rapida](../oggetti/gemma-raccolta-rapida-i.md) |
+| [Raffica lunga](raffica-lunga.md) | Arma | Lancia-fucile: 20/35/50% di un 4° sparo nella raffica | max 3; solo Lancia-fucile | [Gemma Raffica lunga](../oggetti/gemma-raffica-lunga-i.md) |
 | [Re del Kickboxing](re-del-kickboxing.md) | Combinata | dà livelli di Lampo, Furia, Attacco forte, Kickboxer | max 1; solo disarmato | [Gemma Re del Kickboxing](../oggetti/gemma-re-del-kickboxing-i.md) |
 | [Recupero](recupero.md) | Statistica | dopo ogni attacco, prima del contrattacco, cura 1/2/3/4/5% del danno inflitto (non oltre la vita massima); con l'Essenza del Kirin anche la squadra | max 3 (5 con [Essenza del Deviljho](essenza-del-deviljho.md)) | [Gemma Recupero](../oggetti/gemma-recupero-i.md) |
 | [Ricerca dello status](ricerca-dello-status.md) | Status | danni ×1,15 se il mostro ha già uno status che anche la tua arma equipaggiata può applicare | max 1 | [Gemma Ricerca dello status](../oggetti/gemma-ricerca-dello-status-i.md) |
 | [Ricercatore](ricercatore.md) | Raccolta | la Ricerca dà +5/10/20% di esperienza e materiali, se il mostro è almeno 100 livelli sopra di te | max 3 | [Gemma Ricercatore](../oggetti/gemma-ricercatore-i.md) |
 | [Rifornimento](rifornimento.md) | Statistica | dopo una schivata (Evasione o Arco) recuperi 1 stamina (al massimo 3 recuperi per mostro, insieme a Ripresa e nota gialla) | max 1 | [Gemma Rifornimento](../oggetti/gemma-rifornimento-i.md) |
 | [Ripresa](ripresa.md) | Statistica | 5/10% di probabilità di recuperare 1 punto di stamina a ogni colpo (massimo 6) | max 2 | [Gemma Ripresa](../oggetti/gemma-ripresa-i.md) |
+| [Ritmo](ritmo.md) | Arma | Arco: dopo un critico, il colpo successivo fa +3/5/8% | max 3; solo Arco | [Gemma Ritmo](../oggetti/gemma-ritmo-i.md) |
+| [Rivalsa](rivalsa.md) | Arma | Lancia: dopo un colpo subito, l'attacco successivo fa +5/8/12% | max 3; solo Lancia | [Gemma Rivalsa](../oggetti/gemma-rivalsa-i.md) |
 | [Roccaforte](roccaforte.md) | Combinata | dà livelli di Guardia, Baluardo | max 2 | [Gemma Roccaforte](../oggetti/gemma-roccaforte-i.md) |
+| [Ryuki instabile](ryuki-instabile.md) | Arma | Tonfa: l'esplosione del ryuki fa +30/35/45% (normale 25%) | max 3; solo Tonfa | [Gemma Ryuki instabile](../oggetti/gemma-ryuki-instabile-i.md) |
+| [Sangue freddo](sangue-freddo.md) | Condizionale | danni +4/7/10% sopra l'80% della propria vita | max 3 | [Gemma Sangue freddo](../oggetti/gemma-sangue-freddo-i.md) |
 | [Scherma](scherma.md) | Offensiva | danno finale +5/7/12% (dopo la difesa) | max 3 | [Gemma Scherma](../oggetti/gemma-scherma-i.md) |
 | [Schivata critica](schivata-critica.md) | Condizionale | dopo una schivata (Evasione o Arco), l'attacco successivo ha affinità +5/10/20 e moltiplicatore critico +0,05 | max 3 | [Gemma Schivata critica](../oggetti/gemma-schivata-critica-i.md) |
+| [Senza pietà](senza-pieta.md) | Condizionale | danni +5/8/12% al mostro in KO, paralizzato o addormentato | max 3 | [Gemma Senza pietà](../oggetti/gemma-senza-pieta-i.md) |
+| [Sfondamento](sfondamento.md) | Offensiva | il 5/10/15% della difesa del mostro si aggiunge al danno finale; critico, combo e altre abilità non lo moltiplicano | max 3 | [Gemma Sfondamento](../oggetti/gemma-sfondamento-i.md) |
+| [Sincronia](sincronia.md) | Arma | Falcione insetto: i tre estratti danno +13/16/20% (normale 10%) | max 3; solo Falcione insetto | [Gemma Sincronia](../oggetti/gemma-sincronia-i.md) |
 | [Sopravvivenza](sopravvivenza.md) | Combinata | dà livelli di Recupero, Tenacia | max 2 | [Gemma Sopravvivenza](../oggetti/gemma-sopravvivenza-i.md) |
 | [Sovraccarico](sovraccarico.md) | Combinata | dà livelli di Artiglieria, Balistica, Cartucciera | max 3; solo Lancia-fucile, Balestra pesante, Arco | [Gemma Sovraccarico](../oggetti/gemma-sovraccarico-i.md) |
+| [Spaccacrani](spaccacrani.md) | Arma | Martello: danni +5/8/12% al mostro con la testa rotta | max 3; solo Martello | [Gemma Spaccacrani](../oggetti/gemma-spaccacrani-i.md) |
 | [Spaccamostri](spaccamostri.md) | Statistica | +10/15/25% alla probabilità di recidere una parte o rompere la testa | max 3 | [Gemma Spaccamostri](../oggetti/gemma-spaccamostri-i.md) |
 | [Spartito d'affinità](spartito-d-affinita.md) | Arma | la nota blu (affinità) esce più spesso: pesa 3 contro 1 (50% invece del 25%; con due spartiti le due note 37,5% e le altre 12,5%) | max 1; solo Corno da caccia | [Gemma Spartito d'affinità](../oggetti/gemma-spartito-d-affinita.md) |
 | [Spartito d'attacco](spartito-d-attacco.md) | Arma | la nota rossa (attacco) esce più spesso: pesa 3 contro 1 (50% invece del 25%; con due spartiti le due note 37,5% e le altre 12,5%) | max 1; solo Corno da caccia | [Gemma Spartito d'attacco](../oggetti/gemma-spartito-d-attacco.md) |
 | [Spartito della stamina](spartito-della-stamina.md) | Arma | la nota gialla (recupero stamina) esce più spesso: pesa 3 contro 1 (50% invece del 25%; con due spartiti le due note 37,5% e le altre 12,5%) | max 1; solo Corno da caccia | [Gemma Spartito della stamina](../oggetti/gemma-spartito-della-stamina.md) |
 | [Specialista delle parti](specialista-delle-parti.md) | Condizionale | danni ×1,05/1,1 se il mostro ha una parte recisa o la testa rotta | max 2 | [Gemma Specialista delle parti](../oggetti/gemma-specialista-delle-parti-i.md) |
+| [Spirito ardente](spirito-ardente.md) | Arma | Spada lunga: dal 4° colpo sul mostro in poi +23/26/30% di danno (normale 20%) | max 3; solo Spada lunga | [Gemma Spirito ardente](../oggetti/gemma-spirito-ardente-i.md) |
 | [Spirito di gruppo](spirito-di-gruppo.md) | Condizionale | danni ×1,03/1,05/1,1 se attacca il mostro anche un compagno del tuo Gruppo di Caccia | max 3 | [Gemma Spirito di gruppo](../oggetti/gemma-spirito-di-gruppo-i.md) |
 | [Stamina su](stamina-su.md) | Statistica | stamina massima +1/2/3/4/6, ma il danno di ogni attacco scende di 0,05 per livello (×0,95 al livello 1, ×0,85 al 3, ×0,75 al 5) | max 3 (5 con [Essenza del Lagiacrus](essenza-del-lagiacrus.md)) | [Gemma Stamina su](../oggetti/gemma-stamina-su-i.md) |
 | [Status up](status-up.md) | Status | veleno e sanguinamento ×1,25/1,5/1,8/2,1/2,4; per riapplicare uno status serve 1 colpo in meno; paralisi e fatica durano 1 attacco in più (2 dal livello 4) | max 3 (5 con [Essenza del Seregios](essenza-del-seregios.md)) | [Gemma Status up](../oggetti/gemma-status-up-i.md) |
+| [Supercarica furiosa](supercarica-furiosa.md) | Arma | Spadone: +0,2/0,4/0,6 al moltiplicatore della supercarica | max 3; solo Spadone | [Gemma Supercarica furiosa](../oggetti/gemma-supercarica-furiosa-i.md) |
+| [Taglio doppio](taglio-doppio.md) | Arma | Spada e scudo: il 3° colpo ha il 15/25/35% di farne un secondo, che fa metà del danno | max 3; solo Spada e scudo | [Gemma Taglio doppio](../oggetti/gemma-taglio-doppio-i.md) |
 | [Tenacia](tenacia.md) | Statistica | una volta per caccia, un colpo letale lascia a 1 di vita | max 1 | [Gemma Tenacia](../oggetti/gemma-tenacia-i.md) |
 | [Tutto per tutto](tutto-per-tutto.md) | Offensiva | consuma tutta la stamina per un solo colpo: danno × (0,4/0,5/0,7 × stamina consumata), senza minimo. Valgono tutti i bonus delle abilità, solo sul primo colpo dell'arma; può essere critico. Non si attivano Colpo doppio né Instancabile. Veleno e sanguinamento non si moltiplicano. Con l'Essenza del Teostra sullo stesso colpo i bonus si sommano: ×(1 + (Teostra − 1) + (Tutto per tutto − 1)) | max 3 | [Gemma Tutto per tutto](../oggetti/gemma-tutto-per-tutto-i.md) |
+| [Ultima danza](ultima-danza.md) | Condizionale | danni +3/5/10% negli ultimi 3 punti di stamina | max 3 | [Gemma Ultima danza](../oggetti/gemma-ultima-danza-i.md) |
+| [Vendetta](vendetta.md) | Condizionale | danni +2/4/6% per ogni compagno fuori combattimento, al massimo 5 | max 3 | [Gemma Vendetta](../oggetti/gemma-vendetta-i.md) |
 | [Versatile](versatile.md) | Statistica | cambiare tipo di arma non costa stamina in più | max 1 | [Gemma Versatile](../oggetti/gemma-versatile-i.md) |
+| [Veterano](veterano.md) | Offensiva | danni +0,5/1% per ogni livello dell'arma (al livello 10 il massimo) | max 2 | [Gemma Veterano](../oggetti/gemma-veterano-i.md) |
 | [Vita su](vita-su.md) | Statistica | vita massima +5/15/25% | max 3 | [Gemma Vita su](../oggetti/gemma-vita-su-i.md) |
 
 ## Essenze

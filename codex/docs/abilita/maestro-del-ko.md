@@ -39,7 +39,7 @@ Martello: probabilità di KO +15% a ogni colpo; Corno: il recital manda il mostr
 
 | Combinata | Livelli dati |
 |---|---|
-| [Fomentare](fomentare.md) | liv 2: +1 |
+| [Dominio](dominio.md) | liv 1: +1, liv 2: +1 |
 
 
 ## Vedi anche
@@ -54,6 +54,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.8 | Combinate: **Ferro e Piuma** (Sangue freddo + Adrenalina), **Opera** (Apertura + Ultima danza), **Fratellanza** (Vendetta + Amicizia), **Dominio** (Senza pietà + Maestro del KO) |
+| 0.14.8 | **Fomentare** non dà più Maestro del KO |
 | 0.13 (parte 3) | **Maestro del KO** anche +10% di danno con Corno e Martello · **Oscurità** dà Attacco furtivo 1/2 · **Indebolito** vale anche oltre la difesa |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

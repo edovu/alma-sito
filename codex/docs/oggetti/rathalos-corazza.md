@@ -11,7 +11,7 @@ Materiale **non comune** del [Rathalos](../mostri/049-rathalos.md), il mostro di
 ## A cosa serve
 
 - **Armature:** [Set Rathalos](../armature/set-rathalos.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×270 a pezzo)
-- **Gemme:** [Gemma Essenza del Rathalos I](gemma-essenza-del-rathalos-i.md) ×6, [Gemma Cartucciera II](gemma-cartucciera-ii.md) ×17, [Gemma Essenza del Rathalos II](gemma-essenza-del-rathalos-ii.md) ×45, [Gemma Anima Rossa I](gemma-anima-rossa-i.md) ×6, [Gemma Anima Rossa II](gemma-anima-rossa-ii.md) ×45
+- **Gemme:** [Gemma Essenza del Rathalos I](gemma-essenza-del-rathalos-i.md) ×6, [Gemma Cartucciera II](gemma-cartucciera-ii.md) ×17, [Gemma Essenza del Rathalos II](gemma-essenza-del-rathalos-ii.md) ×45, [Gemma Anima Rossa I](gemma-anima-rossa-i.md) ×6, [Gemma Anima Rossa II](gemma-anima-rossa-ii.md) ×45, [Gemma Dominio II](gemma-dominio-ii.md) ×60
 - **Talismani:** [Amuleto del veterano](../talismani/index.md#talismani-base) ×20
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

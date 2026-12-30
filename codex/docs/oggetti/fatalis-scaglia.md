@@ -11,7 +11,7 @@ Materiale **comune** del [Fatalis](../mostri/098-fatalis.md), il mostro di grado
 ## A cosa serve
 
 - **Armature:** [Set Fatalis](../armature/set-fatalis.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
-- **Gemme:** [Gemma Essenza del Fatalis I](gemma-essenza-del-fatalis-i.md) ×10
+- **Gemme:** [Gemma Essenza del Fatalis I](gemma-essenza-del-fatalis-i.md) ×10, [Gemma Armonia III](gemma-armonia-iii.md) ×242
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

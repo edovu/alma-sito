@@ -12,7 +12,7 @@ Materiale **raro** del [Rajang furioso](../mostri/093-rajang-furioso.md), il mos
 
 - **Armi:** Tuono VI (tutte le classi, ×895); Tuono VII (tutte le classi, ×1.235); Tuono VIII (tutte le classi, ×1.689)
 - **Armature:** [Set Rajang furioso](../armature/set-rajang-furioso.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
-- **Gemme:** [Gemma Adrenalina III](gemma-adrenalina-iii.md) ×242
+- **Gemme:** [Gemma Adrenalina III](gemma-adrenalina-iii.md) ×242, [Gemma Spirito ardente III](gemma-spirito-ardente-iii.md) ×95
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

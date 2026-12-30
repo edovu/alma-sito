@@ -2,6 +2,47 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.14.8
+
+### 43 abilità nuove (solo da gemme)
+
+- **Colpo grezzo** colpi non critici +6/10/15%
+- **Sangue freddo** sopra l'80% della vita +4/7/10%
+- **Apertura** primi 3 attacchi, **Ultima danza** ultimi 3 di stamina: +3/5/10%
+- **Senza pietà** mostro in KO, paralizzato o addormentato +5/8/12%
+- **Gran finale** ogni 3° colpo +0,1/0,2/0,3
+- **Sfondamento** il 5/10/15% della difesa del mostro diventa danno
+- **Veterano** +0,5/1% per livello dell'arma
+- **Vendetta** +2/4/6% per compagno KO (massimo 5)
+- **2 abilità per ogni arma**: valori nel Codex
+- Combinate: **Ferro e Piuma** (Sangue freddo + Adrenalina), **Opera** (Apertura + Ultima danza), **Fratellanza** (Vendetta + Amicizia), **Dominio** (Senza pietà + Maestro del KO)
+
+### Gemme Maestro e Dio
+
+- Tra le **16 abilità attive** una **Maestro** occupa **1 posto** (prima 2), una **Dio** **5** (prima 10)
+- Ogni **Dio** ha in più le **2 abilità della sua arma**
+- Martello (Maestro V e Dio): **Dominio** al posto di Fomentare
+
+### Obiettivi e maestria
+
+- **28 obiettivi nuovi** con titoli e 4 trofei: **Maestria** delle armi, **Dungeon** completati, raid del **Raviente**, piani della **Road**
+- Ogni arma a **maestria 10** abbassa del **2%** i punti richiesti alle altre
+
+### Modifiche
+
+- **Vita dei mostri**: cicli 4-5 +5%, 6-7 +10%, 8-10 +15% (Raviente escluso)
+- **Missioni**: materiali **x1,5** (prima x2)
+- **Fomentare** non dà più Maestro del KO
+- **Amicizia** conta al massimo **5 compagni**
+- Bracciali Qurupeco V: **Dominio 1** al posto di Fomentare 2
+- **Segnala** nel Raviente ora tagga i cacciatori
+- Corretto: con **Caccia estratti** il 1° colpo del Falcione ora ha il suo ×1,2
+
+### Forgia
+
+- **Danno della combo**: ogni colpo, l'effetto di ogni abilità e il **danno finale** sul mostro che scegli
+- Il danno conta tutta la combo e la difesa del mostro; **Cerca set** ordina le build così
+
 ## Versione 0.14.7
 
 ### Specialista delle parti

@@ -11,6 +11,7 @@ Materiale **comune** del [Plesioth verde](../mostri/072-plesioth-verde.md), il m
 ## A cosa serve
 
 - **Armature:** [Set Plesioth verde](../armature/set-plesioth-verde.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
+- **Gemme:** [Gemma Fiala concentrata I](gemma-fiala-concentrata-i.md) ×34
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

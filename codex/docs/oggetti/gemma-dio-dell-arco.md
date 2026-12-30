@@ -1,6 +1,6 @@
 # Gemma Dio dell'Arco
 
-Gemma **Dio** di [Arco](../armi/arco.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Anormalità](../abilita/anormalita.md) +3, [Scherma](../abilita/scherma.md) +3, [Sovraccarico](../abilita/sovraccarico.md) +3, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
+Gemma **Dio** di [Arco](../armi/arco.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Anormalità](../abilita/anormalita.md) +3, [Scherma](../abilita/scherma.md) +3, [Sovraccarico](../abilita/sovraccarico.md) +3, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3, [Freccia pesante](../abilita/freccia-pesante.md) +3, [Ritmo](../abilita/ritmo.md) +3.
 
 ## Dove si ottiene
 

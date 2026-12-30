@@ -11,6 +11,7 @@ Materiale **raro** del [Basarios](../mostri/045-basarios.md), il mostro di grado
 ## A cosa serve
 
 - **Armature:** [Set Basarios](../armature/set-basarios.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Munizioni miste II](gemma-munizioni-miste-ii.md) ×20
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

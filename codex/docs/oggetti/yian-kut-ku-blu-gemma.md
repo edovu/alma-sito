@@ -11,6 +11,7 @@ Materiale **raro** del [Yian Kut-Ku blu](../mostri/044-yian-kut-ku-blu.md), il m
 ## A cosa serve
 
 - **Armature:** [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Fratellanza II](gemma-fratellanza-ii.md) ×17
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

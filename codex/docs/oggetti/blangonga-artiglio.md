@@ -11,7 +11,7 @@ Materiale **comune** del [Blangonga](../mostri/035-blangonga.md), il mostro di g
 ## A cosa serve
 
 - **Armature:** [Set Blangonga](../armature/set-blangonga.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
-- **Gemme:** [Gemma Artiglieria I](gemma-artiglieria-i.md) ×17
+- **Gemme:** [Gemma Artiglieria I](gemma-artiglieria-i.md) ×17, [Gemma Colpo grezzo I](gemma-colpo-grezzo-i.md) ×34, [Gemma Freccia pesante I](gemma-freccia-pesante-i.md) ×34
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

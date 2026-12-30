@@ -81,7 +81,6 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 |---|---|
 | 0.14.5 | Il danno di ogni attacco ora scende di **0,05 per livello**: ×0,95 / 0,9 / 0,85, e con l'**Essenza del Lagiacrus** ×0,8 al 4 e ×0,75 al 5 (prima ×0,9 a ogni livello) |
 | 0.14.5 | La stamina in più non cambia |
-| 0.14.1 | La **stamina** ora è quella del bot: 3, +1 ai livelli 31, 61 e 91, più Stamina su |
 | 0.13 (parte 4) | **Deviljho** Recupero +1/+2 · **Lagiacrus** Stamina su +1/+2 · **Tigrex** Guardia +1/+2 · **Zinogre** Incessante +1/+2 · **Seregios** Status su +1/+2 · **Valstrax** Lupo solitario +1/+2 · **Glavenus** Attacco perforante +1/+2 · **Rajang** Furia 2/3 · **Alatreon** limite abilità +1/+2 |
 | 0.12.1 | **Stamina su**: +1 / +2 / +3 / +4 / +6 stamina; nuova **Gemma Stamina su III** |
 | 0.12.1 | **Essenza del Lagiacrus**: Stamina su **+2 / +3 / +5** e Ripresa **1 / 2 / 2** |

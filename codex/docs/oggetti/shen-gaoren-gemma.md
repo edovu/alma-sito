@@ -12,7 +12,7 @@ Materiale **raro** del [Shen Gaoren](../mostri/097-shen-gaoren.md), il mostro di
 
 - **Armi:** Drago VI (tutte le classi, ×1.098); Drago VII (tutte le classi, ×1.517); Drago VIII (tutte le classi, ×2.076)
 - **Armature:** [Set Shen Gaoren](../armature/set-shen-gaoren.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
-- **Gemme:** [Gemma Sovraccarico III](gemma-sovraccarico-iii.md) ×242, [Gemma Essenza dello Shen Gaoren II](gemma-essenza-dello-shen-gaoren-ii.md) ×15, [Gemma Essenza dello Shen Gaoren III](gemma-essenza-dello-shen-gaoren-iii.md) ×150
+- **Gemme:** [Gemma Sovraccarico III](gemma-sovraccarico-iii.md) ×242, [Gemma Essenza dello Shen Gaoren II](gemma-essenza-dello-shen-gaoren-ii.md) ×15, [Gemma Essenza dello Shen Gaoren III](gemma-essenza-dello-shen-gaoren-iii.md) ×150, [Gemma Polvere secca III](gemma-polvere-secca-iii.md) ×95
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

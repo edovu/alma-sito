@@ -11,6 +11,7 @@ Materiale **non comune** del [Seltas Regina](../mostri/046-seltas-regina.md), il
 ## A cosa serve
 
 - **Armature:** [Set Seltas Regina](../armature/set-seltas-regina.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×270 a pezzo)
+- **Gemme:** [Gemma Forza bruta II](gemma-forza-bruta-ii.md) ×72
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

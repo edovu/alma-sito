@@ -12,6 +12,7 @@ Materiale **comune** del [Rathalos argentato](../mostri/087-rathalos-argentato.m
 
 - **Armi:** Fuoco IV (tutte le classi, ×902)
 - **Armature:** [Set Rathalos argentato](../armature/set-rathalos-argentato.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
+- **Gemme:** [Gemma Carica rapida III](gemma-carica-rapida-iii.md) ×242, [Gemma Freccia pesante III](gemma-freccia-pesante-iii.md) ×242
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

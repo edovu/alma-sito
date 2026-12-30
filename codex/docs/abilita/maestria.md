@@ -52,6 +52,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.8 | **28 obiettivi nuovi** con titoli e 4 trofei: **Maestria** delle armi, **Dungeon** completati, raid del **Raviente**, piani della **Road** |
 | 0.13 | **Maestria** (3 livelli): **+0,05/0,1/0,2** a ogni colpo della combo |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

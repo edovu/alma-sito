@@ -1,6 +1,6 @@
 # Gemma Dio del Martello
 
-Gemma **Dio** di [Martello](../armi/martello.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Allenato](../abilita/allenato.md) +2, [Scherma](../abilita/scherma.md) +3, [Fomentare](../abilita/fomentare.md) +2, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
+Gemma **Dio** di [Martello](../armi/martello.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Allenato](../abilita/allenato.md) +2, [Scherma](../abilita/scherma.md) +3, [Dominio](../abilita/dominio.md) +2, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3, [Forza bruta](../abilita/forza-bruta.md) +3, [Spaccacrani](../abilita/spaccacrani.md) +3.
 
 ## Dove si ottiene
 

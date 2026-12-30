@@ -11,6 +11,7 @@ Materiale **raro** del [Gobul](../mostri/042-gobul.md), il mostro di grado 42.
 ## A cosa serve
 
 - **Armature:** [Set Gobul](../armature/set-gobul.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Gran finale II](gemma-gran-finale-ii.md) ×20
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

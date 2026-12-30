@@ -11,6 +11,7 @@ Materiale **comune** del [Blangonga rame](../mostri/073-blangonga-rame.md), il m
 ## A cosa serve
 
 - **Armature:** [Set Blangonga rame](../armature/set-blangonga-rame.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
+- **Gemme:** [Gemma Taglio doppio I](gemma-taglio-doppio-i.md) ×34
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

@@ -11,7 +11,7 @@ Materiale **non comune** del [Rathian](../mostri/039-rathian.md), il mostro di g
 ## A cosa serve
 
 - **Armature:** [Set Rathian](../armature/set-rathian.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×270 a pezzo)
-- **Gemme:** [Gemma Anima Blu I](gemma-anima-blu-i.md) ×6, [Gemma Anima Blu II](gemma-anima-blu-ii.md) ×45
+- **Gemme:** [Gemma Anima Blu I](gemma-anima-blu-i.md) ×6, [Gemma Anima Blu II](gemma-anima-blu-ii.md) ×45, [Gemma Supercarica furiosa II](gemma-supercarica-furiosa-ii.md) ×72
 - **Villaggio:** [Capo](../villaggio/capo.md) livello 4 ×370 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

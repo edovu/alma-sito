@@ -62,9 +62,9 @@ markdown_extensions:
 extra:
   homepage: /
 extra_css:
-  - stile.css?v=6ac492fd
+  - stile.css?v=0bdcb090
 extra_javascript:
-  - js/selettore.js?v=6ac492fd
+  - js/selettore.js?v=0bdcb090
 nav:
   - Home: index.md
   - Guida:
@@ -354,8 +354,12 @@ nav:
               - "Attacco forte": abilita/attacco-forte.md
               - "Attacco su": abilita/attacco-su.md
               - "Colpo disarmato": abilita/colpo-disarmato.md
+              - "Colpo grezzo": abilita/colpo-grezzo.md
+              - "Gran finale": abilita/gran-finale.md
               - "Scherma": abilita/scherma.md
+              - "Sfondamento": abilita/sfondamento.md
               - "Tutto per tutto": abilita/tutto-per-tutto.md
+              - "Veterano": abilita/veterano.md
           - Critico:
               - "Bonus critico": abilita/bonus-critico.md
               - "Colpo fortunato": abilita/colpo-fortunato.md
@@ -365,6 +369,7 @@ nav:
           - Condizionale:
               - "Adrenalina": abilita/adrenalina.md
               - "Amicizia": abilita/amicizia.md
+              - "Apertura": abilita/apertura.md
               - "Attacco furtivo": abilita/attacco-furtivo.md
               - "Bombarolo": abilita/bombarolo.md
               - "Cacciatore notturno": abilita/cacciatore-notturno.md
@@ -377,9 +382,13 @@ nav:
               - "Opportunista": abilita/opportunista.md
               - "Pazienza": abilita/pazienza.md
               - "Peso piuma": abilita/peso-piuma.md
+              - "Sangue freddo": abilita/sangue-freddo.md
               - "Schivata critica": abilita/schivata-critica.md
+              - "Senza pietà": abilita/senza-pieta.md
               - "Specialista delle parti": abilita/specialista-delle-parti.md
               - "Spirito di gruppo": abilita/spirito-di-gruppo.md
+              - "Ultima danza": abilita/ultima-danza.md
+              - "Vendetta": abilita/vendetta.md
           - Statistica:
               - "Attacco Status": abilita/attacco-status.md
               - "Attacco fatica": abilita/attacco-fatica.md
@@ -406,33 +415,67 @@ nav:
               - "Ricerca dello status": abilita/ricerca-dello-status.md
               - "Status up": abilita/status-up.md
           - Arma:
+              - "Armonia": abilita/armonia.md
               - "Artiglieria": abilita/artiglieria.md
+              - "Ascia stabile": abilita/ascia-stabile.md
+              - "Assalto": abilita/assalto.md
+              - "Assetto stabile": abilita/assetto-stabile.md
+              - "Assolo": abilita/assolo.md
               - "Attacco perforante": abilita/attacco-perforante.md
               - "Balistica": abilita/balistica.md
               - "Baluardo": abilita/baluardo.md
+              - "Cambio fluido": abilita/cambio-fluido.md
+              - "Carica rapida": abilita/carica-rapida.md
               - "Carica su": abilita/carica-su.md
               - "Cartucciera": abilita/cartucciera.md
               - "Concentrazione": abilita/concentrazione.md
+              - "Danza continua": abilita/danza-continua.md
+              - "Doppio caricatore": abilita/doppio-caricatore.md
+              - "Fiala concentrata": abilita/fiala-concentrata.md
+              - "Fiale sature": abilita/fiale-sature.md
+              - "Forza bruta": abilita/forza-bruta.md
+              - "Freccia pesante": abilita/freccia-pesante.md
+              - "Frenesia": abilita/frenesia.md
               - "Incoraggiare": abilita/incoraggiare.md
+              - "Lama assetata": abilita/lama-assetata.md
               - "Maestria": abilita/maestria.md
               - "Maestro d'orchestra": abilita/maestro-d-orchestra.md
               - "Maestro del Ko": abilita/maestro-del-ko.md
+              - "Mirino": abilita/mirino.md
+              - "Munizioni miste": abilita/munizioni-miste.md
               - "Mutazione": abilita/mutazione.md
+              - "Olio concentrato": abilita/olio-concentrato.md
+              - "Polvere secca": abilita/polvere-secca.md
+              - "Punta d'acciaio": abilita/punta-d-acciaio.md
+              - "Raccolta rapida": abilita/raccolta-rapida.md
+              - "Raffica lunga": abilita/raffica-lunga.md
+              - "Ritmo": abilita/ritmo.md
+              - "Rivalsa": abilita/rivalsa.md
+              - "Ryuki instabile": abilita/ryuki-instabile.md
+              - "Sincronia": abilita/sincronia.md
+              - "Spaccacrani": abilita/spaccacrani.md
               - "Spartito d'affinità": abilita/spartito-d-affinita.md
               - "Spartito d'attacco": abilita/spartito-d-attacco.md
               - "Spartito della stamina": abilita/spartito-della-stamina.md
+              - "Spirito ardente": abilita/spirito-ardente.md
+              - "Supercarica furiosa": abilita/supercarica-furiosa.md
+              - "Taglio doppio": abilita/taglio-doppio.md
           - Combinata:
               - "Allenato": abilita/allenato.md
               - "Anormalità": abilita/anormalita.md
               - "Dea bendata": abilita/dea-bendata.md
               - "Dinamitardo": abilita/dinamitardo.md
+              - "Dominio": abilita/dominio.md
               - "Evasione assoluta": abilita/evasione-assoluta.md
               - "Ferite aperte": abilita/ferite-aperte.md
+              - "Ferro e Piuma": abilita/ferro-e-piuma.md
               - "Fomentare": abilita/fomentare.md
               - "Fortezza": abilita/fortezza.md
+              - "Fratellanza": abilita/fratellanza.md
               - "Furia": abilita/furia.md
               - "Kickboxer": abilita/kickboxer.md
               - "Lampo": abilita/lampo.md
+              - "Opera": abilita/opera.md
               - "Oscurità": abilita/oscurita.md
               - "Re del Kickboxing": abilita/re-del-kickboxing.md
               - "Roccaforte": abilita/roccaforte.md

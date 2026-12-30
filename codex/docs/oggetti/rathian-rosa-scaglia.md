@@ -11,7 +11,7 @@ Materiale **comune** del [Rathian rosa](../mostri/068-rathian-rosa.md), il mostr
 ## A cosa serve
 
 - **Armature:** [Set Rathian rosa](../armature/set-rathian-rosa.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
-- **Gemme:** [Gemma Occhio critico I](gemma-occhio-critico-i.md) ×33
+- **Gemme:** [Gemma Occhio critico I](gemma-occhio-critico-i.md) ×33, [Gemma Danza continua I](gemma-danza-continua-i.md) ×34
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

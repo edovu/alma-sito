@@ -1,6 +1,6 @@
 # Gemma Bracciali Qurupeco
 
-Gemma fusa: [Fomentare](../abilita/fomentare.md) +2, [Stamina su](../abilita/stamina-su.md) +2.
+Gemma fusa: [Dominio](../abilita/dominio.md) +1, [Stamina su](../abilita/stamina-su.md) +2.
 
 ## Dove si ottiene
 

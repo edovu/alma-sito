@@ -1,6 +1,6 @@
 # Gemma Dio della Lancia
 
-Gemma **Dio** di [Lancia](../armi/lancia.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Oscurità](../abilita/oscurita.md) +2, [Scherma](../abilita/scherma.md) +3, [Recupero](../abilita/recupero.md) +3, [Roccaforte](../abilita/roccaforte.md) +2, [Adrenalina](../abilita/adrenalina.md) +3.
+Gemma **Dio** di [Lancia](../armi/lancia.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Oscurità](../abilita/oscurita.md) +2, [Scherma](../abilita/scherma.md) +3, [Recupero](../abilita/recupero.md) +3, [Roccaforte](../abilita/roccaforte.md) +2, [Adrenalina](../abilita/adrenalina.md) +3, [Punta d'acciaio](../abilita/punta-d-acciaio.md) +3, [Rivalsa](../abilita/rivalsa.md) +3.
 
 ## Dove si ottiene
 

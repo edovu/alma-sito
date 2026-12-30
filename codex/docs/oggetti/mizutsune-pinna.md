@@ -12,7 +12,7 @@ Materiale **comune** del [Mizutsune](../mostri/058-mizutsune.md), il mostro di g
 
 - **Armi:** Acqua IV (tutte le classi, ×812)
 - **Armature:** [Set Mizutsune](../armature/set-mizutsune.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
-- **Gemme:** [Gemma Essenza del Mizutsune I](gemma-essenza-del-mizutsune-i.md) ×10, [Gemma Rifornimento I](gemma-rifornimento-i.md) ×34
+- **Gemme:** [Gemma Essenza del Mizutsune I](gemma-essenza-del-mizutsune-i.md) ×10, [Gemma Rifornimento I](gemma-rifornimento-i.md) ×34, [Gemma Armonia I](gemma-armonia-i.md) ×34
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

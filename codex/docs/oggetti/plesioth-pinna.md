@@ -11,7 +11,7 @@ Materiale **non comune** del [Plesioth](../mostri/040-plesioth.md), il mostro di
 ## A cosa serve
 
 - **Armature:** [Set Plesioth](../armature/set-plesioth.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×270 a pezzo)
-- **Gemme:** [Gemma Stamina su I](gemma-stamina-su-i.md) ×11, [Gemma Essenza del Plesioth I](gemma-essenza-del-plesioth-i.md) ×6, [Gemma Essenza del Plesioth II](gemma-essenza-del-plesioth-ii.md) ×45
+- **Gemme:** [Gemma Stamina su I](gemma-stamina-su-i.md) ×11, [Gemma Essenza del Plesioth I](gemma-essenza-del-plesioth-i.md) ×6, [Gemma Essenza del Plesioth II](gemma-essenza-del-plesioth-ii.md) ×45, [Gemma Mirino II](gemma-mirino-ii.md) ×72
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

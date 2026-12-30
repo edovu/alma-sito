@@ -12,7 +12,7 @@ Materiale **comune** del [Diablos nera](../mostri/076-diablos-nera.md), il mostr
 
 - **Armi:** Brutale V (tutte le classi, ×184)
 - **Armature:** [Set Diablos nera](../armature/set-diablos-nera.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
-- **Gemme:** [Gemma Attacco forte I](gemma-attacco-forte-i.md) ×33
+- **Gemme:** [Gemma Attacco forte I](gemma-attacco-forte-i.md) ×33, [Gemma Apertura III](gemma-apertura-iii.md) ×242, [Gemma Ascia stabile III](gemma-ascia-stabile-iii.md) ×242
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

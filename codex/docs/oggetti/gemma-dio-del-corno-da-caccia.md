@@ -1,6 +1,6 @@
 # Gemma Dio del Corno da caccia
 
-Gemma **Dio** di [Corno da caccia](../armi/corno-da-caccia.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Anormalità](../abilita/anormalita.md) +3, [Scherma](../abilita/scherma.md) +3, [Fomentare](../abilita/fomentare.md) +2, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3.
+Gemma **Dio** di [Corno da caccia](../armi/corno-da-caccia.md): [Attacco forte](../abilita/attacco-forte.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +3, [Pazienza](../abilita/pazienza.md) +1, [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +3, [Anormalità](../abilita/anormalita.md) +3, [Scherma](../abilita/scherma.md) +3, [Fomentare](../abilita/fomentare.md) +2, [Recupero](../abilita/recupero.md) +3, [Adrenalina](../abilita/adrenalina.md) +3, [Assolo](../abilita/assolo.md) +3, [Armonia](../abilita/armonia.md) +3.
 
 ## Dove si ottiene
 

@@ -12,6 +12,7 @@ Materiale **raro** del [Plesioth verde](../mostri/072-plesioth-verde.md), il mos
 
 - **Armi:** Acqua V (tutte le classi, ×627)
 - **Armature:** [Set Plesioth verde](../armature/set-plesioth-verde.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Fiala concentrata II](gemma-fiala-concentrata-ii.md) ×20
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

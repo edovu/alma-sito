@@ -11,7 +11,7 @@ Materiale **comune** del [Daimyo Hermitaur prugna](../mostri/052-daimyo-hermitau
 ## A cosa serve
 
 - **Armature:** [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
-- **Gemme:** [Gemma Conversione critica I](gemma-conversione-critica-i.md) ×28
+- **Gemme:** [Gemma Conversione critica I](gemma-conversione-critica-i.md) ×28, [Gemma Sangue freddo I](gemma-sangue-freddo-i.md) ×34, [Gemma Ritmo I](gemma-ritmo-i.md) ×34
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

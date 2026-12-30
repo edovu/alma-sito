@@ -11,7 +11,7 @@ Materiale **comune** del [Uragaan](../mostri/080-uragaan.md), il mostro di grado
 ## A cosa serve
 
 - **Armature:** [Set Uragaan](../armature/set-uragaan.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
-- **Gemme:** [Gemma Mutazione I](gemma-mutazione-i.md) ×34, [Gemma Mutazione II](gemma-mutazione-ii.md) ×72
+- **Gemme:** [Gemma Mutazione I](gemma-mutazione-i.md) ×34, [Gemma Mutazione II](gemma-mutazione-ii.md) ×72, [Gemma Fratellanza III](gemma-fratellanza-iii.md) ×242, [Gemma Assetto stabile III](gemma-assetto-stabile-iii.md) ×242
 - **Villaggio:** [Miniera](../villaggio/miniera.md) livello 5 ×588 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

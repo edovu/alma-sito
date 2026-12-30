@@ -12,6 +12,7 @@ Materiale **raro** del [Fatalis cremisi](../mostri/099-fatalis-cremisi.md), il m
 
 - **Armi:** Finale III (tutte le classi, ×1.055); Finale IV (tutte le classi, ×1.392)
 - **Armature:** [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Opera III](gemma-opera-iii.md) ×95, [Gemma Mirino III](gemma-mirino-iii.md) ×95
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

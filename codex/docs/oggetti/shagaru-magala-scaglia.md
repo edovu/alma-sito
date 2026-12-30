@@ -11,6 +11,7 @@ Materiale **comune** del [Shagaru Magala](../mostri/092-shagaru-magala.md), il m
 ## A cosa serve
 
 - **Armature:** [Set Shagaru Magala](../armature/set-shagaru-magala.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
+- **Gemme:** [Gemma Doppio caricatore III](gemma-doppio-caricatore-iii.md) ×242
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

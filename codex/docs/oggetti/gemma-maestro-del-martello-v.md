@@ -1,6 +1,6 @@
 # Gemma Maestro del Martello V
 
-Gemma **Maestro** di [Martello](../armi/martello.md): [Fomentare](../abilita/fomentare.md) +2, [Scherma](../abilita/scherma.md) +3.
+Gemma **Maestro** di [Martello](../armi/martello.md): [Dominio](../abilita/dominio.md) +2, [Scherma](../abilita/scherma.md) +3.
 
 ## Dove si ottiene
 

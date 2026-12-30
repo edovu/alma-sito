@@ -11,7 +11,7 @@ Materiale **raro** del [Gore Magala](../mostri/074-gore-magala.md), il mostro di
 ## A cosa serve
 
 - **Armature:** [Set Gore Magala](../armature/set-gore-magala.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
-- **Gemme:** [Gemma Essenza del Gore Magala II](gemma-essenza-del-gore-magala-ii.md) ×15, [Gemma Essenza del Gore Magala III](gemma-essenza-del-gore-magala-iii.md) ×150
+- **Gemme:** [Gemma Essenza del Gore Magala II](gemma-essenza-del-gore-magala-ii.md) ×15, [Gemma Essenza del Gore Magala III](gemma-essenza-del-gore-magala-iii.md) ×150, [Gemma Colpo grezzo III](gemma-colpo-grezzo-iii.md) ×95, [Gemma Lama assetata III](gemma-lama-assetata-iii.md) ×95
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

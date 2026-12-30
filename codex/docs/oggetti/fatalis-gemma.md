@@ -12,7 +12,7 @@ Materiale **raro** del [Fatalis](../mostri/098-fatalis.md), il mostro di grado 9
 
 - **Armi:** Finale I (tutte le classi, ×402); Finale II (tutte le classi, ×662)
 - **Armature:** [Set Fatalis](../armature/set-fatalis.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
-- **Gemme:** [Gemma Sovraccarico III](gemma-sovraccarico-iii.md) ×95, [Gemma Essenza del Fatalis II](gemma-essenza-del-fatalis-ii.md) ×15, [Gemma Essenza del Fatalis III](gemma-essenza-del-fatalis-iii.md) ×150
+- **Gemme:** [Gemma Sovraccarico III](gemma-sovraccarico-iii.md) ×95, [Gemma Essenza del Fatalis II](gemma-essenza-del-fatalis-ii.md) ×15, [Gemma Essenza del Fatalis III](gemma-essenza-del-fatalis-iii.md) ×150, [Gemma Armonia III](gemma-armonia-iii.md) ×95
 - **Talismani:** [Amuleto della leggenda](../talismani/index.md#talismani-base) ×10
 - **Villaggio:** [Capo](../villaggio/capo.md) livello 10 ×945 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.

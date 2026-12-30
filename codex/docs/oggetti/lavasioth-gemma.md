@@ -11,6 +11,7 @@ Materiale **raro** del [Lavasioth](../mostri/048-lavasioth.md), il mostro di gra
 ## A cosa serve
 
 - **Armature:** [Set Lavasioth](../armature/set-lavasioth.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Lama assetata II](gemma-lama-assetata-ii.md) ×20
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

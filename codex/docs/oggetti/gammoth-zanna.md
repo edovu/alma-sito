@@ -12,7 +12,7 @@ Materiale **non comune** del [Gammoth](../mostri/056-gammoth.md), il mostro di g
 
 - **Armi:** Ghiaccio IV (tutte le classi, ×499)
 - **Armature:** [Set Gammoth](../armature/set-gammoth.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×270 a pezzo)
-- **Gemme:** [Gemma Vita su II](gemma-vita-su-ii.md) ×60
+- **Gemme:** [Gemma Vita su II](gemma-vita-su-ii.md) ×60, [Gemma Olio concentrato II](gemma-olio-concentrato-ii.md) ×72
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

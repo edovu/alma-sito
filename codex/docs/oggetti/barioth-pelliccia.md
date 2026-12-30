@@ -12,7 +12,7 @@ Materiale **comune** del [Barioth](../mostri/060-barioth.md), il mostro di grado
 
 - **Armi:** Ghiaccio III (tutte le classi, ×546)
 - **Armature:** [Set Barioth](../armature/set-barioth.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
-- **Gemme:** [Gemma Essenza del Barioth I](gemma-essenza-del-barioth-i.md) ×10
+- **Gemme:** [Gemma Essenza del Barioth I](gemma-essenza-del-barioth-i.md) ×10, [Gemma Fiale sature I](gemma-fiale-sature-i.md) ×34
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

@@ -12,6 +12,7 @@ Materiale **comune** del [Gobul](../mostri/042-gobul.md), il mostro di grado 42.
 
 - **Armi:** Acqua III (tutte le classi, ×480)
 - **Armature:** [Set Gobul](../armature/set-gobul.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
+- **Gemme:** [Gemma Gran finale I](gemma-gran-finale-i.md) ×34
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

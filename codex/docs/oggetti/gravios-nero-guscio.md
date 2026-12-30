@@ -11,7 +11,7 @@ Materiale **comune** del [Gravios nero](../mostri/081-gravios-nero.md), il mostr
 ## A cosa serve
 
 - **Armature:** [Set Gravios nero](../armature/set-gravios-nero.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
-- **Gemme:** [Gemma Maestria I](gemma-maestria-i.md) ×34, [Gemma Maestria II](gemma-maestria-ii.md) ×72
+- **Gemme:** [Gemma Maestria I](gemma-maestria-i.md) ×34, [Gemma Maestria II](gemma-maestria-ii.md) ×72, [Gemma Sangue freddo III](gemma-sangue-freddo-iii.md) ×242, [Gemma Sincronia III](gemma-sincronia-iii.md) ×242
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

@@ -11,7 +11,7 @@ Materiale **comune** del [Seregios](../mostri/075-seregios.md), il mostro di gra
 ## A cosa serve
 
 - **Armature:** [Set Seregios](../armature/set-seregios.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
-- **Gemme:** [Gemma Essenza del Seregios I](gemma-essenza-del-seregios-i.md) ×10
+- **Gemme:** [Gemma Essenza del Seregios I](gemma-essenza-del-seregios-i.md) ×10, [Gemma Olio concentrato III](gemma-olio-concentrato-iii.md) ×242, [Gemma Ryuki instabile III](gemma-ryuki-instabile-iii.md) ×242
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

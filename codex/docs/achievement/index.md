@@ -1,6 +1,6 @@
 # Achievement
 
-Ci sono **63 achievement** in **9 categorie**, 7 per categoria. Si sbloccano da soli giocando: ognuno conta una statistica del cacciatore e si sblocca quando raggiungi la soglia, con un annuncio nel canale. L'ultimo achievement di ogni categoria assegna anche un **[trofeo](#trofei)**.
+Ci sono **91 achievement** in **13 categorie**, 7 per categoria. Si sbloccano da soli giocando: ognuno conta una statistica del cacciatore e si sblocca quando raggiungi la soglia, con un annuncio nel canale. L'ultimo achievement di ogni categoria assegna anche un **[trofeo](#trofei)**.
 
 - Ogni achievement completato diventa un **titolo**, da scegliere con `/titolo`.
 - I progressi si vedono con `/obiettivi`, i trofei nella `/tessera_gilda`, le posizioni in `/leaderboard`.
@@ -16,6 +16,10 @@ Ci sono **63 achievement** in **9 categorie**, 7 per categoria. Si sbloccano da 
 | [Livello](#livello) | livello del cacciatore |
 | [Villaggio](#villaggio) | materiali donati al villaggio |
 | [Cicli](#cicli) | ciclo più alto in cui hai partecipato a un'uccisione |
+| [Maestria](#maestria) | [livello delle armi](../armi/index.md#livello-delle-armi) |
+| [Dungeon](#dungeon) | dungeon completati |
+| [Raviente](#raviente) | raid del Raviente in cui l'hai colpito |
+| [Road](#road) | piani della Road superati, anche se poi si perde |
 
 ## Attacco
 
@@ -125,6 +129,54 @@ Ci sono **63 achievement** in **9 categorie**, 7 per categoria. Si sbloccano da 
 | Ammazzadraghi | Partecipa all'uccisione di un mostro del ciclo 9. |  |
 | Ultimo Cacciatore | Partecipa all'uccisione di un mostro del ciclo 10. | :material-trophy: Ciclo Finale |
 
+## Maestria
+
+| Achievement | Come si sblocca | Trofeo |
+|---|---|---|
+| Prima Affilatura | Porta una classe d'arma al livello 1. |  |
+| Braccio Allenato | Porta una classe d'arma al livello 5. |  |
+| Maestro d'Arme | Porta una classe d'arma al livello 10. |  |
+| Doppia Scuola | Porta 2 classi d'arma al livello 10. |  |
+| Armeria Vivente | Porta 5 classi d'arma al livello 10. |  |
+| Signore delle Lame | Porta 10 classi d'arma al livello 10. |  |
+| Maestro di Tutte le Armi | Porta tutte le 15 classi d'arma al livello 10. | :material-trophy: Maestro di Tutte le Armi |
+
+## Dungeon
+
+| Achievement | Come si sblocca | Trofeo |
+|---|---|---|
+| Primo Passo nel Buio | Completa 1 dungeon. |  |
+| Esploratore di Rovine | Completa 10 dungeon. |  |
+| Cercatore di Segrete | Completa 25 dungeon. |  |
+| Cacciatore delle Profondità | Completa 75 dungeon. |  |
+| Signore dei Labirinti | Completa 200 dungeon. |  |
+| Guardiano dell'Abisso | Completa 500 dungeon. |  |
+| Re delle Segrete | Completa 1000 dungeon. | :material-trophy: Re delle Segrete |
+
+## Raviente
+
+| Achievement | Come si sblocca | Trofeo |
+|---|---|---|
+| Faccia a Faccia | Partecipa a 1 raid del Raviente. |  |
+| Scaglia di Raviente | Partecipa a 5 raid del Raviente. |  |
+| Difensore del Villaggio | Partecipa a 15 raid del Raviente. |  |
+| Spina nel Fianco | Partecipa a 40 raid del Raviente. |  |
+| Incubo del Raviente | Partecipa a 100 raid del Raviente. |  |
+| Domatore del Serpente | Partecipa a 200 raid del Raviente. |  |
+| Flagello del Raviente | Partecipa a 400 raid del Raviente. | :material-trophy: Flagello del Raviente |
+
+## Road
+
+| Achievement | Come si sblocca | Trofeo |
+|---|---|---|
+| In Cammino | Supera 5 piani della Road. |  |
+| Viandante | Supera 25 piani della Road. |  |
+| Passo Dopo Passo | Supera 100 piani della Road. |  |
+| Senza Sosta | Supera 250 piani della Road. |  |
+| Pellegrino della Road | Supera 500 piani della Road. |  |
+| Oltre l'Orizzonte | Supera 1.000 piani della Road. |  |
+| Re della Road | Supera 2.500 piani della Road. | :material-trophy: Re della Road |
+
 ## Trofei
 
 I trofei sono i riconoscimenti più difficili: si ottengono completando l'ultimo achievement di una categoria.
@@ -140,5 +192,9 @@ I trofei sono i riconoscimenti più difficili: si ottengono completando l'ultimo
 | :material-trophy: Vetta del Cacciatore | Raggiungi il livello 500. | Livello |
 | :material-trophy: Cuore del Villaggio | Dona 30.000 materiali al villaggio. | Villaggio |
 | :material-trophy: Ciclo Finale | Partecipa all'uccisione di un mostro del ciclo 10. | Cicli |
+| :material-trophy: Maestro di Tutte le Armi | Porta tutte le 15 classi d'arma al livello 10. | Maestria |
+| :material-trophy: Re delle Segrete | Completa 1000 dungeon. | Dungeon |
+| :material-trophy: Flagello del Raviente | Partecipa a 400 raid del Raviente. | Raviente |
+| :material-trophy: Re della Road | Supera 2.500 piani della Road. | Road |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

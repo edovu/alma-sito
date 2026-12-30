@@ -11,6 +11,7 @@ Materiale **non comune** del [Blangonga](../mostri/035-blangonga.md), il mostro 
 ## A cosa serve
 
 - **Armature:** [Set Blangonga](../armature/set-blangonga.md) (T2 ×4 a pezzo, T3 ×20 a pezzo, T4 ×48 a pezzo, T5 ×270 a pezzo)
+- **Gemme:** [Gemma Colpo grezzo II](gemma-colpo-grezzo-ii.md) ×72, [Gemma Freccia pesante II](gemma-freccia-pesante-ii.md) ×72
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

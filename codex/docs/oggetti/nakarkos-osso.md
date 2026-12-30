@@ -11,7 +11,7 @@ Materiale **comune** del [Nakarkos](../mostri/096-nakarkos.md), il mostro di gra
 ## A cosa serve
 
 - **Armature:** [Set Nakarkos](../armature/set-nakarkos.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
-- **Gemme:** [Gemma Essenza del Nakarkos I](gemma-essenza-del-nakarkos-i.md) ×10
+- **Gemme:** [Gemma Essenza del Nakarkos I](gemma-essenza-del-nakarkos-i.md) ×10, [Gemma Danza continua III](gemma-danza-continua-iii.md) ×242
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

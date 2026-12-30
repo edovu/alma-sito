@@ -88,7 +88,7 @@ Con un **ticket mostri** posti una **missione**: compare il **Bersaglio missione
 
 Dal bottone 🎟️ **Posta una missione** della Bacheca: scegli il ticket, poi il mostro (compaiono solo quelli già raggiunti dalla Gilda, con scritto *fino al ciclo N*), poi **Posta** per il ciclo più alto o **Scegli ciclo**. Con il comando: `/missione` con le opzioni **ticket**, **mostro** (il numero del mostro) e **ciclo**.
 
-- Scappa dopo **15 minuti** e dà **solo materiali, raddoppiati** (×2; niente esperienza né zenny). Il materiale comune esce come nella caccia; non comuni e rari hanno probabilità proprie (oltre il 100% il materiale è sicuro e il resto è la probabilità di 2 pezzi in più; le quantità non cambiano):
+- Scappa dopo **15 minuti** e dà **solo materiali, ×1,5** (niente esperienza né zenny). Il materiale comune esce come nella caccia; non comuni e rari hanno probabilità proprie (oltre il 100% il materiale è sicuro e il resto è la probabilità di 2 pezzi in più; le quantità non cambiano):
 
     | Ciclo | Comune | Non comune | Raro |
     |---|---|---|---|

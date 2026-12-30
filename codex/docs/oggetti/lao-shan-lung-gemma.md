@@ -12,7 +12,7 @@ Materiale **raro** del [Lao-Shan Lung](../mostri/095-lao-shan-lung.md), il mostr
 
 - **Armi:** Drago V (tutte le classi, ×795)
 - **Armature:** [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
-- **Gemme:** [Gemma Attacco forte III](gemma-attacco-forte-iii.md) ×242, [Gemma Colpo doppio III](gemma-colpo-doppio-iii.md) ×95, [Gemma Economo III](gemma-economo-iii.md) ×95, [Gemma Essenza del Lao-Shan Lung II](gemma-essenza-del-lao-shan-lung-ii.md) ×15, [Gemma Essenza del Lao-Shan Lung III](gemma-essenza-del-lao-shan-lung-iii.md) ×150
+- **Gemme:** [Gemma Attacco forte III](gemma-attacco-forte-iii.md) ×242, [Gemma Colpo doppio III](gemma-colpo-doppio-iii.md) ×95, [Gemma Economo III](gemma-economo-iii.md) ×95, [Gemma Essenza del Lao-Shan Lung II](gemma-essenza-del-lao-shan-lung-ii.md) ×15, [Gemma Essenza del Lao-Shan Lung III](gemma-essenza-del-lao-shan-lung-iii.md) ×150, [Gemma Senza pietà III](gemma-senza-pieta-iii.md) ×95, [Gemma Fiale sature III](gemma-fiale-sature-iii.md) ×95
 - **Villaggio:** [Fabbro](../villaggio/fabbro.md) livello 10 ×945 (totale della gilda)
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 

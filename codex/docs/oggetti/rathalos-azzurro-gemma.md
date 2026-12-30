@@ -12,6 +12,7 @@ Materiale **raro** del [Rathalos azzurro](../mostri/069-rathalos-azzurro.md), il
 
 - **Armi:** Fuoco I (tutte le classi, ×22)
 - **Armature:** [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) (T4 ×9 a pezzo, T5 ×60 a pezzo)
+- **Gemme:** [Gemma Ultima danza II](gemma-ultima-danza-ii.md) ×20, [Gemma Ryuki instabile II](gemma-ryuki-instabile-ii.md) ×20
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

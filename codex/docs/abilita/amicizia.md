@@ -9,7 +9,7 @@
 | Categoria | Condizionale |
 | Livello massimo | 3 |
 | Armi | tutte |
-| Si trova su | armature, gemme |
+| Si trova su | armature, gemme, abilità combinate |
 
 </div>
 
@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | tutte le armi: danno ×(1,05 + 0,02 per ogni altro giocatore che ha già colpito il mostro) |
-| 2 | tutte le armi: danno ×(1,05 + 0,03 per ogni altro giocatore che ha già colpito il mostro) |
-| 3 | tutte le armi: danno ×(1,05 + 0,05 per ogni altro giocatore che ha già colpito il mostro) |
+| 1 | tutte le armi: danno ×(1,05 + 0,02 per ogni altro giocatore che ha già colpito il mostro, al massimo 5) |
+| 2 | tutte le armi: danno ×(1,05 + 0,03 per ogni altro giocatore che ha già colpito il mostro, al massimo 5) |
+| 3 | tutte le armi: danno ×(1,05 + 0,05 per ogni altro giocatore che ha già colpito il mostro, al massimo 5) |
 
 ## Dove si trova
 
@@ -64,6 +64,12 @@
 | Gemma Amicizia II | 2 | 200 | Gioiello scorrisangue ×8<br>Rathian dorata: Ala ×60<br>Deviljho: Zanna ×17 | 833.600 |
 | Gemma Amicizia III | 3 | 300 | Gioiello lapislazuli ×10<br>Rathian dorata: Gemma ×242<br>Deviljho: Gemma ×95 | 2.500.000 |
 
+### Abilità combinate
+
+| Combinata | Livelli dati |
+|---|---|
+| [Fratellanza](fratellanza.md) | liv 1: +1, liv 2: +2, liv 3: +3 |
+
 
 ## Vedi anche
 
@@ -77,6 +83,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.8 | **Amicizia** conta al massimo **5 compagni** |
 | 0.11.6 | **Amicizia** ora dà **+2% / +3% / +5%** per ogni compagno che ha colpito il mostro (prima +3% / +5% / +10%) |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

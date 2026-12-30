@@ -12,7 +12,7 @@ Materiale **comune** del [Alatreon](../mostri/094-alatreon.md), il mostro di gra
 
 - **Armi:** Drago IV (tutte le classi, ×1.083)
 - **Armature:** [Set Alatreon](../armature/set-alatreon.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
-- **Gemme:** [Gemma Essenza dell'Alatreon I](gemma-essenza-dell-alatreon-i.md) ×10
+- **Gemme:** [Gemma Essenza dell'Alatreon I](gemma-essenza-dell-alatreon-i.md) ×10, [Gemma Supercarica furiosa III](gemma-supercarica-furiosa-iii.md) ×242, [Gemma Ritmo III](gemma-ritmo-iii.md) ×242
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

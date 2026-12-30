@@ -11,7 +11,7 @@ Materiale **comune** del [Lagiacrus](../mostri/062-lagiacrus.md), il mostro di g
 ## A cosa serve
 
 - **Armature:** [Set Lagiacrus](../armature/set-lagiacrus.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
-- **Gemme:** [Gemma Sovraccarico I](gemma-sovraccarico-i.md) ×28, [Gemma Essenza del Lagiacrus I](gemma-essenza-del-lagiacrus-i.md) ×10
+- **Gemme:** [Gemma Sovraccarico I](gemma-sovraccarico-i.md) ×28, [Gemma Essenza del Lagiacrus I](gemma-essenza-del-lagiacrus-i.md) ×10, [Gemma Doppio caricatore I](gemma-doppio-caricatore-i.md) ×34
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

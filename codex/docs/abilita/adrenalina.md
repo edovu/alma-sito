@@ -9,7 +9,7 @@
 | Categoria | Condizionale |
 | Livello massimo | 3 |
 | Armi | tutte |
-| Si trova su | armature, gemme |
+| Si trova su | armature, gemme, abilità combinate |
 
 </div>
 
@@ -104,6 +104,12 @@ Valgono solo con un'arma della loro classe.
 | [Gemma Maestro dell'Arco I](../oggetti/gemma-maestro-dell-arco-i.md) | [Arco](../armi/arco.md) | 3 |
 | [Gemma Dio delle Tonfa](../oggetti/gemma-dio-delle-tonfa.md) | [Tonfa](../armi/tonfa.md) | 3 |
 | [Gemma Maestro delle Tonfa I](../oggetti/gemma-maestro-delle-tonfa-i.md) | [Tonfa](../armi/tonfa.md) | 3 |
+
+### Abilità combinate
+
+| Combinata | Livelli dati |
+|---|---|
+| [Ferro e Piuma](ferro-e-piuma.md) | liv 1: +1, liv 2: +2, liv 3: +3 |
 
 
 ## Vedi anche

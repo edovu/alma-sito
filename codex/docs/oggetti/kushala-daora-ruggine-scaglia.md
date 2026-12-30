@@ -12,6 +12,7 @@ Materiale **comune** del [Kushala Daora ruggine](../mostri/088-kushala-daora-rug
 
 - **Armi:** Ghiaccio II (tutte le classi, ×273)
 - **Armature:** [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
+- **Gemme:** [Gemma Ultima danza III](gemma-ultima-danza-iii.md) ×242, [Gemma Raccolta rapida III](gemma-raccolta-rapida-iii.md) ×242
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

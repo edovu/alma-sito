@@ -11,6 +11,7 @@ Materiale **comune** del [Lunastra](../mostri/090-lunastra.md), il mostro di gra
 ## A cosa serve
 
 - **Armature:** [Set Lunastra](../armature/set-lunastra.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
+- **Gemme:** [Gemma Sfondamento III](gemma-sfondamento-iii.md) ×242, [Gemma Fiala concentrata III](gemma-fiala-concentrata-iii.md) ×242
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

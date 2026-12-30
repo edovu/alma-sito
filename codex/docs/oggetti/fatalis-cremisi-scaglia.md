@@ -11,6 +11,7 @@ Materiale **comune** del [Fatalis cremisi](../mostri/099-fatalis-cremisi.md), il
 ## A cosa serve
 
 - **Armature:** [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
+- **Gemme:** [Gemma Opera III](gemma-opera-iii.md) ×242, [Gemma Mirino III](gemma-mirino-iii.md) ×242
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato

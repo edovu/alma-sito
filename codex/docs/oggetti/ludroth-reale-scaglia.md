@@ -12,7 +12,7 @@ Materiale **comune** del [Ludroth Reale](../mostri/036-ludroth-reale.md), il mos
 
 - **Armi:** Acqua II (tutte le classi, ×227)
 - **Armature:** [Set Ludroth Reale](../armature/set-ludroth-reale.md) (T1 ×10 a pezzo, T2 ×18 a pezzo, T3 ×49 a pezzo, T4 ×93 a pezzo, T5 ×450 a pezzo)
-- **Gemme:** [Gemma Recupero I](gemma-recupero-i.md) ×17
+- **Gemme:** [Gemma Recupero I](gemma-recupero-i.md) ×17, [Gemma Punta d'acciaio I](gemma-punta-d-acciaio-i.md) ×34
 - Scambio al [Calderone](../villaggio/calderone.md): 10 materiali di un mostro → 5 della stessa rarità di un altro.
 
 ## Mercato
