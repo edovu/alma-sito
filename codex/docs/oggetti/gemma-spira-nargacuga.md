@@ -1,6 +1,6 @@
 # Gemma Spira Nargacuga
 
-Gemma fusa: [Difesa su](../abilita/difesa-su.md) +3, [Lampo](../abilita/lampo.md) +2.
+Gemma fusa: [Metabolismo](../abilita/metabolismo.md) +3, [Lampo](../abilita/lampo.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Bracciali Blangonga
 
-Gemma fusa: [Adrenalina](../abilita/adrenalina.md) +3, [Re del Kickboxing](../abilita/re-del-kickboxing.md) +1.
+Gemma fusa: [Ferro e Piuma](../abilita/ferro-e-piuma.md) +3, [Re del Kickboxing](../abilita/re-del-kickboxing.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Schinieri Yian Kut-Ku
 
-Gemma fusa: [Ricercatore](../abilita/ricercatore.md) +2, [Sovraccarico](../abilita/sovraccarico.md) +2.
+Gemma fusa: [Ricercatore](../abilita/ricercatore.md) +2, [Sovraccarico](../abilita/sovraccarico.md) +1.
 
 ## Dove si ottiene
 

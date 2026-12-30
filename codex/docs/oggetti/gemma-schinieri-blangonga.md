@@ -1,6 +1,6 @@
 # Gemma Schinieri Blangonga
 
-Gemma fusa: [Colpo disarmato](../abilita/colpo-disarmato.md) +2, [Oscurità](../abilita/oscurita.md) +2.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +2, [Stamina su](../abilita/stamina-su.md) +2, [Oscurità](../abilita/oscurita.md) +1.
 
 ## Dove si ottiene
 

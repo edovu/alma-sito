@@ -1,6 +1,6 @@
 # Gemma Schinieri Cephadrome
 
-Gemma fusa: [Difesa su](../abilita/difesa-su.md) +3, [Punto debole](../abilita/punto-debole.md) +2.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Punto debole](../abilita/punto-debole.md) +2.
 
 ## Dove si ottiene
 

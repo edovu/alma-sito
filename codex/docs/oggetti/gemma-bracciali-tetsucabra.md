@@ -1,6 +1,6 @@
 # Gemma Bracciali Tetsucabra
 
-Gemma fusa: [Guardia](../abilita/guardia.md) +3, [Ripresa](../abilita/ripresa.md) +2.
+Gemma fusa: [Roccaforte](../abilita/roccaforte.md) +3, [Ripresa](../abilita/ripresa.md) +2.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Schinieri Lunastra
 
-Gemma fusa: [Attacco su](../abilita/attacco-su.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Cotta Rathalos azzurro
 
-Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Tenacia](../abilita/tenacia.md) +1.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Sopravvivenza](../abilita/sopravvivenza.md) +1.
 
 ## Dove si ottiene
 

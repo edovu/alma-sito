@@ -1,6 +1,6 @@
 # Gemma Cotta Plesioth
 
-Gemma fusa: [Schivata critica](../abilita/schivata-critica.md) +3, [Medicina](../abilita/medicina.md) +1.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +2, [Anormalità](../abilita/anormalita.md) +1.
 
 ## Dove si ottiene
 

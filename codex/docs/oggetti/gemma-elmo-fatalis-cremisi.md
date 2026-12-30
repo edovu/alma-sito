@@ -1,6 +1,6 @@
 # Gemma Elmo Fatalis cremisi
 
-Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Opportunista](../abilita/opportunista.md) +1.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Furia](../abilita/furia.md) +1.
 
 ## Dove si ottiene
 

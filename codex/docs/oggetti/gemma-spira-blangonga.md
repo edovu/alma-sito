@@ -1,6 +1,6 @@
 # Gemma Spira Blangonga
 
-Gemma fusa: [Attacco perforante](../abilita/attacco-perforante.md) +2, [Vita su](../abilita/vita-su.md) +1.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Oscurità](../abilita/oscurita.md) +1.
 
 ## Dove si ottiene
 

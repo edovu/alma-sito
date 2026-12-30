@@ -36,42 +36,24 @@
 | [Set Gendrome](../armature/set-gendrome.md) | D | Stivali (1) |
 | [Set Insetto Tuono](../armature/set-insetto-tuono.md) | D | Guanti (1 → 2) |
 | [Set Iodrome](../armature/set-iodrome.md) | D | Elmo (1 → 2) |
-| [Set Gypceros](../armature/set-gypceros.md) | C | Cinta (1) |
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Guanti (1 → 2) |
-| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Torso (1 → 3) |
+| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Torso (1 → 2) |
 | [Set Nerscylla](../armature/set-nerscylla.md) | C | Guanti (1 → 2) |
-| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Elmo (1) |
 | [Set Plesioth](../armature/set-plesioth.md) | C | Torso (1) |
-| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Cinta (1 → 3) |
 | [Set Chameleos](../armature/set-chameleos.md) | B | Torso (1 → 2) |
-| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Stivali (1) |
 | [Set Najarala](../armature/set-najarala.md) | B | Stivali (1 → 2) |
-| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Torso (1 → 3) |
-| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Guanti (1 → 3) |
-| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Cinta (1 → 3) |
-| [Set Seregios](../armature/set-seregios.md) | A | Elmo (1 → 3) |
+| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Torso (1 → 2) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Cinta (1) |
+| [Set Seregios](../armature/set-seregios.md) | A | Elmo (1) |
 | [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Elmo (1 → 2) |
-| [Set Deviljho](../armature/set-deviljho.md) | A | Stivali (3) |
 | [Set Lunastra](../armature/set-lunastra.md) | A | Cinta (1 → 2) |
-| [Set Alatreon](../armature/set-alatreon.md) | S | Stivali (1 → 2) |
+| [Set Alatreon](../armature/set-alatreon.md) | S | Stivali (1) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Torso (1) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Elmo Iodrome | 2 | 1 |  | 0 |
-| Gemma Bracciali Hypnocatrice | 2 | 1 |  | 0 |
-| Gemma Bracciali Nerscylla | 2 | 1 |  | 0 |
-| Gemma Spira Remobra | 2 | 1 |  | 0 |
-| Gemma Bracciali Grande Insetto Tuono | 2 | 1 |  | 0 |
-| Gemma Cotta Ioprey | 3 | 1 |  | 0 |
-| Gemma Cotta Ludroth Reale | 3 | 1 |  | 0 |
-| Gemma Cotta Rathian rosa | 3 | 1 |  | 0 |
-| Gemma Bracciali Congalala smeraldo | 3 | 1 |  | 0 |
-| Gemma Spira Plesioth verde | 3 | 1 |  | 0 |
-| Gemma Elmo Seregios | 3 | 1 |  | 0 |
-| Gemma Schinieri Deviljho | 3 | 1 |  | 0 |
 | Gemma Medicina I | 1 | 60 | Gioiello suiko ×3<br>Regina Vespoid: Carapace ×17 | 20.200 |
 | Gemma Medicina II | 2 | 200 | Gioiello scorrisangue ×8<br>Chameleos: Coda ×60<br>Khezu rosso: Pelle ×17 | 833.600 |
 | Gemma Medicina III | 3 | 300 | Gioiello lapislazuli ×10<br>Chameleos: Gemma ×242<br>Khezu rosso: Gemma ×95 | 2.500.000 |

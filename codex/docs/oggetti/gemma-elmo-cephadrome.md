@@ -1,6 +1,6 @@
 # Gemma Elmo Cephadrome
 
-Gemma fusa: [Status up](../abilita/status-up.md) +2, [Attacco perforante](../abilita/attacco-perforante.md) +1.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +2, [Oscurità](../abilita/oscurita.md) +1.
 
 ## Dove si ottiene
 

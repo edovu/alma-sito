@@ -1,6 +1,6 @@
 # Gemma Cotta Bulldrome
 
-Gemma fusa: [Schivata critica](../abilita/schivata-critica.md) +2, [Attacco fatica](../abilita/attacco-fatica.md) +1.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +2, [Attacco fatica](../abilita/attacco-fatica.md) +1.
 
 ## Dove si ottiene
 

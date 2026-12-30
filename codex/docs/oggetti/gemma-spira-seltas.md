@@ -1,6 +1,6 @@
 # Gemma Spira Seltas
 
-Gemma fusa: [Indebolito](../abilita/indebolito.md) +2, [Occhio critico](../abilita/occhio-critico.md) +1.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +2, [Lampo](../abilita/lampo.md) +1.
 
 ## Dove si ottiene
 

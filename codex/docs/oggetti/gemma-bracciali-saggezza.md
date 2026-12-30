@@ -1,6 +1,6 @@
 # Gemma Bracciali Saggezza
 
-Gemma fusa: [Difesa su](../abilita/difesa-su.md) +1.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +2, [Fortezza](../abilita/fortezza.md) +1.
 
 ## Dove si ottiene
 

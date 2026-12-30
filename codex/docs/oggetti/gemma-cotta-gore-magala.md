@@ -1,6 +1,6 @@
 # Gemma Cotta Gore Magala
 
-Gemma fusa: [Furia](../abilita/furia.md) +3, [Guardia](../abilita/guardia.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +3, [Roccaforte](../abilita/roccaforte.md) +1.
 
 ## Dove si ottiene
 

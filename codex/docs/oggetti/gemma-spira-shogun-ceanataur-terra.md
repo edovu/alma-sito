@@ -1,6 +1,6 @@
 # Gemma Spira Shogun Ceanataur terra
 
-Gemma fusa: [Furia](../abilita/furia.md) +3, [Indebolito](../abilita/indebolito.md) +1.
+Gemma fusa: [Oscurità](../abilita/oscurita.md) +2, [Furia](../abilita/furia.md) +1.
 
 ## Dove si ottiene
 

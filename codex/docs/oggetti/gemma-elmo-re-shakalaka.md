@@ -1,6 +1,6 @@
 # Gemma Elmo Re Shakalaka
 
-Gemma fusa: [Incessante](../abilita/incessante.md) +3.
+Gemma fusa: [Furia](../abilita/furia.md) +3.
 
 ## Dove si ottiene
 

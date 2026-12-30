@@ -1,6 +1,6 @@
 # Gemma Bracciali Gravios nero
 
-Gemma fusa: [Artiglieria](../abilita/artiglieria.md) +3, [Balistica](../abilita/balistica.md) +1.
+Gemma fusa: [Metabolismo](../abilita/metabolismo.md) +2, [Sovraccarico](../abilita/sovraccarico.md) +1.
 
 ## Dove si ottiene
 

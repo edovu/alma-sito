@@ -1,6 +1,6 @@
 # Gemma Cotta Kushala Daora
 
-Gemma fusa: [Difesa su](../abilita/difesa-su.md) +3, [Sopravvivenza](../abilita/sopravvivenza.md) +2.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Sopravvivenza](../abilita/sopravvivenza.md) +1.
 
 ## Dove si ottiene
 

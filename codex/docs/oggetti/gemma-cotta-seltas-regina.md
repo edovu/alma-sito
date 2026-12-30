@@ -1,6 +1,6 @@
 # Gemma Cotta Seltas Regina
 
-Gemma fusa: [Spirito di gruppo](../abilita/spirito-di-gruppo.md) +2, [Colpo fortunato](../abilita/colpo-fortunato.md) +1.
+Gemma fusa: [Spirito di gruppo](../abilita/spirito-di-gruppo.md) +2, [Giocoliere](../abilita/giocoliere.md) +1.
 
 ## Dove si ottiene
 

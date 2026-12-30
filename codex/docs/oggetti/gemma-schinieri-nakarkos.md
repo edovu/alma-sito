@@ -1,6 +1,6 @@
 # Gemma Schinieri Nakarkos
 
-Gemma fusa: [Furia](../abilita/furia.md) +3, [Vita su](../abilita/vita-su.md) +2.
+Gemma fusa: [Furia](../abilita/furia.md) +3, [Fortezza](../abilita/fortezza.md) +2.
 
 ## Dove si ottiene
 

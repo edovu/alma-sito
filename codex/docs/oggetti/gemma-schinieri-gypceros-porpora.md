@@ -1,6 +1,6 @@
 # Gemma Schinieri Gypceros porpora
 
-Gemma fusa: [Attacco su](../abilita/attacco-su.md) +3, [Attacco Status](../abilita/attacco-status.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +3, [Attacco Status](../abilita/attacco-status.md) +1.
 
 ## Dove si ottiene
 

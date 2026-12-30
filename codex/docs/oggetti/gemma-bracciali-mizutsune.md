@@ -1,6 +1,6 @@
 # Gemma Bracciali Mizutsune
 
-Gemma fusa: [Fomentare](../abilita/fomentare.md) +2, [Evasione potente](../abilita/evasione-potente.md) +1.
+Gemma fusa: [Fomentare](../abilita/fomentare.md) +2, [Punto debole](../abilita/punto-debole.md) +1.
 
 ## Dove si ottiene
 

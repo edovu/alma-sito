@@ -1,6 +1,6 @@
 # Gemma Cotta Rathian dorata
 
-Gemma fusa: [Anormalità](../abilita/anormalita.md) +3.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +1.
 
 ## Dove si ottiene
 

@@ -14,8 +14,8 @@ Armatura di **rango B**, con i materiali del [Gypceros porpora](../mostri/051-gy
 |---|---|---|---|---|---|
 | Elmo Gypceros porpora | 57 | 1 | [Evasione](../abilita/evasione.md) 1 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×10 | 2.450 |
 | Cotta Gypceros porpora | 57 | 1 | [Status up](../abilita/status-up.md) 1 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×10 | 2.450 |
-| Bracciali Gypceros porpora | 57 | 1 | [Evasione potente](../abilita/evasione-potente.md) 1 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×10 | 2.450 |
-| Spira Gypceros porpora | 57 | — | [Medicina](../abilita/medicina.md) 1 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×10 | 2.450 |
+| Bracciali Gypceros porpora | 57 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×10 | 2.450 |
+| Spira Gypceros porpora | 57 | — | [Punto debole](../abilita/punto-debole.md) 1 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×10 | 2.450 |
 | Schinieri Gypceros porpora | 57 | — | [Attacco Status](../abilita/attacco-status.md) 1 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×10 | 2.450 |
 | **Totale** | **285** | **3** |  |  |  |
 
@@ -29,8 +29,8 @@ Armatura di **rango B**, con i materiali del [Gypceros porpora](../mostri/051-gy
 |---|---|---|---|---|---|
 | Elmo Gypceros porpora | 263 | 2 | [Evasione](../abilita/evasione.md) 2 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×18<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×4 | 20.860 |
 | Cotta Gypceros porpora | 263 | 2 | [Status up](../abilita/status-up.md) 2 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×18<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×4 | 20.860 |
-| Bracciali Gypceros porpora | 263 | 2 | [Evasione potente](../abilita/evasione-potente.md) 2 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×18<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×4 | 20.860 |
-| Spira Gypceros porpora | 263 | 2 | [Medicina](../abilita/medicina.md) 2 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×18<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×4 | 20.860 |
+| Bracciali Gypceros porpora | 263 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×18<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×4 | 20.860 |
+| Spira Gypceros porpora | 263 | 2 | [Punto debole](../abilita/punto-debole.md) 2 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×18<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×4 | 20.860 |
 | Schinieri Gypceros porpora | 263 | 2 | [Attacco Status](../abilita/attacco-status.md) 1 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×18<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×4 | 20.860 |
 | **Totale** | **1.315** | **5** |  |  |  |
 
@@ -44,8 +44,8 @@ Armatura di **rango B**, con i materiali del [Gypceros porpora](../mostri/051-gy
 |---|---|---|---|---|---|
 | Elmo Gypceros porpora | 402 | 2-1 | [Evasione](../abilita/evasione.md) 2 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×49<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.080 |
 | Cotta Gypceros porpora | 402 | 2-2 | [Anormalità](../abilita/anormalita.md) 1 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×49<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.080 |
-| Bracciali Gypceros porpora | 402 | 2 | [Evasione potente](../abilita/evasione-potente.md) 2 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×49<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.080 |
-| Spira Gypceros porpora | 402 | 2 | [Medicina](../abilita/medicina.md) 2 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×49<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.080 |
+| Bracciali Gypceros porpora | 402 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×49<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.080 |
+| Spira Gypceros porpora | 402 | 2 | [Punto debole](../abilita/punto-debole.md) 2 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×49<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.080 |
 | Schinieri Gypceros porpora | 402 | 2 | [Attacco Status](../abilita/attacco-status.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×49<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.080 |
 | **Totale** | **2.010** | **7** |  |  |  |
 
@@ -59,8 +59,8 @@ Armatura di **rango B**, con i materiali del [Gypceros porpora](../mostri/051-gy
 |---|---|---|---|---|---|
 | Elmo Gypceros porpora | 527 | 3-2 | [Evasione](../abilita/evasione.md) 2 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×93<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×48<br>[Gypceros porpora: Gemma](../oggetti/gypceros-porpora-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 101.860 |
 | Cotta Gypceros porpora | 527 | 3-2 | [Anormalità](../abilita/anormalita.md) 1 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×93<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×48<br>[Gypceros porpora: Gemma](../oggetti/gypceros-porpora-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 101.860 |
-| Bracciali Gypceros porpora | 527 | 3-1 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×93<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×48<br>[Gypceros porpora: Gemma](../oggetti/gypceros-porpora-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 101.860 |
-| Spira Gypceros porpora | 527 | 3 | [Medicina](../abilita/medicina.md) 3 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×93<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×48<br>[Gypceros porpora: Gemma](../oggetti/gypceros-porpora-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 101.860 |
+| Bracciali Gypceros porpora | 527 | 3-1 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×93<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×48<br>[Gypceros porpora: Gemma](../oggetti/gypceros-porpora-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 101.860 |
+| Spira Gypceros porpora | 527 | 3 | [Punto debole](../abilita/punto-debole.md) 3 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×93<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×48<br>[Gypceros porpora: Gemma](../oggetti/gypceros-porpora-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 101.860 |
 | Schinieri Gypceros porpora | 527 | 3-1 | [Attacco Status](../abilita/attacco-status.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×93<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×48<br>[Gypceros porpora: Gemma](../oggetti/gypceros-porpora-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 101.860 |
 | **Totale** | **2.635** | **9** |  |  |  |
 
@@ -72,11 +72,11 @@ Armatura di **rango B**, con i materiali del [Gypceros porpora](../mostri/051-gy
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Gypceros porpora | 677 | 3-2 | [Evasione](../abilita/evasione.md) 3<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×450<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×270<br>[Gypceros porpora: Gemma](../oggetti/gypceros-porpora-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 219.810 |
+| Elmo Gypceros porpora | 677 | 3-2 | [Evasione assoluta](../abilita/evasione-assoluta.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×450<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×270<br>[Gypceros porpora: Gemma](../oggetti/gypceros-porpora-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 219.810 |
 | Cotta Gypceros porpora | 677 | 3-3-1 | [Anormalità](../abilita/anormalita.md) 3<br>[Ripresa](../abilita/ripresa.md) 1 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×450<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×270<br>[Gypceros porpora: Gemma](../oggetti/gypceros-porpora-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 219.810 |
-| Bracciali Gypceros porpora | 677 | 3 | [Evasione assoluta](../abilita/evasione-assoluta.md) 2<br>[Vita su](../abilita/vita-su.md) 3<br>[Dea bendata](../abilita/dea-bendata.md) 1 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×450<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×270<br>[Gypceros porpora: Gemma](../oggetti/gypceros-porpora-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 219.810 |
-| Spira Gypceros porpora | 677 | 3-2 | [Occhio critico](../abilita/occhio-critico.md) 2<br>[Medicina](../abilita/medicina.md) 2 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×450<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×270<br>[Gypceros porpora: Gemma](../oggetti/gypceros-porpora-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 219.810 |
-| Schinieri Gypceros porpora | 677 | 3-2 | [Attacco Status](../abilita/attacco-status.md) 1<br>[Attacco su](../abilita/attacco-su.md) 3 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×450<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×270<br>[Gypceros porpora: Gemma](../oggetti/gypceros-porpora-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 219.810 |
+| Bracciali Gypceros porpora | 677 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Dea bendata](../abilita/dea-bendata.md) 1<br>[Evasione assoluta](../abilita/evasione-assoluta.md) 1 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×450<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×270<br>[Gypceros porpora: Gemma](../oggetti/gypceros-porpora-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 219.810 |
+| Spira Gypceros porpora | 677 | 3-2 | [Punto debole](../abilita/punto-debole.md) 3<br>[Giocoliere](../abilita/giocoliere.md) 2 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×450<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×270<br>[Gypceros porpora: Gemma](../oggetti/gypceros-porpora-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 219.810 |
+| Schinieri Gypceros porpora | 677 | 3-2 | [Attacco Status](../abilita/attacco-status.md) 1<br>[Furia](../abilita/furia.md) 3 | [Gypceros porpora: Pelle](../oggetti/gypceros-porpora-pelle.md) ×450<br>[Gypceros porpora: Cresta](../oggetti/gypceros-porpora-cresta.md) ×270<br>[Gypceros porpora: Gemma](../oggetti/gypceros-porpora-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 219.810 |
 | **Totale** | **3.385** | **10** |  |  |  |
 
 </div>
@@ -93,6 +93,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.9 | Passando da **T4** a **T5** un'abilità non perde più punti |
+| 0.14.9 | Per questo **60 pezzi** hanno un'abilità diversa anche nei gradi più bassi |
+| 0.14.9 | Le **gemme fuse** hanno le nuove abilità del loro pezzo |
 | 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
 | 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |

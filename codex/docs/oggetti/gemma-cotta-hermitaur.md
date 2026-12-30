@@ -1,6 +1,6 @@
 # Gemma Cotta Hermitaur
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +2.
+Gemma fusa: [Metabolismo](../abilita/metabolismo.md) +2, [Fortezza](../abilita/fortezza.md) +1.
 
 ## Dove si ottiene
 

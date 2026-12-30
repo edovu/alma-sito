@@ -12,7 +12,7 @@ Armatura di **rango D**, con i materiali del [Ioprey](../mostri/011-ioprey.md) (
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Ioprey | 17 | — | [Status up](../abilita/status-up.md) 1 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×10 | 340 |
+| Elmo Ioprey | 17 | — | [Colpo doppio](../abilita/colpo-doppio.md) 1 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×10 | 340 |
 | Cotta Ioprey | 17 | — | [Medicina](../abilita/medicina.md) 1 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×10 | 340 |
 | Bracciali Ioprey | 17 | — | [Recupero](../abilita/recupero.md) 1 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×10 | 340 |
 | Spira Ioprey | 17 | — | [Rifornimento](../abilita/rifornimento.md) 1 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×10 | 340 |
@@ -27,7 +27,7 @@ Armatura di **rango D**, con i materiali del [Ioprey](../mostri/011-ioprey.md) (
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Ioprey | 229 | — | [Status up](../abilita/status-up.md) 2 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×18<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×4 | 16.510 |
+| Elmo Ioprey | 229 | — | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×18<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×4 | 16.510 |
 | Cotta Ioprey | 229 | — | [Medicina](../abilita/medicina.md) 2 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×18<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×4 | 16.510 |
 | Bracciali Ioprey | 229 | — | [Recupero](../abilita/recupero.md) 2 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×18<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×4 | 16.510 |
 | Spira Ioprey | 229 | — | [Vita su](../abilita/vita-su.md) 2<br>[Rifornimento](../abilita/rifornimento.md) 1 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×18<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×4 | 16.510 |
@@ -42,7 +42,7 @@ Armatura di **rango D**, con i materiali del [Ioprey](../mostri/011-ioprey.md) (
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Ioprey | 378 | 2 | [Status up](../abilita/status-up.md) 2 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×49<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.770 |
+| Elmo Ioprey | 378 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×49<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.770 |
 | Cotta Ioprey | 378 | 2 | [Medicina](../abilita/medicina.md) 2 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×49<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.770 |
 | Bracciali Ioprey | 378 | 2 | [Recupero](../abilita/recupero.md) 2 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×49<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.770 |
 | Spira Ioprey | 378 | 2 | [Vita su](../abilita/vita-su.md) 2<br>[Rifornimento](../abilita/rifornimento.md) 1 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×49<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 54.770 |
@@ -57,7 +57,7 @@ Armatura di **rango D**, con i materiali del [Ioprey](../mostri/011-ioprey.md) (
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Ioprey | 509 | 3 | [Status up](../abilita/status-up.md) 3 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×93<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×48<br>[Ioprey: Sacca velenosa](../oggetti/ioprey-sacca-velenosa.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 93.510 |
+| Elmo Ioprey | 509 | 3 | [Colpo doppio](../abilita/colpo-doppio.md) 3 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×93<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×48<br>[Ioprey: Sacca velenosa](../oggetti/ioprey-sacca-velenosa.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 93.510 |
 | Cotta Ioprey | 509 | 3 | [Medicina](../abilita/medicina.md) 3 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×93<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×48<br>[Ioprey: Sacca velenosa](../oggetti/ioprey-sacca-velenosa.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 93.510 |
 | Bracciali Ioprey | 509 | 3 | [Recupero](../abilita/recupero.md) 3 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×93<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×48<br>[Ioprey: Sacca velenosa](../oggetti/ioprey-sacca-velenosa.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 93.510 |
 | Spira Ioprey | 509 | 2 | [Vita su](../abilita/vita-su.md) 3<br>[Rifornimento](../abilita/rifornimento.md) 1 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×93<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×48<br>[Ioprey: Sacca velenosa](../oggetti/ioprey-sacca-velenosa.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 93.510 |
@@ -72,11 +72,11 @@ Armatura di **rango D**, con i materiali del [Ioprey](../mostri/011-ioprey.md) (
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Ioprey | 670 | 3 | [Status up](../abilita/status-up.md) 3 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×450<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×270<br>[Ioprey: Sacca velenosa](../oggetti/ioprey-sacca-velenosa.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 209.560 |
-| Cotta Ioprey | 670 | 3 | [Medicina](../abilita/medicina.md) 3 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×450<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×270<br>[Ioprey: Sacca velenosa](../oggetti/ioprey-sacca-velenosa.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 209.560 |
-| Bracciali Ioprey | 670 | 3 | [Recupero](../abilita/recupero.md) 3 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×450<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×270<br>[Ioprey: Sacca velenosa](../oggetti/ioprey-sacca-velenosa.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 209.560 |
-| Spira Ioprey | 670 | 3 | [Vita su](../abilita/vita-su.md) 3<br>[Rifornimento](../abilita/rifornimento.md) 1 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×450<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×270<br>[Ioprey: Sacca velenosa](../oggetti/ioprey-sacca-velenosa.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 209.560 |
-| Schinieri Ioprey | 670 | 3 | [Evasione assoluta](../abilita/evasione-assoluta.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×450<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×270<br>[Ioprey: Sacca velenosa](../oggetti/ioprey-sacca-velenosa.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 209.560 |
+| Elmo Ioprey | 670 | 3 | [Colpo doppio](../abilita/colpo-doppio.md) 3 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×450<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×270<br>[Ioprey: Sacca velenosa](../oggetti/ioprey-sacca-velenosa.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 209.560 |
+| Cotta Ioprey | 670 | 3 | [Anormalità](../abilita/anormalita.md) 3 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×450<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×270<br>[Ioprey: Sacca velenosa](../oggetti/ioprey-sacca-velenosa.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 209.560 |
+| Bracciali Ioprey | 670 | 3 | [Sopravvivenza](../abilita/sopravvivenza.md) 2 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×450<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×270<br>[Ioprey: Sacca velenosa](../oggetti/ioprey-sacca-velenosa.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 209.560 |
+| Spira Ioprey | 670 | 3 | [Fortezza](../abilita/fortezza.md) 3<br>[Rifornimento](../abilita/rifornimento.md) 1 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×450<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×270<br>[Ioprey: Sacca velenosa](../oggetti/ioprey-sacca-velenosa.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 209.560 |
+| Schinieri Ioprey | 670 | 3 | [Evasione assoluta](../abilita/evasione-assoluta.md) 3<br>[Instancabile](../abilita/instancabile.md) 1 | [Ioprey: Scaglia](../oggetti/ioprey-scaglia.md) ×450<br>[Ioprey: Pelle](../oggetti/ioprey-pelle.md) ×270<br>[Ioprey: Sacca velenosa](../oggetti/ioprey-sacca-velenosa.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 209.560 |
 | **Totale** | **3.350** | **5** |  |  |  |
 
 </div>
@@ -93,6 +93,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.9 | Passando da **T4** a **T5** un'abilità non perde più punti |
+| 0.14.9 | Per questo **60 pezzi** hanno un'abilità diversa anche nei gradi più bassi |
+| 0.14.9 | Le **gemme fuse** hanno le nuove abilità del loro pezzo |
 | 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
 | 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |

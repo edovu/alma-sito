@@ -1,6 +1,6 @@
 # Gemma Elmo Plesioth
 
-Gemma fusa: [Guardia](../abilita/guardia.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
+Gemma fusa: [Roccaforte](../abilita/roccaforte.md) +3, [Punto debole](../abilita/punto-debole.md) +1.
 
 ## Dove si ottiene
 

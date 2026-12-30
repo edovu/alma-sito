@@ -1,6 +1,6 @@
 # Gemma Bracciali Rathian
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Guardia](../abilita/guardia.md) +1.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Roccaforte](../abilita/roccaforte.md) +1.
 
 ## Dove si ottiene
 

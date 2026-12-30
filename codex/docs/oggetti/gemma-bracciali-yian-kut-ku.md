@@ -1,6 +1,6 @@
 # Gemma Bracciali Yian Kut-Ku
 
-Gemma fusa: [Attacco su](../abilita/attacco-su.md) +3, [Stamina su](../abilita/stamina-su.md) +2.
+Gemma fusa: [Furia](../abilita/furia.md) +3, [Stamina su](../abilita/stamina-su.md) +2.
 
 ## Dove si ottiene
 

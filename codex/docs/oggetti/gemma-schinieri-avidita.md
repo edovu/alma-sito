@@ -1,6 +1,6 @@
 # Gemma Schinieri Avidità
 
-Gemma fusa: [Guardia](../abilita/guardia.md) +1.
+Gemma fusa: [Roccaforte](../abilita/roccaforte.md) +2.
 
 ## Dove si ottiene
 

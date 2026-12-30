@@ -1,6 +1,6 @@
 # Gemma Spira Ioprey
 
-Gemma fusa: [Vita su](../abilita/vita-su.md) +3, [Rifornimento](../abilita/rifornimento.md) +1.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Rifornimento](../abilita/rifornimento.md) +1.
 
 ## Dove si ottiene
 

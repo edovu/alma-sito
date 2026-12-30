@@ -1,6 +1,6 @@
 # Gemma Cotta Plesioth verde
 
-Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +3, [Guardia](../abilita/guardia.md) +3.
+Gemma fusa: [Roccaforte](../abilita/roccaforte.md) +3, [Lampo](../abilita/lampo.md) +2.
 
 ## Dove si ottiene
 

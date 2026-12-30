@@ -1,6 +1,6 @@
 # Gemma Bracciali Iodrome
 
-Gemma fusa: [Recupero](../abilita/recupero.md) +2, [Amicizia](../abilita/amicizia.md) +1.
+Gemma fusa: [Sopravvivenza](../abilita/sopravvivenza.md) +2, [Fratellanza](../abilita/fratellanza.md) +1.
 
 ## Dove si ottiene
 

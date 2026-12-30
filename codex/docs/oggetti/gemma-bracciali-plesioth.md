@@ -1,6 +1,6 @@
 # Gemma Bracciali Plesioth
 
-Gemma fusa: [Vita su](../abilita/vita-su.md) +3, [Anormalità](../abilita/anormalita.md) +2.
+Gemma fusa: [Instancabile](../abilita/instancabile.md) +3, [Anormalità](../abilita/anormalita.md) +2.
 
 ## Dove si ottiene
 

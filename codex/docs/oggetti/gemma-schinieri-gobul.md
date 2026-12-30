@@ -1,6 +1,6 @@
 # Gemma Schinieri Gobul
 
-Gemma fusa: [Vita su](../abilita/vita-su.md) +3, [Metabolismo](../abilita/metabolismo.md) +2.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Metabolismo](../abilita/metabolismo.md) +2.
 
 ## Dove si ottiene
 

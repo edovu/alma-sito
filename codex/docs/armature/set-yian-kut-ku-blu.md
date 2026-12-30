@@ -13,8 +13,8 @@ Armatura di **rango C**, con i materiali del [Yian Kut-Ku blu](../mostri/044-yia
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Yian Kut-Ku blu | 50 | — | [Balistica](../abilita/balistica.md) 1 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×10 | 2.020 |
-| Cotta Yian Kut-Ku blu | 50 | 1 | [Artiglieria](../abilita/artiglieria.md) 1 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×10 | 2.020 |
-| Bracciali Yian Kut-Ku blu | 50 | — | [Cartucciera](../abilita/cartucciera.md) 1 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×10 | 2.020 |
+| Cotta Yian Kut-Ku blu | 50 | 1 | [Punto debole](../abilita/punto-debole.md) 1 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×10 | 2.020 |
+| Bracciali Yian Kut-Ku blu | 50 | — | [Colpo doppio](../abilita/colpo-doppio.md) 1 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×10 | 2.020 |
 | Spira Yian Kut-Ku blu | 50 | — | [Ripresa](../abilita/ripresa.md) 1 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×10 | 2.020 |
 | Schinieri Yian Kut-Ku blu | 50 | — | [Opportunista](../abilita/opportunista.md) 1 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×10 | 2.020 |
 | **Totale** | **250** | **1** |  |  |  |
@@ -28,8 +28,8 @@ Armatura di **rango C**, con i materiali del [Yian Kut-Ku blu](../mostri/044-yia
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Yian Kut-Ku blu | 257 | 2 | [Balistica](../abilita/balistica.md) 2 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×18<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×4 | 20.080 |
-| Cotta Yian Kut-Ku blu | 257 | 2 | [Artiglieria](../abilita/artiglieria.md) 2 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×18<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×4 | 20.080 |
-| Bracciali Yian Kut-Ku blu | 257 | 2 | [Cartucciera](../abilita/cartucciera.md) 2 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×18<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×4 | 20.080 |
+| Cotta Yian Kut-Ku blu | 257 | 2 | [Punto debole](../abilita/punto-debole.md) 2 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×18<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×4 | 20.080 |
+| Bracciali Yian Kut-Ku blu | 257 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×18<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×4 | 20.080 |
 | Spira Yian Kut-Ku blu | 257 | — | [Ripresa](../abilita/ripresa.md) 2 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×18<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×4 | 20.080 |
 | Schinieri Yian Kut-Ku blu | 257 | — | [Opportunista](../abilita/opportunista.md) 2 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×18<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×4 | 20.080 |
 | **Totale** | **1.285** | **3** |  |  |  |
@@ -43,8 +43,8 @@ Armatura di **rango C**, con i materiali del [Yian Kut-Ku blu](../mostri/044-yia
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Yian Kut-Ku blu | 397 | 2 | [Sovraccarico](../abilita/sovraccarico.md) 1 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×49<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.780 |
-| Cotta Yian Kut-Ku blu | 397 | 2 | [Artiglieria](../abilita/artiglieria.md) 2 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×49<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.780 |
-| Bracciali Yian Kut-Ku blu | 397 | 2 | [Cartucciera](../abilita/cartucciera.md) 2 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×49<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.780 |
+| Cotta Yian Kut-Ku blu | 397 | 2 | [Punto debole](../abilita/punto-debole.md) 2 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×49<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.780 |
+| Bracciali Yian Kut-Ku blu | 397 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×49<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.780 |
 | Spira Yian Kut-Ku blu | 397 | 2 | [Ripresa](../abilita/ripresa.md) 2 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×49<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.780 |
 | Schinieri Yian Kut-Ku blu | 397 | 2 | [Opportunista](../abilita/opportunista.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×49<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 60.780 |
 | **Totale** | **1.985** | **5** |  |  |  |
@@ -58,8 +58,8 @@ Armatura di **rango C**, con i materiali del [Yian Kut-Ku blu](../mostri/044-yia
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Yian Kut-Ku blu | 524 | 3-2 | [Sovraccarico](../abilita/sovraccarico.md) 1 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×93<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×48<br>[Yian Kut-Ku blu: Gemma](../oggetti/yian-kut-ku-blu-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.390 |
-| Cotta Yian Kut-Ku blu | 524 | 3-1 | [Artiglieria](../abilita/artiglieria.md) 3 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×93<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×48<br>[Yian Kut-Ku blu: Gemma](../oggetti/yian-kut-ku-blu-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.390 |
-| Bracciali Yian Kut-Ku blu | 524 | 3 | [Cartucciera](../abilita/cartucciera.md) 2 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×93<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×48<br>[Yian Kut-Ku blu: Gemma](../oggetti/yian-kut-ku-blu-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.390 |
+| Cotta Yian Kut-Ku blu | 524 | 3-1 | [Punto debole](../abilita/punto-debole.md) 3 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×93<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×48<br>[Yian Kut-Ku blu: Gemma](../oggetti/yian-kut-ku-blu-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.390 |
+| Bracciali Yian Kut-Ku blu | 524 | 3 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×93<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×48<br>[Yian Kut-Ku blu: Gemma](../oggetti/yian-kut-ku-blu-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.390 |
 | Spira Yian Kut-Ku blu | 524 | 3 | [Ripresa](../abilita/ripresa.md) 2<br>[Sovraccarico](../abilita/sovraccarico.md) 1 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×93<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×48<br>[Yian Kut-Ku blu: Gemma](../oggetti/yian-kut-ku-blu-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.390 |
 | Schinieri Yian Kut-Ku blu | 524 | 3 | [Opportunista](../abilita/opportunista.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×93<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×48<br>[Yian Kut-Ku blu: Gemma](../oggetti/yian-kut-ku-blu-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.390 |
 | **Totale** | **2.620** | **7** |  |  |  |
@@ -72,11 +72,11 @@ Armatura di **rango C**, con i materiali del [Yian Kut-Ku blu](../mostri/044-yia
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Yian Kut-Ku blu | 676 | 3-2 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Amicizia](../abilita/amicizia.md) 1 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×450<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×270<br>[Yian Kut-Ku blu: Gemma](../oggetti/yian-kut-ku-blu-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 218.010 |
-| Cotta Yian Kut-Ku blu | 676 | 3 | [Sovraccarico](../abilita/sovraccarico.md) 2<br>[Stamina su](../abilita/stamina-su.md) 3 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×450<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×270<br>[Yian Kut-Ku blu: Gemma](../oggetti/yian-kut-ku-blu-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 218.010 |
-| Bracciali Yian Kut-Ku blu | 676 | 3-2 | [Artiglieria](../abilita/artiglieria.md) 2<br>[Cartucciera](../abilita/cartucciera.md) 2 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×450<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×270<br>[Yian Kut-Ku blu: Gemma](../oggetti/yian-kut-ku-blu-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 218.010 |
-| Spira Yian Kut-Ku blu | 676 | 3-1 | [Ripresa](../abilita/ripresa.md) 2<br>[Sovraccarico](../abilita/sovraccarico.md) 2 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×450<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×270<br>[Yian Kut-Ku blu: Gemma](../oggetti/yian-kut-ku-blu-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 218.010 |
-| Schinieri Yian Kut-Ku blu | 676 | 3-2 | [Opportunista](../abilita/opportunista.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×450<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×270<br>[Yian Kut-Ku blu: Gemma](../oggetti/yian-kut-ku-blu-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 218.010 |
+| Elmo Yian Kut-Ku blu | 676 | 3-2 | [Sovraccarico](../abilita/sovraccarico.md) 1<br>[Cacciatore notturno](../abilita/cacciatore-notturno.md) 2 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×450<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×270<br>[Yian Kut-Ku blu: Gemma](../oggetti/yian-kut-ku-blu-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 218.010 |
+| Cotta Yian Kut-Ku blu | 676 | 3 | [Punto debole](../abilita/punto-debole.md) 3<br>[Sovraccarico](../abilita/sovraccarico.md) 1 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×450<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×270<br>[Yian Kut-Ku blu: Gemma](../oggetti/yian-kut-ku-blu-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 218.010 |
+| Bracciali Yian Kut-Ku blu | 676 | 3-2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Giocoliere](../abilita/giocoliere.md) 2 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×450<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×270<br>[Yian Kut-Ku blu: Gemma](../oggetti/yian-kut-ku-blu-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 218.010 |
+| Spira Yian Kut-Ku blu | 676 | 3-1 | [Ripresa](../abilita/ripresa.md) 2<br>[Sovraccarico](../abilita/sovraccarico.md) 1<br>[Metabolismo](../abilita/metabolismo.md) 2 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×450<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×270<br>[Yian Kut-Ku blu: Gemma](../oggetti/yian-kut-ku-blu-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 218.010 |
+| Schinieri Yian Kut-Ku blu | 676 | 3-2 | [Furia](../abilita/furia.md) 2<br>[Scherma](../abilita/scherma.md) 1 | [Yian Kut-Ku blu: Scaglia](../oggetti/yian-kut-ku-blu-scaglia.md) ×450<br>[Yian Kut-Ku blu: Becco](../oggetti/yian-kut-ku-blu-becco.md) ×270<br>[Yian Kut-Ku blu: Gemma](../oggetti/yian-kut-ku-blu-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 218.010 |
 | **Totale** | **3.380** | **9** |  |  |  |
 
 </div>
@@ -93,6 +93,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.9 | Passando da **T4** a **T5** un'abilità non perde più punti |
+| 0.14.9 | Per questo **60 pezzi** hanno un'abilità diversa anche nei gradi più bassi |
+| 0.14.9 | Le **gemme fuse** hanno le nuove abilità del loro pezzo |
 | 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
 | 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |

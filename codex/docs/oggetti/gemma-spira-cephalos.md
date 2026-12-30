@@ -1,6 +1,6 @@
 # Gemma Spira Cephalos
 
-Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Colpo fortunato](../abilita/colpo-fortunato.md) +1.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Giocoliere](../abilita/giocoliere.md) +1.
 
 ## Dove si ottiene
 

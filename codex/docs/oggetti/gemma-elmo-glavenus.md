@@ -1,6 +1,6 @@
 # Gemma Elmo Glavenus
 
-Gemma fusa: [Status up](../abilita/status-up.md) +2, [Ferite aperte](../abilita/ferite-aperte.md) +2.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +2, [Giocoliere](../abilita/giocoliere.md) +2.
 
 ## Dove si ottiene
 

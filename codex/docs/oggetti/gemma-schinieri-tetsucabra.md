@@ -1,6 +1,6 @@
 # Gemma Schinieri Tetsucabra
 
-Gemma fusa: [Concentrazione](../abilita/concentrazione.md) +2, [Attacco perforante](../abilita/attacco-perforante.md) +2, [Maledizione](../abilita/maledizione.md) +1.
+Gemma fusa: [Oscurità](../abilita/oscurita.md) +2, [Colpo doppio](../abilita/colpo-doppio.md) +2, [Maledizione](../abilita/maledizione.md) +1.
 
 ## Dove si ottiene
 

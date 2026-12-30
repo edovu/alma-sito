@@ -12,7 +12,7 @@ Armatura di **rango C**, con i materiali del [Seltas Regina](../mostri/046-selta
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Seltas Regina | 52 | — | [Indebolito](../abilita/indebolito.md) 1 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×10 | 2.140 |
+| Elmo Seltas Regina | 52 | — | [Colpo doppio](../abilita/colpo-doppio.md) 1 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×10 | 2.140 |
 | Cotta Seltas Regina | 52 | 1 | [Spirito di gruppo](../abilita/spirito-di-gruppo.md) 1 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×10 | 2.140 |
 | Bracciali Seltas Regina | 52 | — | [Concentrazione](../abilita/concentrazione.md) 1 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×10 | 2.140 |
 | Spira Seltas Regina | 52 | — | [Attacco perforante](../abilita/attacco-perforante.md) 1 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×10 | 2.140 |
@@ -27,7 +27,7 @@ Armatura di **rango C**, con i materiali del [Seltas Regina](../mostri/046-selta
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Seltas Regina | 258 | 2 | [Indebolito](../abilita/indebolito.md) 2 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×18<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×4 | 20.300 |
+| Elmo Seltas Regina | 258 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×18<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×4 | 20.300 |
 | Cotta Seltas Regina | 258 | 2 | [Spirito di gruppo](../abilita/spirito-di-gruppo.md) 2 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×18<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×4 | 20.300 |
 | Bracciali Seltas Regina | 258 | 2 | [Concentrazione](../abilita/concentrazione.md) 2 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×18<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×4 | 20.300 |
 | Spira Seltas Regina | 258 | — | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×18<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×4 | 20.300 |
@@ -42,7 +42,7 @@ Armatura di **rango C**, con i materiali del [Seltas Regina](../mostri/046-selta
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Seltas Regina | 398 | 2 | [Indebolito](../abilita/indebolito.md) 2 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×49<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.150 |
+| Elmo Seltas Regina | 398 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×49<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.150 |
 | Cotta Seltas Regina | 398 | 2 | [Spirito di gruppo](../abilita/spirito-di-gruppo.md) 2 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×49<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.150 |
 | Bracciali Seltas Regina | 398 | 2 | [Concentrazione](../abilita/concentrazione.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×49<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.150 |
 | Spira Seltas Regina | 398 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 1 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×49<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×20<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×16 | 61.150 |
@@ -57,7 +57,7 @@ Armatura di **rango C**, con i materiali del [Seltas Regina](../mostri/046-selta
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Seltas Regina | 524 | 3-2 | [Indebolito](../abilita/indebolito.md) 2 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×93<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×48<br>[Seltas Regina: Gemma](../oggetti/seltas-regina-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.810 |
+| Elmo Seltas Regina | 524 | 3-2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×93<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×48<br>[Seltas Regina: Gemma](../oggetti/seltas-regina-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.810 |
 | Cotta Seltas Regina | 524 | 3-2 | [Spirito di gruppo](../abilita/spirito-di-gruppo.md) 2 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×93<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×48<br>[Seltas Regina: Gemma](../oggetti/seltas-regina-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.810 |
 | Bracciali Seltas Regina | 524 | 3 | [Concentrazione](../abilita/concentrazione.md) 2<br>[Opportunista](../abilita/opportunista.md) 1 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×93<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×48<br>[Seltas Regina: Gemma](../oggetti/seltas-regina-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.810 |
 | Spira Seltas Regina | 524 | 3 | [Oscurità](../abilita/oscurita.md) 1 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×93<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×48<br>[Seltas Regina: Gemma](../oggetti/seltas-regina-gemma.md) ×9<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×33 | 100.810 |
@@ -72,11 +72,11 @@ Armatura di **rango C**, con i materiali del [Seltas Regina](../mostri/046-selta
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Seltas Regina | 676 | 3-2 | [Status up](../abilita/status-up.md) 2<br>[Oscurità](../abilita/oscurita.md) 2 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×450<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×270<br>[Seltas Regina: Gemma](../oggetti/seltas-regina-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 218.520 |
-| Cotta Seltas Regina | 676 | 3-2 | [Spirito di gruppo](../abilita/spirito-di-gruppo.md) 2<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×450<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×270<br>[Seltas Regina: Gemma](../oggetti/seltas-regina-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 218.520 |
-| Bracciali Seltas Regina | 676 | 3-2 | [Allenato](../abilita/allenato.md) 2<br>[Opportunista](../abilita/opportunista.md) 2 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×450<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×270<br>[Seltas Regina: Gemma](../oggetti/seltas-regina-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 218.520 |
+| Elmo Seltas Regina | 676 | 3-2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Cacciatore notturno](../abilita/cacciatore-notturno.md) 2 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×450<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×270<br>[Seltas Regina: Gemma](../oggetti/seltas-regina-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 218.520 |
+| Cotta Seltas Regina | 676 | 3-2 | [Spirito di gruppo](../abilita/spirito-di-gruppo.md) 2<br>[Giocoliere](../abilita/giocoliere.md) 1 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×450<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×270<br>[Seltas Regina: Gemma](../oggetti/seltas-regina-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 218.520 |
+| Bracciali Seltas Regina | 676 | 3-2 | [Allenato](../abilita/allenato.md) 2<br>[Furia](../abilita/furia.md) 2 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×450<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×270<br>[Seltas Regina: Gemma](../oggetti/seltas-regina-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 218.520 |
 | Spira Seltas Regina | 676 | 3 | [Oscurità](../abilita/oscurita.md) 2<br>[Punto debole](../abilita/punto-debole.md) 2 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×450<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×270<br>[Seltas Regina: Gemma](../oggetti/seltas-regina-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 218.520 |
-| Schinieri Seltas Regina | 676 | 3-2 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Kickboxer](../abilita/kickboxer.md) 2 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×450<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×270<br>[Seltas Regina: Gemma](../oggetti/seltas-regina-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 218.520 |
+| Schinieri Seltas Regina | 676 | 3-2 | [Furia](../abilita/furia.md) 1<br>[Lampo](../abilita/lampo.md) 2 | [Seltas Regina: Carapace](../oggetti/seltas-regina-carapace.md) ×450<br>[Seltas Regina: Mandibola](../oggetti/seltas-regina-mandibola.md) ×270<br>[Seltas Regina: Gemma](../oggetti/seltas-regina-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 218.520 |
 | **Totale** | **3.380** | **9** |  |  |  |
 
 </div>
@@ -93,6 +93,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.9 | Passando da **T4** a **T5** un'abilità non perde più punti |
+| 0.14.9 | Per questo **60 pezzi** hanno un'abilità diversa anche nei gradi più bassi |
+| 0.14.9 | Le **gemme fuse** hanno le nuove abilità del loro pezzo |
 | 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
 | 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |

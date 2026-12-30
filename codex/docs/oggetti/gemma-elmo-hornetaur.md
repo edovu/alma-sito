@@ -1,6 +1,6 @@
 # Gemma Elmo Hornetaur
 
-Gemma fusa: [Difesa su](../abilita/difesa-su.md) +2.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Bracciali Cephalos
 
-Gemma fusa: [Incessante](../abilita/incessante.md) +3.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +3.
 
 ## Dove si ottiene
 

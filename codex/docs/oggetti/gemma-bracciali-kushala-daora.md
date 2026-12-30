@@ -1,6 +1,6 @@
 # Gemma Bracciali Kushala Daora
 
-Gemma fusa: [Evasione](../abilita/evasione.md) +2, [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) +1.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Fomentare](../abilita/fomentare.md) +1.
 
 ## Dove si ottiene
 

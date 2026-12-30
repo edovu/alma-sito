@@ -1,6 +1,6 @@
 # Gemma Bracciali Lunastra
 
-Gemma fusa: [Evasione](../abilita/evasione.md) +3, [Cacciatore notturno](../abilita/cacciatore-notturno.md) +2.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Cacciatore notturno](../abilita/cacciatore-notturno.md) +2.
 
 ## Dove si ottiene
 

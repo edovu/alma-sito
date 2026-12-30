@@ -1,6 +1,6 @@
 # Gemma Cotta Blango
 
-Gemma fusa: [Difesa su](../abilita/difesa-su.md) +3.
+Gemma fusa: [Metabolismo](../abilita/metabolismo.md) +3.
 
 ## Dove si ottiene
 

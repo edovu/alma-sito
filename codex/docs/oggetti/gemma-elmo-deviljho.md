@@ -1,6 +1,6 @@
 # Gemma Elmo Deviljho
 
-Gemma fusa: [Furia](../abilita/furia.md) +3, [Evasione](../abilita/evasione.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +1, [Evasione assoluta](../abilita/evasione-assoluta.md) +1.
 
 ## Dove si ottiene
 

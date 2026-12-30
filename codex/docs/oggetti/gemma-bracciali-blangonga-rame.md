@@ -1,6 +1,6 @@
 # Gemma Bracciali Blangonga rame
 
-Gemma fusa: [Colpo disarmato](../abilita/colpo-disarmato.md) +3, [Carica su](../abilita/carica-su.md) +1.
+Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Kickboxer](../abilita/kickboxer.md) +1.
 
 ## Dove si ottiene
 

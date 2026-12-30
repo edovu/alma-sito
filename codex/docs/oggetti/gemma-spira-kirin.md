@@ -1,6 +1,6 @@
 # Gemma Spira Kirin
 
-Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Colpo doppio](../abilita/colpo-doppio.md) +2.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +2.
 
 ## Dove si ottiene
 

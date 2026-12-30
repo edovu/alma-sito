@@ -1,6 +1,6 @@
 # Gemma Schinieri Glavenus
 
-Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Spaccamostri](../abilita/spaccamostri.md) +3.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Ferite aperte](../abilita/ferite-aperte.md) +2.
 
 ## Dove si ottiene
 

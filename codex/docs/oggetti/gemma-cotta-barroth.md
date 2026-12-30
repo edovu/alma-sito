@@ -1,6 +1,6 @@
 # Gemma Cotta Barroth
 
-Gemma fusa: [Concentrazione](../abilita/concentrazione.md) +2, [Carica su](../abilita/carica-su.md) +1.
+Gemma fusa: [Allenato](../abilita/allenato.md) +2.
 
 ## Dove si ottiene
 

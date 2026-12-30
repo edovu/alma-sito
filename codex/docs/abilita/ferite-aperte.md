@@ -28,15 +28,22 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Ceanataur](../armature/set-ceanataur.md) | D | Stivali (2) |
+| [Set Barroth](../armature/set-barroth.md) | C | Elmo (1) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Elmo (1 → 2) |
-| [Set Glavenus](../armature/set-glavenus.md) | B | Elmo (2) |
-| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Guanti (1) |
+| [Set Glavenus](../armature/set-glavenus.md) | B | Stivali (2) |
+| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Guanti (1 → 2) |
+| [Set Brachydios](../armature/set-brachydios.md) | A | Torso (2) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Torso (2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma Schinieri Ceanataur | 2 | 1 |  | 0 |
 | Gemma Elmo Yian Garuga | 2 | 1 |  | 0 |
+| Gemma Bracciali Diablos nera | 2 | 1 |  | 0 |
+| Gemma Cotta Shen Gaoren | 2 | 1 |  | 0 |
 | Gemma Ferite aperte I | 1 | 120 | Gioiello akito ×3<br>Shen Gaoren: Guscio ×28 | 42.600 |
 | Gemma Ferite aperte II | 2 | 250 | Gioiello lucedisol ×8<br>Shen Gaoren: Corazza ×60<br>Nakarkos: Nucleo ×17 | 385.500 |
 

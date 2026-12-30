@@ -1,6 +1,6 @@
 # Gemma Cotta Mizutsune
 
-Gemma fusa: [Recupero](../abilita/recupero.md) +3, [Difesa su](../abilita/difesa-su.md) +1.
+Gemma fusa: [Sopravvivenza](../abilita/sopravvivenza.md) +2, [Metabolismo](../abilita/metabolismo.md) +1.
 
 ## Dove si ottiene
 

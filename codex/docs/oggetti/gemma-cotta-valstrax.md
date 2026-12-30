@@ -1,6 +1,6 @@
 # Gemma Cotta Valstrax
 
-Gemma fusa: [Furia](../abilita/furia.md) +3, [Occhio critico](../abilita/occhio-critico.md) +3.
+Gemma fusa: [Furia](../abilita/furia.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +3.
 
 ## Dove si ottiene
 

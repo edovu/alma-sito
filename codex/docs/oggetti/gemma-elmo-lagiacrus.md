@@ -1,6 +1,6 @@
 # Gemma Elmo Lagiacrus
 
-Gemma fusa: [Attacco su](../abilita/attacco-su.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +2.
+Gemma fusa: [Furia](../abilita/furia.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +2.
 
 ## Dove si ottiene
 

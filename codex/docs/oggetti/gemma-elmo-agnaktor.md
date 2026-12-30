@@ -1,6 +1,6 @@
 # Gemma Elmo Agnaktor
 
-Gemma fusa: [Oscurità](../abilita/oscurita.md) +2, [Colpo fortunato](../abilita/colpo-fortunato.md) +1.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Oscurità](../abilita/oscurita.md) +1.
 
 ## Dove si ottiene
 

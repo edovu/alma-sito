@@ -1,6 +1,6 @@
 # Gemma Cotta Seltas
 
-Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +2, [Ripresa](../abilita/ripresa.md) +1.
+Gemma fusa: [Lampo](../abilita/lampo.md) +1, [Ripresa](../abilita/ripresa.md) +1.
 
 ## Dove si ottiene
 

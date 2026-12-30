@@ -1,6 +1,6 @@
 # Gemma Cotta Glavenus
 
-Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +2, [Indebolito](../abilita/indebolito.md) +2.
+Gemma fusa: [Oscurità](../abilita/oscurita.md) +2, [Colpo doppio](../abilita/colpo-doppio.md) +2.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Schinieri Nargacuga
 
-Gemma fusa: [Evasione potente](../abilita/evasione-potente.md) +2, [Fortezza](../abilita/fortezza.md) +2.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +2, [Fortezza](../abilita/fortezza.md) +2.
 
 ## Dove si ottiene
 

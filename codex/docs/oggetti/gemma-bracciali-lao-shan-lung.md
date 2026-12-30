@@ -1,6 +1,6 @@
 # Gemma Bracciali Lao-Shan Lung
 
-Gemma fusa: [Schivata critica](../abilita/schivata-critica.md) +3, [Benedizione](../abilita/benedizione.md) +1.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +2, [Dea bendata](../abilita/dea-bendata.md) +1.
 
 ## Dove si ottiene
 

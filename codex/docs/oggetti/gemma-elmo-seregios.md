@@ -1,6 +1,6 @@
 # Gemma Elmo Seregios
 
-Gemma fusa: [Medicina](../abilita/medicina.md) +3, [Incessante](../abilita/incessante.md) +2.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +2, [Anormalità](../abilita/anormalita.md) +2.
 
 ## Dove si ottiene
 

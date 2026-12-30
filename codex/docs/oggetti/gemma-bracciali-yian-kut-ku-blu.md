@@ -1,6 +1,6 @@
 # Gemma Bracciali Yian Kut-Ku blu
 
-Gemma fusa: [Artiglieria](../abilita/artiglieria.md) +2, [Cartucciera](../abilita/cartucciera.md) +2.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +2, [Giocoliere](../abilita/giocoliere.md) +2.
 
 ## Dove si ottiene
 

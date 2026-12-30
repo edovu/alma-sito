@@ -32,6 +32,7 @@ I critici restano normali (con gli effetti del critico delle armi); ogni punto d
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma Spira Amatsu | 1 | 1 |  | 0 |
 | Gemma Conversione critica I | 1 | 120 | Gioiello akito ×3<br>Daimyo Hermitaur prugna: Guscio ×28 | 55.900 |
 
 

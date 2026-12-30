@@ -30,58 +30,81 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Genprey](../armature/set-genprey.md) | D | Elmo (3) |
-| [Set Vespoid](../armature/set-vespoid.md) | D | Elmo (1 → 2), Torso (3) |
-| [Set Gendrome](../armature/set-gendrome.md) | D | Guanti (1 → 2) |
-| [Set Iodrome](../armature/set-iodrome.md) | D | Stivali (1 → 2) |
-| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Elmo (2) |
+| [Set Vespoid](../armature/set-vespoid.md) | D | Elmo (1), Torso (2) |
+| [Set Remobra](../armature/set-remobra.md) | D | Torso (1), Cinta (2) |
+| [Set Ioprey](../armature/set-ioprey.md) | D | Torso (3) |
+| [Set Gendrome](../armature/set-gendrome.md) | D | Guanti (1 → 2), Stivali (1) |
+| [Set Insetto Tuono](../armature/set-insetto-tuono.md) | D | Guanti (2) |
+| [Set Iodrome](../armature/set-iodrome.md) | D | Elmo (2), Stivali (1) |
+| [Set Cephadrome](../armature/set-cephadrome.md) | C | Elmo (2) |
+| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Stivali (3) |
 | [Set Gypceros](../armature/set-gypceros.md) | C | Guanti (1 → 2) |
-| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Stivali (1 → 2) |
-| [Set Nerscylla](../armature/set-nerscylla.md) | C | Torso (1 → 2) |
-| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Torso (1 → 2) |
+| [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Torso (1) |
+| [Set Khezu](../armature/set-khezu.md) | C | Torso (3) |
+| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Guanti (2), Stivali (1) |
+| [Set Qurupeco](../armature/set-qurupeco.md) | C | Cinta (2) |
+| [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Torso (3) |
+| [Set Nerscylla](../armature/set-nerscylla.md) | C | Torso (1), Guanti (2) |
+| [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Torso (1 → 2), Guanti (1) |
 | [Set Rathian](../armature/set-rathian.md) | C | Cinta (1 → 2) |
-| [Set Plesioth](../armature/set-plesioth.md) | C | Guanti (2) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Torso (1), Guanti (2) |
+| [Set Monoblos](../armature/set-monoblos.md) | C | Stivali (3) |
+| [Set Malfestio](../armature/set-malfestio.md) | C | Stivali (2) |
 | [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Torso (1 → 3) |
+| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Torso (2) |
 | [Set Agnaktor](../armature/set-agnaktor.md) | B | Cinta (2) |
 | [Set Zinogre](../armature/set-zinogre.md) | B | Torso (1 → 3) |
-| [Set Chameleos](../armature/set-chameleos.md) | B | Elmo (1 → 3), Torso (3) |
-| [Set Najarala](../armature/set-najarala.md) | B | Torso (1 → 3), Stivali (3) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Elmo (1), Torso (2) |
+| [Set Najarala](../armature/set-najarala.md) | B | Torso (1), Stivali (2) |
+| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Torso (2), Stivali (1) |
 | [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Stivali (3) |
-| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Elmo (1 → 3), Guanti (1 → 3) |
-| [Set Seregios](../armature/set-seregios.md) | A | Stivali (1 → 3) |
-| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Elmo (1 → 3), Torso (1 → 3) |
-| [Set Lunastra](../armature/set-lunastra.md) | A | Torso (1 → 3), Cinta (1 → 3) |
-| [Set Alatreon](../armature/set-alatreon.md) | S | Cinta (1 → 3) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Elmo (1), Guanti (1), Cinta (1) |
+| [Set Seregios](../armature/set-seregios.md) | A | Elmo (2), Stivali (1) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Guanti (3) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Torso (2) |
+| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Elmo (1 → 2), Torso (1) |
+| [Set Akantor](../armature/set-akantor.md) | A | Cinta (3) |
+| [Set Lunastra](../armature/set-lunastra.md) | A | Torso (1 → 2), Cinta (1) |
+| [Set Alatreon](../armature/set-alatreon.md) | S | Cinta (1 → 2), Stivali (1) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Torso (1 → 3) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Elmo Vespoid | 2 | 1 |  | 0 |
+| Gemma Schinieri Hypnocatrice | 1 | 1 |  | 0 |
+| Gemma Cotta Rathian dorata | 1 | 1 |  | 0 |
+| Gemma Cotta Vespoid | 2 | 1 |  | 0 |
 | Gemma Bracciali Gendrome | 2 | 1 |  | 0 |
-| Gemma Schinieri Iodrome | 2 | 1 |  | 0 |
+| Gemma Elmo Iodrome | 2 | 1 |  | 0 |
+| Gemma Elmo Cephadrome | 2 | 1 |  | 0 |
 | Gemma Bracciali Gypceros | 2 | 1 |  | 0 |
-| Gemma Schinieri Hypnocatrice | 2 | 1 |  | 0 |
-| Gemma Cotta Nerscylla | 2 | 1 |  | 0 |
+| Gemma Bracciali Hypnocatrice | 2 | 1 |  | 0 |
+| Gemma Spira Qurupeco | 2 | 1 |  | 0 |
+| Gemma Bracciali Nerscylla | 2 | 1 |  | 0 |
 | Gemma Cotta Yian Garuga | 2 | 1 |  | 0 |
 | Gemma Spira Rathian | 2 | 1 |  | 0 |
+| Gemma Schinieri Malfestio | 2 | 1 |  | 0 |
+| Gemma Cotta Daimyo Hermitaur prugna | 2 | 1 |  | 0 |
+| Gemma Cotta Chameleos | 2 | 1 |  | 0 |
+| Gemma Schinieri Najarala | 2 | 1 |  | 0 |
+| Gemma Cotta Gravios nero | 2 | 1 |  | 0 |
+| Gemma Elmo Rathian dorata | 2 | 1 |  | 0 |
+| Gemma Cotta Lunastra | 2 | 1 |  | 0 |
+| Gemma Spira Alatreon | 2 | 1 |  | 0 |
+| Gemma Spira Remobra | 2 | 1 |  | 0 |
+| Gemma Bracciali Grande Insetto Tuono | 2 | 1 |  | 0 |
 | Gemma Elmo Genprey | 3 | 1 |  | 0 |
-| Gemma Cotta Vespoid | 3 | 1 |  | 0 |
+| Gemma Cotta Ioprey | 3 | 1 |  | 0 |
+| Gemma Schinieri Regina Vespoid | 3 | 1 |  | 0 |
+| Gemma Cotta Khezu | 3 | 1 |  | 0 |
+| Gemma Cotta Ludroth Reale | 3 | 1 |  | 0 |
+| Gemma Schinieri Monoblos | 3 | 1 |  | 0 |
 | Gemma Cotta Gypceros porpora | 3 | 1 |  | 0 |
 | Gemma Cotta Zinogre | 3 | 1 |  | 0 |
-| Gemma Elmo Chameleos | 3 | 1 |  | 0 |
-| Gemma Cotta Chameleos | 3 | 1 |  | 0 |
-| Gemma Cotta Najarala | 3 | 1 |  | 0 |
-| Gemma Schinieri Najarala | 3 | 1 |  | 0 |
 | Gemma Schinieri Congalala smeraldo | 3 | 1 |  | 0 |
-| Gemma Elmo Plesioth verde | 3 | 1 |  | 0 |
-| Gemma Bracciali Plesioth verde | 3 | 1 |  | 0 |
-| Gemma Schinieri Seregios | 3 | 1 |  | 0 |
-| Gemma Elmo Rathian dorata | 3 | 1 |  | 0 |
-| Gemma Cotta Rathian dorata | 3 | 1 |  | 0 |
-| Gemma Cotta Lunastra | 3 | 1 |  | 0 |
-| Gemma Spira Lunastra | 3 | 1 |  | 0 |
-| Gemma Spira Alatreon | 3 | 1 |  | 0 |
+| Gemma Bracciali Monoblos bianco | 3 | 1 |  | 0 |
+| Gemma Spira Akantor | 3 | 1 |  | 0 |
 | Gemma Cotta Fatalis cremisi | 3 | 1 |  | 0 |
 | Gemma Anormalità I | 1 | 120 | Gioiello akito ×3<br>Chameleos: Pelle ×28 | 42.600 |
 | Gemma Anormalità II | 2 | 250 | Gioiello lucedisol ×8<br>Lunastra: Criniera ×60<br>Ukanlos: Zanna ×17 | 385.500 |

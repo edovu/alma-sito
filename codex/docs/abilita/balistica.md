@@ -8,7 +8,7 @@
 |---|---|
 | Categoria | Arma |
 | Livello massimo | 2 |
-| Armi | Balestra pesante, Arco |
+| Armi | Balestra pesante, Balestra leggera, Arco |
 | Si trova su | armature, gemme, abilità combinate |
 
 </div>
@@ -19,8 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | Balestra pesante: il colpo potenziato è più probabile, +10% per livello su ogni colpo del giro (livello 1: 20/30/40%, livello 2: 30/40/50%; senza 10/20/30%); Arco: danni ×1,1 / ×1,15 |
-| 2 | Balestra pesante: il colpo potenziato è più probabile, +10% per livello su ogni colpo del giro (livello 1: 20/30/40%, livello 2: 30/40/50%; senza 10/20/30%); Arco: danni ×1,1 / ×1,15 |
+| 1 | Balestra pesante: il colpo potenziato è più probabile, +10% per livello su ogni colpo del giro (livello 1: 20/30/40%, livello 2: 30/40/50%; senza 10/20/30%); Arco e Balestra leggera: danni ×1,1 / ×1,15 |
+| 2 | Balestra pesante: il colpo potenziato è più probabile, +10% per livello su ogni colpo del giro (livello 1: 20/30/40%, livello 2: 30/40/50%; senza 10/20/30%); Arco e Balestra leggera: danni ×1,1 / ×1,15 |
 
 ## Dove si trova
 
@@ -29,14 +29,12 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Elmo (1 → 2) |
-| [Set Gravios](../armature/set-gravios.md) | B | Torso (1 → 2), Guanti (1 → 2) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Guanti (1), Stivali (1) |
+| [Set Gravios](../armature/set-gravios.md) | B | Torso (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Bracciali Gravios | 2 | 1 |  | 0 |
 | Gemma Balistica I | 1 | 60 | Gioiello suiko ×3<br>Shogun Ceanataur: Guscio ×17 | 20.200 |
 | Gemma Balistica II | 2 | 200 | Gioiello scorrisangue ×8<br>Plesioth verde: Squama ×60<br>Blangonga rame: Pelle ×17 | 833.600 |
 
@@ -59,6 +57,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.9 | **Artiglieria** e **Balistica** ora valgono anche sulla **Balestra leggera** |
+| 0.14.9 | **Balistica**: danni x1,1 / 1,15 (come sull'Arco) |
 | 0.13 (parte 3) | **Artiglieria** Balestra pesante 1,05/1,1/1,2, Lancia-fucile 1,1/1,2/1,4 · **Balistica** Arco 1,1/1,15 |
 | 0.12.7 | **Balistica** la sposta in avanti: livello 1 **20/30/40%**, livello 2 **30/40/50%** |
 | 0.12.5 | **Balistica** non alza più il massimo del colpo potenziato (resta x1,5) ma la probabilità: **50%** con Balistica 1, **60%** con Balistica 2 |

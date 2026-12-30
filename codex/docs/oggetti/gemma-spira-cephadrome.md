@@ -1,6 +1,6 @@
 # Gemma Spira Cephadrome
 
-Gemma fusa: [Evasione](../abilita/evasione.md) +3, [Attacco forte](../abilita/attacco-forte.md) +1.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Attacco forte](../abilita/attacco-forte.md) +1.
 
 ## Dove si ottiene
 

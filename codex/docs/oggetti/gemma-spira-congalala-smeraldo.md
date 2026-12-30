@@ -1,6 +1,6 @@
 # Gemma Spira Congalala smeraldo
 
-Gemma fusa: [Vita su](../abilita/vita-su.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +3.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +3, [Fortezza](../abilita/fortezza.md) +3.
 
 ## Dove si ottiene
 

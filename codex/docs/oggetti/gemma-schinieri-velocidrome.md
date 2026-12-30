@@ -1,6 +1,6 @@
 # Gemma Schinieri Velocidrome
 
-Gemma fusa: [Furia](../abilita/furia.md) +3, [Indebolito](../abilita/indebolito.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +2, [Lupo solitario](../abilita/lupo-solitario.md) +1.
 
 ## Dove si ottiene
 

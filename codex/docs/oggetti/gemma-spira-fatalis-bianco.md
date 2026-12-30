@@ -1,6 +1,6 @@
 # Gemma Spira Fatalis bianco
 
-Gemma fusa: [Furia](../abilita/furia.md) +3, [Vita su](../abilita/vita-su.md) +1.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +2, [Fortezza](../abilita/fortezza.md) +1.
 
 ## Dove si ottiene
 

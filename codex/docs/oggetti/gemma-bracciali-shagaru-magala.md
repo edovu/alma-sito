@@ -1,6 +1,6 @@
 # Gemma Bracciali Shagaru Magala
 
-Gemma fusa: [Attacco su](../abilita/attacco-su.md) +3, [Oscurità](../abilita/oscurita.md) +2.
+Gemma fusa: [Oscurità](../abilita/oscurita.md) +2, [Lupo solitario](../abilita/lupo-solitario.md) +2.
 
 ## Dove si ottiene
 

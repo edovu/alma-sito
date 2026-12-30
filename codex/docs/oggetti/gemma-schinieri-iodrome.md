@@ -1,6 +1,6 @@
 # Gemma Schinieri Iodrome
 
-Gemma fusa: [Anormalità](../abilita/anormalita.md) +2.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +2, [Anormalità](../abilita/anormalita.md) +1.
 
 ## Dove si ottiene
 

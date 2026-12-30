@@ -1,6 +1,6 @@
 # Gemma Elmo Nerscylla
 
-Gemma fusa: [Recupero](../abilita/recupero.md) +3, [Attacco sonno](../abilita/attacco-sonno.md) +1.
+Gemma fusa: [Sopravvivenza](../abilita/sopravvivenza.md) +2, [Attacco sonno](../abilita/attacco-sonno.md) +1.
 
 ## Dove si ottiene
 

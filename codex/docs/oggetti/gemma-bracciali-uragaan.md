@@ -1,6 +1,6 @@
 # Gemma Bracciali Uragaan
 
-Gemma fusa: [Attacco perforante](../abilita/attacco-perforante.md) +3, [Guardia](../abilita/guardia.md) +3.
+Gemma fusa: [Roccaforte](../abilita/roccaforte.md) +3, [Oscurità](../abilita/oscurita.md) +2.
 
 ## Dove si ottiene
 

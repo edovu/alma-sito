@@ -1,6 +1,6 @@
 # Gemma Schinieri Bullfango
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +2.
+Gemma fusa: [Ripresa](../abilita/ripresa.md) +2, [Fortezza](../abilita/fortezza.md) +1.
 
 ## Dove si ottiene
 

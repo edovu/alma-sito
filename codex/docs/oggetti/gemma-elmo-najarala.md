@@ -1,6 +1,6 @@
 # Gemma Elmo Najarala
 
-Gemma fusa: [Recupero](../abilita/recupero.md) +3, [Attacco veleno](../abilita/attacco-veleno.md) +1.
+Gemma fusa: [Sopravvivenza](../abilita/sopravvivenza.md) +2, [Attacco veleno](../abilita/attacco-veleno.md) +1.
 
 ## Dove si ottiene
 

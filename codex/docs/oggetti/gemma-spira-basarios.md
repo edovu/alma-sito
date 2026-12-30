@@ -1,6 +1,6 @@
 # Gemma Spira Basarios
 
-Gemma fusa: [Adrenalina](../abilita/adrenalina.md) +2, [Tenacia](../abilita/tenacia.md) +1.
+Gemma fusa: [Ferro e Piuma](../abilita/ferro-e-piuma.md) +2, [Sopravvivenza](../abilita/sopravvivenza.md) +1.
 
 ## Dove si ottiene
 

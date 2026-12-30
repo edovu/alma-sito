@@ -1,6 +1,6 @@
 # Gemma Schinieri Gravios
 
-Gemma fusa: [Sovraccarico](../abilita/sovraccarico.md) +3, [Recupero](../abilita/recupero.md) +2.
+Gemma fusa: [Sovraccarico](../abilita/sovraccarico.md) +2, [Metabolismo](../abilita/metabolismo.md) +2.
 
 ## Dove si ottiene
 

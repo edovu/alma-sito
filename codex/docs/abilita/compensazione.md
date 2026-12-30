@@ -27,7 +27,9 @@ Danno base (attacco × arma, prima della difesa del mostro) ×1,8; i critici non
 |---|---|---|
 | [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Cinta (1) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Stivali (1) |
+| [Set Glavenus](../armature/set-glavenus.md) | B | Cinta (1) |
 | [Set Valstrax](../armature/set-valstrax.md) | A | Guanti (1) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Stivali (1) |
 
 ### Gemme
 

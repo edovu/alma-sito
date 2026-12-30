@@ -35,35 +35,22 @@
 | [Set Khezu](../armature/set-khezu.md) | C | Stivali (1 → 2) |
 | [Set Blangonga](../armature/set-blangonga.md) | C | Guanti (2 → 3) |
 | [Set Rathian](../armature/set-rathian.md) | C | Stivali (1) |
-| [Set Plesioth](../armature/set-plesioth.md) | C | Stivali (1 → 2) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Stivali (1) |
 | [Set Basarios](../armature/set-basarios.md) | C | Cinta (1 → 2) |
-| [Set Gammoth](../armature/set-gammoth.md) | B | Cinta (1 → 2) |
-| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Torso (1 → 3) |
-| [Set Gore Magala](../armature/set-gore-magala.md) | A | Cinta (1 → 3) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Cinta (1) |
+| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Torso (1 → 2) |
+| [Set Gore Magala](../armature/set-gore-magala.md) | A | Cinta (1 → 2) |
 | [Set Rajang](../armature/set-rajang.md) | A | Guanti (1 → 3) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Stivali (1 → 3) |
-| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Stivali (1 → 3) |
-| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Torso (1 → 3) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Stivali (1 → 2) |
+| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Stivali (1) |
+| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Torso (1 → 2) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Elmo (1 → 2) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Stivali (1 → 3) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Stivali (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Bracciali Velociprey | 2 | 1 |  | 0 |
-| Gemma Schinieri Khezu | 2 | 1 |  | 0 |
-| Gemma Spira Basarios | 2 | 1 |  | 0 |
-| Gemma Elmo Conga | 3 | 1 |  | 0 |
-| Gemma Schinieri Hermitaur | 3 | 1 |  | 0 |
-| Gemma Bracciali Blangonga | 3 | 1 |  | 0 |
-| Gemma Cotta Khezu rosso | 3 | 1 |  | 0 |
-| Gemma Spira Gore Magala | 3 | 1 |  | 0 |
-| Gemma Bracciali Rajang | 3 | 1 |  | 0 |
-| Gemma Schinieri Gravios nero | 3 | 1 |  | 0 |
-| Gemma Schinieri Yama Tsukami | 3 | 1 |  | 0 |
-| Gemma Cotta Kushala Daora ruggine | 3 | 1 |  | 0 |
-| Gemma Schinieri Shen Gaoren | 3 | 1 |  | 0 |
 | Gemma Adrenalina I | 1 | 120 | Gioiello akito ×3<br>Khezu rosso: Fluido ×28 | 55.900 |
 | Gemma Adrenalina II | 2 | 250 | Gioiello scorrisangue ×8<br>Rajang furioso: Pelle ×60<br>Alatreon: Placca ×17 | 833.600 |
 | Gemma Adrenalina III | 3 | 350 | Gioiello lapislazuli ×10<br>Rajang furioso: Gemma ×242<br>Alatreon: Gemma ×95 | 3.500.000 |

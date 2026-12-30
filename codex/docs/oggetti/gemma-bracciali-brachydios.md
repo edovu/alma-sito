@@ -1,6 +1,6 @@
 # Gemma Bracciali Brachydios
 
-Gemma fusa: [Esperto di micce](../abilita/esperto-di-micce.md) +3, [Stamina su](../abilita/stamina-su.md) +2.
+Gemma fusa: [Dinamitardo](../abilita/dinamitardo.md) +2, [Stamina su](../abilita/stamina-su.md) +2.
 
 ## Dove si ottiene
 

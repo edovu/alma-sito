@@ -1,6 +1,6 @@
 # Gemma Bracciali Hermitaur
 
-Gemma fusa: [Guardia](../abilita/guardia.md) +3.
+Gemma fusa: [Roccaforte](../abilita/roccaforte.md) +3.
 
 ## Dove si ottiene
 

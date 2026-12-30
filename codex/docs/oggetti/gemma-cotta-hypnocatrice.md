@@ -1,6 +1,6 @@
 # Gemma Cotta Hypnocatrice
 
-Gemma fusa: [Guardia](../abilita/guardia.md) +3, [Evasione assoluta](../abilita/evasione-assoluta.md) +2, [Cacciatore notturno](../abilita/cacciatore-notturno.md) +1.
+Gemma fusa: [Stamina su](../abilita/stamina-su.md) +3, [Cacciatore notturno](../abilita/cacciatore-notturno.md) +2, [Evasione assoluta](../abilita/evasione-assoluta.md) +1.
 
 ## Dove si ottiene
 

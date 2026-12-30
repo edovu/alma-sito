@@ -1,6 +1,6 @@
 # Gemma Bracciali Rajang
 
-Gemma fusa: [Adrenalina](../abilita/adrenalina.md) +3, [Schivata critica](../abilita/schivata-critica.md) +1.
+Gemma fusa: [Ferro e Piuma](../abilita/ferro-e-piuma.md) +3, [Punto debole](../abilita/punto-debole.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Schinieri Shogun Ceanataur
 
-Gemma fusa: [Incessante](../abilita/incessante.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +1.
 
 ## Dove si ottiene
 

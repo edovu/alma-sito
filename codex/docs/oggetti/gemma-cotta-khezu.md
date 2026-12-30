@@ -1,6 +1,6 @@
 # Gemma Cotta Khezu
 
-Gemma fusa: [Status up](../abilita/status-up.md) +3, [Attacco paralisi](../abilita/attacco-paralisi.md) +1.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Attacco paralisi](../abilita/attacco-paralisi.md) +1.
 
 ## Dove si ottiene
 

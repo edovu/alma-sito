@@ -1,6 +1,6 @@
 # Gemma Bracciali Blango
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Instancabile](../abilita/instancabile.md) +2.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Instancabile](../abilita/instancabile.md) +2, [Punto debole](../abilita/punto-debole.md) +2.
 
 ## Dove si ottiene
 

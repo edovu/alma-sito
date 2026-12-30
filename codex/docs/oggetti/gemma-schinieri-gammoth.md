@@ -1,6 +1,6 @@
 # Gemma Schinieri Gammoth
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Evasione](../abilita/evasione.md) +1.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Stamina su](../abilita/stamina-su.md) +1.
 
 ## Dove si ottiene
 

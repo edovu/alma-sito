@@ -1,6 +1,6 @@
 # Gemma Spira Daimyo Hermitaur
 
-Gemma fusa: [Recupero](../abilita/recupero.md) +2, [Scherma](../abilita/scherma.md) +1.
+Gemma fusa: [Sopravvivenza](../abilita/sopravvivenza.md) +2, [Scherma](../abilita/scherma.md) +1.
 
 ## Dove si ottiene
 

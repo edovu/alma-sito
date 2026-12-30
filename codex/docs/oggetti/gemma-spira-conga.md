@@ -1,6 +1,6 @@
 # Gemma Spira Conga
 
-Gemma fusa: [Recupero](../abilita/recupero.md) +3.
+Gemma fusa: [Sopravvivenza](../abilita/sopravvivenza.md) +2.
 
 ## Dove si ottiene
 

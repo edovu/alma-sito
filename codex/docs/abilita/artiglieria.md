@@ -8,7 +8,7 @@
 |---|---|
 | Categoria | Arma |
 | Livello massimo | 3 |
-| Armi | Lancia-fucile, Balestra pesante |
+| Armi | Lancia-fucile, Balestra pesante, Balestra leggera |
 | Si trova su | armature, gemme, abilità combinate |
 
 </div>
@@ -19,9 +19,9 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | Balestra pesante: danni ×1,05; Lancia-fucile: danno base degli spari ×1,1 / ×1,2 / ×1,4 (livelli 1 / 2 / 3) |
-| 2 | Balestra pesante: danni ×1,1; Lancia-fucile: danno base degli spari ×1,1 / ×1,2 / ×1,4 (livelli 1 / 2 / 3) |
-| 3 | Balestra pesante: danni ×1,2; Lancia-fucile: danno base degli spari ×1,1 / ×1,2 / ×1,4 (livelli 1 / 2 / 3) |
+| 1 | Balestra pesante e Balestra leggera: danni ×1,05; Lancia-fucile: danno base degli spari ×1,1 / ×1,2 / ×1,4 (livelli 1 / 2 / 3) |
+| 2 | Balestra pesante e Balestra leggera: danni ×1,1; Lancia-fucile: danno base degli spari ×1,1 / ×1,2 / ×1,4 (livelli 1 / 2 / 3) |
+| 3 | Balestra pesante e Balestra leggera: danni ×1,2; Lancia-fucile: danno base degli spari ×1,1 / ×1,2 / ×1,4 (livelli 1 / 2 / 3) |
 
 ## Dove si trova
 
@@ -30,20 +30,15 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Torso (1 → 2) |
-| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Torso (1 → 3), Guanti (2) |
-| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Guanti (1 → 2), Stivali (1 → 3) |
+| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Guanti (1 → 2), Stivali (1) |
 | [Set Gravios](../armature/set-gravios.md) | B | Stivali (1 → 3) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Elmo (1), Guanti (1 → 3) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Elmo (1), Guanti (1 → 2), Cinta (1 → 3) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Elmo (1), Guanti (1 → 2) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Elmo (1) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Bracciali Yian Kut-Ku blu | 2 | 1 |  | 0 |
-| Gemma Schinieri Lagiacrus | 3 | 1 |  | 0 |
-| Gemma Bracciali Gravios nero | 3 | 1 |  | 0 |
-| Gemma Spira Shen Gaoren | 3 | 1 |  | 0 |
 | Gemma Artiglieria I | 1 | 60 | Gioiello suiko ×3<br>Blangonga: Artiglio ×17 | 20.200 |
 | Gemma Artiglieria II | 2 | 200 | Gioiello scorrisangue ×8<br>Agnaktor: Corazza ×60<br>Teostra: Criniera ×17 | 833.600 |
 | Gemma Artiglieria III | 3 | 300 | Gioiello lapislazuli ×10<br>Agnaktor: Gemma ×242<br>Teostra: Gemma ×95 | 2.500.000 |
@@ -67,6 +62,8 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.9 | **Artiglieria** e **Balistica** ora valgono anche sulla **Balestra leggera** |
+| 0.14.9 | **Artiglieria**: danni x1,05 / 1,1 / 1,2 (come sulla Balestra pesante) |
 | 0.13 (parte 3) | **Artiglieria** Balestra pesante 1,05/1,1/1,2, Lancia-fucile 1,1/1,2/1,4 · **Balistica** Arco 1,1/1,15 |
 | 0.12.5 | **Artiglieria**: Balestra pesante x**1,1 / 1,15 / 1,25** (era 1,2 / 1,4 / 1,7); spari della Lancia-fucile x**1,2 / 1,3 / 1,5** (era 1,2 / 1,4 / 1,7) |
 

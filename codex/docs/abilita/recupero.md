@@ -41,18 +41,16 @@
 | [Set Khezu](../armature/set-khezu.md) | C | Cinta (1 → 2) |
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Cinta (1) |
 | [Set Avidità](../armature/set-avidita.md) | C | Elmo (1 → 2) |
-| [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Elmo (2 → 3) |
+| [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Elmo (2) |
 | [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Stivali (1 → 3) |
-| [Set Nerscylla](../armature/set-nerscylla.md) | C | Elmo (1 → 3) |
-| [Set Basarios](../armature/set-basarios.md) | C | Elmo (1 → 3) |
+| [Set Nerscylla](../armature/set-nerscylla.md) | C | Elmo (1 → 2) |
+| [Set Basarios](../armature/set-basarios.md) | C | Elmo (1 → 2) |
 | [Set Saggezza](../armature/set-saggezza.md) | C | Elmo (1 → 2) |
-| [Set Gammoth](../armature/set-gammoth.md) | B | Guanti (1 → 3) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Guanti (1 → 2) |
 | [Set Mizutsune](../armature/set-mizutsune.md) | B | Torso (1 → 3) |
-| [Set Gravios](../armature/set-gravios.md) | B | Stivali (2) |
-| [Set Najarala](../armature/set-najarala.md) | B | Elmo (1 → 3) |
+| [Set Najarala](../armature/set-najarala.md) | B | Elmo (1 → 2) |
 | [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Cinta (1 → 2) |
-| [Set Rajang](../armature/set-rajang.md) | A | Elmo (2 → 3) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Cinta (3) |
+| [Set Rajang](../armature/set-rajang.md) | A | Elmo (2) |
 | [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Cinta (1 → 3) |
 | [Set Deviljho](../armature/set-deviljho.md) | A | Guanti (3) |
 | [Set Ukanlos](../armature/set-ukanlos.md) | S | Torso (2) |
@@ -62,23 +60,6 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Bracciali Iodrome | 2 | 1 |  | 0 |
-| Gemma Cotta Gypceros | 2 | 1 |  | 0 |
-| Gemma Spira Daimyo Hermitaur | 2 | 1 |  | 0 |
-| Gemma Spira Khezu | 2 | 1 |  | 0 |
-| Gemma Elmo Avidità | 2 | 1 |  | 0 |
-| Gemma Elmo Saggezza | 2 | 1 |  | 0 |
-| Gemma Spira Conga | 3 | 1 |  | 0 |
-| Gemma Bracciali Ioprey | 3 | 1 |  | 0 |
-| Gemma Cotta Congalala | 3 | 1 |  | 0 |
-| Gemma Elmo Kushala Daora | 3 | 1 |  | 0 |
-| Gemma Schinieri Ludroth Reale | 3 | 1 |  | 0 |
-| Gemma Elmo Nerscylla | 3 | 1 |  | 0 |
-| Gemma Elmo Basarios | 3 | 1 |  | 0 |
-| Gemma Bracciali Gammoth | 3 | 1 |  | 0 |
-| Gemma Cotta Mizutsune | 3 | 1 |  | 0 |
-| Gemma Elmo Najarala | 3 | 1 |  | 0 |
-| Gemma Elmo Rajang | 3 | 1 |  | 0 |
 | Gemma Recupero I | 1 | 60 | Gioiello suiko ×3<br>Ludroth Reale: Scaglia ×17 | 20.200 |
 | Gemma Recupero II | 2 | 200 | Gioiello scorrisangue ×8<br>Mizutsune: Scaglia ×60<br>Glavenus: Coda ×17 | 833.600 |
 | Gemma Recupero III | 3 | 300 | Gioiello lapislazuli ×10<br>Mizutsune: Gemma ×242<br>Glavenus: Gemma ×95 | 2.500.000 |

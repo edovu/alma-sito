@@ -1,6 +1,6 @@
 # Gemma Bracciali Regina Vespoid
 
-Gemma fusa: [Attacco su](../abilita/attacco-su.md) +2, [Difesa su](../abilita/difesa-su.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +2, [Fortezza](../abilita/fortezza.md) +1.
 
 ## Dove si ottiene
 

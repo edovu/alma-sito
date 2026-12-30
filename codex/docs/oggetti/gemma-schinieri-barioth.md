@@ -1,6 +1,6 @@
 # Gemma Schinieri Barioth
 
-Gemma fusa: [Kickboxer](../abilita/kickboxer.md) +2, [Colpo fortunato](../abilita/colpo-fortunato.md) +1.
+Gemma fusa: [Kickboxer](../abilita/kickboxer.md) +2, [Spirito di gruppo](../abilita/spirito-di-gruppo.md) +1.
 
 ## Dove si ottiene
 

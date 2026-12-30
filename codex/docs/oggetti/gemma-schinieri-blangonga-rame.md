@@ -1,6 +1,6 @@
 # Gemma Schinieri Blangonga rame
 
-Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +3, [Difesa su](../abilita/difesa-su.md) +3.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Lampo](../abilita/lampo.md) +2.
 
 ## Dove si ottiene
 

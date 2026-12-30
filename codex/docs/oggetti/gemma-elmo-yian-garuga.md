@@ -1,6 +1,6 @@
 # Gemma Elmo Yian Garuga
 
-Gemma fusa: [Ferite aperte](../abilita/ferite-aperte.md) +2, [Medicina](../abilita/medicina.md) +1.
+Gemma fusa: [Ferite aperte](../abilita/ferite-aperte.md) +2, [Giocoliere](../abilita/giocoliere.md) +1.
 
 ## Dove si ottiene
 

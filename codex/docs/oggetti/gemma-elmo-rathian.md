@@ -1,6 +1,6 @@
 # Gemma Elmo Rathian
 
-Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
+Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Punto debole](../abilita/punto-debole.md) +1.
 
 ## Dove si ottiene
 

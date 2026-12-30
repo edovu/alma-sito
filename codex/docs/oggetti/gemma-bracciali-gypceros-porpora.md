@@ -1,6 +1,6 @@
 # Gemma Bracciali Gypceros porpora
 
-Gemma fusa: [Vita su](../abilita/vita-su.md) +3, [Evasione assoluta](../abilita/evasione-assoluta.md) +2, [Dea bendata](../abilita/dea-bendata.md) +1.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +2, [Dea bendata](../abilita/dea-bendata.md) +1, [Evasione assoluta](../abilita/evasione-assoluta.md) +1.
 
 ## Dove si ottiene
 

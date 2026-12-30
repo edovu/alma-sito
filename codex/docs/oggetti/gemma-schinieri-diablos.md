@@ -1,6 +1,6 @@
 # Gemma Schinieri Diablos
 
-Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +3, [Allenato](../abilita/allenato.md) +2.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +3, [Allenato](../abilita/allenato.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Bracciali Nakarkos
 
-Gemma fusa: [Attacco forte](../abilita/attacco-forte.md) +3, [Evasione potente](../abilita/evasione-potente.md) +2.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Attacco forte](../abilita/attacco-forte.md) +3.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Schinieri Fortuna
 
-Gemma fusa: [Evasione](../abilita/evasione.md) +1.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +2.
 
 ## Dove si ottiene
 

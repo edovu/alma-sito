@@ -27,9 +27,17 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Fortuna](../armature/set-fortuna.md) | D | Elmo (1) |
+| [Set Seltas](../armature/set-seltas.md) | C | Guanti (1) |
+| [Set Avidità](../armature/set-avidita.md) | C | Guanti (1) |
+| [Set Kirin](../armature/set-kirin.md) | C | Stivali (1) |
 | [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Guanti (1) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Elmo (1) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Cinta (1) |
+| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Guanti (1) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Guanti (1) |
 | [Set Fatalis](../armature/set-fatalis.md) | S | Guanti (1) |
+| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Guanti (1) |
 
 ### Gemme
 

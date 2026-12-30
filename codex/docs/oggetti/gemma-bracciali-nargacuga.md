@@ -1,6 +1,6 @@
 # Gemma Bracciali Nargacuga
 
-Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +2, [Indebolito](../abilita/indebolito.md) +1.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Spirito di gruppo](../abilita/spirito-di-gruppo.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Cotta Seregios
 
-Gemma fusa: [Attacco su](../abilita/attacco-su.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +2, [Furia](../abilita/furia.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Cotta Rajang furioso
 
-Gemma fusa: [Kickboxer](../abilita/kickboxer.md) +2, [Maledizione](../abilita/maledizione.md) +1.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Maledizione](../abilita/maledizione.md) +1.
 
 ## Dove si ottiene
 

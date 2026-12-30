@@ -1,6 +1,6 @@
 # Gemma Spira Kushala Daora ruggine
 
-Gemma fusa: [Evasione](../abilita/evasione.md) +3, [Attacco perforante](../abilita/attacco-perforante.md) +3.
+Gemma fusa: [Metabolismo](../abilita/metabolismo.md) +3, [Ripresa](../abilita/ripresa.md) +2.
 
 ## Dove si ottiene
 

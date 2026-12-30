@@ -1,6 +1,6 @@
 # Gemma Schinieri Hypnocatrice
 
-Gemma fusa: [Anormalità](../abilita/anormalita.md) +2, [Attacco su](../abilita/attacco-su.md) +1.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +1, [Colpo doppio](../abilita/colpo-doppio.md) +1.
 
 ## Dove si ottiene
 

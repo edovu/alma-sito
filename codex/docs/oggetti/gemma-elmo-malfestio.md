@@ -1,6 +1,6 @@
 # Gemma Elmo Malfestio
 
-Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Benedizione](../abilita/benedizione.md) +1.
+Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Instancabile](../abilita/instancabile.md) +1.
 
 ## Dove si ottiene
 

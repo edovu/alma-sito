@@ -1,6 +1,6 @@
 # Gemma Elmo Seltas Regina
 
-Gemma fusa: [Status up](../abilita/status-up.md) +2, [Oscurità](../abilita/oscurita.md) +2.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +2, [Cacciatore notturno](../abilita/cacciatore-notturno.md) +2.
 
 ## Dove si ottiene
 

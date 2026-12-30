@@ -1,6 +1,6 @@
 # Gemma Schinieri Rajang furioso
 
-Gemma fusa: [Colpo disarmato](../abilita/colpo-disarmato.md) +3, [Benedizione](../abilita/benedizione.md) +1.
+Gemma fusa: [Kickboxer](../abilita/kickboxer.md) +2, [Instancabile](../abilita/instancabile.md) +1.
 
 ## Dove si ottiene
 

@@ -31,19 +31,27 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Bullfango](../armature/set-bullfango.md) | D | Torso (1) |
 | [Set Gendrome](../armature/set-gendrome.md) | D | Torso (1 → 2) |
+| [Set Iodrome](../armature/set-iodrome.md) | D | Torso (1) |
 | [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Guanti (1 → 2) |
 | [Set Seltas](../armature/set-seltas.md) | C | Elmo (1) |
+| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Torso (3) |
 | [Set Qurupeco](../armature/set-qurupeco.md) | C | Guanti (1 → 2) |
+| [Set Blangonga](../armature/set-blangonga.md) | C | Stivali (2) |
 | [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Cinta (1 → 2) |
-| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Torso (3) |
-| [Set Saggezza](../armature/set-saggezza.md) | C | Cinta (1) |
+| [Set Tigrex](../armature/set-tigrex.md) | C | Stivali (1) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Guanti (1) |
+| [Set Saggezza](../armature/set-saggezza.md) | C | Cinta (1 → 2) |
 | [Set Teostra](../armature/set-teostra.md) | B | Stivali (1 → 3) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Stivali (1) |
 | [Set Astalos](../armature/set-astalos.md) | B | Elmo (2) |
 | [Set Barioth](../armature/set-barioth.md) | B | Cinta (1 → 2) |
 | [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Torso (1 → 3) |
 | [Set Zinogre](../armature/set-zinogre.md) | B | Cinta (1) |
 | [Set Gravios](../armature/set-gravios.md) | B | Guanti (1 → 2) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Torso (1) |
+| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Torso (1) |
 | [Set Brachydios](../armature/set-brachydios.md) | A | Guanti (2) |
 | [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Stivali (1 → 2) |
 | [Set Deviljho](../armature/set-deviljho.md) | A | Cinta (2) |
@@ -56,12 +64,14 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Spira Saggezza | 1 | 1 |  | 0 |
 | Gemma Cotta Gendrome | 2 | 1 |  | 0 |
+| Gemma Bracciali Qurupeco | 2 | 1 |  | 0 |
 | Gemma Elmo Astalos | 2 | 1 |  | 0 |
 | Gemma Elmo Amatsu | 2 | 1 |  | 0 |
-| Gemma Cotta Yian Kut-Ku blu | 3 | 1 |  | 0 |
+| Gemma Spira Saggezza | 2 | 1 |  | 0 |
+| Gemma Cotta Hypnocatrice | 3 | 1 |  | 0 |
 | Gemma Schinieri Teostra | 3 | 1 |  | 0 |
+| Gemma Cotta Lagiacrus | 3 | 1 |  | 0 |
 | Gemma Stamina su I | 1 | 120 | Gioiello akito ×3<br>Plesioth: Scaglia ×33<br>Plesioth: Pinna ×11 | 128.500 |
 | Gemma Stamina su II | 2 | 250 | Gioiello lapislazuli ×8<br>Kushala Daora ruggine: Piastra ×76<br>Akantor: Mascella ×26 | 1.188.500 |
 | Gemma Stamina su III | 3 | 350 | Gioiello lapislazuli ×10<br>Akantor: Mascella ×242<br>Lunastra: Criniera ×95 | 3.500.000 |

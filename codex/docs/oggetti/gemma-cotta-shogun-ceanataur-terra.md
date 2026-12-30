@@ -1,6 +1,6 @@
 # Gemma Cotta Shogun Ceanataur terra
 
-Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +3, [Spirito di gruppo](../abilita/spirito-di-gruppo.md) +3.
+Gemma fusa: [Spirito di gruppo](../abilita/spirito-di-gruppo.md) +3, [Cacciatore notturno](../abilita/cacciatore-notturno.md) +2.
 
 ## Dove si ottiene
 

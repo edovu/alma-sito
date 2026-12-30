@@ -1,6 +1,6 @@
 # Gemma Spira Fatalis
 
-Gemma fusa: [Instancabile](../abilita/instancabile.md) +3, [Indebolito](../abilita/indebolito.md) +1.
+Gemma fusa: [Instancabile](../abilita/instancabile.md) +3, [Oscurità](../abilita/oscurita.md) +1.
 
 ## Dove si ottiene
 

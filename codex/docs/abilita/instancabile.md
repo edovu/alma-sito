@@ -35,23 +35,28 @@
 | [Set Blango](../armature/set-blango.md) | D | Guanti (1 → 2) |
 | [Set Vespoid](../armature/set-vespoid.md) | D | Stivali (1 → 3) |
 | [Set Fortuna](../armature/set-fortuna.md) | D | Torso (1 → 2) |
+| [Set Ioprey](../armature/set-ioprey.md) | D | Stivali (1) |
 | [Set Insetto Tuono](../armature/set-insetto-tuono.md) | D | Elmo (1 → 2) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Guanti (3) |
 | [Set Avidità](../armature/set-avidita.md) | C | Torso (1 → 2) |
 | [Set Qurupeco](../armature/set-qurupeco.md) | C | Elmo (1 → 2) |
 | [Set Ludroth Reale](../armature/set-ludroth-reale.md) | C | Elmo (1 → 2) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Guanti (3) |
+| [Set Tigrex](../armature/set-tigrex.md) | C | Cinta (2) |
+| [Set Malfestio](../armature/set-malfestio.md) | C | Elmo (1) |
 | [Set Agnaktor](../armature/set-agnaktor.md) | B | Stivali (1) |
 | [Set Teostra](../armature/set-teostra.md) | B | Elmo (2) |
 | [Set Astalos](../armature/set-astalos.md) | B | Guanti (1) |
 | [Set Barioth](../armature/set-barioth.md) | B | Guanti (1) |
 | [Set Gravios](../armature/set-gravios.md) | B | Cinta (1 → 3) |
-| [Set Chameleos](../armature/set-chameleos.md) | B | Elmo (1) |
-| [Set Najarala](../armature/set-najarala.md) | B | Torso (1) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Elmo (1 → 2) |
+| [Set Najarala](../armature/set-najarala.md) | B | Torso (1 → 2) |
 | [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Torso (3) |
 | [Set Seregios](../armature/set-seregios.md) | A | Guanti (3) |
 | [Set Diablos nera](../armature/set-diablos-nera.md) | A | Stivali (1 → 3) |
 | [Set Amatsu](../armature/set-amatsu.md) | A | Stivali (1 → 3) |
 | [Set Lunastra](../armature/set-lunastra.md) | A | Cinta (3) |
+| [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Stivali (1) |
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Elmo (1 → 3) |
 | [Set Nakarkos](../armature/set-nakarkos.md) | S | Cinta (1 → 3) |
 | [Set Fatalis](../armature/set-fatalis.md) | S | Cinta (1 → 3) |
@@ -61,17 +66,21 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Elmo Qurupeco | 2 | 1 |  | 0 |
 | Gemma Elmo Ludroth Reale | 2 | 1 |  | 0 |
+| Gemma Elmo Chameleos | 2 | 1 |  | 0 |
+| Gemma Cotta Najarala | 2 | 1 |  | 0 |
 | Gemma Elmo Grande Insetto Tuono | 2 | 1 |  | 0 |
 | Gemma Cotta Fortuna | 2 | 1 |  | 0 |
 | Gemma Cotta Avidità | 2 | 1 |  | 0 |
 | Gemma Cotta Genprey | 3 | 1 |  | 0 |
 | Gemma Schinieri Vespoid | 3 | 1 |  | 0 |
 | Gemma Bracciali Cephadrome | 3 | 1 |  | 0 |
+| Gemma Bracciali Plesioth | 3 | 1 |  | 0 |
 | Gemma Spira Gravios | 3 | 1 |  | 0 |
+| Gemma Cotta Rathian rosa | 3 | 1 |  | 0 |
 | Gemma Bracciali Seregios | 3 | 1 |  | 0 |
 | Gemma Schinieri Amatsu | 3 | 1 |  | 0 |
+| Gemma Spira Lunastra | 3 | 1 |  | 0 |
 | Gemma Elmo Lao-Shan Lung | 3 | 1 |  | 0 |
 | Gemma Spira Nakarkos | 3 | 1 |  | 0 |
 | Gemma Spira Fatalis | 3 | 1 |  | 0 |

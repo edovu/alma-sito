@@ -1,6 +1,6 @@
 # Gemma Bracciali Amatsu
 
-Gemma fusa: [Scherma](../abilita/scherma.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +2.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +3, [Scherma](../abilita/scherma.md) +3.
 
 ## Dove si ottiene
 

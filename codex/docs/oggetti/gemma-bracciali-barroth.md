@@ -1,6 +1,6 @@
 # Gemma Bracciali Barroth
 
-Gemma fusa: [Evasione](../abilita/evasione.md) +2, [Ripresa](../abilita/ripresa.md) +1.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +1, [Ripresa](../abilita/ripresa.md) +1.
 
 ## Dove si ottiene
 

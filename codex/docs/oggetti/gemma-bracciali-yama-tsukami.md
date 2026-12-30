@@ -1,6 +1,6 @@
 # Gemma Bracciali Yama Tsukami
 
-Gemma fusa: [Ricercatore](../abilita/ricercatore.md) +3, [Tenacia](../abilita/tenacia.md) +1.
+Gemma fusa: [Ricercatore](../abilita/ricercatore.md) +3, [Ripresa](../abilita/ripresa.md) +1.
 
 ## Dove si ottiene
 

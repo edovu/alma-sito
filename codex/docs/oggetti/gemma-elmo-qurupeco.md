@@ -1,6 +1,6 @@
 # Gemma Elmo Qurupeco
 
-Gemma fusa: [Instancabile](../abilita/instancabile.md) +2, [Fomentare](../abilita/fomentare.md) +2.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Instancabile](../abilita/instancabile.md) +2.
 
 ## Dove si ottiene
 

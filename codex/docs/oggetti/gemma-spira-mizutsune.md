@@ -1,6 +1,6 @@
 # Gemma Spira Mizutsune
 
-Gemma fusa: [Evasione](../abilita/evasione.md) +2, [Rifornimento](../abilita/rifornimento.md) +1.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Rifornimento](../abilita/rifornimento.md) +1.
 
 ## Dove si ottiene
 

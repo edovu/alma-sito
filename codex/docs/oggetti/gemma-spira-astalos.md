@@ -1,6 +1,6 @@
 # Gemma Spira Astalos
 
-Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +3, [Oscurità](../abilita/oscurita.md) +2.
+Gemma fusa: [Oscurità](../abilita/oscurita.md) +2, [Colpo doppio](../abilita/colpo-doppio.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Elmo Ioprey
 
-Gemma fusa: [Status up](../abilita/status-up.md) +3.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +3.
 
 ## Dove si ottiene
 

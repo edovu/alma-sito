@@ -1,6 +1,6 @@
 # Gemma Bracciali Giadrome
 
-Gemma fusa: [Spirito di gruppo](../abilita/spirito-di-gruppo.md) +2, [Indebolito](../abilita/indebolito.md) +1.
+Gemma fusa: [Spirito di gruppo](../abilita/spirito-di-gruppo.md) +2, [Oscurità](../abilita/oscurita.md) +1.
 
 ## Dove si ottiene
 

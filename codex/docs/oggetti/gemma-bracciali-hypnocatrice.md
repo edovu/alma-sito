@@ -1,6 +1,6 @@
 # Gemma Bracciali Hypnocatrice
 
-Gemma fusa: [Medicina](../abilita/medicina.md) +2, [Difesa su](../abilita/difesa-su.md) +1.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +2, [Metabolismo](../abilita/metabolismo.md) +1.
 
 ## Dove si ottiene
 

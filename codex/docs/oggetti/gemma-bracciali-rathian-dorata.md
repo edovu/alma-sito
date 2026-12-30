@@ -1,6 +1,6 @@
 # Gemma Bracciali Rathian dorata
 
-Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +3.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Spira Gendrome
 
-Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +2, [Attacco su](../abilita/attacco-su.md) +1.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Colpo doppio](../abilita/colpo-doppio.md) +1.
 
 ## Dove si ottiene
 

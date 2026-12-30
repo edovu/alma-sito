@@ -1,6 +1,6 @@
 # Gemma Bracciali Shogun Ceanataur terra
 
-Gemma fusa: [Attacco su](../abilita/attacco-su.md) +3, [Amicizia](../abilita/amicizia.md) +2.
+Gemma fusa: [Fratellanza](../abilita/fratellanza.md) +3, [Giocoliere](../abilita/giocoliere.md) +2.
 
 ## Dove si ottiene
 

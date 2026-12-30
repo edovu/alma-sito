@@ -1,6 +1,6 @@
 # Gemma Elmo Plesioth verde
 
-Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) +1.
+Gemma fusa: [Fomentare](../abilita/fomentare.md) +2, [Anormalità](../abilita/anormalita.md) +1.
 
 ## Dove si ottiene
 

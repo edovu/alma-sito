@@ -1,6 +1,6 @@
 # Gemma Schinieri Shagaru Magala
 
-Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Opportunista](../abilita/opportunista.md) +2.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Furia](../abilita/furia.md) +1.
 
 ## Dove si ottiene
 

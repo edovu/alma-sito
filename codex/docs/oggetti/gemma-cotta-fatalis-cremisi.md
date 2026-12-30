@@ -1,6 +1,6 @@
 # Gemma Cotta Fatalis cremisi
 
-Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Vita su](../abilita/vita-su.md) +3.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Fortezza](../abilita/fortezza.md) +2.
 
 ## Dove si ottiene
 

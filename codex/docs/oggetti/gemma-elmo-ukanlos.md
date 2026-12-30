@@ -1,6 +1,6 @@
 # Gemma Elmo Ukanlos
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Bonus critico](../abilita/bonus-critico.md) +3.
+Gemma fusa: [Metabolismo](../abilita/metabolismo.md) +3, [Lampo](../abilita/lampo.md) +2.
 
 ## Dove si ottiene
 

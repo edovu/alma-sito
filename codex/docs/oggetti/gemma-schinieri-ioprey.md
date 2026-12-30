@@ -1,6 +1,6 @@
 # Gemma Schinieri Ioprey
 
-Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Tenacia](../abilita/tenacia.md) +1.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Instancabile](../abilita/instancabile.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Spira Rathalos
 
-Gemma fusa: [Kickboxer](../abilita/kickboxer.md) +2.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +3.
 
 ## Dove si ottiene
 

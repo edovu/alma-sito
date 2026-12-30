@@ -1,6 +1,6 @@
 # Gemma Elmo Rathalos azzurro
 
-Gemma fusa: [Attacco su](../abilita/attacco-su.md) +3, [Indebolito](../abilita/indebolito.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +3, [Cacciatore notturno](../abilita/cacciatore-notturno.md) +1.
 
 ## Dove si ottiene
 

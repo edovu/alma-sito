@@ -1,6 +1,6 @@
 # Gemma Cotta Agnaktor
 
-Gemma fusa: [Amicizia](../abilita/amicizia.md) +3, [Bonus critico](../abilita/bonus-critico.md) +2.
+Gemma fusa: [Fratellanza](../abilita/fratellanza.md) +3, [Cacciatore notturno](../abilita/cacciatore-notturno.md) +2.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Schinieri Blango
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +2.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +2, [Fortezza](../abilita/fortezza.md) +1.
 
 ## Dove si ottiene
 

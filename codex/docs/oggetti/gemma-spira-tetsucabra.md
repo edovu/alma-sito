@@ -1,6 +1,6 @@
 # Gemma Spira Tetsucabra
 
-Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Opportunista](../abilita/opportunista.md) +2.
+Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Punto debole](../abilita/punto-debole.md) +2.
 
 ## Dove si ottiene
 

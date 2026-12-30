@@ -1,6 +1,6 @@
 # Gemma Elmo Monoblos
 
-Gemma fusa: [Amicizia](../abilita/amicizia.md) +2, [Lampo](../abilita/lampo.md) +2.
+Gemma fusa: [Fratellanza](../abilita/fratellanza.md) +2, [Lampo](../abilita/lampo.md) +1.
 
 ## Dove si ottiene
 

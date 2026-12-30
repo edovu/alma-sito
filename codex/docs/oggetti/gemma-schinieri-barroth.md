@@ -1,6 +1,6 @@
 # Gemma Schinieri Barroth
 
-Gemma fusa: [Attacco su](../abilita/attacco-su.md) +2, [Schivata critica](../abilita/schivata-critica.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +2, [Evasione assoluta](../abilita/evasione-assoluta.md) +2.
 
 ## Dove si ottiene
 

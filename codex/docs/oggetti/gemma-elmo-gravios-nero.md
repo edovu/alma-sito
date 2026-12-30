@@ -1,6 +1,6 @@
 # Gemma Elmo Gravios nero
 
-Gemma fusa: [Sovraccarico](../abilita/sovraccarico.md) +3, [Colpo fortunato](../abilita/colpo-fortunato.md) +1.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +2, [Sovraccarico](../abilita/sovraccarico.md) +1, [Dea bendata](../abilita/dea-bendata.md) +1.
 
 ## Dove si ottiene
 

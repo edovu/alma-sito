@@ -1,6 +1,6 @@
 # Gemma Spira Najarala
 
-Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +3, [Colpo fortunato](../abilita/colpo-fortunato.md) +1.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +3, [Cacciatore notturno](../abilita/cacciatore-notturno.md) +1.
 
 ## Dove si ottiene
 

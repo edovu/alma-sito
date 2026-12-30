@@ -1,6 +1,6 @@
 # Gemma Bracciali Fatalis cremisi
 
-Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Carica su](../abilita/carica-su.md) +1.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Allenato](../abilita/allenato.md) +1.
 
 ## Dove si ottiene
 

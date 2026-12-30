@@ -1,6 +1,6 @@
 # Gemma Elmo Rathian rosa
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Lupo solitario](../abilita/lupo-solitario.md) +1.
 
 ## Dove si ottiene
 

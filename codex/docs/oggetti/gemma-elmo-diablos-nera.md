@@ -1,6 +1,6 @@
 # Gemma Elmo Diablos nera
 
-Gemma fusa: [Concentrazione](../abilita/concentrazione.md) +2, [Pacifico](../abilita/pacifico.md) +1.
+Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Pacifico](../abilita/pacifico.md) +1.
 
 ## Dove si ottiene
 

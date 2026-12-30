@@ -1,6 +1,6 @@
 # Gemma Schinieri Gypceros
 
-Gemma fusa: [Guardia](../abilita/guardia.md) +2, [Attacco Status](../abilita/attacco-status.md) +1.
+Gemma fusa: [Roccaforte](../abilita/roccaforte.md) +2, [Attacco Status](../abilita/attacco-status.md) +1.
 
 ## Dove si ottiene
 

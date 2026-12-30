@@ -29,9 +29,6 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Torso (1) |
-| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Guanti (1 → 2) |
-| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Cinta (1 → 2) |
-| [Set Gravios](../armature/set-gravios.md) | B | Elmo (1) |
 | [Set Gravios nero](../armature/set-gravios-nero.md) | A | Torso (1 → 2) |
 | [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Torso (1) |
 

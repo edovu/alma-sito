@@ -1,6 +1,6 @@
 # Gemma Elmo Barroth
 
-Gemma fusa: [Tutto per tutto](../abilita/tutto-per-tutto.md) +2, [Spaccamostri](../abilita/spaccamostri.md) +1.
+Gemma fusa: [Tutto per tutto](../abilita/tutto-per-tutto.md) +2, [Ferite aperte](../abilita/ferite-aperte.md) +1.
 
 ## Dove si ottiene
 

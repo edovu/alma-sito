@@ -1,6 +1,6 @@
 # Gemma Cotta Regina Vespoid
 
-Gemma fusa: [Ripresa](../abilita/ripresa.md) +2, [Vita su](../abilita/vita-su.md) +1.
+Gemma fusa: [Ripresa](../abilita/ripresa.md) +2, [Fortezza](../abilita/fortezza.md) +1.
 
 ## Dove si ottiene
 

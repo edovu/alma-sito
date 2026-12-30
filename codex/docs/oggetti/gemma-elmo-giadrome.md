@@ -1,6 +1,6 @@
 # Gemma Elmo Giadrome
 
-Gemma fusa: [Opportunista](../abilita/opportunista.md) +2.
+Gemma fusa: [Furia](../abilita/furia.md) +2.
 
 ## Dove si ottiene
 

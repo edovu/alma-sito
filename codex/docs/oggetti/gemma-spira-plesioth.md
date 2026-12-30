@@ -1,6 +1,6 @@
 # Gemma Spira Plesioth
 
-Gemma fusa: [Evasione](../abilita/evasione.md) +2, [Colpo doppio](../abilita/colpo-doppio.md) +1.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +1.
 
 ## Dove si ottiene
 

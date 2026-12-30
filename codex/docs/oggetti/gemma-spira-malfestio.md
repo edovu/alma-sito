@@ -1,6 +1,6 @@
 # Gemma Spira Malfestio
 
-Gemma fusa: [Cacciatore notturno](../abilita/cacciatore-notturno.md) +2, [Difesa su](../abilita/difesa-su.md) +1.
+Gemma fusa: [Cacciatore notturno](../abilita/cacciatore-notturno.md) +2, [Fortezza](../abilita/fortezza.md) +1.
 
 ## Dove si ottiene
 

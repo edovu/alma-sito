@@ -1,6 +1,6 @@
 # Gemma Cotta Yian Kut-Ku
 
-Gemma fusa: [Sovraccarico](../abilita/sovraccarico.md) +2, [Incessante](../abilita/incessante.md) +1.
+Gemma fusa: [Sovraccarico](../abilita/sovraccarico.md) +2, [Colpo doppio](../abilita/colpo-doppio.md) +1.
 
 ## Dove si ottiene
 

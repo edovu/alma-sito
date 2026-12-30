@@ -1,6 +1,6 @@
 # Gemma Cotta Grande Insetto Tuono
 
-Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +3.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2.
 
 ## Dove si ottiene
 

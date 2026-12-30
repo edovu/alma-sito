@@ -1,6 +1,6 @@
 # Gemma Schinieri Lavasioth
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Esperto di micce](../abilita/esperto-di-micce.md) +2.
+Gemma fusa: [Dinamitardo](../abilita/dinamitardo.md) +3, [Fortezza](../abilita/fortezza.md) +2.
 
 ## Dove si ottiene
 

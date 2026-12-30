@@ -72,10 +72,10 @@ Armatura di **rango D**, con i materiali del [Conga](../mostri/003-conga.md) (gr
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Conga | 666 | 3 | [Adrenalina](../abilita/adrenalina.md) 3 | [Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×450<br>[Conga: Artiglio](../oggetti/conga-artiglio.md) ×270<br>[Conga: Sacca di gas](../oggetti/conga-sacca-di-gas.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 207.530 |
-| Cotta Conga | 666 | 3 | [Vita su](../abilita/vita-su.md) 3 | [Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×450<br>[Conga: Artiglio](../oggetti/conga-artiglio.md) ×270<br>[Conga: Sacca di gas](../oggetti/conga-sacca-di-gas.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 207.530 |
+| Elmo Conga | 666 | 3 | [Ferro e Piuma](../abilita/ferro-e-piuma.md) 3 | [Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×450<br>[Conga: Artiglio](../oggetti/conga-artiglio.md) ×270<br>[Conga: Sacca di gas](../oggetti/conga-sacca-di-gas.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 207.530 |
+| Cotta Conga | 666 | 3 | [Fortezza](../abilita/fortezza.md) 3 | [Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×450<br>[Conga: Artiglio](../oggetti/conga-artiglio.md) ×270<br>[Conga: Sacca di gas](../oggetti/conga-sacca-di-gas.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 207.530 |
 | Bracciali Conga | 666 | 3 | [Kickboxer](../abilita/kickboxer.md) 2 | [Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×450<br>[Conga: Artiglio](../oggetti/conga-artiglio.md) ×270<br>[Conga: Sacca di gas](../oggetti/conga-sacca-di-gas.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 207.530 |
-| Spira Conga | 666 | 3 | [Recupero](../abilita/recupero.md) 3 | [Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×450<br>[Conga: Artiglio](../oggetti/conga-artiglio.md) ×270<br>[Conga: Sacca di gas](../oggetti/conga-sacca-di-gas.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 207.530 |
+| Spira Conga | 666 | 3 | [Sopravvivenza](../abilita/sopravvivenza.md) 2 | [Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×450<br>[Conga: Artiglio](../oggetti/conga-artiglio.md) ×270<br>[Conga: Sacca di gas](../oggetti/conga-sacca-di-gas.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 207.530 |
 | Schinieri Conga | 666 | 3 | [Oscurità](../abilita/oscurita.md) 2 | [Conga: Pelliccia](../oggetti/conga-pelliccia.md) ×450<br>[Conga: Artiglio](../oggetti/conga-artiglio.md) ×270<br>[Conga: Sacca di gas](../oggetti/conga-sacca-di-gas.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 207.530 |
 | **Totale** | **3.330** | **5** |  |  |  |
 
@@ -93,6 +93,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.9 | Passando da **T4** a **T5** un'abilità non perde più punti |
+| 0.14.9 | Per questo **60 pezzi** hanno un'abilità diversa anche nei gradi più bassi |
+| 0.14.9 | Le **gemme fuse** hanno le nuove abilità del loro pezzo |
 | 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
 | 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |

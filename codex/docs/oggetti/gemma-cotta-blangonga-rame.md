@@ -1,6 +1,6 @@
 # Gemma Cotta Blangonga rame
 
-Gemma fusa: [Opportunista](../abilita/opportunista.md) +3, [Incoraggiare](../abilita/incoraggiare.md) +2.
+Gemma fusa: [Fomentare](../abilita/fomentare.md) +2, [Furia](../abilita/furia.md) +1.
 
 ## Dove si ottiene
 

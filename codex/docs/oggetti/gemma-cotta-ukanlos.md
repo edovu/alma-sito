@@ -1,6 +1,6 @@
 # Gemma Cotta Ukanlos
 
-Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Recupero](../abilita/recupero.md) +2.
+Gemma fusa: [Spirito di gruppo](../abilita/spirito-di-gruppo.md) +2, [Evasione assoluta](../abilita/evasione-assoluta.md) +1, [Sopravvivenza](../abilita/sopravvivenza.md) +1.
 
 ## Dove si ottiene
 

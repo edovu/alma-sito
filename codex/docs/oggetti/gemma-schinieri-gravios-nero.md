@@ -1,6 +1,6 @@
 # Gemma Schinieri Gravios nero
 
-Gemma fusa: [Adrenalina](../abilita/adrenalina.md) +3, [Balistica](../abilita/balistica.md) +1.
+Gemma fusa: [Ferro e Piuma](../abilita/ferro-e-piuma.md) +3, [Spirito di gruppo](../abilita/spirito-di-gruppo.md) +1.
 
 ## Dove si ottiene
 

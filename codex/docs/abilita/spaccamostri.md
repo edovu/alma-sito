@@ -30,14 +30,13 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Barroth](../armature/set-barroth.md) | C | Elmo (1) |
-| [Set Glavenus](../armature/set-glavenus.md) | B | Stivali (1 → 3) |
-| [Set Brachydios](../armature/set-brachydios.md) | A | Torso (1 → 3) |
+| [Set Glavenus](../armature/set-glavenus.md) | B | Stivali (1 → 2) |
+| [Set Brachydios](../armature/set-brachydios.md) | A | Torso (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Cotta Brachydios | 3 | 1 |  | 0 |
 | Gemma Spaccamostri I | 1 | 120 | Gioiello akito ×3<br>Monoblos: Guscio ×28 | 55.900 |
 | Gemma Spaccamostri II | 2 | 250 | Gioiello scorrisangue ×8<br>Monoblos bianco: Corno ×60<br>Uragaan: Mento ×17 | 833.600 |
 | Gemma Spaccamostri III | 3 | 350 | Gioiello lapislazuli ×10<br>Monoblos bianco: Gemma ×242<br>Uragaan: Gemma ×95 | 3.500.000 |

@@ -1,6 +1,6 @@
 # Gemma Schinieri Congalala
 
-Gemma fusa: [Esperto di micce](../abilita/esperto-di-micce.md) +2, [Tenacia](../abilita/tenacia.md) +1.
+Gemma fusa: [Dinamitardo](../abilita/dinamitardo.md) +2, [Metabolismo](../abilita/metabolismo.md) +1.
 
 ## Dove si ottiene
 

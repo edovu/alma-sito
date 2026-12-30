@@ -1,6 +1,6 @@
 # Gemma Elmo Gypceros porpora
 
-Gemma fusa: [Evasione](../abilita/evasione.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +2, [Colpo doppio](../abilita/colpo-doppio.md) +1.
 
 ## Dove si ottiene
 

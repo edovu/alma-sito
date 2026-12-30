@@ -1,6 +1,6 @@
 # Gemma Bracciali Yian Garuga
 
-Gemma fusa: [Status up](../abilita/status-up.md) +2, [Incessante](../abilita/incessante.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +2, [Anormalità](../abilita/anormalita.md) +1.
 
 ## Dove si ottiene
 

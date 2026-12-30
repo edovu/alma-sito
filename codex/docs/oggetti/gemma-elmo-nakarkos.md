@@ -1,6 +1,6 @@
 # Gemma Elmo Nakarkos
 
-Gemma fusa: [Evasione](../abilita/evasione.md) +3, [Oscurità](../abilita/oscurita.md) +2.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Metabolismo](../abilita/metabolismo.md) +2.
 
 ## Dove si ottiene
 

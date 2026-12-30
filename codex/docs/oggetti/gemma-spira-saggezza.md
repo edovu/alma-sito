@@ -1,6 +1,6 @@
 # Gemma Spira Saggezza
 
-Gemma fusa: [Stamina su](../abilita/stamina-su.md) +1.
+Gemma fusa: [Stamina su](../abilita/stamina-su.md) +2.
 
 ## Dove si ottiene
 

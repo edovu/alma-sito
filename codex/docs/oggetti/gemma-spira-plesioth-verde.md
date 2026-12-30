@@ -1,6 +1,6 @@
 # Gemma Spira Plesioth verde
 
-Gemma fusa: [Medicina](../abilita/medicina.md) +3, [Recupero](../abilita/recupero.md) +2.
+Gemma fusa: [Sopravvivenza](../abilita/sopravvivenza.md) +2, [Anormalità](../abilita/anormalita.md) +1.
 
 ## Dove si ottiene
 

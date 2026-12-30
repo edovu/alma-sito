@@ -1,6 +1,6 @@
 # Gemma Cotta Daimyo Hermitaur
 
-Gemma fusa: [Guardia](../abilita/guardia.md) +2, [Status up](../abilita/status-up.md) +1.
+Gemma fusa: [Roccaforte](../abilita/roccaforte.md) +2, [Anormalità](../abilita/anormalita.md) +1.
 
 ## Dove si ottiene
 

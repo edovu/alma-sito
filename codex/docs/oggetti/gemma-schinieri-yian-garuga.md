@@ -1,6 +1,6 @@
 # Gemma Schinieri Yian Garuga
 
-Gemma fusa: [Opportunista](../abilita/opportunista.md) +2, [Compensazione](../abilita/compensazione.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +1, [Compensazione](../abilita/compensazione.md) +1.
 
 ## Dove si ottiene
 

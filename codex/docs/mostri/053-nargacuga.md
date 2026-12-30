@@ -178,6 +178,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.9 | Un **set completo** non supera più il massimo di un'abilità: ad esempio **Nargacuga** ora ha **Lampo 2** (prima 4) ed **Evasione assoluta 3** |
 | 0.13 (parte 4) | **Diablos** 35/50% di critico garantito, x+0,9/+1,4 · **Nargacuga** affinità 20/30, critico +0,15/0,3 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

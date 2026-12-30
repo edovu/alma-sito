@@ -1,6 +1,6 @@
 # Gemma Elmo Uragaan
 
-Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +3, [Fomentare](../abilita/fomentare.md) +2.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +3, [Fomentare](../abilita/fomentare.md) +2.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Spira Gobul
 
-Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +2, [Fomentare](../abilita/fomentare.md) +2.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Fomentare](../abilita/fomentare.md) +1.
 
 ## Dove si ottiene
 

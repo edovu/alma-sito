@@ -41,20 +41,17 @@
 | [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Cinta (1 → 2) |
 | [Set Lavasioth](../armature/set-lavasioth.md) | C | Guanti (1 → 2) |
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Cinta (1 → 3) |
-| [Set Agnaktor](../armature/set-agnaktor.md) | B | Elmo (1 → 2), Guanti (1 → 2) |
-| [Set Astalos](../armature/set-astalos.md) | B | Stivali (1 → 3) |
-| [Set Glavenus](../armature/set-glavenus.md) | B | Guanti (1) |
-| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Cinta (1 → 3) |
+| [Set Agnaktor](../armature/set-agnaktor.md) | B | Guanti (1 → 2) |
+| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Cinta (1 → 2) |
 | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Guanti (1 → 3) |
-| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Cinta (2 → 3) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Cinta (2) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Stivali (1 → 3) |
 | [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Torso (1 → 2) |
-| [Set Uragaan](../armature/set-uragaan.md) | A | Guanti (1 → 3) |
-| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Cinta (1 → 3) |
-| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Cinta (3) |
-| [Set Akantor](../armature/set-akantor.md) | A | Elmo (2), Stivali (1 → 2) |
+| [Set Uragaan](../armature/set-uragaan.md) | A | Guanti (1 → 2) |
+| [Set Rathian dorata](../armature/set-rathian-dorata.md) | A | Cinta (1 → 2) |
+| [Set Akantor](../armature/set-akantor.md) | A | Stivali (1 → 2) |
 | [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Guanti (1 → 2) |
-| [Set Alatreon](../armature/set-alatreon.md) | S | Elmo (1 → 3) |
+| [Set Alatreon](../armature/set-alatreon.md) | S | Elmo (1 → 2) |
 | [Set Nakarkos](../armature/set-nakarkos.md) | S | Cinta (1) |
 | [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Torso (1) |
 
@@ -62,18 +59,6 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Spira Congalala | 2 | 1 |  | 0 |
-| Gemma Spira Blangonga | 2 | 1 |  | 0 |
-| Gemma Cotta Monoblos | 2 | 1 |  | 0 |
-| Gemma Bracciali Lavasioth | 2 | 1 |  | 0 |
-| Gemma Spira Daimyo Hermitaur prugna | 2 | 1 |  | 0 |
-| Gemma Cotta Cephalos | 3 | 1 |  | 0 |
-| Gemma Schinieri Astalos | 3 | 1 |  | 0 |
-| Gemma Spira Rathian rosa | 3 | 1 |  | 0 |
-| Gemma Spira Blangonga rame | 3 | 1 |  | 0 |
-| Gemma Bracciali Uragaan | 3 | 1 |  | 0 |
-| Gemma Spira Rathian dorata | 3 | 1 |  | 0 |
-| Gemma Elmo Alatreon | 3 | 1 |  | 0 |
 | Gemma Attacco perforante I | 1 | 120 | Gioiello akito ×3<br>Monoblos: Guscio ×28 | 55.900 |
 | Gemma Attacco perforante II | 2 | 250 | Gioiello scorrisangue ×8<br>Monoblos bianco: Corno ×60<br>Uragaan: Mento ×17 | 833.600 |
 | Gemma Attacco perforante III | 3 | 350 | Gioiello lapislazuli ×10<br>Monoblos bianco: Gemma ×242<br>Uragaan: Gemma ×95 | 3.500.000 |

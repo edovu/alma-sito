@@ -1,6 +1,6 @@
 # Gemma Spira Barroth
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Maestro del Ko](../abilita/maestro-del-ko.md) +1.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Cacciatore notturno](../abilita/cacciatore-notturno.md) +1.
 
 ## Dove si ottiene
 

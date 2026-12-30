@@ -1,6 +1,6 @@
 # Gemma Cotta Lunastra
 
-Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Ripresa](../abilita/ripresa.md) +2.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +2, [Ripresa](../abilita/ripresa.md) +2.
 
 ## Dove si ottiene
 

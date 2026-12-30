@@ -1,6 +1,6 @@
 # Gemma Bracciali Glavenus
 
-Gemma fusa: [Opportunista](../abilita/opportunista.md) +2, [Attacco perforante](../abilita/attacco-perforante.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +2, [Colpo doppio](../abilita/colpo-doppio.md) +1.
 
 ## Dove si ottiene
 

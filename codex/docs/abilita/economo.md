@@ -37,6 +37,7 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma Cotta Qurupeco | 2 | 1 |  | 0 |
 | Gemma Elmo Gypceros | 3 | 1 |  | 0 |
 | Gemma Cotta Congalala smeraldo | 3 | 1 |  | 0 |
 | Gemma Economo I | 1 | 120 | Gioiello akito ×3<br>Yama Tsukami: Tentacolo ×34 | 55.900 |

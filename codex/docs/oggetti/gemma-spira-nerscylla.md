@@ -1,6 +1,6 @@
 # Gemma Spira Nerscylla
 
-Gemma fusa: [Furia](../abilita/furia.md) +2, [Vita su](../abilita/vita-su.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +2, [Fortezza](../abilita/fortezza.md) +1.
 
 ## Dove si ottiene
 

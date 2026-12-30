@@ -1,6 +1,6 @@
 # Gemma Bracciali Gravios
 
-Gemma fusa: [Balistica](../abilita/balistica.md) +2, [Stamina su](../abilita/stamina-su.md) +2.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +2, [Stamina su](../abilita/stamina-su.md) +2.
 
 ## Dove si ottiene
 

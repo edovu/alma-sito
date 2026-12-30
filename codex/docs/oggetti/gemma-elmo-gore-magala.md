@@ -1,6 +1,6 @@
 # Gemma Elmo Gore Magala
 
-Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +3, [Indebolito](../abilita/indebolito.md) +2.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +2, [Lampo](../abilita/lampo.md) +2.
 
 ## Dove si ottiene
 

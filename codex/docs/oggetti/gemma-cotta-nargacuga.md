@@ -1,6 +1,6 @@
 # Gemma Cotta Nargacuga
 
-Gemma fusa: [Incessante](../abilita/incessante.md) +3, [Attacco furtivo](../abilita/attacco-furtivo.md) +2.
+Gemma fusa: [Furia](../abilita/furia.md) +3, [Oscurità](../abilita/oscurita.md) +2.
 
 ## Dove si ottiene
 

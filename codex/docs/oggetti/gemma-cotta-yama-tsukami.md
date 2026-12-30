@@ -1,6 +1,6 @@
 # Gemma Cotta Yama Tsukami
 
-Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Guardia](../abilita/guardia.md) +2.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Roccaforte](../abilita/roccaforte.md) +2.
 
 ## Dove si ottiene
 

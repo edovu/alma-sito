@@ -1,6 +1,6 @@
 # Gemma Elmo Lao-Shan Lung
 
-Gemma fusa: [Instancabile](../abilita/instancabile.md) +3, [Colpo fortunato](../abilita/colpo-fortunato.md) +1.
+Gemma fusa: [Instancabile](../abilita/instancabile.md) +3, [Pazienza](../abilita/pazienza.md) +1.
 
 ## Dove si ottiene
 

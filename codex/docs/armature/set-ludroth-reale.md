@@ -73,10 +73,10 @@ Armatura di **rango C**, con i materiali del [Ludroth Reale](../mostri/036-ludro
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Ludroth Reale | 674 | 3-2 | [Instancabile](../abilita/instancabile.md) 2<br>[Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×450<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×270<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.950 |
-| Cotta Ludroth Reale | 674 | 3-2 | [Medicina](../abilita/medicina.md) 3<br>[Incessante](../abilita/incessante.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×450<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×270<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.950 |
-| Bracciali Ludroth Reale | 674 | 3-2 | [Fortezza](../abilita/fortezza.md) 2<br>[Evasione potente](../abilita/evasione-potente.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×450<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×270<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.950 |
+| Cotta Ludroth Reale | 674 | 3-2 | [Anormalità](../abilita/anormalita.md) 3<br>[Furia](../abilita/furia.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×450<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×270<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.950 |
+| Bracciali Ludroth Reale | 674 | 3-2 | [Fortezza](../abilita/fortezza.md) 2<br>[Punto debole](../abilita/punto-debole.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×450<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×270<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.950 |
 | Spira Ludroth Reale | 674 | 3 | [Evasione assoluta](../abilita/evasione-assoluta.md) 2<br>[Stamina su](../abilita/stamina-su.md) 2 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×450<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×270<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.950 |
-| Schinieri Ludroth Reale | 674 | 3-2 | [Recupero](../abilita/recupero.md) 3<br>[Giocoliere](../abilita/giocoliere.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×450<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×270<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.950 |
+| Schinieri Ludroth Reale | 674 | 3-2 | [Sopravvivenza](../abilita/sopravvivenza.md) 2<br>[Giocoliere](../abilita/giocoliere.md) 1 | [Ludroth Reale: Scaglia](../oggetti/ludroth-reale-scaglia.md) ×450<br>[Ludroth Reale: Criniera](../oggetti/ludroth-reale-criniera.md) ×270<br>[Ludroth Reale: Gemma](../oggetti/ludroth-reale-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 215.950 |
 | **Totale** | **3.370** | **9** |  |  |  |
 
 </div>
@@ -93,6 +93,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.9 | Passando da **T4** a **T5** un'abilità non perde più punti |
+| 0.14.9 | Per questo **60 pezzi** hanno un'abilità diversa anche nei gradi più bassi |
+| 0.14.9 | Le **gemme fuse** hanno le nuove abilità del loro pezzo |
 | 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
 | 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |

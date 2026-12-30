@@ -1,6 +1,6 @@
 # Gemma Schinieri Remobra
 
-Gemma fusa: [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +2.
 
 ## Dove si ottiene
 

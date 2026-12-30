@@ -1,6 +1,6 @@
 # Gemma Schinieri Khezu rosso
 
-Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Ripresa](../abilita/ripresa.md) +2, [Medicina](../abilita/medicina.md) +1.
+Gemma fusa: [Metabolismo](../abilita/metabolismo.md) +3, [Ricercatore](../abilita/ricercatore.md) +3, [Ripresa](../abilita/ripresa.md) +2.
 
 ## Dove si ottiene
 

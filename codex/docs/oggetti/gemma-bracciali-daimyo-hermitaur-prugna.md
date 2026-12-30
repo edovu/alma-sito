@@ -1,6 +1,6 @@
 # Gemma Bracciali Daimyo Hermitaur prugna
 
-Gemma fusa: [Punto debole](../abilita/punto-debole.md) +2, [Oscurità](../abilita/oscurita.md) +2.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +2, [Punto debole](../abilita/punto-debole.md) +2.
 
 ## Dove si ottiene
 

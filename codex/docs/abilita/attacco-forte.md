@@ -37,7 +37,6 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Bracciali Nakarkos | 3 | 1 |  | 0 |
 | Gemma Schinieri Fatalis cremisi | 3 | 1 |  | 0 |
 | Gemma Attacco forte I | 1 | 120 | Gioiello akito ×3<br>Diablos nera: Guscio ×33<br>Diablos nera: Corno ×11 | 128.500 |
 | Gemma Attacco forte II | 2 | 250 | Gioiello lapislazuli ×8<br>Lao-Shan Lung: Roccia ×76<br>Nakarkos: Nucleo ×26 | 1.188.500 |

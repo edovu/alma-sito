@@ -30,16 +30,12 @@
 |---|---|---|
 | [Set Ceanataur](../armature/set-ceanataur.md) | D | Stivali (1 → 2) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Elmo (1 → 2) |
-| [Set Glavenus](../armature/set-glavenus.md) | B | Elmo (1 → 2), Cinta (1 → 2) |
 | [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Torso (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Schinieri Ceanataur | 2 | 1 |  | 0 |
-| Gemma Spira Glavenus | 2 | 1 |  | 0 |
-| Gemma Cotta Shen Gaoren | 2 | 1 |  | 0 |
 | Gemma Specialista delle parti I | 1 | 120 | Gioiello akito ×3<br>Glavenus: Scaglia ×34 | 55.900 |
 | Gemma Specialista delle parti II | 2 | 250 | Gioiello scorrisangue ×8<br>Glavenus: Coda ×72<br>Glavenus: Gemma ×20 | 833.600 |
 

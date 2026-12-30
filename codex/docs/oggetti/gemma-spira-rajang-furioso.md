@@ -1,6 +1,6 @@
 # Gemma Spira Rajang furioso
 
-Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +3, [Recupero](../abilita/recupero.md) +2.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +3, [Sopravvivenza](../abilita/sopravvivenza.md) +2.
 
 ## Dove si ottiene
 

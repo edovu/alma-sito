@@ -1,6 +1,6 @@
 # Gemma Cotta Barioth
 
-Gemma fusa: [Attacco su](../abilita/attacco-su.md) +2, [Colpo doppio](../abilita/colpo-doppio.md) +2.
+Gemma fusa: [Furia](../abilita/furia.md) +2, [Colpo doppio](../abilita/colpo-doppio.md) +2.
 
 ## Dove si ottiene
 

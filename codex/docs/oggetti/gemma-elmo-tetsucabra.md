@@ -1,6 +1,6 @@
 # Gemma Elmo Tetsucabra
 
-Gemma fusa: [Furia](../abilita/furia.md) +3, [Bonus critico](../abilita/bonus-critico.md) +1.
+Gemma fusa: [Giocoliere](../abilita/giocoliere.md) +2, [Furia](../abilita/furia.md) +1.
 
 ## Dove si ottiene
 

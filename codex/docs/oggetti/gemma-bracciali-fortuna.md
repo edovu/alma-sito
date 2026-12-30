@@ -1,6 +1,6 @@
 # Gemma Bracciali Fortuna
 
-Gemma fusa: [Difesa su](../abilita/difesa-su.md) +1.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2.
 
 ## Dove si ottiene
 

@@ -36,46 +36,29 @@
 | [Set Hermitaur](../armature/set-hermitaur.md) | D | Guanti (1 → 3) |
 | [Set Remobra](../armature/set-remobra.md) | D | Guanti (1) |
 | [Set Hornetaur](../armature/set-hornetaur.md) | D | Stivali (1 → 2) |
-| [Set Cephadrome](../armature/set-cephadrome.md) | C | Torso (1) |
 | [Set Gypceros](../armature/set-gypceros.md) | C | Stivali (2) |
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Torso (1 → 2) |
-| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Torso (3) |
 | [Set Avidità](../armature/set-avidita.md) | C | Stivali (1) |
-| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Guanti (1 → 3) |
-| [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Cinta (1 → 3) |
+| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Guanti (1) |
+| [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Cinta (1 → 2) |
 | [Set Rathian](../armature/set-rathian.md) | C | Guanti (1) |
-| [Set Plesioth](../armature/set-plesioth.md) | C | Elmo (1 → 3) |
-| [Set Basarios](../armature/set-basarios.md) | C | Guanti (1 → 3) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Elmo (1 → 2) |
+| [Set Basarios](../armature/set-basarios.md) | C | Guanti (1 → 2) |
 | [Set Gravios](../armature/set-gravios.md) | B | Cinta (1 → 2) |
 | [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Cinta (2) |
 | [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Torso (1 → 3) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Torso (1) |
-| [Set Uragaan](../armature/set-uragaan.md) | A | Guanti (1 → 3) |
+| [Set Uragaan](../armature/set-uragaan.md) | A | Guanti (1) |
 | [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Torso (1 → 2) |
-| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Stivali (1 → 3) |
-| [Set Ukanlos](../armature/set-ukanlos.md) | S | Cinta (1 → 3) |
-| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Cinta (2 → 3) |
+| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Stivali (1 → 2) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Cinta (1 → 2) |
+| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Cinta (2) |
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Torso (1 → 3) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Schinieri Avidità | 1 | 1 |  | 0 |
-| Gemma Schinieri Gypceros | 2 | 1 |  | 0 |
-| Gemma Cotta Daimyo Hermitaur | 2 | 1 |  | 0 |
-| Gemma Schinieri Hornetaur | 2 | 1 |  | 0 |
-| Gemma Elmo Bullfango | 3 | 1 |  | 0 |
-| Gemma Elmo Blango | 3 | 1 |  | 0 |
-| Gemma Bracciali Hermitaur | 3 | 1 |  | 0 |
-| Gemma Cotta Hypnocatrice | 3 | 1 |  | 0 |
-| Gemma Bracciali Tetsucabra | 3 | 1 |  | 0 |
-| Gemma Spira Kushala Daora | 3 | 1 |  | 0 |
-| Gemma Elmo Plesioth | 3 | 1 |  | 0 |
-| Gemma Bracciali Basarios | 3 | 1 |  | 0 |
-| Gemma Schinieri Kushala Daora ruggine | 3 | 1 |  | 0 |
-| Gemma Spira Ukanlos | 3 | 1 |  | 0 |
-| Gemma Spira Shagaru Magala | 3 | 1 |  | 0 |
 | Gemma Guardia I | 1 | 60 | Gioiello suiko ×3<br>Daimyo Hermitaur: Guscio ×17 | 20.200 |
 | Gemma Guardia II | 2 | 200 | Gioiello scorrisangue ×8<br>Uragaan: Mento ×60<br>Gravios nero: Midollo ×17 | 833.600 |
 | Gemma Guardia III | 3 | 300 | Gioiello lapislazuli ×10<br>Uragaan: Gemma ×242<br>Gravios nero: Gemma ×95 | 2.500.000 |

@@ -1,6 +1,6 @@
 # Gemma Cotta Diablos nera
 
-Gemma fusa: [Opportunista](../abilita/opportunista.md) +3, [Pacifico](../abilita/pacifico.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +1, [Pacifico](../abilita/pacifico.md) +1.
 
 ## Dove si ottiene
 

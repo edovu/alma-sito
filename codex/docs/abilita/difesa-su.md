@@ -32,58 +32,39 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Bullfango](../armature/set-bullfango.md) | D | Stivali (1 → 2) |
-| [Set Blango](../armature/set-blango.md) | D | Torso (1 → 3) |
 | [Set Hermitaur](../armature/set-hermitaur.md) | D | Torso (1 → 2) |
 | [Set Fortuna](../armature/set-fortuna.md) | D | Guanti (1) |
 | [Set Hornetaur](../armature/set-hornetaur.md) | D | Elmo (1 → 2) |
 | [Set Ceanataur](../armature/set-ceanataur.md) | D | Torso (1 → 3) |
 | [Set Bulldrome](../armature/set-bulldrome.md) | D | Elmo (1 → 2) |
-| [Set Iodrome](../armature/set-iodrome.md) | D | Torso (1) |
-| [Set Cephadrome](../armature/set-cephadrome.md) | C | Stivali (1 → 3) |
+| [Set Cephadrome](../armature/set-cephadrome.md) | C | Stivali (1) |
 | [Set Barroth](../armature/set-barroth.md) | C | Cinta (1 → 2) |
 | [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Guanti (1) |
 | [Set Gypceros](../armature/set-gypceros.md) | C | Guanti (1 → 2) |
 | [Set Congalala](../armature/set-congalala.md) | C | Cinta (1) |
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Guanti (1 → 2) |
-| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Guanti (1) |
 | [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Torso (1 → 3) |
-| [Set Nerscylla](../armature/set-nerscylla.md) | C | Stivali (1 → 2) |
+| [Set Nerscylla](../armature/set-nerscylla.md) | C | Stivali (1) |
 | [Set Rathian](../armature/set-rathian.md) | C | Guanti (1 → 2) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Elmo (1 → 3) |
 | [Set Basarios](../armature/set-basarios.md) | C | Torso (1 → 2) |
 | [Set Malfestio](../armature/set-malfestio.md) | C | Cinta (1) |
 | [Set Saggezza](../armature/set-saggezza.md) | C | Guanti (1) |
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Stivali (1 → 3) |
-| [Set Nargacuga](../armature/set-nargacuga.md) | B | Cinta (3) |
-| [Set Mizutsune](../armature/set-mizutsune.md) | B | Torso (1) |
 | [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Guanti (1 → 2) |
 | [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Cinta (1) |
-| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Stivali (3) |
-| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Stivali (1 → 3) |
-| [Set Uragaan](../armature/set-uragaan.md) | A | Stivali (1 → 3) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Stivali (1) |
+| [Set Uragaan](../armature/set-uragaan.md) | A | Stivali (1) |
 | [Set Gravios nero](../armature/set-gravios-nero.md) | A | Cinta (1) |
-| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Cinta (1 → 3) |
+| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Cinta (1) |
 | [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Elmo (3) |
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Stivali (1 → 3) |
-| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Stivali (1 → 2) |
+| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Stivali (1) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Bracciali Fortuna | 1 | 1 |  | 0 |
-| Gemma Bracciali Saggezza | 1 | 1 |  | 0 |
-| Gemma Elmo Bulldrome | 2 | 1 |  | 0 |
-| Gemma Schinieri Nerscylla | 2 | 1 |  | 0 |
-| Gemma Elmo Hornetaur | 2 | 1 |  | 0 |
-| Gemma Cotta Blango | 3 | 1 |  | 0 |
-| Gemma Schinieri Cephadrome | 3 | 1 |  | 0 |
-| Gemma Cotta Kushala Daora | 3 | 1 |  | 0 |
-| Gemma Elmo Tigrex | 3 | 1 |  | 0 |
-| Gemma Spira Nargacuga | 3 | 1 |  | 0 |
-| Gemma Schinieri Uragaan | 3 | 1 |  | 0 |
-| Gemma Spira Yama Tsukami | 3 | 1 |  | 0 |
-| Gemma Schinieri Lao-Shan Lung | 3 | 1 |  | 0 |
 | Gemma Difesa su I | 1 | 60 | Gioiello suiko ×3<br>Barroth: Guscio ×17 | 20.200 |
 | Gemma Difesa su II | 2 | 200 | Gioiello scorrisangue ×8<br>Gravios: Carapace ×60<br>Chameleos: Coda ×17 | 833.600 |
 | Gemma Difesa su III | 3 | 300 | Gioiello lapislazuli ×10<br>Gravios: Gemma ×242<br>Chameleos: Gemma ×95 | 2.500.000 |

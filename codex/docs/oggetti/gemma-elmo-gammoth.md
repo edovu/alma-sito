@@ -1,6 +1,6 @@
 # Gemma Elmo Gammoth
 
-Gemma fusa: [Sopravvivenza](../abilita/sopravvivenza.md) +2, [Tutto per tutto](../abilita/tutto-per-tutto.md) +2, [Evasione potente](../abilita/evasione-potente.md) +2.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +2, [Tutto per tutto](../abilita/tutto-per-tutto.md) +2, [Sopravvivenza](../abilita/sopravvivenza.md) +1.
 
 ## Dove si ottiene
 

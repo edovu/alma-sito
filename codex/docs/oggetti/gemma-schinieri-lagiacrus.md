@@ -1,6 +1,6 @@
 # Gemma Schinieri Lagiacrus
 
-Gemma fusa: [Artiglieria](../abilita/artiglieria.md) +3, [Ripresa](../abilita/ripresa.md) +2.
+Gemma fusa: [Ripresa](../abilita/ripresa.md) +2, [Sovraccarico](../abilita/sovraccarico.md) +1.
 
 ## Dove si ottiene
 

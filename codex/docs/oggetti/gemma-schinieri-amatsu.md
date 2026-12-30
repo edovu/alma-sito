@@ -1,6 +1,6 @@
 # Gemma Schinieri Amatsu
 
-Gemma fusa: [Instancabile](../abilita/instancabile.md) +3, [Tenacia](../abilita/tenacia.md) +1.
+Gemma fusa: [Instancabile](../abilita/instancabile.md) +3, [Metabolismo](../abilita/metabolismo.md) +1.
 
 ## Dove si ottiene
 

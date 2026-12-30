@@ -1,6 +1,6 @@
 # Gemma Spira Kushala Daora
 
-Gemma fusa: [Guardia](../abilita/guardia.md) +3, [Occhio critico](../abilita/occhio-critico.md) +1.
+Gemma fusa: [Roccaforte](../abilita/roccaforte.md) +3, [Lampo](../abilita/lampo.md) +1.
 
 ## Dove si ottiene
 

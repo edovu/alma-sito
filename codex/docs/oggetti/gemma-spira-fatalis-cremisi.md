@@ -1,6 +1,6 @@
 # Gemma Spira Fatalis cremisi
 
-Gemma fusa: [Vita su](../abilita/vita-su.md) +3, [Allenato](../abilita/allenato.md) +2.
+Gemma fusa: [Allenato](../abilita/allenato.md) +1, [Fortezza](../abilita/fortezza.md) +1.
 
 ## Dove si ottiene
 

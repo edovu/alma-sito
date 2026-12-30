@@ -1,6 +1,6 @@
 # Gemma Cotta Lavasioth
 
-Gemma fusa: [Amicizia](../abilita/amicizia.md) +3, [Carica su](../abilita/carica-su.md) +1.
+Gemma fusa: [Fratellanza](../abilita/fratellanza.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +1.
 
 ## Dove si ottiene
 

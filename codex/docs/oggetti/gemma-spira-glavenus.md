@@ -1,6 +1,6 @@
 # Gemma Spira Glavenus
 
-Gemma fusa: [Specialista delle parti](../abilita/specialista-delle-parti.md) +2, [Concentrazione](../abilita/concentrazione.md) +1.
+Gemma fusa: [Cacciatore notturno](../abilita/cacciatore-notturno.md) +2, [Compensazione](../abilita/compensazione.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Schinieri Plesioth verde
 
-Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Difesa su](../abilita/difesa-su.md) +3.
+Gemma fusa: [Metabolismo](../abilita/metabolismo.md) +3, [Evasione assoluta](../abilita/evasione-assoluta.md) +2.
 
 ## Dove si ottiene
 

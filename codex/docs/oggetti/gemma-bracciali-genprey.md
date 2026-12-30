@@ -1,6 +1,6 @@
 # Gemma Bracciali Genprey
 
-Gemma fusa: [Amicizia](../abilita/amicizia.md) +3, [Fomentare](../abilita/fomentare.md) +1.
+Gemma fusa: [Fratellanza](../abilita/fratellanza.md) +3, [Fomentare](../abilita/fomentare.md) +1.
 
 ## Dove si ottiene
 

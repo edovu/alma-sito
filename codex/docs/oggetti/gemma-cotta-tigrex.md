@@ -1,6 +1,6 @@
 # Gemma Cotta Tigrex
 
-Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +3, [Tenacia](../abilita/tenacia.md) +1.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +3, [Sopravvivenza](../abilita/sopravvivenza.md) +1.
 
 ## Dove si ottiene
 

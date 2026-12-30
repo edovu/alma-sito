@@ -1,6 +1,6 @@
 # Gemma Spira Yama Tsukami
 
-Gemma fusa: [Difesa su](../abilita/difesa-su.md) +3, [Recupero](../abilita/recupero.md) +3.
+Gemma fusa: [Sopravvivenza](../abilita/sopravvivenza.md) +2, [Fortezza](../abilita/fortezza.md) +1.
 
 ## Dove si ottiene
 

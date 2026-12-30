@@ -1,6 +1,6 @@
 # Gemma Spira Shagaru Magala
 
-Gemma fusa: [Guardia](../abilita/guardia.md) +3, [Dea bendata](../abilita/dea-bendata.md) +1.
+Gemma fusa: [Roccaforte](../abilita/roccaforte.md) +3, [Dea bendata](../abilita/dea-bendata.md) +1.
 
 ## Dove si ottiene
 

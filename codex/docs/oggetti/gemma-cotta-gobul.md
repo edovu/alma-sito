@@ -1,6 +1,6 @@
 # Gemma Cotta Gobul
 
-Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +2, [Fomentare](../abilita/fomentare.md) +2.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +2, [Giocoliere](../abilita/giocoliere.md) +2.
 
 ## Dove si ottiene
 

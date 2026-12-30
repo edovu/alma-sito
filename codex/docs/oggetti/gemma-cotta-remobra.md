@@ -1,6 +1,6 @@
 # Gemma Cotta Remobra
 
-Gemma fusa: [Status up](../abilita/status-up.md) +3.
+Gemma fusa: [Cacciatore notturno](../abilita/cacciatore-notturno.md) +2, [Anormalità](../abilita/anormalita.md) +1.
 
 ## Dove si ottiene
 

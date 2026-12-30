@@ -1,6 +1,6 @@
 # Gemma Bracciali Seltas Regina
 
-Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Opportunista](../abilita/opportunista.md) +2.
+Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Furia](../abilita/furia.md) +2.
 
 ## Dove si ottiene
 

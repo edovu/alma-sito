@@ -1,6 +1,6 @@
 # Gemma Schinieri Lao-Shan Lung
 
-Gemma fusa: [Difesa su](../abilita/difesa-su.md) +3, [Stamina su](../abilita/stamina-su.md) +1.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Stamina su](../abilita/stamina-su.md) +1.
 
 ## Dove si ottiene
 

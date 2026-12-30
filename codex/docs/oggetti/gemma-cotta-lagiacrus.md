@@ -1,6 +1,6 @@
 # Gemma Cotta Lagiacrus
 
-Gemma fusa: [Sovraccarico](../abilita/sovraccarico.md) +3, [Stamina su](../abilita/stamina-su.md) +3.
+Gemma fusa: [Stamina su](../abilita/stamina-su.md) +3, [Sovraccarico](../abilita/sovraccarico.md) +1.
 
 ## Dove si ottiene
 

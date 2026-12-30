@@ -1,6 +1,6 @@
 # Gemma Schinieri Valstrax
 
-Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Indebolito](../abilita/indebolito.md) +1.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Oscurità](../abilita/oscurita.md) +1.
 
 ## Dove si ottiene
 

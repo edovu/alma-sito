@@ -40,7 +40,7 @@
 | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Stivali (1) |
 | [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Elmo (1) |
 | [Set Gammoth](../armature/set-gammoth.md) | B | Torso (1) |
-| [Set Astalos](../armature/set-astalos.md) | B | Stivali (1) |
+| [Set Astalos](../armature/set-astalos.md) | B | Stivali (1 → 2) |
 | [Set Mizutsune](../armature/set-mizutsune.md) | B | Elmo (1 → 3) |
 | [Set Zinogre](../armature/set-zinogre.md) | B | Stivali (2 → 3) |
 | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Stivali (2 → 3) |
@@ -68,7 +68,7 @@
 | Gemma Schinieri Zinogre | 3 | 1 |  | 0 |
 | Gemma Schinieri Rathalos azzurro | 3 | 1 |  | 0 |
 | Gemma Schinieri Diablos nera | 3 | 1 |  | 0 |
-| Gemma Bracciali Amatsu | 3 | 1 |  | 0 |
+| Gemma Elmo Monoblos bianco | 3 | 1 |  | 0 |
 | Gemma Schinieri Akantor | 3 | 1 |  | 0 |
 | Gemma Cotta Nakarkos | 3 | 1 |  | 0 |
 | Gemma Scherma I | 1 | 120 | Gioiello akito ×3<br>Yian Kut-Ku blu: Scaglia ×28 | 55.900 |

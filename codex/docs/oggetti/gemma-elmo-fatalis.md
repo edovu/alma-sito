@@ -1,6 +1,6 @@
 # Gemma Elmo Fatalis
 
-Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +3, [Lampo](../abilita/lampo.md) +2.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +3, [Lampo](../abilita/lampo.md) +1.
 
 ## Dove si ottiene
 

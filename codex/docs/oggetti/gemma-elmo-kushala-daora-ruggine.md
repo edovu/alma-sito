@@ -1,6 +1,6 @@
 # Gemma Elmo Kushala Daora ruggine
 
-Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Difesa su](../abilita/difesa-su.md) +3.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Evasione assoluta](../abilita/evasione-assoluta.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Spira Tigrex
 
-Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Evasione](../abilita/evasione.md) +2.
+Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Instancabile](../abilita/instancabile.md) +2.
 
 ## Dove si ottiene
 

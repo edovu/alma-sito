@@ -1,6 +1,6 @@
 # Gemma Elmo Khezu rosso
 
-Gemma fusa: [Schivata critica](../abilita/schivata-critica.md) +3, [Evasione](../abilita/evasione.md) +3.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +2.
 
 ## Dove si ottiene
 

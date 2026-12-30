@@ -1,6 +1,6 @@
 # Gemma Spira Bulldrome
 
-Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +2, [Evasione](../abilita/evasione.md) +2.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +2, [Evasione assoluta](../abilita/evasione-assoluta.md) +1.
 
 ## Dove si ottiene
 

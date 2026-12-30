@@ -1,6 +1,6 @@
 # Gemma Schinieri Agnaktor
 
-Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +2, [Instancabile](../abilita/instancabile.md) +1.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Instancabile](../abilita/instancabile.md) +1.
 
 ## Dove si ottiene
 

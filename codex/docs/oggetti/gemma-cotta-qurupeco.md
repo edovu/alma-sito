@@ -1,6 +1,6 @@
 # Gemma Cotta Qurupeco
 
-Gemma fusa: [Incoraggiare](../abilita/incoraggiare.md) +2, [Economo](../abilita/economo.md) +2.
+Gemma fusa: [Economo](../abilita/economo.md) +2, [Cacciatore notturno](../abilita/cacciatore-notturno.md) +2.
 
 ## Dove si ottiene
 

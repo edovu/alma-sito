@@ -1,6 +1,6 @@
 # Gemma Bracciali Gypceros
 
-Gemma fusa: [Anormalità](../abilita/anormalita.md) +2, [Difesa su](../abilita/difesa-su.md) +2.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +2, [Fortezza](../abilita/fortezza.md) +2.
 
 ## Dove si ottiene
 

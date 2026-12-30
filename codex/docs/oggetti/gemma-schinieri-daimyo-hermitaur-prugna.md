@@ -1,6 +1,6 @@
 # Gemma Schinieri Daimyo Hermitaur prugna
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Concentrazione](../abilita/concentrazione.md) +2.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Colpo doppio](../abilita/colpo-doppio.md) +2.
 
 ## Dove si ottiene
 

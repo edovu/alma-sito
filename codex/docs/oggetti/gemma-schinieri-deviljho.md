@@ -1,6 +1,6 @@
 # Gemma Schinieri Deviljho
 
-Gemma fusa: [Medicina](../abilita/medicina.md) +3, [Opportunista](../abilita/opportunista.md) +2.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +3, [Furia](../abilita/furia.md) +2.
 
 ## Dove si ottiene
 

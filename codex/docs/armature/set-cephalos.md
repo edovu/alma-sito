@@ -14,7 +14,7 @@ Armatura di **rango D**, con i materiali del [Cephalos](../mostri/014-cephalos.m
 |---|---|---|---|---|---|
 | Elmo Cephalos | 21 | — | [Lupo solitario](../abilita/lupo-solitario.md) 1 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×10 | 450 |
 | Cotta Cephalos | 21 | — | [Attacco perforante](../abilita/attacco-perforante.md) 1 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×10 | 450 |
-| Bracciali Cephalos | 21 | — | [Incessante](../abilita/incessante.md) 1 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×10 | 450 |
+| Bracciali Cephalos | 21 | — | [Colpo doppio](../abilita/colpo-doppio.md) 1 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×10 | 450 |
 | Spira Cephalos | 21 | — | [Evasione](../abilita/evasione.md) 1 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×10 | 450 |
 | Schinieri Cephalos | 21 | — | [Opportunista](../abilita/opportunista.md) 1 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×10 | 450 |
 | **Totale** | **105** | **0** |  |  |  |
@@ -29,7 +29,7 @@ Armatura di **rango D**, con i materiali del [Cephalos](../mostri/014-cephalos.m
 |---|---|---|---|---|---|
 | Elmo Cephalos | 232 | — | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×18<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×4 | 16.830 |
 | Cotta Cephalos | 232 | — | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×18<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×4 | 16.830 |
-| Bracciali Cephalos | 232 | — | [Incessante](../abilita/incessante.md) 2 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×18<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×4 | 16.830 |
+| Bracciali Cephalos | 232 | — | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×18<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×4 | 16.830 |
 | Spira Cephalos | 232 | — | [Evasione](../abilita/evasione.md) 2 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×18<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×4 | 16.830 |
 | Schinieri Cephalos | 232 | — | [Opportunista](../abilita/opportunista.md) 2 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×18<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×4 | 16.830 |
 | **Totale** | **1.160** | **0** |  |  |  |
@@ -44,7 +44,7 @@ Armatura di **rango D**, con i materiali del [Cephalos](../mostri/014-cephalos.m
 |---|---|---|---|---|---|
 | Elmo Cephalos | 379 | 2 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×49<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.310 |
 | Cotta Cephalos | 379 | 2 | [Attacco perforante](../abilita/attacco-perforante.md) 2 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×49<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.310 |
-| Bracciali Cephalos | 379 | 2 | [Incessante](../abilita/incessante.md) 2 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×49<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.310 |
+| Bracciali Cephalos | 379 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×49<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.310 |
 | Spira Cephalos | 379 | 2 | [Evasione](../abilita/evasione.md) 2 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×49<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.310 |
 | Schinieri Cephalos | 379 | 2 | [Opportunista](../abilita/opportunista.md) 2 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×49<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×20<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×16 | 55.310 |
 | **Totale** | **1.895** | **5** |  |  |  |
@@ -59,7 +59,7 @@ Armatura di **rango D**, con i materiali del [Cephalos](../mostri/014-cephalos.m
 |---|---|---|---|---|---|
 | Elmo Cephalos | 510 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 3 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×93<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×48<br>[Cephalos: Orecchio](../oggetti/cephalos-orecchio.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.130 |
 | Cotta Cephalos | 510 | 3 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×93<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×48<br>[Cephalos: Orecchio](../oggetti/cephalos-orecchio.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.130 |
-| Bracciali Cephalos | 510 | 3 | [Incessante](../abilita/incessante.md) 3 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×93<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×48<br>[Cephalos: Orecchio](../oggetti/cephalos-orecchio.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.130 |
+| Bracciali Cephalos | 510 | 3 | [Colpo doppio](../abilita/colpo-doppio.md) 3 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×93<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×48<br>[Cephalos: Orecchio](../oggetti/cephalos-orecchio.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.130 |
 | Spira Cephalos | 510 | 3 | [Evasione assoluta](../abilita/evasione-assoluta.md) 2 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×93<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×48<br>[Cephalos: Orecchio](../oggetti/cephalos-orecchio.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.130 |
 | Schinieri Cephalos | 510 | 3 | [Opportunista](../abilita/opportunista.md) 3 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×93<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×48<br>[Cephalos: Orecchio](../oggetti/cephalos-orecchio.md) ×9<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×33 | 94.130 |
 | **Totale** | **2.550** | **5** |  |  |  |
@@ -73,10 +73,10 @@ Armatura di **rango D**, con i materiali del [Cephalos](../mostri/014-cephalos.m
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Cephalos | 670 | 3 | [Lupo solitario](../abilita/lupo-solitario.md) 3 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×450<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×270<br>[Cephalos: Orecchio](../oggetti/cephalos-orecchio.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 210.330 |
-| Cotta Cephalos | 670 | 3 | [Attacco perforante](../abilita/attacco-perforante.md) 3 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×450<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×270<br>[Cephalos: Orecchio](../oggetti/cephalos-orecchio.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 210.330 |
-| Bracciali Cephalos | 670 | 3 | [Incessante](../abilita/incessante.md) 3 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×450<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×270<br>[Cephalos: Orecchio](../oggetti/cephalos-orecchio.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 210.330 |
-| Spira Cephalos | 670 | 3 | [Evasione assoluta](../abilita/evasione-assoluta.md) 3<br>[Colpo fortunato](../abilita/colpo-fortunato.md) 1 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×450<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×270<br>[Cephalos: Orecchio](../oggetti/cephalos-orecchio.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 210.330 |
-| Schinieri Cephalos | 670 | 3 | [Opportunista](../abilita/opportunista.md) 3 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×450<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×270<br>[Cephalos: Orecchio](../oggetti/cephalos-orecchio.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 210.330 |
+| Cotta Cephalos | 670 | 3 | [Oscurità](../abilita/oscurita.md) 2 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×450<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×270<br>[Cephalos: Orecchio](../oggetti/cephalos-orecchio.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 210.330 |
+| Bracciali Cephalos | 670 | 3 | [Colpo doppio](../abilita/colpo-doppio.md) 3 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×450<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×270<br>[Cephalos: Orecchio](../oggetti/cephalos-orecchio.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 210.330 |
+| Spira Cephalos | 670 | 3 | [Evasione assoluta](../abilita/evasione-assoluta.md) 3<br>[Giocoliere](../abilita/giocoliere.md) 1 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×450<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×270<br>[Cephalos: Orecchio](../oggetti/cephalos-orecchio.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 210.330 |
+| Schinieri Cephalos | 670 | 3 | [Furia](../abilita/furia.md) 3 | [Cephalos: Scaglia](../oggetti/cephalos-scaglia.md) ×450<br>[Cephalos: Pinna](../oggetti/cephalos-pinna.md) ×270<br>[Cephalos: Orecchio](../oggetti/cephalos-orecchio.md) ×60<br>[Minerale di ferro](../oggetti/minerale-di-ferro.md) ×180 | 210.330 |
 | **Totale** | **3.350** | **5** |  |  |  |
 
 </div>
@@ -93,6 +93,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.9 | Passando da **T4** a **T5** un'abilità non perde più punti |
+| 0.14.9 | Per questo **60 pezzi** hanno un'abilità diversa anche nei gradi più bassi |
+| 0.14.9 | Le **gemme fuse** hanno le nuove abilità del loro pezzo |
 | 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
 | 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |

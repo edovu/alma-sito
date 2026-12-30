@@ -1,6 +1,6 @@
 # Gemma Cotta Shagaru Magala
 
-Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +3, [Punto debole](../abilita/punto-debole.md) +2.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Lampo](../abilita/lampo.md) +2.
 
 ## Dove si ottiene
 

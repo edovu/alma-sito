@@ -29,18 +29,23 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Genprey](../armature/set-genprey.md) | D | Guanti (1) |
-| [Set Qurupeco](../armature/set-qurupeco.md) | C | Elmo (1 → 2) |
-| [Set Gobul](../armature/set-gobul.md) | C | Elmo (2), Torso (2), Cinta (1 → 2) |
+| [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Guanti (1) |
+| [Set Qurupeco](../armature/set-qurupeco.md) | C | Stivali (2) |
+| [Set Gobul](../armature/set-gobul.md) | C | Elmo (1), Cinta (1) |
 | [Set Malfestio](../armature/set-malfestio.md) | C | Stivali (1 → 2) |
 | [Set Mizutsune](../armature/set-mizutsune.md) | B | Guanti (1 → 2) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Elmo (2) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Torso (2) |
 | [Set Uragaan](../armature/set-uragaan.md) | A | Elmo (2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Elmo Gobul | 2 | 1 |  | 0 |
+| Gemma Schinieri Qurupeco | 2 | 1 |  | 0 |
 | Gemma Bracciali Mizutsune | 2 | 1 |  | 0 |
+| Gemma Elmo Plesioth verde | 2 | 1 |  | 0 |
+| Gemma Cotta Blangonga rame | 2 | 1 |  | 0 |
 | Gemma Fomentare I | 1 | 120 | Gioiello akito ×3<br>Qurupeco: Piuma ×28 | 42.600 |
 | Gemma Fomentare II | 2 | 250 | Gioiello lucedisol ×8<br>Gobul: Esca ×60<br>Tigrex: Zanna ×17 | 385.500 |
 

@@ -1,6 +1,6 @@
 # Gemma Elmo Shagaru Magala
 
-Gemma fusa: [Incessante](../abilita/incessante.md) +3, [Adrenalina](../abilita/adrenalina.md) +2.
+Gemma fusa: [Ferro e Piuma](../abilita/ferro-e-piuma.md) +2, [Furia](../abilita/furia.md) +2.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Cotta Chameleos
 
-Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Benedizione](../abilita/benedizione.md) +1.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +2, [Stamina su](../abilita/stamina-su.md) +1.
 
 ## Dove si ottiene
 

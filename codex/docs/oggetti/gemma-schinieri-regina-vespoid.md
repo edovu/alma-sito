@@ -1,6 +1,6 @@
 # Gemma Schinieri Regina Vespoid
 
-Gemma fusa: [Indebolito](../abilita/indebolito.md) +2, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Oscurità](../abilita/oscurita.md) +2.
 
 ## Dove si ottiene
 

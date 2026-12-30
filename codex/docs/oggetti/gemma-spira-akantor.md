@@ -1,6 +1,6 @@
 # Gemma Spira Akantor
 
-Gemma fusa: [Status up](../abilita/status-up.md) +3, [Stamina su](../abilita/stamina-su.md) +3.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Stamina su](../abilita/stamina-su.md) +3.
 
 ## Dove si ottiene
 

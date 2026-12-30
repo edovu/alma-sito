@@ -1,6 +1,6 @@
 # Gemma Elmo Zinogre
 
-Gemma fusa: [Ripresa](../abilita/ripresa.md) +2, [Indebolito](../abilita/indebolito.md) +1.
+Gemma fusa: [Ripresa](../abilita/ripresa.md) +2, [Oscurità](../abilita/oscurita.md) +1.
 
 ## Dove si ottiene
 

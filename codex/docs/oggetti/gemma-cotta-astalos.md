@@ -1,6 +1,6 @@
 # Gemma Cotta Astalos
 
-Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Incessante](../abilita/incessante.md) +1.
+Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Spirito di gruppo](../abilita/spirito-di-gruppo.md) +1.
 
 ## Dove si ottiene
 

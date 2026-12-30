@@ -1,6 +1,6 @@
 # Gemma Cotta Iodrome
 
-Gemma fusa: [Opportunista](../abilita/opportunista.md) +2, [Difesa su](../abilita/difesa-su.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +2, [Stamina su](../abilita/stamina-su.md) +1.
 
 ## Dove si ottiene
 

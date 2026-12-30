@@ -1,6 +1,6 @@
 # Gemma Schinieri Najarala
 
-Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Amicizia](../abilita/amicizia.md) +3.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +2, [Giocoliere](../abilita/giocoliere.md) +2.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Schinieri Astalos
 
-Gemma fusa: [Attacco perforante](../abilita/attacco-perforante.md) +3, [Scherma](../abilita/scherma.md) +1.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +2, [Scherma](../abilita/scherma.md) +2.
 
 ## Dove si ottiene
 

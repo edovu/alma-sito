@@ -1,6 +1,6 @@
 # Gemma Spira Shogun Ceanataur
 
-Gemma fusa: [Amicizia](../abilita/amicizia.md) +2, [Bonus critico](../abilita/bonus-critico.md) +1.
+Gemma fusa: [Fratellanza](../abilita/fratellanza.md) +3, [Lampo](../abilita/lampo.md) +1.
 
 ## Dove si ottiene
 

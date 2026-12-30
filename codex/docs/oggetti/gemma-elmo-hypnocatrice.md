@@ -1,6 +1,6 @@
 # Gemma Elmo Hypnocatrice
 
-Gemma fusa: [Concentrazione](../abilita/concentrazione.md) +2, [Attacco sonno](../abilita/attacco-sonno.md) +1.
+Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Attacco sonno](../abilita/attacco-sonno.md) +1.
 
 ## Dove si ottiene
 

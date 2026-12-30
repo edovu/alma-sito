@@ -1,6 +1,6 @@
 # Gemma Elmo Congalala
 
-Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Bonus critico](../abilita/bonus-critico.md) +1.
+Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Lupo solitario](../abilita/lupo-solitario.md) +1.
 
 ## Dove si ottiene
 

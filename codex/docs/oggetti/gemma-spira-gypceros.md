@@ -1,6 +1,6 @@
 # Gemma Spira Gypceros
 
-Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Medicina](../abilita/medicina.md) +1.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Punto debole](../abilita/punto-debole.md) +1.
 
 ## Dove si ottiene
 

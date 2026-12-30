@@ -1,6 +1,6 @@
 # Gemma Bracciali Nerscylla
 
-Gemma fusa: [Medicina](../abilita/medicina.md) +2, [Concentrazione](../abilita/concentrazione.md) +2.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +2, [Colpo doppio](../abilita/colpo-doppio.md) +2.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Bracciali Rathian rosa
 
-Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Opportunista](../abilita/opportunista.md) +3.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Furia](../abilita/furia.md) +3.
 
 ## Dove si ottiene
 

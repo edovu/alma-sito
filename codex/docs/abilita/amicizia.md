@@ -33,33 +33,20 @@
 | [Set Velocidrome](../armature/set-velocidrome.md) | D | Torso (1 → 2) |
 | [Set Iodrome](../armature/set-iodrome.md) | D | Guanti (1) |
 | [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Cinta (1 → 3) |
-| [Set Monoblos](../armature/set-monoblos.md) | C | Elmo (1 → 2) |
-| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Elmo (1) |
-| [Set Lavasioth](../armature/set-lavasioth.md) | C | Torso (1 → 3) |
+| [Set Monoblos](../armature/set-monoblos.md) | C | Elmo (1) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Torso (1 → 2) |
 | [Set Agnaktor](../armature/set-agnaktor.md) | B | Torso (1 → 3) |
 | [Set Teostra](../armature/set-teostra.md) | B | Guanti (1 → 2) |
-| [Set Chameleos](../armature/set-chameleos.md) | B | Guanti (1 → 3) |
-| [Set Najarala](../armature/set-najarala.md) | B | Stivali (3) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Guanti (1 → 2) |
 | [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Stivali (1 → 3) |
 | [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Guanti (1 → 3) |
-| [Set Gore Magala](../armature/set-gore-magala.md) | A | Stivali (3) |
-| [Set Brachydios](../armature/set-brachydios.md) | A | Cinta (1 → 3) |
-| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Guanti (1 → 3) |
+| [Set Brachydios](../armature/set-brachydios.md) | A | Cinta (1 → 2) |
+| [Set Rathalos argentato](../armature/set-rathalos-argentato.md) | A | Guanti (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Cotta Velocidrome | 2 | 1 |  | 0 |
-| Gemma Spira Shogun Ceanataur | 2 | 1 |  | 0 |
-| Gemma Elmo Monoblos | 2 | 1 |  | 0 |
-| Gemma Bracciali Genprey | 3 | 1 |  | 0 |
-| Gemma Cotta Lavasioth | 3 | 1 |  | 0 |
-| Gemma Cotta Agnaktor | 3 | 1 |  | 0 |
-| Gemma Bracciali Chameleos | 3 | 1 |  | 0 |
-| Gemma Schinieri Gore Magala | 3 | 1 |  | 0 |
-| Gemma Spira Brachydios | 3 | 1 |  | 0 |
-| Gemma Bracciali Rathalos argentato | 3 | 1 |  | 0 |
 | Gemma Amicizia I | 1 | 60 | Gioiello suiko ×3<br>Qurupeco: Piuma ×17 | 20.200 |
 | Gemma Amicizia II | 2 | 200 | Gioiello scorrisangue ×8<br>Rathian dorata: Ala ×60<br>Deviljho: Zanna ×17 | 833.600 |
 | Gemma Amicizia III | 3 | 300 | Gioiello lapislazuli ×10<br>Rathian dorata: Gemma ×242<br>Deviljho: Gemma ×95 | 2.500.000 |

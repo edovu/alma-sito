@@ -1,6 +1,6 @@
 # Gemma Bracciali Velociprey
 
-Gemma fusa: [Adrenalina](../abilita/adrenalina.md) +2, [Peso piuma](../abilita/peso-piuma.md) +1.
+Gemma fusa: [Ferro e Piuma](../abilita/ferro-e-piuma.md) +2, [Peso piuma](../abilita/peso-piuma.md) +1.
 
 ## Dove si ottiene
 

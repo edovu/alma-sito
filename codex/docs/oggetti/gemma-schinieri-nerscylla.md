@@ -1,6 +1,6 @@
 # Gemma Schinieri Nerscylla
 
-Gemma fusa: [Difesa su](../abilita/difesa-su.md) +2, [Indebolito](../abilita/indebolito.md) +2.
+Gemma fusa: [Oscurità](../abilita/oscurita.md) +2, [Fortezza](../abilita/fortezza.md) +2.
 
 ## Dove si ottiene
 

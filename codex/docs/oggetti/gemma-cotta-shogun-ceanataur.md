@@ -1,6 +1,6 @@
 # Gemma Cotta Shogun Ceanataur
 
-Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Opportunista](../abilita/opportunista.md) +2.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Bracciali Shogun Ceanataur
 
-Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Benedizione](../abilita/benedizione.md) +1.
+Gemma fusa: [Metabolismo](../abilita/metabolismo.md) +2, [Lampo](../abilita/lampo.md) +1.
 
 ## Dove si ottiene
 

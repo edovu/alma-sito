@@ -29,12 +29,12 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Torso (1 → 2), Stivali (2) |
-| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Elmo (1 → 3), Torso (2), Cinta (1 → 2) |
-| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Torso (3), Guanti (1 → 3), Cinta (3) |
-| [Set Gravios](../armature/set-gravios.md) | B | Torso (1 → 3), Stivali (3) |
-| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Elmo (1 → 3), Torso (1 → 3) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Elmo (1 → 3), Guanti (1 → 3) |
+| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Torso (1 → 2), Stivali (1) |
+| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Elmo (1), Torso (1), Cinta (1) |
+| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Torso (1), Guanti (1), Stivali (1) |
+| [Set Gravios](../armature/set-gravios.md) | B | Torso (1), Stivali (2) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Elmo (1), Torso (1), Guanti (1) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Elmo (1 → 2), Torso (1) |
 | [Set Fatalis](../armature/set-fatalis.md) | S | Guanti (3) |
 
 ### Gemme
@@ -42,16 +42,8 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Cotta Yian Kut-Ku | 2 | 1 |  | 0 |
-| Gemma Elmo Yian Kut-Ku blu | 3 | 1 |  | 0 |
-| Gemma Cotta Lagiacrus | 3 | 1 |  | 0 |
-| Gemma Bracciali Lagiacrus | 3 | 1 |  | 0 |
-| Gemma Spira Lagiacrus | 3 | 1 |  | 0 |
-| Gemma Cotta Gravios | 3 | 1 |  | 0 |
-| Gemma Schinieri Gravios | 3 | 1 |  | 0 |
-| Gemma Elmo Gravios nero | 3 | 1 |  | 0 |
-| Gemma Cotta Gravios nero | 3 | 1 |  | 0 |
-| Gemma Elmo Shen Gaoren | 3 | 1 |  | 0 |
-| Gemma Bracciali Shen Gaoren | 3 | 1 |  | 0 |
+| Gemma Schinieri Gravios | 2 | 1 |  | 0 |
+| Gemma Elmo Shen Gaoren | 2 | 1 |  | 0 |
 | Gemma Bracciali Fatalis | 3 | 1 |  | 0 |
 | Gemma Sovraccarico I | 1 | 120 | Gioiello akito ×3<br>Lagiacrus: Scaglia ×28 | 42.600 |
 | Gemma Sovraccarico II | 2 | 250 | Gioiello lucedisol ×8<br>Shen Gaoren: Corazza ×60<br>Fatalis: Occhio ×17 | 385.500 |

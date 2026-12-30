@@ -4,6 +4,20 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 ## Versione 0.14.9
 
+### Armature
+
+- I pezzi **T5** non hanno più abilità già contenute in una combinata: al loro posto c'è la **combinata** (ad esempio **Furia** invece di Attacco su) o un'altra abilità
+- Passando da **T4** a **T5** un'abilità non perde più punti
+- Un **set completo** non supera più il massimo di un'abilità: ad esempio **Nargacuga** ora ha **Lampo 2** (prima 4) ed **Evasione assoluta 3**
+- Per questo **60 pezzi** hanno un'abilità diversa anche nei gradi più bassi
+- Le **gemme fuse** hanno le nuove abilità del loro pezzo
+
+### Abilità
+
+- **Artiglieria** e **Balistica** ora valgono anche sulla **Balestra leggera**
+- **Artiglieria**: danni x1,05 / 1,1 / 1,2 (come sulla Balestra pesante)
+- **Balistica**: danni x1,1 / 1,15 (come sull'Arco)
+
 ### Correzioni
 
 - **Sacchi** e **missioni** che compaiono insieme a un mostro nuovo non vengono più cancellati dalla pulizia della chat

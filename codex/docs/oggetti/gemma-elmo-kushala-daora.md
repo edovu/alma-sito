@@ -1,6 +1,6 @@
 # Gemma Elmo Kushala Daora
 
-Gemma fusa: [Recupero](../abilita/recupero.md) +3, [Spartito della stamina](../abilita/spartito-della-stamina.md) +1.
+Gemma fusa: [Sopravvivenza](../abilita/sopravvivenza.md) +1, [Spartito della stamina](../abilita/spartito-della-stamina.md) +1.
 
 ## Dove si ottiene
 

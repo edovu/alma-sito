@@ -1,6 +1,6 @@
 # Gemma Spira Gypceros porpora
 
-Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +2, [Medicina](../abilita/medicina.md) +2.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Giocoliere](../abilita/giocoliere.md) +2.
 
 ## Dove si ottiene
 

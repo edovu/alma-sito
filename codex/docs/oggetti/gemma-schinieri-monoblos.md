@@ -1,6 +1,6 @@
 # Gemma Schinieri Monoblos
 
-Gemma fusa: [Status up](../abilita/status-up.md) +3, [Lampo](../abilita/lampo.md) +2.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Lampo](../abilita/lampo.md) +1.
 
 ## Dove si ottiene
 

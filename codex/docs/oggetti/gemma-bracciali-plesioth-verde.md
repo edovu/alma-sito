@@ -1,6 +1,6 @@
 # Gemma Bracciali Plesioth verde
 
-Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Evasione potente](../abilita/evasione-potente.md) +1.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +2, [Anormalità](../abilita/anormalita.md) +1, [Evasione assoluta](../abilita/evasione-assoluta.md) +1.
 
 ## Dove si ottiene
 

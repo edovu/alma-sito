@@ -1,6 +1,6 @@
 # Gemma Spira Hypnocatrice
 
-Gemma fusa: [Schivata critica](../abilita/schivata-critica.md) +2, [Recupero](../abilita/recupero.md) +1.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +2, [Sopravvivenza](../abilita/sopravvivenza.md) +1.
 
 ## Dove si ottiene
 

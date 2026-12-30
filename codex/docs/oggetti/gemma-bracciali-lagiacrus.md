@@ -1,6 +1,6 @@
 # Gemma Bracciali Lagiacrus
 
-Gemma fusa: [Sovraccarico](../abilita/sovraccarico.md) +3, [Vita su](../abilita/vita-su.md) +1.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Sovraccarico](../abilita/sovraccarico.md) +1.
 
 ## Dove si ottiene
 

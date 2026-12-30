@@ -1,6 +1,6 @@
 # Gemma Cotta Gypceros
 
-Gemma fusa: [Recupero](../abilita/recupero.md) +2, [Evasione assoluta](../abilita/evasione-assoluta.md) +2.
+Gemma fusa: [Sopravvivenza](../abilita/sopravvivenza.md) +2, [Evasione assoluta](../abilita/evasione-assoluta.md) +2.
 
 ## Dove si ottiene
 

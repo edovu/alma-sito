@@ -1,6 +1,6 @@
 # Gemma Schinieri Yian Kut-Ku blu
 
-Gemma fusa: [Opportunista](../abilita/opportunista.md) +2, [Scherma](../abilita/scherma.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +2, [Scherma](../abilita/scherma.md) +1.
 
 ## Dove si ottiene
 

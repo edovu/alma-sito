@@ -1,6 +1,6 @@
 # Gemma Spira Zinogre
 
-Gemma fusa: [Furia](../abilita/furia.md) +3, [Stamina su](../abilita/stamina-su.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +2, [Stamina su](../abilita/stamina-su.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Elmo Kirin
 
-Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Indebolito](../abilita/indebolito.md) +2.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Oscurità](../abilita/oscurita.md) +2.
 
 ## Dove si ottiene
 

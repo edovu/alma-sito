@@ -20,7 +20,7 @@ Armatura di **rango B**, con i materiali del [Nargacuga](../mostri/053-nargacuga
 | Cotta Nargacuga | 59 | 1 | [Attacco furtivo](../abilita/attacco-furtivo.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×10 | 2.580 |
 | Bracciali Nargacuga | 59 | 1 | [Evasione](../abilita/evasione.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×10 | 2.580 |
 | Spira Nargacuga | 59 | — | [Bonus critico](../abilita/bonus-critico.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×10 | 2.580 |
-| Schinieri Nargacuga | 59 | — | [Evasione potente](../abilita/evasione-potente.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×10 | 2.580 |
+| Schinieri Nargacuga | 59 | — | [Colpo doppio](../abilita/colpo-doppio.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×10 | 2.580 |
 | **Totale** | **295** | **3** |  |  |  |
 
 </div>
@@ -35,7 +35,7 @@ Armatura di **rango B**, con i materiali del [Nargacuga](../mostri/053-nargacuga
 | Cotta Nargacuga | 264 | 2 | [Attacco furtivo](../abilita/attacco-furtivo.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×18<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×4 | 21.090 |
 | Bracciali Nargacuga | 264 | 2 | [Evasione](../abilita/evasione.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×18<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×4 | 21.090 |
 | Spira Nargacuga | 264 | 2 | [Bonus critico](../abilita/bonus-critico.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×18<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×4 | 21.090 |
-| Schinieri Nargacuga | 264 | 2 | [Evasione potente](../abilita/evasione-potente.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×18<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×4 | 21.090 |
+| Schinieri Nargacuga | 264 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×18<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×4 | 21.090 |
 | **Totale** | **1.320** | **5** |  |  |  |
 
 </div>
@@ -50,7 +50,7 @@ Armatura di **rango B**, con i materiali del [Nargacuga](../mostri/053-nargacuga
 | Cotta Nargacuga | 403 | 2-1 | [Incessante](../abilita/incessante.md) 2<br>[Attacco furtivo](../abilita/attacco-furtivo.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×49<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.450 |
 | Bracciali Nargacuga | 403 | 2 | [Evasione](../abilita/evasione.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×49<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.450 |
 | Spira Nargacuga | 403 | 2 | [Lampo](../abilita/lampo.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×49<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.450 |
-| Schinieri Nargacuga | 403 | 2 | [Evasione potente](../abilita/evasione-potente.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×49<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.450 |
+| Schinieri Nargacuga | 403 | 2 | [Colpo doppio](../abilita/colpo-doppio.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×49<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×20<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×16 | 62.450 |
 | **Totale** | **2.015** | **7** |  |  |  |
 
 </div>
@@ -65,7 +65,7 @@ Armatura di **rango B**, con i materiali del [Nargacuga](../mostri/053-nargacuga
 | Cotta Nargacuga | 528 | 3-1 | [Incessante](../abilita/incessante.md) 2<br>[Attacco furtivo](../abilita/attacco-furtivo.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×93<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×48<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.290 |
 | Bracciali Nargacuga | 528 | 3-1 | [Evasione](../abilita/evasione.md) 3 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×93<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×48<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.290 |
 | Spira Nargacuga | 528 | 3 | [Lampo](../abilita/lampo.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×93<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×48<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.290 |
-| Schinieri Nargacuga | 528 | 3-1 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Fortezza](../abilita/fortezza.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×93<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×48<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.290 |
+| Schinieri Nargacuga | 528 | 3-1 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Fortezza](../abilita/fortezza.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×93<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×48<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×9<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×33 | 102.290 |
 | **Totale** | **2.640** | **9** |  |  |  |
 
 </div>
@@ -76,11 +76,11 @@ Armatura di **rango B**, con i materiali del [Nargacuga](../mostri/053-nargacuga
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Nargacuga | 677 | 3-2 | [Punto debole](../abilita/punto-debole.md) 2<br>[Lampo](../abilita/lampo.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×450<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×270<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.330 |
-| Cotta Nargacuga | 677 | 3-2-1 | [Incessante](../abilita/incessante.md) 3<br>[Attacco furtivo](../abilita/attacco-furtivo.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×450<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×270<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.330 |
-| Bracciali Nargacuga | 677 | 3-2 | [Evasione assoluta](../abilita/evasione-assoluta.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×450<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×270<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.330 |
-| Spira Nargacuga | 677 | 3 | [Lampo](../abilita/lampo.md) 2<br>[Difesa su](../abilita/difesa-su.md) 3 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×450<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×270<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.330 |
-| Schinieri Nargacuga | 677 | 3-2 | [Evasione potente](../abilita/evasione-potente.md) 2<br>[Fortezza](../abilita/fortezza.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×450<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×270<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.330 |
+| Elmo Nargacuga | 677 | 3-2 | [Lampo](../abilita/lampo.md) 1<br>[Punto debole](../abilita/punto-debole.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×450<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×270<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.330 |
+| Cotta Nargacuga | 677 | 3-2-1 | [Furia](../abilita/furia.md) 3<br>[Oscurità](../abilita/oscurita.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×450<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×270<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.330 |
+| Bracciali Nargacuga | 677 | 3-2 | [Evasione assoluta](../abilita/evasione-assoluta.md) 3<br>[Spirito di gruppo](../abilita/spirito-di-gruppo.md) 1 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×450<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×270<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.330 |
+| Spira Nargacuga | 677 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Metabolismo](../abilita/metabolismo.md) 3 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×450<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×270<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.330 |
+| Schinieri Nargacuga | 677 | 3-2 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Fortezza](../abilita/fortezza.md) 2 | [Nargacuga: Zanna](../oggetti/nargacuga-zanna.md) ×450<br>[Nargacuga: Pelle](../oggetti/nargacuga-pelle.md) ×270<br>[Nargacuga: Gemma](../oggetti/nargacuga-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 220.330 |
 | **Totale** | **3.385** | **10** |  |  |  |
 
 </div>
@@ -97,6 +97,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.9 | Passando da **T4** a **T5** un'abilità non perde più punti |
+| 0.14.9 | Per questo **60 pezzi** hanno un'abilità diversa anche nei gradi più bassi |
+| 0.14.9 | Le **gemme fuse** hanno le nuove abilità del loro pezzo |
 | 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
 | 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |

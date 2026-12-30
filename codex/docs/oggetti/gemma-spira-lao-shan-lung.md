@@ -1,6 +1,6 @@
 # Gemma Spira Lao-Shan Lung
 
-Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Tenacia](../abilita/tenacia.md) +1.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +2, [Metabolismo](../abilita/metabolismo.md) +1.
 
 ## Dove si ottiene
 

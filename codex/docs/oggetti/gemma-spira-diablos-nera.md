@@ -1,6 +1,6 @@
 # Gemma Spira Diablos nera
 
-Gemma fusa: [Furia](../abilita/furia.md) +3, [Carica su](../abilita/carica-su.md) +1.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +2, [Furia](../abilita/furia.md) +1.
 
 ## Dove si ottiene
 

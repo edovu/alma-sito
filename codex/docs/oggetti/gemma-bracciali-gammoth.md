@@ -1,6 +1,6 @@
 # Gemma Bracciali Gammoth
 
-Gemma fusa: [Recupero](../abilita/recupero.md) +3, [Ripresa](../abilita/ripresa.md) +1.
+Gemma fusa: [Ripresa](../abilita/ripresa.md) +2, [Sopravvivenza](../abilita/sopravvivenza.md) +1.
 
 ## Dove si ottiene
 

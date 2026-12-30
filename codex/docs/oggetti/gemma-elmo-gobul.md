@@ -1,6 +1,6 @@
 # Gemma Elmo Gobul
 
-Gemma fusa: [Fomentare](../abilita/fomentare.md) +2, [Attacco su](../abilita/attacco-su.md) +1.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Fomentare](../abilita/fomentare.md) +1.
 
 ## Dove si ottiene
 

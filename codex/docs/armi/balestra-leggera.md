@@ -20,7 +20,7 @@ Ogni colpo vale **×1,2**, più **+0,05 per ogni stato** attivo sul mostro.
 
 - A ogni colpo, 50% di probabilità di un **proiettile speciale** a caso tra paralisi, sonno, fatica, sanguinamento, veleno ed esplosione.
 - **Critico**: applica **2 stati** a caso.
-- [Cartucciera](../abilita/cartucciera.md) +10%/+20% di probabilità del proiettile.
+- [Artiglieria](../abilita/artiglieria.md) ×1,05 / ×1,1 / ×1,2 e [Balistica](../abilita/balistica.md) ×1,1 / ×1,15 sul danno; [Cartucciera](../abilita/cartucciera.md) +10%/+20% di probabilità del proiettile.
 
 ## Armi
 
@@ -240,6 +240,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.9 | **Artiglieria** e **Balistica** ora valgono anche sulla **Balestra leggera** |
 | 0.14 (parte 2) | **Balestra leggera**: Specialista, Fuoco rapido, Cecchino |
 | 0.13 (parte 2) | **Balestra leggera** 1,2 **+0,05** per ogni stato sul mostro |
 | 0.12.1 | **Lancia-fucile**: x1,5 (era 1,3) · **Balestra leggera**: x1,1 (era 1,2) |

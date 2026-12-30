@@ -78,9 +78,9 @@ Armatura di **rango A**, con i materiali del [Rathalos argentato](../mostri/087-
 |---|---|---|---|---|---|
 | Elmo Rathalos argentato | 683 | 3-3-2 | [Kickboxer](../abilita/kickboxer.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×450<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×270<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.140 |
 | Cotta Rathalos argentato | 683 | 3-3-2 | [Lampo](../abilita/lampo.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×450<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×270<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.140 |
-| Bracciali Rathalos argentato | 683 | 3-3-2 | [Amicizia](../abilita/amicizia.md) 3<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×450<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×270<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.140 |
+| Bracciali Rathalos argentato | 683 | 3-3-2 | [Fratellanza](../abilita/fratellanza.md) 3<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×450<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×270<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.140 |
 | Spira Rathalos argentato | 683 | 3-2-2 | [Furia](../abilita/furia.md) 3<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×450<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×270<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.140 |
-| Schinieri Rathalos argentato | 683 | 3-3-2 | [Indebolito](../abilita/indebolito.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×450<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×270<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.140 |
+| Schinieri Rathalos argentato | 683 | 3-3-2 | [Oscurità](../abilita/oscurita.md) 2<br>[Anima Blu](../abilita/anima-blu.md) 1 | [Rathalos argentato: Scaglia](../oggetti/rathalos-argentato-scaglia.md) ×450<br>[Rathalos argentato: Corazza](../oggetti/rathalos-argentato-corazza.md) ×270<br>[Rathalos argentato: Gemma](../oggetti/rathalos-argentato-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 229.140 |
 | **Totale** | **3.415** | **15** |  |  |  |
 
 </div>
@@ -97,6 +97,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.9 | Passando da **T4** a **T5** un'abilità non perde più punti |
+| 0.14.9 | Per questo **60 pezzi** hanno un'abilità diversa anche nei gradi più bassi |
+| 0.14.9 | Le **gemme fuse** hanno le nuove abilità del loro pezzo |
 | 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
 | 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |

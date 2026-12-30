@@ -72,11 +72,11 @@ Armatura di **rango C**, con i materiali del [Barroth](../mostri/023-barroth.md)
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Barroth | 671 | 3-3 | [Spaccamostri](../abilita/spaccamostri.md) 1<br>[Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×450<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×270<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.620 |
-| Cotta Barroth | 671 | 3-3 | [Concentrazione](../abilita/concentrazione.md) 2<br>[Carica su](../abilita/carica-su.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×450<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×270<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.620 |
-| Bracciali Barroth | 671 | 3-3 | [Evasione](../abilita/evasione.md) 2<br>[Ripresa](../abilita/ripresa.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×450<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×270<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.620 |
-| Spira Barroth | 671 | 3 | [Fortezza](../abilita/fortezza.md) 2<br>[Maestro del Ko](../abilita/maestro-del-ko.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×450<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×270<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.620 |
-| Schinieri Barroth | 671 | 3-3 | [Attacco su](../abilita/attacco-su.md) 2<br>[Schivata critica](../abilita/schivata-critica.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×450<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×270<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.620 |
+| Elmo Barroth | 671 | 3-3 | [Ferite aperte](../abilita/ferite-aperte.md) 1<br>[Tutto per tutto](../abilita/tutto-per-tutto.md) 2 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×450<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×270<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.620 |
+| Cotta Barroth | 671 | 3-3 | [Allenato](../abilita/allenato.md) 2 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×450<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×270<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.620 |
+| Bracciali Barroth | 671 | 3-3 | [Evasione assoluta](../abilita/evasione-assoluta.md) 1<br>[Ripresa](../abilita/ripresa.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×450<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×270<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.620 |
+| Spira Barroth | 671 | 3 | [Fortezza](../abilita/fortezza.md) 2<br>[Cacciatore notturno](../abilita/cacciatore-notturno.md) 1 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×450<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×270<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.620 |
+| Schinieri Barroth | 671 | 3-3 | [Furia](../abilita/furia.md) 2<br>[Evasione assoluta](../abilita/evasione-assoluta.md) 2 | [Barroth: Guscio](../oggetti/barroth-guscio.md) ×450<br>[Barroth: Pelle](../oggetti/barroth-pelle.md) ×270<br>[Barroth: Gemma](../oggetti/barroth-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.620 |
 | **Totale** | **3.355** | **9** |  |  |  |
 
 </div>
@@ -93,6 +93,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.9 | Passando da **T4** a **T5** un'abilità non perde più punti |
+| 0.14.9 | Per questo **60 pezzi** hanno un'abilità diversa anche nei gradi più bassi |
+| 0.14.9 | Le **gemme fuse** hanno le nuove abilità del loro pezzo |
 | 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
 | 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |

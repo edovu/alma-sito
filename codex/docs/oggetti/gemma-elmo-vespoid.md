@@ -1,6 +1,6 @@
 # Gemma Elmo Vespoid
 
-Gemma fusa: [Anormalità](../abilita/anormalita.md) +2.
+Gemma fusa: [Cacciatore notturno](../abilita/cacciatore-notturno.md) +2, [Anormalità](../abilita/anormalita.md) +1.
 
 ## Dove si ottiene
 

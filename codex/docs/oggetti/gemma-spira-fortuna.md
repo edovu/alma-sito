@@ -1,6 +1,6 @@
 # Gemma Spira Fortuna
 
-Gemma fusa: [Vita su](../abilita/vita-su.md) +1.
+Gemma fusa: [Giocoliere](../abilita/giocoliere.md) +2, [Fortezza](../abilita/fortezza.md) +1.
 
 ## Dove si ottiene
 

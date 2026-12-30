@@ -1,6 +1,6 @@
 # Gemma Elmo Basarios
 
-Gemma fusa: [Recupero](../abilita/recupero.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +2.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +2, [Sopravvivenza](../abilita/sopravvivenza.md) +1.
 
 ## Dove si ottiene
 

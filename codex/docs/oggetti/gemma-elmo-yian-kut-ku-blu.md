@@ -1,6 +1,6 @@
 # Gemma Elmo Yian Kut-Ku blu
 
-Gemma fusa: [Sovraccarico](../abilita/sovraccarico.md) +3, [Amicizia](../abilita/amicizia.md) +1.
+Gemma fusa: [Cacciatore notturno](../abilita/cacciatore-notturno.md) +2, [Sovraccarico](../abilita/sovraccarico.md) +1.
 
 ## Dove si ottiene
 

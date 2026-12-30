@@ -1,6 +1,6 @@
 # Gemma Elmo Khezu
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Status up](../abilita/status-up.md) +1.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Giocoliere](../abilita/giocoliere.md) +1.
 
 ## Dove si ottiene
 

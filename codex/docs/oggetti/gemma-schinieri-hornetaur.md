@@ -1,6 +1,6 @@
 # Gemma Schinieri Hornetaur
 
-Gemma fusa: [Guardia](../abilita/guardia.md) +2.
+Gemma fusa: [Roccaforte](../abilita/roccaforte.md) +2.
 
 ## Dove si ottiene
 

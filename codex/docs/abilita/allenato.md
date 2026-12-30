@@ -33,43 +33,56 @@
 | [Set Giadrome](../armature/set-giadrome.md) | D | Stivali (2) |
 | [Set Ceanataur](../armature/set-ceanataur.md) | D | Guanti (1 → 2) |
 | [Set Gendrome](../armature/set-gendrome.md) | D | Stivali (2) |
+| [Set Barroth](../armature/set-barroth.md) | C | Torso (2) |
 | [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Cinta (1 → 2) |
 | [Set Congalala](../armature/set-congalala.md) | C | Elmo (1 → 2) |
+| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Elmo (2) |
 | [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Cinta (2) |
 | [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Stivali (1) |
 | [Set Rathian](../armature/set-rathian.md) | C | Elmo (2) |
-| [Set Monoblos](../armature/set-monoblos.md) | C | Guanti (1 → 2) |
+| [Set Monoblos](../armature/set-monoblos.md) | C | Guanti (1), Cinta (1) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Cinta (1 → 2) |
 | [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Guanti (2) |
 | [Set Malfestio](../armature/set-malfestio.md) | C | Elmo (1 → 2) |
 | [Set Kirin](../armature/set-kirin.md) | C | Torso (2) |
 | [Set Astalos](../armature/set-astalos.md) | B | Torso (1 → 2) |
 | [Set Barioth](../armature/set-barioth.md) | B | Cinta (2) |
-| [Set Diablos](../armature/set-diablos.md) | B | Stivali (2) |
+| [Set Diablos](../armature/set-diablos.md) | B | Guanti (1), Stivali (1) |
 | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Stivali (1 → 2) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Guanti (2) |
+| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Elmo (2) |
 | [Set Valstrax](../armature/set-valstrax.md) | A | Cinta (1 → 2) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Guanti (1) |
+| [Set Uragaan](../armature/set-uragaan.md) | A | Stivali (2) |
 | [Set Brachydios](../armature/set-brachydios.md) | A | Torso (2) |
-| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Cinta (1 → 2) |
+| [Set Akantor](../armature/set-akantor.md) | A | Torso (1) |
+| [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Guanti (1), Cinta (1) |
 | [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Elmo (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma Spira Fatalis cremisi | 1 | 1 |  | 0 |
 | Gemma Spira Genprey | 2 | 1 |  | 0 |
 | Gemma Bracciali Ceanataur | 2 | 1 |  | 0 |
 | Gemma Schinieri Gendrome | 2 | 1 |  | 0 |
+| Gemma Cotta Barroth | 2 | 1 |  | 0 |
 | Gemma Spira Regina Vespoid | 2 | 1 |  | 0 |
 | Gemma Elmo Congalala | 2 | 1 |  | 0 |
+| Gemma Elmo Hypnocatrice | 2 | 1 |  | 0 |
 | Gemma Spira Tetsucabra | 2 | 1 |  | 0 |
 | Gemma Elmo Rathian | 2 | 1 |  | 0 |
-| Gemma Bracciali Monoblos | 2 | 1 |  | 0 |
 | Gemma Spira Tigrex | 2 | 1 |  | 0 |
 | Gemma Bracciali Seltas Regina | 2 | 1 |  | 0 |
 | Gemma Elmo Malfestio | 2 | 1 |  | 0 |
+| Gemma Cotta Kirin | 2 | 1 |  | 0 |
 | Gemma Cotta Astalos | 2 | 1 |  | 0 |
 | Gemma Spira Barioth | 2 | 1 |  | 0 |
+| Gemma Bracciali Blangonga rame | 2 | 1 |  | 0 |
+| Gemma Elmo Diablos nera | 2 | 1 |  | 0 |
 | Gemma Spira Valstrax | 2 | 1 |  | 0 |
+| Gemma Cotta Brachydios | 2 | 1 |  | 0 |
 | Gemma Elmo Fatalis bianco | 2 | 1 |  | 0 |
 | Gemma Allenato I | 1 | 120 | Gioiello akito ×3<br>Monoblos: Guscio ×28 | 42.600 |
 | Gemma Allenato II | 2 | 250 | Gioiello lucedisol ×8<br>Uragaan: Mento ×60<br>Gravios nero: Midollo ×17 | 385.500 |

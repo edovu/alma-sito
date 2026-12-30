@@ -1,6 +1,6 @@
 # Gemma Spira Khezu
 
-Gemma fusa: [Recupero](../abilita/recupero.md) +2, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
+Gemma fusa: [Sopravvivenza](../abilita/sopravvivenza.md) +2, [Lupo solitario](../abilita/lupo-solitario.md) +1.
 
 ## Dove si ottiene
 

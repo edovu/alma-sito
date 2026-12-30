@@ -1,6 +1,6 @@
 # Gemma Spira Blangonga rame
 
-Gemma fusa: [Attacco perforante](../abilita/attacco-perforante.md) +3, [Kickboxer](../abilita/kickboxer.md) +2.
+Gemma fusa: [Oscurità](../abilita/oscurita.md) +2, [Kickboxer](../abilita/kickboxer.md) +1.
 
 ## Dove si ottiene
 

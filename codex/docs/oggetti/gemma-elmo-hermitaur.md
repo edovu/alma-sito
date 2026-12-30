@@ -1,6 +1,6 @@
 # Gemma Elmo Hermitaur
 
-Gemma fusa: [Vita su](../abilita/vita-su.md) +3.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2.
 
 ## Dove si ottiene
 

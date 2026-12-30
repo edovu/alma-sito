@@ -1,6 +1,6 @@
 # Gemma Schinieri Malfestio
 
-Gemma fusa: [Status up](../abilita/status-up.md) +2, [Fomentare](../abilita/fomentare.md) +2, [Occhio critico](../abilita/occhio-critico.md) +1.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +2, [Fomentare](../abilita/fomentare.md) +2, [Lampo](../abilita/lampo.md) +1.
 
 ## Dove si ottiene
 

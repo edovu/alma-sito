@@ -1,6 +1,6 @@
 # Gemma Schinieri Rathian rosa
 
-Gemma fusa: [Status up](../abilita/status-up.md) +3, [Amicizia](../abilita/amicizia.md) +3.
+Gemma fusa: [Fratellanza](../abilita/fratellanza.md) +3, [Anormalità](../abilita/anormalita.md) +1.
 
 ## Dove si ottiene
 

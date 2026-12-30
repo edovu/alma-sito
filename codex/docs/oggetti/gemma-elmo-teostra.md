@@ -1,6 +1,6 @@
 # Gemma Elmo Teostra
 
-Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +2, [Instancabile](../abilita/instancabile.md) +2.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Instancabile](../abilita/instancabile.md) +2.
 
 ## Dove si ottiene
 

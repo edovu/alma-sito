@@ -1,6 +1,6 @@
 # Gemma Bracciali Zinogre
 
-Gemma fusa: [Furia](../abilita/furia.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +2.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +2, [Furia](../abilita/furia.md) +1.
 
 ## Dove si ottiene
 

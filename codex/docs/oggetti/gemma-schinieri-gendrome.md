@@ -1,6 +1,6 @@
 # Gemma Schinieri Gendrome
 
-Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Medicina](../abilita/medicina.md) +1.
+Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Anormalità](../abilita/anormalita.md) +1.
 
 ## Dove si ottiene
 

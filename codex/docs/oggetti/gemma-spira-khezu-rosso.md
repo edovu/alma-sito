@@ -1,6 +1,6 @@
 # Gemma Spira Khezu rosso
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Guardia](../abilita/guardia.md) +2.
+Gemma fusa: [Roccaforte](../abilita/roccaforte.md) +2, [Fortezza](../abilita/fortezza.md) +1.
 
 ## Dove si ottiene
 

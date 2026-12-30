@@ -1,6 +1,6 @@
 # Gemma Schinieri Plesioth
 
-Gemma fusa: [Oscurità](../abilita/oscurita.md) +2, [Adrenalina](../abilita/adrenalina.md) +2.
+Gemma fusa: [Oscurità](../abilita/oscurita.md) +2, [Ferro e Piuma](../abilita/ferro-e-piuma.md) +2.
 
 ## Dove si ottiene
 

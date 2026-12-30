@@ -1,6 +1,6 @@
 # Gemma Spira Teostra
 
-Gemma fusa: [Tutto per tutto](../abilita/tutto-per-tutto.md) +2, [Lampo](../abilita/lampo.md) +2.
+Gemma fusa: [Tutto per tutto](../abilita/tutto-per-tutto.md) +2, [Colpo doppio](../abilita/colpo-doppio.md) +2.
 
 ## Dove si ottiene
 

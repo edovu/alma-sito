@@ -1,6 +1,6 @@
 # Gemma Cotta Daimyo Hermitaur prugna
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Status up](../abilita/status-up.md) +2.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +2, [Fortezza](../abilita/fortezza.md) +1.
 
 ## Dove si ottiene
 

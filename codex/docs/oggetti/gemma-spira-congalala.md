@@ -1,6 +1,6 @@
 # Gemma Spira Congalala
 
-Gemma fusa: [Attacco perforante](../abilita/attacco-perforante.md) +2, [Difesa su](../abilita/difesa-su.md) +1.
+Gemma fusa: [Oscurità](../abilita/oscurita.md) +2, [Fortezza](../abilita/fortezza.md) +1.
 
 ## Dove si ottiene
 

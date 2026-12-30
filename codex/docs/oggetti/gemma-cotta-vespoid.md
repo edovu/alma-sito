@@ -1,6 +1,6 @@
 # Gemma Cotta Vespoid
 
-Gemma fusa: [Anormalità](../abilita/anormalita.md) +3.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +2.
 
 ## Dove si ottiene
 

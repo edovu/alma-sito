@@ -1,6 +1,6 @@
 # Gemma Elmo Regina Vespoid
 
-Gemma fusa: [Opportunista](../abilita/opportunista.md) +3, [Anormalità](../abilita/anormalita.md) +2.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +3, [Giocoliere](../abilita/giocoliere.md) +2.
 
 ## Dove si ottiene
 

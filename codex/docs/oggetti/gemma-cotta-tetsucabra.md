@@ -1,6 +1,6 @@
 # Gemma Cotta Tetsucabra
 
-Gemma fusa: [Furia](../abilita/furia.md) +3, [Vita su](../abilita/vita-su.md) +2.
+Gemma fusa: [Furia](../abilita/furia.md) +2, [Fortezza](../abilita/fortezza.md) +2.
 
 ## Dove si ottiene
 

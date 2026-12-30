@@ -1,6 +1,6 @@
 # Gemma Cotta Lao-Shan Lung
 
-Gemma fusa: [Evasione](../abilita/evasione.md) +3, [Guardia](../abilita/guardia.md) +3.
+Gemma fusa: [Roccaforte](../abilita/roccaforte.md) +3, [Evasione assoluta](../abilita/evasione-assoluta.md) +1.
 
 ## Dove si ottiene
 

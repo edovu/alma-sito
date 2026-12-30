@@ -31,6 +31,7 @@
 |---|---|---|
 | [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Stivali (1 → 2) |
 | [Set Kirin](../armature/set-kirin.md) | C | Guanti (1 → 2) |
+| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Stivali (3) |
 | [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Guanti (1 → 3) |
 
 ### Gemme
@@ -38,6 +39,7 @@
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
 | Gemma Schinieri Yian Kut-Ku | 2 | 1 |  | 0 |
+| Gemma Bracciali Kirin | 2 | 1 |  | 0 |
 | Gemma Bracciali Yama Tsukami | 3 | 1 |  | 0 |
 | Gemma Ricercatore I | 1 | 120 | Gioiello akito ×3<br>Amatsu: Scaglia ×34 | 55.900 |
 | Gemma Ricercatore II | 2 | 250 | Gioiello scorrisangue ×8<br>Amatsu: Pleura ×72<br>Amatsu: Gemma ×20 | 833.600 |

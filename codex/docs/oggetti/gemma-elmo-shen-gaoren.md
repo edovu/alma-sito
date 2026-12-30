@@ -1,6 +1,6 @@
 # Gemma Elmo Shen Gaoren
 
-Gemma fusa: [Sovraccarico](../abilita/sovraccarico.md) +3, [Concentrazione](../abilita/concentrazione.md) +2.
+Gemma fusa: [Sovraccarico](../abilita/sovraccarico.md) +2, [Punto debole](../abilita/punto-debole.md) +2.
 
 ## Dove si ottiene
 

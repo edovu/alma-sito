@@ -1,6 +1,6 @@
 # Gemma Cotta Yian Kut-Ku blu
 
-Gemma fusa: [Stamina su](../abilita/stamina-su.md) +3, [Sovraccarico](../abilita/sovraccarico.md) +2.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Sovraccarico](../abilita/sovraccarico.md) +1.
 
 ## Dove si ottiene
 

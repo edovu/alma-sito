@@ -1,6 +1,6 @@
 # Gemma Cotta Uragaan
 
-Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +3, [Attacco fatica](../abilita/attacco-fatica.md) +1.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Attacco fatica](../abilita/attacco-fatica.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Spira Monoblos bianco
 
-Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +3, [Indebolito](../abilita/indebolito.md) +2.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +2, [Lampo](../abilita/lampo.md) +2.
 
 ## Dove si ottiene
 

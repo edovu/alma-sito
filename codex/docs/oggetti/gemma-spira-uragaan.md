@@ -1,6 +1,6 @@
 # Gemma Spira Uragaan
 
-Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +3, [Dinamitardo](../abilita/dinamitardo.md) +2, [Maestro del Ko](../abilita/maestro-del-ko.md) +1.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +3, [Dinamitardo](../abilita/dinamitardo.md) +2, [Dominio](../abilita/dominio.md) +1.
 
 ## Dove si ottiene
 

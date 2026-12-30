@@ -1,6 +1,6 @@
 # Gemma Elmo Ceanataur
 
-Gemma fusa: [Opportunista](../abilita/opportunista.md) +3.
+Gemma fusa: [Furia](../abilita/furia.md) +3.
 
 ## Dove si ottiene
 

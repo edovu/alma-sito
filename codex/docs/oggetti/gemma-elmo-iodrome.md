@@ -1,6 +1,6 @@
 # Gemma Elmo Iodrome
 
-Gemma fusa: [Medicina](../abilita/medicina.md) +2.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +2.
 
 ## Dove si ottiene
 

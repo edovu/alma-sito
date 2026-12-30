@@ -1,6 +1,6 @@
 # Gemma Schinieri Uragaan
 
-Gemma fusa: [Difesa su](../abilita/difesa-su.md) +3, [Concentrazione](../abilita/concentrazione.md) +2.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Allenato](../abilita/allenato.md) +2.
 
 ## Dove si ottiene
 

@@ -29,37 +29,90 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
+| [Set Bullfango](../armature/set-bullfango.md) | D | Guanti (1 → 3) |
 | [Set Blango](../armature/set-blango.md) | D | Cinta (1 → 3) |
 | [Set Vespoid](../armature/set-vespoid.md) | D | Guanti (1 → 3) |
+| [Set Ioprey](../armature/set-ioprey.md) | D | Elmo (1 → 3) |
+| [Set Cephalos](../armature/set-cephalos.md) | D | Guanti (1 → 3) |
+| [Set Gendrome](../armature/set-gendrome.md) | D | Cinta (1) |
 | [Set Re Shakalaka](../armature/set-re-shakalaka.md) | D | Torso (1 → 3) |
-| [Set Plesioth](../armature/set-plesioth.md) | C | Cinta (1) |
+| [Set Iodrome](../armature/set-iodrome.md) | D | Cinta (1) |
+| [Set Yian Kut-Ku](../armature/set-yian-kut-ku.md) | C | Torso (1) |
+| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Elmo (1 → 3) |
+| [Set Congalala](../armature/set-congalala.md) | C | Guanti (2) |
+| [Set Seltas](../armature/set-seltas.md) | C | Cinta (1 → 2) |
+| [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Stivali (1) |
+| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Torso (1) |
+| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Stivali (2) |
+| [Set Blangonga](../armature/set-blangonga.md) | C | Elmo (1 → 2) |
+| [Set Nerscylla](../armature/set-nerscylla.md) | C | Guanti (2) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Torso (1 → 2), Cinta (1) |
 | [Set Gobul](../armature/set-gobul.md) | C | Torso (1 → 2) |
+| [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Guanti (1 → 2) |
 | [Set Basarios](../armature/set-basarios.md) | C | Elmo (1 → 2) |
+| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Elmo (1 → 2) |
+| [Set Malfestio](../armature/set-malfestio.md) | C | Torso (1) |
+| [Set Lavasioth](../armature/set-lavasioth.md) | C | Torso (1) |
+| [Set Rathalos](../armature/set-rathalos.md) | C | Cinta (1 → 3) |
 | [Set Kirin](../armature/set-kirin.md) | C | Cinta (1 → 2) |
-| [Set Astalos](../armature/set-astalos.md) | B | Cinta (3) |
+| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Elmo (1) |
+| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Stivali (2) |
+| [Set Nargacuga](../armature/set-nargacuga.md) | B | Stivali (1 → 2) |
+| [Set Teostra](../armature/set-teostra.md) | B | Cinta (2) |
+| [Set Astalos](../armature/set-astalos.md) | B | Cinta (1), Stivali (1 → 2) |
 | [Set Mizutsune](../armature/set-mizutsune.md) | B | Stivali (2 → 3) |
+| [Set Glavenus](../armature/set-glavenus.md) | B | Torso (2), Guanti (1) |
 | [Set Barioth](../armature/set-barioth.md) | B | Torso (1 → 2) |
 | [Set Diablos](../armature/set-diablos.md) | B | Stivali (1 → 3) |
 | [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Elmo (1 → 2) |
 | [Set Zinogre](../armature/set-zinogre.md) | B | Guanti (2) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Guanti (1) |
 | [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Cinta (1 → 3) |
+| [Set Gore Magala](../armature/set-gore-magala.md) | A | Elmo (1 → 2) |
+| [Set Seregios](../armature/set-seregios.md) | A | Torso (1 → 2) |
+| [Set Valstrax](../armature/set-valstrax.md) | A | Torso (3) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Cinta (1 → 2) |
 | [Set Uragaan](../armature/set-uragaan.md) | A | Cinta (1 → 3) |
 | [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Elmo (3) |
 | [Set Amatsu](../armature/set-amatsu.md) | A | Guanti (1 → 3) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Cinta (1) |
+| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Guanti (1 → 2) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Cinta (1 → 3) |
 | [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Guanti (1 → 3) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma Spira Seltas | 2 | 1 |  | 0 |
+| Gemma Elmo Blangonga | 2 | 1 |  | 0 |
+| Gemma Cotta Plesioth | 2 | 1 |  | 0 |
 | Gemma Cotta Gobul | 2 | 1 |  | 0 |
+| Gemma Bracciali Yian Kut-Ku blu | 2 | 1 |  | 0 |
+| Gemma Elmo Basarios | 2 | 1 |  | 0 |
+| Gemma Elmo Seltas Regina | 2 | 1 |  | 0 |
+| Gemma Schinieri Nargacuga | 2 | 1 |  | 0 |
+| Gemma Schinieri Astalos | 2 | 1 |  | 0 |
+| Gemma Bracciali Zinogre | 2 | 1 |  | 0 |
+| Gemma Elmo Gore Magala | 2 | 1 |  | 0 |
+| Gemma Cotta Seregios | 2 | 1 |  | 0 |
+| Gemma Spira Monoblos bianco | 2 | 1 |  | 0 |
+| Gemma Bracciali Lao-Shan Lung | 2 | 1 |  | 0 |
+| Gemma Bracciali Bullfango | 3 | 1 |  | 0 |
 | Gemma Spira Blango | 3 | 1 |  | 0 |
 | Gemma Bracciali Vespoid | 3 | 1 |  | 0 |
+| Gemma Elmo Ioprey | 3 | 1 |  | 0 |
+| Gemma Bracciali Cephalos | 3 | 1 |  | 0 |
 | Gemma Cotta Re Shakalaka | 3 | 1 |  | 0 |
-| Gemma Spira Astalos | 3 | 1 |  | 0 |
+| Gemma Elmo Regina Vespoid | 3 | 1 |  | 0 |
+| Gemma Spira Rathalos | 3 | 1 |  | 0 |
 | Gemma Schinieri Mizutsune | 3 | 1 |  | 0 |
 | Gemma Schinieri Diablos | 3 | 1 |  | 0 |
+| Gemma Spira Congalala smeraldo | 3 | 1 |  | 0 |
 | Gemma Spira Uragaan | 3 | 1 |  | 0 |
+| Gemma Elmo Yama Tsukami | 3 | 1 |  | 0 |
+| Gemma Bracciali Amatsu | 3 | 1 |  | 0 |
+| Gemma Spira Shen Gaoren | 3 | 1 |  | 0 |
 | Gemma Bracciali Fatalis bianco | 3 | 1 |  | 0 |
 | Gemma Colpo doppio I | 1 | 120 | Gioiello akito ×3<br>Rathalos azzurro: Scaglia ×33<br>Rathalos azzurro: Corazza ×11 | 128.500 |
 | Gemma Colpo doppio II | 2 | 250 | Gioiello lapislazuli ×8<br>Alatreon: Placca ×76<br>Lao-Shan Lung: Roccia ×26 | 1.188.500 |

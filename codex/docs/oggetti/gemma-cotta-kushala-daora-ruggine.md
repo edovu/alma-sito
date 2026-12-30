@@ -1,6 +1,6 @@
 # Gemma Cotta Kushala Daora ruggine
 
-Gemma fusa: [Adrenalina](../abilita/adrenalina.md) +3, [Status up](../abilita/status-up.md) +2.
+Gemma fusa: [Ferro e Piuma](../abilita/ferro-e-piuma.md) +3, [Spirito di gruppo](../abilita/spirito-di-gruppo.md) +2.
 
 ## Dove si ottiene
 

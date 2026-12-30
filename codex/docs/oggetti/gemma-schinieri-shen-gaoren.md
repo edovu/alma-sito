@@ -1,6 +1,6 @@
 # Gemma Schinieri Shen Gaoren
 
-Gemma fusa: [Adrenalina](../abilita/adrenalina.md) +3, [Lampo](../abilita/lampo.md) +2.
+Gemma fusa: [Ferro e Piuma](../abilita/ferro-e-piuma.md) +3, [Lampo](../abilita/lampo.md) +2.
 
 ## Dove si ottiene
 

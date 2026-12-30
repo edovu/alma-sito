@@ -1,6 +1,6 @@
 # Gemma Cotta Najarala
 
-Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Instancabile](../abilita/instancabile.md) +1.
+Gemma fusa: [Instancabile](../abilita/instancabile.md) +2, [Anormalità](../abilita/anormalita.md) +1.
 
 ## Dove si ottiene
 

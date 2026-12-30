@@ -1,6 +1,6 @@
 # Gemma Elmo Blangonga rame
 
-Gemma fusa: [Furia](../abilita/furia.md) +3, [Indebolito](../abilita/indebolito.md) +2.
+Gemma fusa: [Furia](../abilita/furia.md) +2, [Lupo solitario](../abilita/lupo-solitario.md) +2.
 
 ## Dove si ottiene
 

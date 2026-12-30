@@ -29,12 +29,12 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Qurupeco](../armature/set-qurupeco.md) | C | Guanti (1) |
+| [Set Uragaan](../armature/set-uragaan.md) | A | Cinta (1) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Bracciali Qurupeco | 1 | 1 |  | 0 |
 | Gemma Dominio I | 1 | 120 | Gioiello akito ×3<br>Rathalos: Scaglia ×28 | 42.600 |
 | Gemma Dominio II | 2 | 250 | Gioiello lucedisol ×8<br>Rathalos: Corazza ×60<br>Rathalos: Gemma ×17 | 385.500 |
 

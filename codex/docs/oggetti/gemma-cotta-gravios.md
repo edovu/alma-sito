@@ -1,6 +1,6 @@
 # Gemma Cotta Gravios
 
-Gemma fusa: [Sovraccarico](../abilita/sovraccarico.md) +3, [Evasione](../abilita/evasione.md) +2.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +2, [Sovraccarico](../abilita/sovraccarico.md) +1.
 
 ## Dove si ottiene
 

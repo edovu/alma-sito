@@ -1,6 +1,6 @@
 # Gemma Cotta Bullfango
 
-Gemma fusa: [Furia](../abilita/furia.md) +3, [Tenacia](../abilita/tenacia.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +3, [Stamina su](../abilita/stamina-su.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Bracciali Kushala Daora ruggine
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Attacco su](../abilita/attacco-su.md) +3.
+Gemma fusa: [Furia](../abilita/furia.md) +3, [Fortezza](../abilita/fortezza.md) +1.
 
 ## Dove si ottiene
 

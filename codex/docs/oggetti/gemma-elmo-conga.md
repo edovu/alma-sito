@@ -1,6 +1,6 @@
 # Gemma Elmo Conga
 
-Gemma fusa: [Adrenalina](../abilita/adrenalina.md) +3.
+Gemma fusa: [Ferro e Piuma](../abilita/ferro-e-piuma.md) +3.
 
 ## Dove si ottiene
 

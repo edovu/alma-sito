@@ -1,6 +1,6 @@
 # Gemma Bracciali Chameleos
 
-Gemma fusa: [Amicizia](../abilita/amicizia.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
+Gemma fusa: [Fratellanza](../abilita/fratellanza.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +1.
 
 ## Dove si ottiene
 

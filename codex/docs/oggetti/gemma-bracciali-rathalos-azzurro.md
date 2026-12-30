@@ -1,6 +1,6 @@
 # Gemma Bracciali Rathalos azzurro
 
-Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +3, [Attacco perforante](../abilita/attacco-perforante.md) +3.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +3, [Oscurità](../abilita/oscurita.md) +2.
 
 ## Dove si ottiene
 

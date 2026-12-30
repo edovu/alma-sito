@@ -31,14 +31,12 @@
 |---|---|---|
 | [Set Congalala](../armature/set-congalala.md) | C | Stivali (1 → 2) |
 | [Set Lavasioth](../armature/set-lavasioth.md) | C | Stivali (1 → 3) |
-| [Set Brachydios](../armature/set-brachydios.md) | A | Elmo (1), Guanti (1 → 3) |
+| [Set Brachydios](../armature/set-brachydios.md) | A | Elmo (1), Guanti (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Schinieri Congalala | 2 | 1 |  | 0 |
-| Gemma Bracciali Brachydios | 3 | 1 |  | 0 |
 | Gemma Esperto di micce I | 1 | 120 | Gioiello akito ×3<br>Brachydios: Scaglia ×34 | 55.900 |
 | Gemma Esperto di micce II | 2 | 250 | Gioiello scorrisangue ×8<br>Brachydios: Melma ×72<br>Brachydios: Gemma ×20 | 833.600 |
 | Gemma Esperto di micce III | 3 | 350 | Gioiello lapislazuli ×10<br>Brachydios: Gemma ×242<br>Uragaan: Gemma ×95 | 3.500.000 |

@@ -62,9 +62,9 @@ markdown_extensions:
 extra:
   homepage: /
 extra_css:
-  - stile.css?v=0bdcb090
+  - stile.css?v=538c6f86
 extra_javascript:
-  - js/selettore.js?v=0bdcb090
+  - js/selettore.js?v=538c6f86
 nav:
   - Home: index.md
   - Guida:

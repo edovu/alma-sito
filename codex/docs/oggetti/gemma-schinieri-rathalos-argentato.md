@@ -1,6 +1,6 @@
 # Gemma Schinieri Rathalos argentato
 
-Gemma fusa: [Indebolito](../abilita/indebolito.md) +2.
+Gemma fusa: [Oscurità](../abilita/oscurita.md) +2.
 
 ## Dove si ottiene
 

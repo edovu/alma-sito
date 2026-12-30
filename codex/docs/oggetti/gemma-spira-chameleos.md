@@ -1,6 +1,6 @@
 # Gemma Spira Chameleos
 
-Gemma fusa: [Evasione potente](../abilita/evasione-potente.md) +2, [Attacco furtivo](../abilita/attacco-furtivo.md) +2.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +2, [Oscurità](../abilita/oscurita.md) +2.
 
 ## Dove si ottiene
 

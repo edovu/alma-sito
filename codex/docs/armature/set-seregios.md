@@ -15,8 +15,8 @@ Armatura di **rango A**, con i materiali del [Seregios](../mostri/075-seregios.m
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Seregios | 79 | 1 | [Incessante](../abilita/incessante.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×10 | 4.110 |
-| Cotta Seregios | 79 | 1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×10 | 4.110 |
+| Elmo Seregios | 79 | 1 | [Lupo solitario](../abilita/lupo-solitario.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×10 | 4.110 |
+| Cotta Seregios | 79 | 1 | [Colpo doppio](../abilita/colpo-doppio.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×10 | 4.110 |
 | Bracciali Seregios | 79 | 1 | [Occhio critico](../abilita/occhio-critico.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×10 | 4.110 |
 | Spira Seregios | 79 | 1 | [Rifornimento](../abilita/rifornimento.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×10 | 4.110 |
 | Schinieri Seregios | 79 | 1 | [Status up](../abilita/status-up.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×10 | 4.110 |
@@ -30,8 +30,8 @@ Armatura di **rango A**, con i materiali del [Seregios](../mostri/075-seregios.m
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Seregios | 282 | 1-1 | [Incessante](../abilita/incessante.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×18<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×4 | 23.600 |
-| Cotta Seregios | 282 | 1-1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×18<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×4 | 23.600 |
+| Elmo Seregios | 282 | 1-1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×18<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×4 | 23.600 |
+| Cotta Seregios | 282 | 1-1 | [Colpo doppio](../abilita/colpo-doppio.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×18<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×4 | 23.600 |
 | Bracciali Seregios | 282 | 2 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×18<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×4 | 23.600 |
 | Spira Seregios | 282 | 1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Rifornimento](../abilita/rifornimento.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×18<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×4 | 23.600 |
 | Schinieri Seregios | 282 | 2 | [Status up](../abilita/status-up.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×18<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×4 | 23.600 |
@@ -45,8 +45,8 @@ Armatura di **rango A**, con i materiali del [Seregios](../mostri/075-seregios.m
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Seregios | 415 | 2-1 | [Incessante](../abilita/incessante.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×49<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.580 |
-| Cotta Seregios | 415 | 2-1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×49<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.580 |
+| Elmo Seregios | 415 | 2-1 | [Lupo solitario](../abilita/lupo-solitario.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×49<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.580 |
+| Cotta Seregios | 415 | 2-1 | [Colpo doppio](../abilita/colpo-doppio.md) 1<br>[Attacco su](../abilita/attacco-su.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×49<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.580 |
 | Bracciali Seregios | 415 | 2-1 | [Occhio critico](../abilita/occhio-critico.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×49<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.580 |
 | Spira Seregios | 415 | 2-1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Rifornimento](../abilita/rifornimento.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×49<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.580 |
 | Schinieri Seregios | 415 | 2-2 | [Anormalità](../abilita/anormalita.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×49<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×20<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×16 | 66.580 |
@@ -60,8 +60,8 @@ Armatura di **rango A**, con i materiali del [Seregios](../mostri/075-seregios.m
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Seregios | 536 | 3-1 | [Incessante](../abilita/incessante.md) 2<br>[Medicina](../abilita/medicina.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×93<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×48<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.960 |
-| Cotta Seregios | 536 | 2-2-1 | [Ricerca dello status](../abilita/ricerca-dello-status.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×93<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×48<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.960 |
+| Elmo Seregios | 536 | 3-1 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Medicina](../abilita/medicina.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×93<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×48<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.960 |
+| Cotta Seregios | 536 | 2-2-1 | [Colpo doppio](../abilita/colpo-doppio.md) 1<br>[Attacco su](../abilita/attacco-su.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×93<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×48<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.960 |
 | Bracciali Seregios | 536 | 3-1 | [Occhio critico](../abilita/occhio-critico.md) 3 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×93<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×48<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.960 |
 | Spira Seregios | 536 | 3-1-1 | [Punto debole](../abilita/punto-debole.md) 2<br>[Rifornimento](../abilita/rifornimento.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×93<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×48<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.960 |
 | Schinieri Seregios | 536 | 3-1 | [Anormalità](../abilita/anormalita.md) 1<br>[Incessante](../abilita/incessante.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×93<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×48<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×9<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×33 | 106.960 |
@@ -75,11 +75,11 @@ Armatura di **rango A**, con i materiali del [Seregios](../mostri/075-seregios.m
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Seregios | 680 | 3-2-1 | [Medicina](../abilita/medicina.md) 3<br>[Incessante](../abilita/incessante.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×450<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×270<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.020 |
-| Cotta Seregios | 680 | 3-3-1 | [Attacco su](../abilita/attacco-su.md) 3<br>[Ricerca dello status](../abilita/ricerca-dello-status.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×450<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×270<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.020 |
+| Elmo Seregios | 680 | 3-2-1 | [Lupo solitario](../abilita/lupo-solitario.md) 2<br>[Anormalità](../abilita/anormalita.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×450<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×270<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.020 |
+| Cotta Seregios | 680 | 3-3-1 | [Colpo doppio](../abilita/colpo-doppio.md) 2<br>[Furia](../abilita/furia.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×450<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×270<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.020 |
 | Bracciali Seregios | 680 | 3-2-1 | [Instancabile](../abilita/instancabile.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×450<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×270<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.020 |
 | Spira Seregios | 680 | 3-2-2 | [Punto debole](../abilita/punto-debole.md) 3<br>[Rifornimento](../abilita/rifornimento.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×450<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×270<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.020 |
-| Schinieri Seregios | 680 | 3-2 | [Anormalità](../abilita/anormalita.md) 3<br>[Incessante](../abilita/incessante.md) 1 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×450<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×270<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.020 |
+| Schinieri Seregios | 680 | 3-2 | [Anormalità](../abilita/anormalita.md) 1<br>[Furia](../abilita/furia.md) 2 | [Seregios: Piuma](../oggetti/seregios-piuma.md) ×450<br>[Seregios: Scaglia](../oggetti/seregios-scaglia.md) ×270<br>[Seregios: Gemma](../oggetti/seregios-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.020 |
 | **Totale** | **3.400** | **14** |  |  |  |
 
 </div>
@@ -96,6 +96,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.9 | Passando da **T4** a **T5** un'abilità non perde più punti |
+| 0.14.9 | Per questo **60 pezzi** hanno un'abilità diversa anche nei gradi più bassi |
+| 0.14.9 | Le **gemme fuse** hanno le nuove abilità del loro pezzo |
 | 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
 | 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |

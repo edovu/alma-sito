@@ -1,6 +1,6 @@
 # Gemma Schinieri Khezu
 
-Gemma fusa: [Adrenalina](../abilita/adrenalina.md) +2, [Occhio critico](../abilita/occhio-critico.md) +1.
+Gemma fusa: [Ferro e Piuma](../abilita/ferro-e-piuma.md) +2, [Lampo](../abilita/lampo.md) +1.
 
 ## Dove si ottiene
 

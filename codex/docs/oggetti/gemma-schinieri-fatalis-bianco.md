@@ -1,6 +1,6 @@
 # Gemma Schinieri Fatalis bianco
 
-Gemma fusa: [Incessante](../abilita/incessante.md) +3, [Difesa su](../abilita/difesa-su.md) +2.
+Gemma fusa: [Furia](../abilita/furia.md) +3, [Fortezza](../abilita/fortezza.md) +2.
 
 ## Dove si ottiene
 

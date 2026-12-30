@@ -1,6 +1,6 @@
 # Gemma Cotta Gravios nero
 
-Gemma fusa: [Sovraccarico](../abilita/sovraccarico.md) +3, [Status up](../abilita/status-up.md) +1.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +2, [Sovraccarico](../abilita/sovraccarico.md) +1.
 
 ## Dove si ottiene
 

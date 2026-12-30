@@ -1,6 +1,6 @@
 # Gemma Cotta Cephalos
 
-Gemma fusa: [Attacco perforante](../abilita/attacco-perforante.md) +3.
+Gemma fusa: [Oscurità](../abilita/oscurita.md) +2.
 
 ## Dove si ottiene
 

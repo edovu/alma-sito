@@ -1,6 +1,6 @@
 # Gemma Schinieri Giaprey
 
-Gemma fusa: [Evasione](../abilita/evasione.md) +3.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3.
 
 ## Dove si ottiene
 

@@ -34,26 +34,21 @@
 | [Set Barroth](../armature/set-barroth.md) | C | Torso (1 → 2) |
 | [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Cinta (1 → 2) |
 | [Set Congalala](../armature/set-congalala.md) | C | Elmo (1 → 2) |
-| [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Guanti (1) |
 | [Set Hypnocatrice](../armature/set-hypnocatrice.md) | C | Elmo (2) |
-| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Cinta (1 → 2), Stivali (2) |
-| [Set Nerscylla](../armature/set-nerscylla.md) | C | Guanti (2) |
+| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Cinta (1 → 2) |
 | [Set Rathian](../armature/set-rathian.md) | C | Elmo (1 → 2) |
 | [Set Monoblos](../armature/set-monoblos.md) | C | Guanti (1 → 2) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Cinta (1 → 2) |
 | [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Guanti (1 → 2) |
 | [Set Malfestio](../armature/set-malfestio.md) | C | Elmo (1 → 2) |
 | [Set Kirin](../armature/set-kirin.md) | C | Torso (1 → 2) |
-| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Stivali (2) |
 | [Set Astalos](../armature/set-astalos.md) | B | Torso (1 → 2) |
-| [Set Glavenus](../armature/set-glavenus.md) | B | Cinta (1) |
-| [Set Diablos](../armature/set-diablos.md) | B | Guanti (1), Cinta (1) |
+| [Set Diablos](../armature/set-diablos.md) | B | Guanti (1) |
 | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Stivali (1 → 2) |
 | [Set Diablos nera](../armature/set-diablos-nera.md) | A | Elmo (1 → 2) |
 | [Set Valstrax](../armature/set-valstrax.md) | A | Cinta (1 → 2) |
 | [Set Uragaan](../armature/set-uragaan.md) | A | Stivali (1 → 2) |
 | [Set Brachydios](../armature/set-brachydios.md) | A | Torso (2) |
-| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Elmo (2) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Cinta (1 → 2) |
 | [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Elmo (1 → 2) |
 
@@ -61,10 +56,6 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Cotta Barroth | 2 | 1 |  | 0 |
-| Gemma Elmo Hypnocatrice | 2 | 1 |  | 0 |
-| Gemma Schinieri Tetsucabra | 2 | 1 |  | 0 |
-| Gemma Elmo Diablos nera | 2 | 1 |  | 0 |
 | Gemma Concentrazione I | 1 | 120 | Gioiello akito ×3<br>Malfestio: Becco ×28 | 55.900 |
 | Gemma Concentrazione II | 2 | 250 | Gioiello scorrisangue ×8<br>Shagaru Magala: Mantello ×60<br>Rajang furioso: Pelle ×17 | 833.600 |
 

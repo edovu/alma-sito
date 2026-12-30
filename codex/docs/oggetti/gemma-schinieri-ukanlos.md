@@ -1,6 +1,6 @@
 # Gemma Schinieri Ukanlos
 
-Gemma fusa: [Schivata critica](../abilita/schivata-critica.md) +3, [Carica su](../abilita/carica-su.md) +1.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +2, [Compensazione](../abilita/compensazione.md) +1.
 
 ## Dove si ottiene
 

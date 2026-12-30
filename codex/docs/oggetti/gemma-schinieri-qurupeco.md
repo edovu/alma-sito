@@ -1,6 +1,6 @@
 # Gemma Schinieri Qurupeco
 
-Gemma fusa: [Incoraggiare](../abilita/incoraggiare.md) +2, [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) +1.
+Gemma fusa: [Fomentare](../abilita/fomentare.md) +2, [Ripresa](../abilita/ripresa.md) +2.
 
 ## Dove si ottiene
 

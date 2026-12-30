@@ -1,6 +1,6 @@
 # Gemma Cotta Rathian rosa
 
-Gemma fusa: [Medicina](../abilita/medicina.md) +3, [Instancabile](../abilita/instancabile.md) +3.
+Gemma fusa: [Instancabile](../abilita/instancabile.md) +3, [Anormalità](../abilita/anormalita.md) +2.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Spira Ukanlos
 
-Gemma fusa: [Guardia](../abilita/guardia.md) +3, [Evasione potente](../abilita/evasione-potente.md) +1.
+Gemma fusa: [Roccaforte](../abilita/roccaforte.md) +3, [Colpo doppio](../abilita/colpo-doppio.md) +1.
 
 ## Dove si ottiene
 

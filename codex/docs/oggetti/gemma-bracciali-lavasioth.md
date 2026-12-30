@@ -1,6 +1,6 @@
 # Gemma Bracciali Lavasioth
 
-Gemma fusa: [Attacco perforante](../abilita/attacco-perforante.md) +2, [Evasione](../abilita/evasione.md) +1.
+Gemma fusa: [Oscurità](../abilita/oscurita.md) +2, [Stamina su](../abilita/stamina-su.md) +1.
 
 ## Dove si ottiene
 

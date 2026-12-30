@@ -1,6 +1,6 @@
 # Gemma Bracciali Daimyo Hermitaur
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Concentrazione](../abilita/concentrazione.md) +1.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Cacciatore notturno](../abilita/cacciatore-notturno.md) +1.
 
 ## Dove si ottiene
 

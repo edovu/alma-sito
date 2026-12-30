@@ -1,6 +1,6 @@
 # Gemma Schinieri Ceanataur
 
-Gemma fusa: [Specialista delle parti](../abilita/specialista-delle-parti.md) +2.
+Gemma fusa: [Ferite aperte](../abilita/ferite-aperte.md) +2.
 
 ## Dove si ottiene
 

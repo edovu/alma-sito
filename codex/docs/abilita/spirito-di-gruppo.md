@@ -30,8 +30,16 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Giadrome](../armature/set-giadrome.md) | D | Guanti (1 → 2) |
+| [Set Avidità](../armature/set-avidita.md) | C | Guanti (2) |
 | [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Torso (1 → 2) |
+| [Set Nargacuga](../armature/set-nargacuga.md) | B | Guanti (1) |
+| [Set Astalos](../armature/set-astalos.md) | B | Torso (1) |
+| [Set Mizutsune](../armature/set-mizutsune.md) | B | Elmo (1) |
+| [Set Barioth](../armature/set-barioth.md) | B | Stivali (1) |
 | [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Torso (1 → 3) |
+| [Set Gravios nero](../armature/set-gravios-nero.md) | A | Stivali (1) |
+| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Torso (2) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Torso (2) |
 
 ### Gemme
 
@@ -39,6 +47,9 @@
 |---|---|---|---|---|
 | Gemma Bracciali Giadrome | 2 | 1 |  | 0 |
 | Gemma Cotta Seltas Regina | 2 | 1 |  | 0 |
+| Gemma Cotta Ukanlos | 2 | 1 |  | 0 |
+| Gemma Bracciali Avidità | 2 | 1 |  | 0 |
+| Gemma Cotta Shogun Ceanataur terra | 3 | 1 |  | 0 |
 | Gemma Spirito di gruppo I | 1 | 120 | Gioiello akito ×3<br>Rajang: Artiglio ×34 | 55.900 |
 | Gemma Spirito di gruppo II | 2 | 250 | Gioiello scorrisangue ×8<br>Rajang: Pelliccia ×72<br>Rajang: Gemma ×20 | 833.600 |
 | Gemma Spirito di gruppo III | 3 | 350 | Gioiello lapislazuli ×10<br>Rajang: Gemma ×242<br>Seregios: Gemma ×95 | 3.500.000 |

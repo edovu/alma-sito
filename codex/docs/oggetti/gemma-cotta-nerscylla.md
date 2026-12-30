@@ -1,6 +1,6 @@
 # Gemma Cotta Nerscylla
 
-Gemma fusa: [Anormalità](../abilita/anormalita.md) +2, [Ripresa](../abilita/ripresa.md) +2.
+Gemma fusa: [Ripresa](../abilita/ripresa.md) +2, [Anormalità](../abilita/anormalita.md) +1.
 
 ## Dove si ottiene
 

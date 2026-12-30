@@ -1,6 +1,6 @@
 # Gemma Elmo Monoblos bianco
 
-Gemma fusa: [Opportunista](../abilita/opportunista.md) +3, [Scherma](../abilita/scherma.md) +3.
+Gemma fusa: [Scherma](../abilita/scherma.md) +3, [Furia](../abilita/furia.md) +2.
 
 ## Dove si ottiene
 

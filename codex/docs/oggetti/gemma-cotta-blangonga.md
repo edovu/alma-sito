@@ -1,6 +1,6 @@
 # Gemma Cotta Blangonga
 
-Gemma fusa: [Attacco su](../abilita/attacco-su.md) +3, [Occhio critico](../abilita/occhio-critico.md) +2.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +3, [Cacciatore notturno](../abilita/cacciatore-notturno.md) +2.
 
 ## Dove si ottiene
 

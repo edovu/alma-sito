@@ -1,6 +1,6 @@
 # Gemma Elmo Nargacuga
 
-Gemma fusa: [Punto debole](../abilita/punto-debole.md) +2, [Lampo](../abilita/lampo.md) +2.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +2, [Lampo](../abilita/lampo.md) +1.
 
 ## Dove si ottiene
 

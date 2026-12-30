@@ -1,6 +1,6 @@
 # Gemma Bracciali Rathalos argentato
 
-Gemma fusa: [Amicizia](../abilita/amicizia.md) +3.
+Gemma fusa: [Fratellanza](../abilita/fratellanza.md) +3.
 
 ## Dove si ottiene
 

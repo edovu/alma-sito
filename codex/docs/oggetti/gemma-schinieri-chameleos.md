@@ -1,6 +1,6 @@
 # Gemma Schinieri Chameleos
 
-Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Occhio critico](../abilita/occhio-critico.md) +2.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +2.
 
 ## Dove si ottiene
 

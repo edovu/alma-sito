@@ -1,6 +1,6 @@
 # Gemma Elmo Shogun Ceanataur
 
-Gemma fusa: [Scherma](../abilita/scherma.md) +3, [Carica su](../abilita/carica-su.md) +1.
+Gemma fusa: [Scherma](../abilita/scherma.md) +3, [Cacciatore notturno](../abilita/cacciatore-notturno.md) +1.
 
 ## Dove si ottiene
 

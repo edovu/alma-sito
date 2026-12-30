@@ -1,6 +1,6 @@
 # Gemma Cotta Khezu rosso
 
-Gemma fusa: [Adrenalina](../abilita/adrenalina.md) +3, [Tenacia](../abilita/tenacia.md) +1.
+Gemma fusa: [Ferro e Piuma](../abilita/ferro-e-piuma.md) +3, [Stamina su](../abilita/stamina-su.md) +1.
 
 ## Dove si ottiene
 

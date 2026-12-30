@@ -1,6 +1,6 @@
 # Gemma Elmo Congalala smeraldo
 
-Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +3, [Kickboxer](../abilita/kickboxer.md) +2.
+Gemma fusa: [Kickboxer](../abilita/kickboxer.md) +2, [Lampo](../abilita/lampo.md) +2.
 
 ## Dove si ottiene
 

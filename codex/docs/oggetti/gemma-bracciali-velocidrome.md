@@ -1,6 +1,6 @@
 # Gemma Bracciali Velocidrome
 
-Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Vita su](../abilita/vita-su.md) +1.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Fortezza](../abilita/fortezza.md) +1.
 
 ## Dove si ottiene
 

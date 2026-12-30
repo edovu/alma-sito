@@ -1,6 +1,6 @@
 # Gemma Schinieri Gore Magala
 
-Gemma fusa: [Amicizia](../abilita/amicizia.md) +3, [Oscurità](../abilita/oscurita.md) +2.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +3, [Oscurità](../abilita/oscurita.md) +2.
 
 ## Dove si ottiene
 

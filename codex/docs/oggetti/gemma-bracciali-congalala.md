@@ -1,6 +1,6 @@
 # Gemma Bracciali Congalala
 
-Gemma fusa: [Colpo disarmato](../abilita/colpo-disarmato.md) +2, [Pazienza](../abilita/pazienza.md) +1.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +2, [Colpo doppio](../abilita/colpo-doppio.md) +2.
 
 ## Dove si ottiene
 

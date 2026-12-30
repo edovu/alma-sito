@@ -1,6 +1,6 @@
 # Gemma Bracciali Congalala smeraldo
 
-Gemma fusa: [Medicina](../abilita/medicina.md) +3, [Evasione](../abilita/evasione.md) +2.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +2, [Evasione assoluta](../abilita/evasione-assoluta.md) +2.
 
 ## Dove si ottiene
 

@@ -9,7 +9,7 @@
 | Categoria | Combinata |
 | Livello massimo | 2 |
 | Armi | tutte |
-| Si trova su | gemme |
+| Si trova su | armature, gemme |
 
 </div>
 
@@ -24,10 +24,57 @@
 
 ## Dove si trova
 
+### Pezzi di armatura
+
+| Armatura | Rango | Pezzi (punti dal T1 al T5) |
+|---|---|---|
+| [Set Bullfango](../armature/set-bullfango.md) | D | Elmo (3) |
+| [Set Blango](../armature/set-blango.md) | D | Elmo (3) |
+| [Set Hermitaur](../armature/set-hermitaur.md) | D | Guanti (3) |
+| [Set Remobra](../armature/set-remobra.md) | D | Guanti (2) |
+| [Set Hornetaur](../armature/set-hornetaur.md) | D | Stivali (2) |
+| [Set Gypceros](../armature/set-gypceros.md) | C | Stivali (2) |
+| [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Torso (2) |
+| [Set Avidità](../armature/set-avidita.md) | C | Stivali (2) |
+| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Guanti (3) |
+| [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Cinta (3) |
+| [Set Rathian](../armature/set-rathian.md) | C | Guanti (1) |
+| [Set Plesioth](../armature/set-plesioth.md) | C | Elmo (3) |
+| [Set Basarios](../armature/set-basarios.md) | C | Guanti (3) |
+| [Set Gravios](../armature/set-gravios.md) | B | Cinta (2) |
+| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Cinta (2) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Torso (3) |
+| [Set Gore Magala](../armature/set-gore-magala.md) | A | Torso (1) |
+| [Set Uragaan](../armature/set-uragaan.md) | A | Guanti (3) |
+| [Set Yama Tsukami](../armature/set-yama-tsukami.md) | A | Torso (2) |
+| [Set Kushala Daora ruggine](../armature/set-kushala-daora-ruggine.md) | A | Stivali (3) |
+| [Set Ukanlos](../armature/set-ukanlos.md) | S | Cinta (3) |
+| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Cinta (3) |
+| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Torso (3) |
+
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma Schinieri Gypceros | 2 | 1 |  | 0 |
+| Gemma Cotta Daimyo Hermitaur | 2 | 1 |  | 0 |
+| Gemma Spira Khezu rosso | 2 | 1 |  | 0 |
+| Gemma Bracciali Remobra | 2 | 1 |  | 0 |
+| Gemma Schinieri Hornetaur | 2 | 1 |  | 0 |
+| Gemma Schinieri Avidità | 2 | 1 |  | 0 |
+| Gemma Elmo Bullfango | 3 | 1 |  | 0 |
+| Gemma Elmo Blango | 3 | 1 |  | 0 |
+| Gemma Bracciali Hermitaur | 3 | 1 |  | 0 |
+| Gemma Bracciali Tetsucabra | 3 | 1 |  | 0 |
+| Gemma Spira Kushala Daora | 3 | 1 |  | 0 |
+| Gemma Elmo Plesioth | 3 | 1 |  | 0 |
+| Gemma Bracciali Basarios | 3 | 1 |  | 0 |
+| Gemma Cotta Plesioth verde | 3 | 1 |  | 0 |
+| Gemma Bracciali Uragaan | 3 | 1 |  | 0 |
+| Gemma Schinieri Kushala Daora ruggine | 3 | 1 |  | 0 |
+| Gemma Spira Ukanlos | 3 | 1 |  | 0 |
+| Gemma Spira Shagaru Magala | 3 | 1 |  | 0 |
+| Gemma Cotta Lao-Shan Lung | 3 | 1 |  | 0 |
 | Gemma Roccaforte I | 1 | 120 | Gioiello akito ×3<br>Uragaan: Gemma ×34 | 55.900 |
 | Gemma Roccaforte II | 2 | 250 | Gioiello scorrisangue ×8<br>Uragaan: Gemma ×72<br>Gravios nero: Gemma ×20 | 833.600 |
 

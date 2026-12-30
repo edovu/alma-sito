@@ -1,6 +1,6 @@
 # Gemma Bracciali Agnaktor
 
-Gemma fusa: [Oscurità](../abilita/oscurita.md) +2, [Bonus critico](../abilita/bonus-critico.md) +2.
+Gemma fusa: [Giocoliere](../abilita/giocoliere.md) +2, [Oscurità](../abilita/oscurita.md) +1.
 
 ## Dove si ottiene
 

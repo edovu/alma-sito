@@ -1,6 +1,6 @@
 # Gemma Bracciali Diablos nera
 
-Gemma fusa: [Furia](../abilita/furia.md) +3, [Ferite aperte](../abilita/ferite-aperte.md) +1.
+Gemma fusa: [Ferite aperte](../abilita/ferite-aperte.md) +2, [Furia](../abilita/furia.md) +1.
 
 ## Dove si ottiene
 

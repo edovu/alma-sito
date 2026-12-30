@@ -1,6 +1,6 @@
 # Gemma Spira Diablos
 
-Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +3, [Concentrazione](../abilita/concentrazione.md) +1.
+Gemma fusa: [Cacciatore notturno](../abilita/cacciatore-notturno.md) +2, [Lampo](../abilita/lampo.md) +1.
 
 ## Dove si ottiene
 

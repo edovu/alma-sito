@@ -1,6 +1,6 @@
 # Gemma Spira Lunastra
 
-Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Instancabile](../abilita/instancabile.md) +3.
+Gemma fusa: [Instancabile](../abilita/instancabile.md) +3, [Anormalità](../abilita/anormalita.md) +1.
 
 ## Dove si ottiene
 

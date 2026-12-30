@@ -1,6 +1,6 @@
 # Gemma Bracciali Najarala
 
-Gemma fusa: [Attacco su](../abilita/attacco-su.md) +3, [Pazienza](../abilita/pazienza.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +3, [Pazienza](../abilita/pazienza.md) +1.
 
 ## Dove si ottiene
 

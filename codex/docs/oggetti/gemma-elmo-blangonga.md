@@ -1,6 +1,6 @@
 # Gemma Elmo Blangonga
 
-Gemma fusa: [Furia](../abilita/furia.md) +2, [Indebolito](../abilita/indebolito.md) +2.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +2, [Giocoliere](../abilita/giocoliere.md) +2.
 
 ## Dove si ottiene
 

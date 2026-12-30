@@ -1,6 +1,6 @@
 # Gemma Spira Gore Magala
 
-Gemma fusa: [Adrenalina](../abilita/adrenalina.md) +3, [Scherma](../abilita/scherma.md) +2.
+Gemma fusa: [Ferro e Piuma](../abilita/ferro-e-piuma.md) +3, [Scherma](../abilita/scherma.md) +2.
 
 ## Dove si ottiene
 

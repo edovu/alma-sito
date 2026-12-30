@@ -1,6 +1,6 @@
 # Gemma Spira Yian Kut-Ku
 
-Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +2, [Spartito d'affinità](../abilita/spartito-d-affinita.md) +1.
+Gemma fusa: [Lampo](../abilita/lampo.md) +1, [Spartito d'affinità](../abilita/spartito-d-affinita.md) +1.
 
 ## Dove si ottiene
 

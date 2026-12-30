@@ -1,6 +1,6 @@
 # Gemma Schinieri Ludroth Reale
 
-Gemma fusa: [Recupero](../abilita/recupero.md) +3, [Giocoliere](../abilita/giocoliere.md) +1.
+Gemma fusa: [Sopravvivenza](../abilita/sopravvivenza.md) +2, [Giocoliere](../abilita/giocoliere.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Bracciali Akantor
 
-Gemma fusa: [Furia](../abilita/furia.md) +3, [Occhio critico](../abilita/occhio-critico.md) +1.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +1.
 
 ## Dove si ottiene
 

@@ -76,11 +76,11 @@ Armatura di **rango S**, con i materiali del [Fatalis](../mostri/098-fatalis.md)
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Fatalis | 685 | 3-2-1 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×450<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×270<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.010 |
-| Cotta Fatalis | 685 | 3-2-1 | [Incessante](../abilita/incessante.md) 3<br>[Lampo](../abilita/lampo.md) 2 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×450<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×270<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.010 |
+| Elmo Fatalis | 685 | 3-2-1 | [Lampo](../abilita/lampo.md) 1<br>[Lupo solitario](../abilita/lupo-solitario.md) 3 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×450<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×270<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.010 |
+| Cotta Fatalis | 685 | 3-2-1 | [Lampo](../abilita/lampo.md) 1<br>[Furia](../abilita/furia.md) 3 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×450<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×270<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.010 |
 | Bracciali Fatalis | 685 | 3-3-1 | [Sovraccarico](../abilita/sovraccarico.md) 3<br>[Dea bendata](../abilita/dea-bendata.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×450<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×270<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.010 |
-| Spira Fatalis | 685 | 3-2-1 | [Instancabile](../abilita/instancabile.md) 3<br>[Indebolito](../abilita/indebolito.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×450<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×270<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.010 |
-| Schinieri Fatalis | 685 | 3-3-1 | [Punto debole](../abilita/punto-debole.md) 3<br>[Tenacia](../abilita/tenacia.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×450<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×270<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.010 |
+| Spira Fatalis | 685 | 3-2-1 | [Instancabile](../abilita/instancabile.md) 3<br>[Oscurità](../abilita/oscurita.md) 1 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×450<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×270<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.010 |
+| Schinieri Fatalis | 685 | 3-3-1 | [Sopravvivenza](../abilita/sopravvivenza.md) 1<br>[Punto debole](../abilita/punto-debole.md) 3 | [Fatalis: Scaglia](../oggetti/fatalis-scaglia.md) ×450<br>[Fatalis: Occhio](../oggetti/fatalis-occhio.md) ×270<br>[Fatalis: Gemma](../oggetti/fatalis-gemma.md) ×60<br>[Minerale di meldspar](../oggetti/minerale-di-meldspar.md) ×180 | 232.010 |
 | **Totale** | **3.425** | **15** |  |  |  |
 
 </div>
@@ -97,6 +97,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.9 | Passando da **T4** a **T5** un'abilità non perde più punti |
+| 0.14.9 | Per questo **60 pezzi** hanno un'abilità diversa anche nei gradi più bassi |
+| 0.14.9 | Le **gemme fuse** hanno le nuove abilità del loro pezzo |
 | 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
 | 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |

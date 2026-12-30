@@ -1,6 +1,6 @@
 # Gemma Spira Lavasioth
 
-Gemma fusa: [Evasione potente](../abilita/evasione-potente.md) +2, [Bonus critico](../abilita/bonus-critico.md) +1.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Punto debole](../abilita/punto-debole.md) +1.
 
 ## Dove si ottiene
 

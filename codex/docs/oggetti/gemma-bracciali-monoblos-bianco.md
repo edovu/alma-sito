@@ -1,6 +1,6 @@
 # Gemma Bracciali Monoblos bianco
 
-Gemma fusa: [Status up](../abilita/status-up.md) +3, [Carica su](../abilita/carica-su.md) +1.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Allenato](../abilita/allenato.md) +1.
 
 ## Dove si ottiene
 

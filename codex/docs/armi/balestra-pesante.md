@@ -248,6 +248,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.9 | **Artiglieria**: danni x1,05 / 1,1 / 1,2 (come sulla Balestra pesante) |
 | 0.14 (parte 2) | **Balestra pesante**: Wyvernheart, Perforante, Bombe |
 | 0.13 (parte 3) | **Artiglieria** Balestra pesante 1,05/1,1/1,2, Lancia-fucile 1,1/1,2/1,4 · **Balistica** Arco 1,1/1,15 |
 | 0.13 (parte 2) | **Balestra pesante**: il colpo potenziato dà **3 sanguinamenti**, il critico ignora **metà** difesa |

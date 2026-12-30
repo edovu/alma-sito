@@ -1,6 +1,6 @@
 # Gemma Spira Lagiacrus
 
-Gemma fusa: [Sovraccarico](../abilita/sovraccarico.md) +3, [Incessante](../abilita/incessante.md) +1.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +3, [Punto debole](../abilita/punto-debole.md) +2.
 
 ## Dove si ottiene
 

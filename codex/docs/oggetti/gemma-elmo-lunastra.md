@@ -1,6 +1,6 @@
 # Gemma Elmo Lunastra
 
-Gemma fusa: [Tutto per tutto](../abilita/tutto-per-tutto.md) +3, [Occhio critico](../abilita/occhio-critico.md) +2.
+Gemma fusa: [Tutto per tutto](../abilita/tutto-per-tutto.md) +3, [Lampo](../abilita/lampo.md) +2.
 
 ## Dove si ottiene
 

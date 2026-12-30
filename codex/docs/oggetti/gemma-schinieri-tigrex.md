@@ -1,6 +1,6 @@
 # Gemma Schinieri Tigrex
 
-Gemma fusa: [Scherma](../abilita/scherma.md) +3, [Benedizione](../abilita/benedizione.md) +1.
+Gemma fusa: [Scherma](../abilita/scherma.md) +3, [Stamina su](../abilita/stamina-su.md) +1.
 
 ## Dove si ottiene
 

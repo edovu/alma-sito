@@ -1,6 +1,6 @@
 # Gemma Cotta Kirin
 
-Gemma fusa: [Incessante](../abilita/incessante.md) +2, [Allenato](../abilita/allenato.md) +2.
+Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Cacciatore notturno](../abilita/cacciatore-notturno.md) +2.
 
 ## Dove si ottiene
 

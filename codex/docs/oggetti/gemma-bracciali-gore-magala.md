@@ -1,6 +1,6 @@
 # Gemma Bracciali Gore Magala
 
-Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Vita su](../abilita/vita-su.md) +2.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Fortezza](../abilita/fortezza.md) +2.
 
 ## Dove si ottiene
 

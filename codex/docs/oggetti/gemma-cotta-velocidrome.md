@@ -1,6 +1,6 @@
 # Gemma Cotta Velocidrome
 
-Gemma fusa: [Amicizia](../abilita/amicizia.md) +2.
+Gemma fusa: [Fratellanza](../abilita/fratellanza.md) +2.
 
 ## Dove si ottiene
 

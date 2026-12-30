@@ -1,6 +1,6 @@
 # Gemma Schinieri Monoblos bianco
 
-Gemma fusa: [Furia](../abilita/furia.md) +3, [Status up](../abilita/status-up.md) +2.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +2, [Furia](../abilita/furia.md) +1.
 
 ## Dove si ottiene
 

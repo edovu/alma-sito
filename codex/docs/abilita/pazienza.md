@@ -27,7 +27,6 @@ Negli ultimi 10 minuti della caccia l'attacco sale da ×1 a ×2.
 |---|---|---|
 | [Set Remobra](../armature/set-remobra.md) | D | Guanti (1) |
 | [Set Velocidrome](../armature/set-velocidrome.md) | D | Elmo (1) |
-| [Set Congalala](../armature/set-congalala.md) | C | Guanti (1) |
 | [Set Daimyo Hermitaur](../armature/set-daimyo-hermitaur.md) | C | Stivali (1) |
 | [Set Gobul](../armature/set-gobul.md) | C | Guanti (1) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Guanti (1) |
@@ -36,12 +35,12 @@ Negli ultimi 10 minuti della caccia l'attacco sale da ×1 a ×2.
 | [Set Valstrax](../armature/set-valstrax.md) | A | Cinta (1) |
 | [Set Amatsu](../armature/set-amatsu.md) | A | Elmo (1) |
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Elmo (1) |
+| [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Elmo (1) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Bracciali Remobra | 1 | 1 |  | 0 |
 | Gemma Pazienza I | 1 | 60 | Gioiello suiko ×3<br>Tetsucabra: Pelle ×17 | 20.200 |
 
 ### Gemme Maestro e Dio

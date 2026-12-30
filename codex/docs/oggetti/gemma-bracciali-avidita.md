@@ -1,6 +1,6 @@
 # Gemma Bracciali Avidità
 
-Gemma fusa: [Benedizione](../abilita/benedizione.md) +1.
+Gemma fusa: [Spirito di gruppo](../abilita/spirito-di-gruppo.md) +2, [Dea bendata](../abilita/dea-bendata.md) +1.
 
 ## Dove si ottiene
 

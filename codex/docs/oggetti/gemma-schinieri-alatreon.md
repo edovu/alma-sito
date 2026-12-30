@@ -1,6 +1,6 @@
 # Gemma Schinieri Alatreon
 
-Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +3, [Medicina](../abilita/medicina.md) +2.
+Gemma fusa: [Lampo](../abilita/lampo.md) +1, [Anormalità](../abilita/anormalita.md) +1.
 
 ## Dove si ottiene
 

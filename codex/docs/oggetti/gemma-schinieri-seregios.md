@@ -1,6 +1,6 @@
 # Gemma Schinieri Seregios
 
-Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Incessante](../abilita/incessante.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +2, [Anormalità](../abilita/anormalita.md) +1.
 
 ## Dove si ottiene
 

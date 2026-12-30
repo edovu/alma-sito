@@ -1,6 +1,6 @@
 # Gemma Spira Rajang
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Colpo disarmato](../abilita/colpo-disarmato.md) +2.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +2.
 
 ## Dove si ottiene
 

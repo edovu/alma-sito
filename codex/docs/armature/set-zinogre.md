@@ -75,10 +75,10 @@ Armatura di **rango B**, con i materiali del [Zinogre](../mostri/063-zinogre.md)
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Zinogre | 679 | 3-2-1 | [Ripresa](../abilita/ripresa.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
+| Elmo Zinogre | 679 | 3-2-1 | [Ripresa](../abilita/ripresa.md) 2<br>[Oscurità](../abilita/oscurita.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
 | Cotta Zinogre | 679 | 3-2-1 | [Anormalità](../abilita/anormalita.md) 3<br>[Pazienza](../abilita/pazienza.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
-| Bracciali Zinogre | 679 | 3-2 | [Furia](../abilita/furia.md) 3<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
-| Spira Zinogre | 679 | 3-2 | [Furia](../abilita/furia.md) 3<br>[Stamina su](../abilita/stamina-su.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
+| Bracciali Zinogre | 679 | 3-2 | [Furia](../abilita/furia.md) 1<br>[Colpo doppio](../abilita/colpo-doppio.md) 2 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
+| Spira Zinogre | 679 | 3-2 | [Furia](../abilita/furia.md) 2<br>[Stamina su](../abilita/stamina-su.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
 | Schinieri Zinogre | 679 | 3-2 | [Scherma](../abilita/scherma.md) 3<br>[Attacco paralisi](../abilita/attacco-paralisi.md) 1 | [Zinogre: Artiglio](../oggetti/zinogre-artiglio.md) ×450<br>[Zinogre: Pelo](../oggetti/zinogre-pelo.md) ×270<br>[Zinogre: Gemma](../oggetti/zinogre-gemma.md) ×60<br>[Minerale di dragonite](../oggetti/minerale-di-dragonite.md) ×180 | 222.910 |
 | **Totale** | **3.395** | **12** |  |  |  |
 
@@ -96,6 +96,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.9 | Passando da **T4** a **T5** un'abilità non perde più punti |
+| 0.14.9 | Per questo **60 pezzi** hanno un'abilità diversa anche nei gradi più bassi |
+| 0.14.9 | Le **gemme fuse** hanno le nuove abilità del loro pezzo |
 | 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
 | 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |

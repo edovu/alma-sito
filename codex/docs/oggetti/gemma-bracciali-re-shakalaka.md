@@ -1,6 +1,6 @@
 # Gemma Bracciali Re Shakalaka
 
-Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +2, [Spartito della stamina](../abilita/spartito-della-stamina.md) +1.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Spartito della stamina](../abilita/spartito-della-stamina.md) +1.
 
 ## Dove si ottiene
 

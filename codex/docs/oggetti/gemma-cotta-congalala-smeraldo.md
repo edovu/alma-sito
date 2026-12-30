@@ -1,6 +1,6 @@
 # Gemma Cotta Congalala smeraldo
 
-Gemma fusa: [Economo](../abilita/economo.md) +3, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
+Gemma fusa: [Economo](../abilita/economo.md) +3, [Lupo solitario](../abilita/lupo-solitario.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Elmo Mizutsune
 
-Gemma fusa: [Scherma](../abilita/scherma.md) +3, [Incoraggiare](../abilita/incoraggiare.md) +1.
+Gemma fusa: [Scherma](../abilita/scherma.md) +3, [Spirito di gruppo](../abilita/spirito-di-gruppo.md) +1.
 
 ## Dove si ottiene
 

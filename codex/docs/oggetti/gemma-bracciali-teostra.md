@@ -1,6 +1,6 @@
 # Gemma Bracciali Teostra
 
-Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Amicizia](../abilita/amicizia.md) +2.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +3, [Fratellanza](../abilita/fratellanza.md) +2.
 
 ## Dove si ottiene
 

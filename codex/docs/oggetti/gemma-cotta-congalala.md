@@ -1,6 +1,6 @@
 # Gemma Cotta Congalala
 
-Gemma fusa: [Recupero](../abilita/recupero.md) +3, [Re del Kickboxing](../abilita/re-del-kickboxing.md) +1.
+Gemma fusa: [Sopravvivenza](../abilita/sopravvivenza.md) +2, [Re del Kickboxing](../abilita/re-del-kickboxing.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Elmo Gravios
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Cartucciera](../abilita/cartucciera.md) +1.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Punto debole](../abilita/punto-debole.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Bracciali Deviljho
 
-Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +3, [Recupero](../abilita/recupero.md) +3.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +2, [Sopravvivenza](../abilita/sopravvivenza.md) +2.
 
 ## Dove si ottiene
 

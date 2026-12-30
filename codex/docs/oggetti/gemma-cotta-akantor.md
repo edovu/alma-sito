@@ -1,6 +1,6 @@
 # Gemma Cotta Akantor
 
-Gemma fusa: [Oscurità](../abilita/oscurita.md) +2, [Carica su](../abilita/carica-su.md) +1.
+Gemma fusa: [Punto debole](../abilita/punto-debole.md) +2, [Allenato](../abilita/allenato.md) +1.
 
 ## Dove si ottiene
 

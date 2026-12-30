@@ -1,6 +1,6 @@
 # Gemma Cotta Shen Gaoren
 
-Gemma fusa: [Specialista delle parti](../abilita/specialista-delle-parti.md) +2, [Cartucciera](../abilita/cartucciera.md) +1.
+Gemma fusa: [Ferite aperte](../abilita/ferite-aperte.md) +2, [Sovraccarico](../abilita/sovraccarico.md) +1.
 
 ## Dove si ottiene
 

@@ -32,55 +32,103 @@
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
 | [Set Giaprey](../armature/set-giaprey.md) | D | Guanti (1 → 3) |
+| [Set Blango](../armature/set-blango.md) | D | Stivali (2) |
 | [Set Velociprey](../armature/set-velociprey.md) | D | Cinta (1 → 3) |
 | [Set Remobra](../armature/set-remobra.md) | D | Elmo (1 → 3) |
+| [Set Fortuna](../armature/set-fortuna.md) | D | Elmo (2) |
 | [Set Hornetaur](../armature/set-hornetaur.md) | D | Guanti (1 → 2) |
 | [Set Cephalos](../armature/set-cephalos.md) | D | Elmo (1 → 3) |
+| [Set Velocidrome](../armature/set-velocidrome.md) | D | Stivali (1) |
 | [Set Bulldrome](../armature/set-bulldrome.md) | D | Cinta (1 → 2) |
 | [Set Cephadrome](../armature/set-cephadrome.md) | C | Torso (1 → 2) |
+| [Set Congalala](../armature/set-congalala.md) | C | Elmo (1) |
+| [Set Khezu](../armature/set-khezu.md) | C | Cinta (1) |
 | [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Stivali (1) |
 | [Set Kushala Daora](../armature/set-kushala-daora.md) | C | Stivali (1 → 3) |
+| [Set Blangonga](../armature/set-blangonga.md) | C | Torso (1 → 3) |
 | [Set Gobul](../armature/set-gobul.md) | C | Guanti (1 → 3) |
 | [Set Tigrex](../armature/set-tigrex.md) | C | Torso (1 → 3) |
 | [Set Malfestio](../armature/set-malfestio.md) | C | Guanti (1 → 3) |
 | [Set Lavasioth](../armature/set-lavasioth.md) | C | Elmo (1) |
 | [Set Rathalos](../armature/set-rathalos.md) | C | Elmo (1 → 3) |
+| [Set Kirin](../armature/set-kirin.md) | C | Cinta (3) |
+| [Set Gypceros porpora](../armature/set-gypceros-porpora.md) | B | Guanti (1 → 2) |
+| [Set Daimyo Hermitaur prugna](../armature/set-daimyo-hermitaur-prugna.md) | B | Guanti (1 → 2) |
 | [Set Agnaktor](../armature/set-agnaktor.md) | B | Cinta (1 → 3) |
 | [Set Teostra](../armature/set-teostra.md) | B | Stivali (1 → 2) |
+| [Set Gammoth](../armature/set-gammoth.md) | B | Elmo (1 → 2) |
+| [Set Glavenus](../armature/set-glavenus.md) | B | Elmo (1 → 2) |
 | [Set Diablos](../armature/set-diablos.md) | B | Torso (1 → 3) |
+| [Set Lagiacrus](../armature/set-lagiacrus.md) | B | Cinta (3) |
+| [Set Gravios](../armature/set-gravios.md) | B | Guanti (1 → 2) |
+| [Set Chameleos](../armature/set-chameleos.md) | B | Stivali (2) |
+| [Set Khezu rosso](../armature/set-khezu-rosso.md) | B | Elmo (2) |
 | [Set Najarala](../armature/set-najarala.md) | B | Cinta (1 → 3) |
+| [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Elmo (1) |
 | [Set Rathalos azzurro](../armature/set-rathalos-azzurro.md) | B | Guanti (1 → 3) |
 | [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Stivali (1 → 3) |
+| [Set Congalala smeraldo](../armature/set-congalala-smeraldo.md) | A | Torso (1) |
+| [Set Plesioth verde](../armature/set-plesioth-verde.md) | A | Guanti (2) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Elmo (2) |
+| [Set Gore Magala](../armature/set-gore-magala.md) | A | Stivali (3) |
+| [Set Seregios](../armature/set-seregios.md) | A | Elmo (1 → 2) |
+| [Set Rajang](../armature/set-rajang.md) | A | Cinta (2) |
 | [Set Valstrax](../armature/set-valstrax.md) | A | Elmo (2 → 3) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Stivali (2) |
+| [Set Uragaan](../armature/set-uragaan.md) | A | Elmo (3) |
+| [Set Deviljho](../armature/set-deviljho.md) | A | Stivali (3) |
 | [Set Amatsu](../armature/set-amatsu.md) | A | Torso (1 → 3) |
+| [Set Akantor](../armature/set-akantor.md) | A | Elmo (2) |
+| [Set Lunastra](../armature/set-lunastra.md) | A | Stivali (1) |
+| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Guanti (2) |
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Cinta (1 → 3) |
 | [Set Alatreon](../armature/set-alatreon.md) | S | Guanti (1 → 3) |
+| [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Guanti (1 → 3) |
 | [Set Fatalis](../armature/set-fatalis.md) | S | Elmo (2 → 3) |
+| [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Cinta (1 → 2) |
 
 ### Gemme
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
+| Gemma Schinieri Blango | 2 | 1 |  | 0 |
 | Gemma Spira Bulldrome | 2 | 1 |  | 0 |
 | Gemma Cotta Cephadrome | 2 | 1 |  | 0 |
+| Gemma Bracciali Gypceros porpora | 2 | 1 |  | 0 |
+| Gemma Bracciali Daimyo Hermitaur prugna | 2 | 1 |  | 0 |
+| Gemma Elmo Gammoth | 2 | 1 |  | 0 |
+| Gemma Elmo Glavenus | 2 | 1 |  | 0 |
+| Gemma Bracciali Gravios | 2 | 1 |  | 0 |
+| Gemma Bracciali Plesioth verde | 2 | 1 |  | 0 |
+| Gemma Elmo Seregios | 2 | 1 |  | 0 |
+| Gemma Schinieri Monoblos bianco | 2 | 1 |  | 0 |
+| Gemma Spira Fatalis bianco | 2 | 1 |  | 0 |
 | Gemma Bracciali Hornetaur | 2 | 1 |  | 0 |
+| Gemma Elmo Fortuna | 2 | 1 |  | 0 |
 | Gemma Bracciali Giaprey | 3 | 1 |  | 0 |
 | Gemma Spira Velociprey | 3 | 1 |  | 0 |
 | Gemma Elmo Cephalos | 3 | 1 |  | 0 |
 | Gemma Schinieri Kushala Daora | 3 | 1 |  | 0 |
+| Gemma Cotta Blangonga | 3 | 1 |  | 0 |
 | Gemma Bracciali Gobul | 3 | 1 |  | 0 |
 | Gemma Cotta Tigrex | 3 | 1 |  | 0 |
 | Gemma Bracciali Malfestio | 3 | 1 |  | 0 |
 | Gemma Elmo Rathalos | 3 | 1 |  | 0 |
+| Gemma Spira Kirin | 3 | 1 |  | 0 |
 | Gemma Spira Agnaktor | 3 | 1 |  | 0 |
 | Gemma Cotta Diablos | 3 | 1 |  | 0 |
+| Gemma Spira Lagiacrus | 3 | 1 |  | 0 |
 | Gemma Spira Najarala | 3 | 1 |  | 0 |
 | Gemma Bracciali Rathalos azzurro | 3 | 1 |  | 0 |
 | Gemma Schinieri Shogun Ceanataur terra | 3 | 1 |  | 0 |
+| Gemma Schinieri Gore Magala | 3 | 1 |  | 0 |
 | Gemma Elmo Valstrax | 3 | 1 |  | 0 |
+| Gemma Elmo Uragaan | 3 | 1 |  | 0 |
+| Gemma Schinieri Deviljho | 3 | 1 |  | 0 |
 | Gemma Cotta Amatsu | 3 | 1 |  | 0 |
 | Gemma Spira Rajang furioso | 3 | 1 |  | 0 |
 | Gemma Bracciali Alatreon | 3 | 1 |  | 0 |
+| Gemma Bracciali Shen Gaoren | 3 | 1 |  | 0 |
 | Gemma Elmo Fatalis | 3 | 1 |  | 0 |
 | Gemma Elmo Remobra | 3 | 1 |  | 0 |
 | Gemma Lupo solitario I | 1 | 60 | Gioiello suiko ×3<br>Iodrome: Pelle ×17 | 20.200 |

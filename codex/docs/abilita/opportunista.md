@@ -31,32 +31,28 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Bullfango](../armature/set-bullfango.md) | D | Guanti (1 → 3) |
 | [Set Vespoid](../armature/set-vespoid.md) | D | Cinta (1 → 3) |
 | [Set Giadrome](../armature/set-giadrome.md) | D | Elmo (1 → 2) |
 | [Set Ceanataur](../armature/set-ceanataur.md) | D | Elmo (1 → 3) |
 | [Set Cephalos](../armature/set-cephalos.md) | D | Stivali (1 → 3) |
 | [Set Velocidrome](../armature/set-velocidrome.md) | D | Stivali (1 → 2) |
 | [Set Iodrome](../armature/set-iodrome.md) | D | Torso (1 → 2) |
-| [Set Regina Vespoid](../armature/set-regina-vespoid.md) | C | Elmo (3) |
-| [Set Shogun Ceanataur](../armature/set-shogun-ceanataur.md) | C | Torso (1 → 2) |
-| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Torso (1 → 2), Cinta (2) |
-| [Set Blangonga](../armature/set-blangonga.md) | C | Elmo (1 → 2) |
+| [Set Tetsucabra](../armature/set-tetsucabra.md) | C | Torso (1 → 2) |
 | [Set Nerscylla](../armature/set-nerscylla.md) | C | Cinta (1 → 2) |
 | [Set Yian Garuga](../armature/set-yian-garuga.md) | C | Stivali (1 → 2) |
 | [Set Yian Kut-Ku blu](../armature/set-yian-kut-ku-blu.md) | C | Stivali (1 → 2) |
-| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Guanti (1 → 2) |
+| [Set Seltas Regina](../armature/set-seltas-regina.md) | C | Guanti (1) |
 | [Set Glavenus](../armature/set-glavenus.md) | B | Guanti (1 → 2) |
 | [Set Rathian rosa](../armature/set-rathian-rosa.md) | B | Guanti (3) |
 | [Set Shogun Ceanataur terra](../armature/set-shogun-ceanataur-terra.md) | B | Cinta (1 → 2) |
-| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Torso (1 → 3) |
+| [Set Blangonga rame](../armature/set-blangonga-rame.md) | A | Torso (1) |
 | [Set Gore Magala](../armature/set-gore-magala.md) | A | Torso (1 → 2) |
-| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Torso (1 → 3), Guanti (1 → 2) |
+| [Set Diablos nera](../armature/set-diablos-nera.md) | A | Torso (1 → 2), Guanti (1 → 2) |
 | [Set Rajang](../armature/set-rajang.md) | A | Torso (1) |
-| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Elmo (1 → 3) |
+| [Set Monoblos bianco](../armature/set-monoblos-bianco.md) | A | Elmo (1) |
 | [Set Deviljho](../armature/set-deviljho.md) | A | Stivali (1 → 3) |
-| [Set Akantor](../armature/set-akantor.md) | A | Elmo (1 → 3) |
-| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Stivali (1 → 2) |
+| [Set Akantor](../armature/set-akantor.md) | A | Elmo (1 → 2) |
+| [Set Shagaru Magala](../armature/set-shagaru-magala.md) | S | Stivali (1) |
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Guanti (1) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Elmo (1) |
 
@@ -64,19 +60,6 @@
 
 | Gemma | Punti | Livello richiesto | Materiali | Zenny |
 |---|---|---|---|---|
-| Gemma Elmo Giadrome | 2 | 1 |  | 0 |
-| Gemma Cotta Iodrome | 2 | 1 |  | 0 |
-| Gemma Schinieri Yian Garuga | 2 | 1 |  | 0 |
-| Gemma Schinieri Yian Kut-Ku blu | 2 | 1 |  | 0 |
-| Gemma Bracciali Glavenus | 2 | 1 |  | 0 |
-| Gemma Bracciali Bullfango | 3 | 1 |  | 0 |
-| Gemma Elmo Ceanataur | 3 | 1 |  | 0 |
-| Gemma Schinieri Cephalos | 3 | 1 |  | 0 |
-| Gemma Elmo Regina Vespoid | 3 | 1 |  | 0 |
-| Gemma Cotta Blangonga rame | 3 | 1 |  | 0 |
-| Gemma Cotta Diablos nera | 3 | 1 |  | 0 |
-| Gemma Elmo Monoblos bianco | 3 | 1 |  | 0 |
-| Gemma Elmo Akantor | 3 | 1 |  | 0 |
 | Gemma Opportunista I | 1 | 120 | Gioiello akito ×3<br>Rathalos: Scaglia ×28 | 55.900 |
 | Gemma Opportunista II | 2 | 250 | Gioiello scorrisangue ×8<br>Rathalos argentato: Corazza ×60<br>Kushala Daora ruggine: Piastra ×17 | 833.600 |
 | Gemma Opportunista III | 3 | 350 | Gioiello lapislazuli ×10<br>Rathalos argentato: Gemma ×242<br>Kushala Daora ruggine: Gemma ×95 | 3.500.000 |

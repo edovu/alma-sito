@@ -1,6 +1,6 @@
 # Gemma Schinieri Seltas Regina
 
-Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +2, [Kickboxer](../abilita/kickboxer.md) +2.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Furia](../abilita/furia.md) +1.
 
 ## Dove si ottiene
 

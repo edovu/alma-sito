@@ -1,6 +1,6 @@
 # Gemma Bracciali Shen Gaoren
 
-Gemma fusa: [Sovraccarico](../abilita/sovraccarico.md) +3, [Benedizione](../abilita/benedizione.md) +1.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +3, [Dea bendata](../abilita/dea-bendata.md) +1.
 
 ## Dove si ottiene
 

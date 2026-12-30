@@ -1,6 +1,6 @@
 # Gemma Elmo Akantor
 
-Gemma fusa: [Opportunista](../abilita/opportunista.md) +3, [Attacco perforante](../abilita/attacco-perforante.md) +2.
+Gemma fusa: [Furia](../abilita/furia.md) +2, [Lupo solitario](../abilita/lupo-solitario.md) +2.
 
 ## Dove si ottiene
 

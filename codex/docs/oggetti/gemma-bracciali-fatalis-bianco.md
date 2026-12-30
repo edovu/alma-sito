@@ -1,6 +1,6 @@
 # Gemma Bracciali Fatalis bianco
 
-Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +3, [Colpo fortunato](../abilita/colpo-fortunato.md) +1.
+Gemma fusa: [Colpo doppio](../abilita/colpo-doppio.md) +3, [Dea bendata](../abilita/dea-bendata.md) +1.
 
 ## Dove si ottiene
 

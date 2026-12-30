@@ -1,6 +1,6 @@
 # Gemma Cotta Ioprey
 
-Gemma fusa: [Medicina](../abilita/medicina.md) +3.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +3.
 
 ## Dove si ottiene
 

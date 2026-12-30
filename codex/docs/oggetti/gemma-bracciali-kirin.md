@@ -1,6 +1,6 @@
 # Gemma Bracciali Kirin
 
-Gemma fusa: [Attacco su](../abilita/attacco-su.md) +2, [Ricercatore](../abilita/ricercatore.md) +2.
+Gemma fusa: [Ricercatore](../abilita/ricercatore.md) +2, [Furia](../abilita/furia.md) +2.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Cotta Brachydios
 
-Gemma fusa: [Spaccamostri](../abilita/spaccamostri.md) +3, [Allenato](../abilita/allenato.md) +2.
+Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Ferite aperte](../abilita/ferite-aperte.md) +2.
 
 ## Dove si ottiene
 

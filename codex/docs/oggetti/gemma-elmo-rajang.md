@@ -1,6 +1,6 @@
 # Gemma Elmo Rajang
 
-Gemma fusa: [Recupero](../abilita/recupero.md) +3, [Spartito d'attacco](../abilita/spartito-d-attacco.md) +1.
+Gemma fusa: [Sopravvivenza](../abilita/sopravvivenza.md) +2, [Spartito d'attacco](../abilita/spartito-d-attacco.md) +1.
 
 ## Dove si ottiene
 

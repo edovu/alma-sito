@@ -72,11 +72,11 @@ Armatura di **rango C**, con i materiali del [Yian Kut-Ku](../mostri/022-yian-ku
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Yian Kut-Ku | 671 | 3-3 | [Lampo](../abilita/lampo.md) 2<br>[Peso piuma](../abilita/peso-piuma.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×450<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×270<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.370 |
-| Cotta Yian Kut-Ku | 671 | 3-2 | [Sovraccarico](../abilita/sovraccarico.md) 2<br>[Incessante](../abilita/incessante.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×450<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×270<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.370 |
-| Bracciali Yian Kut-Ku | 671 | 3 | [Stamina su](../abilita/stamina-su.md) 2<br>[Attacco su](../abilita/attacco-su.md) 3 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×450<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×270<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.370 |
-| Spira Yian Kut-Ku | 671 | 3 | [Bonus critico](../abilita/bonus-critico.md) 2<br>[Spartito d'affinità](../abilita/spartito-d-affinita.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×450<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×270<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.370 |
-| Schinieri Yian Kut-Ku | 671 | 3-2 | [Ricercatore](../abilita/ricercatore.md) 2<br>[Sovraccarico](../abilita/sovraccarico.md) 2 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×450<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×270<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.370 |
+| Elmo Yian Kut-Ku | 671 | 3-3 | [Lampo](../abilita/lampo.md) 1<br>[Peso piuma](../abilita/peso-piuma.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×450<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×270<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.370 |
+| Cotta Yian Kut-Ku | 671 | 3-2 | [Sovraccarico](../abilita/sovraccarico.md) 2<br>[Colpo doppio](../abilita/colpo-doppio.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×450<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×270<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.370 |
+| Bracciali Yian Kut-Ku | 671 | 3 | [Stamina su](../abilita/stamina-su.md) 2<br>[Furia](../abilita/furia.md) 3 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×450<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×270<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.370 |
+| Spira Yian Kut-Ku | 671 | 3 | [Lampo](../abilita/lampo.md) 1<br>[Spartito d'affinità](../abilita/spartito-d-affinita.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×450<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×270<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.370 |
+| Schinieri Yian Kut-Ku | 671 | 3-2 | [Ricercatore](../abilita/ricercatore.md) 2<br>[Sovraccarico](../abilita/sovraccarico.md) 1 | [Yian Kut-Ku: Scaglia](../oggetti/yian-kut-ku-scaglia.md) ×450<br>[Yian Kut-Ku: Becco](../oggetti/yian-kut-ku-becco.md) ×270<br>[Yian Kut-Ku: Gemma](../oggetti/yian-kut-ku-gemma.md) ×60<br>[Minerale di machalite](../oggetti/minerale-di-machalite.md) ×180 | 212.370 |
 | **Totale** | **3.355** | **8** |  |  |  |
 
 </div>
@@ -93,6 +93,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.9 | Passando da **T4** a **T5** un'abilità non perde più punti |
+| 0.14.9 | Per questo **60 pezzi** hanno un'abilità diversa anche nei gradi più bassi |
+| 0.14.9 | Le **gemme fuse** hanno le nuove abilità del loro pezzo |
 | 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
 | 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |

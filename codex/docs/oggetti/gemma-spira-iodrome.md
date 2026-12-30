@@ -1,6 +1,6 @@
 # Gemma Spira Iodrome
 
-Gemma fusa: [Vita su](../abilita/vita-su.md) +2, [Ricerca dello status](../abilita/ricerca-dello-status.md) +1.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Colpo doppio](../abilita/colpo-doppio.md) +1.
 
 ## Dove si ottiene
 

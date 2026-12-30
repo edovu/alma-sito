@@ -1,6 +1,6 @@
 # Gemma Bracciali Monoblos
 
-Gemma fusa: [Allenato](../abilita/allenato.md) +2, [Attacco su](../abilita/attacco-su.md) +2.
+Gemma fusa: [Cacciatore notturno](../abilita/cacciatore-notturno.md) +2, [Allenato](../abilita/allenato.md) +1.
 
 ## Dove si ottiene
 

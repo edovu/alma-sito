@@ -1,6 +1,6 @@
 # Gemma Bracciali Basarios
 
-Gemma fusa: [Guardia](../abilita/guardia.md) +3, [Fortezza](../abilita/fortezza.md) +1.
+Gemma fusa: [Roccaforte](../abilita/roccaforte.md) +3, [Fortezza](../abilita/fortezza.md) +1.
 
 ## Dove si ottiene
 

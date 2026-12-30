@@ -1,6 +1,6 @@
 # Gemma Spira Rathian rosa
 
-Gemma fusa: [Attacco perforante](../abilita/attacco-perforante.md) +3, [Difesa su](../abilita/difesa-su.md) +1.
+Gemma fusa: [Oscurità](../abilita/oscurita.md) +2, [Fortezza](../abilita/fortezza.md) +1.
 
 ## Dove si ottiene
 

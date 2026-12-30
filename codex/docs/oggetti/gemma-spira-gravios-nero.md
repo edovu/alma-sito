@@ -1,6 +1,6 @@
 # Gemma Spira Gravios nero
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Recupero](../abilita/recupero.md) +3.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Ripresa](../abilita/ripresa.md) +2.
 
 ## Dove si ottiene
 

@@ -76,10 +76,10 @@ Armatura di **rango A**, con i materiali del [Valstrax](../mostri/078-valstrax.m
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
 | Elmo Valstrax | 682 | 3-3-1 | [Lupo solitario](../abilita/lupo-solitario.md) 3<br>[Versatile](../abilita/versatile.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×450<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×270<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.800 |
-| Cotta Valstrax | 682 | 3-2 | [Furia](../abilita/furia.md) 3<br>[Occhio critico](../abilita/occhio-critico.md) 3 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×450<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×270<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.800 |
+| Cotta Valstrax | 682 | 3-2 | [Furia](../abilita/furia.md) 3<br>[Colpo doppio](../abilita/colpo-doppio.md) 3 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×450<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×270<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.800 |
 | Bracciali Valstrax | 682 | 3-3-1 | [Punto debole](../abilita/punto-debole.md) 3<br>[Compensazione](../abilita/compensazione.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×450<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×270<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.800 |
 | Spira Valstrax | 682 | 3-3 | [Allenato](../abilita/allenato.md) 2<br>[Pazienza](../abilita/pazienza.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×450<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×270<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.800 |
-| Schinieri Valstrax | 682 | 3-2 | [Lampo](../abilita/lampo.md) 2<br>[Indebolito](../abilita/indebolito.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×450<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×270<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.800 |
+| Schinieri Valstrax | 682 | 3-2 | [Lampo](../abilita/lampo.md) 2<br>[Oscurità](../abilita/oscurita.md) 1 | [Valstrax: Membrana](../oggetti/valstrax-membrana.md) ×450<br>[Valstrax: Scaglia](../oggetti/valstrax-scaglia.md) ×270<br>[Valstrax: Gemma](../oggetti/valstrax-gemma.md) ×60<br>[Minerale di carbalite](../oggetti/minerale-di-carbalite.md) ×180 | 226.800 |
 | **Totale** | **3.410** | **12** |  |  |  |
 
 </div>
@@ -96,6 +96,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.9 | Passando da **T4** a **T5** un'abilità non perde più punti |
+| 0.14.9 | Per questo **60 pezzi** hanno un'abilità diversa anche nei gradi più bassi |
+| 0.14.9 | Le **gemme fuse** hanno le nuove abilità del loro pezzo |
 | 0.14.1 (parte 3) | Al massimo **3 voci** per pezzo, essenza compresa: con l'essenza un pezzo ha al massimo **2 abilità** (anime e malus compresi). Dove ce n'erano 4 è stata tolta la più debole, in cambio di **uno slot in più** (o uno più alto) |
 | 0.14.1 (parte 3) | **T4 e T5**: le abilità secondarie non sono più quasi tutte da 2 punti. Circa un terzo resta da 2, un terzo scende a **1 punto** (così conviene mischiare i set) e un terzo sale a **3 punti** con **uno slot in meno** |
 | 0.14 | Le **T5** non cambiano più abilità rispetto alla loro T4: tengono quelle della T4 con un punto in più (o la combinata che le contiene). Nuove gemme fuse per le combinazioni nuove, le vecchie restano |

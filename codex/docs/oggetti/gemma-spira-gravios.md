@@ -1,6 +1,6 @@
 # Gemma Spira Gravios
 
-Gemma fusa: [Instancabile](../abilita/instancabile.md) +3, [Guardia](../abilita/guardia.md) +2.
+Gemma fusa: [Instancabile](../abilita/instancabile.md) +3, [Roccaforte](../abilita/roccaforte.md) +2.
 
 ## Dove si ottiene
 

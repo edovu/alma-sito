@@ -1,6 +1,6 @@
 # Gemma Bracciali Diablos
 
-Gemma fusa: [Bonus critico](../abilita/bonus-critico.md) +3, [Concentrazione](../abilita/concentrazione.md) +1.
+Gemma fusa: [Lampo](../abilita/lampo.md) +1, [Allenato](../abilita/allenato.md) +1.
 
 ## Dove si ottiene
 

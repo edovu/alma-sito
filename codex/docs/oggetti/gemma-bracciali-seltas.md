@@ -1,6 +1,6 @@
 # Gemma Bracciali Seltas
 
-Gemma fusa: [Incessante](../abilita/incessante.md) +3, [Benedizione](../abilita/benedizione.md) +1.
+Gemma fusa: [Furia](../abilita/furia.md) +3, [Dea bendata](../abilita/dea-bendata.md) +1.
 
 ## Dove si ottiene
 

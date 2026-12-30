@@ -1,6 +1,6 @@
 # Gemma Spira Rathalos azzurro
 
-Gemma fusa: [Incessante](../abilita/incessante.md) +3, [Lampo](../abilita/lampo.md) +2.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Giocoliere](../abilita/giocoliere.md) +2.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Elmo Yian Kut-Ku
 
-Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Peso piuma](../abilita/peso-piuma.md) +1.
+Gemma fusa: [Lampo](../abilita/lampo.md) +1, [Peso piuma](../abilita/peso-piuma.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Cotta Conga
 
-Gemma fusa: [Vita su](../abilita/vita-su.md) +3.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +3.
 
 ## Dove si ottiene
 

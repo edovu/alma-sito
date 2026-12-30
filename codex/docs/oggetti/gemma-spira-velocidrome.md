@@ -1,6 +1,6 @@
 # Gemma Spira Velocidrome
 
-Gemma fusa: [Attacco su](../abilita/attacco-su.md) +3.
+Gemma fusa: [Furia](../abilita/furia.md) +1.
 
 ## Dove si ottiene
 

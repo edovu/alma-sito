@@ -1,6 +1,6 @@
 # Gemma Cotta Ludroth Reale
 
-Gemma fusa: [Medicina](../abilita/medicina.md) +3, [Incessante](../abilita/incessante.md) +1.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Furia](../abilita/furia.md) +2.
 
 ## Dove si ottiene
 

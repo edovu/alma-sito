@@ -1,6 +1,6 @@
 # Gemma Bracciali Remobra
 
-Gemma fusa: [Pazienza](../abilita/pazienza.md) +1, [Guardia](../abilita/guardia.md) +1.
+Gemma fusa: [Roccaforte](../abilita/roccaforte.md) +2, [Pazienza](../abilita/pazienza.md) +1.
 
 ## Dove si ottiene
 

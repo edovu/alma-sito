@@ -1,6 +1,6 @@
 # Gemma Schinieri Rathian
 
-Gemma fusa: [Occhio critico](../abilita/occhio-critico.md) +3, [Adrenalina](../abilita/adrenalina.md) +1.
+Gemma fusa: [Lampo](../abilita/lampo.md) +2, [Ferro e Piuma](../abilita/ferro-e-piuma.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Schinieri Brachydios
 
-Gemma fusa: [Furia](../abilita/furia.md) +3, [Bonus critico](../abilita/bonus-critico.md) +3.
+Gemma fusa: [Furia](../abilita/furia.md) +3, [Lampo](../abilita/lampo.md) +2.
 
 ## Dove si ottiene
 

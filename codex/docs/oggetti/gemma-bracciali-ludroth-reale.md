@@ -1,6 +1,6 @@
 # Gemma Bracciali Ludroth Reale
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Evasione potente](../abilita/evasione-potente.md) +2.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Punto debole](../abilita/punto-debole.md) +2.
 
 ## Dove si ottiene
 

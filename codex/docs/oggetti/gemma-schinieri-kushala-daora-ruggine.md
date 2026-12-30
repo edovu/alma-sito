@@ -1,6 +1,6 @@
 # Gemma Schinieri Kushala Daora ruggine
 
-Gemma fusa: [Guardia](../abilita/guardia.md) +3, [Schivata critica](../abilita/schivata-critica.md) +1.
+Gemma fusa: [Roccaforte](../abilita/roccaforte.md) +3, [Evasione assoluta](../abilita/evasione-assoluta.md) +2.
 
 ## Dove si ottiene
 

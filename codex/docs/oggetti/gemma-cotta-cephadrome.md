@@ -1,6 +1,6 @@
 # Gemma Cotta Cephadrome
 
-Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +2, [Guardia](../abilita/guardia.md) +1.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +2, [Ripresa](../abilita/ripresa.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Spira Bullfango
 
-Gemma fusa: [Fortezza](../abilita/fortezza.md) +3, [Oscurità](../abilita/oscurita.md) +1.
+Gemma fusa: [Fortezza](../abilita/fortezza.md) +2, [Oscurità](../abilita/oscurita.md) +1.
 
 ## Dove si ottiene
 

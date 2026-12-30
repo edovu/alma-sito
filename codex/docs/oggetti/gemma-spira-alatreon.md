@@ -1,6 +1,6 @@
 # Gemma Spira Alatreon
 
-Gemma fusa: [Anormalità](../abilita/anormalita.md) +3, [Giocoliere](../abilita/giocoliere.md) +1.
+Gemma fusa: [Anormalità](../abilita/anormalita.md) +2, [Giocoliere](../abilita/giocoliere.md) +1.
 
 ## Dove si ottiene
 

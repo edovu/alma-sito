@@ -1,6 +1,6 @@
 # Gemma Elmo Fortuna
 
-Gemma fusa: [Benedizione](../abilita/benedizione.md) +1.
+Gemma fusa: [Lupo solitario](../abilita/lupo-solitario.md) +2, [Dea bendata](../abilita/dea-bendata.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Spira Amatsu
 
-Gemma fusa: [Attacco su](../abilita/attacco-su.md) +3, [Conversione critica](../abilita/conversione-critica.md) +1.
+Gemma fusa: [Conversione critica](../abilita/conversione-critica.md) +1, [Furia](../abilita/furia.md) +1.
 
 ## Dove si ottiene
 

@@ -1,6 +1,6 @@
 # Gemma Bracciali Tigrex
 
-Gemma fusa: [Schivata critica](../abilita/schivata-critica.md) +2, [Pazienza](../abilita/pazienza.md) +1.
+Gemma fusa: [Evasione assoluta](../abilita/evasione-assoluta.md) +2, [Pazienza](../abilita/pazienza.md) +1.
 
 ## Dove si ottiene
 
