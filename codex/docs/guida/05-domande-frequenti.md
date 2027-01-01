@@ -63,7 +63,7 @@ Le risposte brevi alle domande più comuni. Ogni risposta rimanda alla pagina co
     Posta una missione con un ticket mostri del suo grado (per esempio il Ticket mostri 41-60 per i mostri dal 41 al 60), da `/missione` o dal bottone **Posta una missione** della Bacheca, se la Gilda ha già raggiunto quel mostro. Vedi [Le missioni](01-come-si-gioca.md#le-missioni).
 
 ??? question "Come guadagno zenny?"
-    Cacciando: ogni mostro ucciso dà zenny, di più nei cicli alti. Con un ticket mostri puoi postare una **Taglia**, che dà **×3** gli zenny di un'uccisione a chi colpisce il mostro (vedi [Cacciatona e Taglia](01-come-si-gioca.md#cacciatona-e-taglia)). Anche i [Box di gilda](../spedizioni/index.md#box-di-gilda) a volte ne contengono.
+    Cacciando: ogni mostro ucciso dà zenny, di più nei cicli alti. Con un ticket mostri puoi postare una **Taglia** (3 ticket), che dà **×5** gli zenny di un'uccisione a chi colpisce il mostro, o una **Cacciatona** (10 ticket), che dà **×2** e tanti materiali (vedi [Cacciatona e Taglia](01-come-si-gioca.md#cacciatona-e-taglia)). Anche i [Box di gilda](../spedizioni/index.md#box-di-gilda) a volte ne contengono.
 
 ??? question "Ho creato un pezzo due volte per sbaglio: posso recuperare qualcosa?"
     Sì: al 🛒 **Market** premi ♻️ **Ricicla**, scegli l'arma o l'armatura e ti torna il **75%** dei materiali e degli zenny che è costata, compresi i gradi da cui l'hai migliorata. Il pezzo che indossi non si ricicla, le altre copie sì. Vedi [Mercato](../mercato/index.md#riciclare-armi-e-armature).

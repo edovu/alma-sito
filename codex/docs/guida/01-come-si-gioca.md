@@ -112,15 +112,15 @@ Dal bottone 🎟️ **Posta una missione** della Bacheca: scegli il ticket, poi 
 
 ### Cacciatona e Taglia
 
-Ci sono altri due tipi di missione, con le stesse regole (durata, attesa, ciclo). Si scelgono dal pannello **Posta una missione**, dopo il mostro, o con l'opzione **tipo** di `/missione`.
+Ci sono altri due tipi di missione, con le stesse regole (durata, ciclo) e **la stessa attesa**: una missione ogni 10 minuti, di qualsiasi tipo. In tutti e due il mostro ha **+35% di vita**; difesa e attacco restano i suoi. Si scelgono dal pannello **Posta una missione**, dopo il mostro, o con l'opzione **tipo** di `/missione`.
 
 | Tipo | Costo | Cosa dà |
 |---|---|---|
 | 🎟️ **Missione** | 1 ticket | materiali ×1,5 |
-| 🏹 **Cacciatona** | **10 ticket** uguali | materiali **×2,5** e **+25 punti** alla probabilità di ogni materiale che a quel ciclo può già uscire (un – della tabella resta –) |
-| 💰 **Taglia** | 1 ticket | **zenny ×3** di un'uccisione, solo a chi ha colpito il mostro; nessun materiale e niente **Raccogli!** |
+| 🏹 **Cacciatona** | **10 ticket** uguali | materiali **×2,5** e **+25 punti** alla probabilità di ogni materiale che a quel ciclo può già uscire (un – della tabella resta –); **zenny ×2** di un'uccisione a chi ha colpito il mostro |
+| 💰 **Taglia** | **3 ticket** uguali | **zenny ×5** di un'uccisione, solo a chi ha colpito il mostro; nessun materiale, niente esperienza e niente **Raccogli!** |
 
-Nella Taglia valgono la testa rotta, [Avidità](../abilita/avidita.md) e la Taverna, come nella caccia. Chi la posta senza colpire il mostro non prende nulla.
+Sugli zenny valgono la testa rotta, [Avidità](../abilita/avidita.md) e la Taverna, come nella caccia. Chi posta una Taglia senza colpire il mostro non prende nulla; chi posta una Cacciatona senza colpirlo riceve solo i materiali.
 
 I ticket mostri si ottengono uccidendo i mostri della caccia (10%), aprendo i [Box di gilda](../spedizioni/index.md#box-di-gilda), che danno 2 ticket del loro grado (il leggendario 3), o al [Market](../mercato/index.md#ticket-mostri). I **vecchi ticket di un solo mostro** servono ancora per una missione su quel mostro, ma non si trovano più: al 🛒 Market il bottone 🔄 **Converti ticket** li cambia gratis, uno per uno, nel ticket del loro grado (Teostra, il mostro 55, diventa un Ticket mostri 41-60). Nello stesso pannello **Posta una missione** c'è il bottone 🎁 **Apri box** (col numero di box che hai), dove scegli il box, vedi cosa contiene e la probabilità di un talismano, e lo apri.
 

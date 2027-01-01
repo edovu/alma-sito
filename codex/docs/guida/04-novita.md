@@ -6,8 +6,10 @@ Le note delle ultime versioni del bot, dalla più recente.
 
 ### Missioni
 
-- **Cacciatona**: costa **10 ticket** uguali, materiali **x2,5** e **+25%** alla probabilità di ogni drop
-- **Taglia**: costa **1 ticket**, **zenny x3** a chi colpisce il mostro, nessun materiale
+- **Cacciatona**: costa **10 ticket** uguali, materiali **x2,5**, **+25%** alla probabilità di ogni drop e **zenny x2** a chi colpisce il mostro
+- **Taglia**: costa **3 ticket** uguali, **zenny x5** a chi colpisce il mostro, niente materiali né esperienza
+- In entrambe il mostro ha **+35% di vita**, le altre statistiche non cambiano
+- L'attesa è la stessa di **Posta una missione**: una ogni 10 minuti, di qualsiasi tipo
 - Si scelgono da **Posta una missione** o con `/missione`, opzione **tipo**
 
 ### Esperienza e zenny
