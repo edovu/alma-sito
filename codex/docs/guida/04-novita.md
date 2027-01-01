@@ -15,6 +15,7 @@ Le note delle ultime versioni del bot, dalla più recente.
 ### Esperienza e zenny
 
 - **Esperienza**: un po' meno nei cicli centrali (fino a **-10%**), di più negli ultimi: **+5%** alla fine del ciclo 7, **+20%** dell'8, **+40%** del 9, **+60%** del 10
+- **Primi livelli**: fino al **25** le uccisioni danno molta più esperienza (prima **31** punti quasi sempre). Un nuovo giocatore ci arriva in circa **50** mostri invece di 600
 - L'esperienza richiesta per salire di livello non cambia
 - **Zenny** di ogni mostro **+25%**
 - I **Box di gilda** hanno il **25%** di contenere anche zenny: più è alto il tuo livello, più sono
