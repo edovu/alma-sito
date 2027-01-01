@@ -40,6 +40,8 @@ Il tuo **Palico** va in spedizione a raccogliere materiali mentre tu cacci. Ogni
 
 Si aprono con `/apri box` o con il bottone 🎁 **Box di gilda** della Bacheca. Ogni box dà **2 ticket mostri** del suo gruppo (il leggendario **3**), **2 oggetti comuni e 1 non comune** a caso tra quelli delle spedizioni dove si trova (solo dei luoghi che hai già sbloccato con il tuo livello), e a volte un [talismano casuale](../talismani/index.md#dai-box-di-gilda). Dal **livello 200** ogni box ha anche il **10%** di un [Ticket dungeon](../oggetti/ticket-dungeon.md) (vedi [Dungeon](../guida/07-dungeon.md)). I box non si vendono.
 
+Ogni box ha anche il **25%** di contenere **zenny**: da **1 a 3 volte** quelli di un'uccisione del mostro più forte del suo grado, al ciclo adatto al livello di chi lo apre. Più sali di livello, più zenny trovi.
+
 Anche chi colpisce un mostro della caccia che viene ucciso (non dalle missioni) può trovare un box, in base al **proprio livello**: si tira per ogni box che il tuo Palico può già trovare, uno per uno. Il più alto sbloccato esce all'**1%**, quello prima al **2%**, gli altri al **3%**.
 
 | Dal livello | Box possibili dalla caccia |

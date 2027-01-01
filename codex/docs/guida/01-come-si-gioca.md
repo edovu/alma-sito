@@ -36,7 +36,7 @@ Le risposte del bot sono visibili **solo a te** e si cancellano da sole: dopo **
 - Ogni attacco costa **1 stamina**, più 1 al primo attacco dopo aver cambiato arma. La stamina massima è **3 al livello 1**, **+1 ai livelli 31, 61 e 91** (quindi 6 dal livello 91), più l'abilità [Stamina su](../abilita/stamina-su.md). La vita dei mostri è stata ricalcolata per la nuova stamina.
 - La vita è **100 + 20 per livello** (più [Vita su](../abilita/vita-su.md)).
 - Dopo ogni tuo attacco il mostro **contrattacca**: il danno è il suo attacco meno la tua difesa (la somma dei pezzi d'armatura). Se all'inizio del tuo attacco il mostro è in KO, paralizzato o addormentato, non contrattacca. A 0 vita sei fuori fino al prossimo mostro.
-- Vita e stamina tornano piene a ogni nuovo mostro. Durante la caccia puoi **recuperare al massimo 3 stamina** in tutto (Ripresa, nota gialla del Corno, Rifornimento).
+- Vita e stamina tornano piene a ogni nuovo mostro. Durante la caccia puoi **recuperare al massimo 3 stamina** in tutto (Ripresa, nota gialla del Corno, Rifornimento). Gli attacchi gratis di [Instancabile](../abilita/instancabile.md) sono al massimo **3 per mostro** e non contano in questo limite.
 
 ### Tempo e fuga
 
@@ -86,7 +86,7 @@ I buff dello stesso tipo non si sommano (conta il più forte); riusarne uno ne r
 
 Con un **ticket mostri** posti una **missione**: compare il **Bersaglio missione**, un mostro a tua scelta del suo grado, **accanto alla caccia normale**, e chiunque può attaccarlo con le solite regole. I ticket sono cinque: **Ticket mostri 1-20**, **21-40**, **41-60**, **61-80** e **81-100**.
 
-Dal bottone 🎟️ **Posta una missione** della Bacheca: scegli il ticket, poi il mostro (compaiono solo quelli già raggiunti dalla Gilda, con scritto *fino al ciclo N*), poi **Posta** per il ciclo più alto o **Scegli ciclo**. Con il comando: `/missione` con le opzioni **ticket**, **mostro** (il numero del mostro) e **ciclo**.
+Dal bottone 🎟️ **Posta una missione** della Bacheca: scegli il ticket, poi il mostro (compaiono solo quelli già raggiunti dalla Gilda, con scritto *fino al ciclo N*), poi **Posta** per il ciclo più alto o **Scegli ciclo**. Con il comando: `/missione` con le opzioni **ticket**, **mostro** (il numero del mostro), **ciclo** e **tipo**.
 
 - Scappa dopo **15 minuti** e dà **solo materiali, ×1,5** (niente esperienza né zenny). Il materiale comune esce come nella caccia; non comuni e rari hanno probabilità proprie (oltre il 100% il materiale è sicuro e il resto è la probabilità di 2 pezzi in più; le quantità non cambiano):
 
@@ -104,11 +104,23 @@ Dal bottone 🎟️ **Posta una missione** della Bacheca: scegli il ticket, poi 
     | 10 | 200% | 200% | 75% |
 
 - **Chi posta la missione** riceve i materiali anche se non riesce ad attaccare.
-- Dopo la sconfitta, per **60 secondi** il bottone 🧺 **Raccogli!** dà una volta i materiali (×2) anche a chi non ha combattuto, come la Ricerca.
+- Dopo la sconfitta, per **60 secondi** il bottone 🧺 **Raccogli!** dà una volta gli stessi materiali anche a chi non ha combattuto, come la Ricerca.
 - Non sposta mai la caccia della Gilda.
 - Quando viene sconfitto o scappa, dopo **5 minuti** i suoi messaggi spariscono dal canale (il mostro, la sconfitta o fuga, i materiali, la chiamata a raccolta), così non coprono la caccia della Gilda.
 - Il ciclo si sceglie da 1 fino al record della Gilda per quel mostro: su un mostro mai raggiunto non si posta una missione. Per esempio, con il record al mostro 10 del ciclo 2, il mostro 10 si sceglie fino al ciclo 2 e il mostro 11 solo al ciclo 1.
 - Una missione alla volta; ogni giocatore può postarne **una ogni 10 minuti**.
+
+### Cacciatona e Taglia
+
+Ci sono altri due tipi di missione, con le stesse regole (durata, attesa, ciclo). Si scelgono dal pannello **Posta una missione**, dopo il mostro, o con l'opzione **tipo** di `/missione`.
+
+| Tipo | Costo | Cosa dà |
+|---|---|---|
+| 🎟️ **Missione** | 1 ticket | materiali ×1,5 |
+| 🏹 **Cacciatona** | **10 ticket** uguali | materiali **×2,5** e **+25 punti** alla probabilità di ogni materiale che a quel ciclo può già uscire (un – della tabella resta –) |
+| 💰 **Taglia** | 1 ticket | **zenny ×3** di un'uccisione, solo a chi ha colpito il mostro; nessun materiale e niente **Raccogli!** |
+
+Nella Taglia valgono la testa rotta, [Avidità](../abilita/avidita.md) e la Taverna, come nella caccia. Chi la posta senza colpire il mostro non prende nulla.
 
 I ticket mostri si ottengono uccidendo i mostri della caccia (10%), aprendo i [Box di gilda](../spedizioni/index.md#box-di-gilda), che danno 2 ticket del loro grado (il leggendario 3), o al [Market](../mercato/index.md#ticket-mostri). I **vecchi ticket di un solo mostro** servono ancora per una missione su quel mostro, ma non si trovano più: al 🛒 Market il bottone 🔄 **Converti ticket** li cambia gratis, uno per uno, nel ticket del loro grado (Teostra, il mostro 55, diventa un Ticket mostri 41-60). Nello stesso pannello **Posta una missione** c'è il bottone 🎁 **Apri box** (col numero di box che hai), dove scegli il box, vedi cosa contiene e la probabilità di un talismano, e lo apri.
 

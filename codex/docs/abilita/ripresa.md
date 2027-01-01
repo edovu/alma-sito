@@ -19,8 +19,8 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | 5% di probabilità di recuperare 1 punto di stamina a ogni colpo (massimo 6) |
-| 2 | 10% di probabilità di recuperare 1 punto di stamina a ogni colpo (massimo 6) |
+| 1 | 8% di probabilità di recuperare 1 punto di stamina a ogni attacco (al massimo 3 recuperi per mostro, in comune con Rifornimento e nota gialla) |
+| 2 | 15% di probabilità di recuperare 1 punto di stamina a ogni attacco (al massimo 3 recuperi per mostro, in comune con Rifornimento e nota gialla) |
 
 ## Dove si trova
 
@@ -85,6 +85,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.10 | **Ripresa**: **8% / 15%** (prima 5% / 10%), anche sopra 6 di stamina |
 | 0.14.1 (parte 4) | Su ogni mostro puoi recuperare al massimo **3 stamina** in tutto, sommando **Ripresa**, la **nota gialla** del Corno e **Rifornimento**. A ogni nuovo mostro si riparte da zero |
 | 0.11.2 | **Ripresa**: 5 / 10% di riavere 1 stamina a ogni attacco, max 20 stamina (prima 10 / 15%) |
 | 0.10.9 | I set con un'essenza hanno abilità che vanno d'accordo con l'essenza. **Teostra** ha **Tutto per tutto**, **Stamina su** e **Ripresa**, **Tigrex** ha **Guardia** e **Zinogre** ha **Incessante** |

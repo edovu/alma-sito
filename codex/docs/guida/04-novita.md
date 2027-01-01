@@ -2,6 +2,34 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.14.10
+
+### Missioni
+
+- **Cacciatona**: costa **10 ticket** uguali, materiali **x2,5** e **+25%** alla probabilità di ogni drop
+- **Taglia**: costa **1 ticket**, **zenny x3** a chi colpisce il mostro, nessun materiale
+- Si scelgono da **Posta una missione** o con `/missione`, opzione **tipo**
+
+### Esperienza e zenny
+
+- **Esperienza**: un po' meno nei cicli centrali (fino a **-10%**), di più negli ultimi: **+5%** alla fine del ciclo 7, **+20%** dell'8, **+40%** del 9, **+60%** del 10
+- L'esperienza richiesta per salire di livello non cambia
+- **Zenny** di ogni mostro **+25%**
+- I **Box di gilda** hanno il **25%** di contenere anche zenny: più è alto il tuo livello, più sono
+
+### Premio del livello 500
+
+- Al livello 500 l'esperienza continua a contare: ogni **20.021.101** punti ricevi **3 Box di gilda leggendari**, **5.000.000 zenny** e un **amuleto leggendario**
+- Il **Profilo** mostra a che punto sei
+
+### Abilità
+
+- **Instancabile**: al massimo **3** attacchi gratis per mostro
+- **Ripresa**: **8% / 15%** (prima 5% / 10%), anche sopra 6 di stamina
+- **Nota gialla** del Corno: anche sopra 6 di stamina
+- Il limite di **3 stamina recuperate** per mostro resta in comune
+- Gli **amuleti casuali** possono avere anche le abilità nuove della 0.14.8 (le combinate solo sui **Leggendari**, quelle di una sola arma mai)
+
 ## Versione 0.14.9
 
 ### Armature

@@ -51,12 +51,13 @@ Nel [Calderone](../villaggio/calderone.md) del villaggio:
 
 ### Abilità che possono uscire
 
-Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità ha un peso in base alla fascia della sua gemma: **base 3, media 2, alta 1** (un'abilità di fascia base esce tre volte più spesso di una di fascia alta). Le essenze e le abilità che esistono solo come gemma (per esempio Maestria, Bombarolo e quelle nuove dei set a tema) non escono mai; le abilità combinate (che hanno una gemma) solo sui talismani Leggendari.
+Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità ha un peso in base alla fascia della sua gemma: **base 3, media 2, alta 1** (un'abilità di fascia base esce tre volte più spesso di una di fascia alta). Le essenze e le abilità che esistono solo come gemma (per esempio Maestria, Bombarolo e quelle dei set a tema) e le abilità di una sola classe d'arma non escono mai; le abilità combinate (che hanno una gemma) solo sui talismani Leggendari.
 
 | Abilità | Fascia | Livello max |
 |---|---|---|
 | [Adrenalina](../abilita/adrenalina.md) | media | 3 |
 | [Amicizia](../abilita/amicizia.md) | base | 3 |
+| [Apertura](../abilita/apertura.md) | media | 3 |
 | [Artiglieria](../abilita/artiglieria.md) | base | 3 |
 | [Attacco forte](../abilita/attacco-forte.md) | alta | 3 |
 | [Attacco perforante](../abilita/attacco-perforante.md) | media | 3 |
@@ -69,6 +70,7 @@ Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità
 | [Colpo disarmato](../abilita/colpo-disarmato.md) | base | 3 |
 | [Colpo doppio](../abilita/colpo-doppio.md) | alta | 3 |
 | [Colpo fortunato](../abilita/colpo-fortunato.md) | alta | 1 |
+| [Colpo grezzo](../abilita/colpo-grezzo.md) | media | 3 |
 | [Compensazione](../abilita/compensazione.md) | alta | 1 |
 | [Concentrazione](../abilita/concentrazione.md) | media | 2 |
 | [Conversione critica](../abilita/conversione-critica.md) | media | 1 |
@@ -76,6 +78,7 @@ Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità
 | [Evasione](../abilita/evasione.md) | base | 3 |
 | [Evasione potente](../abilita/evasione-potente.md) | base | 2 |
 | [Giocoliere](../abilita/giocoliere.md) | media | 2 |
+| [Gran finale](../abilita/gran-finale.md) | media | 3 |
 | [Guardia](../abilita/guardia.md) | base | 3 |
 | [Incessante](../abilita/incessante.md) | media | 3 |
 | [Incoraggiare](../abilita/incoraggiare.md) | base | 2 |
@@ -93,12 +96,18 @@ Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità
 | [Recupero](../abilita/recupero.md) | base | 3 |
 | [Ricerca dello status](../abilita/ricerca-dello-status.md) | base | 1 |
 | [Ripresa](../abilita/ripresa.md) | base | 2 |
+| [Sangue freddo](../abilita/sangue-freddo.md) | media | 3 |
 | [Scherma](../abilita/scherma.md) | media | 3 |
 | [Schivata critica](../abilita/schivata-critica.md) | base | 3 |
+| [Senza pietà](../abilita/senza-pieta.md) | media | 3 |
+| [Sfondamento](../abilita/sfondamento.md) | media | 3 |
 | [Stamina su](../abilita/stamina-su.md) | alta | 3 |
 | [Status up](../abilita/status-up.md) | base | 3 |
 | [Tenacia](../abilita/tenacia.md) | media | 1 |
 | [Tutto per tutto](../abilita/tutto-per-tutto.md) | alta | 3 |
+| [Ultima danza](../abilita/ultima-danza.md) | media | 3 |
+| [Vendetta](../abilita/vendetta.md) | media | 3 |
+| [Veterano](../abilita/veterano.md) | media | 2 |
 | [Vita su](../abilita/vita-su.md) | base | 3 |
 
 <!-- Pagina generata dal database del bot: i dati si correggono nel database, i testi chiedendo a Claude. -->

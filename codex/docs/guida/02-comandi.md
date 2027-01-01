@@ -28,7 +28,7 @@ Gli argomenti tra `[parentesi quadre]` sono facoltativi.
 
 | Comando | A cosa serve |
 |---|---|
-| `/missione ticket [mostro] [ciclo]` | Anche dal bottone 🎟️ **Posta una missione** della Bacheca. Usa un ticket mostri per postare una missione su un mostro del suo grado (**mostro** = il numero del mostro), accanto alla caccia normale (vedi [Le missioni](01-come-si-gioca.md#le-missioni)). |
+| `/missione ticket [mostro] [ciclo] [tipo]` | Anche dal bottone 🎟️ **Posta una missione** della Bacheca. Usa un ticket mostri per postare una missione su un mostro del suo grado (**mostro** = il numero del mostro), accanto alla caccia normale. Con **tipo** scegli tra Missione, Cacciatona e Taglia (vedi [Le missioni](01-come-si-gioca.md#le-missioni)). |
 | `/avvisa azione [mostro]` | Ricevi un ping quando compare il mostro che scegli. Azioni: `Aggiungi`, `Rimuovi`, `Lista`. |
 | `/dummy` | Il **Manichino**: allenamento con lo stesso calcolo dei danni della caccia, ma senza esperienza, zenny, materiali né statistiche. Puoi impostare difesa, vita, minuti alla fuga e stati (Paralisi, Sonno, Fiala Fatica, KO, Buff del Corno). Mostra ultimo colpo, numero di colpi, danno totale e medio. |
 | `/dungeon apri ciclo` | Propone un [dungeon](07-dungeon.md): scegli il ciclo e si apre la lista d'attesa (un [Ticket dungeon](../oggetti/ticket-dungeon.md) a testa, fino a 8). Si usa solo nel canale dei dungeon, dove c'è anche il bottone **Dungeon** della bacheca. |

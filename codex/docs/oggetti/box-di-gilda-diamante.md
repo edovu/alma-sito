@@ -29,6 +29,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.10 | I **Box di gilda** hanno il **25%** di contenere anche zenny: più è alto il tuo livello, più sono |
 | 0.11.4 | **Box di gilda**: nuovo tasto **Apri tutti** quando ne hai più di uno dello stesso tipo |
 | 0.11 | Nuovi bottoni **Box di gilda**, **Set** e **Codice build** (il codice **FG1** della Forgia) |
 | 0.10.11 | I mostri della caccia danno i **Box di gilda** che il tuo Palico può trovare: il più alto **1%**, il precedente 2%, gli altri 3% |

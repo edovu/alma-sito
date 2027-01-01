@@ -19,11 +19,11 @@
 
 | Livello | Effetto |
 |---|---|
-| 1 | 3% di probabilità di non consumare stamina durante un attacco |
-| 2 | 5% di probabilità di non consumare stamina durante un attacco |
-| 3 | 8% di probabilità di non consumare stamina durante un attacco |
-| 4 | 10% di probabilità di non consumare stamina durante un attacco |
-| 5 | 15% di probabilità di non consumare stamina durante un attacco |
+| 1 | 3% di probabilità di non consumare stamina durante un attacco (al massimo 3 volte per mostro) |
+| 2 | 5% di probabilità di non consumare stamina durante un attacco (al massimo 3 volte per mostro) |
+| 3 | 8% di probabilità di non consumare stamina durante un attacco (al massimo 3 volte per mostro) |
+| 4 | 10% di probabilità di non consumare stamina durante un attacco (al massimo 3 volte per mostro) |
+| 5 | 15% di probabilità di non consumare stamina durante un attacco (al massimo 3 volte per mostro) |
 
 ## Dove si trova
 
@@ -101,6 +101,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.10 | **Instancabile**: al massimo **3** attacchi gratis per mostro |
 | 0.14.4 | Un attacco gratis di **Instancabile** non dà punti, un attacco con il cambio d'arma ne dà 2 |
 | 0.14.4 | Spegne le **schivate** (Evasione, Evasione assoluta, Evasione potente, Schivata critica, Arco, Iai) e il **recupero di stamina** (Ripresa, Rifornimento, nota gialla del Corno). **Instancabile** resta attivo |
 | 0.14.1 (parte 4) | Gli attacchi gratis di **Instancabile** non contano nel limite |

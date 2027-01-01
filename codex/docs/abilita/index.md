@@ -77,7 +77,7 @@ Ci sono **169 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tal
 | [Incessante](incessante.md) | Condizionale | ciclo di 3 colpi che riparte sempre: danni +5/10/15% dal 1° al 3° colpo, uguale a ogni livello; affinità fissa +10/15/20 su ogni attacco | max 3 (5 con [Essenza dello Zinogre](essenza-dello-zinogre.md)) | [Gemma Incessante](../oggetti/gemma-incessante-i.md) |
 | [Incoraggiare](incoraggiare.md) | Arma | danni ×1,25/1,5 sul colpo del Corno che attiva una melodia | max 2; solo Corno da caccia | [Gemma Incoraggiare](../oggetti/gemma-incoraggiare-i.md) |
 | [Indebolito](indebolito.md) | Condizionale | danni ×1,1/1,15 se il mostro ha un debuff della difesa (Fatica o Ryuki), anche quando il colpo passa la difesa (Lancia, armi Tuono / Antico) | max 2 | [Gemma Indebolito](../oggetti/gemma-indebolito-i.md) |
-| [Instancabile](instancabile.md) | Statistica | 3/5/8/10/15% di probabilità di non consumare stamina durante un attacco | max 5 | [Gemma Instancabile](../oggetti/gemma-instancabile-i.md) |
+| [Instancabile](instancabile.md) | Statistica | 3/5/8/10/15% di probabilità di non consumare stamina durante un attacco (al massimo 3 volte per mostro) | max 5 | [Gemma Instancabile](../oggetti/gemma-instancabile-i.md) |
 | [Kickboxer](kickboxer.md) | Combinata | dà livelli di Attacco su, Colpo disarmato, Incessante | max 2; solo disarmato | [Gemma Kickboxer](../oggetti/gemma-kickboxer-i.md) |
 | [Lama assetata](lama-assetata.md) | Arma | Spada lunga: danni +1/2/3% per ogni sanguinamento sul mostro, al massimo 5 | max 3; solo Spada lunga | [Gemma Lama assetata](../oggetti/gemma-lama-assetata-i.md) |
 | [Lampo](lampo.md) | Combinata | dà livelli di Bonus critico, Occhio critico | max 2 | [Gemma Lampo](../oggetti/gemma-lampo-i.md) |
@@ -109,7 +109,7 @@ Ci sono **169 abilità**. Si ottengono con i pezzi di armatura, le gemme e i tal
 | [Ricerca dello status](ricerca-dello-status.md) | Status | danni ×1,15 se il mostro ha già uno status che anche la tua arma equipaggiata può applicare | max 1 | [Gemma Ricerca dello status](../oggetti/gemma-ricerca-dello-status-i.md) |
 | [Ricercatore](ricercatore.md) | Raccolta | la Ricerca dà +5/10/20% di esperienza e materiali, se il mostro è almeno 100 livelli sopra di te | max 3 | [Gemma Ricercatore](../oggetti/gemma-ricercatore-i.md) |
 | [Rifornimento](rifornimento.md) | Statistica | dopo una schivata (Evasione o Arco) recuperi 1 stamina (al massimo 3 recuperi per mostro, insieme a Ripresa e nota gialla) | max 1 | [Gemma Rifornimento](../oggetti/gemma-rifornimento-i.md) |
-| [Ripresa](ripresa.md) | Statistica | 5/10% di probabilità di recuperare 1 punto di stamina a ogni colpo (massimo 6) | max 2 | [Gemma Ripresa](../oggetti/gemma-ripresa-i.md) |
+| [Ripresa](ripresa.md) | Statistica | 8/15% di probabilità di recuperare 1 punto di stamina a ogni attacco (al massimo 3 recuperi per mostro, in comune con Rifornimento e nota gialla) | max 2 | [Gemma Ripresa](../oggetti/gemma-ripresa-i.md) |
 | [Ritmo](ritmo.md) | Arma | Arco: dopo un critico, il colpo successivo fa +3/5/8% | max 3; solo Arco | [Gemma Ritmo](../oggetti/gemma-ritmo-i.md) |
 | [Rivalsa](rivalsa.md) | Arma | Lancia: dopo un colpo subito, l'attacco successivo fa +5/8/12% | max 3; solo Lancia | [Gemma Rivalsa](../oggetti/gemma-rivalsa-i.md) |
 | [Roccaforte](roccaforte.md) | Combinata | dà livelli di Guardia, Baluardo | max 2 | [Gemma Roccaforte](../oggetti/gemma-roccaforte-i.md) |
@@ -195,6 +195,9 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.10 | **Nota gialla** del Corno: anche sopra 6 di stamina |
+| 0.14.10 | Il limite di **3 stamina recuperate** per mostro resta in comune |
+| 0.14.10 | Gli **amuleti casuali** possono avere anche le abilità nuove della 0.14.8 (le combinate solo sui **Leggendari**, quelle di una sola arma mai) |
 | 0.14.1 | Il tetto torna a **16 abilità** attive insieme (erano 14); le essenze restano **5** |
 | 0.14 (parte 3) | Ogni abilità nuova ha la sua gemma |
 | 0.14 (parte 3) | Tetto: **14 abilità** e **5 essenze** (erano 16 e 4). Oltre il tetto restano accese in quest'ordine: malus, offensive, difensive, utilità (prima le combinate) |

@@ -573,6 +573,7 @@ Ogni attacco costa 1 stamina; il primo attacco con un'arma diversa dalla precede
     - se sei molto **sotto** il mostro, prendi al massimo l'esperienza di un mostro adatto al tuo livello.
     - È solo il livello per l'esperienza: vita, attacco, difesa, esperienza e zenny dei mostri non dipendono da questo.
 - **Limite dell'uccisione:** ogni uccisione e ogni Ricerca danno **al massimo il 120%** dell'esperienza che serve per il livello successivo, e fanno salire **al massimo di 1 livello**.
+- **Premio del livello 500:** al livello massimo l'esperienza continua a contare. Ogni **20.021.101 punti** (il 10% di quella che serve per il 500) ricevi **3 [Box di gilda leggendari](../oggetti/box-di-gilda-leggendario.md)**, **5.000.000 zenny** e un [amuleto leggendario](../talismani/index.md#talismani-casuali), poi si ricomincia. Il profilo mostra a che punto sei. Chi era già al 500 quando è arrivato il premio parte da zero.
 - Quale livello serve per ogni mostro e ciclo: vedi [Livelli per ciclo](livelli-per-ciclo.md).
 - Il bottone **Ricerca**, al posto dell'attacco, dà l'esperienza dell'uccisione più quella di 2 colpi di stamina (con lo stesso limite).
 - [Saggezza](../abilita/saggezza.md) aumenta l'esperienza guadagnata. I livelli sono tarati sulla **squadra**: il **250** arriva poco prima del **ciclo 5** e il **500** alla fine del **ciclo 10**; ogni livello costa sempre un po' più del precedente (vedi la tabella sopra).
