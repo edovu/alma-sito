@@ -45,7 +45,7 @@
       
     
     
-      <link rel="stylesheet" href="../stile.css?v=27260bba">
+      <link rel="stylesheet" href="../stile.css?v=09860c43">
     
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -1484,12 +1484,13 @@
 </ul>
 <h3 id="abilita-che-possono-uscire">Abilità che possono uscire<a class="headerlink" href="#abilita-che-possono-uscire" title="Permanent link">&para;</a></h3>
 <p>Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità ha un peso in base alla fascia della sua gemma: <strong>base 3, media 2, alta 1</strong> (un'abilità di fascia base esce tre volte più spesso di una di fascia alta). Le essenze e le abilità che esistono solo come gemma (per esempio Maestria, Bombarolo e quelle dei set a tema) e le abilità di una sola classe d'arma non escono mai; le abilità combinate (che hanno una gemma) solo sui talismani Leggendari.</p>
+<p>Comune: solo fascia base. Raro: base e media. Epico: base, media e alta. Leggendario: tutte.</p>
 <table>
 <thead>
 <tr>
 <th>Abilità</th>
 <th>Fascia</th>
-<th>Livello max</th>
+<th>Punti max su un talismano</th>
 </tr>
 </thead>
 <tbody>
@@ -1499,8 +1500,18 @@
 <td>3</td>
 </tr>
 <tr>
+<td><a href="../abilita/allenato/">Allenato</a></td>
+<td>combinata (solo Leggendari)</td>
+<td>2</td>
+</tr>
+<tr>
 <td><a href="../abilita/amicizia/">Amicizia</a></td>
 <td>base</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="../abilita/anormalita/">Anormalità</a></td>
+<td>combinata (solo Leggendari)</td>
 <td>3</td>
 </tr>
 <tr>
@@ -1526,7 +1537,7 @@
 <tr>
 <td><a href="../abilita/attacco-su/">Attacco su</a></td>
 <td>alta</td>
-<td>5</td>
+<td>3</td>
 </tr>
 <tr>
 <td><a href="../abilita/balistica/">Balistica</a></td>
@@ -1575,7 +1586,7 @@
 </tr>
 <tr>
 <td><a href="../abilita/compensazione/">Compensazione</a></td>
-<td>alta</td>
+<td>media</td>
 <td>1</td>
 </tr>
 <tr>
@@ -1591,11 +1602,21 @@
 <tr>
 <td><a href="../abilita/difesa-su/">Difesa su</a></td>
 <td>base</td>
-<td>5</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="../abilita/dominio/">Dominio</a></td>
+<td>combinata (solo Leggendari)</td>
+<td>2</td>
 </tr>
 <tr>
 <td><a href="../abilita/evasione/">Evasione</a></td>
 <td>base</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="../abilita/evasione-assoluta/">Evasione assoluta</a></td>
+<td>combinata (solo Leggendari)</td>
 <td>3</td>
 </tr>
 <tr>
@@ -1604,9 +1625,34 @@
 <td>2</td>
 </tr>
 <tr>
+<td><a href="../abilita/ferro-e-piuma/">Ferro e Piuma</a></td>
+<td>combinata (solo Leggendari)</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="../abilita/fomentare/">Fomentare</a></td>
+<td>combinata (solo Leggendari)</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="../abilita/fortezza/">Fortezza</a></td>
+<td>combinata (solo Leggendari)</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="../abilita/fratellanza/">Fratellanza</a></td>
+<td>combinata (solo Leggendari)</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="../abilita/furia/">Furia</a></td>
+<td>combinata (solo Leggendari)</td>
+<td>3</td>
+</tr>
+<tr>
 <td><a href="../abilita/giocoliere/">Giocoliere</a></td>
 <td>media</td>
-<td>2</td>
+<td>1</td>
 </tr>
 <tr>
 <td><a href="../abilita/gran-finale/">Gran finale</a></td>
@@ -1636,7 +1682,17 @@
 <tr>
 <td><a href="../abilita/instancabile/">Instancabile</a></td>
 <td>base</td>
-<td>5</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="../abilita/kickboxer/">Kickboxer</a></td>
+<td>combinata (solo Leggendari)</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="../abilita/lampo/">Lampo</a></td>
+<td>combinata (solo Leggendari)</td>
+<td>2</td>
 </tr>
 <tr>
 <td><a href="../abilita/lupo-solitario/">Lupo solitario</a></td>
@@ -1661,12 +1717,22 @@
 <tr>
 <td><a href="../abilita/occhio-critico/">Occhio critico</a></td>
 <td>alta</td>
-<td>5</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="../abilita/opera/">Opera</a></td>
+<td>combinata (solo Leggendari)</td>
+<td>3</td>
 </tr>
 <tr>
 <td><a href="../abilita/opportunista/">Opportunista</a></td>
 <td>media</td>
-<td>5</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="../abilita/oscurita/">Oscurità</a></td>
+<td>combinata (solo Leggendari)</td>
+<td>2</td>
 </tr>
 <tr>
 <td><a href="../abilita/pazienza/">Pazienza</a></td>
@@ -1682,6 +1748,11 @@
 <td><a href="../abilita/punto-debole/">Punto debole</a></td>
 <td>alta</td>
 <td>3</td>
+</tr>
+<tr>
+<td><a href="../abilita/re-del-kickboxing/">Re del Kickboxing</a></td>
+<td>combinata (solo Leggendari)</td>
+<td>1</td>
 </tr>
 <tr>
 <td><a href="../abilita/recupero/">Recupero</a></td>
@@ -1721,6 +1792,11 @@
 <tr>
 <td><a href="../abilita/sfondamento/">Sfondamento</a></td>
 <td>media</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="../abilita/sovraccarico/">Sovraccarico</a></td>
+<td>combinata (solo Leggendari)</td>
 <td>3</td>
 </tr>
 <tr>
@@ -1868,7 +1944,7 @@
     
       <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
-        <script src="../js/selettore.js?v=27260bba"></script>
+        <script src="../js/selettore.js?v=09860c43"></script>
       
     
   </body>

@@ -45,7 +45,7 @@
       
     
     
-      <link rel="stylesheet" href="../../stile.css?v=27260bba">
+      <link rel="stylesheet" href="../../stile.css?v=09860c43">
     
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -1090,6 +1090,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#armi-raviente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Armi Raviente
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1474,6 +1485,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#armi-raviente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Armi Raviente
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1544,39 +1566,158 @@
 <h2 id="quando-arriva">Quando arriva<a class="headerlink" href="#quando-arriva" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Ogni giorno alle <strong>14</strong>, alle <strong>18</strong> e alle <strong>22</strong>.</li>
-<li>Ha <strong>20.000.000</strong> di vita e resta <strong>un'ora</strong>: se non viene sconfitto in tempo, se ne va.</li>
-<li>Si combatte come una caccia normale, con la stamina e l'equipaggiamento di sempre. Il messaggio del Raviente mostra la vita che gli resta e quanta ne ha persa.</li>
-<li>Veleno, bombe, esplosione e danno minimo si calcolano come su un mostro normale di ciclo 10, non sui 20 milioni di vita.</li>
+<li>La sua vita è <strong>infinita</strong>: non si può sconfiggere. Resta <strong>un'ora</strong>, poi viene <strong>respinto</strong>.</li>
+<li>Si combatte come una caccia normale, con la stamina e l'equipaggiamento di sempre. Il messaggio del Raviente mostra il <strong>danno subito</strong>, lo step raggiunto e il prossimo.</li>
+<li>Veleno, bombe, esplosione e danno minimo si calcolano come su un mostro normale di ciclo 10.</li>
 <li>Ogni giocatore può lanciare <strong>una sola bomba</strong>, di qualunque tipo.</li>
 <li><strong>Veleno</strong> e <strong>sanguinamento</strong> gli fanno solo <strong>1/10</strong> del danno normale.</li>
-<li>Se Alma si riavvia mentre il Raviente è in campo, torna con la vita e i cacciatori che aveva.</li>
+<li>La sua vita resta sempre al massimo, quindi <a href="../../abilita/opportunista/">Opportunista</a> contro di lui non si attiva mai.</li>
+<li>Se Alma si riavvia mentre il Raviente è in campo, torna con il danno subito e i cacciatori che aveva.</li>
 </ul>
 <h2 id="ricompense">Ricompense<a class="headerlink" href="#ricompense" title="Permanent link">&para;</a></h2>
-<p>Chi l'ha colpito almeno una volta riceve, alla fine:</p>
+<p>I premi dipendono dal danno di <strong>tutti i cacciatori insieme</strong>: a ogni <strong>step</strong> raggiunto crescono. Alla fine dell'ora chi ha colpito il Raviente almeno una volta riceve, in tutto:</p>
 <table>
 <thead>
 <tr>
-<th>Materiale</th>
-<th>Se viene sconfitto</th>
+<th>Step</th>
+<th>Danno di tutti</th>
+<th><a href="../../oggetti/raviente-scaglia/">Scaglie</a></th>
+<th><a href="../../oggetti/raviente-spina/">Spine</a></th>
+<th><a href="../../oggetti/raviente-gemma/">Gemme</a></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><a href="../../oggetti/raviente-scaglia/">Raviente: Scaglia</a></td>
+<td>1</td>
+<td>1.000</td>
+<td>3</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2.500</td>
+<td>6</td>
+<td>4</td>
+<td>2</td>
+</tr>
+<tr>
+<td>3</td>
+<td>5.000</td>
+<td>9</td>
+<td>6</td>
+<td>3</td>
+</tr>
+<tr>
+<td>4</td>
+<td>10.000</td>
+<td>12</td>
+<td>8</td>
+<td>4</td>
+</tr>
+<tr>
+<td>5</td>
+<td>25.000</td>
+<td>15</td>
+<td>10</td>
+<td>5</td>
+</tr>
+<tr>
+<td>6</td>
+<td>50.000</td>
+<td>18</td>
+<td>12</td>
+<td>6</td>
+</tr>
+<tr>
+<td>7</td>
+<td>100.000</td>
+<td>21</td>
+<td>14</td>
+<td>7</td>
+</tr>
+<tr>
+<td>8</td>
+<td>250.000</td>
+<td>24</td>
+<td>16</td>
+<td>8</td>
+</tr>
+<tr>
+<td>9</td>
+<td>500.000</td>
+<td>27</td>
+<td>18</td>
+<td>9</td>
+</tr>
+<tr>
+<td>10</td>
+<td>1.000.000</td>
+<td>30</td>
+<td>20</td>
+<td>10</td>
+</tr>
+<tr>
+<td>11</td>
+<td>2.500.000</td>
+<td>42</td>
+<td>28</td>
+<td>14</td>
+</tr>
+<tr>
+<td>12</td>
+<td>5.000.000</td>
+<td>60</td>
+<td>40</td>
+<td>20</td>
+</tr>
+<tr>
+<td>13</td>
+<td>10.000.000</td>
+<td>90</td>
+<td>60</td>
+<td>30</td>
+</tr>
+<tr>
+<td>14</td>
+<td>12.500.000</td>
+<td>105</td>
+<td>70</td>
+<td>35</td>
+</tr>
+<tr>
+<td>15</td>
+<td>15.000.000</td>
+<td>120</td>
+<td>80</td>
+<td>40</td>
+</tr>
+<tr>
+<td>16</td>
+<td>17.500.000</td>
+<td>135</td>
+<td>90</td>
+<td>45</td>
+</tr>
+<tr>
+<td>17</td>
+<td>20.000.000</td>
 <td>150</td>
-</tr>
-<tr>
-<td><a href="../../oggetti/raviente-spina/">Raviente: Spina</a></td>
 <td>100</td>
+<td>50</td>
 </tr>
 <tr>
-<td><a href="../../oggetti/raviente-gemma/">Raviente: Gemma</a></td>
-<td>50</td>
+<td>poi</td>
+<td>ogni 2.500.000 in più</td>
+<td>+15</td>
+<td>+10</td>
+<td>+5</td>
 </tr>
 </tbody>
 </table>
 <ul>
-<li>Se se ne va prima di essere sconfitto, le quantità sono in proporzione alla <strong>vita che ha perso</strong> (metà vita persa, metà materiali).</li>
+<li>Gli step non finiscono mai: più danni, più materiali.</li>
+<li>Contano solo gli step raggiunti: il danno tra uno step e l'altro non aggiunge niente.</li>
 <li>Ognuno riceve poi un caso tra <strong>-10%</strong> e <strong>+10%</strong>.</li>
 <li>Niente altera la ricompensa: abilità, Palico ed edifici del villaggio non la aumentano.</li>
 </ul>
@@ -1585,9 +1726,105 @@
 <ul>
 <li>esiste solo al <strong>T5</strong> e i pezzi <strong>non si sciolgono</strong>;</li>
 <li>ogni pezzo costa <strong>1222 Scaglie</strong>, <strong>1222 Spine</strong> e <strong>666 Gemme</strong> e ha <strong>3 slot di livello 3</strong>;</li>
-<li>ogni pezzo ha <strong>una</strong> delle 5 abilità del set, a +1: Elmo <a href="../../abilita/evasione-assoluta/">Evasione assoluta</a>, Cotta <a href="../../abilita/pacifico/">Pacifico</a>, Bracciali <a href="../../abilita/instancabile/">Instancabile</a>, Spira <a href="../../abilita/maledizione/">Maledizione</a>, Schinieri <a href="../../abilita/maestria/">Maestria</a>;</li>
+<li>ogni pezzo ha <strong>una</strong> abilità, al livello massimo: Elmo <a href="../../abilita/fortezza/">Fortezza 3</a>, Cotta <a href="../../abilita/pacifico/">Pacifico 3</a>, Bracciali <a href="../../abilita/instancabile/">Instancabile 5</a>, Spira <a href="../../abilita/maledizione/">Maledizione 1</a>, Schinieri <a href="../../abilita/maestria/">Maestria 3</a>;</li>
 <li>con <strong>tutti e 5 i pezzi</strong> si attiva l'<a href="../../abilita/essenza-del-raviente/"><abbr title="abilità di set: si attiva indossando 2, 3 o 5 pezzi dello stesso set">Essenza</abbr> del Raviente</a>: danno base <strong>+250 ogni 100 livelli</strong>, critico +0,2, <strong>3 essenze attive in più</strong> e <strong>3 abilità attive in meno</strong>. Spegne le schivate (anche quelle dell'Arco) e il recupero di stamina; <a href="../../abilita/instancabile/">Instancabile</a> resta attivo. Non ha gemme.</li>
 </ul>
+<h2 id="armi-raviente">Armi Raviente<a class="headerlink" href="#armi-raviente" title="Permanent link">&para;</a></h2>
+<p>Una per ogni classe d'arma, le più forti del gioco a potenziamento completo. Si creano dal Fabbro (in fondo alla lista della classe) con <strong>90 Scaglie</strong>, <strong>60 Spine</strong> e <strong>30 Gemme</strong>, quindi già dopo i primi raid.</p>
+<ul>
+<li><strong>Solo forza bruta</strong>: un attacco enorme, ma niente affinità, critico o difesa ignorata.</li>
+<li>Si potenziano <strong>100 volte</strong> dal Fabbro: <em>Migliora › Arma Raviente</em>. Fino al 50 l'attacco sale piano e l'arma è più debole di quelle dei rami migliori al grado VIII, poi cresce molto più in fretta.</li>
+<li>Uno <strong>slot arma</strong> al 25, al 50 e al 75.</li>
+<li>Al 100 si risveglia la <strong>Furia del Raviente</strong>: +2% di danno per ogni attacco già fatto sullo stesso mostro, fino a +10%.</li>
+<li>Non si riciclano al Market, e in Guild War non contano.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Potenziamento</th>
+<th>Attacco</th>
+<th>Slot arma</th>
+<th>Scaglie</th>
+<th>Spine</th>
+<th>Gemme</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>×2,07</td>
+<td>0</td>
+<td>9</td>
+<td>6</td>
+<td>3</td>
+</tr>
+<tr>
+<td>10</td>
+<td>×2,7</td>
+<td>0</td>
+<td>99</td>
+<td>66</td>
+<td>33</td>
+</tr>
+<tr>
+<td>25</td>
+<td>×3,75</td>
+<td>1</td>
+<td>281</td>
+<td>188</td>
+<td>94</td>
+</tr>
+<tr>
+<td>40</td>
+<td>×4,8</td>
+<td>1</td>
+<td>504</td>
+<td>336</td>
+<td>168</td>
+</tr>
+<tr>
+<td>50</td>
+<td>×5,5</td>
+<td>2</td>
+<td>675</td>
+<td>450</td>
+<td>225</td>
+</tr>
+<tr>
+<td>60</td>
+<td>×7,4</td>
+<td>2</td>
+<td>864</td>
+<td>576</td>
+<td>288</td>
+</tr>
+<tr>
+<td>75</td>
+<td>×10,25</td>
+<td>3</td>
+<td>1.181</td>
+<td>788</td>
+<td>394</td>
+</tr>
+<tr>
+<td>90</td>
+<td>×13,1</td>
+<td>3</td>
+<td>1.539</td>
+<td>1.026</td>
+<td>513</td>
+</tr>
+<tr>
+<td>100</td>
+<td>×15</td>
+<td>3</td>
+<td>1.800</td>
+<td>1.200</td>
+<td>600</td>
+</tr>
+</tbody>
+</table>
+<p>Le quantità sono quelle di quel singolo potenziamento. Dal primo al centesimo servono in tutto <strong>75.897 Scaglie</strong>, <strong>50.605 Spine</strong> e <strong>25.301 Gemme</strong>.</p>
 
 
 
@@ -1690,7 +1927,7 @@
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
-        <script src="../../js/selettore.js?v=27260bba"></script>
+        <script src="../../js/selettore.js?v=09860c43"></script>
       
     
   </body>
