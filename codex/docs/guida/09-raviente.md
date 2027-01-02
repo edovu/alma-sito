@@ -48,7 +48,7 @@ I premi dipendono dal danno di **tutti i cacciatori insieme**: a ogni **step** r
 Con i materiali si crea il [Set Raviente](../armature/set-raviente.md), dal Fabbro (gruppo *Raviente*):
 
 - esiste solo al **T5** e i pezzi **non si sciolgono**;
-- ogni pezzo costa **1222 Scaglie**, **1222 Spine** e **666 Gemme** e ha **3 slot di livello 3**;
+- ogni pezzo costa **1528 Scaglie**, **1528 Spine** e **833 Gemme** e ha **3 slot di livello 3**;
 - ogni pezzo ha **una** abilità, al livello massimo: Elmo [Fortezza 3](../abilita/fortezza.md), Cotta [Pacifico 3](../abilita/pacifico.md), Bracciali [Instancabile 5](../abilita/instancabile.md), Spira [Maledizione 1](../abilita/maledizione.md), Schinieri [Maestria 3](../abilita/maestria.md);
 - con **tutti e 5 i pezzi** si attiva l'[Essenza del Raviente](../abilita/essenza-del-raviente.md): danno base **+250 ogni 100 livelli**, critico +0,2, **3 essenze attive in più** e **3 abilità attive in meno**. Spegne le schivate (anche quelle dell'Arco) e il recupero di stamina; [Instancabile](../abilita/instancabile.md) resta attivo. Non ha gemme.
 

@@ -10,6 +10,7 @@ Le note delle ultime versioni del bot, dalla più recente.
 - Premi a **step** col danno di tutti insieme: da 1.000 a 15 milioni, poi uno ogni **2,5 milioni** senza fine
 - Scaglie, Spine e Gemme a chi l'ha colpito: **30**, **20** e **10** a 1 milione, **150**, **100** e **50** a 20 milioni, poi **+15**, **+10** e **+5** a ogni step
 - **Set Raviente**: abilità al **livello massimo**, anche sui pezzi già creati: **Pacifico 3**, **Instancabile 5**, **Maestria 3**
+- **Set Raviente**: ogni pezzo costa il **25%** di materiali in più: **1.528** Scaglie, **1.528** Spine e **833** Gemme (prima 1.222, 1.222 e 666)
 - **Elmo Raviente**: **Fortezza 3** al posto di Evasione assoluta, che l'Essenza spegneva
 
 ### Armi Raviente

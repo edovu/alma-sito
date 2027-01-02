@@ -8,7 +8,7 @@ Materiale del [Raviente](../guida/09-raviente.md).
 
 ## A cosa serve
 
-- **Armature:** [Set Raviente](../armature/set-raviente.md) (T5 ×1.222 a pezzo)
+- **Armature:** [Set Raviente](../armature/set-raviente.md) (T5 ×1.528 a pezzo)
 
 ## Mercato
 
