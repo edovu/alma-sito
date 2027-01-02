@@ -2,6 +2,37 @@
 
 Le note delle ultime versioni del bot, dalla più recente.
 
+## Versione 0.14.11
+
+### Raviente
+
+- **Vita infinita**: il messaggio mostra il **danno subito**. Dopo un'ora il Raviente viene **respinto**
+- Premi a **step** col danno di tutti insieme: da 1.000 a 15 milioni, poi uno ogni **2,5 milioni** senza fine
+- Scaglie, Spine e Gemme a chi l'ha colpito: **30**, **20** e **10** a 1 milione, **150**, **100** e **50** a 20 milioni, poi **+15**, **+10** e **+5** a ogni step
+- **Set Raviente**: abilità al **livello massimo**, anche sui pezzi già creati: **Pacifico 3**, **Instancabile 5**, **Maestria 3**
+- **Elmo Raviente**: **Fortezza 3** al posto di Evasione assoluta, che l'Essenza spegneva
+
+### Armi Raviente
+
+- **Armi Raviente**, una per classe, dal **Fabbro**: **90** Scaglie, **60** Spine e **30** Gemme
+- **Armi Raviente**: **100 potenziamenti** da Migliora › **Arma Raviente**: attacco da **x2** a **x5,5** al 50, poi fino a **x15**. Solo attacco: niente affinità, critico o difesa ignorata
+- **Armi Raviente**: uno **slot arma** al **25**, al **50** e al **75**. Al **100** la **Furia del Raviente**: **+2%** di danno per ogni attacco già fatto sul mostro, fino a **+10%**
+- Il costo dei potenziamenti sale sempre di più: il primo **9** Scaglie, **6** Spine e **3** Gemme, l'ultimo **1.800**, **1.200** e **600**
+
+### Missioni
+
+- **Cacciatona**: costa **5 ticket** uguali invece di 10
+
+### Correzioni
+
+- **Cacciatona** e **Taglia**: la vita massima nel messaggio ora comprende il **35%** in più. La vita vera era già giusta
+- I messaggi non vanno più in **corsivo** quando il nome di un giocatore o di un Palico contiene simboli come `_` o `*`
+
+### Forgia
+
+- Talismani casuali: **Compensazione** anche sui **Rari**, **Giocoliere** al massimo a **1 punto**, abilità in ordine alfabetico
+- **Armi Raviente** con i potenziamenti da 0 a 100
+
 ## Versione 0.14.10
 
 ### Missioni

@@ -91,6 +91,10 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.11 | **Armi Raviente**, una per classe, dal **Fabbro**: **90** Scaglie, **60** Spine e **30** Gemme |
+| 0.14.11 | **Armi Raviente**: **100 potenziamenti** da Migliora › **Arma Raviente**: attacco da **x2** a **x5,5** al 50, poi fino a **x15**. Solo attacco: niente affinità, critico o difesa ignorata |
+| 0.14.11 | **Armi Raviente**: uno **slot arma** al **25**, al **50** e al **75**. Al **100** la **Furia del Raviente**: **+2%** di danno per ogni attacco già fatto sul mostro, fino a **+10%** |
+| 0.14.11 | Il costo dei potenziamenti sale sempre di più: il primo **9** Scaglie, **6** Spine e **3** Gemme, l'ultimo **1.800**, **1.200** e **600** |
 | 0.14.1 (parte 4) | **Tuono, Marea, Gelo e Drago**: attacco **+0,13** a ogni grado (dal grado I ×2,09 al VIII ×5,08; prima ×1,96 → ×4,95) |
 | 0.14.1 (parte 4) | **Status**: lo stesso attacco di Tuono, Marea, Gelo e Drago (prima il 10% in meno) |
 | 0.14.1 (parte 4) | **Fiamma**: affinità **−20%** a tutti i gradi |

@@ -29,7 +29,7 @@
 
 | Armatura | Rango | Pezzi (punti dal T1 al T5) |
 |---|---|---|
-| [Set Raviente](../armature/set-raviente.md) | S | Stivali (1) |
+| [Set Raviente](../armature/set-raviente.md) | S | Stivali (3) |
 
 ### Gemme
 

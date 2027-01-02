@@ -17,11 +17,11 @@ Il set esiste solo al **T5**: si crea dal Fabbro (gruppo *Raviente*) con i mater
 
 | Pezzo | Difesa | Slot (livello) | Abilità | Materiali | Zenny |
 |---|---|---|---|---|---|
-| Elmo Raviente | 685 | 3-3-3 | [Evasione assoluta](../abilita/evasione-assoluta.md) 1 | [Raviente: Scaglia](../oggetti/raviente-scaglia.md) ×1.222<br>[Raviente: Spina](../oggetti/raviente-spina.md) ×1.222<br>[Raviente: Gemma](../oggetti/raviente-gemma.md) ×666 | 0 |
-| Cotta Raviente | 685 | 3-3-3 | [Pacifico](../abilita/pacifico.md) 1 | [Raviente: Scaglia](../oggetti/raviente-scaglia.md) ×1.222<br>[Raviente: Spina](../oggetti/raviente-spina.md) ×1.222<br>[Raviente: Gemma](../oggetti/raviente-gemma.md) ×666 | 0 |
-| Bracciali Raviente | 685 | 3-3-3 | [Instancabile](../abilita/instancabile.md) 1 | [Raviente: Scaglia](../oggetti/raviente-scaglia.md) ×1.222<br>[Raviente: Spina](../oggetti/raviente-spina.md) ×1.222<br>[Raviente: Gemma](../oggetti/raviente-gemma.md) ×666 | 0 |
+| Elmo Raviente | 685 | 3-3-3 | [Fortezza](../abilita/fortezza.md) 3 | [Raviente: Scaglia](../oggetti/raviente-scaglia.md) ×1.222<br>[Raviente: Spina](../oggetti/raviente-spina.md) ×1.222<br>[Raviente: Gemma](../oggetti/raviente-gemma.md) ×666 | 0 |
+| Cotta Raviente | 685 | 3-3-3 | [Pacifico](../abilita/pacifico.md) 3 | [Raviente: Scaglia](../oggetti/raviente-scaglia.md) ×1.222<br>[Raviente: Spina](../oggetti/raviente-spina.md) ×1.222<br>[Raviente: Gemma](../oggetti/raviente-gemma.md) ×666 | 0 |
+| Bracciali Raviente | 685 | 3-3-3 | [Instancabile](../abilita/instancabile.md) 5 | [Raviente: Scaglia](../oggetti/raviente-scaglia.md) ×1.222<br>[Raviente: Spina](../oggetti/raviente-spina.md) ×1.222<br>[Raviente: Gemma](../oggetti/raviente-gemma.md) ×666 | 0 |
 | Spira Raviente | 685 | 3-3-3 | [Maledizione](../abilita/maledizione.md) 1 | [Raviente: Scaglia](../oggetti/raviente-scaglia.md) ×1.222<br>[Raviente: Spina](../oggetti/raviente-spina.md) ×1.222<br>[Raviente: Gemma](../oggetti/raviente-gemma.md) ×666 | 0 |
-| Schinieri Raviente | 685 | 3-3-3 | [Maestria](../abilita/maestria.md) 1 | [Raviente: Scaglia](../oggetti/raviente-scaglia.md) ×1.222<br>[Raviente: Spina](../oggetti/raviente-spina.md) ×1.222<br>[Raviente: Gemma](../oggetti/raviente-gemma.md) ×666 | 0 |
+| Schinieri Raviente | 685 | 3-3-3 | [Maestria](../abilita/maestria.md) 3 | [Raviente: Scaglia](../oggetti/raviente-scaglia.md) ×1.222<br>[Raviente: Spina](../oggetti/raviente-spina.md) ×1.222<br>[Raviente: Gemma](../oggetti/raviente-gemma.md) ×666 | 0 |
 | **Totale** | **3.425** | **15** |  |  |  |
 
 </div>
@@ -38,6 +38,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.11 | **Set Raviente**: abilità al **livello massimo**, anche sui pezzi già creati: **Pacifico 3**, **Instancabile 5**, **Maestria 3** |
 | 0.14.9 | Passando da **T4** a **T5** un'abilità non perde più punti |
 | 0.14.9 | Per questo **60 pezzi** hanno un'abilità diversa anche nei gradi più bassi |
 | 0.14.9 | Le **gemme fuse** hanno le nuove abilità del loro pezzo |

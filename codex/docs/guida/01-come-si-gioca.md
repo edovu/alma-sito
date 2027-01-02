@@ -117,7 +117,7 @@ Ci sono altri due tipi di missione, con le stesse regole (durata, ciclo) e **la 
 | Tipo | Costo | Cosa dà |
 |---|---|---|
 | 🎟️ **Missione** | 1 ticket | materiali ×1,5 |
-| 🏹 **Cacciatona** | **10 ticket** uguali | materiali **×2,5** e **+25 punti** alla probabilità di ogni materiale che a quel ciclo può già uscire (un – della tabella resta –); **zenny ×2** di un'uccisione a chi ha colpito il mostro |
+| 🏹 **Cacciatona** | **5 ticket** uguali | materiali **×2,5** e **+25 punti** alla probabilità di ogni materiale che a quel ciclo può già uscire (un – della tabella resta –); **zenny ×2** di un'uccisione a chi ha colpito il mostro |
 | 💰 **Taglia** | **3 ticket** uguali | **zenny ×5** di un'uccisione, solo a chi ha colpito il mostro; nessun materiale, niente esperienza e niente **Raccogli!** |
 
 Sugli zenny valgono la testa rotta, [Avidità](../abilita/avidita.md) e la Taverna, come nella caccia. Chi posta una Taglia senza colpire il mostro non prende nulla; chi posta una Cacciatona senza colpirlo riceve solo i materiali.

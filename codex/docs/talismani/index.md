@@ -53,15 +53,19 @@ Nel [Calderone](../villaggio/calderone.md) del villaggio:
 
 Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità ha un peso in base alla fascia della sua gemma: **base 3, media 2, alta 1** (un'abilità di fascia base esce tre volte più spesso di una di fascia alta). Le essenze e le abilità che esistono solo come gemma (per esempio Maestria, Bombarolo e quelle dei set a tema) e le abilità di una sola classe d'arma non escono mai; le abilità combinate (che hanno una gemma) solo sui talismani Leggendari.
 
-| Abilità | Fascia | Livello max |
+Comune: solo fascia base. Raro: base e media. Epico: base, media e alta. Leggendario: tutte.
+
+| Abilità | Fascia | Punti max su un talismano |
 |---|---|---|
 | [Adrenalina](../abilita/adrenalina.md) | media | 3 |
+| [Allenato](../abilita/allenato.md) | combinata (solo Leggendari) | 2 |
 | [Amicizia](../abilita/amicizia.md) | base | 3 |
+| [Anormalità](../abilita/anormalita.md) | combinata (solo Leggendari) | 3 |
 | [Apertura](../abilita/apertura.md) | media | 3 |
 | [Artiglieria](../abilita/artiglieria.md) | base | 3 |
 | [Attacco forte](../abilita/attacco-forte.md) | alta | 3 |
 | [Attacco perforante](../abilita/attacco-perforante.md) | media | 3 |
-| [Attacco su](../abilita/attacco-su.md) | alta | 5 |
+| [Attacco su](../abilita/attacco-su.md) | alta | 3 |
 | [Balistica](../abilita/balistica.md) | base | 2 |
 | [Benedizione](../abilita/benedizione.md) | media | 1 |
 | [Bonus critico](../abilita/bonus-critico.md) | alta | 3 |
@@ -71,28 +75,40 @@ Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità
 | [Colpo doppio](../abilita/colpo-doppio.md) | alta | 3 |
 | [Colpo fortunato](../abilita/colpo-fortunato.md) | alta | 1 |
 | [Colpo grezzo](../abilita/colpo-grezzo.md) | media | 3 |
-| [Compensazione](../abilita/compensazione.md) | alta | 1 |
+| [Compensazione](../abilita/compensazione.md) | media | 1 |
 | [Concentrazione](../abilita/concentrazione.md) | media | 2 |
 | [Conversione critica](../abilita/conversione-critica.md) | media | 1 |
-| [Difesa su](../abilita/difesa-su.md) | base | 5 |
+| [Difesa su](../abilita/difesa-su.md) | base | 3 |
+| [Dominio](../abilita/dominio.md) | combinata (solo Leggendari) | 2 |
 | [Evasione](../abilita/evasione.md) | base | 3 |
+| [Evasione assoluta](../abilita/evasione-assoluta.md) | combinata (solo Leggendari) | 3 |
 | [Evasione potente](../abilita/evasione-potente.md) | base | 2 |
-| [Giocoliere](../abilita/giocoliere.md) | media | 2 |
+| [Ferro e Piuma](../abilita/ferro-e-piuma.md) | combinata (solo Leggendari) | 3 |
+| [Fomentare](../abilita/fomentare.md) | combinata (solo Leggendari) | 2 |
+| [Fortezza](../abilita/fortezza.md) | combinata (solo Leggendari) | 3 |
+| [Fratellanza](../abilita/fratellanza.md) | combinata (solo Leggendari) | 3 |
+| [Furia](../abilita/furia.md) | combinata (solo Leggendari) | 3 |
+| [Giocoliere](../abilita/giocoliere.md) | media | 1 |
 | [Gran finale](../abilita/gran-finale.md) | media | 3 |
 | [Guardia](../abilita/guardia.md) | base | 3 |
 | [Incessante](../abilita/incessante.md) | media | 3 |
 | [Incoraggiare](../abilita/incoraggiare.md) | base | 2 |
 | [Indebolito](../abilita/indebolito.md) | media | 2 |
-| [Instancabile](../abilita/instancabile.md) | base | 5 |
+| [Instancabile](../abilita/instancabile.md) | base | 3 |
+| [Kickboxer](../abilita/kickboxer.md) | combinata (solo Leggendari) | 2 |
+| [Lampo](../abilita/lampo.md) | combinata (solo Leggendari) | 2 |
 | [Lupo solitario](../abilita/lupo-solitario.md) | base | 3 |
 | [Maestro d'orchestra](../abilita/maestro-d-orchestra.md) | base | 1 |
 | [Maestro del Ko](../abilita/maestro-del-ko.md) | base | 1 |
 | [Medicina](../abilita/medicina.md) | base | 3 |
-| [Occhio critico](../abilita/occhio-critico.md) | alta | 5 |
-| [Opportunista](../abilita/opportunista.md) | media | 5 |
+| [Occhio critico](../abilita/occhio-critico.md) | alta | 3 |
+| [Opera](../abilita/opera.md) | combinata (solo Leggendari) | 3 |
+| [Opportunista](../abilita/opportunista.md) | media | 3 |
+| [Oscurità](../abilita/oscurita.md) | combinata (solo Leggendari) | 2 |
 | [Pazienza](../abilita/pazienza.md) | base | 1 |
 | [Peso piuma](../abilita/peso-piuma.md) | base | 1 |
 | [Punto debole](../abilita/punto-debole.md) | alta | 3 |
+| [Re del Kickboxing](../abilita/re-del-kickboxing.md) | combinata (solo Leggendari) | 1 |
 | [Recupero](../abilita/recupero.md) | base | 3 |
 | [Ricerca dello status](../abilita/ricerca-dello-status.md) | base | 1 |
 | [Ripresa](../abilita/ripresa.md) | base | 2 |
@@ -101,6 +117,7 @@ Solo le abilità che hanno una gemma di fascia base, media o alta. Ogni abilità
 | [Schivata critica](../abilita/schivata-critica.md) | base | 3 |
 | [Senza pietà](../abilita/senza-pieta.md) | media | 3 |
 | [Sfondamento](../abilita/sfondamento.md) | media | 3 |
+| [Sovraccarico](../abilita/sovraccarico.md) | combinata (solo Leggendari) | 3 |
 | [Stamina su](../abilita/stamina-su.md) | alta | 3 |
 | [Status up](../abilita/status-up.md) | base | 3 |
 | [Tenacia](../abilita/tenacia.md) | media | 1 |

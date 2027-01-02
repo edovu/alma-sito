@@ -74,7 +74,6 @@
 | [Set Rajang furioso](../armature/set-rajang-furioso.md) | S | Guanti (1 → 3) |
 | [Set Lao-Shan Lung](../armature/set-lao-shan-lung.md) | S | Torso (1), Cinta (1 → 2) |
 | [Set Nakarkos](../armature/set-nakarkos.md) | S | Guanti (3) |
-| [Set Raviente](../armature/set-raviente.md) | S | Elmo (1) |
 
 ### Gemme
 
@@ -138,6 +137,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.11 | **Elmo Raviente**: **Fortezza 3** al posto di Evasione assoluta, che l'Essenza spegneva |
 | 0.14.9 | Un **set completo** non supera più il massimo di un'abilità: ad esempio **Nargacuga** ora ha **Lampo 2** (prima 4) ed **Evasione assoluta 3** |
 | 0.14.4 | Spegne le **schivate** (Evasione, Evasione assoluta, Evasione potente, Schivata critica, Arco, Iai) e il **recupero di stamina** (Ripresa, Rifornimento, nota gialla del Corno). **Instancabile** resta attivo |
 | 0.14.1 (parte 3) | **Abilità ridistribuite** su circa 130 pezzi: prima Furia era su 48 pezzi T5 e altre su 4, ora sono **molto più equilibrate**. Meno Furia, Fortezza, Lampo e Anormalità, più **Evasione assoluta, Oscurità, Allenato** e abilità poco usate. Ogni set ha di nuovo al massimo **3 abilità comuni**. Essenze invariate |

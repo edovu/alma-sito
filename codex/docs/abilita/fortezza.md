@@ -87,6 +87,7 @@
 | [Set Shen Gaoren](../armature/set-shen-gaoren.md) | S | Cinta (2) |
 | [Set Fatalis cremisi](../armature/set-fatalis-cremisi.md) | S | Torso (2), Cinta (1) |
 | [Set Fatalis bianco](../armature/set-fatalis-bianco.md) | S | Cinta (1), Stivali (2) |
+| [Set Raviente](../armature/set-raviente.md) | S | Elmo (3) |
 
 ### Gemme
 

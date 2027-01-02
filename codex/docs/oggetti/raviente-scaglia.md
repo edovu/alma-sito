@@ -4,7 +4,7 @@ Materiale del [Raviente](../guida/09-raviente.md).
 
 ## Dove si ottiene
 
-- Dal [Raviente](../guida/09-raviente.md), alle 14, alle 18 e alle 22 nel canale del villaggio: **150** a chi l'ha colpito se viene sconfitto, altrimenti in proporzione alla vita che ha perso, con un caso tra -10% e +10%.
+- Dal [Raviente](../guida/09-raviente.md), alle 14, alle 18 e alle 22 nel canale del villaggio, a chi l'ha colpito: la quantità cresce a ogni **step** di danno di tutti i cacciatori insieme (**30** a 1.000.000 di danno, **150** a 20.000.000), con un caso tra -10% e +10%.
 
 ## A cosa serve
 

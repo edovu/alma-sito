@@ -29,6 +29,7 @@ Come è cambiato nelle versioni del bot (dalla più recente); tutte le note in [
 
 | Versione | Modifica |
 |---|---|
+| 0.14.11 | **Armi Raviente**, una per classe, dal **Fabbro**: **90** Scaglie, **60** Spine e **30** Gemme |
 | 0.14.5 | **Codice build** e **Fabbro**: se mancano le gemme per crearne una di grado più alto, Alma crea prima anche quelle (per una II le I, per una III le II e le I), se hai materiali e zenny per tutte |
 | 0.14.1 | **Crea gemma**: le gemme essenza si scelgono per grado (**I**, **II**, **III**) e le altre gemme a gruppi, così si trovano tutte (prima alcune, come **Essenza dello Zinogre III**, non comparivano) |
 | 0.10.9 | Nuove gemme di **livello III** da 3 punti, dal livello 300 o 350: si fanno migliorando la gemma II al **Fabbro**. Non c'è la gemma III per le abilità che arrivano solo a 2 punti |
